@@ -15,6 +15,7 @@ import { DUAS_EXTREME } from "./duasExtreme";
 import { AKHIRAH_EXTREME } from "./akhirahExtreme";
 import { SCHOLARS_EXTREME } from "./scholarsExtreme";
 import { MANNERS_EXTREME } from "./mannersExtreme";
+import { PROPHETS_EXTREME } from "./prophetsExtreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -39,4 +40,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...AKHIRAH_EXTREME,
   ...SCHOLARS_EXTREME,
   ...MANNERS_EXTREME,
+  ...PROPHETS_EXTREME,
 };
