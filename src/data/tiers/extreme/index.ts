@@ -5,6 +5,7 @@ import { RAMADAN_EXTREME } from "./ramadanExtreme";
 import { FASTING_EXTREME } from "./fastingExtreme";
 import { EID_EXTREME } from "./eidExtreme";
 import { READARABIC_EXTREME } from "./readArabicExtreme";
+import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
  * Extremely hard (level 5) versions, keyed by the question's English prompt: same answer and same source as the
@@ -17,4 +18,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...FASTING_EXTREME,
   ...EID_EXTREME,
   ...READARABIC_EXTREME,
+  ...ZAKAT_EXTREME,
 };
