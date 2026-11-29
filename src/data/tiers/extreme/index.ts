@@ -8,6 +8,7 @@ import { READARABIC_EXTREME } from "./readArabicExtreme";
 import { HAJJ_EXTREME } from "./hajjExtreme";
 import { INTRO_EXTREME } from "./introExtreme";
 import { WOMEN_EXTREME } from "./womenExtreme";
+import { MARRIAGE_EXTREME } from "./marriageExtreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -25,4 +26,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...HAJJ_EXTREME,
   ...INTRO_EXTREME,
   ...WOMEN_EXTREME,
+  ...MARRIAGE_EXTREME,
 };
