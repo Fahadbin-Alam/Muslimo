@@ -1,9 +1,20 @@
 import type { TierVersion } from "../../questionTiers";
 import { FOUNDATION_EXTREME } from "./foundationExtreme";
 import { PRAYER_EXTREME } from "./prayerExtreme";
+import { RAMADAN_EXTREME } from "./ramadanExtreme";
+import { FASTING_EXTREME } from "./fastingExtreme";
+import { EID_EXTREME } from "./eidExtreme";
+import { READARABIC_EXTREME } from "./readArabicExtreme";
 
 /**
  * Extremely hard (level 5) versions, keyed by the question's English prompt: same answer and same source as the
  * lesson's question, its deepest detail (a true/false keeps the same truth). Add each topic's file here.
  */
-export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = { ...FOUNDATION_EXTREME, ...PRAYER_EXTREME };
+export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
+  ...FOUNDATION_EXTREME,
+  ...PRAYER_EXTREME,
+  ...RAMADAN_EXTREME,
+  ...FASTING_EXTREME,
+  ...EID_EXTREME,
+  ...READARABIC_EXTREME,
+};
