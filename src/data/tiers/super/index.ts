@@ -13,6 +13,7 @@ import { HADITH_SUPER } from "./hadithSuper";
 import { AQIDAH_SUPER } from "./aqidahSuper";
 import { DUAS_SUPER } from "./duasSuper";
 import { AKHIRAH_SUPER } from "./akhirahSuper";
+import { SCHOLARS_SUPER } from "./scholarsSuper";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -35,4 +36,5 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...AQIDAH_SUPER,
   ...DUAS_SUPER,
   ...AKHIRAH_SUPER,
+  ...SCHOLARS_SUPER,
 };
