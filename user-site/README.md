@@ -13,8 +13,8 @@ those links alive:
 - `Islamic-Learning-Duolingo-Style/app-version.json` is a real copy, not a redirect, because old builds fetch it
   for the "update available" banner. Every app that reads this old address is a pre-rename build, so once the
   first post-rename builds are live in both stores, set this copy to those build numbers once and leave it.
-- `index.html` at the root sends visitors to the Muslimo support page. An AdMob `app-ads.txt` can go here too,
-  since AdMob only looks at the root of the domain.
+- `index.html` at the root sends visitors to the Muslimo support page. `app-ads.txt` at the root is AdMob's seller line
+  for the Muslimo ads (AdMob only looks at the root of the domain, so it must live here).
 
 ## `Muslimo/`: a standby copy of the main site
 
