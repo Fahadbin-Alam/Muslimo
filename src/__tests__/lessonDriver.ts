@@ -44,11 +44,16 @@ export function questionOnScreen(challenges: Challenge[]) {
     });
   }
   if (screen.queryByTestId("choice-true") && screen.queryByTestId("choice-false")) {
-    const asCheck = challenges.find((challenge) => promptShown(challenge) && !challenge.choices.some((choice) => choice.id === "true"));
-    const asTrueFalse = challenges.find((challenge) => challenge.choices.every((choice) => screen.queryByTestId(`choice-${choice.id}`)) && promptShown(challenge));
+    const asCheck = bestShown(challenges.filter((challenge) => promptShown(challenge) && !challenge.choices.some((choice) => choice.id === "true")));
+    const asTrueFalse = bestShown(challenges.filter((challenge) => challenge.choices.every((choice) => screen.queryByTestId(`choice-${choice.id}`)) && promptShown(challenge)));
     return asTrueFalse ?? asCheck;
   }
-  return challenges.find((challenge) => challenge.choices.every((choice) => screen.queryByTestId(`choice-${choice.id}`)) && promptShown(challenge));
+  return bestShown(challenges.filter((challenge) => challenge.choices.every((choice) => screen.queryByTestId(`choice-${choice.id}`)) && promptShown(challenge)));
+}
+
+/** Two wordings can share a quoted line (a harder one quotes the same dua): the one whose whole prompt shows wins. */
+function bestShown(found: Challenge[]) {
+  return found.find((challenge) => screen.queryAllByText(challenge.prompt.slice(0, 60), { exact: false }).length > 0) ?? found[0];
 }
 
 function answerOf(challenge: Challenge) {
@@ -105,5 +110,5 @@ export async function finishLessonRight(challenges: Challenge[]) {
 export function withHarder(lesson: Lesson, user: Pick<UserProfile, "completedLessonIds">, challenges: Challenge[] = lesson.challenges): Challenge[] {
   const all = [...challenges, ...([1, 2, 3, 4, 5] as const).flatMap((level) => harderQuestions(lesson, user, level, 6))];
   // And each one's harder wordings (questionTiers.ts).
-  return [...all, ...all.flatMap((challenge) => [atTier(challenge, 2), atTier(challenge, 3)])];
+  return [...all, ...all.flatMap((challenge) => [atTier(challenge, 2), atTier(challenge, 3), atTier(challenge, 4), atTier(challenge, 5)])];
 }
