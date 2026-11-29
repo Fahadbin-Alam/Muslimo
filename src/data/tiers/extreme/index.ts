@@ -10,6 +10,7 @@ import { INTRO_EXTREME } from "./introExtreme";
 import { WOMEN_EXTREME } from "./womenExtreme";
 import { MARRIAGE_EXTREME } from "./marriageExtreme";
 import { HADITH_EXTREME } from "./hadithExtreme";
+import { AQIDAH_EXTREME } from "./aqidahExtreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -29,4 +30,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...WOMEN_EXTREME,
   ...MARRIAGE_EXTREME,
   ...HADITH_EXTREME,
+  ...AQIDAH_EXTREME,
 };
