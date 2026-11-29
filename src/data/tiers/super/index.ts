@@ -17,6 +17,7 @@ import { SCHOLARS_SUPER } from "./scholarsSuper";
 import { MANNERS_SUPER } from "./mannersSuper";
 import { PROPHETS_SUPER } from "./prophetsSuper";
 import { SAHIHAYN_SUPER } from "./sahihaynSuper";
+import { SAHABAH_SUPER } from "./sahabahSuper";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -43,4 +44,5 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...MANNERS_SUPER,
   ...PROPHETS_SUPER,
   ...SAHIHAYN_SUPER,
+  ...SAHABAH_SUPER,
 };
