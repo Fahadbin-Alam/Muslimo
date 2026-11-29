@@ -5,6 +5,7 @@ import { RAMADAN_EXTREME } from "./ramadanExtreme";
 import { FASTING_EXTREME } from "./fastingExtreme";
 import { EID_EXTREME } from "./eidExtreme";
 import { READARABIC_EXTREME } from "./readArabicExtreme";
+import { HAJJ_EXTREME } from "./hajjExtreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -19,4 +20,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...EID_EXTREME,
   ...READARABIC_EXTREME,
   ...ZAKAT_EXTREME,
+  ...HAJJ_EXTREME,
 };
