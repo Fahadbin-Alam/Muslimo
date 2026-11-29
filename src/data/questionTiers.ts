@@ -40,7 +40,7 @@ export type TierEntry = {
 let table: Readonly<Record<string, TierEntry>> | undefined;
 export function tierEntryFor(challenge: Challenge): TierEntry | undefined {
   if (challenge.tierEntry !== undefined) return challenge.tierEntry ?? undefined;
-  table ??= (require("./questionTierTable") as typeof import("./questionTierTable")).QUESTION_TIERS;
+  table ??= (require("./courseContent") as typeof import("./courseContent")).tierTableNow();
   return table[challenge.prompt];
 }
 

@@ -11,6 +11,7 @@ import { INTRO } from "./introToIslam";
 import { IMPORTED_NOTES } from "./importedNotes.generated";
 import type { Challenge, LearningCourse, Lesson, LessonSource } from "../types";
 import type { BattleLessons } from "./lessonPacks";
+import type { TierEntry } from "./questionTiers";
 import type { StoryPlan } from "./stories";
 import { preciseResourceUrl } from "../services/resourceSupport";
 
@@ -3957,7 +3958,13 @@ applySourceHighlights(Object.values(expandedContent.lessonsById));
 export const COURSE = expandedContent.course;
 export const LESSONS_BY_ID = expandedContent.lessonsById;
 
+/**
+ * Here (tests, and the step that makes the packs) stories and harder versions are made from their source files. The
+ * app's courseContent.ts has them made ahead instead, so those source files stay out of the app.
+ */
+export const storyPlansNow = (): StoryPlan[] => (require("./storyBuild") as typeof import("./storyBuild")).storyPlans();
+export const tierTableNow = (): Readonly<Record<string, TierEntry>> =>
+  (require("./questionTierTable") as typeof import("./questionTierTable")).QUESTION_TIERS;
 /** Ready-made battle questions come with the bundled course only (courseContent.ts); here battles find their own. */
-export const STORY_PLANS: StoryPlan[] | undefined = undefined;
 export const BATTLE_LESSONS: BattleLessons | undefined = undefined;
 export const packsOpened = () => 0;

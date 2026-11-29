@@ -1,5 +1,6 @@
 import type { LearningCourse, Lesson } from "../types";
 import type { StoryPlan } from "./stories";
+import type { TierEntry } from "./questionTiers";
 import { lessonsFromPacks, type BattleLessons, type LessonIndex, type LessonPack } from "./lessonPacks";
 
 // The course as the app holds it (see lessonPacks.ts). src/data/generated is made from the lesson files each time the
@@ -12,7 +13,13 @@ const built = lessonsFromPacks(index, (pack) => JSON.parse(packFiles[pack]()()) 
 
 export const COURSE: LearningCourse = index.course;
 export const LESSONS_BY_ID: Record<string, Lesson> = built.lessons;
-export const STORY_PLANS: StoryPlan[] | undefined = index.stories;
+/** The stories, made ahead when the app was bundled. */
+export const storyPlansNow = (): StoryPlan[] => index.stories ?? [];
+/**
+ * Every question in a pack carries its own harder versions, so the app has no table of them (it would bring 18 MB of
+ * source files into the app). A question made some other way simply has none.
+ */
+export const tierTableNow = (): Readonly<Record<string, TierEntry>> => ({});
 export const BATTLE_LESSONS: BattleLessons | undefined = index.battle;
 /** How many packs have been opened since the app started (tests and the memory check use it). */
 export const packsOpened = built.packsOpened;

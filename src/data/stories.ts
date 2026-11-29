@@ -1,6 +1,6 @@
 import type { Challenge, Lesson, LessonSource, TopicId } from "../types";
 import { LESSONS_BY_ID } from "./course";
-import { STORY_PLANS } from "./courseContent";
+import { storyPlansNow } from "./courseContent";
 import { getLessonPicture, type LessonPicture } from "./lessonPictures";
 
 // Story mode: the Seerah and the lives of the Companions told as stories, chapter by chapter. A story is made
@@ -73,10 +73,7 @@ function fromPlans(plans: readonly StoryPlan[]): Story[] {
   });
 }
 
-export const STORIES: readonly Story[] = fromPlans(
-  // Tests (and any build without ready-made plans) make them from the deep units.
-  STORY_PLANS ?? (require("./storyBuild") as typeof import("./storyBuild")).storyPlans()
-);
+export const STORIES: readonly Story[] = fromPlans(storyPlansNow());
 
 export function getStory(id: string): Story | undefined {
   return STORIES.find((story) => story.id === id);

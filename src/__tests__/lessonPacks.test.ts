@@ -6,6 +6,7 @@ import { battleLessons, lessonsFromPacks, packCourse, type LessonIndex, type Les
 import { battleCandidatesFrom } from "../services/battleQuestions";
 import { withTiers, writeLessonPacks } from "../../scripts/lesson-packs/write";
 import { storyPlans } from "../data/storyBuild";
+import { QUESTION_TIERS } from "../data/questionTierTable";
 
 // The app reads the course from packs made when it is bundled (lessonPacks.ts). These check the packs give back
 // exactly the course the lesson files build, every lesson and every question.
@@ -95,6 +96,16 @@ describe("lesson packs", () => {
       }
     }
     expect(tiered).toBeGreaterThan(1000);
+  });
+
+  test("every question with harder versions carries them in its pack, so the app needs no table", () => {
+    const carried = new Set<string>();
+    for (const pack of packs)
+      for (const lesson of Object.values(pack))
+        for (const challenge of [...(lesson.challenges ?? []), ...(lesson.levelQuestions ?? [])])
+          if (challenge.tierEntry) carried.add(challenge.prompt);
+    const missing = Object.keys(QUESTION_TIERS).filter((prompt) => !carried.has(prompt));
+    expect(missing).toEqual([]);
   });
 
   test("stories made ahead come back the same as the ones built from the deep units", () => {
