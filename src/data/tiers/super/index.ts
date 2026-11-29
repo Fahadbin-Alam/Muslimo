@@ -7,6 +7,7 @@ import { EID_SUPER } from "./eidSuper";
 import { READARABIC_SUPER } from "./readArabicSuper";
 import { HAJJ_SUPER } from "./hajjSuper";
 import { INTRO_SUPER } from "./introSuper";
+import { WOMEN_SUPER } from "./womenSuper";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -23,4 +24,5 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...ZAKAT_SUPER,
   ...HAJJ_SUPER,
   ...INTRO_SUPER,
+  ...WOMEN_SUPER,
 };
