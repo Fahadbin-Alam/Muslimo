@@ -5,6 +5,7 @@ import { RAMADAN_SUPER } from "./ramadanSuper";
 import { FASTING_SUPER } from "./fastingSuper";
 import { EID_SUPER } from "./eidSuper";
 import { READARABIC_SUPER } from "./readArabicSuper";
+import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
  * Super hard (level 4) versions, keyed by the question's English prompt: same answer and same source as the lesson's
@@ -17,4 +18,5 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...FASTING_SUPER,
   ...EID_SUPER,
   ...READARABIC_SUPER,
+  ...ZAKAT_SUPER,
 };
