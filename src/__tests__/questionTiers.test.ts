@@ -1,5 +1,6 @@
 import { COURSE, LESSONS_BY_ID } from "../data/course";
-import { atTier, QUESTION_TIERS, tierForLevel } from "../data/questionTiers";
+import { atTier, tierForLevel } from "../data/questionTiers";
+import { QUESTION_TIERS } from "../data/questionTierTable";
 import { EXPERT_VERSIONS } from "../data/tiers/expert";
 import { EXTREME_VERSIONS } from "../data/tiers/extreme";
 import { SUPER_HARD_VERSIONS } from "../data/tiers/super";

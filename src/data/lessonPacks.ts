@@ -1,4 +1,5 @@
 import type { Challenge, LearningCourse, Lesson } from "../types";
+import type { StoryPlan } from "./stories";
 
 /**
  * Lesson packs: how the app keeps the course light, the way Duolingo does. The course (the map of topics, units and
@@ -13,18 +14,49 @@ import type { Challenge, LearningCourse, Lesson } from "../types";
 /** The battle questions found ahead of time (battleQuestions.ts): each lesson with the places of its questions, in order. */
 export type BattleLessons = Array<[string, number[]]>;
 
-/** What the app keeps in memory: the course, the lessons without their questions, and where each lesson's are. */
+/**
+ * The parts of a lesson kept in its pack, read only when the lesson is opened: its questions and its page (the
+ * texts, quotes and sources). What stays in memory is what the path and lists need: id, title, circle, unit, size.
+ */
+export const PACKED_FIELDS = [
+  "challenges",
+  "levelQuestions",
+  "intro",
+  "explanationContent",
+  "whatYouWillLearn",
+  "whyItMatters",
+  "keyTakeaway",
+  "storyMoment",
+  "learnLine",
+  "learnFacts",
+  "quote",
+  "learnSource",
+  "learnDeeper",
+  "sources",
+  "sourceReferences",
+  "unlockRules",
+  "teachingMoments",
+  "practiceActivities"
+] as const satisfies ReadonlyArray<keyof Lesson>;
+
+type PackedField = (typeof PACKED_FIELDS)[number];
+
+/** What the app keeps in memory: the course, each lesson's light part, and where the rest of each lesson is. */
 export type LessonIndex = {
   course: LearningCourse;
-  /** Each lesson as courseBuild.ts makes it, without `challenges`. */
-  lessons: Record<string, Omit<Lesson, "challenges">>;
-  /** The pack (by number) holding each lesson's questions. */
+  /** Each lesson as courseBuild.ts makes it, without its PACKED_FIELDS. */
+  lessons: Record<string, Partial<Lesson>>;
+  /** The pack (by number) holding each lesson's packed part. */
   packOf: Record<string, number>;
+  /** Which PACKED_FIELDS each lesson has, as bits (bit i: PACKED_FIELDS[i]). */
+  fieldsOf: Record<string, number>;
   battle: BattleLessons;
+  /** The stories, made ahead (storyBuild.ts). */
+  stories?: StoryPlan[];
 };
 
-/** One pack: lesson id to its questions. */
-export type LessonPack = Record<string, Challenge[]>;
+/** One pack: lesson id to its packed part. */
+export type LessonPack = Record<string, Partial<Pick<Lesson, PackedField>>>;
 
 /** About how much question text goes in a pack, so opening one stays quick on a cheap phone. */
 export const PACK_BYTES = 250_000;
@@ -37,6 +69,8 @@ export function packCourse(
   course: LearningCourse,
   lessonsById: Record<string, Lesson>,
   battle: BattleLessons,
+  /** Fills in what a packed question carries with it (its harder versions: questionTiers.ts). */
+  decorate: (challenge: Challenge) => Challenge = (challenge) => challenge,
   packBytes = PACK_BYTES
 ): { index: LessonIndex; packs: LessonPack[] } {
   const order: string[] = [];
@@ -50,36 +84,50 @@ export function packCourse(
   for (const section of course.sections) for (const node of section.nodes) node.lessonIds.forEach(place);
   Object.keys(lessonsById).forEach(place);
 
+  // Keep the lessons in the order courseBuild.ts made them: some screens list Object.values(LESSONS_BY_ID).
+  const lessons: LessonIndex["lessons"] = {};
+  const fieldsOf: Record<string, number> = {};
+  const packed: Record<string, LessonPack[string]> = {};
+  for (const [id, lesson] of Object.entries(lessonsById)) {
+    const light: Partial<Lesson> = {};
+    const heavy: Record<string, unknown> = {};
+    let bits = 0;
+    for (const [key, value] of Object.entries(lesson)) {
+      const at = (PACKED_FIELDS as readonly string[]).indexOf(key);
+      if (at >= 0 && value !== undefined) {
+        heavy[key] = key === "challenges" || key === "levelQuestions" ? (value as Challenge[]).map(decorate) : value;
+        bits |= 1 << at;
+      } else {
+        (light as Record<string, unknown>)[key] = value;
+      }
+    }
+    lessons[id] = light;
+    fieldsOf[id] = bits;
+    packed[id] = heavy as LessonPack[string];
+  }
+
   const packs: LessonPack[] = [];
   const packOf: Record<string, number> = {};
   let current: LessonPack = {};
   let size = 0;
   for (const id of order) {
-    const challenges = lessonsById[id].challenges;
-    const bytes = JSON.stringify(challenges).length;
+    const bytes = JSON.stringify(packed[id]).length;
     if (size > 0 && size + bytes > packBytes) {
       packs.push(current);
       current = {};
       size = 0;
     }
-    current[id] = challenges;
+    current[id] = packed[id];
     size += bytes;
     packOf[id] = packs.length;
   }
   if (size > 0 || !packs.length) packs.push(current);
-
-  // Keep the lessons in the order courseBuild.ts made them: some screens list Object.values(LESSONS_BY_ID).
-  const lessons: LessonIndex["lessons"] = {};
-  for (const [id, lesson] of Object.entries(lessonsById)) {
-    const { challenges: _challenges, ...page } = lesson;
-    lessons[id] = page;
-  }
-  return { index: { course, lessons, packOf, battle }, packs };
+  return { index: { course, lessons, packOf, fieldsOf, battle }, packs };
 }
 
 /**
- * The lessons as the app uses them: each lesson's `challenges` is read from its pack the first time it is asked for,
- * and the last few packs opened are kept (a lesson asks for its questions many times while it is played).
+ * The lessons as the app uses them: a lesson's packed part (questions and page) is read from its pack when the
+ * lesson asks for it, and the last few packs opened are kept (a lesson asks many times while it is played).
  */
 export function lessonsFromPacks(
   index: LessonIndex,
@@ -103,18 +151,28 @@ export function lessonsFromPacks(
     return found;
   };
 
+  // One getter and setter per field, shared by every lesson (each finds its lesson through `this`), so 12,000 lessons
+  // do not each carry their own small functions.
+  const accessors = PACKED_FIELDS.map((field) => ({
+    get(this: Lesson) {
+      const pack = index.packOf[this.id];
+      const value = pack === undefined ? undefined : packFor(pack)[this.id]?.[field];
+      return value ?? (field === "challenges" ? [] : undefined);
+    },
+    // Nothing in the app changes a lesson; if something ever does, the lesson keeps its own copy of that part.
+    set(this: Lesson, value: unknown) {
+      Object.defineProperty(this, field, { value, enumerable: true, configurable: true, writable: true });
+    }
+  }));
+
   const lessons: Record<string, Lesson> = {};
-  for (const [id, page] of Object.entries(index.lessons)) {
-    const lesson = page as Lesson;
-    const pack = index.packOf[id];
-    Object.defineProperty(lesson, "challenges", {
-      enumerable: true,
-      configurable: true,
-      get: () => (pack === undefined ? [] : packFor(pack)[id] ?? []),
-      // Nothing in the app changes a lesson's questions; if something ever does, the lesson keeps its own copy.
-      set(value: Challenge[]) {
-        Object.defineProperty(lesson, "challenges", { value, enumerable: true, configurable: true, writable: true });
-      }
+  for (const [id, light] of Object.entries(index.lessons)) {
+    const lesson = light as Lesson;
+    const bits = index.fieldsOf[id] ?? 0;
+    PACKED_FIELDS.forEach((field, at) => {
+      // Questions always answer (an empty list when a lesson has none); the page's parts only when the lesson has them.
+      if (!(bits & (1 << at)) && field !== "challenges") return;
+      Object.defineProperty(lesson, field, { ...accessors[at], enumerable: true, configurable: true });
     });
     lessons[id] = lesson;
   }

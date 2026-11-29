@@ -3,11 +3,21 @@ import path from "path";
 import { COURSE, LESSONS_BY_ID } from "../../src/data/courseBuild";
 import { battleLessons, packCourse } from "../../src/data/lessonPacks";
 import { battleCandidatesFrom } from "../../src/services/battleQuestions";
+import { storyPlans } from "../../src/data/storyBuild";
+import { QUESTION_TIERS } from "../../src/data/questionTierTable";
+import type { Challenge } from "../../src/types";
+
+/** A packed question carries its harder versions (null: it has none), so the app never loads the whole table. */
+export const withTiers = (challenge: Challenge): Challenge => ({ ...challenge, tierEntry: QUESTION_TIERS[challenge.prompt] ?? null });
 
 /** Writes the course index and the lesson packs (see src/data/lessonPacks.ts) into `out`. */
 export function writeLessonPacks(out: string) {
   const battle = battleLessons(LESSONS_BY_ID, battleCandidatesFrom(Object.values(LESSONS_BY_ID)));
-  const { index, packs } = packCourse(COURSE, LESSONS_BY_ID, battle);
+  const { index, packs } = packCourse(COURSE, LESSONS_BY_ID, battle, withTiers);
+  index.stories = storyPlans().map((story) => ({
+    ...story,
+    scenes: story.scenes.map((scene) => (scene.question ? { ...scene, question: withTiers(scene.question) } : scene))
+  }));
   const temp = `${out}.making`;
   fs.rmSync(temp, { recursive: true, force: true });
   fs.mkdirSync(path.join(temp, "packs"), { recursive: true });

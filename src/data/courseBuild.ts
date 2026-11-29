@@ -11,6 +11,7 @@ import { INTRO } from "./introToIslam";
 import { IMPORTED_NOTES } from "./importedNotes.generated";
 import type { Challenge, LearningCourse, Lesson, LessonSource } from "../types";
 import type { BattleLessons } from "./lessonPacks";
+import type { StoryPlan } from "./stories";
 import { preciseResourceUrl } from "../services/resourceSupport";
 
 
@@ -3957,5 +3958,6 @@ export const COURSE = expandedContent.course;
 export const LESSONS_BY_ID = expandedContent.lessonsById;
 
 /** Ready-made battle questions come with the bundled course only (courseContent.ts); here battles find their own. */
+export const STORY_PLANS: StoryPlan[] | undefined = undefined;
 export const BATTLE_LESSONS: BattleLessons | undefined = undefined;
 export const packsOpened = () => 0;
