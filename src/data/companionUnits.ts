@@ -1653,6 +1653,48 @@ const ABU_MUSA: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abdullah ibn Qays",
+      line: "Abu Musa's name was Abdullah ibn Qays, of the Ash'aris.",
+      facts: ["His kunya was Abu Musa", "Adh-Dhahabi calls him the faqih and the reciter", "His mother Zabyah became Muslim and died in Madinah"],
+      source: siyar(2, 380, "Abu Musa al-Ash'ari", "Adh-Dhahabi begins the life of Abu Musa al-Ash'ari, Abdullah ibn Qays ibn Sulaym ibn Hiddar ibn Harb: the great imam.", "ابن سليم بن حضار بن حرب. الإمام الكبير"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Abu Musa al-Ash'ari's own name?", a: "Abdullah ibn Qays", wrong: ["Abdullah ibn Amr", "Abdur-Rahman ibn Sakhr", "Uwaymir ibn Zayd"], why: "Abu Musa al-Ash'ari, Abdullah ibn Qays ibn Sulaym." },
+        { q: "Which two titles does adh-Dhahabi give Abu Musa?", a: "The faqih and the reciter", wrong: ["The poet and the trader", "The judge and the scribe", "The sword and the shield"], source: siyar(2, 381, "Abu Musa al-Ash'ari", "The Companion of the Messenger of Allah ﷺ, Abu Musa al-Ash'ari, the faqih, the reciter. He recited to the Prophet ﷺ and taught the people of Basra the Quran and the religion. The Prophet ﷺ prayed: O Allah, forgive Abdullah ibn Qays his sins and admit him on the Day of Resurrection to a noble entrance. The Prophet ﷺ put him and Mu'adh over Zabid and Aden.", "الفقيه، المقرئ"), why: "Abu Musa al-Ash'ari, the faqih, the reciter." },
+        { q: "Who was Abu Musa's mother?", a: "Zabyah bint Wahb", wrong: ["Sumayyah bint Khayyat", "Umm Sulaym", "Hamamah"], source: siyar(2, 382, "Abu Musa al-Ash'ari", "He governed Kufa and Basra for Umar, arrived in the nights of the opening of Khaybar, fought alongside the Prophet ﷺ and carried much knowledge from him. Abu Ubayd: his mother was Zabyah bint Wahb; she became Muslim and died in Madinah. Abu Ahmad al-Hakim: he became Muslim in Makkah, then came with the people of the two ships three days after Khaybar, and the Prophet ﷺ gave them a share.", "ظبية بنت وهب، كانت أسلمت، وماتت بالمدينة"), why: "Zabyah bint Wahb; she became Muslim and died in Madinah." },
+        { q: "Abu Musa's mother became Muslim and died in Madinah.", tf: true, source: siyar(2, 382, "Abu Musa al-Ash'ari", "He governed Kufa and Basra for Umar, arrived in the nights of the opening of Khaybar, fought alongside the Prophet ﷺ and carried much knowledge from him. Abu Ubayd: his mother was Zabyah bint Wahb; she became Muslim and died in Madinah. Abu Ahmad al-Hakim: he became Muslim in Makkah, then came with the people of the two ships three days after Khaybar, and the Prophet ﷺ gave them a share.", "ظبية بنت وهب، كانت أسلمت، وماتت بالمدينة"), why: "Abu Ubayd says she became Muslim and died in Madinah." }
+      ]
+    },
+    {
+      slug: "three-brothers",
+      title: "Three brothers set out",
+      line: "Abu Musa left Yemen with his two older brothers.",
+      facts: ["News of the Prophet's ﷺ hijrah reached them in Yemen", "His brothers were Abu Burdah and Abu Ruhm", "About fifty-two or fifty-three of his people went"],
+      source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Abu Musa: the news of the Prophet's ﷺ hijrah reached us in Yemen, so we set out as emigrants to him: I and my two brothers, I the youngest, Abu Burdah and Abu Ruhm, with fifty-two or fifty-three men of my people. Our ship took us to the Negus in Abyssinia, where we found Ja'far ibn Abi Talib and stayed with him.", "I was the youngest of them"),
+      difficulty: 2,
+      questions: [
+        { q: "Among the three brothers who left Yemen, where was Abu Musa?", a: "The youngest", wrong: ["The eldest", "The middle one", "The only one"], why: "I and my two brothers; I was the youngest of them." },
+        { q: "Who were Abu Musa's two brothers on the journey?", a: "Abu Burdah and Abu Ruhm", wrong: ["Abu Amir and Abu Talhah", "Abu Bakr and Abu Ubaydah", "Abu Sa'id and Abu Ayyub"], why: "One was Abu Burdah and the other Abu Ruhm." },
+        { q: "How many of Abu Musa's people set out with him?", a: "About fifty-two or fifty-three", wrong: ["About ten", "About three hundred", "About a thousand"], source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Abu Musa: we set out with fifty-two or fifty-three men of my people, and our ship took us to the Negus.", "our total number was either 53 or 52 men from my people"), why: "Either 53 or 52 men from my people." },
+        { q: "Abu Musa's ship carried them straight to Madinah.", tf: false, why: "Our boat took us to the Negus in Abyssinia." }
+      ]
+    },
+    {
+      slug: "two-hijrahs",
+      title: "Two hijrahs",
+      line: "You, the people of the ship, have two hijrahs.",
+      facts: ["They reached the Prophet ﷺ at the time of Khaybar", "Asma bint Umays told him what was said to her", "Abu Musa asked her to repeat his words again and again"],
+      source: hadith("bukhari", "4231", "Abu Musa al-Ash'ari", "Sahih", "Asma bint Umays told the Prophet ﷺ what Umar had said. He said: he has no more right to me than you; he and his companions have one hijrah, and you, the people of the ship, have two hijrahs. Asma said: I saw Abu Musa and the people of the ship coming to me in groups, asking me about it; nothing in the world made them happier.", "you, the people of the boat, have (the reward of) two migrations"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ say the people of the ship had?", a: "Two hijrahs", wrong: ["No hijrah", "Half a hijrah", "One hijrah, like the rest"], why: "You, the people of the boat, have two migrations." },
+        { q: "Who brought the good news about the people of the ship?", a: "Asma bint Umays", wrong: ["Hafsah", "Umm Salamah", "Fatimah"], why: "Asma said: I saw Abu Musa coming to me asking about it." },
+        { q: "What did Abu Musa keep asking Asma to do?", a: "Repeat the Prophet's ﷺ words", wrong: ["Write them in gold", "Keep them secret", "Tell Umar first"], source: hadith("bukhari", "4231", "Abu Burdah", "Sahih", "Abu Burdah: Asma said: I saw Abu Musa asking me to repeat this narration again and again.", "I saw Abu Musa requesting me to repeat this narration again and again"), why: "He asked her to repeat it again and again." },
+        { q: "When did the people of the two ships reach Madinah?", a: "Three days after Khaybar was opened", wrong: ["Before Badr", "The year of Uhud", "After the Prophet ﷺ died"], source: siyar(2, 382, "Abu Musa al-Ash'ari", "He governed Kufa and Basra for Umar, arrived in the nights of the opening of Khaybar, fought alongside the Prophet ﷺ and carried much knowledge from him. Abu Ubayd: his mother was Zabyah bint Wahb; she became Muslim and died in Madinah. Abu Ahmad al-Hakim: he became Muslim in Makkah, then came with the people of the two ships three days after Khaybar, and the Prophet ﷺ gave them a share.", "ثم قدم مع أهل السفينتين بعد فتح خيبر بثلاث"), why: "He came with the people of the two ships three days after Khaybar." }
+      ]
+    },
+    {
       slug: "soft-hearts",
       title: "Soft hearts from Yemen",
       line: "The people of Yemen have come, with soft hearts.",
@@ -1666,16 +1708,45 @@ const ABU_MUSA: DeepUnit = {
       ]
     },
     {
-      slug: "voice-of-dawud",
-      title: "A voice like Dawud's family",
-      line: "Abu Musa was given a voice like Dawud's family.",
-      facts: ["Abu Musa recited the Quran beautifully.", "Prophet Dawud was known for his lovely voice.", "A beautiful voice is a gift from Allah."],
-      source: hadith("bukhari", "5048", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ said to Abu Musa: you have been given one of the sweet voices of the family of Dawud.", "one of the mazamir"),
+      slug: "first-handshake",
+      title: "Tomorrow we meet the loved ones",
+      line: "The Ash'aris arrived chanting, then shook hands.",
+      facts: ["He ﷺ said: a people with softer hearts are coming", "They chanted: tomorrow we meet the loved ones", "They were the first to bring the handshake"],
+      source: siyar(2, 384, "Abu Musa al-Ash'ari", "The Messenger of Allah ﷺ said: you have two hijrahs: you made hijrah to the Negus and you made hijrah to me. Anas: the Prophet ﷺ said: tomorrow a people will come to you whose hearts are softer for Islam than yours. The Ash'aris came chanting: tomorrow we meet the loved ones, Muhammad and his company. When they arrived they shook hands, and they were the first to bring the handshake.", "فكانوا أول من أحدث المصافحة"),
       difficulty: 2,
       questions: [
-        { q: "What gift did Abu Musa have?", a: "A beautiful voice for the Quran", wrong: ["Great wealth", "A huge army", "A big palace"], why: "One of the sweet voices of Dawud's family." },
-        { q: "Whose family's voice was his compared to?", a: "Prophet Dawud's", wrong: ["Prophet Nuh's", "Prophet Yusuf's", "Prophet Hud's"], why: "The family of Dawud." },
-        { q: "The Prophet ﷺ praised Abu Musa's recitation.", tf: true, why: "He said he was given a voice like Dawud's family." }
+        { q: "What were the Ash'aris the first to bring to Madinah?", a: "The handshake", wrong: ["The call to prayer", "The written Quran", "The pulpit"], why: "When they arrived they shook hands; they were the first to do so." },
+        { q: "What did the Ash'aris chant as they drew near?", a: "Tomorrow we meet the loved ones", wrong: ["We are the people of the sea", "Make way for Yemen", "Peace be on Madinah"], source: siyar(2, 384, "Abu Musa al-Ash'ari", "The Messenger of Allah ﷺ said: you have two hijrahs: you made hijrah to the Negus and you made hijrah to me. Anas: the Prophet ﷺ said: tomorrow a people will come to you whose hearts are softer for Islam than yours. The Ash'aris came chanting: tomorrow we meet the loved ones, Muhammad and his company. When they arrived they shook hands, and they were the first to bring the handshake.", "غدا نلقى الأحبه ... محمدا وحزبه"), why: "Tomorrow we meet the loved ones, Muhammad and his company." },
+        { q: "How did he ﷺ describe the people about to arrive?", a: "Softer of heart for Islam", wrong: ["Richer than you", "Stronger in war", "Better at poetry"], source: siyar(2, 384, "Abu Musa al-Ash'ari", "The Messenger of Allah ﷺ said: you have two hijrahs: you made hijrah to the Negus and you made hijrah to me. Anas: the Prophet ﷺ said: tomorrow a people will come to you whose hearts are softer for Islam than yours. The Ash'aris came chanting: tomorrow we meet the loved ones, Muhammad and his company. When they arrived they shook hands, and they were the first to bring the handshake.", "هم أرق قلوبا للإسلام منكم"), why: "A people whose hearts are softer for Islam than yours." },
+        { q: "Anas reports that the Ash'aris shook hands when they arrived.", tf: true, why: "When they arrived they shook hands." }
+      ]
+    },
+    {
+      slug: "one-sheet",
+      title: "Food in one sheet",
+      line: "The Ash'aris shared their last food equally. They are from me.",
+      facts: ["When food ran low they gathered it in one sheet", "Then they shared it out equally with one bowl", "He ﷺ said: they are from me and I am from them"],
+      source: hadith("bukhari", "2486", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ said: when the Ash'aris run short of food on a campaign, or their families' food in Madinah runs low, they gather all they have in one sheet, then share it out equally by the bowl. They are from me, and I am from them.", "So, these people are from me, and I am from them"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Ash'aris do when their food ran short?", a: "Gathered it in one sheet and shared it equally", wrong: ["Each kept his own", "Sold it in the market", "Gave it only to leaders"], why: "They collected all their food in one sheet and shared it equally." },
+        { q: "What did the Prophet ﷺ say about the Ash'aris for sharing?", a: "They are from me, and I am from them", wrong: ["They are the richest", "They are guests here", "They must lead the army"], why: "These people are from me, and I am from them." },
+        { q: "How did the Ash'aris measure out the shared food?", a: "With one bowl, equally", wrong: ["By age", "By tribe rank", "By who was hungriest first"], why: "They distributed it equally by measuring with a bowl." },
+        { q: "The Ash'aris shared food only on journeys, never at home.", tf: false, why: "On campaigns, or when their families' food in Madinah ran short." }
+      ]
+    },
+    {
+      slug: "camels-and-oath",
+      title: "Mounts and an oath",
+      line: "The Ash'aris asked for mounts, and Allah gave them camels.",
+      facts: ["He ﷺ first swore he had no mounts for them", "Then camels came and he gave them some", "He ﷺ said: I do the better thing and expiate my oath"],
+      source: hadith("bukhari", "6623", "Abu Musa al-Ash'ari", "Sahih", "I came with a group of the Ash'aris to ask the Prophet ﷺ for mounts. He said: by Allah, I will not give you mounts, and I have nothing for you to ride. Later three fine she-camels were brought and he gave them to us. We came back to remind him of his oath. He said: I did not give you mounts, Allah gave you. By Allah, if I swear to something and see something better, I expiate my oath and do what is better.", "I will make expiation for my oath and do the thing which is better"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Musa's group ask the Prophet ﷺ for?", a: "Mounts to ride", wrong: ["Gold", "Land in Madinah", "Swords"], why: "A group of the Ash'aris asked him to provide mounts." },
+        { q: "Why did the Ash'aris go back after receiving the camels?", a: "To remind him ﷺ of his oath", wrong: ["To return the camels", "To ask for more", "To complain about them"], why: "We feared no blessing, since he had sworn not to give us." },
+        { q: "Who did the Prophet ﷺ say had really given them the camels?", a: "Allah", wrong: ["Abu Bakr", "The Ansar", "Bilal"], why: "I did not give you mounts, but it is Allah who gave you." },
+        { q: "If he ﷺ swore and then saw something better, what would he do?", a: "Do the better thing and expiate the oath", wrong: ["Keep the oath whatever happens", "Never swear again", "Ask someone else to act"], why: "I make expiation for my oath and do what is better." }
       ]
     },
     {
@@ -1692,16 +1763,72 @@ const ABU_MUSA: DeepUnit = {
       ]
     },
     {
-      slug: "treasure",
-      title: "A treasure of Paradise",
-      line: "Abu Musa learned a treasure of Paradise.",
-      facts: ["Abu Musa was saying it quietly to himself.", "Earlier: you call One who hears and sees, so no need to shout.", "It means: there is no power or might except with Allah."],
-      source: hadith("bukhari", "6384", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ came to me while I was saying quietly: la hawla wa la quwwata illa billah. He said: O Abdullah ibn Qays, say la hawla wa la quwwata illa billah, for it is one of the treasures of Paradise.", "it is one of the treasures of Paradise"),
+      slug: "voice-of-dawud",
+      title: "A voice like Dawud's family",
+      line: "Abu Musa was given a voice like Dawud's family.",
+      facts: ["Abu Musa recited the Quran beautifully.", "Prophet Dawud was known for his lovely voice.", "A beautiful voice is a gift from Allah."],
+      source: hadith("bukhari", "5048", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ said to Abu Musa: you have been given one of the sweet voices of the family of Dawud.", "one of the mazamir"),
+      difficulty: 2,
+      questions: [
+        { q: "What gift did Abu Musa have?", a: "A beautiful voice for the Quran", wrong: ["Great wealth", "A huge army", "A big palace"], why: "One of the sweet voices of Dawud's family." },
+        { q: "Whose family's voice was his compared to?", a: "Prophet Dawud's", wrong: ["Prophet Nuh's", "Prophet Yusuf's", "Prophet Hud's"], why: "The family of Dawud." },
+        { q: "The Prophet ﷺ praised Abu Musa's recitation.", tf: true, why: "He said he was given a voice like Dawud's family." }
+      ]
+    },
+    {
+      slug: "at-the-door",
+      title: "A believer who turns to Allah",
+      line: "Not showing off: a believer who turns to Allah.",
+      facts: ["The Prophet ﷺ stood at the mosque door at night", "He asked Buraydah about a man praying inside", "The man was Abu Musa"],
+      source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "بل هو مؤمن منيب، لقد أعطي مزمارا من مزامير آل داود"),
       difficulty: 3,
       questions: [
-        { q: "Which words did the Prophet ﷺ call a treasure of Paradise?", a: "La hawla wa la quwwata illa billah", wrong: ["Good morning", "Thank you", "See you later"], why: "It is one of the treasures of Paradise." },
-        { q: "What was Abu Musa's real name?", a: "Abdullah ibn Qays", wrong: ["Abdullah ibn Umar", "Abdur-Rahman", "Zayd ibn Thabit"], why: "The Prophet ﷺ called him O Abdullah ibn Qays." },
-        { q: "We must shout our dhikr so Allah hears it.", tf: false, why: "You call One who hears and sees, not someone deaf or far." }
+        { q: "Of the man praying at night, what did he ﷺ ask Buraydah?", a: "Do you think he is showing off?", wrong: ["Do you know his tribe?", "Is he a guest?", "Has he eaten?"], source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "يا بريدة، أتراه يرائي؟"), why: "O Buraydah, do you think he is showing off?" },
+        { q: "How did he ﷺ describe Abu Musa praying at night?", a: "A believer who turns back to Allah", wrong: ["A man who shows off", "A tired traveller", "A new Muslim who errs"], why: "No, he is a believer who turns back to Allah." },
+        { q: "Buraydah told Abu Musa the good news. What did Abu Musa say?", a: "You will always be my friend", wrong: ["Keep it to yourself", "I do not believe it", "Tell no one my name"], source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "لا تزال لي صديقا، وإذا هو أبو موسى"), why: "He said: you will always be my friend. It was Abu Musa." },
+        { q: "Buraydah answered: Allah and His Messenger know best.", tf: true, source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "قلت: الله ورسوله أعلم."), why: "I said: Allah and His Messenger know best." }
+      ]
+    },
+    {
+      slug: "greatest-name",
+      title: "By His greatest name",
+      line: "Abu Musa asked Allah by His greatest name.",
+      facts: ["He made dua with: the One, as-Samad", "Who does not beget and was not begotten", "He ﷺ said: when asked by it, Allah gives"],
+      source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "لقد سأل الله باسمه الأعظم"),
+      difficulty: 3,
+      questions: [
+        { q: "What did he ﷺ say about Abu Musa's dua in the mosque?", a: "He asked Allah by His greatest name", wrong: ["He was too loud", "He made it too long", "He should pray at home"], why: "He has asked Allah by His greatest name." },
+        { q: "When Allah is asked by His greatest name, what happens?", a: "He gives, and He answers", wrong: ["Nothing changes", "Only the angels hear", "It must be said thrice"], source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "الذي إذا سئل به أعطى، وإذا دعي به أجاب"), why: "When asked by it He gives; when called by it He answers." },
+        { q: "Which words did Abu Musa's dua contain?", a: "The One, as-Samad, who does not beget", wrong: ["Lord of the Kaaba and Zamzam", "King of the two easts", "Owner of the seven seas"], source: siyar(2, 386, "Abu Musa al-Ash'ari", "Buraydah: the Prophet ﷺ stood at the mosque door while a man prayed. He said: Buraydah, do you think he is showing off? I said: Allah and His Messenger know best. He said: no, he is a believer who turns back to Allah; he has been given one of the flutes of the family of Dawud. In another report the man was making dua: O Allah, I ask You, for I bear witness that You are Allah, there is no god but You, the One, as-Samad, who does not beget and was not begotten. He ﷺ said: he has asked Allah by His greatest name. I told the man, and he said: you will always be my friend. It was Abu Musa.", "الأحد الصمد، الذي لم يلد، ولم يولد"), why: "The One, as-Samad, who did not beget and was not begotten." },
+        { q: "The words of Abu Musa's dua echo Surah al-Ikhlas.", tf: true, why: "The One, as-Samad, did not beget nor was begotten." }
+      ]
+    },
+    {
+      slug: "wives-listened",
+      title: "Had I known",
+      line: "The Prophet's ﷺ wives stood listening to Abu Musa recite.",
+      facts: ["Abu Musa recited one night", "The wives of the Prophet ﷺ stood to listen", "He said: had I known, I would have made it lovelier"],
+      source: siyar(2, 388, "Abu Musa al-Ash'ari", "Anas: Abu Musa recited one night, and the wives of the Prophet ﷺ stood listening. When told in the morning he said: had I known, I would have made it more beautiful. Al-Aswad ibn Yazid: I did not see anyone in Kufa more knowing than Ali and Abu Musa. Masruq: judging among the Companions went back to six: Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa.", "فقمن أزواج النبي -صلى الله عليه وسلم- يستمعن لقراءته"),
+      difficulty: 2,
+      questions: [
+        { q: "Who stood listening when Abu Musa recited one night?", a: "The wives of the Prophet ﷺ", wrong: ["The people of Quraysh", "The Ansar boys", "The Roman envoys"], why: "The wives of the Prophet ﷺ stood listening to his recitation." },
+        { q: "When told of his listeners, what did Abu Musa say?", a: "Had I known, I would have made it lovelier", wrong: ["I will stop reciting aloud", "Tell them to sleep", "I recite only for myself"], source: siyar(2, 388, "Abu Musa al-Ash'ari", "Anas: Abu Musa recited one night, and the wives of the Prophet ﷺ stood listening. When told in the morning he said: had I known, I would have made it more beautiful. Al-Aswad ibn Yazid: I did not see anyone in Kufa more knowing than Ali and Abu Musa. Masruq: judging among the Companions went back to six: Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa.", "لو علمت، لحبرت تحبيرا"), why: "Had I known, I would have beautified it." },
+        { q: "Who narrates that the Prophet's ﷺ wives listened to Abu Musa?", a: "Anas ibn Malik", wrong: ["Abu Hurairah", "Ibn Abbas", "Jabir"], why: "Hammad from Thabit from Anas." },
+        { q: "Abu Musa was angry that people listened to him.", tf: false, why: "He said: had I known, I would have made it lovelier." }
+      ]
+    },
+    {
+      slug: "uncles-arrow",
+      title: "Tell him to ask forgiveness for me",
+      line: "Abu Amir was struck by an arrow and sent a message.",
+      facts: ["An arrow struck Abu Amir in the knee at Awtas", "Abu Musa caught up with the man who shot it", "Abu Amir said: ask him ﷺ to pray for my forgiveness"],
+      source: hadith("bukhari", "4323", "Abu Musa al-Ash'ari", "Sahih", "Abu Amir was struck in the knee by an arrow at Awtas. I chased the archer, calling: will you not be ashamed? will you not stand? and I overcame him. Abu Amir said: pull out this arrow. Then: son of my brother, give the Prophet ﷺ my salam and ask him to seek forgiveness for me. He made me his successor over the army, and died a little later.", "O son of my brother! Convey my compliments to the Prophet"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was Abu Amir, Abu Musa's uncle, struck by the arrow?", a: "In his knee", wrong: ["In his shoulder", "In his hand", "In his foot"], why: "Abu Amir was shot at his knee with an arrow." },
+        { q: "What did Abu Musa call out to the fleeing archer?", a: "Won't you be ashamed? Won't you stop?", wrong: ["Come back for your arrow", "I forgive you", "Go home in peace"], source: hadith("bukhari", "4323", "Abu Musa al-Ash'ari", "Sahih", "Abu Musa chased the archer, calling: won't you be ashamed? won't you stop? The man stopped.", "Won’t you be ashamed? Won’t you stop?"), why: "I followed him saying: won't you be ashamed? won't you stop?" },
+        { q: "What message did Abu Amir send to the Prophet ﷺ?", a: "My salam, and ask Allah to forgive me", wrong: ["Send more soldiers", "Bury me in Madinah", "Look after my camels"], why: "Convey my salam and ask him to seek forgiveness for me." },
+        { q: "How did Abu Musa find the Prophet ﷺ when he arrived?", a: "On a palm-rope bed that marked his sides", wrong: ["On a throne of wood", "On a silk carpet", "Sitting on his horse"], source: hadith("bukhari", "4323", "Abu Musa al-Ash'ari", "Sahih", "I entered on the Prophet ﷺ in his house and found him on a bed woven of palm-leaf rope; its strings had left marks on his back and sides.", "The strings of the bed had their traces over his back and sides"), why: "The strings of the bed had left traces on his back and sides." }
       ]
     },
     {
@@ -1718,6 +1845,117 @@ const ABU_MUSA: DeepUnit = {
       ]
     },
     {
+      slug: "jiranah",
+      title: "Accept the good news",
+      line: "A bedouin refused the good news; Abu Musa and Bilal took it.",
+      facts: ["It was at al-Ji'ranah, between Makkah and Madinah", "He ﷺ washed his hands and face in a bowl", "Umm Salamah asked them to leave some for her"],
+      source: hadith("bukhari", "4328", "Abu Musa al-Ash'ari", "Sahih", "At al-Ji'ranah a bedouin said: will you not keep your promise to me? He ﷺ said: receive good news. The bedouin said: you have told me that often. He ﷺ turned to Abu Musa and Bilal and said: he has refused the good news, so you two accept it. They said: we accept. He washed his hands and face in a bowl of water and said: drink from it and pour it over your faces and chests. Umm Salamah called from behind a screen: leave some for your mother.", "The bedouin has refused the good tidings, so you both accept them"),
+      difficulty: 3,
+      questions: [
+        { q: "Who refused the good news at al-Ji'ranah?", a: "A bedouin", wrong: ["Abu Musa", "Bilal", "A man of Quraysh"], why: "The bedouin has refused the good tidings." },
+        { q: "Which two men accepted the good news instead?", a: "Abu Musa and Bilal", wrong: ["Abu Bakr and Umar", "Ali and Zayd", "Anas and Jabir"], why: "He ﷺ turned to me and Bilal: you both accept it." },
+        { q: "What did he ﷺ tell Abu Musa and Bilal to do with the bowl?", a: "Drink and pour it on faces and chests", wrong: ["Give it to the bedouin", "Pour it on the ground", "Keep it for wudu"], why: "Drink some and pour some over your faces and chests." },
+        { q: "Who called from behind a screen to keep some water for her?", a: "Umm Salamah", wrong: ["Aishah", "Hafsah", "Fatimah"], source: hadith("bukhari", "4328", "Abu Musa al-Ash'ari", "Sahih", "Umm Salamah called from behind a screen: keep something for your mother. So they left some for her.", "Um Salama called from behind a screen"), why: "Umm Salamah called from behind a screen." }
+      ]
+    },
+    {
+      slug: "treasure",
+      title: "A treasure of Paradise",
+      line: "Abu Musa learned a treasure of Paradise.",
+      facts: ["Abu Musa was saying it quietly to himself.", "Earlier: you call One who hears and sees, so no need to shout.", "It means: there is no power or might except with Allah."],
+      source: hadith("bukhari", "6384", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ came to me while I was saying quietly: la hawla wa la quwwata illa billah. He said: O Abdullah ibn Qays, say la hawla wa la quwwata illa billah, for it is one of the treasures of Paradise.", "it is one of the treasures of Paradise"),
+      difficulty: 3,
+      questions: [
+        { q: "Which words did the Prophet ﷺ call a treasure of Paradise?", a: "La hawla wa la quwwata illa billah", wrong: ["Good morning", "Thank you", "See you later"], why: "It is one of the treasures of Paradise." },
+        { q: "What was Abu Musa's real name?", a: "Abdullah ibn Qays", wrong: ["Abdullah ibn Umar", "Abdur-Rahman", "Zayd ibn Thabit"], why: "The Prophet ﷺ called him O Abdullah ibn Qays." },
+        { q: "We must shout our dhikr so Allah hears it.", tf: false, why: "You call One who hears and sees, not someone deaf or far." }
+      ]
+    },
+    {
+      slug: "to-yemen",
+      title: "Go to Yemen",
+      line: "No post for askers, but Abu Musa was sent to Yemen.",
+      facts: ["Two men of his tribe asked to be made governors", "He ﷺ was using a siwak at the time", "Abu Musa and Mu'adh were put over Zabid and Aden"],
+      source: hadith("bukhari", "6923", "Abu Musa al-Ash'ari", "Sahih", "I came to the Prophet ﷺ with two Ash'aris who asked him for posts while he was using a siwak. I said: by Him who sent you with the truth, they did not tell me what was in their hearts. He said: we do not appoint anyone who seeks it. But you, Abu Musa, go to Yemen. Then he sent Mu'adh ibn Jabal after him.", "We never (or, we do not) appoint for our affairs anyone who seeks to be employed"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the two Ash'aris ask the Prophet ﷺ for?", a: "To be made governors", wrong: ["Camels for Tabuk", "Land in Khaybar", "Wives from Quraysh"], why: "Both men asked him for some post." },
+        { q: "Who does he ﷺ say should not be given authority?", a: "Those who ask for it", wrong: ["Those from Yemen", "Those who cannot write", "Those under forty"], source: hadith("bukhari", "7149", "Abu Musa al-Ash'ari", "Sahih", "The Prophet ﷺ said: we do not give authority to anyone who asks for it, nor to anyone who is keen on it.", "We do not assign the authority of ruling to those who ask for it"), why: "We do not give authority to those who ask for it." },
+        { q: "Which two places of Yemen did Abu Musa and Mu'adh govern?", a: "Zabid and Aden", wrong: ["Sana'a and Najran", "Ta'if and Jeddah", "Tabuk and Ayla"], source: siyar(2, 381, "Abu Musa al-Ash'ari", "The Companion of the Messenger of Allah ﷺ, Abu Musa al-Ash'ari, the faqih, the reciter. He recited to the Prophet ﷺ and taught the people of Basra the Quran and the religion. The Prophet ﷺ prayed: O Allah, forgive Abdullah ibn Qays his sins and admit him on the Day of Resurrection to a noble entrance. The Prophet ﷺ put him and Mu'adh over Zabid and Aden.", "استعمله النبي -صلى الله عليه وسلم- ومعاذا على زبيد، وعدن"), why: "He put him and Mu'adh over Zabid and Aden." },
+        { q: "Abu Musa had asked the Prophet ﷺ to make him governor.", tf: false, why: "He said: they did not tell me what was in their hearts." }
+      ]
+    },
+    {
+      slug: "learned-to-write",
+      title: "Writing like scorpions",
+      line: "Abu Musa learned to write after the Prophet ﷺ died.",
+      facts: ["He learned his letters late", "He said his writing looked like scorpions", "Yet he still taught a whole city"],
+      source: siyar(2, 389, "Abu Musa al-Ash'ari", "Abu Musa: I learned to write after the Prophet ﷺ passed away, and my writing was like scorpions. Umar sent Abu Musa to Basra. Al-Hasan al-Basri: no rider came to Basra who was better for its people than Abu Musa. Ibn Shawdhab: after Fajr Abu Musa would turn to the rows, man by man, teaching them to recite.", "إني تعلمت المعجم بعد وفاة النبي"),
+      difficulty: 2,
+      questions: [
+        { q: "When did Abu Musa learn to write?", a: "After the Prophet ﷺ passed away", wrong: ["As a boy in Yemen", "In Abyssinia", "Before Badr"], why: "I learned to write after the Prophet ﷺ passed away." },
+        { q: "What did Abu Musa say his handwriting looked like?", a: "Scorpions", wrong: ["Pearls", "Birds", "Rain"], source: siyar(2, 389, "Abu Musa al-Ash'ari", "Abu Musa: I learned to write after the Prophet ﷺ passed away, and my writing was like scorpions. Umar sent Abu Musa to Basra. Al-Hasan al-Basri: no rider came to Basra who was better for its people than Abu Musa. Ibn Shawdhab: after Fajr Abu Musa would turn to the rows, man by man, teaching them to recite.", "فكانت كتابتي مثل العقارب"), why: "My writing was like scorpions." },
+        { q: "Who reports Abu Musa's words about learning to write?", a: "His son Abu Burdah", wrong: ["Anas", "Masruq", "Al-Hasan"], why: "Abu Burdah said: he said: I learned to write after." },
+        { q: "Abu Musa was a fine writer from childhood.", tf: false, why: "He learned after the Prophet ﷺ died; it looked like scorpions." }
+      ]
+    },
+    {
+      slug: "judges",
+      title: "One of the six judges",
+      line: "Abu Musa was one of six Companions who judged.",
+      facts: ["Masruq named Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa", "Al-Aswad saw no one in Kufa more knowing than Ali and him", "He carried much knowledge from the Prophet ﷺ"],
+      source: siyar(2, 388, "Abu Musa al-Ash'ari", "Anas: Abu Musa recited one night, and the wives of the Prophet ﷺ stood listening. When told in the morning he said: had I known, I would have made it more beautiful. Al-Aswad ibn Yazid: I did not see anyone in Kufa more knowing than Ali and Abu Musa. Masruq: judging among the Companions went back to six: Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa.", "كان القضاء في الصحابة إلى ستة"),
+      difficulty: 3,
+      questions: [
+        { q: "Masruq: judging among the Companions went back to how many?", a: "Six", wrong: ["Two", "Ten", "Forty"], why: "Judging among the Companions went back to six." },
+        { q: "Who else did Masruq name among the six judges?", a: "Umar, Ali, Ibn Mas'ud, Ubayy and Zayd", wrong: ["Abu Hurairah and Anas", "Khalid and Amr", "Bilal and Salman"], why: "Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa." },
+        { q: "Al-Aswad: who in Kufa was most knowing, with Abu Musa?", a: "Ali", wrong: ["Sa'd", "Al-Mughirah", "Ammar"], source: siyar(2, 388, "Abu Musa al-Ash'ari", "Anas: Abu Musa recited one night, and the wives of the Prophet ﷺ stood listening. When told in the morning he said: had I known, I would have made it more beautiful. Al-Aswad ibn Yazid: I did not see anyone in Kufa more knowing than Ali and Abu Musa. Masruq: judging among the Companions went back to six: Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa.", "لم أر بالكوفة أعلم من علي، وأبي موسى"), why: "I did not see in Kufa anyone more knowing than Ali and Abu Musa." },
+        { q: "Abu Musa carried much knowledge from the Prophet ﷺ.", tf: true, source: siyar(2, 382, "Abu Musa al-Ash'ari", "He governed Kufa and Basra for Umar, arrived in the nights of the opening of Khaybar, fought alongside the Prophet ﷺ and carried much knowledge from him. Abu Ubayd: his mother was Zabyah bint Wahb; she became Muslim and died in Madinah. Abu Ahmad al-Hakim: he became Muslim in Makkah, then came with the people of the two ships three days after Khaybar, and the Prophet ﷺ gave them a share.", "وحمل عنه علما كثيرا"), why: "He fought with him and carried much knowledge from him." }
+      ]
+    },
+    {
+      slug: "to-basra",
+      title: "The best rider to reach Basra",
+      line: "No rider came to Basra better for its people than Abu Musa.",
+      facts: ["Umar sent him as governor of Basra", "He taught them the Quran and the religion", "After Fajr he faced the rows and taught man by man"],
+      source: siyar(2, 389, "Abu Musa al-Ash'ari", "Abu Musa: I learned to write after the Prophet ﷺ passed away, and my writing was like scorpions. Umar sent Abu Musa to Basra. Al-Hasan al-Basri: no rider came to Basra who was better for its people than Abu Musa. Ibn Shawdhab: after Fajr Abu Musa would turn to the rows, man by man, teaching them to recite.", "ما قدمها راكب خير لأهلها من أبي موسى"),
+      difficulty: 3,
+      questions: [
+        { q: "Who said no rider came to Basra better for its people?", a: "Al-Hasan al-Basri", wrong: ["Umar", "Anas", "Ibn Sirin"], why: "Al-Hasan al-Basri said it of Abu Musa." },
+        { q: "What did Abu Musa do after leading Fajr in Basra?", a: "Faced the rows and taught each man", wrong: ["Went straight home", "Read the news of war", "Collected the taxes"], source: siyar(2, 389, "Abu Musa al-Ash'ari", "Abu Musa: I learned to write after the Prophet ﷺ passed away, and my writing was like scorpions. Umar sent Abu Musa to Basra. Al-Hasan al-Basri: no rider came to Basra who was better for its people than Abu Musa. Ibn Shawdhab: after Fajr Abu Musa would turn to the rows, man by man, teaching them to recite.", "استقبل الصفوف رجلا رجلا يقرئهم"), why: "He faced the rows man by man, teaching them to recite." },
+        { q: "Who sent Abu Musa as governor of Basra?", a: "Umar", wrong: ["Abu Bakr", "The Prophet ﷺ", "Mu'awiyah"], source: siyar(2, 383, "Abu Musa al-Ash'ari", "Al-Ijli: Umar sent him as governor of Basra; he taught them the Quran and the religion, and he opened Tustar. No Companion had a more beautiful voice than his. Abu Musa: we left Yemen, more than fifty of my people, three brothers, and our ship took us to the Negus.", "بعثه عمر أميرا على البصرة، فأقرأهم، وفقههم"), why: "Umar sent him as governor of Basra; he taught them." },
+        { q: "As governor, Abu Musa taught the people of Basra the Quran.", tf: true, source: siyar(2, 383, "Abu Musa al-Ash'ari", "Al-Ijli: Umar sent him as governor of Basra; he taught them the Quran and the religion, and he opened Tustar. No Companion had a more beautiful voice than his. Abu Musa: we left Yemen, more than fifty of my people, three brothers, and our ship took us to the Negus.", "بعثه عمر أميرا على البصرة، فأقرأهم، وفقههم"), why: "He taught them the Quran and the religion." }
+      ]
+    },
+    {
+      slug: "wise-teacher",
+      title: "He is wise, but don't tell him",
+      line: "Umar heard Abu Musa was teaching the Quran: he is wise.",
+      facts: ["Abu Musa sent Anas to Umar", "Anas: I left him teaching the people the Quran", "Umar praised him, but told Anas not to tell him"],
+      source: siyar(2, 390, "Abu Musa al-Ash'ari", "Anas: al-Ash'ari sent me to Umar. Umar asked: how did you leave him? I said: teaching the people the Quran. He said: he is wise, but do not let him hear it. Abu Burdah: I wrote hadith from my father; he noticed, erased them, and said: take as we took. Qatadah: Abu Musa heard that some people stayed away from Jumu'ah because they had no clothes, so he came out to the people in a plain cloak.", "أما إنه كيس! ولا تسمعها إياه"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Anas say he had left Abu Musa?", a: "Teaching the people the Quran", wrong: ["Leading an army", "Building a palace", "Counting the treasury"], source: siyar(2, 390, "Abu Musa al-Ash'ari", "Anas: al-Ash'ari sent me to Umar. Umar asked: how did you leave him? I said: teaching the people the Quran. He said: he is wise, but do not let him hear it. Abu Burdah: I wrote hadith from my father; he noticed, erased them, and said: take as we took. Qatadah: Abu Musa heard that some people stayed away from Jumu'ah because they had no clothes, so he came out to the people in a plain cloak.", "تركته يعلم الناس القرآن"), why: "I left him teaching the people the Quran." },
+        { q: "What did Umar call Abu Musa on hearing this?", a: "Wise", wrong: ["Too soft", "Too young", "Too strict"], why: "Umar said: he is wise." },
+        { q: "Why did Umar tell Anas not to repeat the praise?", a: "So Abu Musa would not hear it", wrong: ["Because it was untrue", "Because Anas talked too much", "So the army would not know"], why: "Do not let him hear it." },
+        { q: "Abu Musa sent Anas ibn Malik to Umar.", tf: true, why: "Anas: al-Ash'ari sent me to Umar." }
+      ]
+    },
+    {
+      slug: "plain-cloak",
+      title: "To Jumu'ah in a plain cloak",
+      line: "For those without fine clothes, he came in a plain cloak.",
+      facts: ["Some in Basra stayed away from Jumu'ah", "They had no good clothes to wear", "The governor came out in a simple cloak"],
+      source: siyar(2, 390, "Abu Musa al-Ash'ari", "Anas: al-Ash'ari sent me to Umar. Umar asked: how did you leave him? I said: teaching the people the Quran. He said: he is wise, but do not let him hear it. Abu Burdah: I wrote hadith from my father; he noticed, erased them, and said: take as we took. Qatadah: Abu Musa heard that some people stayed away from Jumu'ah because they had no clothes, so he came out to the people in a plain cloak.", "فخرج على الناس في عباءة"),
+      difficulty: 3,
+      questions: [
+        { q: "Why were some people staying away from Jumu'ah?", a: "They had no good clothes", wrong: ["They were travelling", "They were ill", "The mosque was too far"], why: "Their lack of clothes kept them from Jumu'ah." },
+        { q: "What did Abu Musa wear to Jumu'ah after hearing this?", a: "A plain cloak", wrong: ["A silk robe", "Armour", "A crown"], why: "He came out to the people in a plain cloak." },
+        { q: "Who reports the story of the plain cloak?", a: "Qatadah", wrong: ["Masruq", "Al-Aswad", "Az-Zuhri"], why: "Abu Hilal from Qatadah." },
+        { q: "Abu Musa wanted the poor to feel welcome at Jumu'ah.", tf: true, why: "He came out in a plain cloak so they need not stay away." }
+      ]
+    },
+    {
       slug: "three-knocks",
       title: "Ask three times",
       line: "Abu Musa knocked three times on Umar's door, then left.",
@@ -1728,6 +1966,171 @@ const ABU_MUSA: DeepUnit = {
         { q: "How many times should you ask to enter?", a: "Three times", wrong: ["Once", "Ten times", "Until they open"], why: "If not allowed after three, go back." },
         { q: "What should you do if no one allows you in?", a: "Go back politely", wrong: ["Break the door", "Shout louder", "Wait all night"], why: "Then he should return." },
         { q: "Who backed up Abu Musa's hadith?", a: "Abu Sa'id al-Khudri", wrong: ["Abu Jahl", "Abu Sufyan", "No one"], why: "He was the youngest, and he went with him to Umar." }
+      ]
+    },
+    {
+      slug: "tustar",
+      title: "Tustar and al-Hurmuzan",
+      line: "Abu Musa opened Tustar and sent al-Hurmuzan to Umar.",
+      facts: ["Al-Hurmuzan gave himself up to Umar's ruling", "Anas took him to Madinah", "Umar said: speak, no harm on you; he became Muslim"],
+      source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "فبعث به أبو موسى معي إلى أمير المؤمنين"),
+      difficulty: 4,
+      questions: [
+        { q: "Which city did Abu Musa open, says al-Ijli?", a: "Tustar", wrong: ["Damascus", "Alexandria", "Jerusalem"], source: siyar(2, 383, "Abu Musa al-Ash'ari", "Al-Ijli: Umar sent him as governor of Basra; he taught them the Quran and the religion, and he opened Tustar. No Companion had a more beautiful voice than his. Abu Musa: we left Yemen, more than fifty of my people, three brothers, and our ship took us to the Negus.", "وهو فتح تستر"), why: "He is the one who opened Tustar." },
+        { q: "With whom did Abu Musa send al-Hurmuzan to Umar?", a: "Anas ibn Malik", wrong: ["Abu Burdah", "Al-Mughirah", "Imran ibn Husayn"], why: "Abu Musa sent him with me to the Commander of the Believers." },
+        { q: "What did Umar first say to al-Hurmuzan?", a: "Speak, no harm will come to you", wrong: ["Pay the jizyah first", "Leave Madinah now", "Kneel before me"], source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "تكلم، لا بأس عليك"), why: "Speak, there is no harm on you." },
+        { q: "Which city did Abu Musa open in the year 23?", a: "Isfahan", wrong: ["Baghdad", "Kufa", "Mosul"], source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "ففتح أصبهان سنة ثلاث وعشرين"), why: "He marched from Nahawand and opened Isfahan in the year 23." }
+      ]
+    },
+    {
+      slug: "remind-us",
+      title: "Remind us, Abu Musa",
+      line: "Umar would say: remind us, Abu Musa, and he would recite.",
+      facts: ["Umar loved to hear Abu Musa recite", "Umar said: make us long for our Lord", "Told it was prayer time: are we not in prayer?"],
+      source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "ذكرنا يا أبا موسى، فيقرأ"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Umar say when Abu Musa sat with him?", a: "Remind us, Abu Musa", wrong: ["Tell us news of Yemen", "Judge between us", "Write for us"], why: "Remind us, O Abu Musa, and he would recite." },
+        { q: "What else did Umar ask Abu Musa to do with his recitation?", a: "Make us long for our Lord", wrong: ["Make us laugh", "Teach us poetry", "Count our sins"], source: siyar(2, 398, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa died in Dhul-Hijjah of the year 44, on the correct view. Umar said to Abu Musa: make us long for our Lord. He recited, and they said: the prayer! He said: are we not in prayer? Abu Labid: we could only compare the speech of Abu Musa to a butcher who never misses the joint.", "شوقنا إلى ربنا"), why: "Umar said: make us long for our Lord." },
+        { q: "Reminded it was prayer time, what did Abu Musa reply?", a: "Are we not in prayer?", wrong: ["Let us skip it today", "Pray without me", "One more surah first"], source: siyar(2, 398, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa died in Dhul-Hijjah of the year 44, on the correct view. Umar said to Abu Musa: make us long for our Lord. He recited, and they said: the prayer! He said: are we not in prayer? Abu Labid: we could only compare the speech of Abu Musa to a butcher who never misses the joint.", "أو لسنا في صلاة"), why: "He said: are we not already in prayer?" },
+        { q: "Abu Musa's reminder for Umar was recitation of the Quran.", tf: true, why: "Remind us, and he would recite." }
+      ]
+    },
+    {
+      slug: "sweetest-voice",
+      title: "We wished he would recite al-Baqarah",
+      line: "No sound was more beautiful than Abu Musa's voice.",
+      facts: ["No Companion had a lovelier voice than his", "Behind him, people wished he would recite al-Baqarah", "In Basra his family stood to listen at night"],
+      source: siyar(2, 392, "Abu Musa al-Ash'ari", "Anas: we came to Basra with Abu Musa; he stood at night in prayer, and in the morning he was told his family had been listening. He said: had I known, I would have adorned the Book of Allah with my voice. Abu Uthman an-Nahdi: I never heard any sound more beautiful than the voice of Abu Musa; he led us in prayer and we wished he would recite al-Baqarah, from the beauty of his voice.", "إن كان ليصلي بنا فنود أنه قرأ البقرة من حسن صوته"),
+      difficulty: 3,
+      questions: [
+        { q: "What did people praying behind Abu Musa wish he would recite?", a: "Al-Baqarah", wrong: ["Only short surahs", "Al-Fatihah twice", "Nothing aloud"], why: "We wished he would recite al-Baqarah, from his lovely voice." },
+        { q: "Who said he never heard a lovelier sound than Abu Musa's voice?", a: "Abu Uthman an-Nahdi", wrong: ["Ibn Sirin", "Ka'b al-Ahbar", "Az-Zuhri"], why: "Abu Uthman an-Nahdi said it." },
+        { q: "Al-Ijli: which Companion had the most beautiful voice?", a: "Abu Musa", wrong: ["Bilal", "Ubayy", "Abu Mahdhurah"], source: siyar(2, 383, "Abu Musa al-Ash'ari", "Al-Ijli: Umar sent him as governor of Basra; he taught them the Quran and the religion, and he opened Tustar. No Companion had a more beautiful voice than his. Abu Musa: we left Yemen, more than fifty of my people, three brothers, and our ship took us to the Negus.", "ولم يكن في الصحابة أحد أحسن صوتا منه"), why: "There was no Companion with a better voice than his." },
+        { q: "In Basra, Abu Musa said he would adorn Allah's Book with his voice.", tf: true, source: siyar(2, 392, "Abu Musa al-Ash'ari", "Anas: we came to Basra with Abu Musa; he stood at night in prayer, and in the morning he was told his family had been listening. He said: had I known, I would have adorned the Book of Allah with my voice. Abu Uthman an-Nahdi: I never heard any sound more beautiful than the voice of Abu Musa; he led us in prayer and we wished he would recite al-Baqarah, from the beauty of his voice.", "لو علمت، لزينت كتاب الله بصوتي"), why: "Had I known, I would have adorned the Book of Allah with my voice." }
+      ]
+    },
+    {
+      slug: "garden-dua",
+      title: "Night in a ruined garden",
+      line: "O Allah, You are al-Mu'min and You love the believer.",
+      facts: ["Night fell on them in a ruined garden", "Abu Musa stood and recited beautifully", "He prayed by Allah's names al-Mu'min and as-Salam"],
+      source: siyar(2, 393, "Abu Musa al-Ash'ari", "Masruq: we went out with Abu Musa on a campaign, and night came upon us in a ruined garden. Abu Musa stood in prayer, recited beautifully, and said: O Allah, You are al-Mu'min and You love the believer; You are al-Muhaymin and You love the watchful; You are as-Salam and You love peace.", "اللهم أنت المؤمن تحب المؤمن"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did night fall on Masruq and Abu Musa on campaign?", a: "In a ruined garden", wrong: ["In a cave", "On a ship", "In a market"], why: "Night came upon us in a ruined garden." },
+        { q: "Abu Musa's dua: You are al-Mu'min and You love whom?", a: "The believer", wrong: ["The rich", "The strong", "The silent"], why: "You are al-Mu'min, You love the believer." },
+        { q: "Abu Musa's dua: You are as-Salam and You love what?", a: "Peace", wrong: ["Wealth", "Victory", "Silence"], source: siyar(2, 393, "Abu Musa al-Ash'ari", "Masruq: we went out with Abu Musa on a campaign, and night came upon us in a ruined garden. Abu Musa stood in prayer, recited beautifully, and said: O Allah, You are al-Mu'min and You love the believer; You are al-Muhaymin and You love the watchful; You are as-Salam and You love peace.", "وأنت السلام تحب السلام"), why: "You are as-Salam, You love peace." },
+        { q: "Who was with Abu Musa that night and told the story?", a: "Masruq", wrong: ["Anas", "Abu Burdah", "Al-Aswad"], why: "Masruq: we went out with Abu Musa on a campaign." }
+      ]
+    },
+    {
+      slug: "four-years",
+      title: "Keep al-Ash'ari four years",
+      line: "Umar's will: no governor more than a year, but Abu Musa four.",
+      facts: ["Umar did not want governors to stay long", "He made one exception in his will", "Abu Musa was to stay four years"],
+      source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "وأقروا الأشعري أربع سنين"),
+      difficulty: 4,
+      questions: [
+        { q: "In his will, how long did Umar let most governors stay?", a: "No more than a year", wrong: ["Ten years", "For life", "Until they asked to leave"], source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "ألا يقر لي عامل أكثر من سنة"), why: "No governor of mine should stay more than a year." },
+        { q: "How long did Umar's will keep Abu Musa in his post?", a: "Four years", wrong: ["One year", "Two months", "Twenty years"], why: "Keep al-Ash'ari four years." },
+        { q: "Who reports Umar's will about Abu Musa?", a: "Ash-Sha'bi", wrong: ["Az-Zuhri", "Qatadah", "Masruq"], why: "Mujalid from ash-Sha'bi." },
+        { q: "Umar's will treated Abu Musa like every other governor.", tf: false, why: "Others one year, but al-Ash'ari four years." }
+      ]
+    },
+    {
+      slug: "take-as-we-took",
+      title: "Take as we took",
+      line: "Abu Musa erased what his son wrote: memorise as I memorised.",
+      facts: ["Abu Burdah wrote down hadith from his father", "Abu Musa noticed and erased them", "He told him to learn by heart as he had"],
+      source: siyar(2, 390, "Abu Musa al-Ash'ari", "Anas: al-Ash'ari sent me to Umar. Umar asked: how did you leave him? I said: teaching the people the Quran. He said: he is wise, but do not let him hear it. Abu Burdah: I wrote hadith from my father; he noticed, erased them, and said: take as we took. Qatadah: Abu Musa heard that some people stayed away from Jumu'ah because they had no clothes, so he came out to the people in a plain cloak.", "فمحاها، وقال: خذ كما أخذنا"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Musa do with the hadith his son had written?", a: "Erased them", wrong: ["Framed them", "Sent them to Umar", "Copied them twice"], why: "He noticed, and erased them." },
+        { q: "What did he tell Abu Burdah after erasing the pages?", a: "Take as we took", wrong: ["Never narrate again", "Write more neatly", "Ask Umar first"], why: "Take as we took." },
+        { q: "In another report, what did Abu Musa tell his son?", a: "Memorise as I memorised", wrong: ["Write as I wrote", "Travel as I travelled", "Fight as I fought"], source: siyar(2, 401, "Abu Musa al-Ash'ari", "Abu Musa said: I bathe in a dark room and still bend my back out of shyness before my Lord.", "احفظ كما حفظت"), why: "Bring me all you wrote; he erased it: memorise as I did." },
+        { q: "Abu Burdah was Abu Musa's son.", tf: true, why: "Abu Burdah ibn Abi Musa narrates from his father." }
+      ]
+    },
+    {
+      slug: "six-hundred",
+      title: "Six hundred dirhams",
+      line: "Abu Musa left Basra with only six hundred dirhams.",
+      facts: ["Uthman later removed him from Basra", "He left with six hundred dirhams", "It was the stipend for his family"],
+      source: siyar(2, 391, "Abu Musa al-Ash'ari", "Anas: al-Hurmuzan gave himself up to Umar's ruling at Tustar; Abu Musa sent him with me to the Commander of the Believers. Umar said: speak, no harm will come to you. He spared him, and al-Hurmuzan became Muslim. Ibn Ishaq: Abu Musa marched from Nahawand and opened Isfahan in the year 23. Umar wrote in his will: keep no governor of mine more than a year, but keep al-Ash'ari four years. Abu Burdah: my father swore he left Basra with only six hundred dirhams. Abu Salamah: when Abu Musa sat with Umar, Umar would say: remind us, Abu Musa, and he would recite.", "ما خرج حين نزع عن البصرة إلا بست مائة درهم"),
+      difficulty: 3,
+      questions: [
+        { q: "How much did Abu Musa have when he left Basra?", a: "Six hundred dirhams", wrong: ["Six thousand dinars", "A chest of gold", "Nothing at all"], why: "He left Basra with only six hundred dirhams." },
+        { q: "What were the six hundred dirhams?", a: "His family's stipend", wrong: ["Taxes he kept", "A gift from Persia", "His war booty"], source: siyar(2, 400, "Abu Musa al-Ash'ari", "Abu Burdah: my father said to me: if you had seen us going out with our Prophet ﷺ, when rain fell on us you would have smelled on us the smell of sheep, from our woollen clothes. Abu Burdah's mother: your father left when he was removed from Basra with only six hundred dirhams, the stipend for his family.", "وما معه إلا ست مائة درهم، عطاء عياله"), why: "Only six hundred dirhams, the stipend for his family." },
+        { q: "Who swore to how little Abu Musa took from Basra?", a: "His son Abu Burdah", wrong: ["Umar", "Al-Hasan", "Anas"], why: "Abu Burdah: I heard my father swear it." },
+        { q: "Abu Musa grew rich from governing Basra.", tf: false, why: "He left with six hundred dirhams, his family's stipend." }
+      ]
+    },
+    {
+      slug: "smell-of-sheep",
+      title: "The smell of wool",
+      line: "In the rain we smelled like sheep, from our wool clothes.",
+      facts: ["Abu Musa told his son of the early days", "They wore rough woollen clothes", "When rain fell they smelled like sheep"],
+      source: siyar(2, 400, "Abu Musa al-Ash'ari", "Abu Burdah: my father said to me: if you had seen us going out with our Prophet ﷺ, when rain fell on us you would have smelled on us the smell of sheep, from our woollen clothes. Abu Burdah's mother: your father left when he was removed from Basra with only six hundred dirhams, the stipend for his family.", "لوجدت منا ريح الضأن، من لباسنا الصوف"),
+      difficulty: 2,
+      questions: [
+        { q: "When rain fell on the Companions, what did they smell like?", a: "Sheep", wrong: ["Musk", "Roses", "The sea"], why: "You would have found on us the smell of sheep." },
+        { q: "Why did they smell like sheep in the rain?", a: "Their clothes were wool", wrong: ["They herded sheep", "They slept outside", "They ate only mutton"], why: "From our woollen clothes." },
+        { q: "To whom did Abu Musa describe the smell of wool?", a: "His son Abu Burdah", wrong: ["Umar", "Mu'adh", "The Negus"], why: "Abu Burdah: my father said to me." },
+        { q: "The Companions with the Prophet ﷺ wore simple wool.", tf: true, why: "From our clothes of wool." }
+      ]
+    },
+    {
+      slug: "never-missed",
+      title: "Words that never missed",
+      line: "Abu Musa's speech was like a butcher who never misses the joint.",
+      facts: ["He spoke briefly and to the point", "Abu Labid compared him to a skilled butcher", "Such a butcher cuts exactly at the joint"],
+      source: siyar(2, 398, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa died in Dhul-Hijjah of the year 44, on the correct view. Umar said to Abu Musa: make us long for our Lord. He recited, and they said: the prayer! He said: are we not in prayer? Abu Labid: we could only compare the speech of Abu Musa to a butcher who never misses the joint.", "إلا بالجزار الذي ما يخطئ المفصل"),
+      difficulty: 4,
+      questions: [
+        { q: "Abu Labid compared Abu Musa's speech to whom?", a: "A butcher who never misses the joint", wrong: ["A poet in the market", "A rushing river", "A drum in battle"], why: "Like the butcher who never misses the joint." },
+        { q: "What does the comparison to a skilled butcher praise?", a: "Exact, to-the-point speech", wrong: ["A loud voice", "Long speeches", "Harsh words"], why: "Never missing the joint means hitting the point exactly." },
+        { q: "Who compared Abu Musa to a butcher who never misses?", a: "Abu Labid", wrong: ["Abu Uthman", "Abu Wa'il", "Abu Salamah"], why: "Az-Zubayr ibn al-Khirrit from Abu Labid." }
+      ]
+    },
+    {
+      slug: "shy-before-his-lord",
+      title: "Shy before his Lord",
+      line: "Even alone in the dark, Abu Musa bent over from shyness.",
+      facts: ["He bathed in a dark room", "Still he bent his back", "Out of shyness before his Lord"],
+      source: siyar(2, 401, "Abu Musa al-Ash'ari", "Abu Musa said: I bathe in a dark room and still bend my back out of shyness before my Lord.", "فأحني ظهري حياء من ربي"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Abu Musa bend his back even bathing in the dark?", a: "Shyness before his Lord", wrong: ["Because of back pain", "Because the roof was low", "To save water"], why: "I bend my back out of shyness before my Lord." },
+        { q: "Where did Abu Musa say he bathed?", a: "In a dark room", wrong: ["In the river", "At the well", "In the mosque yard"], why: "I bathe in the dark room." },
+        { q: "Abu Musa felt shy before Allah even when alone.", tf: true, why: "Even in the dark room, out of shyness before his Lord." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "Three hundred and sixty hadith",
+      line: "Abu Musa narrated 360 hadith; 49 are in the two Sahihs.",
+      facts: ["Baqi's Musnad holds 360 of his hadith", "Forty-nine are in Bukhari and Muslim together", "Bukhari alone has four more, Muslim alone fifteen"],
+      source: siyar(2, 399, "Abu Musa al-Ash'ari", "In the Musnad of Baqi ibn Makhlad he has three hundred and sixty hadith. Forty-nine of his hadith are in the two Sahihs.", "ثلاث مائة وستون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Abu Musa's hadith are in Baqi's Musnad?", a: "360", wrong: ["36", "1,000", "5,374"], why: "In the Musnad of Baqi: three hundred and sixty hadith." },
+        { q: "How many of his hadith are in both Sahihs?", a: "49", wrong: ["9", "100", "360"], source: siyar(2, 399, "Abu Musa al-Ash'ari", "In the Musnad of Baqi ibn Makhlad he has three hundred and sixty hadith. Forty-nine of his hadith are in the two Sahihs.", "تسعة وأربعون حديثا"), why: "In the two Sahihs: forty-nine hadith." },
+        { q: "Many people narrated from Abu Musa, including Anas.", tf: true, source: siyar(2, 381, "Abu Musa al-Ash'ari", "The Companion of the Messenger of Allah ﷺ, Abu Musa al-Ash'ari, the faqih, the reciter. He recited to the Prophet ﷺ and taught the people of Basra the Quran and the religion. The Prophet ﷺ prayed: O Allah, forgive Abdullah ibn Qays his sins and admit him on the Day of Resurrection to a noble entrance. The Prophet ﷺ put him and Mu'adh over Zabid and Aden.", "وأبو سعيد الخدري، وأنس بن مالك"), why: "Among those who narrate from him: Abu Sa'id al-Khudri and Anas." }
+      ]
+    },
+    {
+      slug: "his-end",
+      title: "Leadership did not change him",
+      line: "Leadership did not change him; the world did not fool him.",
+      facts: ["He fasted much and prayed much at night", "He joined knowledge, action and a clean heart", "He died in the year 44, and asked for a deep grave"],
+      source: siyar(2, 396, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa fasted much and stood much in prayer; a godly man, an ascetic and a worshipper, who brought together knowledge, action, striving and a clean heart. Leadership did not change him and the world did not fool him.", "لم تغيره الإمارة، ولا اغتر بالدنيا"),
+      difficulty: 4,
+      questions: [
+        { q: "What does adh-Dhahabi say power did to Abu Musa?", a: "It did not change him", wrong: ["It made him harsh", "It made him rich", "It made him proud"], why: "Leadership did not change him." },
+        { q: "How does adh-Dhahabi describe Abu Musa's days and nights?", a: "Much fasting, much night prayer", wrong: ["Much trade, much travel", "Much poetry, much sleep", "Much hunting, much feasting"], source: siyar(2, 396, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa fasted much and stood much in prayer; a godly man, an ascetic and a worshipper, who brought together knowledge, action, striving and a clean heart. Leadership did not change him and the world did not fool him.", "قد كان أبو موسى صواما، قواما"), why: "Abu Musa fasted much and stood much in prayer." },
+        { q: "In which year did Abu Musa die, on the correct view?", a: "The year 44", wrong: ["The year 11", "The year 23", "The year 60"], source: siyar(2, 398, "Abu Musa al-Ash'ari", "Adh-Dhahabi: Abu Musa died in Dhul-Hijjah of the year 44, on the correct view. Umar said to Abu Musa: make us long for our Lord. He recited, and they said: the prayer! He said: are we not in prayer? Abu Labid: we could only compare the speech of Abu Musa to a butcher who never misses the joint.", "سنة أربع وأربعين، على الصحيح"), why: "He died in Dhul-Hijjah of the year 44, on the correct view." },
+        { q: "What did Abu Musa ask about his grave?", a: "Dig it deep", wrong: ["Build a dome on it", "Write my name on it", "Put it in Yemen"], source: siyar(2, 402, "Abu Musa al-Ash'ari", "Abu Musa said: dig my grave deep.", "أعمقوا لي قبري"), why: "He said: dig my grave deep." }
       ]
     }
   ]
