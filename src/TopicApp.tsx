@@ -4265,7 +4265,7 @@ export default function TopicApp() {
     return (
       <View style={styles.loadingScreen} testID="safe-area">
         <StatusBar barStyle="dark-content" />
-        <StartScreen message={strings.loadingPath} />
+        <StartScreen />
       </View>
     );
   }
