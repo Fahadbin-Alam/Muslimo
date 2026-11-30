@@ -4371,5 +4371,919 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Ammar did not live to see old age.",
     superHard: "Ammar died a young man in the time of Umar.",
     extreme: "Abu Asim: Ammar lived less than forty years."
+  },
+  // Abu Hurairah. His life in order: Siyar A'lam an-Nubala 2/578-632 and Sahih al-Bukhari.
+  // Siyar 2/578-593: his name, his roots, the road to Madinah and the hungry years.
+  "Adh-Dhahabi: what is the strongest view of Abu Hurairah's name?": {
+    answer: "Abd ar-Rahman ibn Sakhr",
+    harder: ["Siyar 2/578: arjahuha ____: which name is strongest for Abu Hurairah?", "Abd Shams ibn Amr", "Umayr ibn Amir", "Sukayn ibn Sakhr"],
+    expert: ["Among many views on his name, which does adh-Dhahabi prefer for Abu Hurairah?", "Abdullah ibn Amir", "Amr ibn Ghanm", "Sa'id ibn Sakhr"],
+    superHard: ["The master of the firm memorizers was named, most likely, what?", "Abd Amr ibn Ghanm", "Burayr ibn Amir", "Abdullah ibn Sakhr"],
+    extreme: ["Abu Hirr's own name, by the strongest view, was what?", "Abd ar-Rahman ibn Awf", "Abd ar-Rahman ibn Abi Bakr", "Abd ar-Rahman ibn Samurah"]
+  },
+  "Which tribe was Abu Hurairah from?": {
+    answer: "Daws",
+    harder: ["Siyar 2/578: ad-Dawsi: Abu Hurairah was of which tribe?", "Hudhayl", "Ghifar", "Aslam"],
+    expert: ["Abu Hurairah's line goes back through which tribe to al-Azd?", "Kindah", "Himyar", "Madhhij"],
+    superHard: ["The Yemeni Companion of the Suffah came from which tribe of al-Azd?", "Bajilah", "Hamdan", "Tayy"],
+    extreme: ["Abu Hirr, master of the memorizers, belonged to which tribe?", "Juhaynah", "Muzaynah", "Sulaym"]
+  },
+  "From which land did Abu Hurairah come?": {
+    answer: "Yemen",
+    harder: ["Siyar 2/578: al-Yamani: Abu Hurairah came from where?", "Najd", "Hijaz", "Oman"],
+    expert: ["Daws, the tribe of Abu Hurairah, lived in which land?", "Bahrain", "Syria", "Abyssinia"],
+    superHard: ["Before his hijrah, the boy with a little cat lived in which land?", "Persia", "Yamamah", "Tihamah"],
+    extreme: ["Al-Yamani in Abu Hurairah's name tells which land he came from?", "Ta'if", "Basra", "Khaybar"]
+  },
+  "What title does adh-Dhahabi give Abu Hurairah?": {
+    answer: "Master of the firm memorizers",
+    harder: ["Siyar 2/578: sayyid al-huffaz al-athbat: what does it call Abu Hurairah?", "Scholar of the Ummah", "Interpreter of the Quran", "Commander of the faithful"],
+    expert: ["Adh-Dhahabi crowns Abu Hurairah as master of which group?", "The reciters of Kufa", "The judges of Madinah", "The poets of Yemen"],
+    superHard: ["Which title fits the narrator of over five thousand hadith, by adh-Dhahabi?", "The truthful one", "The ascetic of the Ummah", "The man of two lights"],
+    extreme: ["Adh-Dhahabi's title for Abu Hurairah praises his what?", "His wealth", "His courage", "His poetry"]
+  },
+  "All the scholars agree on one name for Abu Hurairah.": {
+    answer: "False",
+    harder: "Siyar 2/578: there is one agreed name for Abu Hurairah, without dispute.",
+    expert: "No one ever differed over what Abu Hurairah was called.",
+    superHard: "Adh-Dhahabi says Abu Hurairah's name is known for certain.",
+    extreme: "Abu Hurairah's father's name too is agreed upon by all."
+  },
+  "What work did Abu Hurairah do as a boy?": {
+    answer: "Grazed his family's sheep",
+    harder: ["Siyar 2/588: kuntu ar'a ghanaman li-ahli: what did Abu Hurairah do?", "Drew water from wells", "Guarded a fort", "Carried bricks"],
+    expert: ["Before the kunya, Abu Hurairah spent his days doing what for his family?", "Weaving cloth", "Picking dates", "Leading caravans"],
+    superHard: ["The little cat kept him company while he did what?", "Studied with a rabbi", "Fished in the sea", "Herded camels for a chief"],
+    extreme: ["Abdullah ibn Rafi asked about the kunya. Abu Hurairah's boyhood work?", "Selling perfume", "Making swords", "Writing letters"]
+  },
+  "What did the young Abu Hurairah play with?": {
+    answer: "A little cat",
+    harder: ["Siyar 2/588: hurayrah al'abu biha: what was it?", "A small dog", "A young goat", "A little horse"],
+    expert: ["Hurayrah means a little one of what animal?", "A gazelle", "A hare", "A sparrow"],
+    superHard: ["Grazing sheep, what pet did the boy from Daws keep?", "A falcon", "A puppy", "A kid goat"],
+    extreme: ["Abdullah ibn Rafi heard what Abu Hurairah played with as a boy. What?", "A wooden ball", "A bow", "A bird in a cage"]
+  },
+  "Why was he given the kunya Abu Hurairah?": {
+    answer: "After his little cat",
+    harder: ["Siyar 2/588: fa-kannawni biha: after what was he named?", "After his grandfather", "After a well", "After a battle"],
+    expert: ["Abu Hurairah explains his kunya to Abdullah ibn Rafi. Its reason?", "After his eldest son", "After his tribe's idol", "After his teacher"],
+    superHard: ["The father of the little cat: how did he earn that name?", "He fed the cats of Madinah", "He was born in a cat's year", "His mother named him"],
+    extreme: ["The kunya that made people call him father of a kitten came from what?", "A dream he had", "A gift from a king", "A joke of Umar"]
+  },
+  "What did the Prophet ﷺ call him?": {
+    answer: "Abu Hirr",
+    harder: ["Siyar 2/587: kannani rasulullah ﷺ ____: which kunya?", "Abu Turab", "Abu Umayr", "Abu al-Yaqzan"],
+    expert: ["Do not call me Abu Hurairah, he said. What had the Prophet ﷺ called him?", "Abu Abdullah", "Abu Muhammad", "Abu Sa'id"],
+    superHard: ["Al-Walid ibn Rabah: the Prophet ﷺ used to call Abu Hurairah what?", "Abu Bakr", "Abu Hafs", "Abu Ishaq"],
+    extreme: ["The male is better than the female, he said, about which kunya?", "Abu Ubaydah", "Abu Talhah", "Abu Musa"]
+  },
+  "Abu Hurairah preferred the name Abu Hirr.": {
+    answer: "True",
+    harder: "Siyar 2/587: Abu Hurairah said: do not call me Abu Hurairah.",
+    expert: "He liked best the kunya the Prophet ﷺ gave him: Abu Hirr.",
+    superHard: "Abu Hurairah said the male name Abu Hirr was better than the female.",
+    extreme: "Al-Walid ibn Rabah heard him say the Prophet ﷺ called him Abu Hirr."
+  },
+  "How did Abu Hurairah describe his childhood?": {
+    answer: "I grew up an orphan",
+    harder: ["Siyar 2/628: nasha'tu ____: how did he grow up?", "With many brothers", "In a rich house", "In a far city"],
+    expert: ["Abu Hurairah tells of his early years in two words. The first part?", "I grew up a shepherd only", "I grew up a scholar", "I grew up a soldier"],
+    superHard: ["Before the hijrah, what was Abu Hurairah's state as a child?", "Raised by a king", "Raised in Makkah", "Raised by his uncle Abu Talib"],
+    extreme: ["The man who later had land at al-Aqiq began life how?", "As a chief's son", "As a trader's son", "As a prince of Daws"]
+  },
+  "How did Abu Hurairah come to Madinah?": {
+    answer: "As a poor emigrant",
+    harder: ["Siyar 2/628: wa hajartu ____: how did he emigrate?", "Rich with gold", "With a big army", "As a messenger of Daws"],
+    expert: ["Abu Hurairah: I emigrated as what kind of man?", "A merchant", "A poet", "A chief"],
+    superHard: ["Later he wore linen, but his hijrah began how?", "With a caravan of goods", "With his whole tribe", "With a herd of camels"],
+    extreme: ["The orphan of Daws reached Madinah in what state?", "As a guest of a king", "As a hired guard", "As a famous scholar"]
+  },
+  "Abu Hurairah said he grew up with a rich father.": {
+    answer: "False",
+    harder: "Siyar 2/628: Abu Hurairah said he grew up in a wealthy home.",
+    expert: "Abu Hurairah came to Madinah a rich man.",
+    superHard: "His father raised him and left him wealth, Abu Hurairah said.",
+    extreme: "Abu Hurairah never knew hunger before the hijrah, he said."
+  },
+  "Abu Hurairah set out to become Muslim with whom?": {
+    answer: "His servant",
+    harder: ["Bukhari 2530: wa ma'ahu ghulamuh: who was with Abu Hurairah?", "His uncle", "His son", "His teacher"],
+    expert: ["On the road to Islam, who travelled with Abu Hurairah?", "His mother", "At-Tufayl ibn Amr", "A guide from Quraysh"],
+    superHard: ["Qays ibn Abi Hazim tells who set out with Abu Hurairah. Who?", "His cousin", "A trader of Yemen", "A man of Thaqif"],
+    extreme: ["Abu Hurairah later freed the one who went with him. Who was it?", "His camel driver", "His neighbour", "His brother-in-law"]
+  },
+  "What happened to the two on the way?": {
+    answer: "They lost each other",
+    harder: ["Bukhari 2530: adalla kullu wahidin minhuma sahibah: what happened?", "They fought", "They lost the road", "They ran out of water"],
+    expert: ["Qays: on the way to Islam, Abu Hurairah and his servant did what?", "Split their food", "Sold their camels", "Stopped at Makkah"],
+    superHard: ["Why did the servant arrive later than Abu Hurairah?", "He was sick", "He went back home", "He was held by robbers"],
+    extreme: ["Abu Hurairah reached the Prophet ﷺ alone. Why alone?", "His servant ran to Makkah", "His servant had died", "His servant stayed in Yemen"]
+  },
+  "When his servant came back, what did Abu Hurairah do?": {
+    answer: "Freed him",
+    harder: ["Bukhari 2530: ushhiduka annahu hurr: what did Abu Hurairah do?", "Beat him", "Hired him", "Gave him away"],
+    expert: ["Your servant has come, said the Prophet ﷺ. Abu Hurairah's answer was to do what?", "Thank Allah only", "Send him to the Suffah", "Ask for his wages"],
+    superHard: ["Abu Hurairah asked the Prophet ﷺ to witness what?", "His pledge alone", "His marriage", "His debt"],
+    extreme: ["The lost servant found his master with the Prophet ﷺ. What did he gain?", "A share of Khaybar", "A new name", "A camel"]
+  },
+  "Abu Hurairah's line of poetry: the long night brought them out of what?": {
+    answer: "The land of disbelief",
+    harder: ["Bukhari 2530: min darat al-kufri najjat: out of where?", "The land of hunger", "The valley of fear", "The house of grief"],
+    expert: ["What a long, weary night, said Abu Hurairah. It saved them from what?", "The cold of the hills", "The heat of Tihamah", "The wolves of the road"],
+    superHard: ["On the road to Madinah, his verse praised the night for taking them from what?", "The rule of Persia", "The idols of Makkah", "The war of Daws"],
+    extreme: ["Qays ibn Abi Hazim quotes the verse: the night carried them away from what?", "The sea of Aden", "The land of Rome", "The tribe of Thaqif"]
+  },
+  "Abu Hurairah asked the Prophet ﷺ to witness his freeing of the servant.": {
+    answer: "True",
+    harder: "Bukhari 2530: Abu Hurairah said: I want you to witness that I have freed him.",
+    expert: "Abu Hurairah freed his servant with the Prophet ﷺ as witness.",
+    superHard: "Your servant has come, he ﷺ said, and Abu Hurairah freed him on the spot.",
+    extreme: "Qays says the servant who was lost on the road was set free."
+  },
+  "Where was the Prophet ﷺ when Abu Hurairah reached Madinah?": {
+    answer: "At Khaybar",
+    harder: ["Siyar 2/589: kharaja an-nabiyyu ﷺ ila ____: where had he gone?", "Badr", "Uhud", "Tabuk"],
+    expert: ["Arriving in Madinah, Abu Hurairah found the Prophet ﷺ away. Where?", "At Hudaybiyah", "At Ta'if", "At Makkah for Umrah"],
+    superHard: ["Siba ibn Urfutah led Madinah while he ﷺ was where?", "At Mu'tah", "At Hunayn", "At Dumat al-Jandal"],
+    extreme: ["The year seven campaign that kept him ﷺ from Madinah when Abu Hurairah came?", "The Trench", "Banu Qurayzah", "Dhat ar-Riqa"]
+  },
+  "Behind whom did Abu Hurairah pray his first Fajr in Madinah?": {
+    answer: "Siba ibn Urfutah",
+    harder: ["Siyar 2/589: fa-sallaytu as-subha khalfa ____: behind whom?", "Bilal", "Zayd ibn Harithah", "Abu Ubaydah"],
+    expert: ["Who led prayer in Madinah while the Prophet ﷺ was at Khaybar?", "Ali", "Sa'd ibn Ubadah", "Mu'adh ibn Jabal"],
+    superHard: ["The man left in charge of Madinah in year seven: who led Abu Hurairah's Fajr?", "Umar", "Abu Dharr", "Ubayy ibn Ka'b"],
+    extreme: ["Abu Hurairah's first prayer as an emigrant was behind which man?", "Ibn Mas'ud", "Salman", "Anas ibn Malik"]
+  },
+  "Which surah did Siba recite in the first rak'ah?": {
+    answer: "Maryam",
+    harder: ["Siyar 2/589: fa-qara'a fi as-sajdah al-ula: which surah?", "Ar-Rahman", "Al-Mulk", "Ya Sin"],
+    expert: ["Abu Hurairah's first Fajr in Madinah opened with which long surah?", "Al-Baqarah", "Al-Anfal", "Al-Isra"],
+    superHard: ["Surah 19 filled the first rak'ah of that Fajr. Its name?", "Taha", "Al-Anbiya", "Al-Hajj"],
+    extreme: ["Behind Siba, the first rak'ah had the surah named after Isa's mother. Which?", "Al Imran", "An-Nisa", "Al-Ma'idah"]
+  },
+  "Which surah did Siba recite in the second rak'ah?": {
+    answer: "Al-Mutaffifin",
+    harder: ["Siyar 2/589: wa fi al-akhirah: which surah?", "Al-Humazah", "Al-Ma'un", "Al-Kawthar"],
+    expert: ["Woe to the defrauders came in the second rak'ah. Which surah is it?", "Al-Infitar", "At-Takwir", "Al-Inshiqaq"],
+    superHard: ["Hearing of those who give short measure, Abu Hurairah thought of his father. Which surah?", "Al-Qari'ah", "Al-Fajr", "Ash-Shams"],
+    extreme: ["Surah 83, about cheating in weights: which surah was in that Fajr?", "Al-Balad", "Al-A'la", "Al-Layl"]
+  },
+  "Abu Hurairah first met the Prophet ﷺ in Makkah.": {
+    answer: "False",
+    harder: "Siyar 2/589: Abu Hurairah came to Makkah and met the Prophet ﷺ there first.",
+    expert: "Abu Hurairah was with the Prophet ﷺ before the hijrah.",
+    superHard: "Abu Hurairah prayed his first Fajr behind the Prophet ﷺ in Makkah.",
+    extreme: "Abu Hurairah met the Prophet ﷺ in Makkah, years before Khaybar."
+  },
+  "In which year did Abu Hurairah come and become Muslim?": {
+    answer: "Year seven",
+    harder: ["Siyar 2/586: fi awwal sanat ____: which year?", "Year three", "Year six", "Year eight"],
+    expert: ["The year of Khaybar, when Abu Hurairah came, was which year after the hijrah?", "Year four", "Year one", "Year ten"],
+    superHard: ["At the start of which year did Abu Hurairah arrive and accept Islam?", "Year eleven", "Year twelve", "Year thirteen"],
+    extreme: ["Abu Hurairah's Islam and arrival, by the reports in Siyar, fall in which year?", "Year two", "Year nine", "Year five"]
+  },
+  "Qays: how long did Abu Hurairah say he was with the Prophet ﷺ?": {
+    answer: "Three years",
+    harder: ["Siyar 2/589: sahibtu rasulallah ____: how long, he told Qays?", "Two years", "Seven years", "Five years"],
+    expert: ["Ibn Abi Khalid heard from Qays the count Abu Hurairah gave. What was it?", "Six years", "Nine years", "Twelve years"],
+    superHard: ["By his own words to Qays, Abu Hurairah's time with him ﷺ was how long?", "One month", "Thirteen years", "Eight years"],
+    extreme: ["Humayd said four. Qays heard Abu Hurairah say what?", "Eleven years", "Twenty years", "Fifteen years"]
+  },
+  "Adh-Dhahabi says which count is more correct?": {
+    answer: "Four years",
+    harder: ["Siyar 2/590: wa hadha asahh: adh-Dhahabi prefers which count?", "Three years", "Five years", "Ten years"],
+    expert: ["From Khaybar to his death ﷺ: how long was that, says adh-Dhahabi?", "Two years", "Seven years", "Nine years"],
+    superHard: ["Humayd al-Himyari's count of Abu Hurairah's years with him ﷺ?", "Six years", "One year", "Eight years"],
+    extreme: ["Adh-Dhahabi settles how long Abu Hurairah was a Companion at his side. How long?", "Twelve years", "Thirteen years", "Twenty-three years"]
+  },
+  "After coming, where did the poor Abu Hurairah stay?": {
+    answer: "In the mosque",
+    harder: ["Siyar 2/590: wa lazima al-____: where did he keep to?", "Market", "Farm", "Fort"],
+    expert: ["Hungry and in need, Abu Hurairah stayed close to which place?", "Al-Aqiq", "Quba", "The well of Rumah"],
+    superHard: ["Where did the poor emigrant of Daws stay, says adh-Dhahabi?", "In the house of Abu Ayyub", "In a tent outside Madinah", "In the palm garden of Talhah"],
+    extreme: ["Abu Hurairah went hungry, so he did what, says adh-Dhahabi?", "Went back to Yemen", "Joined a caravan", "Worked in the date farms"]
+  },
+  "Abu Hurairah was with the Prophet ﷺ for more than ten years.": {
+    answer: "False",
+    harder: "Siyar 2/590: Abu Hurairah was a Companion for over a decade.",
+    expert: "Abu Hurairah was with the Prophet ﷺ from Makkah to his death.",
+    superHard: "Abu Hurairah spent about twenty years at the Prophet's ﷺ side.",
+    extreme: "Adh-Dhahabi says Abu Hurairah's years with him ﷺ were more than ten."
+  },
+  "Where would Abu Hurairah fall down from hunger?": {
+    answer: "Between the minbar and Aishah's room",
+    harder: ["Bukhari 7324: bayna minbari rasulillah ﷺ wa ____: and where?", "The house of Abu Bakr", "The gate of the mosque", "The market of Madinah"],
+    expert: ["Ibn Sirin heard where hunger used to bring Abu Hurairah down. Where?", "At the Suffah's corner", "By the qiblah wall", "At the door of Umar"],
+    superHard: ["Wearing linen, he recalled falling in which part of the mosque?", "Near the well", "Near the western wall", "Near the western gate"],
+    extreme: ["Siyar 2/590 tells it too. Where did hunger bring him down?", "In the market", "Inside the Suffah", "At the door of Bilal"]
+  },
+  "What did passers-by think was wrong with him?": {
+    answer: "That he was mad",
+    harder: ["Bukhari 7324: yara anni majnun: what did they think?", "That he was drunk", "That he was dead", "That he was a thief"],
+    expert: ["Why did a passer-by put his foot on Abu Hurairah's neck?", "To wake him for prayer", "To mock him", "To take his cloak"],
+    superHard: ["People thought the fallen Abu Hurairah was what?", "Lazy", "Asleep from Qiyam", "A stranger"],
+    extreme: ["Seeing him on the ground, what did people think, Ibn Sirin reports?", "That he had fever", "That he was praying", "That he had been struck"]
+  },
+  "What was really wrong with him?": {
+    answer: "Hunger",
+    harder: ["Bukhari 7324: ma bi illa al-____: only what?", "Tiredness", "Grief", "Cold"],
+    expert: ["I had no madness, said Abu Hurairah. What was it?", "Thirst", "A sickness", "Sorrow for his mother"],
+    superHard: ["The cause of Abu Hurairah's falls in the mosque was what?", "Long prayers", "An old wound", "Little sleep"],
+    extreme: ["Between the minbar and Aishah's room, what brought him down?", "Heat", "A fall from the wall", "Weakness after fasting only"]
+  },
+  "Years later, what was Abu Hurairah wearing when he told it?": {
+    answer: "Linen",
+    harder: ["Bukhari 7324: thawbani mumashshaqan min ____: what cloth?", "Wool", "Cotton", "Silk"],
+    expert: ["Bakh bakh, said Abu Hurairah, wiping his nose on what?", "His sleeve of wool", "A leather cloth", "A cotton scarf"],
+    superHard: ["Ibn Sirin saw Abu Hurairah in two garments of what?", "Goat hair", "Hemp", "Fur"],
+    extreme: ["The cloth that made Abu Hurairah remember his hunger was what?", "Silk from Persia", "Cotton from Egypt", "Wool from Sham"]
+  },
+  "Ibn Sirin was the one who heard Abu Hurairah tell it.": {
+    answer: "True",
+    harder: "Bukhari 7324: Muhammad ibn Sirin was with Abu Hurairah when he told it.",
+    expert: "The story of falling from hunger reaches us through Ibn Sirin.",
+    superHard: "Muhammad said: we were with Abu Hurairah when he wiped his nose on linen.",
+    extreme: "Ibn Sirin heard Abu Hurairah say: it was nothing but hunger."
+  },
+  "Why did Abu Hurairah and the others go out that day?": {
+    answer: "Hunger",
+    harder: ["Siyar 2/592: ma akhrajana illa al-____: why did they go out?", "Fear", "Heat", "Rain"],
+    expert: ["What made Abu Hurairah leave home for the mosque that day?", "A call to war", "A sick friend", "A debt"],
+    superHard: ["The small group met Abu Hurairah outside. What had brought them out?", "The adhan", "Trade", "A guest"],
+    extreme: ["Abu Hurairah asked them: what brought you out? They said what?", "The heat of noon", "A lost camel", "News from Makkah"]
+  },
+  "How many dates did he ﷺ give each man?": {
+    answer: "Two",
+    harder: ["Siyar 2/592: fa-a'ta kulla rajulin minna ____: how many?", "Three", "Five", "Seven"],
+    expert: ["Eat these and drink water after them: how many dates for each?", "One", "Four", "Ten"],
+    superHard: ["The plate of dates was shared out how, man by man?", "Three each", "A handful each", "Six each"],
+    extreme: ["They will be enough for you today, he ﷺ said of how many dates?", "A plate each", "Seven each", "Nine each"]
+  },
+  "What did he ﷺ tell them to drink with the dates?": {
+    answer: "Water",
+    harder: ["Siyar 2/592: wa-shrabu alayhima min al-____: what?", "Milk", "Laban", "Juice"],
+    expert: ["Two dates and what drink would suffice them for the day?", "Honey water", "Zamzam", "Broth"],
+    superHard: ["With the two dates, the hungry men were told to drink what?", "Goat's milk", "Date wine", "Nothing"],
+    extreme: ["The Prophet's ﷺ word for the hungry: two dates and what after them?", "Barley soup", "Camel's milk", "Vinegar"]
+  },
+  "For whom did Abu Hurairah keep one date?": {
+    answer: "His mother",
+    harder: ["Siyar 2/593: qultu: li-____: for whom?", "My son", "My servant", "My sister"],
+    expert: ["Why did you keep it, he ﷺ asked. Abu Hurairah said: for whom?", "For tomorrow", "For my guest", "For a poor man"],
+    superHard: ["Abu Hurairah ate one date and hid the other. For whom?", "For Ibn Umar", "For a child of the Suffah", "For his father"],
+    extreme: ["Lam rafa'taha? He saved the second date for whom?", "For his wife", "For Bilal", "For his neighbour"]
+  },
+  "The Prophet ﷺ told him to eat it and promised two more for his mother.": {
+    answer: "True",
+    harder: "Siyar 2/593: he ﷺ said: eat it, and we will give you two dates for her.",
+    expert: "For the date he kept, the Prophet ﷺ promised his mother two in its place.",
+    superHard: "Abu Hurairah ate the second date, and two more were given for his mother.",
+    extreme: "He ﷺ did not let Abu Hurairah go hungry, and his mother got two dates."
+  },
+  // Siyar 2/593-617 and Bukhari 5441: his home, his worship, his work and what the Companions said of him.
+  "How long did at-Tufawi stay as Abu Hurairah's guest?": {
+    answer: "Six months",
+    harder: ["Siyar 2/593: nazaltu ala Abi Hurairah sittata ____: how long?", "Six days", "Six years", "Sixty days"],
+    expert: ["At-Tufawi lodged with Abu Hurairah in Madinah for how long?", "One night", "Ten years", "Three weeks"],
+    superHard: ["The guest who praised Abu Hurairah's care had stayed how long?", "A single Ramadan", "Two days", "Four years"],
+    extreme: ["Half a year as a guest: whose count of time with Abu Hurairah is it?", "Seven days", "Forty nights", "Twelve months"]
+  },
+  "At-Tufawi: none of the Companions was more caring toward whom?": {
+    answer: "A guest",
+    harder: ["Siyar 2/594: aqwamu ala ____: caring toward whom?", "His mother", "The poor", "The sick"],
+    expert: ["After six months, at-Tufawi praised how Abu Hurairah treated whom?", "His servant", "His sheep", "His students"],
+    superHard: ["None stood more by a visitor than Abu Hurairah. Which visitor?", "A traveller of Daws", "A ruler", "A scholar"],
+    extreme: ["Abu Hurairah's care, says at-Tufawi, was most for whom?", "His neighbours", "Orphans", "The people of the Suffah"]
+  },
+  "At-Tufawi saw no Companion more hard-working than Abu Hurairah.": {
+    answer: "True",
+    harder: "Siyar 2/593: at-Tufawi saw none more hard-working than Abu Hurairah.",
+    expert: "At-Tufawi said Abu Hurairah worked harder than all the Companions he saw.",
+    superHard: "In six months, at-Tufawi found no Companion more diligent.",
+    extreme: "At-Tufawi: none of the Companions rolled up his sleeves like Abu Hurairah."
+  },
+  "How long was Abu Uthman an-Nahdi a guest of Abu Hurairah?": {
+    answer: "Seven days",
+    harder: ["Bukhari 5441: tadayyaftu Aba Hurairah ____: how long?", "Three nights", "Ten days", "A month"],
+    expert: ["Abu Uthman watched the night prayer of the house for how long?", "One night", "Forty days", "Six months"],
+    superHard: ["The guest who saw the night split in thirds stayed how long?", "A year", "Two days", "A Ramadan"],
+    extreme: ["Siyar 2/609: sab'an: how long did an-Nahdi stay with him?", "Seventy days", "Seven weeks", "Seventeen days"]
+  },
+  "Into how many parts did the household divide the night?": {
+    answer: "Three",
+    harder: ["Bukhari 5441: ya'taqibuna al-layla ____: in how many parts?", "Two", "Four", "Six"],
+    expert: ["Abu Hurairah, his wife and his servant shared the night in how many turns?", "Five", "Seven", "Twelve"],
+    superHard: ["One prayed, then woke the next. How many turns made the night?", "One", "Ten", "Eight"],
+    extreme: ["Athlathan means in what parts of the night?", "Halves", "Quarters", "Fifths"]
+  },
+  "Who shared the night prayer with Abu Hurairah?": {
+    answer: "His wife and his servant",
+    harder: ["Bukhari 5441: huwa wa ____: who were with him?", "His two sons", "His mother and sister", "His guests"],
+    expert: ["Abu Uthman saw which household take the night in turns?", "Abu Hurairah and his students", "Abu Hurairah and the Suffah", "Abu Hurairah and Ibn Umar"],
+    superHard: ["Each prayed, then woke the next: who were the other two?", "His brother and nephew", "Two men of Daws", "His mother and his wife"],
+    extreme: ["Siyar 2/609: wa imra'atuhu wa khadimuh: who are they?", "His daughters", "His neighbours", "His freed men"]
+  },
+  "Asked how he fasted, what did Abu Hurairah say?": {
+    answer: "Three days from the start of each month",
+    harder: ["Siyar 2/609: asumu min awwal ash-shahr ____: how many?", "Seven", "Ten", "Fifteen"],
+    expert: ["Abu Uthman asked: how do you fast? His answer?", "Every day but Fridays", "The white days only", "Half of each month"],
+    superHard: ["Abu Hurairah's monthly fast, as he told his guest, was what?", "The last ten days", "Every Monday only", "The days of Dhul Hijjah"],
+    extreme: ["Three days a month was his fast. When in the month?", "At the end", "In the middle only", "Any three days"]
+  },
+  "Shurahbil says Abu Hurairah fasted Monday and Thursday.": {
+    answer: "True",
+    harder: "Siyar 2/610: Abu Hurairah used to fast Monday and Thursday.",
+    expert: "Shurahbil reports Abu Hurairah's fast on Mondays and Thursdays.",
+    superHard: "Besides three days each month, he fasted Mondays and Thursdays.",
+    extreme: "Abu Hurairah kept a weekly fast on two days: Monday and Thursday."
+  },
+  "Ikrimah: how many times a day did Abu Hurairah glorify Allah?": {
+    answer: "Twelve thousand",
+    harder: ["Siyar 2/610: ithnay ashara alfa tasbihah: how many?", "Two thousand", "Twelve hundred", "Twenty thousand"],
+    expert: ["Abu Hurairah's daily subhan Allah, by Ikrimah's count?", "One thousand two hundred", "Ten thousand", "Seven thousand"],
+    superHard: ["The number of his tasbih each day matched what count?", "Three hundred", "Thirty thousand", "Five thousand"],
+    extreme: ["Khalid from Ikrimah: Abu Hurairah's glorifications each day?", "Ninety-nine", "Six hundred", "Four thousand"]
+  },
+  "Who reports Abu Hurairah's daily glorification?": {
+    answer: "Ikrimah",
+    harder: ["Siyar 2/610: an Ikrimah: who tells of the twelve thousand?", "Nafi", "Mujahid", "Tawus"],
+    expert: ["Khalid narrates the twelve thousand from which student?", "Sa'id ibn al-Musayyib", "Qatadah", "Az-Zuhri"],
+    superHard: ["Which Tabi'i tells of Abu Hurairah's daily tasbih?", "Masruq", "Alqamah", "Abu Salamah"],
+    extreme: ["Abd al-Aziz ibn al-Mukhtar narrates it through Khalid from whom?", "Ibn Abbas", "Abu Uthman", "Ash-Sha'bi"]
+  },
+  "Abu Hurairah glorified Allah only on Fridays.": {
+    answer: "False",
+    harder: "Siyar 2/610: Abu Hurairah's twelve thousand tasbih were for Fridays alone.",
+    expert: "Ikrimah says Abu Hurairah glorified Allah once a week.",
+    superHard: "Abu Hurairah's daily dhikr was only in Ramadan.",
+    extreme: "Ikrimah: Abu Hurairah said subhan Allah twelve thousand times a year."
+  },
+  "Mudarib heard a man saying takbir at night. Who was it?": {
+    answer: "Abu Hurairah",
+    harder: ["Siyar 2/612: man hadha? qala: ____: who was it?", "Abu Musa", "Anas", "Ibn Umar"],
+    expert: ["Riding at night, Mudarib ibn Hazn met which Companion saying Allahu akbar?", "Abu Dharr", "Hudhayfah", "Jabir"],
+    superHard: ["The rider giving thanks for his wife Busrah was who?", "Ammar", "Salman", "Abu Ayyub"],
+    extreme: ["Mudarib caught up with a man saying takbir. His name?", "Abu ad-Darda", "Abu Sa'id", "Abu Qatadah"]
+  },
+  "Why was Abu Hurairah saying Allahu akbar that night?": {
+    answer: "To give thanks",
+    harder: ["Siyar 2/612: qala: ____: why the takbir?", "Fear", "Joy at victory", "A vow"],
+    expert: ["Ma hadha at-takbir? Abu Hurairah's one-word answer?", "Habit", "Ramadan", "Hajj"],
+    superHard: ["Mudarib asked about the takbir. What was it for?", "To keep awake", "To guide the riders", "To greet the dawn"],
+    extreme: ["Abu Hurairah's night takbir came from what?", "Grief for his mother", "The sight of the moon", "A dream"]
+  },
+  "What did he once work for Busrah bint Ghazwan for?": {
+    answer: "His food and turns riding",
+    harder: ["Siyar 2/612: bi-uqbati rijli wa ta'ami batni: for what?", "A dirham a day", "A camel", "A house"],
+    expert: ["Abu Hurairah was a hired man for Busrah for what pay?", "Ten dinars", "Her land", "A sword"],
+    superHard: ["Before he married her, what was Abu Hurairah's wage from Busrah?", "Clothes only", "A share of trade", "A slave"],
+    extreme: ["Ajiran: he worked for Busrah's people in return for what?", "Gold coins", "A wedding gift", "Their help in war"]
+  },
+  "What did Abu Hurairah do when Busrah's people stopped?": {
+    answer: "Served them",
+    harder: ["Siyar 2/612: wa idha nazalu ____: what did he do?", "Rested", "Prayed alone", "Left them"],
+    expert: ["When they rode he drove for them. When they camped, what then?", "He guarded the gate", "He traded", "He hunted"],
+    superHard: ["Abu Hurairah's work in camp for Busrah's people was what?", "Reading to them", "Sleeping by the fire", "Counting their money"],
+    extreme: ["Hired by Busrah, at each halt Abu Hurairah would do what?", "Write letters", "Teach Quran", "Go to the market"]
+  },
+  "Allah later married Busrah bint Ghazwan to Abu Hurairah.": {
+    answer: "True",
+    harder: "Siyar 2/612: Abu Hurairah said: then Allah married me to her, and she is my wife.",
+    expert: "Busrah, whom he once served, became Abu Hurairah's wife.",
+    superHard: "Abu Hurairah married the woman he had worked for.",
+    extreme: "Mudarib heard that Busrah bint Ghazwan was now Abu Hurairah's wife."
+  },
+  "Which land did Umar make Abu Hurairah governor of?": {
+    answer: "Bahrain",
+    harder: ["Siyar 2/612: ista'mala Aba Hurairah ala ____: where?", "Ta'if", "Makkah", "Hims"],
+    expert: ["Umar's governor who came back with ten thousand ruled where?", "Basra", "Jerusalem", "Oman"],
+    superHard: ["Abu Hurairah was Umar's governor of which land on the Gulf?", "Mada'in", "Yamamah", "Damascus"],
+    extreme: ["Sent unwilling and removed when he loved it: where did he govern?", "Yemen", "Kufa", "Egypt"]
+  },
+  "How much did Abu Hurairah bring back from Bahrain?": {
+    answer: "Ten thousand",
+    harder: ["Siyar 2/612: fa-qadima bi-____: how much?", "Five hundred", "A thousand", "A million"],
+    expert: ["Ibn Sirin: Abu Hurairah returned from his post with what sum?", "Twenty thousand", "Forty thousand", "Two thousand"],
+    superHard: ["The money that made Umar question him was how much?", "Three thousand", "Seven thousand", "Sixty thousand"],
+    extreme: ["From Bahrain he brought ashrat alaf. How much is that?", "One hundred", "Fifty thousand", "Twelve thousand"]
+  },
+  "Where did he say his wealth came from?": {
+    answer: "Horses that bred, servants' earnings and gifts",
+    harder: ["Siyar 2/612: khaylun natajat: what was the first source?", "Spoils of war", "Taxes of Bahrain", "Sale of his land"],
+    expert: ["Umar asked: where is it from? Abu Hurairah named which three sources?", "Trade, farming and loans", "Zakat, spoils and gifts", "Fishing, pearls and dates"],
+    superHard: ["Abu Hurairah's answer about the ten thousand named horses, servants and what?", "Pearls", "Taxes", "His wife's wealth"],
+    extreme: ["Gifts that came one after another, and two more sources. Which?", "A treasure and a loan", "Spoils and land", "Pearls and silk"]
+  },
+  "How did Abu Hurairah sum up being governor, to Umar?": {
+    answer: "Sent unwilling, removed when he loved it",
+    harder: ["Siyar 2/617: ba'athtani wa ana karih: how did he end the answer?", "Kept when he hated it", "Paid when he refused", "Praised when he failed"],
+    expert: ["Kayfa wajadta al-imarah? Abu Hurairah's honest answer?", "Sweet from the first day", "Hard until the end", "The best of all work"],
+    superHard: ["What did Abu Hurairah admit about his feeling for the post?", "He always hated it", "He never thought of it", "He wanted Kufa instead"],
+    extreme: ["Asked about governing, Abu Hurairah told Umar what?", "I loved it and you kept me", "I hated it and you kept me", "I loved it from the start"]
+  },
+  "When they looked into his wealth, they found it as he said.": {
+    answer: "True",
+    harder: "Siyar 2/612: they looked into it and found it as Abu Hurairah said.",
+    expert: "Umar checked Abu Hurairah's money and his word was true.",
+    superHard: "The horses, servants and gifts were found to be as he described.",
+    extreme: "Ibn Sirin: Abu Hurairah's account of his wealth was found correct."
+  },
+  "When Umar called him to govern again, what did he do?": {
+    answer: "He refused",
+    harder: ["Siyar 2/612: fa-aba: what did he do?", "He took Yemen", "He asked for time", "He sent a deputy"],
+    expert: ["Da'ahu Umar li-yuwalliyahu: Abu Hurairah's answer?", "He went gladly", "He asked for more pay", "He chose Bahrain again"],
+    superHard: ["After Bahrain, Umar wanted to appoint him again. His reply?", "He agreed for one year", "He took Egypt", "He led an army"],
+    extreme: ["Umar said: you dislike work? What had Abu Hurairah done?", "Taken a post", "Asked to go to Sham", "Stayed silent"]
+  },
+  "Which prophet did Umar say had asked for a post?": {
+    answer: "Yusuf",
+    harder: ["Siyar 2/612: man kana khayran minka ____: who asked for work?", "Nuh", "Ibrahim", "Ya'qub"],
+    expert: ["Umar named a prophet who asked to govern. Which?", "Harun", "Isa", "Yahya"],
+    superHard: ["He was a prophet, son of a prophet, Abu Hurairah replied. Which prophet had Umar named?", "Ishaq", "Ismail", "Ayyub"],
+    extreme: ["Abu Hurairah answered Umar: he was a prophet and I am the son of Umaymah. Who?", "Dawud", "Musa", "Sulayman"]
+  },
+  "What was the first thing Abu Hurairah feared?": {
+    answer: "Speaking without knowledge",
+    harder: ["Siyar 2/612: an aqula bi-ghayri ____: speaking without what?", "Permission", "A witness", "Arabic"],
+    expert: ["Of five fears, the first was in his words. Which?", "Speaking too much", "Speaking to rulers", "Speaking in public"],
+    superHard: ["Abu Hurairah feared he would say things without what?", "Proof from a book", "His tribe's leave", "A written order"],
+    extreme: ["Three and two, said Abu Hurairah. The first of the three?", "Losing his hadith", "Getting proud", "Forgetting the Quran"]
+  },
+  "What did he fear in judging?": {
+    answer: "Judging without forbearance",
+    harder: ["Siyar 2/612: wa aqdiya bi-ghayri ____: without what?", "Witnesses", "A judge", "Speed"],
+    expert: ["The second of his three fears was about what kind of judging?", "Judging the poor", "Judging too kindly", "Judging his family"],
+    superHard: ["Abu Hurairah feared to judge in a state of what?", "Hunger", "Doubt only", "Sleepiness"],
+    extreme: ["Bi-ghayri hilm: what did he fear to lack when judging?", "Gold", "Helpers", "Paper"]
+  },
+  "He also feared his honor being insulted.": {
+    answer: "True",
+    harder: "Siyar 2/612: Abu Hurairah feared his honor would be insulted.",
+    expert: "Among his five fears: his back struck, his wealth taken, his honor insulted.",
+    superHard: "Abu Hurairah named the insult of his honor as one of his fears.",
+    extreme: "Wa yushtama irdi: Abu Hurairah feared his name being insulted."
+  },
+  "Which hadith did Ibn Umar question?": {
+    answer: "Whoever follows a funeral has a qirat",
+    harder: ["Siyar 2/616: man tabi'a janazah fa-lahu ____: what?", "A palace", "A hasanah", "A mountain of gold"],
+    expert: ["Ibn Umar said: look at what you narrate. Which hadith was it?", "Whoever builds a mosque", "Whoever visits the sick", "Whoever feeds the fasting"],
+    superHard: ["The hadith that Aishah confirmed for Abu Hurairah was about what?", "Fasting Ashura", "Praying Duha", "Giving water"],
+    extreme: ["Ibn Umar passed Abu Hurairah narrating about following what?", "The imam", "The sunnah of Fajr", "The Hajj caravan"]
+  },
+  "To whom did Abu Hurairah take Ibn Umar?": {
+    answer: "Aishah",
+    harder: ["Siyar 2/616: fa-akhadha bi-yadihi ila ____: to whom?", "Umm Salamah", "Maymunah", "Zaynab"],
+    expert: ["Doubted on the qirat, Abu Hurairah went with Ibn Umar to which Mother of the Believers?", "Sawdah", "Safiyyah", "Juwayriyah"],
+    superHard: ["Who did Abu Hurairah ask: by Allah, did you hear it?", "Umar", "Ubayy", "Zayd ibn Thabit"],
+    extreme: ["Abu Hurairah took Ibn Umar by the hand to the house of whom?", "Abu Bakr", "Uthman", "Ali"]
+  },
+  "What did Aishah answer?": {
+    answer: "By Allah, yes",
+    harder: ["Siyar 2/616: fa-qalat: ____: her answer?", "I did not hear it", "Only once", "Ask Hafsah"],
+    expert: ["Anshuduki billah: did you hear it? Aishah's reply?", "I have forgotten", "Not from him", "Not in those words"],
+    superHard: ["Aishah's word on the qirat hadith was what?", "It is weak", "Allah knows", "Leave it"],
+    extreme: ["Asked under oath about the funeral hadith, what did Aishah say?", "Never", "Perhaps", "I cannot say"]
+  },
+  "What did Abu Hurairah seek from the Prophet ﷺ instead of trade?": {
+    answer: "A word to learn or a bite to eat",
+    harder: ["Siyar 2/617: kalimatan yu'allimuniha aw ____: or what?", "A dirham to spend", "A post to hold", "A horse to ride"],
+    expert: ["Not saplings or markets: what did Abu Hurairah seek from him ﷺ?", "A share of land", "A wife", "A sword"],
+    superHard: ["Abu Hurairah tells Ibn Umar what he wanted from the Prophet ﷺ each day. What?", "A letter of safety", "A place in the army", "A seat by his side only"],
+    extreme: ["Planting palms did not keep him away. What did he come for?", "Spoils and gifts", "A trade partner", "News of Daws"]
+  },
+  "Afterwards, Ibn Umar said Abu Hurairah stayed closest to the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/617: Ibn Umar said: you stayed closest of us to the Messenger ﷺ.",
+    expert: "Ibn Umar told Abu Hurairah: you knew his hadith best of us.",
+    superHard: "After Aishah's yes, Ibn Umar praised Abu Hurairah's closeness to him ﷺ.",
+    extreme: "Kunta alzamana: Ibn Umar said Abu Hurairah kept closest to him ﷺ."
+  },
+  "Which Companion was asked if Abu Hurairah knew more than them?": {
+    answer: "Talhah ibn Ubaydullah",
+    harder: ["Siyar 2/605: ja'a rajulun ila ____: to whom?", "Ubayy ibn Ka'b", "Sa'id ibn Zayd", "Abu Ubaydah"],
+    expert: ["A man asked about this Yemeni. Which Companion answered him?", "Uthman", "Ammar", "Abu Musa"],
+    superHard: ["Abu Muhammad, as the man called him, defended Abu Hurairah. Who?", "Ali", "Zayd ibn Thabit", "Mu'adh"],
+    extreme: ["Which of the ten promised Paradise vouched for Abu Hurairah?", "Abu Bakr", "Umar", "Sa'd ibn Abi Waqqas"]
+  },
+  "What did Talhah say had kept them busy?": {
+    answer: "Houses, flocks and work",
+    harder: ["Siyar 2/606: ahlu buyutatin wa ghanamin wa ____: and what?", "Wars", "Books", "Journeys"],
+    expert: ["Talhah explains why Abu Hurairah heard more. They were busy with what?", "Ruling the land", "Raiding Persia", "Writing the Quran"],
+    superHard: ["Why did Talhah come to him ﷺ less than Abu Hurairah?", "He was in Sham", "He was ill", "He lived in Makkah"],
+    extreme: ["Talhah's answer named their busy lives: houses, flocks and what?", "Poetry", "Horses", "Prayer at home"]
+  },
+  "When did Talhah and others come to the Prophet ﷺ?": {
+    answer: "At the two ends of the day",
+    harder: ["Siyar 2/606: tarafay an-nahar: when?", "At noon only", "Every third day", "Late at night"],
+    expert: ["Talhah and the busy Companions came to him ﷺ at which times?", "Only at Jumu'ah", "Only in Ramadan", "Only after Isha"],
+    superHard: ["Morning and evening: when did the men of houses and flocks come?", "Before Fajr only", "Once a week", "At Asr only"],
+    extreme: ["While Talhah came twice a day, where was Abu Hurairah?", "In the market", "With his flock", "In Yemen"]
+  },
+  "Which Companion narrated in Madinah from Abu Hurairah?": {
+    answer: "Abu Ayyub",
+    harder: ["Siyar 2/606: fa-idha ____ yuhaddithu an Abi Hurairah: who?", "Abu Talhah", "Abu Qatadah", "Abu Usayd"],
+    expert: ["Ash'ath's father was surprised to hear which Companion narrate from Abu Hurairah?", "Ubayy", "Anas", "Jabir"],
+    superHard: ["Who said: he has heard, about narrating through Abu Hurairah?", "Sa'd", "Zubayr", "Ibn Mas'ud"],
+    extreme: ["A host of the Prophet ﷺ in Madinah narrated from Abu Hurairah. Who?", "Sa'd ibn Ubadah", "Usayd ibn Hudayr", "Abu Dujanah"]
+  },
+  "Talhah said Abu Hurairah was a guest at the door of the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/606: Talhah said: he was a poor man, a guest at the door of the Messenger ﷺ.",
+    expert: "Talhah described Abu Hurairah as poor, always at the Prophet's ﷺ door.",
+    superHard: "His hand with his hand: Talhah's words for Abu Hurairah's closeness.",
+    extreme: "Talhah did not doubt that Abu Hurairah heard what they did not."
+  },
+  "About how many elder Companions sat with Abu Hurairah?": {
+    answer: "Some ten",
+    harder: ["Siyar 2/617: bid'ata ashara rajulan: how many?", "Some forty", "Some seventy", "Three"],
+    expert: ["Muhammad ibn Umarah saw Abu Hurairah with how many elder Companions?", "Twenty-five", "A hundred", "Five"],
+    superHard: ["A gathering of mashyakhah: about how many old Companions?", "Two or three", "Thirty", "Sixty"],
+    extreme: ["The elders who tested their memory with Abu Hurairah numbered about what?", "A thousand", "Fifty", "Seven"]
+  },
+  "When some did not know his hadith, what happened?": {
+    answer: "They went over it and remembered",
+    harder: ["Siyar 2/617: thumma yatara-ja'una fihi: what happened then?", "They rejected it", "They left", "They sent for Umar"],
+    expert: ["Some elders did not know a hadith of his. Then what?", "They wrote it down", "They asked him to swear", "They laughed"],
+    superHard: ["How did the elders come to know the hadith they first did not?", "They checked a book", "They asked Aishah", "A child reminded them"],
+    extreme: ["Again and again, the elders' first doubt ended how?", "In a quarrel", "In silence", "In leaving the mosque"]
+  },
+  "What did Muhammad ibn Umarah learn that day?": {
+    answer: "He was the best memorizer",
+    harder: ["Siyar 2/617: annahu ahfazu an-nas: what did he learn?", "He was the eldest", "He was a judge", "He wrote all he heard"],
+    expert: ["Fa-araftu yawma'idhin: Muhammad ibn Umarah knew what of Abu Hurairah?", "He was the most pious", "He was the bravest", "He was a poet"],
+    superHard: ["After the gathering of elders, what was Muhammad ibn Umarah sure of?", "He had a book", "He knew Hebrew", "He was of Quraysh"],
+    extreme: ["Al-Bukhari's Tarikh tells it. What did the gathering show of Abu Hurairah?", "He was the oldest Companion", "He forgot often", "He was a ruler"]
+  },
+  "The elders forgot and remembered only once that day.": {
+    answer: "False",
+    harder: "Siyar 2/617: Abu Hurairah told just one hadith they did not know.",
+    expert: "The elders forgot a hadith only once that day.",
+    superHard: "Muhammad ibn Umarah saw the forgetting and remembering only one time.",
+    extreme: "Abu Hurairah told one hadith, then the gathering ended."
+  },
+  // Siyar 2/598-632: his memory tested, his humble rule, his last days and his hadith.
+  "Where did the scribe sit while writing Abu Hurairah's words?": {
+    answer: "Behind the couch",
+    harder: ["Siyar 2/598: wa ajlasani khalfa as-____: where?", "Curtain", "Door", "Pillar"],
+    expert: ["Abu az-Zu'ayzi'ah wrote the hadith hidden where?", "Under the floor", "In the next room", "On the roof"],
+    superHard: ["Marwan's scribe was placed where, unseen by Abu Hurairah?", "Behind the minbar", "Outside the window", "Behind a palm tree"],
+    extreme: ["In the first sitting, where did the hidden writer sit?", "In the market", "By the well", "At the gate"]
+  },
+  "How long until Abu Hurairah was asked again?": {
+    answer: "A year",
+    harder: ["Siyar 2/598: hatta idha kana ra'sa al-____: when?", "Month", "Week", "Decade"],
+    expert: ["Abu az-Zu'ayzi'ah: after how long was the same hadith asked again?", "A night", "Three days", "Five years"],
+    superHard: ["The second sitting behind the curtain came after what time?", "Forty days", "Ten years", "Ramadan"],
+    extreme: ["Ra's al-hawl: when was the test repeated?", "After the next Hajj", "After a month", "After seven years"]
+  },
+  "What did Abu Hurairah add or leave out the second time?": {
+    answer: "Nothing",
+    harder: ["Siyar 2/598: fa-ma zada wa la ____: what?", "Wept", "Smiled", "Stopped"],
+    expert: ["Behind a curtain, a year later, how much did his words change?", "A few words", "Some names", "The endings"],
+    superHard: ["Comparing the two sittings, the scribe found what changed?", "The chains", "The order only", "Two hadith"],
+    extreme: ["What did the scribe's book show after the year had passed?", "He had forgotten half", "He mixed up names", "He added stories"]
+  },
+  "What did adh-Dhahabi say of the test?": {
+    answer: "This is how memory should be",
+    harder: ["Siyar 2/598: hakadha fal-yakun al-____: what?", "Faith", "Patience", "Writing"],
+    expert: ["After telling of the year-long test, adh-Dhahabi says what?", "Such tests are wrong", "Writing is better", "No one can do it"],
+    superHard: ["Adh-Dhahabi's comment on the hidden scribe's book?", "It was lost", "It was weak", "It was burned"],
+    extreme: ["Qultu: adh-Dhahabi's own words after the test are what?", "Allah knows best", "The story is weak", "He was lucky"]
+  },
+  "The second time, he changed the order of the hadith.": {
+    answer: "False",
+    harder: "Siyar 2/598: the second time Abu Hurairah put some hadith before others.",
+    expert: "A year later, Abu Hurairah told the hadith in a new order.",
+    superHard: "The scribe found the order of his words had changed.",
+    extreme: "Abu Hurairah moved some words forward and others back the second time."
+  },
+  "Which imam called Abu Hurairah the best memorizer of his time?": {
+    answer: "Ash-Shafi'i",
+    harder: ["Siyar 2/599: qala ____: ahfazu man rawa al-hadith fi dahrih: who?", "Al-Awza'i", "Sufyan", "Al-Layth"],
+    expert: ["Which imam of fiqh praised Abu Hurairah's memory above all of his age?", "Ibn al-Mubarak", "Al-Bukhari", "Ibn Ma'in"],
+    superHard: ["The best memorizer of all who narrated in his time: whose words?", "At-Tirmidhi", "Muslim", "An-Nasa'i"],
+    extreme: ["Muhammad ibn Idris, the imam, said what of Abu Hurairah? Who is he?", "Ibn Hazm", "Ibn Kathir", "At-Tabari"]
+  },
+  "Al-Bukhari: how many people narrated from Abu Hurairah?": {
+    answer: "Eight hundred or more",
+    harder: ["Siyar 2/586: rawa anhu ____ aw akthar: how many?", "Eighty", "Three hundred", "Two thousand"],
+    expert: ["By al-Bukhari's count, Abu Hurairah's students numbered about what?", "Forty", "Five hundred", "Eighty thousand"],
+    superHard: ["Thaman mi'ah: how many narrated from him, says al-Bukhari?", "Eighteen", "Eighty-eight", "Eight thousand"],
+    extreme: ["How many Companions and Tabi'in took hadith from Abu Hurairah?", "Sixty", "One hundred", "Four hundred"]
+  },
+  "Abu Hurairah said he knew none who remembered the hadith better than him.": {
+    answer: "True",
+    harder: "Siyar 2/599: I know none of the Companions who remembers his hadith better than I.",
+    expert: "Abdullah ibn Shaqiq heard Abu Hurairah speak of his own memory.",
+    superHard: "Abu Hurairah said no Companion kept the Prophet's ﷺ hadith better than he did.",
+    extreme: "La a'rifu ahadan: Abu Hurairah knew of none with better memory of hadith."
+  },
+  "How did Abu Hurairah begin his hadith?": {
+    answer: "With the warning against lying",
+    harder: ["Siyar 2/603: wa kana yabtadi'u hadithahu: with what?", "With the basmalah only", "With his chain", "With a dua for rain"],
+    expert: ["Kulayb heard Abu Hurairah open his hadith in which way?", "Praising Madinah", "Greeting the ruler", "Reciting al-Fatihah"],
+    superHard: ["Before each hadith, Abu Hurairah gave what reminder?", "Write it down", "Tell no one", "Pray two rak'ahs"],
+    extreme: ["Abu Hurairah's opening words warned of what?", "Backbiting", "Forgetting", "Pride"]
+  },
+  "Whoever lies about the Prophet ﷺ on purpose takes his seat where?": {
+    answer: "In the Fire",
+    harder: ["Siyar 2/603: fal-yatabawwa' maq'adahu min an-____: where?", "Grave", "Desert", "Prison"],
+    expert: ["Kulayb heard the warning: one who lies about him ﷺ on purpose goes where?", "Out of the mosque", "To the back row", "To exile"],
+    superHard: ["Abu Hurairah's opening warning ends with a seat in what?", "Shame", "The market", "The dust"],
+    extreme: ["The liar against the Prophet ﷺ, on purpose, makes his place where?", "Among the poor", "Among the hypocrites only", "Far from Madinah"]
+  },
+  "Kulayb heard Abu Hurairah start with the warning.": {
+    answer: "True",
+    harder: "Siyar 2/603: Kulayb heard Abu Hurairah begin with: whoever lies about me.",
+    expert: "Asim ibn Kulayb's father heard the warning open Abu Hurairah's hadith.",
+    superHard: "Abu Hurairah began his hadith with the warning, as Kulayb heard.",
+    extreme: "Kulayb says Abu Hurairah opened with: let him take his seat in the Fire."
+  },
+  "Where were Abu Hurairah and Ibn Abbas when the man came?": {
+    answer: "With Aishah",
+    harder: ["Siyar 2/607: wa kana inda ____: with whom?", "Umar", "Ibn az-Zubayr", "Marwan"],
+    expert: ["Ibn az-Zubayr sent the man to the two scholars. Where were they?", "In the mosque of Quba", "At al-Aqiq", "In the market"],
+    superHard: ["The hard question found Abu Hurairah and Ibn Abbas at whose house?", "Hafsah's", "Umm Salamah's", "Maymunah's"],
+    extreme: ["Muhammad ibn Iyas went to the two. They sat with whom?", "Ali", "Abu Musa", "Ka'b"]
+  },
+  "Whom did Ibn Abbas ask to answer first?": {
+    answer: "Abu Hurairah",
+    harder: ["Siyar 2/607: afti-hi ya ____: whom did he ask?", "Aishah", "Ibn az-Zubayr", "Ibn Umar"],
+    expert: ["A hard question has come to you, said Ibn Abbas to whom?", "Zayd ibn Thabit", "Jabir", "Anas"],
+    superHard: ["Adh-Dhahabi: even Ibn Abbas showed him respect. Which man?", "Abu Sa'id", "Abu Musa", "Mu'adh"],
+    extreme: ["The scholar of the Quran gave the first word to which Companion?", "Ubayy", "Talhah", "Salman"]
+  },
+  "After Abu Hurairah answered, Ibn Abbas said the same.": {
+    answer: "True",
+    harder: "Siyar 2/607: Ibn Abbas gave the same answer as Abu Hurairah.",
+    expert: "Ibn Abbas agreed with Abu Hurairah's answer to the hard question.",
+    superHard: "Wa qala Ibn Abbas mithlah: Ibn Abbas said the like of it.",
+    extreme: "Ibn Abbas did not differ from Abu Hurairah on that question."
+  },
+  "What did Abu Hurairah ride while standing in as governor of Madinah?": {
+    answer: "A donkey",
+    harder: ["Siyar 2/614: fa-yarkabu ____ bi-bardha'ah: what?", "A horse", "A camel", "A mule"],
+    expert: ["Abu Rafi: the deputy of Madinah rode out on what?", "A grey horse", "A litter", "A she-camel"],
+    superHard: ["With a plain saddle-cloth, what animal carried the deputy amir?", "A Persian horse", "A white mule", "An ox"],
+    extreme: ["The road! The amir has come, he called, riding what?", "A black stallion", "A war horse", "A cart"]
+  },
+  "What was on the donkey's head?": {
+    answer: "A rope of palm fiber",
+    harder: ["Siyar 2/614: khulbatun min ____: of what?", "Silk", "Leather", "Silver"],
+    expert: ["Abu Rafi describes the donkey's simple headgear. What was it?", "A gold chain", "A red cloth", "A brass bell"],
+    superHard: ["The deputy governor's donkey wore what on its head?", "Plumes", "A silk rope", "A jewel"],
+    extreme: ["Khulbah min lif: what is it?", "A tassel of wool", "A woven carpet", "A copper ring"]
+  },
+  "What did he carry through the market as deputy governor?": {
+    answer: "A bundle of firewood",
+    harder: ["Siyar 2/614: yahmilu huzmata ____: of what?", "Grass", "Dates", "Cloth"],
+    expert: ["Tha'labah saw the deputy of Madinah carrying what?", "A sack of flour", "A water skin", "A spear"],
+    superHard: ["In the market, Abu Hurairah carried a load of what?", "Bricks", "Fodder", "Wool"],
+    extreme: ["Make room for the amir, he said, carrying what?", "A basket of fruit", "A bag of salt", "A pot of oil"]
+  },
+  "What did he call out with the firewood on his back?": {
+    answer: "Make room for the amir",
+    harder: ["Siyar 2/614: awsi'u at-tariq li-____: for whom?", "The caliph", "The elder", "The guest"],
+    expert: ["Tha'labah heard what joke from the deputy amir in the market?", "Who will buy?", "Fire for sale", "Help the poor"],
+    superHard: ["Carrying wood, Abu Hurairah asked the crowd to do what?", "Pray for him", "Carry it for him", "Follow him"],
+    extreme: ["With his load, what did the deputy governor call out in jest?", "Here comes the poor man", "Close the shops", "Bring water"]
+  },
+  "Abu Hurairah rode out with guards as governor.": {
+    answer: "False",
+    harder: "Siyar 2/614: Abu Hurairah rode out as deputy with a line of guards.",
+    expert: "As deputy, Abu Hurairah rode a fine horse with a silver bridle.",
+    superHard: "Abu Hurairah had servants carry his firewood as governor.",
+    extreme: "Abu Hurairah never went to the market while in charge of Madinah."
+  },
+  "Where was Abu Hurairah's land, where guests came to him?": {
+    answer: "Al-Aqiq",
+    harder: ["Siyar 2/610: fi ardihi bi-____: where?", "Al-Awali", "Dhul Hulayfah", "Al-Jurf"],
+    expert: ["Humayd ibn Malik sat with him on his land. Where was it?", "Fadak", "Wadi al-Qura", "Tabuk"],
+    superHard: ["The valley of Madinah where Abu Hurairah had land?", "Batha", "Mina", "Arafah"],
+    extreme: ["Guests came to Abu Hurairah at his land in which valley?", "Wadi Fatimah", "Wadi Hunayn", "Wadi Ranuna"]
+  },
+  "What did his mother send out for the guests?": {
+    answer: "Three loaves with oil and salt",
+    harder: ["Siyar 2/610: thalathata aqrasin: with what?", "With honey", "With meat", "With cheese"],
+    expert: ["Humayd carried the dish on his head. What was on it?", "Dates and butter", "A pot of tharid", "Grapes and figs"],
+    superHard: ["Itimina shay'an, said Abu Hurairah. What came out?", "A roasted goat", "Milk and dates", "Barley soup"],
+    extreme: ["The guests at al-Aqiq were served what, by Humayd's report?", "Seven loaves with meat", "Two cups of milk", "Rice and fish"]
+  },
+  "What were the two black things that were once his only food?": {
+    answer: "Dates and water",
+    harder: ["Siyar 2/610: al-aswadayn: what are they?", "Olives and oil", "Figs and raisins", "Bread and dates"],
+    expert: ["Praise Allah who filled us with bread after only what?", "Milk and meat", "Barley and water", "Salt and bread"],
+    superHard: ["Abu Hurairah thanked Allah for bread after years of eating only what?", "Leaves and roots", "Grain and salt", "Locusts"],
+    extreme: ["The two black ones of the Suffah's days: what were they?", "Black grapes and milk", "Coal and bread", "Lentils and onions"]
+  },
+  "Abu Hurairah said sheep are of the animals of what?": {
+    answer: "Paradise",
+    harder: ["Siyar 2/610: min dawabb al-____: of what?", "Prophets", "Earth", "Desert"],
+    expert: ["Be good to your sheep, said Abu Hurairah to Humayd. Why?", "They are sacred", "They bring rain", "They were his own"],
+    superHard: ["Wipe their noses and pray near them, for they are of what?", "The wealth of kings", "The gifts of Yemen", "The poor man's treasure"],
+    extreme: ["Why did Abu Hurairah tell his nephew to care for his flock?", "They are of the Fire's animals", "They are blessed for trade", "They guard the house"]
+  },
+  "He told Humayd to keep his sheep's pen clean and pray near them.": {
+    answer: "True",
+    harder: "Siyar 2/610: Abu Hurairah said: keep their pen clean and pray near them.",
+    expert: "Abu Hurairah told Humayd to wipe his sheep's noses and clean their pen.",
+    superHard: "Ahsin ila ghanamik: Abu Hurairah told his nephew to be kind to sheep.",
+    extreme: "Abu Hurairah said one may pray near the sheep and keep their pen clean."
+  },
+  "What would Abu Hurairah say when a funeral passed?": {
+    answer: "Go now, we are going after you",
+    harder: ["Siyar 2/615: ughdu fa-inna ra'ihun: what did he say?", "Hurry, the grave waits", "Peace on the dead", "Pray for him"],
+    expert: ["Al-Hasan heard what words from Abu Hurairah at a passing funeral?", "Who has died?", "Do not weep", "He has rested"],
+    superHard: ["Morning and evening: what did Abu Hurairah say to a funeral?", "Return home", "We are free of him", "Carry him slowly"],
+    extreme: ["Seeing a bier carried past, Abu Hurairah reminded himself of what?", "His land", "His enemies", "His travels"]
+  },
+  "Who reports Abu Hurairah's words at a funeral?": {
+    answer: "Al-Hasan",
+    harder: ["Siyar 2/615: sami'tu ____ yaqul: who heard it?", "Ata", "Mujahid", "Tawus"],
+    expert: ["Hazm al-Qut'i heard the funeral words from which Tabi'i?", "Ibn Sirin", "Qatadah", "An-Nakha'i"],
+    superHard: ["Which scholar of Basra reports Abu Hurairah's words to the dead?", "Abu al-Aliyah", "Ash-Sha'bi", "Ikrimah"],
+    extreme: ["Go in the morning, we follow: who passes it on?", "Sa'id ibn al-Musayyib", "Urwah", "Nafi"]
+  },
+  "His words reminded people that they too would follow soon.": {
+    answer: "True",
+    harder: "Siyar 2/615: Abu Hurairah told the dead: we are coming after you.",
+    expert: "Abu Hurairah's funeral words said: you go first, we follow.",
+    superHard: "Go in the evening, we go in the morning, said Abu Hurairah.",
+    extreme: "At each funeral, Abu Hurairah reminded himself of his own death."
+  },
+  "What did Abu Hurairah hold on Fridays as he narrated?": {
+    answer: "The two knobs of the minbar",
+    harder: ["Siyar 2/623: fa-yaqbidu ala rummanatay al-____: what?", "Door", "Wall", "Lamp"],
+    expert: ["Standing on Fridays, Abu Hurairah gripped what?", "A palm trunk", "A rope", "His sword"],
+    superHard: ["Rummanatay al-minbar: what did he hold?", "The steps of the minbar", "The cloth of the minbar", "The base of the minbar"],
+    extreme: ["Muhammad ibn Zayd saw him hold what as he told hadith?", "His staff", "A Quran", "A cup"]
+  },
+  "How did Abu Hurairah open his Friday narrating?": {
+    answer: "Abu al-Qasim, the truthful, the believed, told us",
+    harder: ["Siyar 2/623: as-sadiq al-masduq: whose words opened it?", "Umar, the just, told us", "My friend Ubayy told us", "Aishah told us"],
+    expert: ["Before the imam came out, how did Abu Hurairah start each Friday?", "Listen, people of Madinah", "O you who believe", "Peace be upon you"],
+    superHard: ["The truthful, the believed: whom did Abu Hurairah name with that?", "Jibril", "Abu Bakr", "Ibn Mas'ud"],
+    extreme: ["Holding the minbar, Abu Hurairah began with what words?", "I swear I heard", "Write what I say", "This is my last word"]
+  },
+  "When did Abu Hurairah stop and sit down?": {
+    answer: "When the imam's door opened",
+    harder: ["Siyar 2/623: hatta yasma'a fath bab al-maqsurah: when?", "When the sun set", "When the call to Asr came", "When the crowd left"],
+    expert: ["Abu Hurairah kept narrating on Fridays until what?", "Until noon", "Until he tired", "Until the market opened"],
+    superHard: ["The maqsurah door opening for the imam: what did it mean for Abu Hurairah?", "Time to give the khutbah", "Time to leave", "Time to recite"],
+    extreme: ["How did Abu Hurairah know to stop narrating before Jumu'ah?", "The adhan of Fajr", "A bell rang", "The guard told him"]
+  },
+  "Abu Hurairah gave the Friday khutbah himself every week.": {
+    answer: "False",
+    harder: "Siyar 2/623: Abu Hurairah gave the khutbah each Friday from the minbar.",
+    expert: "Abu Hurairah was the Friday imam of Madinah every week.",
+    superHard: "When the imam's door opened, Abu Hurairah climbed the minbar to preach.",
+    extreme: "Abu Hurairah narrated hadith only after the Friday prayer ended."
+  },
+  "To whom did Abu Hurairah read the Quran?": {
+    answer: "Ubayy ibn Ka'b",
+    harder: ["Siyar 2/627: qara'a ala ____: to whom?", "Uthman", "Abu Musa", "Abu ad-Darda"],
+    expert: ["Ad-Dani: Abu Hurairah presented the Quran to which Companion?", "Salim", "Mu'adh", "Abu Zayd"],
+    superHard: ["The master of the reciters taught Abu Hurairah. Who was he?", "Ali", "Ibn Abbas", "Tamim ad-Dari"],
+    extreme: ["Abu Hurairah's own Quran teacher, the reciter of the Ansar?", "Sa'd ibn Ubadah", "Abu Talhah", "Usayd"]
+  },
+  "Which reader of Madinah took the Quran from Abu Hurairah?": {
+    answer: "Al-A'raj",
+    harder: ["Siyar 2/627: akhadha anhu ____ wa Abu Ja'far: who?", "Nafi", "Ibn Kathir", "Abu Amr"],
+    expert: ["Abd ar-Rahman ibn Hurmuz read to Abu Hurairah. By what name is he known?", "Al-A'mash", "Ibn Amir", "Ya'qub"],
+    superHard: ["Abu Ja'far and whom: who read the Quran to Abu Hurairah?", "Qalun", "Warsh", "Shu'bah"],
+    extreme: ["The student of Abu Hurairah in the Quran, known as the lame one?", "Hafs", "Al-Bazzi", "Qunbul"]
+  },
+  "Adh-Dhahabi: in what was Abu Hurairah a leader?": {
+    answer: "The Quran, the Sunnah and fiqh",
+    harder: ["Siyar 2/627: ra'sun fi al-Quran wa fi as-sunnah wa fi ____: what?", "Poetry", "Lineage", "Language"],
+    expert: ["Adh-Dhahabi lists three fields where Abu Hurairah led. Which?", "Hadith, history and poems", "Quran, war and trade", "Fiqh, medicine and tafsir"],
+    superHard: ["In Tadhkirat al-Huffaz and the reciters' book, Abu Hurairah leads in what?", "Rule and war", "Wealth and land", "Riding and shooting"],
+    extreme: ["Ra'sun fi: in which three things was Abu Hurairah a head?", "Fasting, prayer and dhikr", "Arabic, grammar and poetry", "Judging, ruling and taxes"]
+  },
+  "Abu Hurairah knew only hadith and not the Quran.": {
+    answer: "False",
+    harder: "Siyar 2/627: Abu Hurairah never studied the Quran with a teacher.",
+    expert: "Abu Hurairah was a narrator of hadith but no reader of the Quran.",
+    superHard: "No one took the Quran from Abu Hurairah.",
+    extreme: "Adh-Dhahabi says Abu Hurairah was weak in the Quran."
+  },
+  "Abu Hurairah said he did not weep for what?": {
+    answer: "This world",
+    harder: ["Siyar 2/625: ma abki ala ____: for what?", "My life", "My family", "My land"],
+    expert: ["Weeping in illness, Abu Hurairah said: not for your what?", "Your Hajj", "Your houses", "Your gold"],
+    superHard: ["Salm ibn Bashir heard Abu Hurairah say he did not weep for what?", "His youth", "His money", "His sins"],
+    extreme: ["What was Abu Hurairah not sad to leave, by his last words?", "His Quran", "His students", "The Hereafter"]
+  },
+  "What two things made him weep in his last illness?": {
+    answer: "A far journey and little provision",
+    harder: ["Siyar 2/625: bu'du safari wa qillatu ____: what?", "Friends", "Time", "Money"],
+    expert: ["Ibn al-Mubarak's report: why did Abu Hurairah weep at death?", "Pain and fever", "Leaving Madinah", "His debts"],
+    superHard: ["Abu Hurairah wept over the road ahead. What troubled him about it?", "It was dark", "It was cold", "It was crowded"],
+    extreme: ["On his deathbed Abu Hurairah feared what for the journey?", "Losing his way", "Robbers", "Thirst"]
+  },
+  "His slope's way down leads where, he said?": {
+    answer: "To Paradise or the Fire",
+    harder: ["Siyar 2/625: wa mahbituhu ala ____: where?", "To the grave", "To the Bridge", "To the Scales"],
+    expert: ["I have come up a slope, said Abu Hurairah. Its descent leads to what?", "To the sea", "To the market", "To Daws"],
+    superHard: ["Abu Hurairah's picture of death: a climb, and the way down ends where?", "At the Kawthar", "At the gate of Madinah", "At his house"],
+    extreme: ["Mahbit: where does the way down from his slope end?", "At the Ka'bah", "At Uhud", "At the Suffah"]
+  },
+  "He said he was sure which way he would be taken.": {
+    answer: "False",
+    harder: "Siyar 2/625: Abu Hurairah said he knew for sure he would be taken to Paradise.",
+    expert: "Abu Hurairah died certain of where he would go.",
+    superHard: "On his deathbed Abu Hurairah said: I know my end.",
+    extreme: "Abu Hurairah did not weep, for he was sure of Paradise."
+  },
+  "Who visited Abu Hurairah in his last illness and wished him a cure?": {
+    answer: "Marwan",
+    harder: ["Siyar 2/625: dakhala ____ ala Abi Hurairah fi shakwah: who?", "Al-Walid", "Ibn Abbas", "Abu Sa'id"],
+    expert: ["Shafaka Allah, said a visitor to the dying Abu Hurairah. Who?", "Ibn az-Zubayr", "Ibn Umar", "Al-Hasan"],
+    superHard: ["Al-Maqburi tells who came to see Abu Hurairah when he was ill. Who?", "Uthman", "Sa'd", "Ka'b"],
+    extreme: ["Which governor of Madinah visited Abu Hurairah as he lay ill?", "Ziyad", "Mu'awiyah", "Amr ibn al-As"]
+  },
+  "Finish his dua: O Allah, I love to meet You, so...": {
+    answer: "Love to meet me",
+    harder: ["Siyar 2/625: Allahumma inni uhibbu liqa'ak, fa-____: what?", "Heal me", "Give me time", "Forgive them"],
+    expert: ["The dying Abu Hurairah answered the wish for a cure with which dua?", "Keep me in Madinah", "Give me ten more years", "Make me well"],
+    superHard: ["Abu Hurairah's last recorded dua asks Allah for what?", "Ease in pain", "Sons and wealth", "A long life"],
+    extreme: ["Fa-ahbib liqa'i: what does Abu Hurairah ask of Allah?", "Let me return home", "Let me see Daws", "Let me finish my hadith"]
+  },
+  "Abu Hurairah asked Allah for a long life at the end.": {
+    answer: "False",
+    harder: "Siyar 2/625: Abu Hurairah prayed: O Allah, give me more years.",
+    expert: "On his deathbed Abu Hurairah asked to be cured.",
+    superHard: "Abu Hurairah agreed with Marwan's dua for a cure.",
+    extreme: "Abu Hurairah's last dua was for a longer life in Madinah."
+  },
+  "Hisham ibn Urwah: in which year did Abu Hurairah die?": {
+    answer: "Fifty-seven",
+    harder: ["Siyar 2/626: sanata sab'in wa khamsin: which year?", "Forty-seven", "Sixty-seven", "Twenty-seven"],
+    expert: ["Sufyan from Hisham: the year Aishah and Abu Hurairah died?", "Sixty", "Forty-four", "Seventy"],
+    superHard: ["Two years before Mu'awiyah: when did Abu Hurairah die?", "Thirty-five", "Fifty", "Forty"],
+    extreme: ["Ibn al-Madini and others follow Hisham: Abu Hurairah died when?", "Seventy-three", "Thirty-two", "Sixty-one"]
+  },
+  "Who died the same year, says Hisham ibn Urwah?": {
+    answer: "Aishah",
+    harder: ["Siyar 2/626: anna ____ wa Aba Hurairah mata: who?", "Hafsah", "Umm Salamah", "Maymunah"],
+    expert: ["Hisham ibn Urwah pairs Abu Hurairah's death with whose?", "Sa'd", "Ibn Umar", "Abu Musa"],
+    superHard: ["Which Mother of the Believers died in fifty-seven too?", "Sawdah", "Zaynab", "Safiyyah"],
+    extreme: ["Hisham names one other who died in the year Abu Hurairah died. Who?", "Asma bint Abi Bakr", "Umm Habibah", "Juwayriyah"]
+  },
+  "Which two Companions walked with his funeral?": {
+    answer: "Ibn Umar and Abu Sa'id",
+    harder: ["Siyar 2/627: wa shayya'ahu ____: who?", "Anas and Jabir", "Hasan and Husayn", "Ibn Abbas and Zayd"],
+    expert: ["Two Companions of Madinah followed Abu Hurairah's bier. Who?", "Talhah and Sa'd", "Ali and Ammar", "Ubayy and Mu'adh"],
+    superHard: ["Behind the funeral of Abu Hurairah walked which pair?", "Abu Bakr and Umar", "Bilal and Salman", "Ibn Mas'ud and Abu Dharr"],
+    extreme: ["The son of Umar and the son of Malik walked with him. Who are they?", "Ibn Abbas and Anas", "Usamah and Zayd", "Jabir and Ka'b"]
+  },
+  "Where was Abu Hurairah buried?": {
+    answer: "Al-Baqi",
+    harder: ["Siyar 2/627: wa dufina bi-____: where?", "Al-Aqiq", "Dhul Hulayfah", "Quba"],
+    expert: ["The graveyard of Madinah where Abu Hurairah lies?", "Al-Ma'la", "Uhud", "Badr"],
+    superHard: ["After Asr, Abu Hurairah was laid to rest where?", "In his house", "In Daws", "In Makkah"],
+    extreme: ["Al-Walid ibn Utbah led the prayer, then he was buried where?", "In Bahrain", "In al-Jurf", "In Sham"]
+  },
+  "His funeral prayer was after Asr.": {
+    answer: "True",
+    harder: "Siyar 2/627: al-Walid ibn Utbah prayed over Abu Hurairah after Asr.",
+    expert: "Abu Hurairah's funeral prayer was led after the Asr prayer.",
+    superHard: "The governor al-Walid led Abu Hurairah's janazah after Asr.",
+    extreme: "Ba'd al-asr: Abu Hurairah's funeral prayer came after Asr."
+  },
+  "How many hadith are in Abu Hurairah's musnad?": {
+    answer: "5,374",
+    harder: ["Siyar 2/632: khamsatu alafin wa thalathu mi'ah ____: how many?", "5,300", "5,474", "3,574"],
+    expert: ["Adh-Dhahabi counts the hadith in his musnad. How many?", "2,210", "1,286", "7,500"],
+    superHard: ["The musnad of the master of the memorizers holds how many hadith?", "4,000", "8,374", "3,000"],
+    extreme: ["More than five thousand: the exact count of his musnad?", "5,147", "5,734", "4,537"]
+  },
+  "How many of his hadith do al-Bukhari and Muslim both have?": {
+    answer: "326",
+    harder: ["Siyar 2/632: al-muttafaq: how many?", "362", "236", "300"],
+    expert: ["Of 5,374, how many are agreed on by both Sahihs?", "216", "426", "632"],
+    superHard: ["Thalathu mi'atin wa sittatun wa ishrun: what number is that?", "306", "336", "226"],
+    extreme: ["The shared hadith of Abu Hurairah in both Sahihs number?", "98", "191", "516"]
+  },
+  "How many of his hadith are in al-Bukhari alone?": {
+    answer: "93",
+    harder: ["Siyar 2/632: infarada al-Bukhari bi-____: how many?", "39", "73", "113"],
+    expert: ["Al-Bukhari has some of his hadith that Muslim lacks. How many?", "193", "83", "63"],
+    superHard: ["Thalathatun wa tis'una: al-Bukhari alone has how many?", "90", "103", "53"],
+    extreme: ["Five fewer than Muslim alone: how many does al-Bukhari alone have?", "88", "99", "103"]
+  },
+  "How many of his hadith are in Muslim alone?": {
+    answer: "98",
+    harder: ["Siyar 2/632: wa Muslim bi-____: how many?", "89", "108", "68"],
+    expert: ["Muslim alone has some of his hadith that al-Bukhari lacks. How many?", "198", "78", "48"],
+    superHard: ["Thamaniyatun wa tis'una: Muslim alone has how many?", "90", "118", "58"],
+    extreme: ["Five more than al-Bukhari alone: how many does Muslim alone have?", "96", "88", "103"]
+  },
+  "Muslim alone has fewer of his hadith than al-Bukhari alone.": {
+    answer: "False",
+    harder: "Siyar 2/632: Muslim alone has fewer hadith of Abu Hurairah than al-Bukhari alone.",
+    expert: "Al-Bukhari alone has more of Abu Hurairah's hadith than Muslim alone.",
+    superHard: "Muslim alone has 93 of his hadith and al-Bukhari alone 98.",
+    extreme: "Al-Bukhari's own share of his hadith is larger than Muslim's own share."
   }
 };
