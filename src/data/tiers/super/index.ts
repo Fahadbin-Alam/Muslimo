@@ -35,6 +35,7 @@ import { QURAN14_SUPER } from "./quran14Super";
 import { QURAN15_SUPER } from "./quran15Super";
 import { QURAN16_SUPER } from "./quran16Super";
 import { QURAN17_SUPER } from "./quran17Super";
+import { QURAN18_SUPER } from "./quran18Super";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -79,4 +80,5 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...QURAN15_SUPER,
   ...QURAN16_SUPER,
   ...QURAN17_SUPER,
+  ...QURAN18_SUPER,
 };
