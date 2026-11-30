@@ -549,29 +549,58 @@ const ABU_UBAYDAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "amin",
-      title: "The trustworthy one",
-      line: "Every nation has a trustworthy one; ours is Abu Ubaydah.",
-      facts: ["Amin: trustworthy", "He was one of the ten promised Paradise."],
-      source: hadith("bukhari", "3744", "Anas ibn Malik", "Sahih", "Every nation has an amin, a trustworthy one, and the amin of this nation is Abu Ubaydah ibn al-Jarrah."),
-      difficulty: 2,
+      slug: "of-fihr",
+      title: "A man of Fihr",
+      line: "Abu Ubaydah's line meets the Prophet's ﷺ line at Fihr.",
+      facts: ["His own name: Amir", "His clan: Fihr of Quraysh", "One of the first to accept Islam"],
+      source: siyar(1, 6, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi says Abu Ubaydah's line and the Prophet's ﷺ meet in Fihr. The Prophet ﷺ bore witness that he is in Paradise and named him the trustworthy one of the ummah. He has one hadith in Sahih Muslim.", "يجتمع في النسب هو والنبي"),
+      difficulty: 1,
       questions: [
-        { q: "What title did the Prophet ﷺ give Abu Ubaydah?", a: "The trustworthy one of this nation", wrong: ["The sword of Allah", "The first muezzin", "The best reciter"], why: "He called him the amin of this nation." },
-        { q: "What does amin mean?", a: "Trustworthy", wrong: ["Brave", "Rich", "Fast"], why: "Amin: someone you can trust fully." },
-        { q: "Abu Ubaydah is one of the ten given good news of Paradise.", tf: true, why: "Tirmidhi 3747 names him among the ten." }
+        { q: "What was Abu Ubaydah's own name?", a: "Amir ibn Abdullah", wrong: ["Abdullah ibn Amir", "Amr ibn Abdullah", "Ubaydah ibn Amir"], source: siyar(1, 5, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Abu Ubaydah ibn al-Jarrah is Amir ibn Abdullah ibn al-Jarrah, of Fihr of Quraysh, from Makkah. He was one of the first forerunners in Islam.", "عامر بن عبد الله"), why: "Adh-Dhahabi names him Amir ibn Abdullah ibn al-Jarrah." },
+        { q: "Abu Ubaydah's line meets the Prophet's ﷺ line at which forefather?", a: "Fihr", wrong: ["Hashim", "Abd Manaf", "Qusayy"], why: "Adh-Dhahabi says the two lines meet at Fihr." },
+        { q: "Adh-Dhahabi counts Abu Ubaydah among the first forerunners in Islam.", tf: true, source: siyar(1, 5, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Abu Ubaydah ibn al-Jarrah is Amir ibn Abdullah ibn al-Jarrah, of Fihr of Quraysh, from Makkah. He was one of the first forerunners in Islam.", "أحد السابقين الأولين"), why: "He calls him one of the first forerunners." },
+        { q: "How many of Abu Ubaydah's hadiths are in Sahih Muslim, says adh-Dhahabi?", a: "One", wrong: ["Fifteen", "Ten", "None"], why: "Adh-Dhahabi says he has one hadith in Sahih Muslim." }
       ]
     },
     {
-      slug: "najran",
-      title: "Sent to Najran",
-      line: "Najran asked for an honest man; the Prophet ﷺ chose Abu Ubaydah.",
-      facts: ["Every companion hoped to be chosen.", "Najran: a land south of Makkah"],
-      source: hadith("bukhari", "4380", "Hudhaifah", "Sahih", "Najran's leaders asked for a trustworthy man; the Prophet ﷺ said: get up, Abu Ubaydah. This is the trustworthy one of this nation."),
+      slug: "brother-of-abu-talhah",
+      title: "Brothers with Abu Talhah",
+      line: "The Prophet ﷺ made Abu Ubaydah and Abu Talhah brothers.",
+      facts: ["Brotherhood in faith, not by birth", "Abu Talhah was of the Ansar", "Anas reported it"],
+      source: hadith("muslim", "2528", "Anas ibn Malik", "Sahih", "The Messenger of Allah ﷺ made a bond of brotherhood between Abu Ubaydah ibn al-Jarrah and Abu Talhah.", "established fraternity between Abu Ubaida b. Jarrah and Abu Talha"),
+      difficulty: 1,
+      questions: [
+        { q: "Whom did the Prophet ﷺ make Abu Ubaydah's brother in faith?", a: "Abu Talhah", wrong: ["Umar", "Bilal", "Abu Hurayrah"], why: "Anas says he ﷺ joined Abu Ubaydah and Abu Talhah as brothers." },
+        { q: "Who reported the bond between Abu Ubaydah and Abu Talhah?", a: "Anas ibn Malik", wrong: ["Jabir", "Ibn Abbas", "Aishah"], why: "It is Anas's report in Sahih Muslim." },
+        { q: "Abu Ubaydah and Abu Talhah were brothers by birth.", tf: false, why: "The Prophet ﷺ made them brothers in faith." }
+      ]
+    },
+    {
+      slug: "poured-out",
+      title: "When wine was forbidden",
+      line: "Anas poured out their date drink when wine was forbidden.",
+      facts: ["Anas was serving the drink", "With him: Abu Talhah and Ubayy", "They obeyed at once"],
+      source: hadith("bukhari", "5582", "Anas ibn Malik", "Sahih", "Anas was serving Abu Ubaydah, Abu Talhah and Ubayy ibn Ka'b a drink of dates. A man came and said: wine has been forbidden. Abu Talhah said: get up, Anas, and pour it out.", "a drink prepared from ripe and unripe dates"),
+      difficulty: 2,
+      questions: [
+        { q: "Anas was serving a drink to Abu Ubaydah and which two men?", a: "Abu Talhah and Ubayy ibn Ka'b", wrong: ["Abu Bakr and Umar", "Bilal and Salman", "Khalid and Amr"], why: "Anas served Abu Ubaydah, Abu Talhah and Ubayy ibn Ka'b." },
+        { q: "What news did a man bring while they drank?", a: "Wine had been forbidden", wrong: ["An army was coming", "Rain had fallen", "A caravan had come"], why: "He said: alcoholic drinks have been forbidden." },
+        { q: "What was done with the drink?", a: "It was poured out", wrong: ["They finished it", "It was sold", "It was kept for later"], why: "Abu Talhah said: get up, Anas, and pour it out." },
+        { q: "They waited to ask questions before pouring the drink out.", tf: false, why: "Abu Talhah told Anas at once to pour it out." }
+      ]
+    },
+    {
+      slug: "gave-up-the-command",
+      title: "He gave up the command",
+      line: "At Dhat as-Salasil, Abu Ubaydah handed the command to Amr.",
+      facts: ["Abu Bakr and Umar were in his group", "Amr said: you came to help me", "He followed the Prophet's ﷺ order"],
+      source: siyar(1, 9, "Abu Ubaydah ibn al-Jarrah", "Musa ibn Uqbah: Amr ibn al-As asked for help at Dhat as-Salasil. The Prophet ﷺ sent leading Muhajirun, Abu Bakr and Umar among them, under Abu Ubaydah. Amr said: I am your leader. Abu Ubaydah, gentle and keeping to the Prophet's ﷺ order, handed the command to Amr.", "فسلم الإمارة لعمرو"),
       difficulty: 3,
       questions: [
-        { q: "What kind of man did the people of Najran ask for?", a: "A trustworthy, honest man", wrong: ["A strong fighter", "A rich trader", "A poet"], why: "They wanted only an honest man." },
-        { q: "How did the companions feel before he chose?", a: "Each hoped to be chosen", wrong: ["No one wanted to go", "They were scared", "They did not care"], why: "Everyone wished for that honor." },
-        { q: "Whom did the Prophet ﷺ send?", a: "Abu Ubaydah", wrong: ["Khalid", "Umar", "Bilal"], why: "He said: get up, O Abu Ubaydah." }
+        { q: "At Dhat as-Salasil, whose army did Abu Ubaydah bring help to?", a: "Amr ibn al-As", wrong: ["Khalid ibn al-Walid", "Zayd ibn Harithah", "Usamah ibn Zayd"], source: siyar(1, 8, "Abu Ubaydah ibn al-Jarrah", "Musa ibn Uqbah: the raid of Amr ibn al-As is the raid of Dhat as-Salasil, on the edges of Sham. Amr feared that side and asked the Prophet ﷺ for help.", "غزوة عمرو بن العاص هي غزوة ذات السلاسل"), why: "It was Amr ibn al-As's raid, and he asked for help." },
+        { q: "Which two great men were in Abu Ubaydah's group of helpers?", a: "Abu Bakr and Umar", wrong: ["Talhah and Zubayr", "Khalid and Bilal", "Sa'd and Sa'id"], why: "He ﷺ called up Abu Bakr and Umar among the leading Muhajirun." },
+        { q: "When Amr said 'I am your leader', what did Abu Ubaydah do?", a: "Handed him the command", wrong: ["Argued with him", "Went back to Madinah", "Split the army"], why: "He handed the command over to Amr." },
+        { q: "Adh-Dhahabi's source calls Abu Ubaydah good-natured and gentle.", tf: true, why: "He was a man of good character and soft nature." }
       ]
     },
     {
@@ -589,6 +618,220 @@ const ABU_UBAYDAH: DeepUnit = {
       ]
     },
     {
+      slug: "one-date-a-day",
+      title: "One date a day",
+      line: "Abu Ubaydah shared out one date a day to each man.",
+      facts: ["A bag of dates was all their food", "The sea gave them al-Anbar", "He saw them as sent in Allah's path"],
+      source: hadith("muslim", "1935", "Jabir ibn Abdullah", "Sahih", "Jabir: the Prophet ﷺ sent us under Abu Ubaydah with a bag of dates. Abu Ubaydah gave each of us one date a day. The sea gave us a huge creature called al-Anbar. Abu Ubaydah said: it is dead. Then he said: no, we were sent by the Messenger of Allah ﷺ in Allah's path and you are in need, so eat.", "Abu Ubaida gave each of us one date (everyday)"),
+      difficulty: 3,
+      questions: [
+        { q: "How many dates did Abu Ubaydah give each man a day?", a: "One", wrong: ["Three", "Ten", "Seven"], why: "Jabir says: Abu Ubaydah gave each of us one date." },
+        { q: "Finding the sea creature dead, why did Abu Ubaydah still say eat?", a: "They were in Allah's path and in need", wrong: ["It was still fresh", "He was too hungry to care", "Others had eaten first"], why: "He said: we were sent in Allah's path and you are in need, so eat." },
+        { q: "How many men sat inside the creature's eye socket?", a: "Thirteen", wrong: ["Three", "Thirty", "Three hundred"], why: "Abu Ubaydah made thirteen men sit in its eye socket." },
+        { q: "What did he ﷺ call the creature when they told him?", a: "Provision Allah brought out for you", wrong: ["Something to leave alone", "A test of patience", "Food only for the poor"], why: "He ﷺ said: that was provision Allah brought out for you." }
+      ]
+    },
+    {
+      slug: "riding-into-makkah",
+      title: "Riding into Makkah",
+      line: "At Makkah's opening, Abu Ubaydah was one of three on the horses.",
+      facts: ["The other two: Zubayr and Khalid", "Whoever entered his house was safe", "Quraysh then pledged on Islam"],
+      source: hadith("abudawud", "3024", "Abu Hurayrah", "Sahih", "When the Prophet ﷺ entered Makkah he put az-Zubayr, Abu Ubaydah and Khalid ibn al-Walid on the horses. He said: whoever enters a house is safe, whoever throws down his weapon is safe. Then the people pledged to him on Islam.", "he left Al Zubair bin Al Awwam, Abu ‘Ubaidah bin Al Jarrah and Khalid bin Al Walid on the horses"),
+      difficulty: 2,
+      questions: [
+        { q: "Entering Makkah, he ﷺ put Abu Ubaydah on the horses with which two?", a: "Zubayr and Khalid", wrong: ["Hamzah and Ali", "Abu Bakr and Umar", "Sa'd and Talhah"], why: "He ﷺ put az-Zubayr, Abu Ubaydah and Khalid on the horses." },
+        { q: "On the day Makkah opened, who did he ﷺ say was safe?", a: "Whoever entered a house", wrong: ["Only those in the Ka'bah", "No one of Quraysh", "Only the old"], why: "He ﷺ said: he who enters a house is safe." },
+        { q: "Whom did he ﷺ tell to call the Ansar that day?", a: "Abu Hurayrah", wrong: ["Bilal", "Abu Ubaydah", "Anas"], why: "He ﷺ said: Abu Hurayrah, call the Ansar." }
+      ]
+    },
+    {
+      slug: "wealth-of-bahrain",
+      title: "The wealth from Bahrain",
+      line: "Abu Ubaydah brought the jizyah of Bahrain back to Madinah.",
+      facts: ["Al-Ala al-Hadrami governed Bahrain", "The Ansar came to Fajr that day", "He ﷺ feared the world, not poverty"],
+      source: hadith("bukhari", "3158", "Amr ibn Awf", "Sahih", "The Prophet ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah. The Ansar heard he had come and prayed Fajr with the Prophet ﷺ. He smiled and said: rejoice. By Allah, it is not poverty I fear for you, but that the world opens to you as it did to those before you, and you compete for it.", "to Bahrain to collect the Jizya"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did he ﷺ send Abu Ubaydah to collect the jizyah?", a: "Bahrain", wrong: ["Yemen", "Najran", "Khaybar"], why: "He ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah." },
+        { q: "Who was governor of Bahrain when Abu Ubaydah was sent?", a: "Al-Ala ibn al-Hadrami", wrong: ["Mu'adh ibn Jabal", "Khalid ibn al-Walid", "Abu Musa"], why: "He ﷺ had made al-Ala ibn al-Hadrami its governor." },
+        { q: "Hearing Abu Ubaydah had come, which prayer did the Ansar come to?", a: "Fajr", wrong: ["Isha", "Jumu'ah", "Asr"], why: "They came to the morning prayer with him ﷺ." },
+        { q: "What did he ﷺ say he feared for them, more than poverty?", a: "The world opening to them", wrong: ["Hunger", "Their enemies", "Long journeys"], source: hadith("bukhari", "3158", "Amr ibn Awf", "Sahih", "The Prophet ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah. The Ansar heard he had come and prayed Fajr with the Prophet ﷺ. He smiled and said: rejoice. By Allah, it is not poverty I fear for you, but that the world opens to you as it did to those before you, and you compete for it.", "I am not afraid of your poverty"), why: "He ﷺ said: I am not afraid of your poverty, but of a life of plenty." }
+      ]
+    },
+    {
+      slug: "najran",
+      title: "Sent to Najran",
+      line: "Najran asked for an honest man; the Prophet ﷺ chose Abu Ubaydah.",
+      facts: ["Every companion hoped to be chosen.", "Najran: a land south of Makkah"],
+      source: hadith("bukhari", "4380", "Hudhaifah", "Sahih", "Najran's leaders asked for a trustworthy man; the Prophet ﷺ said: get up, Abu Ubaydah. This is the trustworthy one of this nation."),
+      difficulty: 3,
+      questions: [
+        { q: "What kind of man did the people of Najran ask for?", a: "A trustworthy, honest man", wrong: ["A strong fighter", "A rich trader", "A poet"], why: "They wanted only an honest man." },
+        { q: "How did the companions feel before he chose?", a: "Each hoped to be chosen", wrong: ["No one wanted to go", "They were scared", "They did not care"], why: "Everyone wished for that honor." },
+        { q: "Whom did the Prophet ﷺ send?", a: "Abu Ubaydah", wrong: ["Khalid", "Umar", "Bilal"], why: "He said: get up, O Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "teacher-for-yemen",
+      title: "A teacher for Yemen",
+      line: "Asked for a teacher, he ﷺ took Abu Ubaydah by the hand.",
+      facts: ["Yemen asked for the Sunnah and Islam", "Anas reported it", "He called him the trusted one"],
+      source: hadith("muslim", "2419", "Anas ibn Malik", "Sahih", "The people of Yemen came and said: send with us a man to teach us the Sunnah and Islam. He ﷺ took Abu Ubaydah by the hand and said: this is the trusted one of this ummah.", "caught hold of the hand of Ubaida"),
+      difficulty: 2,
+      questions: [
+        { q: "Which people asked for a man to teach them the Sunnah and Islam?", a: "The people of Yemen", wrong: ["The people of Persia", "The people of Ta'if", "The people of Egypt"], why: "Anas says the people of Yemen came and asked." },
+        { q: "What did he ﷺ do when they asked for a teacher?", a: "Took Abu Ubaydah by the hand", wrong: ["Sent them a letter", "Went with them himself", "Sent Bilal"], why: "He ﷺ took hold of Abu Ubaydah's hand." },
+        { q: "Holding his hand, what did he ﷺ call Abu Ubaydah?", a: "The man of trust of this ummah", wrong: ["The sword of Allah", "The best reciter", "The first muezzin"], why: "He ﷺ said: he is the man of trust of this ummah." }
+      ]
+    },
+    {
+      slug: "amin",
+      title: "The trustworthy one",
+      line: "Every nation has a trustworthy one; ours is Abu Ubaydah.",
+      facts: ["Amin: trustworthy", "He was one of the ten promised Paradise."],
+      source: hadith("bukhari", "3744", "Anas ibn Malik", "Sahih", "Every nation has an amin, a trustworthy one, and the amin of this nation is Abu Ubaydah ibn al-Jarrah."),
+      difficulty: 2,
+      questions: [
+        { q: "What title did the Prophet ﷺ give Abu Ubaydah?", a: "The trustworthy one of this nation", wrong: ["The sword of Allah", "The first muezzin", "The best reciter"], why: "He called him the amin of this nation." },
+        { q: "What does amin mean?", a: "Trustworthy", wrong: ["Brave", "Rich", "Fast"], why: "Amin: someone you can trust fully." },
+        { q: "Abu Ubaydah is one of the ten given good news of Paradise.", tf: true, why: "Tirmidhi 3747 names him among the ten." }
+      ]
+    },
+    {
+      slug: "most-beloved",
+      title: "Most loved, after two",
+      line: "Aishah: after Abu Bakr and Umar, the most loved was Abu Ubaydah.",
+      facts: ["Abdullah ibn Shaqiq asked her", "Then she said no more", "Muslim 2385 gives the same order"],
+      source: hadith("tirmidhi", "3657", "Abdullah ibn Shaqiq", "Sahih", "I asked Aishah: which Companions were most beloved to the Messenger of Allah ﷺ? She said: Abu Bakr. I said: then who? She said: Umar. I said: then who? She said: Abu Ubaydah ibn al-Jarrah. Then she was silent.", "Then she was silent"),
+      difficulty: 3,
+      questions: [
+        { q: "Asked who was most loved by the Prophet ﷺ, whom did Aishah name third?", a: "Abu Ubaydah", wrong: ["Khalid", "Salman", "Bilal"], why: "She said: Abu Bakr, then Umar, then Abu Ubaydah." },
+        { q: "What did Aishah do after naming Abu Ubaydah?", a: "She was silent", wrong: ["She named many more", "She laughed", "She asked why"], why: "Abdullah ibn Shaqiq says: then she was silent." },
+        { q: "In Muslim 2385, whom did Aishah name as his ﷺ choice after Umar?", a: "Abu Ubaydah", wrong: ["Khalid", "Mu'adh", "Sa'd"], source: hadith("muslim", "2385", "Ibn Abi Mulaykah", "Sahih", "Aishah was asked whom the Prophet ﷺ would have named to follow him, had he named anyone. She said: Abu Bakr; then Umar; then Abu Ubaydah ibn al-Jarrah. Then she said no more.", "She said: Abu `Ubaida b. al-Jarrah"), why: "She said: Abu Bakr, then Umar, then Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "excellent-man",
+      title: "What an excellent man",
+      line: "He ﷺ said: what an excellent man is Abu Ubaydah ibn al-Jarrah.",
+      facts: ["Abu Hurayrah reported it", "Abu Bakr and Umar are named first", "Mu'adh and Usayd are named too"],
+      source: hadith("tirmidhi", "3795", "Abu Hurayrah", "Sahih", "The Messenger of Allah ﷺ said: what an excellent man is Abu Bakr, what an excellent man is Umar, what an excellent man is Abu Ubaydah ibn al-Jarrah, and he named Usayd, Thabit ibn Qays, Mu'adh ibn Jabal and Mu'adh ibn Amr.", "Al-Jarrah, what an excellent man is Usaid bin Hudair"),
+      difficulty: 2,
+      questions: [
+        { q: "In Tirmidhi 3795, who is named right after Abu Bakr and Umar?", a: "Abu Ubaydah", wrong: ["Uthman", "Usayd ibn Hudayr", "Mu'adh ibn Jabal"], why: "He ﷺ said: what an excellent man is Abu Ubaydah, third in the list." },
+        { q: "Who reported 'what an excellent man is Abu Ubaydah'?", a: "Abu Hurayrah", wrong: ["Anas", "Aishah", "Jabir"], why: "It is Abu Hurayrah's report in Tirmidhi." },
+        { q: "In the same hadith, Mu'adh ibn Jabal is praised as well.", tf: true, why: "He ﷺ also said: what an excellent man is Mu'adh ibn Jabal." }
+      ]
+    },
+    {
+      slug: "one-of-these-two",
+      title: "One of these two",
+      line: "At the Saqifah, Abu Bakr put forward Umar or Abu Ubaydah.",
+      facts: ["The Saqifah of Banu Sa'idah", "Umar pledged to Abu Bakr instead", "Then the people pledged too"],
+      source: hadith("bukhari", "3668", "Aishah", "Sahih", "At the Saqifah, Abu Bakr said: choose Umar or Abu Ubaydah ibn al-Jarrah as your ruler. Umar said: no, we pledge to you, for you are our chief, the best of us and the most loved of us by the Messenger of Allah ﷺ. Umar took his hand and pledged, and the people pledged.", "bin Al-Jarrah as your ruler"),
+      difficulty: 3,
+      questions: [
+        { q: "At the Saqifah, which two men did Abu Bakr put forward?", a: "Umar and Abu Ubaydah", wrong: ["Khalid and Amr", "Sa'd and Talhah", "Bilal and Salman"], why: "He said: elect either Umar or Abu Ubaydah." },
+        { q: "What did Umar say to Abu Bakr instead?", a: "We pledge to you", wrong: ["Choose Abu Ubaydah", "Let us wait a year", "Let the Ansar choose"], why: "Umar said: no, we pledge to you, for you are our chief." },
+        { q: "Abu Bakr said at the Saqifah: I am pleased for you with one of two men.", tf: true, source: siyar(1, 8, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: when the Messenger of Allah ﷺ died, Abu Bakr said at the Saqifah of Banu Sa'idah: I am pleased for you with one of these two men, Umar and Abu Ubaydah.", "قد رضيت لكم أحد هذين الرجلين"), why: "He said: I am pleased for you with one of these two: Umar and Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "sent-to-sham",
+      title: "Sent to Sham",
+      line: "Abu Bakr sent Abu Ubaydah to lead in Sham in year 13.",
+      facts: ["First he looked after the Muslims' wealth", "Umar made the first treasury", "Umar then made him leader of all"],
+      source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the Muslims' wealth, then sent him to Sham as a leader in the year 13. That year Umar became caliph, removed Khalid and made Abu Ubaydah leader.", "ثم وجهه أبو بكر إلى الشام سنة ثلاث عشرة أميرا"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Bakr first put Abu Ubaydah in charge of?", a: "The Muslims' wealth", wrong: ["The adhan", "Building the masjid", "The Hajj"], source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the treasury. Adh-Dhahabi: he means the Muslims' wealth, for there was no treasury house yet; the first to set one up was Umar.", "وقد كان أبو بكر ولى أبا عبيدة بيت المال"), why: "Khalifah says Abu Bakr put him over the treasury, the Muslims' wealth." },
+        { q: "Who first set up a treasury house, adh-Dhahabi says?", a: "Umar", wrong: ["Abu Bakr", "Abu Ubaydah", "Uthman"], source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the treasury. Adh-Dhahabi: he means the Muslims' wealth, for there was no treasury house yet; the first to set one up was Umar.", "فأول من اتخذه عمر"), why: "Adh-Dhahabi says: the first to set one up was Umar." },
+        { q: "In which year did Abu Bakr send Abu Ubaydah to Sham?", a: "The year 13", wrong: ["The year 8", "The year 18", "The year 21"], why: "Khalifah says he sent him as a leader in the year 13." }
+      ]
+    },
+    {
+      slug: "khalid-held-back",
+      title: "Khalid would not go ahead",
+      line: "Khalid would not lead the prayer ahead of Abu Ubaydah.",
+      facts: ["At the siege of Damascus", "Jabir was in Khalid's army", "Khalid recalled the amin hadith"],
+      source: siyar(1, 12, "Abu Ubaydah ibn al-Jarrah", "Jabir: I was in Khalid's army sent to help Abu Ubaydah at the siege of Damascus. Abu Ubaydah said to Khalid: go forward and lead the prayer, you have more right, for you came to help me. Khalid said: I would not go ahead of a man of whom I heard the Messenger of Allah ﷺ say: every nation has a trusted one, and the trusted one of this nation is Abu Ubaydah.", "ما كنت لأتقدم رجلا"),
+      difficulty: 3,
+      questions: [
+        { q: "At Damascus, what did Abu Ubaydah ask Khalid to do?", a: "Lead the prayer", wrong: ["Take the army home", "Write to Umar", "Open the gate"], why: "He said: go forward and lead the prayer." },
+        { q: "Why did Khalid refuse to go ahead of Abu Ubaydah?", a: "He was the trusted one of the ummah", wrong: ["He was older", "He was ill", "Umar had forbidden it"], why: "Khalid recalled: the trusted one of this nation is Abu Ubaydah." },
+        { q: "Which Companion, in Khalid's army, reports this?", a: "Jabir", wrong: ["Anas", "Ibn Umar", "Abu Hurayrah"], why: "Jabir says: I was in the army with Khalid." }
+      ]
+    },
+    {
+      slug: "kept-it-hidden",
+      title: "He kept the letter hidden",
+      line: "Made leader of all, Abu Ubaydah hid it until Damascus opened.",
+      facts: ["Gentle and patient, says adh-Dhahabi", "Damascus opened by his hand", "He led the Muslims at Yarmuk"],
+      source: siyar(1, 21, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Umar removed Khalid and set Abu Ubaydah over all. The letter of command came, and he hid it for a while, all from his religion, gentleness and patience. Damascus was opened by his hand.", "فجاءه التقليد، فكتمه مدة"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu Ubaydah do when Umar's letter of command came?", a: "Hid it for a while", wrong: ["Read it to all", "Sent it back", "Gave it to Khalid"], why: "Adh-Dhahabi says: the letter came, and he hid it for a while." },
+        { q: "Adh-Dhahabi says this came from his religion, gentleness and what?", a: "Patience", wrong: ["Fear", "Pride", "Shyness"], why: "All of this was from his religion, his gentleness and his patience." },
+        { q: "Which gate of Damascus opened to Abu Ubaydah in peace?", a: "Al-Jabiyah gate", wrong: ["The east gate", "The Yemen gate", "The Makkah gate"], source: siyar(1, 22, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: the Romans opened the Jabiyah gate to Abu Ubaydah in peace, while Khalid took the city by force from the east gate; Abu Ubaydah kept the peace terms. Then Abu Ubaydah was the head of Islam at Yarmuk.", "ففتحوا له باب الجابية صلحا"), why: "They opened the Jabiyah gate to him in peace; Khalid came in from the east gate." },
+        { q: "At which battle was Abu Ubaydah the head of the Muslims?", a: "Yarmuk", wrong: ["Qadisiyyah", "Mu'tah", "Nahawand"], source: siyar(1, 22, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: the Romans opened the Jabiyah gate to Abu Ubaydah in peace, while Khalid took the city by force from the east gate; Abu Ubaydah kept the peace terms. Then Abu Ubaydah was the head of Islam at Yarmuk.", "ثم كان أبو عبيدة رأس الإسلام يوم وقعة اليرموك"), why: "Adh-Dhahabi says he was the head of Islam on the day of Yarmuk." }
+      ]
+    },
+    {
+      slug: "two-eases",
+      title: "No hardship beats two eases",
+      line: "Umar wrote to Abu Ubaydah: no hardship beats two eases.",
+      facts: ["Abu Ubaydah was besieged in Sham", "Umar quoted Al Imran 200", "He answered with Al-Hadid 20"],
+      source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Zayd ibn Aslam from his father: Umar heard Abu Ubaydah was besieged in Sham. He wrote: no hardship comes to a believer but Allah brings relief after it, and one hardship will not beat two eases. Abu Ubaydah wrote back: Allah says, know that the life of this world is but play and amusement.", "وإنه لا يغلب عسر يسرين"),
+      difficulty: 4,
+      questions: [
+        { q: "Umar wrote: one hardship will never beat how many eases?", a: "Two", wrong: ["Three", "Seven", "Ten"], why: "He wrote: one hardship will not overcome two eases." },
+        { q: "What ayah did Abu Ubaydah send back to Umar?", a: "This world is but play and amusement", wrong: ["Allah is with the patient", "Help is near", "Fight in Allah's way"], why: "He wrote back with Al-Hadid 20: the life of this world is play and amusement." },
+        { q: "What did Umar then tell the people of Madinah?", a: "Long for jihad", wrong: ["Go to your homes", "Send your money", "Pray for rain"], source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Umar took Abu Ubaydah's letter and read it on the pulpit. He said: people of Madinah, Abu Ubaydah is hinting at you, or at me: long for jihad.", "ارغبوا في الجهاد"), why: "He said: Abu Ubaydah is hinting at you; long for jihad." },
+        { q: "Umar read Abu Ubaydah's letter out on the pulpit.", tf: true, source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Umar took Abu Ubaydah's letter and read it on the pulpit. He said: people of Madinah, Abu Ubaydah is hinting at you, or at me: long for jihad.", "فقرأه على المنبر"), why: "Umar went out with the letter and read it on the pulpit." }
+      ]
+    },
+    {
+      slug: "empty-house",
+      title: "The governor's empty house",
+      line: "Umar wept to see the governor of Sham's home almost empty.",
+      facts: ["A felt mat, a bowl and a waterskin", "A few dry pieces of bread", "Enough to reach the midday rest"],
+      source: siyar(1, 17, "Abu Ubaydah ibn al-Jarrah", "Ibn Umar: when Umar came to Sham he went to Abu Ubaydah's house and saw only a felt mat, a bowl and a waterskin. Abu Ubaydah brought out a few dry pieces of bread, and Umar wept. Umar said: the world has changed all of us except you, Abu Ubaydah.", "غيرتنا الدنيا كلنا، غيرك يا أبا عبيدة"),
+      difficulty: 3,
+      questions: [
+        { q: "What food did Abu Ubaydah bring out for Umar?", a: "A few dry pieces of bread", wrong: ["A roasted lamb", "Dates and milk", "Meat and broth"], why: "He took a few dry pieces of bread from a basket." },
+        { q: "What did Umar say the world had done to all of them but Abu Ubaydah?", a: "Changed them", wrong: ["Made them rich", "Made them weak", "Forgotten them"], why: "He said: the world has changed all of us except you." },
+        { q: "What did Abu Ubaydah say was enough for him?", a: "What gets us to the midday rest", wrong: ["A house in Damascus", "A full storeroom", "A fine horse"], why: "He said: enough for you is what gets you to the midday rest." },
+        { q: "In Urwah's report, what did Umar see in Abu Ubaydah's house?", a: "His sword, shield and saddle", wrong: ["Gold and silver", "Silk cushions", "Many servants"], source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Urwah: Umar came to Sham and asked: where is my brother Abu Ubaydah? He came on a camel led by a rope, and Umar went with him to his home. He saw nothing in it but his sword, his shield and his saddle.", "فلم ير في بيته إلا سيفه وترسه ورحله"), why: "He saw nothing in his house but his sword, shield and saddle." }
+      ]
+    },
+    {
+      slug: "shared-it-out",
+      title: "Shared out at once",
+      line: "Umar sent Abu Ubaydah money, and he shared it all out.",
+      facts: ["Umar told the messenger to watch", "Mu'adh did the same", "Umar praised Allah for such men"],
+      source: siyar(1, 17, "Abu Ubaydah ibn al-Jarrah", "Malik: Umar sent Abu Ubaydah four thousand, or four hundred dinars, and told the messenger: see what he does with it. Abu Ubaydah shared it out. Umar sent the like to Mu'adh, and he shared it out too. Umar said: praise be to Allah, who put in Islam people who do this.", "فقسمها أبو عبيدة"),
+      difficulty: 3,
+      questions: [
+        { q: "Sending money to Abu Ubaydah, what did Umar tell the messenger?", a: "See what he does with it", wrong: ["Bring it back", "Give it to his wife", "Hide it"], why: "He said: see what he does with it." },
+        { q: "What did Abu Ubaydah do with Umar's money?", a: "Shared it out", wrong: ["Built a house", "Saved it", "Sent it back"], why: "Malik says: Abu Ubaydah shared it out." },
+        { q: "Who was sent the same money next, and shared it out too?", a: "Mu'adh", wrong: ["Khalid", "Amr ibn al-As", "Yazid"], why: "Umar sent the like to Mu'adh, and he shared it out." },
+        { q: "What did Umar say on hearing what they did?", a: "Praise Allah who put such men in Islam", wrong: ["They should have saved it", "I will send no more", "Bring it to me"], why: "He said: praise be to Allah, who put in Islam people who do this." }
+      ]
+    },
+    {
+      slug: "clean-clothes",
+      title: "Clean clothes, stained faith",
+      line: "Abu Ubaydah: many a man has clean clothes and stained faith.",
+      facts: ["He said it walking through the camp", "Wipe old sins with new good deeds", "Taqwa, not tribe, makes one better"],
+      source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Imran ibn Nimran: Abu Ubaydah would walk through the camp saying: many a man whitens his clothes and soils his religion; many a man honours himself while he disgraces it. Hurry to wipe out old bad deeds with new good deeds.", "ألا رب مبيض لثيابه، مدنس لدينه"),
+      difficulty: 4,
+      questions: [
+        { q: "Abu Ubaydah warned of a man who whitens his clothes but does what?", a: "Soils his religion", wrong: ["Skips his meals", "Loses his horse", "Forgets his family"], why: "He said: many whiten their clothes and soil their religion." },
+        { q: "What did he tell the army to wipe old bad deeds with?", a: "New good deeds", wrong: ["Tears", "Fasting only", "Gold"], why: "He said: hurry to wipe old bad deeds with new good deeds." },
+        { q: "Abu Ubaydah said: whoever beats me in taqwa, I wish I were in his what?", a: "Skin", wrong: ["House", "Army", "Place in the row"], source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Thabit al-Bunani: Abu Ubaydah said: people, I am a man of Quraysh, and there is none of you, red or black, who beats me in taqwa but I wish I were in his skin.", "إلا وددت أني في مسلاخه"), why: "He said: red or black, whoever beats me in taqwa, I wish I were in his skin." }
+      ]
+    },
+    {
       slug: "decree",
       title: "From decree to decree",
       line: "Umar to Abu Ubaydah: we go from Allah's decree to His decree.",
@@ -599,6 +842,48 @@ const ABU_UBAYDAH: DeepUnit = {
         { q: "Why did Umar decide not to enter Sham?", a: "A sickness had spread there", wrong: ["The roads were closed", "It was winter", "He was ill"], why: "An epidemic broke out in Sham." },
         { q: "What did Abu Ubaydah ask Umar?", a: "Are you running from Allah's decree?", wrong: ["Why are you late?", "Who will lead us?", "Where is the army?"], why: "He questioned turning back." },
         { q: "What was Umar's answer?", a: "From Allah's decree to Allah's decree", wrong: ["Decree does not matter", "We will never return", "We will fight it"], why: "Taking care is also by Allah's decree." }
+      ]
+    },
+    {
+      slug: "with-his-soldiers",
+      title: "I will not leave my soldiers",
+      line: "In the plague, Abu Ubaydah would not leave his soldiers.",
+      facts: ["Umar wrote: come to me quickly", "He knew Umar wanted to save him", "Umar wept on reading his reply"],
+      source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Tariq ibn Shihab: in the plague Umar wrote to Abu Ubaydah: a need has come up and I cannot do without you, so come to me quickly. Abu Ubaydah said: I know what the Commander of the Believers needs; he wants to keep alive one who will not stay. He wrote: I am in one of the armies of the Muslims and I will not keep myself away from them.", "يريد أن يستبقي من ليس بباق"),
+      difficulty: 4,
+      questions: [
+        { q: "In the plague, what did Umar write to Abu Ubaydah?", a: "Come to me quickly", wrong: ["Send me the army", "Stay where you are", "Make peace with Rome"], why: "He wrote: I have a need for you, so come to me quickly." },
+        { q: "What did Abu Ubaydah understand Umar really wanted?", a: "To keep him alive", wrong: ["To punish him", "To give him wealth", "To make him caliph"], why: "He said: he wants to keep alive one who will not stay." },
+        { q: "Why would Abu Ubaydah not leave Sham in the plague?", a: "He was one of the army", wrong: ["He was too ill", "He feared Umar", "Rome blocked the road"], source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah wrote: I am in one of the armies of the Muslims and I will not keep myself away from them. Umar read it and wept. He was asked: has Abu Ubaydah died? He said: no, but it is as if he has. Abu Ubaydah died, and the plague lifted.", "لا أرغب بنفسي عنهم"), why: "He wrote: I am in an army of the Muslims and will not keep myself from them." },
+        { q: "Umar wept at the reply. Asked if Abu Ubaydah had died, what did he say?", a: "No, but it is as if he has", wrong: ["Yes, he has died", "No, he will live long", "I do not know"], source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah wrote: I am in one of the armies of the Muslims and I will not keep myself away from them. Umar read it and wept. He was asked: has Abu Ubaydah died? He said: no, but it is as if he has. Abu Ubaydah died, and the plague lifted.", "قال: لا، وكأن قد"), why: "He said: no, but it is as if he has." }
+      ]
+    },
+    {
+      slug: "fasting-is-a-shield",
+      title: "Fasting is a shield",
+      line: "Ill, Abu Ubaydah told his visitors: fasting is a shield.",
+      facts: ["Iyad ibn Ghutayf visited him", "Spending in Allah's way: seven hundred", "Illness wipes away sins"],
+      source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Iyad ibn Ghutayf visited Abu Ubaydah in his illness. He said he heard the Messenger of Allah ﷺ say: whoever spends in Allah's way gets seven hundred; whoever spends on his family or visits the sick gets ten for each good deed; fasting is a shield as long as one does not tear it; and whoever Allah tests in his body, it wipes away his sins.", "من أنفق نفقة فاضلة في سبيل الله، فبسبع مائة"),
+      difficulty: 4,
+      questions: [
+        { q: "Spending in Allah's way is rewarded how many times over, he ﷺ said?", a: "Seven hundred", wrong: ["Ten", "Seventy", "Two"], why: "He ﷺ said: whoever spends in Allah's way, seven hundred." },
+        { q: "Fasting is a shield as long as one does not do what to it?", a: "Tear it", wrong: ["Break it at night", "Tell others of it", "Sleep through it"], source: siyar(1, 20, "Abu Ubaydah ibn al-Jarrah", "The hadith Abu Ubaydah told in his illness ends: fasting is a shield as long as one does not tear it, and whoever Allah tests in his body, it wipes away his sins.", "جنة ما لم يخرقها"), why: "He ﷺ said: fasting is a shield as long as one does not tear it." },
+        { q: "In this hadith, what is a test in one's body?", a: "A wiping away of sins", wrong: ["A punishment only", "A sign of anger", "Bad luck"], source: siyar(1, 20, "Abu Ubaydah ibn al-Jarrah", "The hadith Abu Ubaydah told in his illness ends: fasting is a shield as long as one does not tear it, and whoever Allah tests in his body, it wipes away his sins.", "فهو له حطة"), why: "Whoever Allah tests in his body, it is a wiping away of sins for him." },
+        { q: "Who visited Abu Ubaydah in his illness and reports this?", a: "Iyad ibn Ghutayf", wrong: ["Mu'adh ibn Jabal", "Umar", "Khalid"], why: "Iyad ibn Ghutayf says: I went in to Abu Ubaydah in his illness." }
+      ]
+    },
+    {
+      slug: "plague-of-amwas",
+      title: "The plague of Amwas",
+      line: "Al-Fallas: Abu Ubaydah passed away in year 18, aged fifty-eight.",
+      facts: ["He left Mu'adh in charge", "Amwas: between ar-Ramlah and Jerusalem", "He was fifty-eight"],
+      source: siyar(1, 23, "Abu Ubaydah ibn al-Jarrah", "Al-Fallas: Abu Ubaydah died in the year 18, aged fifty-eight. The plague of Amwas is named after the village of Amwas, between ar-Ramlah and Bayt al-Maqdis.", "توفي أبو عبيدة في سنة ثمان عشرة، وله ثمان وخمسون سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year did Abu Ubaydah die?", a: "The year 18", wrong: ["The year 13", "The year 21", "The year 25"], why: "Al-Fallas says he died in the year 18." },
+        { q: "How old was Abu Ubaydah when he died?", a: "Fifty-eight", wrong: ["Forty", "Seventy-five", "Thirty-five"], why: "He was fifty-eight, al-Fallas says." },
+        { q: "Setting out for Bayt al-Maqdis, whom did he leave in charge?", a: "Mu'adh ibn Jabal", wrong: ["Khalid", "Amr ibn al-As", "Yazid"], source: siyar(1, 23, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah set out from al-Jabiyah to Bayt al-Maqdis to pray, and left Mu'adh ibn Jabal in charge of the people. His end came at Fihl, near Baysan.", "فاستخلف على الناس معاذ بن جبل"), why: "He left Mu'adh ibn Jabal in charge of the people." },
+        { q: "Where is the village that gave the plague of Amwas its name?", a: "Between ar-Ramlah and Jerusalem", wrong: ["Near Makkah", "In Iraq", "In Yemen"], why: "Amwas is between ar-Ramlah and Bayt al-Maqdis." }
       ]
     }
   ]

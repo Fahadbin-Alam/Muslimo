@@ -1585,5 +1585,552 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "As-sahih mawtuhu bil-Madinah, adh-Dhahabi writes of Khalid.",
     superHard: "Adh-Dhahabi prefers Duhaym's word over Abu Ubayd's on where Khalid died.",
     extreme: "Of the two views, Hims or Madinah, adh-Dhahabi judges Madinah to be sound."
+  },
+  // Abu Ubaydah ibn al-Jarrah. His life in order: Siyar A'lam an-Nubala 1/5-23 and the hadith books.
+  // Siyar 1/5-6: his name and family.
+  "What was Abu Ubaydah's own name?": {
+    answer: "Amir ibn Abdullah",
+    harder: ["Siyar 1/5: Abu Ubaydah ibn al-Jarrah's real name was what?", "Amir ibn al-Jarrah", "Abdullah ibn Amir", "Amr ibn Abdullah"],
+    expert: ["Abu Ubaydah is his kunyah. What name did his parents give him?", "Ubaydah ibn Amir", "Abdullah ibn al-Jarrah", "Amr ibn Hilal"],
+    superHard: ["Son of Abdullah, grandson of al-Jarrah: what was Abu Ubaydah called?", "Hilal ibn Abdullah", "Uhayb ibn Abdullah", "Dabbah ibn Abdullah"],
+    extreme: ["Adh-Dhahabi opens Abu Ubaydah's life with his own name. Which?", "Amir ibn Uhayb", "Abdullah ibn Hilal", "Al-Harith ibn Fihr"]
+  },
+  "Abu Ubaydah's line meets the Prophet's ﷺ line at which forefather?": {
+    answer: "Fihr",
+    harder: ["Siyar 1/6: Abu Ubaydah and the Prophet ﷺ meet in the line at whom?", "Kilab", "Murrah", "Ka'b"],
+    expert: ["Al-Fihri, adh-Dhahabi calls him. The two lines join at which forefather?", "Luayy", "Ghalib", "Zuhrah"],
+    superHard: ["Yajtami'u fin-nasab huwa wan-nabiyy ﷺ fi ____: at whom?", "Hashim", "Abd al-Muttalib", "Abd Manaf"],
+    extreme: ["Quraysh all go back to one forefather, where Abu Ubaydah's line meets the Prophet's ﷺ. Who?", "Qusayy", "Zuhrah", "Taym"]
+  },
+  "Adh-Dhahabi counts Abu Ubaydah among the first forerunners in Islam.": {
+    answer: "True",
+    harder: "Siyar 1/5: adh-Dhahabi calls Abu Ubaydah one of the first forerunners.",
+    expert: "Ahad as-sabiqin al-awwalin: adh-Dhahabi says this of Abu Ubaydah.",
+    superHard: "Abu Ubaydah was among the early Muslims, not those who came late.",
+    extreme: "Adh-Dhahabi places Abu Ubaydah with the earliest Muslims of Makkah."
+  },
+  "How many of Abu Ubaydah's hadiths are in Sahih Muslim, says adh-Dhahabi?": {
+    answer: "One",
+    harder: ["Siyar 1/6: Sahih Muslim holds how many hadiths from Abu Ubaydah?", "Two", "Five", "Twenty"],
+    expert: ["Lahu fi Sahih Muslim hadithun ____: how many?", "Three", "Seven", "Twelve"],
+    superHard: ["Musnad Baqi holds fifteen of his hadiths. And Sahih Muslim?", "Fifteen", "Ten", "None"],
+    extreme: ["Abu Ubaydah narrated few hadiths. How many reached Sahih Muslim?", "Four", "Nine", "Thirty"]
+  },
+  // Muslim 2528: brothers in faith.
+  "Whom did the Prophet ﷺ make Abu Ubaydah's brother in faith?": {
+    answer: "Abu Talhah",
+    harder: ["Muslim 2528: Abu Ubaydah was made brother to whom?", "Abu Dujanah", "Abu Ayyub", "Ubayy ibn Ka'b"],
+    expert: ["Akha baynahu wa bayna Abi ____: who was paired with Abu Ubaydah?", "Abu Hurayrah", "Abu Dharr", "Abu Bakr"],
+    superHard: ["Anas served a drink to Abu Ubaydah and his brother in faith, Anas's stepfather. Who?", "Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Usayd ibn Hudayr"],
+    extreme: ["Which Ansari archer of Uhud was Abu Ubaydah's brother in faith?", "Abu Ayyub", "Abu Dujanah", "Abu Musa"]
+  },
+  "Who reported the bond between Abu Ubaydah and Abu Talhah?": {
+    answer: "Anas ibn Malik",
+    harder: ["Muslim 2528: who tells of Abu Ubaydah's brotherhood with Abu Talhah?", "Jabir ibn Abdullah", "Abu Hurayrah", "Abu Sa'id"],
+    expert: ["The servant of the Prophet ﷺ, stepson of Abu Talhah, reports it. Who?", "Ibn Abbas", "Zayd ibn Arqam", "Usamah"],
+    superHard: ["Which young Ansari, who lived in Abu Talhah's house, told of this bond?", "Jabir", "Al-Bara", "Ibn Umar"],
+    extreme: ["The Companion who served him ﷺ for ten years reports the pairing. Who?", "Bilal", "Abu Rafi", "Thawban"]
+  },
+  "Abu Ubaydah and Abu Talhah were brothers by birth.": {
+    answer: "False",
+    harder: "Muslim 2528: Abu Ubaydah and Abu Talhah were born to the same parents.",
+    expert: "Abu Ubaydah of Quraysh and Abu Talhah of the Ansar shared one father.",
+    superHard: "The bond Anas reports between Abu Ubaydah and Abu Talhah was one of blood.",
+    extreme: "A Qurashi of Fihr and an Ansari were brothers from birth, Anas says."
+  },
+  // Bukhari 5582: when wine was forbidden.
+  "Anas was serving a drink to Abu Ubaydah and which two men?": {
+    answer: "Abu Talhah and Ubayy ibn Ka'b",
+    harder: ["Bukhari 5582: Anas served the date drink to Abu Ubaydah and whom?", "Mu'adh and Sa'd", "Ali and Zubayr", "Umar and Uthman"],
+    expert: ["With Abu Ubaydah sat Anas's stepfather and the master reciter. Who were they?", "Abu Ayyub and Zayd", "Usayd and Ubayy", "Abu Talhah and Mu'adh"],
+    superHard: ["At that drink, which two Ansar sat with Abu Ubaydah?", "Sa'd and Usayd", "Abu Ayyub and Abu Dujanah", "Mu'adh and Ubadah"],
+    extreme: ["Muslim 1980 tells it too: with whom did Abu Ubaydah sit drinking?", "Abu Bakr and Umar", "Bilal and Salman", "Khalid and Amr"]
+  },
+  "What news did a man bring while they drank?": {
+    answer: "Wine had been forbidden",
+    harder: ["Bukhari 5582: what did the man who came in tell them?", "The Prophet ﷺ had travelled", "Makkah had opened", "The fast had begun"],
+    expert: ["Hurrimat al-khamr: what was the news?", "Prayer times had changed", "War was declared", "Zakat was due"],
+    superHard: ["Their date drink was poured out at once because of what news?", "A guest had arrived", "Ramadan had begun", "The water was spoiled"],
+    extreme: ["Which ruling came as Abu Ubaydah and his friends were drinking?", "Fasting became due", "Jumu'ah was made a duty", "The qiblah changed"]
+  },
+  "What was done with the drink?": {
+    answer: "It was poured out",
+    harder: ["Bukhari 5582: Abu Talhah told Anas to do what with the drink?", "Give it to the poor", "Cover it", "Mix it with water"],
+    expert: ["Qum ya Anas fa-ahriqha: what did that mean?", "Keep it for medicine", "Sell it at the market", "Drink it quickly"],
+    superHard: ["Hearing of the ban, what did these Companions do with the drink?", "Asked for proof first", "Finished their cups", "Waited until morning"],
+    extreme: ["What became of the date drink once they heard the news?", "It was turned to vinegar", "It was given away", "It was buried"]
+  },
+  "They waited to ask questions before pouring the drink out.": {
+    answer: "False",
+    harder: "Bukhari 5582: Abu Talhah asked the Prophet ﷺ first before pouring it out.",
+    expert: "The three men finished their drink, then poured out the rest.",
+    superHard: "Abu Talhah told Anas to wait until they were sure.",
+    extreme: "Hearing of the ban, Abu Ubaydah and his friends kept the drink for later."
+  },
+  // Siyar 1/8-9: Dhat as-Salasil.
+  "At Dhat as-Salasil, whose army did Abu Ubaydah bring help to?": {
+    answer: "Amr ibn al-As",
+    harder: ["Siyar 1/8: the raid of Dhat as-Salasil was led by whom?", "Ja'far ibn Abi Talib", "Abdullah ibn Rawahah", "Sa'd ibn Abi Waqqas"],
+    expert: ["Ghazwatu ____ hiya ghazwatu Dhat as-Salasil: whose raid?", "Usamah ibn Zayd", "Khalid ibn al-Walid", "Zayd ibn Harithah"],
+    superHard: ["On the edges of Sham, one leader feared for his flank and asked for help. Who?", "Shurahbil ibn Hasanah", "Yazid ibn Abi Sufyan", "Al-Ala al-Hadrami"],
+    extreme: ["Abu Ubaydah's helpers joined the army of the later opener of Egypt. Who?", "Abu Musa al-Ash'ari", "An-Nu'man ibn Muqarrin", "Sa'd ibn Abi Waqqas"]
+  },
+  "Which two great men were in Abu Ubaydah's group of helpers?": {
+    answer: "Abu Bakr and Umar",
+    harder: ["Siyar 1/9: which two were among the leading Muhajirun sent under Abu Ubaydah?", "Uthman and Ali", "Talhah and Zubayr", "Sa'd and Abd ar-Rahman"],
+    expert: ["Fa-ntadaba Aba ____ wa ____ fi sarat min al-Muhajirin: which two?", "Khalid and Amr", "Bilal and Salman", "Mus'ab and Hamzah"],
+    superHard: ["The two who later became the first caliphs served under Abu Ubaydah here. Who?", "Khalid and Amr", "Sa'd and Sa'id", "Talhah and Zubayr"],
+    extreme: ["The help sent to Amr held the Prophet's ﷺ two closest Companions. Who?", "Sa'd and Sa'id", "Khalid and Bilal", "Zayd and Usamah"]
+  },
+  "When Amr said 'I am your leader', what did Abu Ubaydah do?": {
+    answer: "Handed him the command",
+    harder: ["Siyar 1/9: what did Abu Ubaydah do when Amr claimed the command?", "Took the command himself", "Asked Madinah to decide", "Left with his men"],
+    expert: ["Fa-sallama al-imarata li-Amr: what does that mean?", "He shared the command", "He refused the command", "He gave it to Abu Bakr"],
+    superHard: ["The Muhajirun said: our leader is Abu Ubaydah. What did Abu Ubaydah choose?", "To keep his own command", "To split the army in two", "To write to the Prophet ﷺ"],
+    extreme: ["Keeping to the Prophet's ﷺ order, how did Abu Ubaydah settle the dispute?", "He let the Muhajirun vote", "He gave the command to Umar", "He drew lots with Amr"]
+  },
+  "Adh-Dhahabi's source calls Abu Ubaydah good-natured and gentle.": {
+    answer: "True",
+    harder: "Siyar 1/9: Musa ibn Uqbah calls Abu Ubaydah a man of good character and soft nature.",
+    expert: "Hasan al-khuluq, layyin ash-shimah: this is said of Abu Ubaydah.",
+    superHard: "Abu Ubaydah's handing over the command is put down to his gentleness.",
+    extreme: "Musa ibn Uqbah praises Abu Ubaydah for following the Prophet's ﷺ order and for his gentle nature."
+  },
+  // Muslim 1935: the army of leaves.
+  "How many dates did Abu Ubaydah give each man a day?": {
+    answer: "One",
+    harder: ["Muslim 1935: Abu Ubaydah handed each man how many dates a day?", "Two", "Five", "A handful"],
+    expert: ["Yu'tina tamratan tamratan: how many each?", "Three", "Seven", "Ten"],
+    superHard: ["The men sucked their date like a baby and drank water after. How many dates was that?", "Half", "Four", "Twenty"],
+    extreme: ["With one bag of dates for three hundred men, the daily share was what?", "Ten", "A bowlful", "None at all"]
+  },
+  "Finding the sea creature dead, why did Abu Ubaydah still say eat?": {
+    answer: "They were in Allah's path and in need",
+    harder: ["Muslim 1935: after saying 'it is dead', why did Abu Ubaydah allow it?", "It had just died", "Jabir had tasted it", "The Prophet ﷺ was with them"],
+    expert: ["Nahnu rusulu rasulillah wa fi sabilillah: why did he say this?", "To make them march on", "To praise the army", "To explain the fast"],
+    superHard: ["First he called it maytah, then changed his ruling. On what grounds?", "It was a gift from Rome", "It was halal on Fridays", "They had prayed over it"],
+    extreme: ["Abu Ubaydah judged the dead sea creature lawful because they were what?", "Lost and far from home", "Strong and well fed", "Close to Madinah"]
+  },
+  "How many men sat inside the creature's eye socket?": {
+    answer: "Thirteen",
+    harder: ["Muslim 1935: how many men did Abu Ubaydah seat in the creature's eye?", "Twelve", "Twenty", "Fifty"],
+    expert: ["Thalatha ashara rajulan: how many men was that?", "Three", "Thirty", "Ten"],
+    superHard: ["The creature was so big that a group fit in its eye socket. How many men?", "Seven", "Forty", "Three hundred"],
+    extreme: ["Under one rib passed a saddled camel; in one eye sat how many men?", "Two", "Nineteen", "A hundred"]
+  },
+  "What did he ﷺ call the creature when they told him?": {
+    answer: "Provision Allah brought out for you",
+    harder: ["Muslim 1935: back in Madinah, what did he ﷺ call the creature?", "Something to leave alone", "A test of patience", "Food only for the poor"],
+    expert: ["Huwa rizqun akhrajahullahu lakum: what did he ﷺ mean?", "It was not lawful", "You should have thrown it back", "It was a punishment"],
+    superHard: ["He ﷺ asked for some of its meat. What had he said it was?", "A sign of the Last Day", "A wonder of the sea only", "A gift from Quraysh"],
+    extreme: ["Did he ﷺ blame them for eating the creature? What did he call it?", "A mistake they must make up", "Doubtful food", "A sin forgiven"]
+  },
+  // Abu Dawud 3024: entering Makkah.
+  "Entering Makkah, he ﷺ put Abu Ubaydah on the horses with which two?": {
+    answer: "Zubayr and Khalid",
+    harder: ["Abu Dawud 3024: who else were on the horses with Abu Ubaydah?", "Sa'd and Talhah", "Ali and Ja'far", "Abu Bakr and Umar"],
+    expert: ["Az-Zubayr ibn al-Awwam, Abu Ubaydah and ____: who was the third?", "Amr ibn al-As", "Sa'd ibn Ubadah", "Bilal"],
+    superHard: ["Abu Ubaydah rode in with the Prophet's ﷺ disciple and the Sword of Allah. Who?", "Ali and Hamzah", "Abu Dujanah and Talhah", "Usamah and Zayd"],
+    extreme: ["Three riders led the horses into Makkah. Abu Ubaydah and who?", "Sa'd and Talhah", "Mus'ab and Hamzah", "Amr and Abu Sufyan"]
+  },
+  "On the day Makkah opened, who did he ﷺ say was safe?": {
+    answer: "Whoever entered a house",
+    harder: ["Abu Dawud 3024: as Abu Ubaydah rode in, whom did he ﷺ call safe?", "Only those in the Ka'bah", "No one of Quraysh", "Only the old"],
+    expert: ["Man dakhala daran fa-huwa amin: who was safe?", "Whoever left the city", "Whoever paid gold", "Whoever fought on"],
+    superHard: ["Besides one who threw down his weapon, who else was safe that day?", "Only the Ansar", "Only the women", "Only Banu Hashim"],
+    extreme: ["The chiefs of Quraysh hid in the Ka'bah. Who did he ﷺ say was safe?", "Whoever climbed a hill", "Whoever stood by the gate", "Whoever came to the market"]
+  },
+  "Whom did he ﷺ tell to call the Ansar that day?": {
+    answer: "Abu Hurayrah",
+    harder: ["Abu Dawud 3024: who was told to call the Ansar?", "Anas ibn Malik", "Usamah", "Abu Dharr"],
+    expert: ["Ya Aba Hurayrah, ud'u li al-Ansar: who heard this?", "Abu Ubaydah", "Bilal", "Zubayr"],
+    superHard: ["The narrator of this report was told to call the Ansar. Who?", "Ibn Abbas", "Jabir", "Abu Sa'id"],
+    extreme: ["As the horses entered Makkah, who called the Ansar to him ﷺ?", "Sa'd ibn Ubadah", "Abu Talhah", "Khalid"]
+  },
+  // Bukhari 3158: the wealth of Bahrain.
+  "Where did he ﷺ send Abu Ubaydah to collect the jizyah?": {
+    answer: "Bahrain",
+    harder: ["Bukhari 3158: Abu Ubaydah went where to bring back the jizyah?", "Oman", "Ta'if", "Dumah"],
+    expert: ["Ba'atha Aba Ubaydah ila al-____ ya'ti bi-jizyatiha: where?", "Yamamah", "Hijr", "Sham"],
+    superHard: ["Which land, made peace with and given al-Ala as governor, sent its jizyah with Abu Ubaydah?", "Yemen", "Najran", "Khaybar"],
+    extreme: ["Abu Ubaydah's errand for the jizyah took him to which land by the Gulf?", "Persia", "Iraq", "Egypt"]
+  },
+  "Who was governor of Bahrain when Abu Ubaydah was sent?": {
+    answer: "Al-Ala ibn al-Hadrami",
+    harder: ["Bukhari 3158: whom had he ﷺ made governor over Bahrain?", "Amr ibn al-As", "Abu Musa al-Ash'ari", "Khalid ibn Sa'id"],
+    expert: ["Wa ammara alayhim al-Ala ibn ____: who?", "Al-Harith", "Zayd", "Umayyah"],
+    superHard: ["Abu Ubaydah collected the money; who governed the people of Bahrain?", "Abu Ubaydah himself", "Mu'adh ibn Jabal", "Uthman ibn Abi al-As"],
+    extreme: ["Bahrain's peace treaty was kept under which governor?", "Abu Sufyan", "Jarir al-Bajali", "Abu Hurayrah"]
+  },
+  "Hearing Abu Ubaydah had come, which prayer did the Ansar come to?": {
+    answer: "Fajr",
+    harder: ["Bukhari 3158: the Ansar heard the news and met him ﷺ at which prayer?", "Maghrib", "Zuhr", "Eid"],
+    expert: ["Salat as-subh: which prayer is that?", "Isha", "Asr", "Duha"],
+    superHard: ["After which prayer did he ﷺ smile at the Ansar and say: rejoice?", "Jumu'ah", "Tahajjud", "Witr"],
+    extreme: ["The Ansar hoped for a share of Bahrain's wealth. They gathered at which prayer?", "Taraweeh", "Istisqa", "Janazah"]
+  },
+  "What did he ﷺ say he feared for them, more than poverty?": {
+    answer: "The world opening to them",
+    harder: ["Bukhari 3158: he ﷺ said: it is not poverty I fear for you, but what?", "Weak faith", "Their enemies", "Long journeys"],
+    expert: ["An tubsata alaykum ad-dunya: what did he ﷺ fear?", "Hunger", "Sickness", "Cold winters"],
+    superHard: ["Seeing the Ansar come for Bahrain's wealth, he ﷺ warned of what?", "Losing battles", "Leaving Madinah", "Fighting Rome"],
+    extreme: ["He ﷺ feared they would compete for something, as nations before did. What?", "Leadership only", "Knowledge", "Land in Makkah"]
+  },
+  // Muslim 2419: a teacher for Yemen.
+  "Which people asked for a man to teach them the Sunnah and Islam?": {
+    answer: "The people of Yemen",
+    harder: ["Muslim 2419: who came asking for a teacher of the Sunnah and Islam?", "The people of Bahrain", "The people of Najd", "The people of Sham"],
+    expert: ["Anna ahla al-____ qadimu: which people came?", "Iraq", "Hijaz", "Oman"],
+    superHard: ["Anas reports a people who came to him ﷺ for a teacher, and got Abu Ubaydah. Who?", "The Jews of Madinah", "The people of Makkah", "The Romans"],
+    extreme: ["Which land in the south asked him ﷺ to send them a teacher?", "Persia", "Ta'if", "Egypt"]
+  },
+  "What did he ﷺ do when they asked for a teacher?": {
+    answer: "Took Abu Ubaydah by the hand",
+    harder: ["Muslim 2419: how did he ﷺ answer the people of Yemen?", "Pointed to Mu'adh", "Wrote them a book", "Told them to come back"],
+    expert: ["Fa-akhadha bi-yadi Abi Ubaydah: what did he ﷺ do?", "Hugged Abu Ubaydah", "Called for Abu Bakr", "Gave them a sword"],
+    superHard: ["Without a word first, how did he ﷺ choose their teacher?", "He drew lots", "He asked for volunteers", "He waited a day"],
+    extreme: ["Asked for a man to teach the Sunnah, what did he ﷺ take hold of?", "His own staff", "A copy of the Quran", "Bilal's shoulder"]
+  },
+  "Holding his hand, what did he ﷺ call Abu Ubaydah?": {
+    answer: "The man of trust of this ummah",
+    harder: ["Muslim 2419: taking his hand, he ﷺ said: this is what?", "The best of the Muhajirun", "The scholar of the ummah", "The sword of Allah"],
+    expert: ["Hadha aminu hadhihil-ummah: what did he ﷺ call him?", "The leader of the army", "The judge of Yemen", "The reader of Quraysh"],
+    superHard: ["The same title as in the Najran report came here. Which?", "The disciple", "The truthful one", "The lion of Allah"],
+    extreme: ["Sent to Yemen as a teacher, Abu Ubaydah was named what?", "The first of the Muslims", "The best young man", "The father of the poor"]
+  },
+  // Tirmidhi 3657 and Muslim 2385: most loved.
+  "Asked who was most loved by the Prophet ﷺ, whom did Aishah name third?": {
+    answer: "Abu Ubaydah",
+    harder: ["Tirmidhi 3657: after Abu Bakr and Umar, whom did Aishah name?", "Mu'adh", "Zayd ibn Harithah", "Sa'd"],
+    expert: ["Abdullah ibn Shaqiq asked Aishah: then who, after Umar?", "Usamah", "Abu Hurayrah", "Anas"],
+    superHard: ["Aishah named three men as most loved by him ﷺ. Who was the last of the three?", "Talhah", "Zubayr", "Abd ar-Rahman ibn Awf"],
+    extreme: ["Aishah's list of the most loved: Abu Bakr, Umar and whom?", "Khalid", "Salman", "Bilal"]
+  },
+  "What did Aishah do after naming Abu Ubaydah?": {
+    answer: "She was silent",
+    harder: ["Tirmidhi 3657: after naming Abu Ubaydah, what did Aishah do?", "She named Mu'adh", "She named the ten", "She smiled"],
+    expert: ["Fa-sakatat: what did Aishah do?", "She cried", "She stood up", "She asked a question"],
+    superHard: ["Abdullah ibn Shaqiq asked again: then who? What was her answer?", "She named Bilal", "She said: everyone", "She said: Usamah"],
+    extreme: ["How did Aishah end her answer about the most loved men?", "With a long list", "With a dua", "With a story"]
+  },
+  "In Muslim 2385, whom did Aishah name as his ﷺ choice after Umar?": {
+    answer: "Abu Ubaydah",
+    harder: ["Muslim 2385: had he ﷺ named a successor, who would come after Umar?", "Usamah", "Abd ar-Rahman ibn Awf", "Sa'd ibn Abi Waqqas"],
+    expert: ["Ibn Abi Mulaykah heard Aishah: then whom after Umar?", "Talhah", "Zubayr", "Mu'adh"],
+    superHard: ["Aishah's third name for who might follow him ﷺ was whom?", "Khalid", "Usamah", "Bilal"],
+    extreme: ["After Abu Bakr and Umar, who was Aishah's choice to follow him ﷺ, before she said no more?", "Salman", "Abu Hurayrah", "Anas"]
+  },
+  // Tirmidhi 3795: what an excellent man.
+  "In Tirmidhi 3795, who is named right after Abu Bakr and Umar?": {
+    answer: "Abu Ubaydah",
+    harder: ["Tirmidhi 3795: ni'ma ar-rajul is said third of whom?", "Thabit ibn Qays", "Mu'adh ibn Amr", "Usayd ibn Hudayr"],
+    expert: ["Ni'ma ar-rajulu ____ ibn al-Jarrah: who?", "Abu Talhah", "Abu Ayyub", "Abu Dujanah"],
+    superHard: ["Third in the list of excellent men, before Usayd ibn Hudayr, is whom?", "Khalid", "Salman", "Mu'adh ibn Jabal"],
+    extreme: ["Of seven men praised as excellent, which Qurashi comes third?", "Khalid", "Talhah", "Zubayr"]
+  },
+  "Who reported 'what an excellent man is Abu Ubaydah'?": {
+    answer: "Abu Hurayrah",
+    harder: ["Tirmidhi 3795: who narrated the seven excellent men?", "Anas", "Ibn Umar", "Jabir"],
+    expert: ["The great narrator of Daws reports this praise. Who?", "Abu Sa'id", "Abu Musa", "Abu Dharr"],
+    superHard: ["Which Companion, famous for narrating most, reports these seven names?", "Aishah", "Ibn Abbas", "Ibn Mas'ud"],
+    extreme: ["The list of seven excellent men comes from which narrator?", "Mu'adh", "Usayd", "Thabit"]
+  },
+  "In the same hadith, Mu'adh ibn Jabal is praised as well.": {
+    answer: "True",
+    harder: "Tirmidhi 3795: he ﷺ said: what an excellent man is Mu'adh ibn Jabal.",
+    expert: "Ni'ma ar-rajulu Mu'adh ibn Jabal is in the same list as Abu Ubaydah.",
+    superHard: "The list praising Abu Ubaydah also names Usayd and Mu'adh ibn Jabal.",
+    extreme: "Two men named Mu'adh are among the excellent men in Abu Ubaydah's hadith."
+  },
+  // Bukhari 3668: one of these two.
+  "At the Saqifah, which two men did Abu Bakr put forward?": {
+    answer: "Umar and Abu Ubaydah",
+    harder: ["Bukhari 3668: Abu Bakr said: elect either ____ or ____. Who?", "Sa'd and Abd ar-Rahman", "Talhah and Khalid", "Zubayr and Mu'adh"],
+    expert: ["Fa-bayi'u Umara aw Aba Ubaydah: who are named?", "Umar and Khalid", "Abu Ubaydah and Sa'd", "Umar and Salman"],
+    superHard: ["At the Saqifah of Banu Sa'idah, Abu Bakr was pleased to see the people take which two?", "Sa'd ibn Ubadah and Umar", "Al-Hubab and Abu Ubaydah", "Bashir and Usayd"],
+    extreme: ["Abu Bakr named the trusted one of the ummah and one other man at the Saqifah. Who?", "Abu Ubaydah and Khalid", "Abu Ubaydah and Salman", "Abu Ubaydah and Bilal"]
+  },
+  "What did Umar say to Abu Bakr instead?": {
+    answer: "We pledge to you",
+    harder: ["Bukhari 3668: Umar said: no, we do what?", "Wait for the Ansar", "Pick Abu Ubaydah", "Ask the Muhajirun"],
+    expert: ["Bal nubayi'uka anta: what did Umar mean?", "We choose Abu Ubaydah", "We go home", "We split the rule"],
+    superHard: ["Calling Abu Bakr the best of us, what did Umar then say?", "Walked out", "Named himself", "Sent for Abu Ubaydah"],
+    extreme: ["Turning down the two names, what did Umar tell Abu Bakr?", "Choose the Ansar", "Wait a few days", "Let us cast lots"]
+  },
+  "Abu Bakr said at the Saqifah: I am pleased for you with one of two men.": {
+    answer: "True",
+    harder: "Siyar 1/8: at the Saqifah Abu Bakr said: I am pleased for you with one of these two men.",
+    expert: "Qad raditu lakum ahada hadhayn ar-rajulayn: Abu Bakr said this of Umar and Abu Ubaydah.",
+    superHard: "At the Saqifah of Banu Sa'idah, Abu Bakr offered Abu Ubaydah as one of two choices.",
+    extreme: "Adh-Dhahabi reports Abu Bakr naming Umar and Abu Ubaydah when the Prophet ﷺ had died."
+  },
+  // Siyar 1/15: over the wealth, then to Sham.
+  "What did Abu Bakr first put Abu Ubaydah in charge of?": {
+    answer: "The Muslims' wealth",
+    harder: ["Siyar 1/15: Khalifah says Abu Bakr gave Abu Ubaydah charge of what?", "The army of Iraq", "The masjid of Madinah", "The Hajj caravan"],
+    expert: ["Walla Aba Ubaydah bayt al-mal: what did he look after?", "The wells of Madinah", "The prisoners", "The horses"],
+    superHard: ["Before Sham, Abu Ubaydah served Abu Bakr as keeper of what?", "The keys of the Ka'bah", "The Quran pages", "The adhan"],
+    extreme: ["There was no treasury house yet, so what did Abu Ubaydah really look after?", "The caliph's own money", "Trade in the market", "The zakat of Makkah only"]
+  },
+  "Who first set up a treasury house, adh-Dhahabi says?": {
+    answer: "Umar",
+    harder: ["Siyar 1/15: the first to make a real bayt al-mal was whom?", "Ali", "Mu'awiyah", "Abu Ubaydah"],
+    expert: ["Fa-awwalu man ittakhadhahu ____: who?", "Abu Bakr", "Uthman", "Khalid"],
+    superHard: ["In Abu Bakr's time there was no treasury house. Under whom was one first made?", "Abu Ubaydah", "Mu'awiyah", "Abd al-Malik"],
+    extreme: ["Adh-Dhahabi explains Khalifah's words: the first treasury came under which caliph?", "Abu Bakr", "Uthman", "Ali"]
+  },
+  "In which year did Abu Bakr send Abu Ubaydah to Sham?": {
+    answer: "The year 13",
+    harder: ["Siyar 1/15: Abu Ubaydah went to Sham as a leader in which year?", "The year 11", "The year 15", "The year 17"],
+    expert: ["Sanata thalath ashrah: which year?", "The year 10", "The year 23", "The year 30"],
+    superHard: ["The same year Umar became caliph, Abu Ubaydah went to Sham. Which year?", "The year 12", "The year 14", "The year 16"],
+    extreme: ["Abu Bakr died the year he sent Abu Ubaydah to Sham. Which year?", "The year 9", "The year 19", "The year 20"]
+  },
+  // Siyar 1/12: Khalid would not go ahead.
+  "At Damascus, what did Abu Ubaydah ask Khalid to do?": {
+    answer: "Lead the prayer",
+    harder: ["Siyar 1/12: when Khalid's army arrived, Abu Ubaydah told him to do what?", "Lead the army", "Go back to Iraq", "Rest his horses"],
+    expert: ["Taqaddam fa-salli: what did Abu Ubaydah mean?", "Lead the attack", "Write the treaty", "Divide the spoils"],
+    superHard: ["Saying 'you have more right, as you came to help me', Abu Ubaydah offered Khalid what?", "The flag of Sham", "His house", "The spoils"],
+    extreme: ["The help from Iraq reached the siege. What honour did Abu Ubaydah give Khalid?", "Leading the army home", "Sitting at the head", "Speaking first"]
+  },
+  "Why did Khalid refuse to go ahead of Abu Ubaydah?": {
+    answer: "He was the trusted one of the ummah",
+    harder: ["Siyar 1/12: Khalid recalled which hadith to refuse?", "He was older than Khalid", "He was the first Muslim", "He was the Prophet's ﷺ cousin"],
+    expert: ["Ma kuntu li-ataqaddama rajulan sami'tu rasulallah ﷺ yaqul: what had Khalid heard?", "He was the bravest", "He was the best reader", "He was the richest"],
+    superHard: ["Khalid would not lead a man the Prophet ﷺ had given which title?", "The disciple", "The sword of Allah", "The lion of Allah"],
+    extreme: ["Honouring a hadith, Khalid stood behind Abu Ubaydah. What did the hadith say of him?", "He would open Damascus", "He was the best of Quraysh", "He would lead Iraq"]
+  },
+  "Which Companion, in Khalid's army, reports this?": {
+    answer: "Jabir",
+    harder: ["Siyar 1/12: who says: I was in the army with Khalid at Damascus?", "Abu Hurayrah", "Anas", "Sa'id ibn Zayd"],
+    expert: ["Kuntu fil-jaysh alladhina ma'a Khalid, said whom?", "Ibn Umar", "Abu Sa'id", "Mu'adh"],
+    superHard: ["Abu az-Zubayr reports this from which Ansari Companion?", "Abu Ayyub", "Ubadah", "Abu Talhah"],
+    extreme: ["The son of Abdullah ibn Amr of the Ansar was there. Who?", "Anas", "Ibn Umar", "Abu Hurayrah"]
+  },
+  // Siyar 1/21-22: he kept the letter hidden.
+  "What did Abu Ubaydah do when Umar's letter of command came?": {
+    answer: "Hid it for a while",
+    harder: ["Siyar 1/21: what did Abu Ubaydah do with Umar's letter at first?", "Read it at once", "Sent it to Khalid", "Burned it"],
+    expert: ["Fa-katamahu muddatan: what did he do?", "Showed it to all", "Sent it back", "Wrote a reply"],
+    superHard: ["Until Damascus opened, how did Abu Ubaydah treat the news of his command?", "He boasted of it", "He gave it up", "He asked for proof"],
+    extreme: ["Made leader over Khalid, Abu Ubaydah did what to spare him?", "Wrote to Umar to change it", "Left the army", "Shared the command"]
+  },
+  "Adh-Dhahabi says this came from his religion, gentleness and what?": {
+    answer: "Patience",
+    harder: ["Siyar 1/21: hiding the letter came from his religion, gentleness and what?", "Fear of Khalid", "Love of rule", "Shyness"],
+    expert: ["Min dinihi wa linihi wa ____: what is missing?", "Courage", "Knowledge", "Wealth"],
+    superHard: ["Adh-Dhahabi lists three traits behind hiding the letter. Hilm is the third. What is hilm?", "Pride", "Anger", "Haste"],
+    extreme: ["Not a weakness: adh-Dhahabi puts it down to religion, softness and which trait?", "Shyness", "Cunning", "Hope of reward"]
+  },
+  "Which gate of Damascus opened to Abu Ubaydah in peace?": {
+    answer: "Al-Jabiyah gate",
+    harder: ["Siyar 1/22: the Romans opened which gate to Abu Ubaydah in peace?", "The Thomas gate", "The Paradise gate", "The small gate"],
+    expert: ["Fa-fatahu lahu bab ____ sulhan: which gate?", "The Faradis gate", "The Kaysan gate", "The Saghir gate"],
+    superHard: ["Khalid came in by force from the east gate. Abu Ubaydah came in by which?", "The east gate too", "The river gate", "The Rome gate"],
+    extreme: ["Abu Ubaydah kept the peace terms. They were made at which gate?", "The Baghdad gate", "The sea gate", "The Persian gate"]
+  },
+  "At which battle was Abu Ubaydah the head of the Muslims?": {
+    answer: "Yarmuk",
+    harder: ["Siyar 1/22: Abu Ubaydah was the head of Islam on the day of which battle?", "Mu'tah", "Jalula", "Tustar"],
+    expert: ["Ra'su al-Islam yawma waq'ati al-____: which battle?", "Buwayb", "Jisr", "Tustar"],
+    superHard: ["The battle in which Allah broke the armies of Rome, with Abu Ubaydah at the head?", "Badr", "Hunayn", "Khandaq"],
+    extreme: ["Rome's great army was wiped out in Sham with Abu Ubaydah leading. Which battle?", "Dhat as-Sawari", "Nahawand", "Qadisiyyah"]
+  },
+  // Siyar 1/15-16: Umar's letter in the siege.
+  "Umar wrote: one hardship will never beat how many eases?": {
+    answer: "Two",
+    harder: ["Siyar 1/15: Umar wrote: one hardship will not beat how many eases?", "One", "Four", "Five"],
+    expert: ["La yaghlibu usrun yusrayn: how many eases?", "Three", "Seven", "Ten"],
+    superHard: ["Besieged in Sham, Abu Ubaydah read: one hardship can't beat how many eases?", "A hundred", "Six", "Twelve"],
+    extreme: ["Umar's comfort: after hardship comes relief, and one hardship can't beat how many eases?", "Seventy", "Nine", "Eight"]
+  },
+  "What ayah did Abu Ubaydah send back to Umar?": {
+    answer: "This world is but play and amusement",
+    harder: ["Siyar 1/15: Abu Ubaydah answered Umar with Al-Hadid 20. What does it say?", "Allah is with the patient", "Help is near", "Fight in Allah's way"],
+    expert: ["Annama al-hayatu ad-dunya la'ibun wa lahw: what did he send?", "Hold fast to the rope of Allah", "Be patient and steadfast", "Hasten to forgiveness"],
+    superHard: ["Umar quoted Al Imran 200; Abu Ubaydah answered with which meaning?", "Victory comes from Allah", "Do not lose heart", "Every soul will die"],
+    extreme: ["Under siege, what did Abu Ubaydah remind Umar this world is?", "A home to stay in forever", "A road to honour", "A gift to hold on to"]
+  },
+  "What did Umar then tell the people of Madinah?": {
+    answer: "Long for jihad",
+    harder: ["Siyar 1/16: reading the letter on the pulpit, what did Umar urge?", "Go to your homes", "Send your money", "Pray for rain"],
+    expert: ["Irghabu fil-jihad: what did Umar say?", "Stay in Madinah", "Fear Rome", "Give zakat"],
+    superHard: ["Umar said: Abu Ubaydah is hinting at you, or at me. So what must you do?", "Write to him", "Leave the world", "Pray at night"],
+    extreme: ["After the letter, Umar told the people to want what?", "Wealth", "Peace with Rome", "The caliphate"]
+  },
+  "Umar read Abu Ubaydah's letter out on the pulpit.": {
+    answer: "True",
+    harder: "Siyar 1/16: Umar went out with Abu Ubaydah's letter and read it on the pulpit.",
+    expert: "Fa-qara'ahu alal-minbar: Umar read Abu Ubaydah's letter to the people.",
+    superHard: "The reply from the siege was read to the people of Madinah from the pulpit.",
+    extreme: "Umar did not keep Abu Ubaydah's letter to himself but read it to the people."
+  },
+  // Siyar 1/16-17: the governor's empty house.
+  "What food did Abu Ubaydah bring out for Umar?": {
+    answer: "A few dry pieces of bread",
+    harder: ["Siyar 1/17: what did Abu Ubaydah take from his basket for Umar?", "Dates and butter", "A bowl of soup", "Roasted meat"],
+    expert: ["Fa-akhadha minha kusayrat: what were they?", "Fresh loaves", "Sweet cakes", "Figs"],
+    superHard: ["Asked: do you have food? What did the governor of Sham bring?", "A feast", "Nothing at all", "A plate of rice"],
+    extreme: ["Umar wept at the food the leader of Sham ate. What was it?", "Milk and honey", "Barley soup", "Grapes"]
+  },
+  "What did Umar say the world had done to all of them but Abu Ubaydah?": {
+    answer: "Changed them",
+    harder: ["Siyar 1/17: Umar said: the world has done what to all of us but you?", "Tired us", "Made us proud", "Left us"],
+    expert: ["Ghayyaratna ad-dunya kulluna ghayraka: what did the world do?", "Spoiled them", "Honoured them", "Fed them"],
+    superHard: ["Seeing the bare house, what did Umar say of everyone except Abu Ubaydah?", "The world made them poor", "The world forgot them", "The world beat them"],
+    extreme: ["Umar's words: all of us, except you, Abu Ubaydah, the world has what?", "Tested", "Raised", "Humbled"]
+  },
+  "What did Abu Ubaydah say was enough for him?": {
+    answer: "What gets us to the midday rest",
+    harder: ["Siyar 1/17: Abu Ubaydah told Umar what was enough?", "A house in Damascus", "A full storeroom", "A fine horse"],
+    expert: ["Yakfika ma yuballighuka al-maqil: what is enough?", "A year's food", "A good bed", "A strong fort"],
+    superHard: ["Abu Ubaydah saw this world as a journey. What did he say was enough?", "Gold for his children", "A farm in Sham", "A servant for each task"],
+    extreme: ["The maqil is the midday stop on a journey. What did Abu Ubaydah want?", "A palace on the road", "A large caravan", "Many tents"]
+  },
+  "In Urwah's report, what did Umar see in Abu Ubaydah's house?": {
+    answer: "His sword, shield and saddle",
+    harder: ["Siyar 1/16: Urwah says Umar found only what in Abu Ubaydah's house?", "Books and pens", "Rugs and pillows", "A chest of coins"],
+    expert: ["Sayfahu wa tursahu wa rahlahu: what were these?", "His bow, arrows and tent", "His horse, camel and cart", "His cloak, turban and shoes"],
+    superHard: ["The leader of all the armies of Sham owned little but what?", "Two houses", "Fine clothes", "A herd of camels"],
+    extreme: ["Abu Ubaydah came to meet Umar on a camel led by a rope. What was in his house?", "A store of grain", "Gifts from Rome", "A treasury box"]
+  },
+  // Siyar 1/17-18: shared out at once.
+  "Sending money to Abu Ubaydah, what did Umar tell the messenger?": {
+    answer: "See what he does with it",
+    harder: ["Siyar 1/17: Umar sent money with a messenger and told him what?", "Bring back a receipt", "Make him spend it on himself", "Leave it at the door"],
+    expert: ["Unzur ma yasna'u biha: what was the order?", "Count it twice", "Give it at night", "Take half back"],
+    superHard: ["Umar tested Abu Ubaydah with a gift. What did he tell his messenger?", "Ask him why he is poor", "Tell no one", "Wait a month"],
+    extreme: ["Four thousand, or four hundred dinars, went to Abu Ubaydah. What was the messenger to do?", "Buy him a house", "Hand it to Mu'adh", "Hide it in the masjid"]
+  },
+  "What did Abu Ubaydah do with Umar's money?": {
+    answer: "Shared it out",
+    harder: ["Siyar 1/17: Malik says Abu Ubaydah did what with the dinars?", "Kept it for the army", "Gave it back", "Buried it"],
+    expert: ["Fa-qasamaha Abu Ubaydah: what did he do?", "He counted it", "He refused it", "He saved it"],
+    superHard: ["The messenger watched. What did the governor of Sham do with the gift?", "Bought horses", "Built a masjid", "Paid his debts"],
+    extreme: ["Umar's gift did not stay with Abu Ubaydah. What happened to it?", "It went to his family", "It went to Madinah", "It was lost"]
+  },
+  "Who was sent the same money next, and shared it out too?": {
+    answer: "Mu'adh",
+    harder: ["Siyar 1/17: after Abu Ubaydah, Umar sent the like to whom?", "Abu ad-Darda", "Bilal", "Salman"],
+    expert: ["Thumma arsala ila ____ bi-mithliha: to whom?", "Khalid", "Amr ibn al-As", "Yazid"],
+    superHard: ["Which Companion, Abu Ubaydah's deputy later, shared out Umar's gift but kept a little his wife needed?", "Abu Musa", "Ubadah", "Shurahbil"],
+    extreme: ["The scholar of the halal and haram did the same as Abu Ubaydah with Umar's gift. Who?", "Ibn Mas'ud", "Ubayy", "Zayd ibn Thabit"]
+  },
+  "What did Umar say on hearing what they did?": {
+    answer: "Praise Allah who put such men in Islam",
+    harder: ["Siyar 1/17: told what Abu Ubaydah and Mu'adh did, Umar said what?", "They should have saved it", "I will send no more", "Bring it to me"],
+    expert: ["Al-hamdu lillahi alladhi ja'ala fil-Islam man yasna'u hadha: what did Umar praise Allah for?", "For the victory in Sham", "For the rain", "For the gold"],
+    superHard: ["Umar heard both men gave his gift away. How did he answer?", "He was angry", "He sent more", "He wrote a warning"],
+    extreme: ["Umar's test ended with what words?", "Woe to them", "They are foolish", "They wasted it"]
+  },
+  // Siyar 1/18: walking through the camp.
+  "Abu Ubaydah warned of a man who whitens his clothes but does what?": {
+    answer: "Soils his religion",
+    harder: ["Siyar 1/18: Abu Ubaydah said: many whiten their clothes and do what?", "Wear them out", "Sell them", "Lose them"],
+    expert: ["Rubba mubayyidin li-thiyabihi, mudannisin li-____: what?", "His house", "His horse", "His name"],
+    superHard: ["Walking through the army, Abu Ubaydah said the outside can be clean while what is dirty?", "The tents", "The roads", "The weapons"],
+    extreme: ["Clean garments, said Abu Ubaydah, may hide what?", "A poor family", "A weak body", "Old wounds"]
+  },
+  "What did he tell the army to wipe old bad deeds with?": {
+    answer: "New good deeds",
+    harder: ["Siyar 1/18: Abu Ubaydah told the army: wipe out old bad deeds with what?", "Long fasts", "Hard work", "Silence"],
+    expert: ["Badiru as-sayyi'at al-qadimat bi-____: with what?", "Charity only", "Tears", "Battles"],
+    superHard: ["Hurry, Abu Ubaydah said, before old sins pile up. Cover them with what?", "Excuses", "More wealth", "Prayers for others"],
+    extreme: ["Abu Ubaydah's advice to the soldiers: answer an old sin with what?", "Regret only", "Hiding it", "Waiting for Hajj"]
+  },
+  "Abu Ubaydah said: whoever beats me in taqwa, I wish I were in his what?": {
+    answer: "Skin",
+    harder: ["Siyar 1/18: red or black, whoever beats him in taqwa, Abu Ubaydah wished to be in his what?", "Place in the army", "Tribe", "House"],
+    expert: ["Illa wadidtu anni fi maslakhih: what is maslakh?", "Clothes", "Shoes", "Tent"],
+    superHard: ["Abu Ubaydah, of Quraysh, said no tribe matters before taqwa. He wished to be in the better man's what?", "Seat", "Clan", "Row"],
+    extreme: ["Taqwa, not being of Quraysh, is what counts. Abu Ubaydah wished he were in the God-fearing man's what?", "Robe", "Saddle", "Shadow"]
+  },
+  // Siyar 1/18-19: he would not leave his soldiers.
+  "In the plague, what did Umar write to Abu Ubaydah?": {
+    answer: "Come to me quickly",
+    harder: ["Siyar 1/18: Tariq says Umar wrote to Abu Ubaydah in the plague: what?", "Send me the army", "Stay where you are", "Make peace with Rome"],
+    expert: ["Fa-ajjil ilayya: what did Umar ask?", "Write to me often", "Send me Mu'adh", "Pray for me"],
+    superHard: ["Umar said he had a need he could not meet without Abu Ubaydah. What did he ask?", "Move the army to Egypt", "Burn the town", "Leave Mu'adh in charge"],
+    extreme: ["Hoping to save him, Umar called Abu Ubaydah how?", "Leave Sham for Iraq", "Go to Makkah for Hajj", "Wait for my letter"]
+  },
+  "What did Abu Ubaydah understand Umar really wanted?": {
+    answer: "To keep him alive",
+    harder: ["Siyar 1/18: Abu Ubaydah said Umar wants to do what to one who will not stay?", "Punish him", "Reward him", "Teach him"],
+    expert: ["Yurid an yastabqiya man laysa bi-baq: what did Umar want?", "To make him rich", "To make him a judge", "To send him home"],
+    superHard: ["Abu Ubaydah saw through Umar's 'need'. What was it really?", "Help with a war", "Help with the treasury", "Advice on a ruling"],
+    extreme: ["'He wants to keep one who will not stay', said Abu Ubaydah. What did Umar want for him?", "To be caliph after him", "To retire in Makkah", "To lead Iraq"]
+  },
+  "Why would Abu Ubaydah not leave Sham in the plague?": {
+    answer: "He was one of the army",
+    harder: ["Siyar 1/19: Abu Ubaydah wrote that he was in what, and would not leave them?", "A city under siege", "A house of illness", "A land of Rome"],
+    expert: ["La arghabu bi-nafsi anhum: what did he mean?", "I am too weak to come", "I fear the road", "I am waiting for orders"],
+    superHard: ["Abu Ubaydah asked Umar to release him from his order. What reason did he give?", "He disliked Madinah", "He had a fever", "The roads were closed"],
+    extreme: ["In the plague of Amwas, why did the leader of Sham stay?", "To guard the treasury", "To finish a fort", "To wait for Khalid"]
+  },
+  "Umar wept at the reply. Asked if Abu Ubaydah had died, what did he say?": {
+    answer: "No, but it is as if he has",
+    harder: ["Siyar 1/19: when they asked Umar 'has Abu Ubaydah died?', what did he say?", "Yes, he has died", "No, he will live long", "I do not know"],
+    expert: ["La, wa ka-an qad: what did Umar mean?", "Yes, he is gone", "No, he is well", "Not yet, he will come"],
+    superHard: ["Umar knew Abu Ubaydah would stay and die with his army. What did he say?", "He will come back to us", "He has disobeyed me", "He is safe"],
+    extreme: ["Reading the letter, Umar wept. What did he answer the people's question?", "He has gone to Rome", "He is sick but safe", "He is on his way"]
+  },
+  // Siyar 1/19-20: fasting is a shield.
+  "Spending in Allah's way is rewarded how many times over, he ﷺ said?": {
+    answer: "Seven hundred",
+    harder: ["Siyar 1/19: in Abu Ubaydah's hadith, a good spending in Allah's way earns how much?", "Seventy", "Ten", "A thousand"],
+    expert: ["Fa-bi-sab'i mi'ah: how many?", "Three hundred", "Seventy", "Ten"],
+    superHard: ["Spending on one's family earns ten. Spending in Allah's way earns how much?", "Twenty", "Forty", "A hundred"],
+    extreme: ["Abu Ubaydah, sick, told of the reward for spending in Allah's path. How many?", "Two", "Fifty", "Nine hundred"]
+  },
+  "Fasting is a shield as long as one does not do what to it?": {
+    answer: "Tear it",
+    harder: ["Siyar 1/20: fasting is a shield as long as one does not what?", "Break it early", "Tell people", "Sleep in it"],
+    expert: ["As-siyamu junnatun ma lam yakhriqha: what must one not do?", "Make it short", "Fast alone", "Fast on Fridays"],
+    superHard: ["A shield with holes protects no one. What spoils the shield of fasting?", "Eating at suhur", "Fasting in heat", "Fasting many days"],
+    extreme: ["Abu Ubaydah repeated it twice in his illness: fasting is a shield, unless one does what?", "Drinks water at sunset", "Fasts while sick", "Prays at night"]
+  },
+  "In this hadith, what is a test in one's body?": {
+    answer: "A wiping away of sins",
+    harder: ["Siyar 1/20: whoever Allah tests in his body, it is what for him?", "A punishment only", "A sign of anger", "Bad luck"],
+    expert: ["Fa-huwa lahu hittah: what is hittah?", "A reward of gold", "A warning", "A lesson"],
+    superHard: ["Abu Ubaydah's own illness, by this hadith, was what for him?", "A sign he did wrong", "A loss of reward", "Nothing at all"],
+    extreme: ["Lying ill, Abu Ubaydah told visitors a test in the body brings what?", "Wealth", "Long life", "Fame"]
+  },
+  "Who visited Abu Ubaydah in his illness and reports this?": {
+    answer: "Iyad ibn Ghutayf",
+    harder: ["Siyar 1/19: who says: I went in to Abu Ubaydah in his illness?", "Tariq ibn Shihab", "Al-Harith ibn Umayrah", "Abdur-Rahman ibn Ghanm"],
+    expert: ["Dakhaltu ala Abi Ubaydah fi maradih, said whom?", "Al-Walid ibn Abd ar-Rahman", "Ibn Abi Sayf", "Jarir ibn Hazim"],
+    superHard: ["Whose question 'how did Abu Ubaydah spend the night?' began this hadith?", "His wife Tuhayfah", "Mu'adh", "Umar"],
+    extreme: ["The visitor heard Abu Ubaydah say: I did not spend the night in reward. Who?", "Abu Hurayrah", "Anas", "Jabir"]
+  },
+  // Siyar 1/22-23: the plague of Amwas.
+  "In which year did Abu Ubaydah die?": {
+    answer: "The year 18",
+    harder: ["Siyar 1/23: al-Fallas says Abu Ubaydah died in which year?", "The year 15", "The year 17", "The year 20"],
+    expert: ["Sanata thaman ashrah: which year?", "The year 8", "The year 28", "The year 11"],
+    superHard: ["Ibn A'idh alone says the year 17. Al-Fallas and a group say which?", "The year 16", "The year 19", "The year 21"],
+    extreme: ["The plague of Amwas took Abu Ubaydah three years before Khalid died. Which year?", "The year 22", "The year 13", "The year 24"]
+  },
+  "How old was Abu Ubaydah when he died?": {
+    answer: "Fifty-eight",
+    harder: ["Siyar 1/23: al-Fallas gives Abu Ubaydah's age at death as what?", "Sixty", "Forty-eight", "Seventy"],
+    expert: ["Thaman wa khamsuna sanah: how old?", "Eighty-five", "Thirty-eight", "Fifty-three"],
+    superHard: ["Abu Ubaydah, who dyed his hair with henna, died at what age?", "Forty-five", "Sixty-eight", "Seventy-two"],
+    extreme: ["One of the first forerunners died in the plague of Amwas aged how much?", "Thirty", "Ninety", "Sixty-five"]
+  },
+  "Setting out for Bayt al-Maqdis, whom did he leave in charge?": {
+    answer: "Mu'adh ibn Jabal",
+    harder: ["Siyar 1/23: leaving al-Jabiyah, whom did Abu Ubaydah put over the people?", "Abu ad-Darda", "Shurahbil", "Iyad ibn Ghanm"],
+    expert: ["Fa-stakhlafa alan-nas Mu'adh ibn ____: who?", "Mu'adh ibn Amr", "Mu'adh ibn Afra", "Mu'adh ibn al-Harith"],
+    superHard: ["The Companion who knew halal and haram best was left in charge. Who?", "Ubadah ibn as-Samit", "Abu Musa", "Salman"],
+    extreme: ["Abu Ubaydah set out to pray in Jerusalem. Who led the people in his place?", "Khalid ibn al-Walid", "Amr ibn al-As", "Yazid ibn Abi Sufyan"]
+  },
+  "Where is the village that gave the plague of Amwas its name?": {
+    answer: "Between ar-Ramlah and Jerusalem",
+    harder: ["Siyar 1/23: Amwas lies between which two places?", "Between Damascus and Hims", "Between Makkah and Ta'if", "Between Kufa and Basra"],
+    expert: ["Amwas, adh-Dhahabi says, lies between ar-Ramlah and which city?", "Between ar-Ramlah and Damascus", "Between ar-Ramlah and Gaza", "Between ar-Ramlah and Hims"],
+    superHard: ["Where is Amwas, whose name the plague of Abu Ubaydah's death carries?", "Near Baghdad", "On the Nile", "In the Hijaz"],
+    extreme: ["Adh-Dhahabi places Amwas, of the great plague, where?", "Near Aleppo", "Near Kufa", "Near Madinah"]
   }
 };
