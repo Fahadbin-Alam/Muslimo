@@ -1098,5 +1098,12 @@
   "Deeper questions on this same topic, with the same sources. You can change it in Settings.": "একই বিষয়ে আরও গভীর প্রশ্ন, একই উৎস থেকে। সেটিংসে বদলাতে পারবে।",
   "Medium": "মাঝারি",
   "Super hard": "খুব কঠিন",
-  "Extremely hard": "অত্যন্ত কঠিন"
+  "Extremely hard": "অত্যন্ত কঠিন",
+  "Review earlier lessons?": "আগের পাঠগুলো রিভিউ করবে?",
+  "1 question from a lesson you finished is next.": "এরপর তোমার শেষ করা একটি পাঠ থেকে ১টি প্রশ্ন আসছে।",
+  "{count} questions from lessons you finished are next.": "এরপর তোমার শেষ করা পাঠগুলো থেকে {count}টি প্রশ্ন আসছে।",
+  "Reviewing keeps them fresh. Skipping costs nothing.": "রিভিউ করলে মনে থাকে। বাদ দিলে কিছুই হারাবে না।",
+  "Review now": "এখন রিভিউ করো",
+  "Keep going with this lesson": "এই পাঠই চালিয়ে যাও",
+  "Skip and finish the lesson": "বাদ দিয়ে পাঠ শেষ করো"
 }

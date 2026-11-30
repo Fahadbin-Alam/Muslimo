@@ -19,6 +19,14 @@ export async function toQuestion() {
   for (let page = 0; page < 12 && screen.queryByTestId("learn-continue") && !screen.queryByTestId("exercise-view") && !onGame(); page += 1) {
     await press("learn-continue");
   }
+  // Questions from earlier lessons ask first (review or keep going): the drivers review them.
+  await reviewIfAsked();
+}
+
+/** "Review earlier lessons?" open: REVIEW NOW. */
+export async function reviewIfAsked() {
+  const sheet = screen.queryByTestId("review-choice-sheet");
+  if (sheet && sheet.props.pointerEvents !== "none" && screen.queryByTestId("review-choice-review")) await press("review-choice-review");
 }
 
 function onGame() {
