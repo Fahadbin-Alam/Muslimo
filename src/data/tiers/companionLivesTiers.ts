@@ -529,5 +529,565 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Twelve of them are in both Sahihs. How many hadiths came from Abu Dharr in all?", "Ninety-nine", "One thousand", "Seven"],
     superHard: ["Abu Dharr narrated more than Bilal. How many hadiths, by adh-Dhahabi?", "Sixty", "Two thousand", "Twenty"],
     extreme: ["Siyar 2/75: mi'ata hadithin wa wahid wa thamanun. How many?", "One hundred and eighty", "Three hundred and twelve", "Two hundred and eighteen"]
+  },
+  // Salman. His life in order: Siyar A'lam an-Nubala 1/506-556 and Tirmidhi 3804.
+  // Siyar 1/506: Salman's homeland and early faith.
+  "Near which city did Salman grow up?": {
+    answer: "Isfahan",
+    harder: ["Salman told Ibn Abbas he was a Persian from which city?", "Damascus", "Makkah", "Baghdad"],
+    expert: ["Siyar 1/506: the village of Jayy, Salman's home, was near which city?", "Shiraz", "Basra", "Kufa"],
+    superHard: ["Before his long search began, Salman lived in a village of which Persian city?", "Rayy", "Merv", "Hamadan"],
+    extreme: ["Jayy, where Salman's father was chief, belongs to which city?", "Nishapur", "Samarkand", "Tabriz"]
+  },
+  "What was Salman's father in their village?": {
+    answer: "Its chief",
+    harder: ["Siyar 1/506: Salman's father held what place in Jayy?", "Its blacksmith", "Its poet", "Its shepherd"],
+    expert: ["Salman calls his father the dihqan of the village. What is that?", "Its priest", "Its doctor", "Its guard"],
+    superHard: ["The man who loved Salman most and kept him at home was what in Jayy?", "Its fire keeper", "Its judge", "Its merchant"],
+    extreme: ["Wa kana abi dihqanaha: what was Salman's father in the village?", "Its teacher", "Its baker", "Its tax collector"]
+  },
+  "What was Salman's task in his people's fire religion?": {
+    answer: "Keeping the fire burning",
+    harder: ["Siyar 1/506: how hard did Salman work in the fire religion? What was his task?", "Reading their book", "Leading their army", "Selling their goods"],
+    expert: ["Salman says he became qatin an-nar. What did that mean?", "Writing their hymns", "Guarding their gold", "Teaching their children"],
+    superHard: ["Before he heard of Islam, Salman never let what die down for an hour?", "His father's herd", "The village market", "The temple lamps of Rum"],
+    extreme: ["Adh-Dhahabi explains qatin an-nar as one who stays by the fire. What did Salman do with it?", "Put it out each night", "Moved it to Sham", "Sold its wood"]
+  },
+  "Salman's father loved him so much that he kept him at home.": {
+    answer: "True",
+    harder: "Siyar 1/506: Salman's father kept him in the house out of love.",
+    expert: "Salman said: I was the most beloved of Allah's creation to my father, so he kept me at home.",
+    superHard: "His father's love kept Salman inside the house, the way a girl was kept.",
+    extreme: "Salman, the chief's son of Jayy, was kept at home because his father loved him so much."
+  },
+  // Siyar 1/507: the church and the chains.
+  "Where was Salman going when he passed the church?": {
+    answer: "To his father's farm",
+    harder: ["Siyar 1/507: Salman passed a church on his way where?", "To the market", "To a wedding", "To the fire temple"],
+    expert: ["His father was busy with a building. Where did he send Salman that day?", "To the river", "To the king's court", "To a friend's house"],
+    superHard: ["Salman's first sight of Christian prayer came on an errand. Where to?", "To buy wood for the fire", "To fetch water", "To meet a caravan"],
+    extreme: ["Sent to see to a great estate, Salman stopped at a church instead. Whose estate?", "His uncle's", "The king's", "A neighbour's"]
+  },
+  "How long did Salman stay with the praying Christians?": {
+    answer: "Until the sun set",
+    harder: ["Siyar 1/507: Salman left the church when?", "One hour later", "Three days later", "At noon"],
+    expert: ["Fa-wallahi ma taraktuhum hatta ____. When did Salman leave them?", "At dawn", "After the night prayer", "At midday"],
+    superHard: ["Liking their prayer, Salman forgot his father's farm. How long did he stay?", "Until morning", "For a week", "Only a moment"],
+    extreme: ["His father sent men to look for him because Salman stayed at the church until when?", "Until the stars faded", "Until the moon rose", "Until the next day"]
+  },
+  "Where did they say their religion came from?": {
+    answer: "Sham",
+    harder: ["Siyar 1/507: Salman asked the Christians where their religion began. They said?", "Egypt", "Yemen", "Persia"],
+    expert: ["Ayna aslu hadha ad-din? The Christians named which land?", "Iraq", "Abyssinia", "India"],
+    superHard: ["The land Salman ran away to, after the church, was where?", "Rome", "Makkah", "Khurasan"],
+    extreme: ["Salman's first journey from home took him to where the root of that religion was. Which land?", "Armenia", "Bahrain", "Oman"]
+  },
+  "What did Salman's father do when Salman praised that religion?": {
+    answer: "Put iron on his feet",
+    harder: ["Siyar 1/507: Salman's father feared for him. What did he do?", "Sent him to Sham", "Gave him a gift", "Made him a chief"],
+    expert: ["After Salman said the Christians' prayer was better, how did his father keep him?", "Took his horse", "Sent him to the king", "Gave him to the priests"],
+    superHard: ["Your religion and your fathers' is better, his father said, and then did what?", "Let him go", "Married him off", "Moved the family away"],
+    extreme: ["Fa-ja'ala fi rijli qaydan: what did Salman's father put on him?", "A gold ring", "A new cloak", "A mark of the fire"]
+  },
+  // Siyar 1/507: off to Sham.
+  "How did Salman learn that a caravan from Sham had come?": {
+    answer: "The Christians told him",
+    harder: ["Siyar 1/507: chained at home, how did Salman hear the traders had come?", "His father told him", "He saw it from the roof", "A dream showed him"],
+    expert: ["Salman sent word: tell me when traders come from Sham. Who told him?", "A servant of the fire temple", "His mother", "A passing shepherd"],
+    superHard: ["Locked in his father's house, Salman got news of the caravan from whom?", "The village chief's guard", "A Persian soldier", "His brother"],
+    extreme: ["Idha qadima alaykum rakbun min ash-Sham fa-akhbiruni. To whom did Salman send this?", "To the king's men", "To the fire keepers", "To traders of Kalb"]
+  },
+  "What did Salman do with the iron on his feet?": {
+    answer: "Threw it off",
+    harder: ["Siyar 1/507: when the caravan was leaving, what did Salman do with his chains?", "Sold it", "Wore it to Sham", "Gave it to his father"],
+    expert: ["Fa-alqaytu al-hadida min rijli. What did Salman do?", "Hid it in the house", "Broke the door with it", "Asked for a key"],
+    superHard: ["Before leaving with the traders for Sham, how did Salman get free?", "His mother opened the lock", "The traders paid his father", "His father let him go"],
+    extreme: ["The son of Jayy's chief left home for Sham after doing what to his chains?", "Melting them in the fire", "Burying them", "Giving them to the church"]
+  },
+  "In Sham, whom did Salman ask to serve?": {
+    answer: "The bishop of the church",
+    harder: ["Siyar 1/507: in Sham, Salman asked who was best in that religion. Whom did they name?", "The governor", "A rich merchant", "A soldier"],
+    expert: ["Man afdalu ahli hadha ad-din? They told Salman: al-usquf. Who is that?", "The king of Rum", "A hermit of the desert", "A judge of the city"],
+    superHard: ["Salman's first teacher in Sham was who?", "A monk of Mosul", "A rabbi of Madinah", "A Persian priest"],
+    extreme: ["The man who later hid seven jars of gold was what, when Salman came to him?", "A trader of silk", "A Roman general", "A tax collector"]
+  },
+  "Salman asked the bishop to let him serve, learn and pray with him.": {
+    answer: "True",
+    harder: "Siyar 1/507: Salman told the bishop he wanted to serve him, learn from him and pray with him.",
+    expert: "Salman offered himself to the bishop of Sham as a servant and a student.",
+    superHard: "Uhibbu an akuna ma'ak: Salman asked to serve the bishop in his church, learn and pray.",
+    extreme: "On reaching Sham, Salman asked the bishop for a place to serve, learn and pray beside him."
+  },
+  // Siyar 1/508: two bishops.
+  "What did the first bishop do with the charity?": {
+    answer: "Kept it for himself",
+    harder: ["Siyar 1/508: the bishop told people to give charity. Then what did he do with it?", "Gave it to the poor", "Built a church with it", "Sent it to Rome"],
+    expert: ["Salman calls the first bishop a bad man. Why?", "He slept through prayer", "He beat his servants", "He sold the church"],
+    superHard: ["Kanazahu li-nafsihi: what did the first bishop do with what people gave?", "Fed travellers with it", "Freed slaves with it", "Burned it"],
+    extreme: ["Seven jars of gold and silver: how did the bishop gather them?", "From his father's land", "From the king's gift", "From trade in Sham"]
+  },
+  "How many jars of gold and silver had the bishop stored?": {
+    answer: "Seven",
+    harder: ["Siyar 1/508: Salman showed the people how many full jars?", "Three", "Ten", "Forty"],
+    expert: ["Sab'a qilal min dhahab wa wariq: how many jars?", "Two", "Twelve", "Nine"],
+    superHard: ["The bishop's hidden store of charity filled how many jars?", "Five", "Seventy", "One"],
+    extreme: ["When they saw the jars, they would not bury him with honour. How many were there?", "Four", "Eight", "Twenty"]
+  },
+  "Who showed the people where the bishop hid his store?": {
+    answer: "Salman",
+    harder: ["Siyar 1/508: after the bishop died, who revealed his hidden store?", "The new bishop", "A thief", "His servant"],
+    expert: ["Wa araytuhum mawdi'a kanzihi: who showed them the place?", "The bishop's wife", "A Roman guard", "The people of Mosul"],
+    superHard: ["The young Persian who served in the church told the people what about the bishop?", "Nothing at all", "That he was a saint", "That he went to Rome"],
+    extreme: ["The people would not bury the bishop after one man told them of the seven jars. Who?", "A trader of Kalb", "A man of Nusaybin", "The bishop's son"]
+  },
+  "Salman loved the bishop who came next more than anything before him.": {
+    answer: "True",
+    harder: "Siyar 1/508: Salman says he never loved anything as he loved the second bishop.",
+    expert: "The man put in the bad bishop's place wanted nothing of this world, and Salman loved him dearly.",
+    superHard: "Salman stayed with the second bishop until his death, loving him above all before.",
+    extreme: "Ma a'lamuni ahbabtu shay'an qattu qablahu hubbahu: Salman said this of the second bishop."
+  },
+  // Siyar 1/508: from teacher to teacher.
+  "To whom did the good bishop of Sham send Salman?": {
+    answer: "A man in Mosul",
+    harder: ["Siyar 1/508: the dying bishop said: I know only one man. Who?", "A man in Makkah", "A man in Persia", "A man in Egypt"],
+    expert: ["Ma a'lamuhu illa rajulan bil-Mawsil. To whom was Salman sent?", "A man in Kufa", "A man in Antioch", "A man in Yemen"],
+    superHard: ["Salman's second teacher was who?", "A man in Damascus", "A man in Aleppo", "A man in Basra"],
+    extreme: ["After Sham, to whom on the Tigris did Salman go next?", "A man in Wasit", "A man in Tikrit", "A man in Kufa"]
+  },
+  "Where did the man of Mosul send Salman?": {
+    answer: "Nusaybin",
+    harder: ["Siyar 1/508: at his death, the man of Mosul named a man in which town?", "Baghdad", "Jerusalem", "Aden"],
+    expert: ["Salman's third teacher lived where?", "Harran", "Edessa", "Antioch"],
+    superHard: ["Between Mosul and Amuriyah, where did Salman stay with a teacher?", "Damascus", "Basra", "Tarsus"],
+    extreme: ["Illa rajulan bi-Nasibin: where was Salman's next teacher?", "Mardin", "Raqqa", "Hims"]
+  },
+  "In which land was Amuriyah, the town of his last teacher?": {
+    answer: "The land of the Romans",
+    harder: ["Siyar 1/509: Salman's last teacher was a man of Amuriyah in which land?", "Persia", "Abyssinia", "Yemen"],
+    expert: ["Rajulun min ahli Ammuriyah bir-Rum. What is ar-Rum?", "The land of the Copts", "The land of the Turks", "The land of Hind"],
+    superHard: ["The teacher who told Salman of a coming prophet lived among whom?", "The Persians", "The Arabs of Najd", "The Copts of Egypt"],
+    extreme: ["Where Salman finally earned a few sheep and cows, his teacher lived in which land?", "The land of Faris", "The land of Sind", "The land of Yemen"]
+  },
+  "Salman stayed with each teacher until that teacher died.": {
+    answer: "True",
+    harder: "Siyar 1/508: Salman stayed with each teacher until death came to him.",
+    expert: "At each teacher's death, Salman asked whom to go to next, after staying to the end.",
+    superHard: "From Sham to Amuriyah, Salman left each teacher only when that teacher passed away.",
+    extreme: "Fa-aqamtu indahu hatta hadarathu al-wafah: Salman stayed with every teacher like this."
+  },
+  // Siyar 1/509: the signs of a coming prophet.
+  "From where would the coming prophet be sent, the teacher said?": {
+    answer: "From the Haram",
+    harder: ["Siyar 1/509: the man of Amuriyah said a prophet would be sent from where?", "From Rome", "From Persia", "From Egypt"],
+    expert: ["Nabiyyun yub'athu min al-haram: from where would he come?", "From Jerusalem", "From Yemen", "From Sham"],
+    superHard: ["Salman's last teacher said the time of a prophet was near. Where would he rise?", "From Antioch", "From Isfahan", "From Nusaybin"],
+    extreme: ["Sent from one place, migrating to a land of palms: where was the prophet sent from?", "From Ta'if", "From Khaybar", "From Bahrain"]
+  },
+  "To what land would that prophet move?": {
+    answer: "A land of palms between two lava fields",
+    harder: ["Siyar 1/509: the teacher said the prophet's hijrah would be to what land?", "A land of snow", "An island in the sea", "A city of towers"],
+    expert: ["Muhajaruhu bayna harratayn: what kind of land?", "A land of rivers and mountains", "A desert with no water", "A land by the cold sea"],
+    superHard: ["The land Salman later knew at first sight was described how?", "A land of grapes and olives", "A land of great stone cities", "A land of green hills"],
+    extreme: ["Ard sabikhah dhat nakhl: the prophet's new home would be what?", "A land of wheat fields", "A land of cedar trees", "A land of salt mines only"]
+  },
+  "What would be between the prophet's shoulders?": {
+    answer: "The seal of prophethood",
+    harder: ["Siyar 1/509: one sign the teacher named was between his shoulders. What?", "A scar from battle", "A written name", "A silver ring"],
+    expert: ["Bayna katifayhi khatam an-nubuwwah. What is that?", "A tattoo of a star", "A mole of black hair", "A burn mark"],
+    superHard: ["Salman later looked at his back at a funeral to find what sign?", "A wound from Uhud", "A sign of the Ka'bah", "A line of light"],
+    extreme: ["Of the three signs, which one Salman could only see on the prophet's back?", "A gift he would refuse", "A word he would say", "A ring on his hand"]
+  },
+  "Which would that prophet eat, a gift or charity?": {
+    answer: "A gift, not charity",
+    harder: ["Siyar 1/509: the teacher said the prophet eats which, a gift or charity?", "Charity, not a gift", "Both of them", "Neither of them"],
+    expert: ["Ya'kulu al-hadiyyah wa la ya'kulu as-sadaqah. Which does he eat?", "Only charity", "Only bread", "Only what he grows"],
+    superHard: ["Salman later brought food twice to test which sign?", "He eats charity only", "He eats both kinds", "He fasts every day"],
+    extreme: ["Two of the three signs were about food. Which did the prophet accept?", "Only charity from the poor", "Food from no one", "Only food from kings"]
+  },
+  // Siyar 1/509: sold at Wadi al-Qura.
+  "What did Salman pay the traders of Kalb to take him?": {
+    answer: "All that he owned",
+    harder: ["Siyar 1/509: Salman offered the traders of Kalb what to take him to Arabia?", "Nothing at all", "A sack of gold", "His father's sword"],
+    expert: ["Salman earned a small flock and herd in Amuriyah. What did he give the traders?", "Half of what he had", "A letter for their king", "A promise to pay later"],
+    superHard: ["To reach the land of palms, Salman gave the men of Kalb what?", "Only his cloak", "His teacher's books", "A horse and saddle"],
+    extreme: ["Wa u'tikum ghunaymati wa buqayrati: what was Salman ready to give?", "A share of his trade", "His freedom", "Work for a year"]
+  },
+  "Where did the traders wrong Salman and sell him?": {
+    answer: "At Wadi al-Qura",
+    harder: ["Siyar 1/509: where did the men of Kalb betray Salman?", "In Makkah", "In Damascus", "In Ta'if"],
+    expert: ["Hatta idha ja'u bi Wadi al-Qura zalamuni. Where?", "At Tabuk", "At Badr", "At Yanbu"],
+    superHard: ["Salman first saw palms and hoped he had arrived. Where was he sold?", "At Khaybar", "At Fadak", "At Dumat al-Jandal"],
+    extreme: ["The valley where Salman was sold to a Jewish man, before Madinah, was which?", "Wadi Fatimah", "Wadi Hanifah", "Wadi Rum"]
+  },
+  "Who bought Salman next and took him to Madinah?": {
+    answer: "A man of Banu Qurayzah",
+    harder: ["Siyar 1/509: who bought Salman from his first owner at Wadi al-Qura?", "A man of Quraysh", "A Persian trader", "A Roman soldier"],
+    expert: ["The master who took Salman to Madinah was from which tribe?", "A man of Banu Hashim", "A man of Thaqif", "A man of Ghifar"],
+    superHard: ["The master who brought Salman to Madinah was from which Jewish tribe?", "A man of Banu Nadir", "A man of Banu Qaynuqa", "A man of Kalb"],
+    extreme: ["Salman reached Madinah as the slave of whom?", "A man of the Khazraj", "A man of Banu Qaynuqa", "A man of Hudhayl"]
+  },
+  "When Salman saw Madinah, he knew it from the signs.": {
+    answer: "True",
+    harder: "Siyar 1/509: as soon as Salman saw Madinah, he knew it from what he had been told.",
+    expert: "The land of palms his teacher described was the land Salman was brought to as a slave.",
+    superHard: "Fa-wallahi ma huwa illa an ra'aytuha fa-araftu na'taha: Salman knew Madinah at once.",
+    extreme: "Though a slave, Salman saw that Madinah matched the land of palms between two lava fields."
+  },
+  // Siyar 1/509: news at Quba.
+  "Where were people gathered around the man from Makkah?": {
+    answer: "At Quba",
+    harder: ["Siyar 1/509: the cousin said the Ansar were gathered where?", "At Badr", "At Uhud", "At Khaybar"],
+    expert: ["Innahum al-an la-fi Quba' mujtami'un: where were they?", "At Mina", "At al-Aqiq", "At Sal'"],
+    superHard: ["Salman first went to the Prophet ﷺ with food where?", "At Arafah", "At the Ka'bah", "At Tabuk"],
+    extreme: ["Banu Qaylah had gathered around a man from Makkah. Where?", "At Hamra al-Asad", "At al-Jurf", "At Dhul-Hulayfah"]
+  },
+  "How did Salman feel when he heard the news?": {
+    answer: "He shook so much he nearly fell",
+    harder: ["Siyar 1/509: up in the palm, what happened to Salman at the news?", "He laughed aloud", "He felt nothing", "He fell asleep"],
+    expert: ["Fa-akhadhatni al-urawa'. What is that, as Salman tells it?", "He felt very hungry", "He grew angry", "He became very cold and still"],
+    superHard: ["Hearing of a prophet at Quba, Salman thought he would do what?", "Run away at once", "Shout for joy", "Faint from the sun"],
+    extreme: ["Hatta zanantu la-asqutanna ala sahibi: what did Salman fear?", "Losing his way", "Dropping his tools", "Being sold again"]
+  },
+  "What did Salman's master do when Salman asked about it?": {
+    answer: "Struck him hard",
+    harder: ["Siyar 1/510: when Salman climbed down asking, what did his master do?", "Set him free", "Took him to Quba", "Gave him food"],
+    expert: ["Fa-rafa'a mawlaya yadahu: what followed?", "He waved him away", "He shook his hand", "He pointed to Quba"],
+    superHard: ["For asking about the man at Quba, how was Salman treated?", "He was praised", "He was sold", "He was locked up"],
+    extreme: ["Salman said: I only heard news and wanted to know. Before that, what had his master done?", "Sent him to Quba", "Laughed at him", "Given him a day off"]
+  },
+  "Salman's master told him to mind his own work.": {
+    answer: "True",
+    harder: "Siyar 1/510: Salman's master said: what is this to you? Get on with your work.",
+    expert: "When Salman asked about the man at Quba, his master struck him and sent him back to work.",
+    superHard: "Ma laka wa li-hadha, aqbil ala amalik: Salman's master said this to him.",
+    extreme: "The master of Banu Qurayzah told Salman the news of Quba was none of his business."
+  },
+  // Siyar 1/510: charity, then a gift.
+  "What did the Prophet ﷺ do with the charity Salman brought?": {
+    answer: "Gave it to his companions",
+    harder: ["Siyar 1/510: at Quba, Salman said: this is charity. What did he ﷺ do?", "Ate it all", "Threw it away", "Sent it back to him"],
+    expert: ["Fa-amsaka wa qala li-ashabihi: kulu. What happened to Salman's charity?", "He saved it for later", "He gave it to Salman's master", "He shared it with Salman"],
+    superHard: ["The first sign Salman tested was about charity. How did he ﷺ treat it?", "He ate half of it", "He asked who sent it", "He sold it"],
+    extreme: ["Strangers with him at Quba ate what Salman brought. What had he ﷺ done with it?", "He ate it all himself", "He was not hungry", "It was too little"]
+  },
+  "What did Salman bring the next time, in Madinah?": {
+    answer: "A gift",
+    harder: ["Siyar 1/510: when he ﷺ moved into Madinah, what did Salman bring?", "More charity", "A letter", "A sword"],
+    expert: ["Hadhihi hadiyyah: what did Salman call his second offering?", "A loan", "A payment", "A charity"],
+    superHard: ["Having seen he ﷺ does not eat charity, Salman tested the second sign with what?", "A question", "A prayer", "A cup of water"],
+    extreme: ["The food Salman gathered for his second visit was given as what?", "A sale", "Zakat", "A trade"]
+  },
+  "Who ate from Salman's gift?": {
+    answer: "He ﷺ and his companions",
+    harder: ["Siyar 1/510: Salman brought a gift in Madinah. Who ate from it?", "Only his companions", "No one at all", "Only Salman"],
+    expert: ["Fa-akala rasulullah ﷺ wa akala ashabuhu. Who ate?", "Only he ﷺ", "Only the Ansar", "Only the poor"],
+    superHard: ["After the gift, Salman said: that is two signs. Who had eaten?", "Only Abu Bakr", "Salman and his master", "The people of Quba"],
+    extreme: ["Unlike the charity, Salman's gift was eaten by whom?", "Only the children", "Only the Muhajirun", "No one, it was saved"]
+  },
+  "He ﷺ ate from the charity Salman brought at Quba.": {
+    answer: "False",
+    harder: "Siyar 1/510: the Prophet ﷺ ate from the food Salman called charity.",
+    expert: "At Quba, he ﷺ took Salman's charity and ate it with his companions.",
+    superHard: "The first time Salman came, he ﷺ ate from his charity, so Salman learned nothing.",
+    extreme: "Fa-akala minha: he ﷺ ate from Salman's charity at Quba."
+  },
+  // Siyar 1/510: the seal of prophethood.
+  "Where was the Prophet ﷺ when Salman looked for the seal?": {
+    answer: "Following a funeral",
+    harder: ["Siyar 1/510: when Salman tested the third sign, where was he ﷺ?", "In the masjid", "At the market", "On a journey"],
+    expert: ["Wa huwa yatba'u janazah: what was he ﷺ doing?", "Leading the Friday prayer", "Visiting the sick", "Sitting at Quba"],
+    superHard: ["Salman walked round behind him ﷺ, in a cloak of his own. What was going on?", "A wedding feast", "A battle", "A visit to a garden"],
+    extreme: ["Among his companions, he ﷺ let Salman see his back. What were they doing?", "Digging a well", "Building the masjid", "Planting palms"]
+  },
+  "What did he ﷺ do when he saw Salman looking?": {
+    answer: "Let his cloak fall from his back",
+    harder: ["Siyar 1/510: he ﷺ knew what Salman was looking for. What did he do?", "Turned to face him", "Walked away", "Called for Bilal"],
+    expert: ["Fa-alqa rida'ahu an zahrihi. What did he ﷺ do?", "Put on another cloak", "Covered his head", "Sat down"],
+    superHard: ["Without a word, how did he ﷺ answer Salman's search?", "He asked his name", "He sent him home", "He told him to wait"],
+    extreme: ["Seeing Salman walk behind him to check a sign, what did he ﷺ do with his rida'?", "Gave it to Salman", "Tied it tighter", "Pulled it over his shoulders"]
+  },
+  "What did Salman do when he saw the seal?": {
+    answer: "Kissed it and wept",
+    harder: ["Siyar 1/510: Salman saw the seal and knew it. Then what?", "Ran home", "Laughed aloud", "Said nothing"],
+    expert: ["Fa-nkababtu alayhi uqabbiluhu wa abki. What did Salman do?", "Bowed and left", "Shouted to the people", "Fainted"],
+    superHard: ["After years of searching, how did Salman greet the third sign?", "He asked for proof", "He walked away quietly", "He told his master"],
+    extreme: ["At the seal, Salman bent over it. What did he do then?", "Read what was written", "Covered it with his cloak", "Called the Ansar"]
+  },
+  "Which battles did Salman miss while still a slave?": {
+    answer: "Badr and Uhud",
+    harder: ["Siyar 1/510: being a slave, Salman missed which two battles?", "Khandaq and Khaybar", "Hunayn and Tabuk", "Makkah and Ta'if"],
+    expert: ["Shaghala Salman ar-riqq hatta fatahu Badr wa Uhud. Which?", "Mu'tah and Tabuk", "Khaybar and Hunayn", "Khandaq and Badr"],
+    superHard: ["Before his freedom, which two battles passed Salman by?", "Uhud and Khandaq", "Badr and Khaybar", "Tabuk and Hunayn"],
+    extreme: ["Salman later missed no battle, but which two came while he was a slave?", "Hunayn and Ta'if", "Mu'tah and Makkah", "Khaybar and Tabuk"]
+  },
+  // Siyar 1/511: three hundred palms.
+  "How many young palms did Salman agree to plant for his master?": {
+    answer: "300",
+    harder: ["Siyar 1/510: Salman's deal for his freedom was how many palms?", "30", "100", "1,000"],
+    expert: ["Kataban sahibi ala thalathi mi'ati nakhlah. How many?", "40", "200", "600"],
+    superHard: ["His friends gave thirty, twenty or fifteen each, until they reached how many?", "150", "250", "500"],
+    extreme: ["Salman dug a hole for each young palm. How many holes?", "70", "120", "3,000"]
+  },
+  "What did he ﷺ tell his companions about Salman?": {
+    answer: "Help your brother",
+    harder: ["Siyar 1/511: when Salman made his deal, what did he ﷺ tell his companions?", "Leave him be", "Buy him yourselves", "Wait for next year"],
+    expert: ["A'inu akhakum: what did he ﷺ say?", "Pray for your brother", "Feed your brother", "Visit your brother"],
+    superHard: ["The young palms came from many hands because he ﷺ said what?", "Whoever helps gets a palm", "Pay his master", "Bring your old trees"],
+    extreme: ["Calling a freed Persian slave their brother, what did he ﷺ ask the companions?", "To teach him Arabic", "To give him a house", "To find him a wife"]
+  },
+  "Who set the young palms in the ground?": {
+    answer: "He ﷺ, with his own hand",
+    harder: ["Siyar 1/511: Salman dug the holes. Who placed the palms in them?", "Salman alone", "Salman's master", "The Ansar's children"],
+    expert: ["Akunu ana ada'uha bi-yadi: who said he would place them?", "Abu Bakr", "Umar", "Ali"],
+    superHard: ["Salman carried each shoot close. Who put it in its hole?", "Bilal", "His master's sons", "Abu Hurairah"],
+    extreme: ["When the holes were ready, who came out to the garden to plant?", "Only the Muhajirun", "Salman and Abu ad-Darda", "No one, it rained"]
+  },
+  "Some of the young palms died that year.": {
+    answer: "False",
+    harder: "Siyar 1/511: a few of the 300 young palms did not take root.",
+    expert: "Some palms he ﷺ planted for Salman dried up, and more were needed.",
+    superHard: "Of the shoots set in the ground for Salman, several died.",
+    extreme: "Salman swore that some of the young palms had died, but the rest lived."
+  },
+  // Siyar 1/511: gold like an egg.
+  "Besides the palms, how much did Salman still owe?": {
+    answer: "Forty uqiyah",
+    harder: ["Siyar 1/511: with the palms done, what money was left on Salman?", "Four uqiyah", "Ten camels", "A house"],
+    expert: ["Wa bi-arba'ina uqiyah: how much was the money part?", "Fourteen uqiyah", "Four hundred dirhams", "Seventy dinars"],
+    superHard: ["Salman's master wanted palms and what sum of silver?", "Five uqiyah", "Twenty uqiyah", "Eighty uqiyah"],
+    extreme: ["Salman weighed out from the gold exactly how much for his master?", "Thirty uqiyah", "Fifty uqiyah", "Sixty uqiyah"]
+  },
+  "How big was the gold he ﷺ gave Salman?": {
+    answer: "Like a hen's egg",
+    harder: ["Siyar 1/511: a piece of gold came from a campaign. How big was it?", "Like a date stone", "Like a man's fist", "Like a small coin"],
+    expert: ["Bi-mithli baydati dajajah min dhahab. How big?", "Like a walnut", "Like a melon", "Like a palm leaf"],
+    superHard: ["Salman asked how far it could go. How big was the gold?", "Like a grain of barley", "Like a brick", "Like a cup"],
+    extreme: ["Brought from one of the maghazi, the gold for Salman was the size of what?", "A pigeon's egg", "An ostrich egg", "A pomegranate"]
+  },
+  "Salman feared it was too little. What did he ﷺ say?": {
+    answer: "Allah will pay your debt with it",
+    harder: ["Siyar 1/511: Salman asked: how far will this go? He ﷺ answered?", "Then sell it", "Ask Abu Bakr for more", "Keep it for later"],
+    expert: ["Khudh-ha fa-inna Allaha sa-yu'addi biha anka. What did he ﷺ say?", "Your master will forgive you", "It is worth a palm", "Take it to the market"],
+    superHard: ["When the gold looked too small, what did he ﷺ promise Salman?", "He would add more", "Umar would pay", "He would speak to his master"],
+    extreme: ["What did he ﷺ say before Salman weighed forty uqiyah out of the small gold?", "Weigh it twice", "Give half to the poor", "Bring it back to me"]
+  },
+  "Which battle was Salman's first as a free man?": {
+    answer: "Al-Khandaq",
+    harder: ["Siyar 1/511: once free, Salman was at which battle with him ﷺ?", "Badr", "Uhud", "Khaybar"],
+    expert: ["Fa-shahidtu ma'ahu al-Khandaq hurran. Which battle?", "Tabuk", "Hunayn", "Mu'tah"],
+    superHard: ["Salman was free in time for which battle, the one of the trench?", "Bani al-Mustaliq", "Dumat al-Jandal", "Hudaybiyah"],
+    extreme: ["After missing Badr and Uhud, Salman missed nothing from which battle on?", "Badr al-Maw'id", "Khaybar", "The Fath of Makkah"]
+  },
+  // Tirmidhi 3804: four to learn from.
+  "Who, as he was dying, told people to seek knowledge from Salman?": {
+    answer: "Mu'adh ibn Jabal",
+    harder: ["Tirmidhi 3804: at his death, who named Salman among four teachers?", "Umar ibn al-Khattab", "Abu Bakr", "Anas ibn Malik"],
+    expert: ["Yazid ibn Umayrah heard the dying advice that named Salman. Whose?", "Abu Ubaydah's", "Ubayy ibn Ka'b's", "Zayd ibn Thabit's"],
+    superHard: ["Sit me up, he said, then named four men to learn from. Who?", "Sa'd ibn Mu'adh", "Khalid ibn al-Walid", "Abu Musa"],
+    extreme: ["Abu Abdur-Rahman, advise us, they said. Who was he?", "Ibn Mas'ud", "Abu ad-Darda", "Abdullah ibn Salam"]
+  },
+  "How many teachers did Mu'adh name?": {
+    answer: "Four",
+    harder: ["Tirmidhi 3804: Mu'adh told them to seek knowledge from how many men?", "Two", "Seven", "Ten"],
+    expert: ["Mu'adh said knowledge and faith are in their place three times, then named how many?", "Three", "Five", "Six"],
+    superHard: ["Abu ad-Darda, Salman, Ibn Mas'ud, Ibn Salam: how many did Mu'adh name?", "Eight", "Twelve", "One"],
+    extreme: ["Mu'adh named one tenth of ten in Paradise among how many teachers?", "Nine", "Eleven", "Twenty"]
+  },
+  "Which of these did Mu'adh also name with Salman?": {
+    answer: "Ibn Mas'ud",
+    harder: ["Tirmidhi 3804: besides Salman, which of these did Mu'adh name?", "Khalid ibn al-Walid", "Abu Sufyan", "Amr ibn al-As"],
+    expert: ["Beside Abu ad-Darda and Abdullah ibn Salam, who else was named with Salman?", "Zayd ibn Harithah", "Abu Ubaydah", "Bilal"],
+    superHard: ["Uwaymir, Salman, Ibn Salam and who else?", "Ubayy ibn Ka'b", "Sa'd ibn Abi Waqqas", "Talhah"],
+    extreme: ["Mu'adh named Abu ad-Darda, Salman, Abdullah ibn Salam and which other man?", "Abu Hurairah", "Anas ibn Malik", "Abu Musa"]
+  },
+  "Mu'adh said knowledge and faith can still be found by whoever seeks them.": {
+    answer: "True",
+    harder: "Tirmidhi 3804: Mu'adh said knowledge and faith are in their place, and whoever wants them finds them.",
+    expert: "At his death, Mu'adh told the people that knowledge and faith had not gone away.",
+    superHard: "Mu'adh said three times that knowledge and faith stay for whoever looks for them.",
+    extreme: "Before naming Salman, Mu'adh said: whoever desires knowledge and faith shall find them."
+  },
+  // Siyar 1/547: a governor in one cloak.
+  "What was Salman's stipend as governor, al-Hasan said?": {
+    answer: "Five thousand",
+    harder: ["Siyar 1/547: al-Hasan gives Salman's yearly stipend as what?", "Five hundred", "Fifty thousand", "Nothing at all"],
+    expert: ["Kana ata'u Salman khamsata alaf. How much?", "Fifteen thousand", "Two thousand", "One thousand"],
+    superHard: ["Salman gave away a stipend of how much as soon as it came?", "Seven thousand", "Ten thousand", "Three hundred"],
+    extreme: ["Over thirty thousand people, Salman was paid what, al-Hasan said?", "Six hundred", "Twelve thousand", "Eight thousand"]
+  },
+  "How many people was Salman in charge of?": {
+    answer: "Thirty thousand",
+    harder: ["Siyar 1/547: al-Hasan says Salman was set over how many people?", "Three hundred", "Three thousand", "A million"],
+    expert: ["Wa kana ala thalathina alfan min an-nas. How many?", "Thirteen thousand", "Three hundred thousand", "Thirty"],
+    superHard: ["The man in one cloak gave the khutbah to a city of how many under his rule?", "Five thousand", "Ten thousand", "A hundred thousand"],
+    extreme: ["Salman, paid five thousand, was over how many people?", "Fifty thousand", "Twenty thousand", "Seventy thousand"]
+  },
+  "What did Salman do with his stipend?": {
+    answer: "Gave it all away",
+    harder: ["Siyar 1/547: when Salman's stipend came out, what did he do with it?", "Saved it", "Built a house", "Bought horses"],
+    expert: ["Idha kharaja ata'uhu amdahu. What did Salman do?", "Sent it to his family in Persia", "Kept half", "Lent it out"],
+    superHard: ["A governor of thousands, how did Salman treat his pay?", "Spent it on a palace", "Gave it to the army", "Hid it away"],
+    extreme: ["Al-Hasan says Salman lived from his handwork because his stipend went where?", "Into his savings", "To his master", "Back to Umar"]
+  },
+  "Salman ate from the stipend he was paid as governor.": {
+    answer: "False",
+    harder: "Siyar 1/547: al-Hasan says Salman lived on the stipend paid to him as governor.",
+    expert: "As governor of al-Mada'in, Salman kept his pay and ate from it.",
+    superHard: "Salman, in his one cloak, fed himself from the five thousand he was given.",
+    extreme: "Al-Hasan says Salman's own meals came out of his five thousand stipend."
+  },
+  // Siyar 1/547: one dirham, three dirhams.
+  "Where did an-Nu'man ibn Humayd find Salman weaving?": {
+    answer: "In al-Mada'in",
+    harder: ["Siyar 1/547: an-Nu'man went with his uncle to Salman where?", "In Makkah", "In Damascus", "In Isfahan"],
+    expert: ["Dakhaltu ma'a khali ala Salman bil-Mada'in. Where?", "In Kufa", "In Basra", "In Madinah"],
+    superHard: ["The city Salman governed, where he wove palm leaves, was which?", "Jerusalem", "Hims", "Mosul"],
+    extreme: ["Where was Salman working palm leaves when he spoke of three dirhams?", "In Nusaybin", "In Ta'if", "In Amuriyah"]
+  },
+  "For how much did Salman sell what he made from one dirham of leaves?": {
+    answer: "Three dirhams",
+    harder: ["Siyar 1/547: leaves bought for one dirham were sold for how much?", "Two dirhams", "Ten dirhams", "One dirham"],
+    expert: ["Fa-abi'uhu bi-thalathati darahim. How much?", "Four dirhams", "Six dirhams", "Half a dirham"],
+    superHard: ["Salman turned one dirham of palm leaves into how many dirhams?", "Five", "Seven", "Twelve"],
+    extreme: ["One back into the work, one for family, one for charity: from how many dirhams?", "Two dirhams", "Nine dirhams", "Thirty dirhams"]
+  },
+  "What did Salman do with one of the three dirhams?": {
+    answer: "Gave it in charity",
+    harder: ["Siyar 1/547: besides work and family, where did Salman's third dirham go?", "Hid it away", "Paid a servant", "Bought perfume"],
+    expert: ["Wa atasaddaqu bi-dirham. What was it for?", "Paying a debt", "Buying meat", "Saving for Hajj"],
+    superHard: ["Salman spent one on his family and put one back. The last?", "Sent it to Umar", "Bought a new cloak", "Kept it for old age"],
+    extreme: ["Of the three dirhams from his weaving, one went where, besides work and family?", "Into the treasury", "To his master's son", "To a poet"]
+  },
+  "Salman said he would stop weaving if Umar forbade it.": {
+    answer: "False",
+    harder: "Siyar 1/547: Salman said he would obey Umar and stop his weaving if told to.",
+    expert: "Salman told an-Nu'man that one word from Umar would end his palm-leaf work.",
+    superHard: "Law anna Umara nahani anhu la-ntahaytu: Salman said he would stop at once.",
+    extreme: "Salman, weaving in al-Mada'in, said Umar's order would make him put down his work."
+  },
+  // Siyar 1/547: a house he could touch.
+  "Having no house, where did Salman sit?": {
+    answer: "In the shade, wherever it moved",
+    harder: ["Siyar 1/547: Malik says Salman had no house. Where did he rest?", "In the masjid only", "In a rented room", "In the governor's palace"],
+    expert: ["Kana yastazillu bil-fay' haythu ma dar. What did Salman do?", "Sat in a tent of wool", "Slept on the roof", "Stayed with friends"],
+    superHard: ["A governor with no house, Salman sheltered how?", "Under a bridge", "In a cave", "In his brother's home"],
+    extreme: ["Malik tells of Salman's shelter before a house was built. What was it?", "A room in the castle", "A shop in the market", "A boat on the river"]
+  },
+  "What kind of house did Salman agree to?": {
+    answer: "One his head and feet would touch",
+    harder: ["Siyar 1/547: Salman asked how the house would be built. The man said?", "A large stone house", "A house with a garden", "A tent of silk"],
+    expert: ["In qumta fihi asaba ra'saka: what house was this?", "A house with two floors", "A house by the river", "A house with a courtyard"],
+    superHard: ["Salman said yes to a house only once he heard what about it?", "It had many rooms", "It was near the masjid", "It was free"],
+    extreme: ["The builder knew Salman well. What house did he describe?", "One with a high gate", "One of fired brick", "One with a well"]
+  },
+  "Who tells of Salman having no house?": {
+    answer: "Imam Malik",
+    harder: ["Siyar 1/547: from whom, by way of Ma'n, does adh-Dhahabi give the story of no house?", "Imam Ahmad", "Ibn Abbas", "Abu Hurairah"],
+    expert: ["Ma'n an Malik: who is the source?", "Imam ash-Shafi'i", "Sufyan ath-Thawri", "Al-Hasan al-Basri"],
+    superHard: ["The imam of Madinah who told of Salman sitting in the moving shade was who?", "Abu Hanifah", "Al-Bukhari", "Ibn Ishaq"],
+    extreme: ["Adh-Dhahabi's chain for Salman's house goes back to which imam?", "Al-Awza'i", "Ibn al-Mubarak", "Qatadah"]
+  },
+  // Siyar 1/548: be humble, Jarir.
+  "How did Jarir find Salman on a hot day?": {
+    answer: "Asleep in the sun in a cloak",
+    harder: ["Siyar 1/548: at as-Sifah on a very hot day, Jarir found a man how?", "Praying in a tent", "Riding a horse", "Eating with soldiers"],
+    expert: ["Rajulun na'imun fi harr ash-shams. What did Jarir see?", "A man reading under a roof", "A man selling water", "A man training soldiers"],
+    superHard: ["Jarir ordered shade for a sleeping man, then learned it was Salman. How was he lying?", "On a soft bed", "In a cave", "On a ship's deck"],
+    extreme: ["Food bag under his head, rolled in an aba'ah: where was Salman?", "In the governor's house", "At a feast", "In the masjid's shade"]
+  },
+  "What did Salman say Allah does to whoever is humble?": {
+    answer: "Raises him on the Day of Resurrection",
+    harder: ["Siyar 1/548: Salman told Jarir: be humble in this world, for Allah will do what?", "Makes him rich", "Makes him a ruler", "Gives him a long life"],
+    expert: ["Man tawada'a yarfa'uhu Allahu yawm al-qiyamah. What does Allah do?", "Hides his sins", "Gives him children", "Grants him health"],
+    superHard: ["And whoever acts big in this world, Allah lowers him then. And the humble?", "Forgets him", "Tests him more", "Lets him rest"],
+    extreme: ["Shaded by Jarir's men, Salman taught that the humble are what on the Last Day?", "Judged first", "Asked nothing", "Left alone"]
+  },
+  "What is the darkness of the Fire, Salman told Jarir?": {
+    answer: "Wronging people",
+    harder: ["Siyar 1/548: Jarir, do you know the darkness of the Fire? What did Salman say?", "Missing a prayer", "Telling a joke", "Sleeping late"],
+    expert: ["Zulmatu an-nar: zulmu an-nas. What is it?", "Hiding knowledge", "Eating too much", "Breaking a promise"],
+    superHard: ["After speaking of trees of gold in Paradise, Salman named the darkness of the Fire. What?", "Forgetting Allah", "Pride in dress", "Cursing the wind"],
+    extreme: ["Salman ended his talk with Jarir by naming what darkness of Jahannam?", "Lying in trade", "Laziness at work", "Anger at the family"]
+  },
+  // Siyar 1/549: no land makes you holy.
+  "To which land did Abu ad-Darda invite Salman?": {
+    answer: "The Holy Land",
+    harder: ["Siyar 1/549: in the Muwatta, Abu ad-Darda wrote to Salman: come to where?", "Persia", "Yemen", "Egypt"],
+    expert: ["Halumma ila al-ard al-muqaddasah: where?", "The land of the Two Rivers", "The land of Hijaz", "The land of Khurasan"],
+    superHard: ["From Sham, Abu ad-Darda called his brother Salman to which land?", "The Land of Palms", "The Land of Snow", "The Land of Fire"],
+    extreme: ["Salman's brother in faith wrote from Sham inviting him to what land?", "The Land of Rum", "The Land of Najd", "The Land of Faris"]
+  },
+  "What makes a person holy, Salman wrote?": {
+    answer: "His own deeds",
+    harder: ["Siyar 1/549: Salman wrote that no land makes anyone holy. What does?", "The land he lives in", "His family name", "His wealth"],
+    expert: ["Wa innama yuqaddisu al-mar'a amaluhu. What makes him holy?", "His teachers", "His tribe", "His travels"],
+    superHard: ["Salman's answer to Abu ad-Darda's call to the Holy Land named what as truly sacred?", "His age", "His fame", "His city"],
+    extreme: ["Malik's Muwatta keeps Salman's letter: holiness comes from what?", "Where one is buried", "Whom one marries", "What one wears"]
+  },
+  "After Salman's letter, Abu ad-Darda judged with more care.": {
+    answer: "True",
+    harder: "Siyar 1/549: after Salman's warning, Abu ad-Darda would call two men back to hear their case again.",
+    expert: "Salman warned Abu ad-Darda against being a pretend healer, and Abu ad-Darda then judged more carefully.",
+    superHard: "Mutatabbib wallahi, irji'a: Abu ad-Darda said this and heard the case again.",
+    extreme: "Salman's letter made Abu ad-Darda check his judgments twice before letting people go."
+  },
+  // Siyar 1/550: three kinds at night.
+  "Into how many kinds did Salman divide people at night?": {
+    answer: "Three",
+    harder: ["Siyar 1/549: Tariq ibn Shihab heard Salman say that at night people are how many kinds?", "Two", "Five", "Seven"],
+    expert: ["Kana an-nasu minhu ala thalathi manazil. How many?", "Four", "Six", "Ten"],
+    superHard: ["One gains, one loses, one neither: how many kinds at night, Salman said?", "Eight", "Twelve", "One"],
+    extreme: ["Salman's talk on the night made Tariq want to keep his company. How many kinds did he name?", "Nine", "Forty", "Seventy"]
+  },
+  "Who gains at night and loses nothing, Salman said?": {
+    answer: "One who prays while others sleep",
+    harder: ["Siyar 1/550: the one at night who has gain and no loss is who?", "One who sleeps all night", "One who walks in the dark", "One who eats late"],
+    expert: ["Ightanama ghaflat an-nas wa zulmat al-layl fa-tawadda'a wa salla. Who is he?", "One who travels at night", "One who guards the city", "One who reads poetry"],
+    superHard: ["Salman said three kinds: which one is lahu wa la alayhi?", "One who sins in secret", "One who argues all night", "One who counts his money"],
+    extreme: ["Salman praised which one at night, who used the people's sleep and the dark?", "One who trades in the market", "One who writes letters", "One who goes hunting"]
+  },
+  "Who travelled with Salman and watched how he spent the night?": {
+    answer: "Tariq ibn Shihab",
+    harder: ["Siyar 1/550: who said: I will keep this man company, and went out with him?", "Jarir ibn Abdullah", "Abu ad-Darda", "Sa'd ibn Abi Waqqas"],
+    expert: ["La-asbahanna hadha: who said it of Salman?", "An-Nu'man ibn Humayd", "Abu al-Bakhtari", "Zadhan"],
+    superHard: ["Who baked when Salman kneaded, and woke at night to find him asleep?", "Hudhayfah", "Ammar", "Al-Ash'ath"],
+    extreme: ["The man who had his own hour of night prayer and watched Salman's night was who?", "Qays ibn Abi Hazim", "Abu Uthman an-Nahdi", "Ubaydah as-Salmani"]
+  },
+  "What advice did Salman give Tariq at the end?": {
+    answer: "Keep to the middle way",
+    harder: ["Siyar 1/550: after the dawn prayer, Salman told Tariq what?", "Never sleep at night", "Fast every day", "Pray only alone"],
+    expert: ["Alayka bil-qasd fa-innahu ablagh. What did Salman advise?", "Pray all night long", "Leave the world", "Travel more"],
+    superHard: ["Salman said the five prayers wipe out sins between them, and added what?", "Do more than you can", "Give up sleep", "Count every good deed"],
+    extreme: ["Seeing Tariq worry about his own night prayer, what did Salman tell him?", "Pray twice as long", "Wake every hour", "Sleep in the masjid"]
+  },
+  // Siyar 1/554: back to his Lord in al-Mada'in.
+  "Where did Salman pass away?": {
+    answer: "Al-Mada'in",
+    harder: ["Siyar 1/554: al-Waqidi says Salman died in which city?", "Madinah", "Isfahan", "Damascus"],
+    expert: ["Mata Salman ... bil-Mada'in. Where?", "Kufa", "Basra", "Jerusalem"],
+    superHard: ["The city where Salman wove palm leaves is also where he died. Which?", "Mosul", "Nusaybin", "Hims"],
+    extreme: ["Abu Ubayd gives the year 36 and which city for Salman's death?", "Ramhurmuz", "Amuriyah", "Wadi al-Qura"]
+  },
+  "In whose caliphate did Salman pass away, al-Waqidi says?": {
+    answer: "Uthman's",
+    harder: ["Siyar 1/554: al-Waqidi and Ibn Zanjawayh say Salman died in whose caliphate?", "Abu Bakr's", "Umar's", "Abdul-Malik's"],
+    expert: ["Mata Salman fi khilafati ____. Whose?", "Umar ibn Abdul-Aziz's", "Al-Walid's", "Harun's"],
+    superHard: ["Ibn Zanjawayh agrees with al-Waqidi: Salman died in whose caliphate?", "Al-Hasan's", "Yazid's", "Marwan's"],
+    extreme: ["By al-Waqidi, Salman died under the third caliph. Whose caliphate was it?", "Abu Bakr's", "Umar's", "Al-Walid's"]
+  },
+  "Which year does Abu Ubayd give for Salman's death?": {
+    answer: "The year 36",
+    harder: ["Siyar 1/554: Abu Ubayd and others say Salman died in which year?", "The year 11", "The year 60", "The year 100"],
+    expert: ["Tuwuffiya sanata sittin wa thalathin. Which year?", "The year 26", "The year 46", "The year 63"],
+    superHard: ["Shabab's other year, 37, is a mistake, adh-Dhahabi says. Which year does Abu Ubayd give?", "The year 37", "The year 40", "The year 20"],
+    extreme: ["Abu Ubayd names which year for Salman's death in al-Mada'in?", "The year 3", "The year 30", "The year 50"]
+  },
+  "Adh-Dhahabi accepts the story that Salman lived 250 years.": {
+    answer: "False",
+    harder: "Siyar 1/556: adh-Dhahabi says he is sure Salman lived 250 years.",
+    expert: "Adh-Dhahabi writes that the report of Salman living 250 years is sound.",
+    superHard: "In the Siyar, adh-Dhahabi keeps what he wrote in his big history: Salman lived 250 years.",
+    extreme: "Ana as-sa'ah artadi dhalika wa usahhihuhu: adh-Dhahabi says this of the 250 years."
   }
 };
