@@ -2209,6 +2209,48 @@ const HAMZAH: DeepUnit = {
       ]
     },
     {
+      slug: "his-name",
+      title: "The lion of Allah",
+      line: "Hamzah was called the lion of Allah, and Abu Umarah.",
+      facts: ["He was of Quraysh, from Banu Hashim", "His kunyas were Abu Umarah and Abu Ya'la", "He was a man of Badr and a martyr"],
+      source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "الضرغام، أسد الله، أبو عمارة"),
+      difficulty: 1,
+      questions: [
+        { q: "What title does adh-Dhahabi give Hamzah?", a: "The lion of Allah", wrong: ["The sword of Allah", "The trusted one", "The truthful one"], why: "The hero, the lion of Allah, Abu Umarah." },
+        { q: "Which kunya was Hamzah known by?", a: "Abu Umarah", wrong: ["Abu Hafs", "Abu Turab", "Abu Bakr"], why: "Adh-Dhahabi names him Abu Umarah and Abu Ya'la." },
+        { q: "Which clan of Quraysh was Hamzah from?", a: "Banu Hashim", wrong: ["Banu Makhzum", "Banu Umayyah", "Banu Taym"], source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "القرشي، الهاشمي، المكي، ثم المدني"), why: "Of Quraysh, of Hashim, from Makkah, then Madinah." },
+        { q: "Hamzah was both a man of Badr and a martyr.", tf: true, source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "البدري، الشهيد"), why: "Adh-Dhahabi calls him the Badri, the martyr." }
+      ]
+    },
+    {
+      slug: "quraysh-held-back",
+      title: "A shield in Makkah",
+      line: "When Hamzah became Muslim, Quraysh held back.",
+      facts: ["Quraysh knew the Prophet ﷺ was now protected", "They knew Hamzah would stand by him", "So they stopped some of their harm"],
+      source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "لما أسلم حمزة علمت قريش أن رسول الله"),
+      difficulty: 2,
+      questions: [
+        { q: "When Hamzah became Muslim, what did Quraysh understand?", a: "The Prophet ﷺ was now protected", wrong: ["Hamzah would leave Makkah", "Islam would soon end", "Hamzah wanted to rule"], why: "Quraysh knew the Messenger of Allah ﷺ was now protected." },
+        { q: "What did Quraysh do after Hamzah became Muslim?", a: "Held back from some of their harm", wrong: ["Made Hamzah their leader", "Left Makkah", "Asked for a treaty"], source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "فكفوا عن بعض ما كانوا ينالون منه"), why: "They held back from some of what they used to do to him." },
+        { q: "Who reports how Quraysh changed when Hamzah became Muslim?", a: "Ibn Ishaq", wrong: ["Al-Waqidi", "Ibn Sa'd", "Az-Zubayr"], why: "Ibn Ishaq said: when Hamzah became Muslim, Quraysh knew." },
+        { q: "Quraysh became harsher on the Prophet ﷺ after Hamzah's Islam.", tf: false, why: "They held back from some of their harm." }
+      ]
+    },
+    {
+      slug: "red-camel",
+      title: "Call Hamzah",
+      line: "At Badr the Prophet ﷺ said: call Hamzah.",
+      facts: ["Ali was told: call Hamzah", "Hamzah met Utbah ibn Rabi'ah in single combat", "Hamzah overcame him"],
+      source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "فبارز يومئذ حمزة عتبة، فقتله"),
+      difficulty: 2,
+      questions: [
+        { q: "At Badr, whom did the Prophet ﷺ tell Ali to call?", a: "Hamzah", wrong: ["Abu Bakr", "Az-Zubayr", "Sa'd"], source: siyar(1, 172, "Hamzah", "Adh-Dhahabi: the imam, the hero, the lion of Allah, Abu Umarah and Abu Ya'la, of Quraysh and Banu Hashim, from Makkah then Madinah, a man of Badr and a martyr; the uncle of the Messenger of Allah ﷺ and his brother by nursing. Ibn Ishaq: when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and they held back from some of what they did to him. Ali: the Messenger of Allah ﷺ said: call Hamzah. That day Hamzah met Utbah ibn Rabi'ah in single combat and overcame him.", "ناد حمزة"), why: "The Messenger of Allah ﷺ said to me: call Hamzah." },
+        { q: "Whom did Hamzah face in single combat at Badr?", a: "Utbah ibn Rabi'ah", wrong: ["Abu Jahl", "Umayyah ibn Khalaf", "Abu Sufyan"], why: "That day Hamzah dueled Utbah and overcame him." },
+        { q: "Who tells of the call to Hamzah at Badr?", a: "Ali", wrong: ["Abu Hurairah", "Anas", "Ibn Umar"], why: "Harithah ibn Mudarrib narrates it from Ali." },
+        { q: "Utbah won the duel against Hamzah.", tf: false, why: "Hamzah dueled Utbah and overcame him." }
+      ]
+    },
+    {
       slug: "duel-at-badr",
       title: "The duel at Badr",
       line: "At Badr, Hamzah stepped out first to fight in single combat.",
@@ -2220,6 +2262,48 @@ const HAMZAH: DeepUnit = {
         { q: "Who stepped out with Hamzah at Badr?", a: "Ali and Ubaydah", wrong: ["Abu Bakr and Umar", "Zayd and Usamah", "Bilal and Anas"], why: "Hamzah, Ali and Ubaydah ibn al-Harith." },
         { q: "Which ayah came down about them?", a: "22:19", wrong: ["2:255", "112:1", "3:92"], why: "These two opponents dispute about their Lord, 22:19." },
         { q: "Hamzah stayed away from Badr.", tf: false, why: "He was among the first to fight at Badr." }
+      ]
+    },
+    {
+      slug: "wahshi-the-slave",
+      title: "The slave with the spear",
+      line: "Wahshi was a slave promised freedom for Hamzah.",
+      facts: ["He belonged to Jubayr ibn Mut'im", "Jubayr's uncle Tu'aymah fell at Badr", "Wahshi seldom missed with his spear"],
+      source: hadith("bukhari", "4072", "Wahshi ibn Harb", "Sahih", "Hamzah had killed Tu'aymah ibn Adiyy at Badr, so my master Jubayr ibn Mut'im said to me: if you kill Hamzah in revenge for my uncle, you will be free.", "my master, Jubair bin Mut`im said to me"),
+      difficulty: 2,
+      questions: [
+        { q: "Whose slave was Wahshi?", a: "Jubayr ibn Mut'im", wrong: ["Abu Sufyan", "Abu Jahl", "Safwan ibn Umayyah"], why: "My master, Jubayr ibn Mut'im, said to me." },
+        { q: "Whose death at Badr made Jubayr want revenge?", a: "His uncle Tu'aymah", wrong: ["His father", "His brother", "His son"], why: "Hamzah killed Tu'aymah ibn Adiyy at Badr." },
+        { q: "What kind of fighter was Wahshi?", a: "A spear thrower who seldom missed", wrong: ["A swordsman", "An archer on horseback", "A wrestler"], source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "وكنت صاحب حربة أرمي، قلما أخطئ بها"), why: "I was a man of the spear, and I seldom missed." },
+        { q: "Wahshi was promised his freedom.", tf: true, why: "If you kill Hamzah for my uncle, you are free." }
+      ]
+    },
+    {
+      slug: "aynayn",
+      title: "The year of Aynayn",
+      line: "They marched out in the year of Aynayn, near Uhud.",
+      facts: ["Aynayn is a mountain below Uhud", "A valley lies between them", "Siba' then called for a duel"],
+      source: siyar(1, 178, "Hamzah", "Ja'far ibn Amr: we went to Sham and asked about Wahshi; he was in the shade of his palace. Ubaydullah wore his turban so that Wahshi saw only his eyes and feet. Wahshi said: I know that Adiyy ibn al-Khiyar had a boy in Makkah and I carried him to his nurse; I can almost see your feet. Aynayn is a mountain below Uhud, with a valley between them.", "وعينون: جبل تحت أحد، بينه وبين أحد واد"),
+      difficulty: 3,
+      questions: [
+        { q: "What is Aynayn?", a: "A mountain below Uhud", wrong: ["A well in Badr", "A town in Yemen", "A gate of Makkah"], why: "Aynayn is a mountain below Uhud." },
+        { q: "What lies between Aynayn and Uhud?", a: "A valley", wrong: ["A river", "A market", "A wall"], why: "Between it and Uhud is a valley." },
+        { q: "Who called out for a duel before Hamzah answered?", a: "Siba'", wrong: ["Utbah", "Wahshi", "Khalid"], source: siyar(1, 178, "Hamzah", "Ja'far ibn Amr: we went to Sham and asked about Wahshi; he was in the shade of his palace. Ubaydullah wore his turban so that Wahshi saw only his eyes and feet. Wahshi said: I know that Adiyy ibn al-Khiyar had a boy in Makkah and I carried him to his nurse; I can almost see your feet. Aynayn is a mountain below Uhud, with a valley between them.", "قال سباع: هل من مبارز؟"), why: "Siba' said: is there anyone to duel?" },
+        { q: "Aynayn is a mountain near Badr.", tf: false, why: "Aynayn is a mountain below Uhud." }
+      ]
+    },
+    {
+      slug: "grey-camel",
+      title: "Like a grey camel",
+      line: "At Uhud, Hamzah moved through the ranks like a grey camel.",
+      facts: ["Wahshi watched for Hamzah", "He looked like a grey camel among the people", "Nothing stood before his sword"],
+      source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "مثل الجمل الأورق"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Hamzah look like among the people at Uhud, Wahshi said?", a: "A grey camel", wrong: ["A black horse", "A lion cub", "A tall palm"], why: "I saw him among the people like a grey camel." },
+        { q: "What was Wahshi doing when the armies met at Uhud?", a: "Looking for Hamzah", wrong: ["Guarding the camp", "Carrying water", "Holding a banner"], source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "وخرجت أنظر حمزة"), why: "I took my spear and went out looking for Hamzah." },
+        { q: "Who came at Hamzah before Wahshi could?", a: "Siba' of Khuza'ah", wrong: ["Ikrimah", "Abu Sufyan", "Amr ibn al-As"], source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "إذ تقدمني إليه سباع بن عبد العزى الخزاعي"), why: "Siba' ibn Abd al-Uzza al-Khuza'i went ahead of me to him." },
+        { q: "Wahshi says Hamzah fought bravely at Uhud.", tf: true, why: "Like a grey camel, nothing stood before his sword." }
       ]
     },
     {
@@ -2249,6 +2333,92 @@ const HAMZAH: DeepUnit = {
       ]
     },
     {
+      slug: "no-one-weeps",
+      title: "Hamzah has no one to weep",
+      line: "But Hamzah has no one to weep for him, he ﷺ said.",
+      facts: ["Women of Abd al-Ashhal wept for their dead", "Then the Ansar women wept for Hamzah", "Then he ﷺ told them to go home"],
+      source: hadith("ibnmajah", "1591", "Ibn Umar", "Hasan", "Coming back from Uhud, the Prophet ﷺ heard the women of Abd al-Ashhal weeping for their dead and said: but there is no one to weep for Hamzah. The women of the Ansar then wept for Hamzah. He woke and said: tell them to go home, and not to wail for anyone who dies after this day.", "But there is no one to weep for Hamzah"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose women did he ﷺ hear weeping after Uhud?", a: "Banu Abd al-Ashhal", wrong: ["Banu Hashim", "Banu Najjar", "Banu Zuhrah"], why: "He passed by women of Abd al-Ashhal weeping for their dead." },
+        { q: "What did the Prophet ﷺ say about Hamzah then?", a: "He has no one to weep for him", wrong: ["He will be buried in Makkah", "He was the bravest", "He is in Paradise"], why: "But there is no one to weep for Hamzah." },
+        { q: "What did he ﷺ tell the women when he woke?", a: "Go home and stop wailing", wrong: ["Weep louder", "Stay all night", "Come to the grave"], why: "Tell them to go home and not to weep for anyone after this day." },
+        { q: "Hamzah had many relatives in Madinah to weep for him.", tf: false, why: "He was a man of Makkah; he ﷺ said no one wept for him." }
+      ]
+    },
+    {
+      slug: "the-shroud",
+      title: "One short cloak",
+      line: "Hamzah's shroud was one short striped cloak.",
+      facts: ["Covering his head left his feet bare", "Covering his feet left his head bare", "They covered his feet with plants"],
+      source: siyar(1, 177, "Hamzah", "Anas: on the day of Uhud the Messenger of Allah ﷺ stood by Hamzah. He was shrouded in a striped cloak: when his head was covered his feet showed, and when his feet were covered his head showed. He gathered two and three in one grave and asked which had more Quran, and put him first.", "وكفن في نمرة، إذا خمر رأسه بدت رجلاه"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Hamzah shrouded in?", a: "A short striped cloak", wrong: ["Three white sheets", "Fine silk", "His armor"], why: "He was shrouded in a namirah, a striped cloak." },
+        { q: "When the cloak covered his head, what happened?", a: "His feet showed", wrong: ["It tore", "It was enough", "His hands showed"], why: "When his head was covered his feet showed." },
+        { q: "How did they cover Hamzah's feet?", a: "With plants", wrong: ["With sand", "With a second cloak", "With leather"], source: siyar(1, 179, "Hamzah", "Wahshi: after the Prophet ﷺ died and Musaylimah rose, I said: I will go out to him, perhaps I can make up for Hamzah. A man stood in a gap in a wall like a grey camel. Musa ibn Uqbah: Hamzah was buried in the striped cloak he had on; when it was pulled to his head his feet showed, so they covered his feet with plants.", "فغطوا قدميه بشيء من الشجر"), why: "They covered his feet with some plants." },
+        { q: "Hamzah was buried in rich, long cloth.", tf: false, why: "His cloak was too short to cover him." }
+      ]
+    },
+    {
+      slug: "two-cloths",
+      title: "Safiyyah's two cloths",
+      line: "His sister Safiyyah brought two cloths for Hamzah.",
+      facts: ["A man of the Ansar lay beside Hamzah", "They would not pick the better cloth for Hamzah", "Lots were drawn, one cloth each"],
+      source: siyar(1, 183, "Hamzah", "Urwah: on the day of Uhud Safiyyah came with two cloths for Hamzah. Beside Hamzah lay a man of the Ansar, and they did not want to choose the better cloth for Hamzah, so lots were drawn, and each was shrouded in one cloth. Ibn Abbas: the Prophet ﷺ said: when your brothers fell at Uhud, Allah put their souls inside green birds that drink from the rivers of Paradise.", "جاءت صفية يوم أحد معها ثوبان لحمزة"),
+      difficulty: 3,
+      questions: [
+        { q: "Who brought two cloths for Hamzah at Uhud?", a: "Safiyyah, his sister", wrong: ["Fatimah", "Aishah", "Umm Salamah"], why: "Safiyyah came on the day of Uhud with two cloths for Hamzah." },
+        { q: "Whom did the Prophet ﷺ send to hold Safiyyah back?", a: "Az-Zubayr", wrong: ["Ali", "Abu Bakr", "Talhah"], source: siyar(1, 183, "Hamzah", "Urwah: on the day of Uhud Safiyyah came with two cloths for Hamzah. Beside Hamzah lay a man of the Ansar, and they did not want to choose the better cloth for Hamzah, so lots were drawn, and each was shrouded in one cloth. Ibn Abbas: the Prophet ﷺ said: when your brothers fell at Uhud, Allah put their souls inside green birds that drink from the rivers of Paradise.", "فبعث إليها الزبير يحبسها"), why: "He sent az-Zubayr to hold her back." },
+        { q: "Who lay beside Hamzah when Safiyyah came?", a: "A man of the Ansar", wrong: ["Mus'ab ibn Umayr", "His son", "Wahshi"], source: siyar(1, 183, "Hamzah", "Urwah: on the day of Uhud Safiyyah came with two cloths for Hamzah. Beside Hamzah lay a man of the Ansar, and they did not want to choose the better cloth for Hamzah, so lots were drawn, and each was shrouded in one cloth. Ibn Abbas: the Prophet ﷺ said: when your brothers fell at Uhud, Allah put their souls inside green birds that drink from the rivers of Paradise.", "وكان إلى جنب حمزة قتيل من الأنصار"), why: "Beside Hamzah lay one of the Ansar." },
+        { q: "How were the two cloths shared?", a: "By drawing lots", wrong: ["Both to Hamzah", "Both to the Ansari", "By age"], source: siyar(1, 183, "Hamzah", "Urwah: on the day of Uhud Safiyyah came with two cloths for Hamzah. Beside Hamzah lay a man of the Ansar, and they did not want to choose the better cloth for Hamzah, so lots were drawn, and each was shrouded in one cloth. Ibn Abbas: the Prophet ﷺ said: when your brothers fell at Uhud, Allah put their souls inside green birds that drink from the rivers of Paradise.", "فأسهموا بينهما"), why: "Lots were drawn: each was shrouded in one cloth." },
+        { q: "They gave Hamzah the better cloth because he was the Prophet's ﷺ uncle.", tf: false, why: "They disliked choosing for Hamzah and drew lots." }
+      ]
+    },
+    {
+      slug: "two-in-a-grave",
+      title: "The most Quran first",
+      line: "The martyrs were buried two to a grave, Quran first.",
+      facts: ["He ﷺ asked who knew more Quran", "That one went first into the grave", "I will be a witness over these, he ﷺ said"],
+      source: hadith("bukhari", "1343", "Jabir ibn Abdullah", "Sahih", "The Prophet ﷺ put every two martyrs of Uhud in one cloth and asked which knew more Quran, and put him first in the grave. He said: I will be a witness over these on the Day of Resurrection. They were buried with their blood, not washed, and not prayed over.", "Which of them had (knew) more of the Qur’an?"),
+      difficulty: 3,
+      questions: [
+        { q: "How did he ﷺ choose who went first into the grave?", a: "Who knew more Quran", wrong: ["Who was older", "Who fought longest", "Who was richer"], why: "Which of them knew more of the Quran?" },
+        { q: "What did he ﷺ say over the martyrs of Uhud?", a: "I will be a witness over these", wrong: ["Wash them well", "Take them to Makkah", "Bury them apart"], source: hadith("bukhari", "1343", "Jabir ibn Abdullah", "Sahih", "He said: I will be a witness over these on the Day of Resurrection.", "I will be a witness on these on the Day of Resurrection"), why: "I will be a witness on these on the Day of Resurrection." },
+        { q: "How were Hamzah and the other martyrs of Uhud buried?", a: "With their blood, unwashed", wrong: ["Washed three times", "In new white cloth", "One by one"], source: hadith("bukhari", "1343", "Jabir ibn Abdullah", "Sahih", "He ordered them buried with their blood; they were not washed.", "He ordered them to be buried with their blood on their bodies"), why: "He ordered them to be buried with their blood, unwashed." },
+        { q: "Two martyrs could share one cloth at Uhud.", tf: true, why: "He gathered every two martyrs of Uhud in one cloth." }
+      ]
+    },
+    {
+      slug: "green-birds",
+      title: "Souls in green birds",
+      line: "The souls of Uhud's martyrs live in green birds.",
+      facts: ["They drink from the rivers of Paradise", "They rest in lamps of gold under the Throne", "Allah sent down 3:169 about them"],
+      source: hadith("abudawud", "2520", "Ibn Abbas", "Hasan", "When your brothers fell at Uhud, Allah put their souls in green birds that go to the rivers of Paradise, eat its fruit and rest in lamps of gold in the shade of the Throne. They asked who would tell their brothers, and Allah said: I will tell them, and sent down: do not think those killed in Allah's way are dead.", "Allah put their spirits in the crops of green birds"),
+      difficulty: 3,
+      quote: quranQuote(3, 169),
+      questions: [
+        { q: "Where did Allah put the souls of the martyrs of Uhud?", a: "In green birds", wrong: ["In white clouds", "In the stars", "Under the earth"], why: "Allah put their spirits in green birds." },
+        { q: "Where do the green birds of the martyrs rest?", a: "In lamps of gold under the Throne", wrong: ["On the mountain of Uhud", "In the trees of Makkah", "On the Kaaba"], source: hadith("abudawud", "2520", "Ibn Abbas", "Hasan", "They rest in lamps of gold in the shade of the Throne.", "nestle in lamps of gold in the shade of the Throne"), why: "They nestle in lamps of gold in the shade of the Throne." },
+        { q: "Which ayah came down about the martyrs in green birds?", a: "3:169", wrong: ["2:154", "9:111", "33:23"], why: "Do not think those killed in Allah's way are dead, 3:169." },
+        { q: "The martyrs asked who would tell their brothers, and Allah said: I will.", tf: true, why: "Allah Most High said: I shall tell them about you." }
+      ]
+    },
+    {
+      slug: "foot-of-the-mountain",
+      title: "I wish I had stayed with them",
+      line: "He ﷺ wished he had stayed with Uhud's martyrs.",
+      facts: ["He ﷺ remembered the people of Uhud", "At the foot of the mountain they lay", "Jabir reports his words"],
+      source: siyar(1, 184, "Hamzah", "Jabir: when the Messenger of Allah ﷺ mentioned the people of Uhud he said: by Allah, I wish I had been left with my companions at the foot of the mountain.", "لوددت أني غودرت مع أصحاب فحص الجبل"),
+      difficulty: 4,
+      questions: [
+        { q: "What did he ﷺ wish when he remembered the people of Uhud?", a: "To have stayed with them", wrong: ["To fight Quraysh again", "To move to Makkah", "To build a mosque there"], why: "I wish I had been left with my companions at the foot of the mountain." },
+        { q: "Where did he ﷺ say his companions were left?", a: "At the foot of the mountain", wrong: ["By the well of Badr", "In al-Baqi", "At Quba"], why: "With the companions at the foot of the mountain." },
+        { q: "Which Companion reports his ﷺ wish?", a: "Jabir ibn Abdullah", wrong: ["Anas", "Ibn Abbas", "Abu Sa'id"], why: "Abd ar-Rahman ibn Jabir from his father Jabir." },
+        { q: "He ﷺ meant he wished he had fallen with them.", tf: true, source: siyar(1, 184, "Hamzah", "Jabir: when the Messenger of Allah ﷺ mentioned the people of Uhud he said: by Allah, I wish I had been left with my companions at the foot of the mountain.", "يقول: قتلت معهم"), why: "Meaning: that I had fallen with them." }
+      ]
+    },
+    {
       slug: "remembered",
       title: "Remembered with tears",
       line: "Abdur-Rahman ibn Awf wept remembering Hamzah.",
@@ -2262,6 +2432,35 @@ const HAMZAH: DeepUnit = {
       ]
     },
     {
+      slug: "hamzahs-daughter",
+      title: "Hamzah's little daughter",
+      line: "His daughter followed, calling: uncle, uncle!",
+      facts: ["Ali, Ja'far and Zayd each asked for her", "He ﷺ gave her to her mother's sister", "The aunt is like the mother, he ﷺ said"],
+      source: hadith("bukhari", "4251", "Al-Bara ibn Azib", "Sahih", "Leaving Makkah after the Umrah, the daughter of Hamzah followed calling: uncle, uncle! Ali, Zayd and Ja'far each asked for her. The Prophet ﷺ gave her to her aunt and said: the aunt is like the mother.", "The aunt is of the same status as the mother"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Hamzah's daughter call as the Prophet ﷺ left Makkah?", a: "Uncle, uncle!", wrong: ["Father, father!", "Wait for me!", "Take me home!"], source: hadith("bukhari", "4251", "Al-Bara ibn Azib", "Sahih", "The daughter of Hamzah followed him calling: O uncle, O uncle!", "the daughter of Hamza followed him shouting \"O Uncle, O Uncle!\""), why: "The daughter of Hamzah followed him shouting: O uncle, O uncle!" },
+        { q: "Which three men asked to raise her?", a: "Ali, Ja'far and Zayd", wrong: ["Abu Bakr, Umar and Uthman", "Al-Abbas, Aqil and Ali", "Talhah, Zubayr and Sa'd"], why: "Ali, Zayd and Ja'far quarreled about her." },
+        { q: "To whom did he ﷺ give Hamzah's daughter?", a: "Her mother's sister", wrong: ["Ali", "Zayd", "Her grandmother"], why: "He gave her to her aunt, the wife of Ja'far." },
+        { q: "What did he ﷺ say about a mother's sister?", a: "She is like the mother", wrong: ["She is like a guest", "She comes last", "She has no share"], why: "The aunt is of the same status as the mother." },
+        { q: "Zayd said she was the daughter of his brother.", tf: true, source: hadith("bukhari", "4251", "Al-Bara ibn Azib", "Sahih", "Zayd said: she is the daughter of my brother.", "She is the daughter of my brother"), why: "Zayd said: she is the daughter of my brother." }
+      ]
+    },
+    {
+      slug: "wahshi-flees",
+      title: "Wahshi runs to Ta'if",
+      line: "When Makkah was opened, Wahshi fled to Ta'if.",
+      facts: ["He thought of Sham or Yemen", "The wide earth felt narrow to him", "A man said: he forgives whoever enters Islam"],
+      source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "فلما افتتح رسول الله -صلى الله عليه وسلم- مكة هربت إلى الطائف"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Wahshi flee when Makkah was opened?", a: "Ta'if", wrong: ["Madinah", "Abyssinia", "Persia"], why: "When the Messenger ﷺ opened Makkah, I fled to Ta'if." },
+        { q: "Which lands did Wahshi think of running to?", a: "Sham or Yemen", wrong: ["Egypt or Iraq", "Rome or Persia", "Bahrain or Oman"], source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "وقلت ألحق بالشام، أو اليمن"), why: "I said: I will go to Sham, or Yemen, or some land." },
+        { q: "What did a man tell the worried Wahshi?", a: "He does not put to death anyone who enters his religion", wrong: ["Hide in the mountains", "Pay a ransom", "Go to the king of Rome"], why: "By Allah, Muhammad does not put to death anyone who enters his religion." },
+        { q: "Wahshi felt safe and calm in Ta'if.", tf: false, source: siyar(1, 175, "Hamzah", "Wahshi: Jubayr said: if you strike down Hamzah, you are free. I was a man of the spear and seldom missed. I saw Hamzah among the people like a grey camel. When Makkah was opened I fled to Ta'if, and thought of going to Sham or Yemen, until a man said: by Allah, Muhammad does not put to death anyone who enters his religion.", "ضاقت علي الأرض بما رحبت"), why: "The earth, wide as it was, became narrow for me." }
+      ]
+    },
+    {
       slug: "wahshi-returns",
       title: "Wahshi comes to Islam",
       line: "Years later, Wahshi came to the Prophet ﷺ as a Muslim.",
@@ -2272,6 +2471,50 @@ const HAMZAH: DeepUnit = {
         { q: "What did the Prophet ﷺ ask Wahshi?", a: "Can you hide your face from me?", wrong: ["Leave Arabia now", "Pay a fine", "Fight me"], why: "Can you hide your face from me?" },
         { q: "Whom did Wahshi later fight to make amends?", a: "Musaylimah the liar", wrong: ["Abu Bakr", "The Persians only", "Hamzah's family"], why: "He went out to Musaylimah to make amends for killing Hamzah." },
         { q: "Wahshi came with the delegation of Taif.", tf: true, why: "He went out with the messengers of Taif to the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "years-later",
+      title: "Praying for them at the end",
+      line: "Before his death he ﷺ prayed for Uhud's martyrs.",
+      facts: ["He ﷺ prayed over them as over the dead", "Then he climbed the minbar", "Adh-Dhahabi: a few days before he ﷺ died"],
+      source: siyar(1, 181, "Hamzah", "Adh-Dhahabi: in the two Sahihs, from Uqbah, the Prophet ﷺ prayed over the dead of Uhud as he prayed over the dead. This was a few days before his own death.", "فهذا كان قبل موته بأيام"),
+      difficulty: 4,
+      questions: [
+        { q: "When did he ﷺ pray over the martyrs of Uhud as over the dead?", a: "A few days before his death", wrong: ["The day of Uhud", "A year after Uhud", "On the day of Badr"], why: "Adh-Dhahabi: this was a few days before his death." },
+        { q: "Which Companion reports that prayer?", a: "Uqbah ibn Amir", wrong: ["Jabir", "Anas", "Abu Sa'id"], source: siyar(1, 181, "Hamzah", "Adh-Dhahabi: in the two Sahihs, from Uqbah, the Prophet ﷺ prayed over the dead of Uhud as he prayed over the dead. This was a few days before his own death.", "صلى على قتلى أحد صلاته على الميت"), why: "In the two Sahihs, from the hadith of Uqbah." },
+        { q: "What did he ﷺ say he feared for his people after him?", a: "Competing for the world", wrong: ["Going back to idols", "Losing the Quran", "Leaving Madinah"], source: hadith("bukhari", "1344", "Uqbah ibn Amir", "Sahih", "He prayed over the martyrs of Uhud, then went up the minbar and said: I do not fear that you will worship others with Allah after me, but I fear you will compete for the world.", "I am afraid that you will fight with one another for the worldly things"), why: "I fear that you will compete with one another for worldly things." },
+        { q: "He ﷺ said he feared his people would go back to idols.", tf: false, why: "I am not afraid that you will worship others along with Allah." }
+      ]
+    },
+    {
+      slug: "best-and-worst",
+      title: "The same spear",
+      line: "Wahshi took the same spear out against Musaylimah.",
+      facts: ["He went out with the Muslims to Yamamah", "A man of the Ansar struck too", "Allah knows which of us felled him, he said"],
+      source: siyar(1, 176, "Hamzah", "Wahshi came to Madinah. The Prophet ﷺ said: Wahshi? Sit and tell me how you struck Hamzah. Then he said: hide your face from me. When the Muslims went out to Musaylimah, I went with the same spear. If I struck him, I struck down the best of people after the Messenger ﷺ and the worst of people.", "خرجت معهم بحربتي التي قتلت بها حمزة"),
+      difficulty: 4,
+      questions: [
+        { q: "Which spear did Wahshi carry against Musaylimah?", a: "The one that struck Hamzah", wrong: ["A new spear from Abu Bakr", "Khalid's spear", "A borrowed sword"], why: "I went out with them with my spear, the one that struck Hamzah." },
+        { q: "Who struck Musaylimah together with Wahshi?", a: "A man of the Ansar", wrong: ["Khalid ibn al-Walid", "Abu Dujanah's son", "A man of Quraysh"], source: siyar(1, 176, "Hamzah", "Wahshi came to Madinah. The Prophet ﷺ said: Wahshi? Sit and tell me how you struck Hamzah. Then he said: hide your face from me. When the Muslims went out to Musaylimah, I went with the same spear. If I struck him, I struck down the best of people after the Messenger ﷺ and the worst of people.", "وإذا رجل من الأنصار يريده من ناحية أخرى"), why: "A man of the Ansar was after him from the other side." },
+        { q: "Wahshi said that if he struck down Musaylimah, he had struck whom?", a: "The best after the Prophet ﷺ and the worst of people", wrong: ["Two kings", "Two brothers", "Two strangers"], source: siyar(1, 176, "Hamzah", "Wahshi came to Madinah. The Prophet ﷺ said: Wahshi? Sit and tell me how you struck Hamzah. Then he said: hide your face from me. When the Muslims went out to Musaylimah, I went with the same spear. If I struck him, I struck down the best of people after the Messenger ﷺ and the worst of people.", "فقد قتلت خير الناس بعد رسول الله"), why: "I struck down the best of people after the Messenger ﷺ, and the worst of people." },
+        { q: "Where did Wahshi see Musaylimah standing?", a: "In a gap in a wall", wrong: ["On a hill", "On a horse", "In a tent"], source: siyar(1, 179, "Hamzah", "Wahshi: after the Prophet ﷺ died and Musaylimah rose, I said: I will go out to him, perhaps I can make up for Hamzah. A man stood in a gap in a wall like a grey camel. Musa ibn Uqbah: Hamzah was buried in the striped cloak he had on; when it was pulled to his head his feet showed, so they covered his feet with plants.", "فإذا رجل قائم في ثلمة جدار"), why: "A man stood in a gap in a wall, like a grey camel." },
+        { q: "Wahshi was sure that he alone felled Musaylimah.", tf: false, source: siyar(1, 176, "Hamzah", "Wahshi came to Madinah. The Prophet ﷺ said: Wahshi? Sit and tell me how you struck Hamzah. Then he said: hide your face from me. When the Muslims went out to Musaylimah, I went with the same spear. If I struck him, I struck down the best of people after the Messenger ﷺ and the worst of people.", "فربك أعلم أينا قتله"), why: "Your Lord knows best which of us felled him." }
+      ]
+    },
+    {
+      slug: "wahshi-in-hims",
+      title: "The old man of Hims",
+      line: "Years later, Wahshi told his story in Hims.",
+      facts: ["Ja'far ibn Amr and Ubaydullah ibn Adiyy visited", "Ubaydullah showed only his eyes and feet", "Wahshi knew his feet from a baby"],
+      source: siyar(1, 178, "Hamzah", "Ja'far ibn Amr: we went to Sham and asked about Wahshi; he was in the shade of his palace. Ubaydullah wore his turban so that Wahshi saw only his eyes and feet. Wahshi said: I know that Adiyy ibn al-Khiyar had a boy in Makkah and I carried him to his nurse; I can almost see your feet. Aynayn is a mountain below Uhud, with a valley between them.", "ما يرى وحشي إلا عينيه ورجليه"),
+      difficulty: 4,
+      questions: [
+        { q: "In which town did Wahshi live in his old age?", a: "Hims", wrong: ["Damascus", "Kufa", "Ta'if"], source: siyar(1, 174, "Hamzah", "Ibn Umar: the Messenger of Allah ﷺ came back from Uhud and heard the women of Banu Abd al-Ashhal weeping for their dead. He said: but Hamzah has no one to weep for him. Ja'far ibn Amr: I went out with Ubaydullah ibn Adiyy in the time of Mu'awiyah, and we passed by Hims where Wahshi lived, and asked him how Hamzah fell. Wahshi said: I was the slave of Jubayr ibn Mut'im, whose uncle Tu'aymah fell at Badr.", "فمررنا بحمص، وكان وحشي بها"), why: "We passed by Hims, and Wahshi was there." },
+        { q: "Who went with Ubaydullah ibn Adiyy to ask Wahshi?", a: "Ja'far ibn Amr", wrong: ["Ja'far ibn Abi Talib", "Abdullah ibn Umar", "Sulayman ibn Yasar"], source: siyar(1, 174, "Hamzah", "Ibn Umar: the Messenger of Allah ﷺ came back from Uhud and heard the women of Banu Abd al-Ashhal weeping for their dead. He said: but Hamzah has no one to weep for him. Ja'far ibn Amr: I went out with Ubaydullah ibn Adiyy in the time of Mu'awiyah, and we passed by Hims where Wahshi lived, and asked him how Hamzah fell. Wahshi said: I was the slave of Jubayr ibn Mut'im, whose uncle Tu'aymah fell at Badr.", "خرجت أنا وعبيد الله بن عدي بن الخيار"), why: "I went out with Ubaydullah ibn Adiyy ibn al-Khiyar." },
+        { q: "How much of Ubaydullah could Wahshi see?", a: "Only his eyes and feet", wrong: ["Only his hands", "His whole face", "Only his beard"], why: "Wahshi saw only his eyes and his feet." },
+        { q: "How did Wahshi know Ubaydullah?", a: "From his feet as a baby", wrong: ["From his voice", "From his sword", "From his camel"], source: siyar(1, 178, "Hamzah", "Ja'far ibn Amr: we went to Sham and asked about Wahshi; he was in the shade of his palace. Ubaydullah wore his turban so that Wahshi saw only his eyes and feet. Wahshi said: I know that Adiyy ibn al-Khiyar had a boy in Makkah and I carried him to his nurse; I can almost see your feet. Aynayn is a mountain below Uhud, with a valley between them.", "لكأني أنظر إلى قدميك"), why: "I carried him to his nurse; I can almost see your feet." },
+        { q: "They asked Wahshi to tell how Hamzah fell.", tf: true, source: siyar(1, 178, "Hamzah", "Ja'far ibn Amr: we went to Sham and asked about Wahshi; he was in the shade of his palace. Ubaydullah wore his turban so that Wahshi saw only his eyes and feet. Wahshi said: I know that Adiyy ibn al-Khiyar had a boy in Makkah and I carried him to his nurse; I can almost see your feet. Aynayn is a mountain below Uhud, with a valley between them.", "ألا تخبرنا عن قتل حمزة؟"), why: "Will you not tell us how Hamzah was slain?" }
       ]
     }
   ]
