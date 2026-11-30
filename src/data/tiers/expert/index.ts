@@ -34,6 +34,7 @@ import { QURAN_EXPERT_12 } from "./quranExpert12";
 import { QURAN_EXPERT_13 } from "./quranExpert13";
 import { QURAN_EXPERT_14 } from "./quranExpert14";
 import { QURAN_EXPERT_15 } from "./quranExpert15";
+import { QURAN_EXPERT_16 } from "./quranExpert16";
 
 /**
  * Expert versions (tier 3), written after the Harder ones: keyed by the same English prompt, they ask the same answer
@@ -76,4 +77,5 @@ export const EXPERT_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...QURAN_EXPERT_13,
   ...QURAN_EXPERT_14,
   ...QURAN_EXPERT_15,
+  ...QURAN_EXPERT_16,
 };
