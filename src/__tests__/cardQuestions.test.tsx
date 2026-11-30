@@ -169,6 +169,7 @@ const REVIEWED_THINGS: Record<string, CardKind> = {
   "What cannot wash the Book away, in the hadith?": "water",
   "What comes before His mercy, the rain?": "wind",
   "What comes from the green tree, in 36:80?": "fire",
+  "What did Abu Musa say his handwriting looked like?": "scorpion",
   "What did Al-Hasan compare it to?": "lamp",
   "What did Allah fix firmly, per 79:32?": "mountain",
   "What did Allah make Adam from?": "clay",
@@ -366,7 +367,8 @@ describe("which questions are asked on picture cards", () => {
     // with?" (the quiz takes another question from each of the last eight lessons whenever the unit grows). 201 since
     // batch 85: the seventh lesson of "The manners of giving" brings "What did Umar give in Allah's cause?" into that
     // unit's final quiz too. 202 since the deeper Great Women unit: Sawdah's waterskin asks what they soaked in it.
-    expect(places).toEqual({ animals: 41, things: 202 });
+    // 203 since Abu Musa's life story: what he said his late-learned handwriting looked like (scorpions).
+    expect(places).toEqual({ animals: 41, things: 203 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);
