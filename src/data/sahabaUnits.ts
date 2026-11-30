@@ -2083,7 +2083,7 @@ const IBN_MASUD: DeepUnit = {
     },
     {
       slug: "marks-of-tears",
-      title: "Two marks of tears",
+      title: "Tears that marked his face",
       line: "Ibn Mas'ud's weeping left two dark marks by his eyes.",
       facts: ["Seen by Zayd ibn Wahb", "He said: if you knew my sins", "His dua: fearful, seeking refuge"],
       source: siyar(1, 495, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: I saw with my own eyes two black marks from weeping in Abdullah's eyes. When people crowded him one day, he said: by Allah, if you knew what I know, you would throw dust on my head. Alqamah: Abu ad-Darda asked me where I was from. I said: Kufa. He said: is not Ibn Umm Abd among you, the keeper of the sandals, the pillow and the water jug?", "أثرين أسودين من البكاء"),
