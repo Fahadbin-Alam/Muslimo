@@ -14,6 +14,62 @@ const KHALID: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "son-of-al-mughirah",
+      title: "Son of al-Mughirah",
+      line: "Khalid was Abu Sulayman, of Banu Makhzum in Makkah.",
+      facts: ["His kunyah: Abu Sulayman", "His clan: Makhzum of Quraysh", "His aunt: Maymunah, Mother of the Believers"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi calls Khalid ibn al-Walid ibn al-Mughirah the Sword of Allah and the horseman of Islam: Abu Sulayman, of Quraysh, of Makhzum, of Makkah, and the son of the sister of Maymunah bint al-Harith, Mother of the Believers.", "أبو سليمان القرشي، المخزومي، المكي"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Khalid's kunyah?", a: "Abu Sulayman", wrong: ["Abu Hafs", "Abu Turab", "Abu Bakr"], why: "Adh-Dhahabi names him Abu Sulayman, of Quraysh." },
+        { q: "Which clan of Quraysh was Khalid from?", a: "Makhzum", wrong: ["Hashim", "Umayyah", "Taym"], why: "He was Khalid ibn al-Walid ibn al-Mughirah, of Makhzum." },
+        { q: "Which Mother of the Believers was Khalid's aunt?", a: "Maymunah bint al-Harith", wrong: ["Aishah", "Hafsah", "Sawdah"], why: "His mother was Maymunah's sister." },
+        { q: "Khalid grew up in Madinah.", tf: false, why: "He was of Quraysh, from Makkah, adh-Dhahabi says." }
+      ]
+    },
+    {
+      slug: "at-usfan",
+      title: "Facing the Muslims at Usfan",
+      line: "At Usfan, Khalid led the idolaters against the Muslims.",
+      facts: ["They wished they had struck during prayer", "Allah sent down the prayer of fear", "One row stood guard while one prostrated"],
+      source: hadith("abudawud", "1236", "Abu Ayyash az-Zuraqi", "Hasan Sahih (Al-Albani)", "Abu Ayyash az-Zuraqi said: we were with the Messenger of Allah ﷺ at Usfan, and Khalid ibn al-Walid led the unbelievers. After we prayed Zuhr they said: we missed our chance; we should have attacked them while they prayed. Then the verse on shortening the prayer in fear came down, and at Asr the Muslims prayed in two rows, one row standing guard while the other prostrated.", "Khalid ibn al-Walid was the chief of unbelievers"),
+      difficulty: 2,
+      questions: [
+        { q: "Who led the unbelievers at Usfan?", a: "Khalid ibn al-Walid", wrong: ["Abu Sufyan", "Ikrimah", "Safwan"], why: "Abu Ayyash said Khalid ibn al-Walid was their chief that day." },
+        { q: "After Zuhr, what did the unbelievers wish they had done?", a: "Attacked during the prayer", wrong: ["Gone home", "Joined the Muslims", "Prayed with them"], why: "They said: we should have attacked them while they were praying." },
+        { q: "What did Allah send down after that Zuhr at Usfan?", a: "The prayer in times of fear", wrong: ["The fast of Ramadan", "The rules of zakat", "The change of qiblah"], why: "The verse on praying in danger came down between Zuhr and Asr." },
+        { q: "At Asr that day, every row prostrated at the same time.", tf: false, why: "One row stood guard while the row near him prostrated." }
+      ]
+    },
+    {
+      slug: "at-al-ghamim",
+      title: "Horsemen at al-Ghamim",
+      line: "On the way to Hudaybiyah, Khalid's horsemen waited at al-Ghamim.",
+      facts: ["He ﷺ took the way on the right", "Khalid saw only the army's dust", "He rode back to warn Quraysh"],
+      source: hadith("bukhari", "2731", "Al-Miswar and Marwan", "Sahih", "On the way to al-Hudaybiyah the Prophet ﷺ said: Khalid ibn al-Walid, at the head of Quraysh's horsemen, is at al-Ghamim, so take the way on the right. Khalid did not notice the Muslims until he saw the dust of the army, and he hurried back to warn Quraysh.", "Khalid bin Al-Walid leading the cavalry of Quraish constituting the front of the army, is at a place called Al-Ghamim"),
+      difficulty: 2,
+      questions: [
+        { q: "Where were Khalid and the horsemen of Quraysh waiting?", a: "At al-Ghamim", wrong: ["At Badr", "At Uhud", "At Khaybar"], why: "He ﷺ said: Khalid is at a place called al-Ghamim." },
+        { q: "To pass Khalid at al-Ghamim, what did he ﷺ tell the Muslims?", a: "Take the way on the right", wrong: ["Attack Khalid at once", "Go back to Madinah", "Wait for the night"], why: "He led them on another road, away from Khalid's horsemen." },
+        { q: "How did Khalid learn the Muslims had passed?", a: "He saw the army's dust", wrong: ["A spy told him", "He heard the adhan", "He saw their fires"], why: "He did not notice them until the dust of the army reached him." },
+        { q: "Khalid was already a Muslim at Hudaybiyah.", tf: false, why: "He still led Quraysh's horsemen, before he became Muslim." }
+      ]
+    },
+    {
+      slug: "came-in-safar",
+      title: "A Muslim in Safar",
+      line: "Khalid came to Madinah as a Muslim in Safar, year 8.",
+      facts: ["He came in Safar", "It was the year 8", "Soon he rode out to Mu'tah"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid came to Madinah as a Muslim in Safar of the year 8, then went out to fight and was at the Battle of Mu'tah.", "هاجر مسلما في صفر، سنة ثمان"),
+      difficulty: 2,
+      questions: [
+        { q: "In which year did Khalid come to Madinah as a Muslim?", a: "The year 8", wrong: ["The year 2", "The year 5", "The year 10"], why: "He came as a Muslim in the year 8, adh-Dhahabi says." },
+        { q: "In which month did Khalid come as a Muslim?", a: "Safar", wrong: ["Ramadan", "Muharram", "Shawwal"], why: "He came in Safar of the year 8." },
+        { q: "Which battle did Khalid go to soon after?", a: "Mu'tah", wrong: ["Badr", "Uhud", "Khandaq"], why: "He went out to fight and was at Mu'tah." },
+        { q: "Khalid became Muslim after Makkah was opened.", tf: false, why: "He came as a Muslim in Safar of the year 8, before the opening of Makkah." }
+      ]
+    },
+    {
       slug: "sword-of-allah",
       title: "One of Allah's swords",
       line: "At Mu'tah, after three leaders fell, Khalid took the flag.",
@@ -42,6 +98,58 @@ const KHALID: DeepUnit = {
       ]
     },
     {
+      slug: "no-one-named-him",
+      title: "No one had named him",
+      line: "At Mu'tah, Khalid took the flag unnamed as leader.",
+      facts: ["Three leaders fell one after another", "Khalid was not named beforehand", "Allah gave victory through him"],
+      source: hadith("bukhari", "1246", "Anas bin Malik", "Sahih", "The Prophet ﷺ said, with his eyes full of tears: Zaid took the flag and was martyred, then Ja'far, then Abdullah ibn Rawahah. Then Khalid ibn al-Walid took the flag without being named a leader before, and Allah gave him victory.", "Then Khalid bin Al-Walid took the flag without being nominated as a chief (before hand) and was blessed with victory"),
+      difficulty: 3,
+      questions: [
+        { q: "Had Khalid been named as a leader before Mu'tah?", a: "No, he had not", wrong: ["Yes, as the first", "Yes, as the second", "Yes, as the third"], why: "He took the flag without being named a leader beforehand." },
+        { q: "Who held the flag just before Khalid?", a: "Abdullah ibn Rawahah", wrong: ["Zaid", "Ja'far", "Usamah"], why: "Zaid, then Ja'far, then Ibn Rawahah fell before Khalid took it." },
+        { q: "What came after Khalid took the flag?", a: "Victory from Allah", wrong: ["A long retreat", "A peace treaty", "His capture"], why: "He took the flag and was blessed with victory." }
+      ]
+    },
+    {
+      slug: "from-the-upper-side",
+      title: "Into Makkah from above",
+      line: "When Makkah was opened, Khalid came in from above.",
+      facts: ["He ﷺ himself came in from Kuda", "Two of Khalid's horsemen were martyred", "Hubaysh and Kurz ibn Jabir"],
+      source: hadith("bukhari", "4280", "Urwah", "Sahih", "On the day of the conquest the Messenger of Allah ﷺ ordered Khalid ibn al-Walid to enter Makkah from its upper part, from Kada, while he himself entered from Kuda. Two horsemen of Khalid's, Hubaysh ibn al-Ash'ar and Kurz ibn Jabir al-Fihri, were martyred that day.", "ordered Khalid bin Al-Walid to enter Mecca from its upper part"),
+      difficulty: 3,
+      questions: [
+        { q: "From which side did Khalid enter Makkah on the day it was opened?", a: "From its upper part", wrong: ["From the sea", "From its lower part", "He stayed outside"], why: "He ﷺ ordered Khalid to enter from the upper part of Makkah." },
+        { q: "How many of Khalid's horsemen were martyred that day?", a: "Two", wrong: ["None", "Ten", "Seventy"], why: "Hubaysh ibn al-Ash'ar and Kurz ibn Jabir were martyred." },
+        { q: "Khalid and the Prophet ﷺ entered Makkah by the same road.", tf: false, why: "Khalid came in from the upper part, while he ﷺ came in from Kuda." }
+      ]
+    },
+    {
+      slug: "wound-at-hunayn",
+      title: "A wound at Hunayn",
+      line: "At Hunayn, the Prophet ﷺ came to see Khalid's wound.",
+      facts: ["He ﷺ asked where Khalid's camp was", "He looked at the wound himself", "He blew on it, the narrator thought"],
+      source: siyar(1, 370, "Khalid ibn al-Walid", "Az-Zuhri, from Abdur-Rahman ibn Azhar: I saw the Messenger of Allah ﷺ on the day of Hunayn going through the people, asking for Khalid's camp. He was shown it, looked at his wound, and I think he blew on it.", "يسأل عن رحل خالد، فدل عليه، فنظر إلى جرحه"),
+      difficulty: 3,
+      questions: [
+        { q: "At which battle was Khalid wounded, in this report?", a: "Hunayn", wrong: ["Badr", "Uhud", "Mu'tah"], why: "Abdur-Rahman ibn Azhar saw this on the day of Hunayn." },
+        { q: "At Hunayn, what was he ﷺ asking the people for?", a: "Khalid's camp", wrong: ["Water", "His sword", "The spoils"], why: "He went through the people asking for Khalid's camp." },
+        { q: "What did he ﷺ do when he found Khalid's camp?", a: "Looked at his wound", wrong: ["Gave him a flag", "Sent him home", "Scolded him"], why: "He looked at his wound, and the narrator thought he blew on it." }
+      ]
+    },
+    {
+      slug: "excellent-servant",
+      title: "An excellent servant of Allah",
+      line: "As Khalid passed by, he ﷺ said: what an excellent servant!",
+      facts: ["Abu Hurayrah named each passer-by", "He ﷺ praised some and not others", "Of Khalid: a sword of Allah's swords"],
+      source: hadith("tirmidhi", "3846", "Abu Hurairah", "Sahih (Al-Albani)", "Abu Hurayrah said: we camped with the Messenger of Allah ﷺ and people passed by. He would ask: who is this? and I would tell him. When Khalid ibn al-Walid passed, he said: what an excellent servant of Allah is Khalid ibn al-Walid, a sword from among the swords of Allah.", "What an excellent slave of Allah is Khalid bin Al-Walid"),
+      difficulty: 2,
+      questions: [
+        { q: "Who told the Prophet ﷺ the names of the people passing by?", a: "Abu Hurayrah", wrong: ["Anas", "Bilal", "Ibn Abbas"], why: "Abu Hurayrah said: he would ask who is this, and I would tell him." },
+        { q: "What did he ﷺ say when Khalid passed?", a: "What an excellent servant of Allah", wrong: ["Here comes trouble", "Call him to me", "Let him lead the prayer"], why: "He said: what an excellent servant of Allah is Khalid ibn al-Walid." },
+        { q: "What else did he ﷺ call Khalid then?", a: "A sword from Allah's swords", wrong: ["A shield of Islam", "The lion of Allah", "The trustworthy one"], why: "He added: a sword from among the swords of Allah." }
+      ]
+    },
+    {
       slug: "armor-for-allah",
       title: "Armor kept for Allah",
       line: "Khalid kept his armor and weapons for Allah's cause.",
@@ -56,6 +164,19 @@ const KHALID: DeepUnit = {
       ]
     },
     {
+      slug: "ukaydir",
+      title: "Sent to Ukaydir",
+      line: "The Prophet ﷺ sent Khalid to Ukaydir, ruler of Dumah.",
+      facts: ["Ukaydir was caught and brought back", "His life was spared", "Peace was made, and he paid the jizyah"],
+      source: hadith("abudawud", "3037", "Anas ibn Malik", "Hasan (Al-Albani)", "The Prophet ﷺ sent Khalid ibn al-Walid to Ukaydir of Dumah. He was caught and brought to him; he spared his life and made peace with him on the condition that he pay the jizyah.", "The Prophet (ﷺ) sent Khalid ibn al-Walid to Ukaydir of Dumah"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did the Prophet ﷺ send Khalid?", a: "Ukaydir of Dumah", wrong: ["The king of Persia", "Heraclius", "Musaylimah"], why: "He sent Khalid ibn al-Walid to Ukaydir of Dumah." },
+        { q: "What happened to Ukaydir when he was brought in?", a: "His life was spared", wrong: ["He was killed", "He was jailed for life", "He was sold"], why: "He spared his life and made peace with him." },
+        { q: "On what condition was peace made with Ukaydir?", a: "That he pay the jizyah", wrong: ["That he leave Dumah", "That he give his sons", "That he send soldiers"], why: "Peace was made on condition that he pay the jizyah." }
+      ]
+    },
+    {
       slug: "lizard",
       title: "Not haram, just disliked",
       line: "Khalid ate a dish the Prophet ﷺ disliked but did not forbid.",
@@ -66,6 +187,153 @@ const KHALID: DeepUnit = {
         { q: "Khalid asked if the roasted lizard was haram. What was the answer?", a: "No, but I dislike it", wrong: ["Yes, it is haram", "Only on Fridays", "Only for kids"], why: "Not haram, just not food of his people's land." },
         { q: "Why did the Prophet ﷺ not eat it?", a: "It was not found in his people's land", wrong: ["It was haram", "He was fasting", "It was too hot"], why: "He was not used to it, so he disliked it." },
         { q: "What does this teach about food?", a: "Disliking a food does not make it haram", wrong: ["Every disliked food is haram", "Never eat new food", "Only eat what others eat"], why: "Only Allah and His Messenger ﷺ make things haram." }
+      ]
+    },
+    {
+      slug: "milk-on-the-left",
+      title: "Milk passed to the right",
+      line: "Khalid sat on the left when milk was served in Maymunah's house.",
+      facts: ["Ibn Abbas sat on the right", "The right has the first turn", "He ﷺ taught a dua for milk"],
+      source: hadith("tirmidhi", "3455", "Ibn Abbas", "Hasan (Al-Albani)", "Ibn Abbas said: Khalid ibn al-Walid and I went in with the Messenger of Allah ﷺ to Maymunah, and she brought milk. He drank; I was on his right and Khalid on his left. He said to me: the turn is yours, but if you wish you may give it to Khalid. I said: I will not put anyone before me for what you leave. He taught: whoever is given milk, let him say: O Allah, bless it for us and give us more of it.", "I was upon his right and Khalid was upon left"),
+      difficulty: 3,
+      questions: [
+        { q: "Who sat on the Prophet's ﷺ left when the milk came?", a: "Khalid", wrong: ["Ibn Abbas", "Abu Bakr", "Maymunah"], why: "Ibn Abbas said: I was on his right and Khalid was on his left." },
+        { q: "In Maymunah's house, whose turn was it to drink next?", a: "Ibn Abbas, on the right", wrong: ["Khalid, the older one", "Maymunah, the host", "No one's"], why: "He ﷺ said to Ibn Abbas: the turn is yours." },
+        { q: "What dua did he ﷺ teach for milk?", a: "O Allah, bless it for us and give us more of it", wrong: ["O Allah, forgive me", "In the name of Allah only", "Praise be to Allah, Lord of all"], why: "For milk, say: Allahumma barik lana fihi wa zidna minhu." },
+        { q: "Ibn Abbas gave his turn to Khalid.", tf: false, why: "He said: I will not put anyone before me for what you leave." }
+      ]
+    },
+    {
+      slug: "woe-to-the-heels",
+      title: "Complete the wudu",
+      line: "Khalid was one of four men who heard: complete the wudu.",
+      facts: ["With Yazid, Shurahbil and Amr", "Woe to the heels from the Fire", "All four heard it themselves"],
+      source: hadith("ibnmajah", "455", "Khalid, Yazid, Shurahbil and Amr", "Sahih (Al-Albani)", "Khalid ibn al-Walid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasanah and Amr ibn al-As all heard the Messenger of Allah ﷺ say: complete the wudu; woe to the heels from the Fire.", "Complete the ablution. Woe to the heels because of Hell-fire"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Khalid and three others hear the Prophet ﷺ say about wudu?", a: "Complete the wudu", wrong: ["Make it quick", "Wash once only", "Skip the feet"], why: "They heard: complete the ablution." },
+        { q: "Which part of the body did he ﷺ warn about?", a: "The heels", wrong: ["The ears", "The elbows", "The hair"], why: "Woe to the heels because of the Fire, he ﷺ said." },
+        { q: "Which of these heard it together with Khalid?", a: "Amr ibn al-As", wrong: ["Abu Jahl", "Musaylimah", "Ukaydir"], why: "Khalid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasanah and Amr ibn al-As." }
+      ]
+    },
+    {
+      slug: "letter-to-persia",
+      title: "A letter to the Persians",
+      line: "Khalid wrote to Persia: my men love death as you love wine.",
+      facts: ["Reported by Abu Wa'il", "Written to the Persians", "Death for Allah was dear to his men"],
+      source: siyar(1, 374, "Khalid ibn al-Walid", "Abu Wa'il said: Khalid wrote to the Persians: with me is an army that loves being killed for Allah as Persia loves wine.", "إن معي جندا يحبون القتل كما تحب فارس الخمر"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did Khalid write this letter?", a: "The Persians", wrong: ["The Romans", "The people of Makkah", "The Copts"], why: "Abu Wa'il said: Khalid wrote to the Persians." },
+        { q: "What did Khalid say his soldiers loved?", a: "Being killed for Allah", wrong: ["Gold and silver", "Long journeys", "Fine horses"], why: "He wrote: with me is an army that loves being killed." },
+        { q: "Khalid said his men love death as Persia loves what?", a: "Wine", wrong: ["Gold", "Fire", "Music"], why: "As Persia loves wine, he wrote." }
+      ]
+    },
+    {
+      slug: "five-nights",
+      title: "Five nights across the desert",
+      line: "Khalid crossed the desert from Iraq to Sham in five nights.",
+      facts: ["Abu Bakr set him over all the leaders", "He fought the wars of Sham", "He opened Damascus with Abu Ubaydah"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid fought the apostates and Musaylimah, went into Iraq, then crossed the waterless desert from the edge of Iraq to the start of Sham in five nights with an army, and fought the wars of Sham.", "قطع المفازة من حد العراق إلى أول الشام في خمس ليال"),
+      difficulty: 2,
+      questions: [
+        { q: "How many nights did Khalid's desert crossing take?", a: "Five", wrong: ["Fifty", "Two", "Thirty"], why: "He crossed from the edge of Iraq to Sham in five nights." },
+        { q: "From where to where did Khalid cross the desert?", a: "From Iraq to Sham", wrong: ["From Makkah to Yemen", "From Sham to Egypt", "From Madinah to Makkah"], why: "From the edge of Iraq to the first of Sham, adh-Dhahabi says." },
+        { q: "Which city did Khalid open with Abu Ubaydah?", a: "Damascus", source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Abu Bakr made Khalid leader over all the leaders of the armies, and he besieged Damascus and opened it with Abu Ubaydah.", "وحاصر دمشق، فافتتحها هو وأبو عبيدة"), wrong: ["Baghdad", "Cairo", "Constantinople"], why: "He besieged Damascus and opened it with Abu Ubaydah." },
+        { q: "Abu Bakr set Khalid over all the leaders of the armies.", tf: true, source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Abu Bakr made Khalid leader over all the leaders of the armies, and he besieged Damascus and opened it with Abu Ubaydah.", "أمره الصديق على سائر أمراء الأجناد"), why: "Adh-Dhahabi says as-Siddiq made him leader over all the army leaders." }
+      ]
+    },
+    {
+      slug: "ibn-umars-horse",
+      title: "Ibn Umar's horse",
+      line: "Leading the army, Khalid gave back Ibn Umar's lost horse.",
+      facts: ["Abu Bakr had made him the leader", "The enemy took the horse", "After victory it went back to its owner"],
+      source: hadith("bukhari", "3069", "Ibn Umar", "Sahih", "Ibn Umar was riding a horse on the day the Muslims fought the Romans, and the leader of the Muslims was Khalid ibn al-Walid, whom Abu Bakr had appointed. The enemy took the horse, and when they were beaten Khalid gave it back to him.", "the commander of the Muslim army was Khalid bin Al-Walid who had been appointed by Abu Bakr"),
+      difficulty: 3,
+      questions: [
+        { q: "Who had made Khalid leader of this army?", a: "Abu Bakr", wrong: ["Umar", "Uthman", "Abu Ubaydah"], why: "Ibn Umar says Khalid had been appointed by Abu Bakr." },
+        { q: "Whose horse did the enemy take?", a: "Ibn Umar's", wrong: ["Khalid's", "Abu Bakr's", "Bilal's"], why: "Ibn Umar was riding it, and the enemy took it." },
+        { q: "What did Khalid do with the horse after the victory?", a: "Gave it back to Ibn Umar", wrong: ["Kept it for himself", "Sold it", "Shared it in the spoils"], why: "When the enemy was beaten, Khalid returned it to him." }
+      ]
+    },
+    {
+      slug: "a-cold-night",
+      title: "Better than a wedding night",
+      line: "Khalid loved an icy night before battle over a wedding night.",
+      facts: ["A cold, icy night in a raid", "The enemy reached at dawn", "Jihad kept him from much reading"],
+      source: siyar(1, 375, "Khalid ibn al-Walid", "Khalid said: no night when a bride I love is brought to me is dearer to me than a very cold, icy night in a raid, reaching the enemy at dawn. Qays heard him say: jihad kept me from much reading.", "من ليلة شديدة البرد، كثيرة الجليد، في سرية أصبح فيها العدو"),
+      difficulty: 3,
+      questions: [
+        { q: "What night did Khalid love more than a wedding night?", a: "An icy night before battle", wrong: ["A night of feasting", "A night at home", "A night in Makkah"], why: "A very cold, icy night in a raid, reaching the enemy at dawn." },
+        { q: "What did Khalid say jihad kept him from?", a: "Much reading", wrong: ["Sleep", "Hajj", "His family"], why: "Qays heard him say: jihad kept me from much reading." },
+        { q: "Who heard Khalid say jihad kept him from much reading?", a: "Qays ibn Abi Hazim", wrong: ["Ibn Abbas", "Abu Hurayrah", "Umar"], why: "Qays ibn Abi Hazim said: I heard Khalid say it." }
+      ]
+    },
+    {
+      slug: "best-of-the-clan",
+      title: "Abu Ubaydah speaks of Khalid",
+      line: "When Umar made him leader over Sham, Abu Ubaydah praised Khalid.",
+      facts: ["Umar set Abu Ubaydah over Sham", "Khalid served on under him", "A sword of Allah, the best young man of the clan"],
+      source: siyar(1, 373, "Khalid ibn al-Walid", "Ahmad reports from Abdul-Malik ibn Umayr: Umar made Abu Ubaydah leader over Sham and took the command from Khalid. Abu Ubaydah said: I heard the Messenger of Allah ﷺ say: Khalid is a sword of the swords of Allah, the best young man of the clan.", "خالد سيف من سيوف الله، نعم فتى العشيرة"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar make leader over Sham?", a: "Abu Ubaydah", wrong: ["Khalid", "Amr ibn al-As", "Sa'd"], why: "Umar made Abu Ubaydah leader over Sham." },
+        { q: "What did Abu Ubaydah then say of Khalid?", a: "A sword of Allah's swords", wrong: ["He must go home", "He made mistakes", "He is too young"], why: "He said he heard: Khalid is a sword of the swords of Allah." },
+        { q: "Abu Ubaydah called Khalid the best young man of what?", a: "The clan", wrong: ["Madinah", "The Ansar", "Persia"], why: "He said: the best young man of the clan." }
+      ]
+    },
+    {
+      slug: "not-to-alarm-you",
+      title: "Kept to spare him",
+      line: "Abu Ubaydah held back the news, not wanting to alarm Khalid.",
+      facts: ["Khalid learned it from others", "May Allah have mercy on you, he said", "I disliked to alarm you, came the reply"],
+      source: siyar(1, 380, "Khalid ibn al-Walid", "Zayd ibn Aslam from his father: Umar took the command from Khalid, and Abu Ubaydah did not tell him until he learned it from others. Khalid said: may Allah have mercy on you, why did you not tell me? He said: I disliked to alarm you.", "كرهت أن أروعك"),
+      difficulty: 4,
+      questions: [
+        { q: "How did Khalid learn he no longer led the army?", a: "From other people", wrong: ["From a letter to him", "From Umar's own mouth", "In a dream"], why: "Abu Ubaydah did not tell him until he learned it from others." },
+        { q: "What did Khalid say first to Abu Ubaydah?", a: "May Allah have mercy on you", wrong: ["You wronged me", "I am leaving", "Give me back the flag"], why: "He said: may Allah have mercy on you, why did you not tell me?" },
+        { q: "Why had Abu Ubaydah kept quiet?", a: "He did not want to alarm Khalid", wrong: ["He forgot", "Umar told him to hide it", "He was afraid of Khalid"], why: "He said: I disliked to alarm you." },
+        { q: "Khalid answered Abu Ubaydah in anger.", tf: false, why: "He began with: may Allah have mercy on you." }
+      ]
+    },
+    {
+      slug: "weapons-for-allah",
+      title: "His weapons for Allah",
+      line: "Dying, Khalid left his weapons and horse for Allah's cause.",
+      facts: ["He had sought death in battle", "His best hope after tawhid: a rainy night on guard", "Umar walked at his funeral"],
+      source: siyar(1, 381, "Khalid ibn al-Walid", "Abu Wa'il said: when death came to Khalid he said: I sought to be killed where it is found, but it was decreed that I die in my bed. After tawhid, nothing I did gives me more hope than a night I spent behind my shield, the sky pouring on me, waiting for dawn to attack the disbelievers. Then he said: when I die, look to my weapons and my horse, and make them ready for Allah's cause.", "فانظروا إلى سلاحي وفرسي، فاجعلوه عدة في سبيل الله"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Khalid ask to be done with his weapons and horse?", a: "Kept ready for Allah's cause", wrong: ["Buried with him", "Sold for his family", "Given to Umar"], why: "He said: make them ready for the path of Allah." },
+        { q: "After tawhid, which deed gave Khalid the most hope?", a: "A rainy night on guard", wrong: ["His wealth", "Opening Damascus", "His big house"], why: "A night he spent behind his shield in the rain, waiting for dawn." },
+        { q: "Where did Khalid say it was decreed for him to die?", a: "In his bed", wrong: ["In battle", "At sea", "In Makkah"], why: "He sought death in battle, but it was decreed he die in his bed." }
+      ]
+    },
+    {
+      slug: "as-we-thought",
+      title: "As we thought of him",
+      line: "Khalid left only his horse, his weapons and his servant.",
+      facts: ["Told by Nafi", "Umar said: he was as we thought of him", "Tears are allowed, wailing is not, Umar said"],
+      source: siyar(1, 383, "Khalid ibn al-Walid", "Nafi said: when Khalid died he left only his horse, his weapons and his servant. Umar said: may Allah have mercy on Abu Sulayman, he was as we thought of him.", "رحم الله أبا سليمان، كان على ما ظنناه به"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Khalid leave behind when he died?", a: "His horse, weapons and servant", wrong: ["Great palaces", "Chests of gold", "Many farms"], why: "Nafi said he left only his horse, his weapons and his servant." },
+        { q: "What did Umar say of Khalid then?", a: "He was as we thought of him", wrong: ["He wasted his wealth", "He was too harsh", "He left debts"], why: "May Allah have mercy on Abu Sulayman, he was as we thought of him." },
+        { q: "When the women of Banu al-Mughirah wept, what did Umar allow?", a: "Tears, with no wailing", wrong: ["Loud wailing", "Nothing at all", "Tearing clothes"], why: "No harm in their tears, as long as there is no dust on heads or shrieking." , source: siyar(1, 383, "Khalid ibn al-Walid", "Abu Wa'il said: the women of Banu al-Mughirah gathered in Khalid's house weeping for him. Umar said: there is no harm in their shedding tears, as long as there is no dust thrown on heads and no shrieking.", "ما عليهن أن يرقن من دموعهن، ما لم يكن نقعا أو لقلقة") }
+      ]
+    },
+    {
+      slug: "died-in-hims",
+      title: "Back to his Lord in Hims",
+      line: "Khalid passed away in Hims in the year 21.",
+      facts: ["He lived about sixty years", "Duhaym said Madinah", "Adh-Dhahabi: Hims is correct"],
+      source: siyar(1, 383, "Khalid ibn al-Walid", "Muhammad ibn Abdullah ibn Numayr, Ibrahim ibn al-Mundhir and Abu Ubayd said: Khalid died in Hims in the year 21. Duhaym said he died in Madinah.", "مات خالد بحمص، سنة إحدى وعشرين"),
+      difficulty: 2,
+      questions: [
+        { q: "In which city did Khalid pass away?", a: "Hims", wrong: ["Makkah", "Damascus", "Kufa"], why: "He died in Hims, Abu Ubayd and others said." },
+        { q: "In which year did Khalid pass away?", a: "The year 21", wrong: ["The year 8", "The year 11", "The year 40"], why: "He died in Hims in the year 21." },
+        { q: "About how long did Khalid live?", a: "Sixty years", wrong: ["Thirty years", "Ninety years", "A hundred years"], why: "He lived sixty years, adh-Dhahabi says.", source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid lived sixty years, killed many champions, and died in his bed.", "عاش ستين سنة") },
+        { q: "Adh-Dhahabi says the sound view is that Khalid died in Madinah.", tf: false, why: "He says: the sound view is that he died in Hims.", source: siyar(1, 384, "Khalid ibn al-Walid", "Adh-Dhahabi says: the sound view is that he died in Hims. He has two hadiths in the two Sahihs and seventy-one in the Musnad of Baqi.", "الصحيح موته بحمص") }
       ]
     }
   ]
