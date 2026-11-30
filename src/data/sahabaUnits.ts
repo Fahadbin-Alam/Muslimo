@@ -561,16 +561,171 @@ const SALMAN: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "pleiades",
-      title: "Faith at the stars",
-      line: "Faith at the far stars? Salman's people would reach it.",
-      facts: ["He put his hand on Salman's shoulder.", "Pleiades: a far star group", "He said it when Surah Al-Jumu'ah came down."],
-      source: hadith("bukhari", "4897", "Abu Hurairah", "Sahih", "The Prophet ﷺ put his hand on Salman and said: if faith were at the Pleiades, men from these people would reach it."),
+      slug: "keeper-of-the-fire",
+      title: "Keeper of the fire",
+      line: "Salman grew up near Isfahan, keeping his people's fire alight.",
+      facts: ["His village: Jayy, near Isfahan", "His father was the village chief", "He never let the fire die down"],
+      source: siyar(1, 506, "Salman al-Farisi", "Salman told Ibn Abbas: I was a Persian from Isfahan, from a village called Jayy, where my father was the chief. He loved me more than anyone and kept me at home like a girl is kept. I worked hard in the fire religion until I was the one who kept the fire lit, never letting it die down for an hour.", "وكان أبي دهقانها، وكنت أحب خلق الله إليه"),
+      difficulty: 1,
+      questions: [
+        { q: "Near which city did Salman grow up?", a: "Isfahan", wrong: ["Damascus", "Makkah", "Baghdad"], why: "I was a Persian from Isfahan, from a village called Jayy, Salman said." },
+        { q: "What was Salman's father in their village?", a: "Its chief", wrong: ["Its blacksmith", "Its poet", "Its shepherd"], why: "My father was the dihqan, the chief of the village, Salman said." },
+        { q: "What was Salman's task in his people's fire religion?", a: "Keeping the fire burning", wrong: ["Reading their book", "Leading their army", "Selling their goods"], why: "He kept the fire lit and never let it die down for an hour." },
+        { q: "Salman's father loved him so much that he kept him at home.", tf: true, why: "He loved me most and kept me in his house, Salman said." }
+      ]
+    },
+    {
+      slug: "the-church",
+      title: "Prayers in a church",
+      line: "Salman heard Christians praying and liked it over fire worship.",
+      facts: ["He stayed with them until sunset", "They said: the religion began in Sham", "His father put iron on his feet"],
+      source: siyar(1, 507, "Salman al-Farisi", "His father sent him to their farm. On the way Salman passed a church, heard the people praying, went in and liked their prayer. He stayed until sunset and asked where the religion came from; they said Sham. When he told his father that it was better than their religion, his father feared for him, chained his feet and kept him in the house.", "فوالله ما تركتهم حتى غربت الشمس"),
+      difficulty: 1,
+      questions: [
+        { q: "Where was Salman going when he passed the church?", a: "To his father's farm", wrong: ["To the market", "To a wedding", "To the fire temple"], why: "His father was busy building, so he sent Salman to see to the farm." },
+        { q: "How long did Salman stay with the praying Christians?", a: "Until the sun set", wrong: ["One hour", "Three days", "Until noon"], why: "By Allah, I did not leave them until the sun set, Salman said." },
+        { q: "Where did they say their religion came from?", a: "Sham", wrong: ["Egypt", "Yemen", "Persia"], why: "Salman asked where its root was, and they said: in Sham." },
+        { q: "What did Salman's father do when Salman praised that religion?", a: "Put iron on his feet", wrong: ["Sent him to Sham", "Gave him a gift", "Made him a chief"], why: "He feared for me, chained my feet and kept me in his house, Salman said." }
+      ]
+    },
+    {
+      slug: "to-sham",
+      title: "Off to Sham",
+      line: "Salman threw off his chains and left with a caravan for Sham.",
+      facts: ["The Christians sent word of a caravan", "He went with traders from Sham", "He asked to serve the bishop"],
+      source: siyar(1, 507, "Salman al-Farisi", "Salman sent word to the Christians: when traders come from Sham, tell me. When the caravan was about to go home, they told him. He threw the iron off his feet and went with them to Sham. There he asked who was best in that religion; they said the bishop, so he asked to serve him, learn from him and pray with him.", "فألقيت الحديد من رجلي، ثم خرجت معهم حتى قدمت الشام"),
       difficulty: 2,
       questions: [
-        { q: "Where did the Prophet ﷺ put his hand as he spoke of the Pleiades?", a: "On Salman", wrong: ["On Abu Hurairah", "On the Ka'bah", "On a book"], why: "He put his hand on Salman al-Farisi." },
-        { q: "What did he say Salman's people would reach?", a: "Faith, even at the stars", wrong: ["Gold", "Rome", "The sea"], why: "Even far as the Pleiades, they would reach it." },
-        { q: "Salman came from Persia.", tf: true, why: "Al-Farisi means the Persian." }
+        { q: "How did Salman learn that a caravan from Sham had come?", a: "The Christians told him", wrong: ["His father told him", "He saw it from the roof", "A dream showed him"], why: "He had asked them to tell him when traders came from Sham." },
+        { q: "What did Salman do with the iron on his feet?", a: "Threw it off", wrong: ["Sold it", "Wore it to Sham", "Gave it to his father"], why: "I threw the iron off my feet and went with them, Salman said." },
+        { q: "In Sham, whom did Salman ask to serve?", a: "The bishop of the church", wrong: ["The governor", "A rich merchant", "A soldier"], why: "They said the best of them was the bishop, so Salman went to him." },
+        { q: "Salman asked the bishop to let him serve, learn and pray with him.", tf: true, why: "I want to be with you, serve you, learn from you and pray with you, he said." }
+      ]
+    },
+    {
+      slug: "two-bishops",
+      title: "Two bishops",
+      line: "The first bishop hid the charity; the next one was truly good.",
+      facts: ["He hid seven jars of gold and silver", "Salman showed the people his store", "Salman loved the next bishop dearly"],
+      source: siyar(1, 508, "Salman al-Farisi", "The bishop told people to give charity, then kept it for himself and gave nothing to the poor, until he had seven jars of gold and silver. When he died, Salman showed the people the jars, and they would not bury him with honour. The man they put in his place was devoted day and night and wanted nothing of this world; Salman loved him more than anything before.", "حتى جمع سبع قلال من ذهب وورق"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the first bishop do with the charity?", a: "Kept it for himself", wrong: ["Gave it to the poor", "Built a church with it", "Sent it to Rome"], why: "He hoarded it and gave nothing to the poor, Salman said." },
+        { q: "How many jars of gold and silver had the bishop stored?", a: "Seven", wrong: ["Three", "Ten", "Forty"], why: "He gathered seven jars of gold and silver, Salman said." },
+        { q: "Who showed the people where the bishop hid his store?", a: "Salman", wrong: ["The new bishop", "A thief", "His servant"], why: "Salman showed them the place of the seven full jars." },
+        { q: "Salman loved the bishop who came next more than anything before him.", tf: true, why: "I never loved anything as I loved him, Salman said of the second bishop." }
+      ]
+    },
+    {
+      slug: "teacher-to-teacher",
+      title: "From teacher to teacher",
+      line: "Each dying teacher sent Salman on to the next good man.",
+      facts: ["Sham, then Mosul", "Then Nusaybin", "Then Amuriyah, in the land of Rum"],
+      source: siyar(1, 508, "Salman al-Farisi", "When the good bishop was dying, Salman asked whom to go to. He said: I know only a man in Mosul. Salman stayed with him until his death, and he sent him to a man in Nusaybin, who at his death sent him to a man of Amuriyah in the land of the Romans.", "ما أعلمه إلا رجلا بالموصل"),
+      difficulty: 2,
+      questions: [
+        { q: "To whom did the good bishop of Sham send Salman?", a: "A man in Mosul", wrong: ["A man in Makkah", "A man in Persia", "A man in Egypt"], why: "I know only a man in Mosul, go to him, the bishop said." },
+        { q: "Where did the man of Mosul send Salman?", a: "Nusaybin", wrong: ["Baghdad", "Jerusalem", "Aden"], why: "I know only a man in Nusaybin, the man of Mosul said." },
+        { q: "In which land was Amuriyah, the town of his last teacher?", a: "The land of the Romans", wrong: ["Persia", "Abyssinia", "Yemen"], why: "He sent him to a man of Amuriyah in the land of Rum." },
+        { q: "Salman stayed with each teacher until that teacher died.", tf: true, why: "Each time he stayed until death came, then asked whom to go to next." }
+      ]
+    },
+    {
+      slug: "the-signs",
+      title: "Signs of a coming prophet",
+      line: "His last teacher told Salman the signs of a prophet to come.",
+      facts: ["Sent from the Haram", "He moves to a land of palms", "He eats a gift, not charity"],
+      source: siyar(1, 509, "Salman al-Farisi", "The man of Amuriyah said: I know no one left on our way, but the time of a prophet is near. He will be sent from the Haram and move to a land of palms between two lava fields. His signs are clear: the seal of prophethood between his shoulders, and he eats a gift but not charity.", "بين كتفيه خاتم النبوة، يأكل الهدية، ولا يأكل الصدقة"),
+      difficulty: 3,
+      questions: [
+        { q: "From where would the coming prophet be sent, the teacher said?", a: "From the Haram", wrong: ["From Rome", "From Persia", "From Egypt"], why: "A prophet will be sent from the Haram, the man of Amuriyah said." },
+        { q: "To what land would that prophet move?", a: "A land of palms between two lava fields", wrong: ["A land of snow", "An island in the sea", "A city of towers"], why: "He moves to a salty land of palms between two harrahs, he said." },
+        { q: "What would be between the prophet's shoulders?", a: "The seal of prophethood", wrong: ["A scar from battle", "A written name", "A silver ring"], why: "Between his shoulders is the seal of prophethood, the teacher said." },
+        { q: "Which would that prophet eat, a gift or charity?", a: "A gift, not charity", wrong: ["Charity, not a gift", "Both of them", "Neither of them"], why: "He eats a gift and does not eat charity, the teacher said." }
+      ]
+    },
+    {
+      slug: "sold-at-wadi-al-qura",
+      title: "Sold at Wadi al-Qura",
+      line: "Traders of Kalb broke their word and sold Salman as a slave.",
+      facts: ["He paid them all he had", "A man of Qurayzah bought him", "He knew Madinah from its signs"],
+      source: siyar(1, 509, "Salman al-Farisi", "Salman gave traders of Kalb all he had to take him to Arabia. At Wadi al-Qura they wronged him and sold him as a slave to a Jewish man. Then a man of Banu Qurayzah bought him and took him to Madinah, and as soon as Salman saw it he knew it was the land he had been told of.", "حتى إذا جاؤوا بي وادي القرى ظلموني"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Salman pay the traders of Kalb to take him?", a: "All that he owned", wrong: ["Nothing at all", "A sack of gold", "His father's sword"], why: "He gave them his small flock and herd so they would carry him." },
+        { q: "Where did the traders wrong Salman and sell him?", a: "At Wadi al-Qura", wrong: ["In Makkah", "In Damascus", "In Ta'if"], why: "When they brought me to Wadi al-Qura they wronged me, Salman said." },
+        { q: "Who bought Salman next and took him to Madinah?", a: "A man of Banu Qurayzah", wrong: ["A man of Quraysh", "A Persian trader", "A Roman soldier"], why: "A man of Banu Qurayzah bought him and took him to Madinah." },
+        { q: "When Salman saw Madinah, he knew it from the signs.", tf: true, why: "As soon as I saw it, I knew it from what I was told, Salman said." }
+      ]
+    },
+    {
+      slug: "news-at-quba",
+      title: "News at Quba",
+      line: "At work in a palm, Salman heard of the Prophet ﷺ at Quba.",
+      facts: ["People gathered at Quba", "Salman shook all over", "His master struck him"],
+      source: siyar(1, 509, "Salman al-Farisi", "Salman was up a palm working for his master when a cousin came and said: the Ansar are gathered at Quba around a man from Makkah who says he is a prophet. Salman shook so much he thought he would fall on his master. He climbed down asking about the news, and his master struck him and told him to get back to work.", "حتى ظننت لأسقطن على صاحبي"),
+      difficulty: 2,
+      questions: [
+        { q: "Where were people gathered around the man from Makkah?", a: "At Quba", wrong: ["At Badr", "At Uhud", "At Khaybar"], why: "They are gathered at Quba around a man from Makkah, the cousin said." },
+        { q: "How did Salman feel when he heard the news?", a: "He shook so much he nearly fell", wrong: ["He laughed aloud", "He felt nothing", "He fell asleep"], why: "A shiver took me, until I thought I would fall on my master, Salman said." },
+        { q: "What did Salman's master do when Salman asked about it?", a: "Struck him hard", wrong: ["Set him free", "Took him to Quba", "Gave him food"], why: "My master raised his hand and struck me hard, Salman said." },
+        { q: "Salman's master told him to mind his own work.", tf: true, why: "What is this to you? Get on with your work, his master said." }
+      ]
+    },
+    {
+      slug: "charity-and-gift",
+      title: "Charity, then a gift",
+      line: "Salman tested two signs: charity first, then a gift.",
+      facts: ["At Quba he brought charity", "In Madinah he brought a gift", "Two signs, Salman said to himself"],
+      source: siyar(1, 510, "Salman al-Farisi", "In the evening Salman took some food to the Prophet ﷺ at Quba and said: this is charity. He ﷺ held back and told his companions to eat. Later in Madinah Salman brought more and said: I saw you do not eat charity, and this is a gift. He ﷺ ate, and his companions ate. Salman said to himself: that is two signs.", "إني قد رأيتك لا تأكل الصدقة، وهذه هدية"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ do with the charity Salman brought?", a: "Gave it to his companions", wrong: ["Ate it all", "Threw it away", "Sent it back to him"], why: "He held back and told his companions: eat." },
+        { q: "What did Salman bring the next time, in Madinah?", a: "A gift", wrong: ["More charity", "A letter", "A sword"], why: "I saw you do not eat charity, and this is a gift, Salman said." },
+        { q: "Who ate from Salman's gift?", a: "He ﷺ and his companions", wrong: ["Only his companions", "No one at all", "Only Salman"], why: "The Messenger of Allah ﷺ ate, and his companions ate." },
+        { q: "He ﷺ ate from the charity Salman brought at Quba.", tf: false, why: "He held back from the charity and told his companions to eat it." }
+      ]
+    },
+    {
+      slug: "the-seal",
+      title: "The seal of prophethood",
+      line: "Salman saw the seal of prophethood and wept as he kissed it.",
+      facts: ["He ﷺ was following a funeral", "He let his cloak fall from his back", "Slavery kept Salman from Badr and Uhud"],
+      source: siyar(1, 510, "Salman al-Farisi", "Salman came while the Prophet ﷺ was following a funeral and walked round to look at his back. He ﷺ knew what Salman was looking for and let his cloak fall from his back. Salman saw the seal, knew it, and bent over it kissing it and weeping. Then he told his story. Being a slave, he missed Badr and Uhud.", "فنظرت إلى الخاتم، فعرفته، فانكببت عليه أقبله وأبكي"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was the Prophet ﷺ when Salman looked for the seal?", a: "Following a funeral", wrong: ["In the masjid", "At the market", "On a journey"], why: "I came while he was following a funeral among his companions, Salman said." },
+        { q: "What did he ﷺ do when he saw Salman looking?", a: "Let his cloak fall from his back", wrong: ["Turned to face him", "Walked away", "Called for Bilal"], why: "He knew what I sought, so he let his cloak drop from his back, Salman said." },
+        { q: "What did Salman do when he saw the seal?", a: "Kissed it and wept", wrong: ["Ran home", "Laughed aloud", "Said nothing"], why: "I bent over it, kissing it and weeping, Salman said." },
+        { q: "Which battles did Salman miss while still a slave?", a: "Badr and Uhud", wrong: ["Khandaq and Khaybar", "Hunayn and Tabuk", "Makkah and Ta'if"], why: "Slavery kept Salman busy until he missed Badr and Uhud." }
+      ]
+    },
+    {
+      slug: "three-hundred-palms",
+      title: "Three hundred palms",
+      line: "The Prophet ﷺ planted 300 young palms to free Salman.",
+      facts: ["He ﷺ said: help your brother", "Friends gave 30, 20 or 15 shoots each", "Not one shoot died"],
+      source: siyar(1, 511, "Salman al-Farisi", "Salman agreed with his master to plant 300 palms and pay forty uqiyah. The Prophet ﷺ told his companions: help your brother. They gave young palms, thirty, twenty or fifteen each, until there were 300. Salman dug the holes, and he ﷺ set each one in the ground with his own hand. By the One in whose hand is Salman's soul, not one of them died.", "فوالذي نفس سلمان بيده، ما ماتت منها ودية واحدة"),
+      difficulty: 2,
+      questions: [
+        { q: "How many young palms did Salman agree to plant for his master?", a: "300", wrong: ["30", "100", "1,000"], why: "He made his deal of freedom for three hundred palms, Salman said." },
+        { q: "What did he ﷺ tell his companions about Salman?", a: "Help your brother", wrong: ["Leave him be", "Buy him yourselves", "Wait for next year"], why: "Help your brother, he ﷺ told his companions." },
+        { q: "Who set the young palms in the ground?", a: "He ﷺ, with his own hand", wrong: ["Salman alone", "Salman's master", "The Ansar's children"], why: "Salman dug, and he ﷺ placed each shoot with his own hand." },
+        { q: "Some of the young palms died that year.", tf: false, why: "By the One who holds my soul, not one of them died, Salman said." }
+      ]
+    },
+    {
+      slug: "gold-like-an-egg",
+      title: "Gold like an egg",
+      line: "A lump of gold like an egg paid Salman's last debt.",
+      facts: ["He still owed forty uqiyah", "He ﷺ said: Allah will pay it for you", "Free, he was at al-Khandaq"],
+      source: siyar(1, 511, "Salman al-Farisi", "The palms were paid but the money was left. Gold the size of a hen's egg was brought to the Prophet ﷺ from a campaign, and he said: take it and pay what you owe. Salman asked: how far will this go? He ﷺ said: take it, Allah will pay your debt with it. Salman weighed out forty uqiyah from it, was set free, and was at al-Khandaq as a free man, then missed no battle with him.", "بمثل بيضة دجاجة من ذهب"),
+      difficulty: 3,
+      questions: [
+        { q: "Besides the palms, how much did Salman still owe?", a: "Forty uqiyah", wrong: ["Four uqiyah", "Ten camels", "A house"], why: "His deal was 300 palms and forty uqiyah, Salman said." },
+        { q: "How big was the gold he ﷺ gave Salman?", a: "Like a hen's egg", wrong: ["Like a date stone", "Like a man's fist", "Like a small coin"], why: "Gold like a hen's egg was brought from one of the campaigns." },
+        { q: "Salman feared it was too little. What did he ﷺ say?", a: "Allah will pay your debt with it", wrong: ["Then sell it", "Ask Abu Bakr for more", "Keep it for later"], why: "Take it, for Allah will pay it off for you, he ﷺ said." },
+        { q: "Which battle was Salman's first as a free man?", a: "Al-Khandaq", wrong: ["Badr", "Uhud", "Khaybar"], why: "I was at al-Khandaq as a free man, then missed no battle, Salman said." }
       ]
     },
     {
@@ -588,6 +743,19 @@ const SALMAN: DeepUnit = {
       ]
     },
     {
+      slug: "pleiades",
+      title: "Faith at the stars",
+      line: "Faith at the far stars? Salman's people would reach it.",
+      facts: ["He put his hand on Salman's shoulder.", "Pleiades: a far star group", "He said it when Surah Al-Jumu'ah came down."],
+      source: hadith("bukhari", "4897", "Abu Hurairah", "Sahih", "The Prophet ﷺ put his hand on Salman and said: if faith were at the Pleiades, men from these people would reach it."),
+      difficulty: 2,
+      questions: [
+        { q: "Where did the Prophet ﷺ put his hand as he spoke of the Pleiades?", a: "On Salman", wrong: ["On Abu Hurairah", "On the Ka'bah", "On a book"], why: "He put his hand on Salman al-Farisi." },
+        { q: "What did he say Salman's people would reach?", a: "Faith, even at the stars", wrong: ["Gold", "Rome", "The sea"], why: "Even far as the Pleiades, they would reach it." },
+        { q: "Salman came from Persia.", tf: true, why: "Al-Farisi means the Persian." }
+      ]
+    },
+    {
       slug: "six-hundred",
       title: "Between Isa and Muhammad ﷺ",
       line: "Salman said: between Isa and Muhammad ﷺ there were 600 years.",
@@ -598,6 +766,115 @@ const SALMAN: DeepUnit = {
         { q: "How many years were between Isa and Muhammad ﷺ, Salman said?", a: "600", wrong: ["60", "1,000", "100"], why: "He said six hundred years." },
         { q: "Which prophet came just before Muhammad ﷺ?", a: "Isa", wrong: ["Musa", "Ibrahim", "Nuh"], why: "Isa was the last before him." },
         { q: "Who reported the 600 years between Isa and Muhammad ﷺ?", a: "Salman", wrong: ["Abu Hurairah", "Anas", "Aishah"], why: "Bukhari 3948 is narrated from Salman." }
+      ]
+    },
+    {
+      slug: "four-to-learn-from",
+      title: "Four to learn from",
+      line: "Dying, Mu'adh named Salman among four men to learn from.",
+      facts: ["Told by Yazid ibn Umayrah", "Also named: Abu ad-Darda", "And Ibn Mas'ud, and Abdullah ibn Salam"],
+      source: hadith("tirmidhi", "3804", "Yazid ibn Umayrah", "Sahih (Al-Albani)", "When death came to Mu'adh ibn Jabal, people asked him for advice. He said: knowledge and faith stay in their place; whoever seeks them will find them. Seek knowledge from four men: Abu ad-Darda, Salman al-Farisi, Abdullah ibn Mas'ud and Abdullah ibn Salam.", "Indeed, knowledge and faith are at their place, whoever desires them shall find them"),
+      difficulty: 3,
+      questions: [
+        { q: "Who, as he was dying, told people to seek knowledge from Salman?", a: "Mu'adh ibn Jabal", wrong: ["Umar ibn al-Khattab", "Abu Bakr", "Anas ibn Malik"], why: "When death came to Mu'adh ibn Jabal, he named four teachers." },
+        { q: "How many teachers did Mu'adh name?", a: "Four", wrong: ["Two", "Seven", "Ten"], why: "Seek knowledge from four men, Mu'adh said." },
+        { q: "Which of these did Mu'adh also name with Salman?", a: "Ibn Mas'ud", wrong: ["Khalid ibn al-Walid", "Abu Sufyan", "Amr ibn al-As"], why: "Abu ad-Darda, Salman, Ibn Mas'ud and Abdullah ibn Salam were the four." },
+        { q: "Mu'adh said knowledge and faith can still be found by whoever seeks them.", tf: true, why: "Knowledge and faith are in their place; whoever wants them finds them, he said." }
+      ]
+    },
+    {
+      slug: "governor-in-a-cloak",
+      title: "A governor in one cloak",
+      line: "Leading thirty thousand, Salman gave away all he was paid.",
+      facts: ["His stipend: five thousand", "Half his cloak was his mat", "He ate from his own handwork"],
+      source: siyar(1, 547, "Salman al-Farisi", "Al-Hasan said: Salman's stipend was five thousand, and he was over thirty thousand people. He gave the khutbah in one cloak, half of it spread under him and half of it worn. When his stipend came out he gave it away, and he ate from the work of his own hands.", "يخطب في عباءة، يفرش نصفها، ويلبس نصفها"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Salman's stipend as governor, al-Hasan said?", a: "Five thousand", wrong: ["Five hundred", "Fifty thousand", "Nothing at all"], why: "Salman's stipend was five thousand, al-Hasan said." },
+        { q: "How many people was Salman in charge of?", a: "Thirty thousand", wrong: ["Three hundred", "Three thousand", "A million"], why: "He was over thirty thousand people, al-Hasan said." },
+        { q: "What did Salman do with his stipend?", a: "Gave it all away", wrong: ["Saved it", "Built a house", "Bought horses"], why: "When his stipend came out he spent it all on others, al-Hasan said." },
+        { q: "Salman ate from the stipend he was paid as governor.", tf: false, why: "He gave his stipend away and ate from the work of his own hands." }
+      ]
+    },
+    {
+      slug: "palm-leaf-baskets",
+      title: "One dirham, three dirhams",
+      line: "Salman wove palm leaves and split what he earned three ways.",
+      facts: ["Seen at work in al-Mada'in", "Leaves for one dirham, sold for three", "One back to work, one family, one charity"],
+      source: siyar(1, 547, "Salman al-Farisi", "An-Nu'man ibn Humayd said: I went with my uncle to Salman in al-Mada'in while he was weaving palm leaves. He said: I buy leaves for a dirham, work them and sell them for three dirhams. I put one dirham back into it, spend one on my family and give one in charity. Even if Umar forbade me, I would not stop.", "أشتري خوصا بدرهم، فأعمله، فأبيعه بثلاثة دراهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did an-Nu'man ibn Humayd find Salman weaving?", a: "In al-Mada'in", wrong: ["In Makkah", "In Damascus", "In Isfahan"], why: "I went with my uncle to Salman in al-Mada'in, an-Nu'man said." },
+        { q: "For how much did Salman sell what he made from one dirham of leaves?", a: "Three dirhams", wrong: ["Two dirhams", "Ten dirhams", "One dirham"], why: "I buy leaves for a dirham and sell them for three, Salman said." },
+        { q: "What did Salman do with one of the three dirhams?", a: "Gave it in charity", wrong: ["Hid it away", "Paid a servant", "Bought perfume"], why: "One went back into the work, one to his family, one in charity." },
+        { q: "Salman said he would stop weaving if Umar forbade it.", tf: false, why: "Even if Umar forbade me, I would not stop, Salman said." }
+      ]
+    },
+    {
+      slug: "no-house",
+      title: "A house he could touch",
+      line: "Salman had no house and sat in the shade wherever it moved.",
+      facts: ["Told by Imam Malik", "He agreed to a tiny house", "Standing, his head would touch its roof"],
+      source: siyar(1, 547, "Salman al-Farisi", "Malik said: Salman would sit in the shade wherever it moved, and he had no house. He was asked: shall we build you a house to shelter in? He said yes. Then he asked how it would be built. The man said: if you stand, it touches your head; if you lie down, it touches your feet.", "كان يستظل بالفيء حيث ما دار، ولم يكن له بيت"),
+      difficulty: 2,
+      questions: [
+        { q: "Having no house, where did Salman sit?", a: "In the shade, wherever it moved", wrong: ["In the masjid only", "In a rented room", "In the governor's palace"], why: "He sat in the shade wherever it went, and had no house, Malik said." },
+        { q: "What kind of house did Salman agree to?", a: "One his head and feet would touch", wrong: ["A large stone house", "A house with a garden", "A tent of silk"], why: "Stand, and it touches your head; lie down, and it touches your feet." },
+        { q: "Who tells of Salman having no house?", a: "Imam Malik", wrong: ["Imam Ahmad", "Ibn Abbas", "Abu Hurairah"], why: "Adh-Dhahabi gives it from Ma'n, from Malik." }
+      ]
+    },
+    {
+      slug: "be-humble",
+      title: "Be humble, Jarir",
+      line: "Salman told Jarir: whoever is humble, Allah raises him.",
+      facts: ["Jarir found him asleep in the sun", "Rolled in a cloak, food under his head", "The darkness of the Fire: wronging people"],
+      source: siyar(1, 548, "Salman al-Farisi", "Jarir ibn Abdullah stopped on a hot day and found a man asleep in the sun under a tree, rolled in a cloak with his food bag under his head. He had him shaded, and it was Salman. Salman said: Jarir, be humble in this world, for whoever is humble, Allah raises him on the Day of Resurrection. Do you know the darkness of the Fire? It is wronging people.", "تواضع في الدنيا، فإنه من تواضع يرفعه الله يوم القيامة"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Jarir find Salman on a hot day?", a: "Asleep in the sun in a cloak", wrong: ["Praying in a tent", "Riding a horse", "Eating with soldiers"], why: "A man slept in the heat, rolled in a cloak, and it was Salman, Jarir said." },
+        { q: "What did Salman say Allah does to whoever is humble?", a: "Raises him on the Day of Resurrection", wrong: ["Makes him rich", "Makes him a ruler", "Gives him a long life"], why: "Whoever is humble, Allah raises him on the Day of Resurrection, Salman said." },
+        { q: "What is the darkness of the Fire, Salman told Jarir?", a: "Wronging people", wrong: ["Missing a prayer", "Telling a joke", "Sleeping late"], why: "Do you know the darkness of the Fire? It is wronging people, Salman said." }
+      ]
+    },
+    {
+      slug: "land-makes-no-one-holy",
+      title: "No land makes you holy",
+      line: "Salman wrote: no land makes anyone holy; deeds make him holy.",
+      facts: ["From the Muwatta of Malik", "Abu ad-Darda invited him to Sham", "Abu ad-Darda then judged with more care"],
+      source: siyar(1, 549, "Salman al-Farisi", "Abu ad-Darda wrote to Salman: come to the Holy Land. Salman wrote back: no land makes anyone holy; a man is made holy by his deeds. I hear you have been made a healer: if you truly heal, good for you, but if you only pretend, beware of harming someone. After that, when Abu ad-Darda judged between two men, he would call them back and say: tell me your case again.", "إن الأرض لا تقدس أحدا، وإنما يقدس المرء عمله"),
+      difficulty: 4,
+      questions: [
+        { q: "To which land did Abu ad-Darda invite Salman?", a: "The Holy Land", wrong: ["Persia", "Yemen", "Egypt"], why: "Come to the Holy Land, Abu ad-Darda wrote to Salman." },
+        { q: "What makes a person holy, Salman wrote?", a: "His own deeds", wrong: ["The land he lives in", "His family name", "His wealth"], why: "No land makes anyone holy; a man is made holy by his deeds, he wrote." },
+        { q: "After Salman's letter, Abu ad-Darda judged with more care.", tf: true, why: "He would call two men back and say: tell me your case again." }
+      ]
+    },
+    {
+      slug: "three-at-night",
+      title: "Three kinds at night",
+      line: "Salman taught Tariq: keep to the middle way in worship.",
+      facts: ["Told by Tariq ibn Shihab", "Salman slept, then prayed before dawn", "The five prayers wipe out sins between them"],
+      source: siyar(1, 550, "Salman al-Farisi", "Salman said: at night people are three: one who gains and loses nothing, who prays while others sleep; one who loses, who walks in sin in the dark; and one who neither gains nor loses, who sleeps till morning. Tariq ibn Shihab travelled with him and saw him sleep, remember Allah, then pray four rak'ahs before dawn. Salman told him: the five prayers wipe out what is between them; keep to the middle way, for it goes furthest.", "عليك بالقصد، فإنه أبلغ"),
+      difficulty: 4,
+      questions: [
+        { q: "Into how many kinds did Salman divide people at night?", a: "Three", wrong: ["Two", "Five", "Seven"], why: "At night people are in three places, Salman said." },
+        { q: "Who gains at night and loses nothing, Salman said?", a: "One who prays while others sleep", wrong: ["One who sleeps all night", "One who walks in the dark", "One who eats late"], why: "He uses the people's sleep and the dark to pray, so it is for him." },
+        { q: "Who travelled with Salman and watched how he spent the night?", a: "Tariq ibn Shihab", wrong: ["Jarir ibn Abdullah", "Abu ad-Darda", "Sa'd ibn Abi Waqqas"], why: "Tariq said: I will keep this man company, and went out with him." },
+        { q: "What advice did Salman give Tariq at the end?", a: "Keep to the middle way", wrong: ["Never sleep at night", "Fast every day", "Pray only alone"], why: "Keep to the middle way, for it reaches furthest, Salman told Tariq." }
+      ]
+    },
+    {
+      slug: "in-al-madain",
+      title: "Back to his Lord in al-Mada'in",
+      line: "Salman's last days were in al-Mada'in, in the time of Uthman.",
+      facts: ["Al-Waqidi: in Uthman's caliphate", "Abu Ubayd: the year 36", "Adh-Dhahabi: likely in his seventies"],
+      source: siyar(1, 554, "Salman al-Farisi", "Al-Waqidi said: Salman died in the caliphate of Uthman in al-Mada'in, and so said Ibn Zanjawayh. Abu Ubayd and others said he died in the year 36 in al-Mada'in.", "مات سلمان في خلافة عثمان بالمدائن"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Salman pass away?", a: "Al-Mada'in", wrong: ["Madinah", "Isfahan", "Damascus"], why: "Salman died in al-Mada'in, al-Waqidi said." },
+        { q: "In whose caliphate did Salman pass away, al-Waqidi says?", a: "Uthman's", wrong: ["Abu Bakr's", "Umar's", "Abdul-Malik's"], why: "Salman died in the caliphate of Uthman, al-Waqidi said." },
+        { q: "Which year does Abu Ubayd give for Salman's death?", a: "The year 36", wrong: ["The year 11", "The year 60", "The year 100"], why: "Abu Ubayd and others said he died in the year 36 in al-Mada'in." },
+        { q: "Adh-Dhahabi accepts the story that Salman lived 250 years.", tf: false, source: siyar(1, 556, "Salman al-Farisi", "Adh-Dhahabi says: I wrote in my big history that he lived 250 years, but now I do not accept that or call it sound. Salman seems to have been in his seventies or eighties.", "وأنا الساعة لا أرتضي ذلك، ولا أصححه"), why: "I do not accept that now, nor call it sound, adh-Dhahabi says." }
       ]
     }
   ]
