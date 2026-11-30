@@ -2132,5 +2132,833 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Amwas, adh-Dhahabi says, lies between ar-Ramlah and which city?", "Between ar-Ramlah and Damascus", "Between ar-Ramlah and Gaza", "Between ar-Ramlah and Hims"],
     superHard: ["Where is Amwas, whose name the plague of Abu Ubaydah's death carries?", "Near Baghdad", "On the Nile", "In the Hijaz"],
     extreme: ["Adh-Dhahabi places Amwas, of the great plague, where?", "Near Aleppo", "Near Kufa", "Near Madinah"]
+  },
+  // Abdullah ibn Mas'ud. His life in order: Siyar A'lam an-Nubala 1/461-500 and the hadith books.
+  // Siyar 1/461-463: his family and looks.
+  "In Makkah, Ibn Mas'ud was the ally of which clan?": {
+    answer: "Banu Zuhrah",
+    harder: ["Siyar 1/461: adh-Dhahabi calls Ibn Mas'ud the ally of whom?", "Banu Taym", "Banu Adi", "Banu Asad"],
+    expert: ["Halifu Bani ____: whose ally was Ibn Mas'ud?", "Banu Hashim", "Banu Makhzum", "Banu Sahm"],
+    superHard: ["Not of Quraysh by birth, Ibn Mas'ud was tied by alliance to which clan of it?", "Banu Umayyah", "Banu Nawfal", "Banu Jumah"],
+    extreme: ["His mother's clan was also the clan he was allied to. Which?", "Banu Abd ad-Dar", "Banu Amir", "Banu Abd Shams"]
+  },
+  "Who gave Ibn Mas'ud the kunya Abu Abd ar-Rahman?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Siyar 1/462: Kannani ____ Aba Abd ar-Rahman: who?", "Abu Bakr", "My father", "Umar"],
+    expert: ["Before any child was born to him, who named Ibn Mas'ud Abu Abd ar-Rahman?", "His mother", "Az-Zubayr", "His uncle"],
+    superHard: ["A kunya usually comes from a son. Who gave Ibn Mas'ud his before he had one?", "His tribe", "Uthman", "Sa'd ibn Abi Waqqas"],
+    extreme: ["Alqamah reports who named Ibn Mas'ud Abu Abd ar-Rahman, child or no child?", "Hamzah", "Khadijah", "Al-Abbas"]
+  },
+  "What was Ibn Mas'ud's mother called?": {
+    answer: "Umm Abd",
+    harder: ["Siyar 1/462: Ibn Sa'd names Ibn Mas'ud's mother as whom?", "Umm Ayman", "Umm Sulaym", "Umm Habibah"],
+    expert: ["Ummuhu: hiya ____ bint Abd Wudd: who?", "Umm Hani", "Umm Ruman", "Umm Kulthum"],
+    superHard: ["People called him by his mother: Ibn ____. Fill in her name.", "Umm Salamah", "Umm Haram", "Umm Amarah"],
+    extreme: ["Of Banu Zuhrah, she was daughter of Abd Wudd. Who was she?", "Umm Atiyyah", "Umm Shurayk", "Umm al-Fadl"]
+  },
+  "What was Ibn Mas'ud in charge of at Yarmuk?": {
+    answer: "The spoils",
+    harder: ["Siyar 1/461: on the day of Yarmuk, Ibn Mas'ud was over what?", "The left wing", "The archers", "The camp guard"],
+    expert: ["Wa kana yawm al-Yarmuk ala an-____: over what?", "The horsemen", "The banners", "The prisoners"],
+    superHard: ["At the great battle in Sham, Ibn Mas'ud was trusted with what?", "The water", "The right wing", "The scouts"],
+    extreme: ["In Abu Ubaydah's army at Yarmuk, Ibn Mas'ud's task was what?", "Leading the prayer", "Carrying the flag", "Writing the letters"]
+  },
+  "Ibn Mas'ud made both hijrahs and was at Badr.": {
+    answer: "True",
+    harder: "Siyar 1/461: adh-Dhahabi says Ibn Mas'ud was at Badr and made the two hijrahs.",
+    expert: "Shahida Badran wa hajara al-hijratayn: adh-Dhahabi says this of Ibn Mas'ud.",
+    superHard: "Ibn Mas'ud went to Abyssinia and Madinah both, and fought at Badr.",
+    extreme: "Adh-Dhahabi counts Ibn Mas'ud a man of Badr and of the two hijrahs."
+  },
+  "How does Ubaydullah describe Ibn Mas'ud's build?": {
+    answer: "Thin and short",
+    harder: ["Siyar 1/462: Ubaydullah ibn Abdullah says Abdullah was what kind of man?", "Tall and thin", "Short and heavy", "Broad and tall"],
+    expert: ["Kana Abdullah rajulan nahifan, qasiran: what does it mean?", "Strong and tall", "Plump and short", "Big and broad"],
+    superHard: ["Seated men could nearly hide him. How does Ubaydullah describe him?", "Of middle height", "Tall and lean", "Heavy and broad"],
+    extreme: ["Qays saw him light of flesh. What else does Ubaydullah say of his build?", "Large and tall", "Fat and short", "Tall with long legs"]
+  },
+  "What did Ibn Mas'ud do with his gray hair?": {
+    answer: "Left it as it was",
+    harder: ["Siyar 1/462: what did Ubaydullah say of Ibn Mas'ud's gray hair?", "Dyed it yellow", "Dyed it with henna", "Hid it under a cloth"],
+    expert: ["Wa kana la yughayyiru shaybahu: what does it mean?", "Dyed it black", "Shaved it off", "Cut it short"],
+    superHard: ["Many dyed their gray with henna. What did Ibn Mas'ud do?", "Dyed it red", "Plucked it out", "Dyed it with saffron"],
+    extreme: ["Unlike Abu Ubaydah, who used henna, Ibn Mas'ud's gray hair was what?", "Dyed every Friday", "Dyed with katam", "Shaved at Hajj"]
+  },
+  "Adh-Dhahabi counts Ibn Mas'ud among which scholars?": {
+    answer: "The clever ones",
+    harder: ["Siyar 1/462: kana ma'dudan fi ____ al-ulama: among which?", "The old ones", "The poets", "The quiet ones"],
+    expert: ["Ibrahim called him gentle and sharp. Adh-Dhahabi counts him among which scholars?", "The slow ones", "The traders", "The rich ones"],
+    superHard: ["Adhkiya al-ulama: what kind of scholars are these?", "The strict ones", "The young ones", "The travelling ones"],
+    extreme: ["Gentle and quick-witted, Ibn Mas'ud is placed by adh-Dhahabi among whom?", "The judges only", "The reciters only", "The writers only"]
+  },
+  "His freed man said Ibn Mas'ud wore fine white clothes and smelled good.": {
+    answer: "True",
+    harder: "Siyar 1/463: Nuwayfi says Ibn Mas'ud wore the finest white clothes and had the best scent.",
+    expert: "Min ajwad an-nasi thawban abyad: Nuwayfi says this of Ibn Mas'ud.",
+    superHard: "Ibn Mas'ud kept clean white clothes and a good scent, says his freed man.",
+    extreme: "Nuwayfi, who served him, praised Ibn Mas'ud's white clothes and scent."
+  },
+  // Siyar 1/464-466: the young shepherd becomes a Muslim.
+  "Why did young Ibn Mas'ud first say he could not give milk?": {
+    answer: "He was trusted with the sheep",
+    harder: ["Siyar 1/465: na'am, wa lakinni mu'taman: why no milk?", "The sheep were sick", "The owner was near", "It was night"],
+    expert: ["Herding for Uqbah, what kept the boy from giving milk away?", "He feared a beating", "The milk was counted", "He had none left"],
+    superHard: ["Asked for milk, the shepherd boy said yes, but what?", "The sheep are dry", "I am fasting", "It is sold"],
+    extreme: ["Honest even before Islam: what did the boy say of Uqbah's sheep?", "They are mine to give", "They are too young", "They have no milk today"]
+  },
+  "Which ewe did the Prophet ﷺ ask for?": {
+    answer: "One no male had covered",
+    harder: ["Siyar 1/465: shatun lam yanzu alayha al-fahl: which ewe?", "The oldest one", "The one with twins", "The biggest one"],
+    expert: ["With no milk to take, he ﷺ asked the boy for what kind of ewe?", "The fattest one", "A sick one", "One with a lamb"],
+    superHard: ["Which ewe could give no milk at all, yet gave milk at his ﷺ touch?", "A lost one", "A black one", "A stolen one"],
+    extreme: ["Ibn Mas'ud brought a ewe that should have had no milk. Which?", "One just sold", "One that had a lamb", "One with a hurt leg"]
+  },
+  "After drinking, what did he ﷺ tell the udder?": {
+    answer: "Shrink back",
+    harder: ["Siyar 1/465: thumma qala lid-dar': ____: what?", "Grow", "Be blessed", "Fill up"],
+    expert: ["Uqlus: what did he ﷺ tell the udder?", "Give more", "Stay full", "Dry for good"],
+    superHard: ["He ﷺ drank and gave Abu Bakr. Then he spoke to the udder: what?", "Be full for the boy", "Wait for evening", "Give to the poor"],
+    extreme: ["The udder obeyed and went back as it was. What had he ﷺ said?", "Pour", "Be still", "Rise"]
+  },
+  "What did Ibn Mas'ud ask when he came again?": {
+    answer: "Teach me this saying",
+    harder: ["Siyar 1/465: allimni min hadha al-qawl: what did he ask?", "Give me a ewe", "Take me to Madinah", "Tell me your name"],
+    expert: ["Back to the Prophet ﷺ after the milk, what did the boy ask?", "Make me rich", "Make me a leader", "Pray for my sheep"],
+    superHard: ["What made him say: you are a little boy who is taught?", "He asked for milk", "He brought a ewe", "He herded well"],
+    extreme: ["The first thing the shepherd asked to learn was what?", "How to herd", "How to trade", "How to fight"]
+  },
+  "He ﷺ wiped Ibn Mas'ud's head and prayed for mercy on him.": {
+    answer: "True",
+    harder: "Siyar 1/465: he ﷺ wiped Ibn Mas'ud's head and said: may Allah have mercy on you.",
+    expert: "Fa-masaha ra'si wa qala: yarhamukallah: Ibn Mas'ud says this.",
+    superHard: "The shepherd boy's head was wiped by him ﷺ, with a prayer for mercy.",
+    extreme: "Ibn Mas'ud's first lesson came with a hand on his head and a dua for mercy."
+  },
+  "Ibn Ishaq says Ibn Mas'ud became Muslim after how many people?": {
+    answer: "Twenty-two",
+    harder: ["Siyar 1/464: Ibn Ishaq: aslama ibn Mas'ud ba'd ithnayn wa ishrin: after how many?", "Twelve", "Thirty-two", "Fifty"],
+    expert: ["Ba'da ithnayn wa ishrina nafsan: after how many?", "Two", "Twenty", "Forty"],
+    superHard: ["He saw himself the sixth of six, yet Ibn Ishaq counts him after how many?", "Six", "Ten", "Sixty"],
+    extreme: ["Ibn Ishaq counts how many people as Muslim before Ibn Mas'ud?", "Seventy", "Eleven", "Thirty"]
+  },
+  "Yazid ibn Ruman says Ibn Mas'ud became Muslim before what?": {
+    answer: "The Prophet ﷺ entered Dar al-Arqam",
+    harder: ["Siyar 1/464: qabla dukhul an-nabiyy ﷺ ____: before what?", "The first revelation", "The Night Journey", "The boycott"],
+    expert: ["Qabla dukhul an-nabiyy ﷺ dar al-____: before what?", "Umar became Muslim", "Hamzah became Muslim", "Abu Talib died"],
+    superHard: ["Before the Muslims began to meet in secret in one house, Ibn Mas'ud was Muslim. Which house?", "The hijrah to Madinah", "The Treaty of Hudaybiyah", "The Battle of Uhud"],
+    extreme: ["Yazid ibn Ruman dates Ibn Mas'ud's Islam by which early event?", "The first hijrah to Abyssinia", "The pledge of Aqabah", "The death of Khadijah"]
+  },
+  "Ibn Mas'ud was one of the last people of Makkah to become Muslim.": {
+    answer: "False",
+    harder: "Siyar 1/464: Ibn Mas'ud was among the last of Makkah to accept Islam.",
+    expert: "Ibn Mas'ud became Muslim only when Makkah was opened.",
+    superHard: "Ibn Mas'ud, sixth of six, was among the latecomers to Islam.",
+    extreme: "Ibn Mas'ud came to Islam after Dar al-Arqam had long been used."
+  },
+  "What did the idolaters ask the Prophet ﷺ to do with the six?": {
+    answer: "Drive them away",
+    harder: ["Siyar 1/466: utrud ha'ula'i ank: what did they ask?", "Seat them at the back", "Give them gold", "Send them to Yathrib"],
+    expert: ["So they do not dare against us, said Quraysh. What did they want done with the six?", "Make them leaders", "Free them", "Feed them"],
+    superHard: ["The chiefs would sit with him ﷺ only if what happened to Ibn Mas'ud and the others?", "They were made slaves", "They were made judges", "They were sent to Ta'if"],
+    extreme: ["What did Quraysh ask him ﷺ to do with the weak six, Sa'd among them?", "Teach them apart", "Marry them in", "Put them in charge"]
+  },
+  "Who reported it, being one of the six?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 1/466: who says: we were six with the Messenger of Allah ﷺ?", "Sa'id ibn Zayd", "Az-Zubayr", "Talhah"],
+    expert: ["Kunna ma'a rasulillah ﷺ wa nahnu sittah: who said it?", "Khabbab", "Suhayb", "Ammar"],
+    superHard: ["One of the six, a man who later opened Iraq, told this story. Who?", "Khalid ibn al-Walid", "Abu Ubaydah", "Amr ibn al-As"],
+    extreme: ["Who named himself, Ibn Mas'ud and a man of Hudhayl among the six?", "Abdur-Rahman ibn Awf", "Mus'ab ibn Umayr", "Uthman ibn Maz'un"]
+  },
+  "What did Allah reveal about them?": {
+    answer: "Do not drive away those who call upon their Lord",
+    harder: ["Siyar 1/466: wa la tatrud: what did Allah reveal?", "Sit with the chiefs first", "Leave the weak to themselves", "Speak only to the rich"],
+    expert: ["Wa la tatrud alladhina yad'una rabbahum: what does it say?", "Do not speak to those who mock", "Do not sit with the chiefs", "Do not leave Makkah"],
+    superHard: ["Allah answered Quraysh's demand about the six with which words?", "Give the chiefs the best seats", "Teach the poor at night", "Turn away from the ignorant"],
+    extreme: ["Morning and evening they call upon their Lord. What did Allah command about them?", "Do not argue with them", "Do not let them pray aloud", "Do not take their charity"]
+  },
+  "Do not drive away those who call on their Lord: in which surah?": {
+    answer: "Al-An'am",
+    harder: ["Siyar 1/466: the ayah about the six is 6:52. Which surah?", "Al-A'raf", "Yunus", "Hud"],
+    expert: ["Al-____, ayah 52: which surah?", "Al-Isra", "Al-Hijr", "Al-Ma'idah"],
+    superHard: ["The surah named after cattle holds the ayah about the six. Which?", "Al-Baqarah", "An-Nahl", "Al-Anfal"],
+    extreme: ["Surah 6, a Makkan surah, holds 6:52. Its name?", "Al-Mu'minun", "Ar-Ra'd", "Ibrahim"]
+  },
+  // Bukhari 240, 1199, 3869, Muslim 450: the Makkah years.
+  "Where was the Prophet ﷺ praying when this happened?": {
+    answer: "At the Ka'bah",
+    harder: ["Bukhari 240: where was he ﷺ in prostration when the entrails were put on him?", "At Safa", "In Dar al-Arqam", "In the valley of Mina"],
+    expert: ["Abu Jahl sat with his men nearby. Where was he ﷺ praying?", "In his house", "At the cave of Hira", "At Quba"],
+    superHard: ["Quraysh thought duas made in this place were answered. Where was he ﷺ praying?", "At Arafah", "In Ta'if", "At Badr"],
+    extreme: ["Ibn Mas'ud watched from close by. Where was he ﷺ when he prostrated?", "At the well of Zamzam only", "On Mount Abu Qubays", "In the market of Ukaz"]
+  },
+  "Why could Ibn Mas'ud not stop them?": {
+    answer: "He had no people to defend him",
+    harder: ["Bukhari 240: why, Ibn Mas'ud says, could he not help?", "He had no sword", "He had no horse", "He had no shield"],
+    expert: ["I was watching but could not do any thing. Why, in his words?", "He was too young to see", "He was far away", "He was afraid of Abu Jahl alone"],
+    superHard: ["An ally of Banu Zuhrah, not of Quraysh by blood: why could he do nothing?", "He was praying himself", "He did not care", "He was told to wait"],
+    extreme: ["An outsider in Makkah, why could Ibn Mas'ud do nothing that day?", "He had no wealth", "He had no letter from the chiefs", "He had nowhere to hide"]
+  },
+  "Who came and threw it off his ﷺ back?": {
+    answer: "Fatimah",
+    harder: ["Bukhari 240: who came and threw the entrails off his ﷺ back?", "Zaynab", "Ruqayyah", "Umm Kulthum"],
+    expert: ["He ﷺ did not lift his head until whom came?", "Abu Talib", "Abu Bakr", "Hamzah"],
+    superHard: ["His young daughter cleared it while the men laughed. Which daughter?", "Khadijah", "Umm Ayman", "Asma"],
+    extreme: ["Who freed him ﷺ while he stayed in prostration?", "Ibn Mas'ud himself", "Al-Abbas", "Zayd ibn Harithah"]
+  },
+  "Ibn Mas'ud later saw those men dead in the well of Badr.": {
+    answer: "True",
+    harder: "Bukhari 240: Ibn Mas'ud swore he saw the men he ﷺ named dead in the well of Badr.",
+    expert: "Those who laughed at the Ka'bah ended in the Qalib of Badr, Ibn Mas'ud says.",
+    superHard: "The men he ﷺ prayed against, Ibn Mas'ud saw lying in the well at Badr.",
+    extreme: "Ibn Mas'ud saw the end of Abu Jahl's men at Badr with his own eyes."
+  },
+  "Back from an-Najashi, what changed when they greeted him ﷺ in prayer?": {
+    answer: "He no longer answered",
+    harder: ["Bukhari 1199: when they came back from an-Najashi, how did he ﷺ answer their greeting in prayer?", "He answered by voice", "He nodded and smiled", "He stopped the prayer"],
+    expert: ["Before Abyssinia he ﷺ answered greetings in prayer. After?", "He answered aloud", "He moved his hand", "He made it shorter"],
+    superHard: ["Lam yarudda alayna: what does Ibn Mas'ud mean?", "He answered us", "He sent us away", "He was not there"],
+    extreme: ["What was new in the prayer when the Abyssinia men returned?", "They could talk in it", "They prayed four not two", "They faced Makkah"]
+  },
+  "Why did he ﷺ not answer during the prayer?": {
+    answer: "The prayer keeps one busy",
+    harder: ["Bukhari 1199: what reason did he ﷺ give after the prayer?", "He was tired", "He had not heard", "It was a new rule from Umar"],
+    expert: ["Inna fis-salati la-shughlan: what does it mean?", "Greet only after Fajr", "The prayer is short", "Speak only to the imam"],
+    superHard: ["Why is a greeting not answered by voice in the prayer, he ﷺ said?", "Greeting is not allowed", "The angels answer", "It breaks the wudu"],
+    extreme: ["He ﷺ explained it after the prayer to Ibn Mas'ud. What did he say?", "You came too late", "I was upset with you", "Abyssinia changed you"]
+  },
+  "Musa ibn Uqbah says Ibn Mas'ud came back to Makkah from which hijrah?": {
+    answer: "The first hijrah to Abyssinia",
+    harder: ["Siyar 1/467: Musa ibn Uqbah names Ibn Mas'ud among those back from where?", "The second hijrah to Abyssinia", "The hijrah to Madinah", "The trip to Ta'if"],
+    expert: ["Min muhajirat al-Habashah al-hijrah al-ula: from where?", "The trade to Sham", "The hijrah to Yathrib", "The march to Badr"],
+    superHard: ["Before Madinah, Ibn Mas'ud had already left Makkah once. To where?", "Yemen", "Iraq", "Bahrain"],
+    extreme: ["Ibn Mas'ud made two hijrahs. Which came first?", "The hijrah to Madinah", "The hijrah to Khaybar", "The hijrah to Ta'if"]
+  },
+  "After coming back, Ibn Mas'ud later made the hijrah to Madinah.": {
+    answer: "True",
+    harder: "Siyar 1/467: Musa ibn Uqbah says Ibn Mas'ud came back from Abyssinia, then went to Madinah.",
+    expert: "Thumma hajara ilal-Madinah: Musa ibn Uqbah says this of Ibn Mas'ud.",
+    superHard: "Ibn Mas'ud's road went Makkah, Abyssinia, Makkah, then Madinah.",
+    extreme: "Back from the first hijrah, Ibn Mas'ud made a second hijrah, to Madinah."
+  },
+  "Where was Ibn Mas'ud with him ﷺ when the moon split?": {
+    answer: "Mina",
+    harder: ["Bukhari 3869: where were they when the moon split?", "Arafah", "Muzdalifah", "Quba"],
+    expert: ["Wa nahnu ma'a an-nabiyy ﷺ bi-____: where?", "Badr", "Hunayn", "Uhud"],
+    superHard: ["The moon split in the valley of the stoning. Where were they?", "Ta'if", "Tabuk", "Hira"],
+    extreme: ["Ibn Mas'ud saw the moon split while with him ﷺ near Makkah. Where?", "Madinah", "Khaybar", "Jerusalem"]
+  },
+  "What did he ﷺ tell those at Mina as the moon split?": {
+    answer: "Be witnesses",
+    harder: ["Bukhari 3869: as the moon split, what did he ﷺ say?", "Look away", "Pray now", "Go home"],
+    expert: ["Ishhadu: what did he ﷺ say?", "Be silent", "Be afraid", "Be quick"],
+    superHard: ["He ﷺ called on those at Mina to do what about the split moon?", "Hide it", "Forget it", "Count it"],
+    extreme: ["The sign was for all to see. What did he ﷺ tell them?", "Ask no questions", "Tell no one", "Write it down"]
+  },
+  "Where did a piece of the moon go?": {
+    answer: "Toward the mountain",
+    harder: ["Bukhari 3869: after the split, where did one piece go?", "Toward the sea", "Toward Madinah", "Toward the Ka'bah"],
+    expert: ["Then a piece of the moon went where, says Ibn Mas'ud?", "Into the clouds", "Down to Mina", "Behind the sun"],
+    superHard: ["One half stayed, one half moved. Toward what did it move?", "The valley", "The desert", "The east"],
+    extreme: ["Ibn Mas'ud saw one part of the split moon go where?", "Into the well", "Over Ta'if", "Toward Sham"]
+  },
+  "Ibn Mas'ud saw the moon split with his own eyes.": {
+    answer: "True",
+    harder: "Bukhari 3869: Ibn Mas'ud was with him ﷺ at Mina when the moon split.",
+    expert: "The splitting of the moon is told by Ibn Mas'ud as one who was there.",
+    superHard: "Ibn Mas'ud was a witness of the split moon, not one who only heard of it.",
+    extreme: "Ibn Mas'ud saw the moon split while standing with the Prophet ﷺ."
+  },
+  "Was Ibn Mas'ud with him ﷺ on the night of the jinn?": {
+    answer: "No, they had lost him",
+    harder: ["Muslim 450: Alqamah asked if Ibn Mas'ud was with him ﷺ that night. The answer?", "Yes, he waited outside", "Yes, he walked with him", "No, he was asleep at home"],
+    expert: ["Was any of you with him ﷺ on the night of the jinn, Ibn Mas'ud said?", "Yes, all of us", "Only Abu Bakr", "Only Zayd"],
+    superHard: ["They searched the valleys and hills that night. Was Ibn Mas'ud with him ﷺ?", "Yes, beside him", "Yes, he led the way", "No, he was ill"],
+    extreme: ["Close to him ﷺ in Makkah, was Ibn Mas'ud there when he met the jinn?", "No, he was sent to Abyssinia", "Yes, he held the lamp", "Yes, he recited with him"]
+  },
+  "How did they spend that night, Ibn Mas'ud said?": {
+    answer: "The worst night people could spend",
+    harder: ["Muslim 450: what does Ibn Mas'ud say of the night they lost him ﷺ?", "A night of joy", "A night of rest", "A long night of prayer"],
+    expert: ["Bitna bi-sharri laylatin bata biha qawm: what does it mean?", "We had a quiet night", "We slept early", "We feasted all night"],
+    superHard: ["Fearing he ﷺ was taken or killed, how did they spend that night?", "Calmly", "In a battle", "Asleep"],
+    extreme: ["They feared he had been taken away. Ibn Mas'ud calls that night what?", "A blessed night", "A short night", "An ordinary night"]
+  },
+  "From which side did he ﷺ come at dawn?": {
+    answer: "From near Hira",
+    harder: ["Muslim 450: at dawn, from which side did they see him ﷺ coming?", "From Safa", "From Arafah", "From Thawr"],
+    expert: ["Ja'a min qibali Hira: from where?", "From Mina", "From the Ka'bah", "From Ta'if"],
+    superHard: ["He ﷺ came back at dawn from the side of which mountain?", "Uhud", "Abu Qubays", "Sinai"],
+    extreme: ["The mountain where revelation began: from its side he ﷺ came at dawn. Which?", "Thawr", "Ar-Rumah", "Sal'"]
+  },
+  "Why had he ﷺ gone that night?": {
+    answer: "To recite the Quran to the jinn",
+    harder: ["Muslim 450: why did he ﷺ go with the caller that night?", "To talk with Quraysh", "To pray with the angels", "To take a pledge from Yathrib"],
+    expert: ["Ataani da'i al-jinn: why did he ﷺ go?", "To meet a caravan", "To fight the jinn", "To see the stars"],
+    superHard: ["He ﷺ showed them traces of the jinn's fires. Why had he gone?", "To hide from Quraysh", "To pray alone", "To meet Waraqah"],
+    extreme: ["Why did he ﷺ go out with the caller of the jinn?", "To see their lands", "To ask their help", "To warn Quraysh"]
+  },
+  "What did he ﷺ say not to clean oneself with?": {
+    answer: "Bones and dung",
+    harder: ["Muslim 450: what must not be used for istinja, he ﷺ said?", "Stones and earth", "Water and leaves", "Sand and cloth"],
+    expert: ["Fa-la tastanju bihima: with which two things?", "Wood and grass", "Cloth and paper", "Snow and water"],
+    superHard: ["They are the food of your brothers. What are they?", "Dates and bread", "Milk and honey", "Grass and seeds"],
+    extreme: ["The jinn's provision, and their animals' fodder. What are they?", "Stones and sticks", "Leaves and twigs", "Salt and sand"]
+  },
+  // Siyar 1/467-470 and Muslim 2169: close to the Prophet ﷺ.
+  "Whom did he ﷺ make Ibn Mas'ud's brother in faith?": {
+    answer: "Az-Zubayr ibn al-Awwam",
+    harder: ["Siyar 1/467: Abu Dawud reports Ibn Mas'ud was made brother to whom?", "Sa'd ibn Mu'adh", "Abu Talhah", "Talhah ibn Ubaydullah"],
+    expert: ["Akha bayna ____ wa-bni Mas'ud: who?", "Abu Bakr", "Uthman ibn Maz'un", "Salman"],
+    superHard: ["The Prophet's ﷺ cousin, later trusted with Ibn Mas'ud's will, was his brother. Who?", "Hamzah", "Ja'far ibn Abi Talib", "Abdur-Rahman ibn Awf"],
+    extreme: ["Anas, then Ibn Abbas, report Ibn Mas'ud's brother in faith. Who was he?", "Mu'adh ibn Jabal", "Ubayy ibn Ka'b", "Mus'ab ibn Umayr"]
+  },
+  "What were most of the pairs he ﷺ made, says adh-Dhahabi?": {
+    answer: "A Muhajir with an Ansari",
+    harder: ["Siyar 1/467: adh-Dhahabi says most brother pairs were what?", "Two Muhajirun", "Two Ansar", "Two of one clan"],
+    expert: ["Aktharu man akha bayna-hum: what were they mostly?", "Father and son", "Freed man and master", "Two from Yemen"],
+    superHard: ["Az-Zubayr and Ibn Mas'ud were both of Makkah. Most other pairs joined whom?", "Two cousins", "An Arab with a Persian", "A rich man with a poor man"],
+    extreme: ["Adh-Dhahabi notes the Zubayr pair was unusual. Why? Most pairs were what?", "Two Makkans", "Two men of Banu Zuhrah", "Two reciters"]
+  },
+  "Az-Zubayr and Ibn Mas'ud were both Muhajirun from Makkah.": {
+    answer: "True",
+    harder: "Siyar 1/467: Ibn Mas'ud's brother in faith, az-Zubayr, was also of the Muhajirun.",
+    expert: "Ibn Mas'ud and az-Zubayr were a pair from Makkah, not a Muhajir with an Ansari.",
+    superHard: "Both az-Zubayr and Ibn Mas'ud had made the hijrah from Makkah.",
+    extreme: "The Zubayr and Ibn Mas'ud pair joined two Makkans, unlike most pairs."
+  },
+  "What was Ibn Mas'ud's sign that he could come in?": {
+    answer: "The curtain raised",
+    harder: ["Muslim 2169: what was the sign of Ibn Mas'ud's permission to enter?", "A call from inside", "The door left open", "A servant at the door"],
+    expert: ["Idhnuka alayya an yurfa'a al-____: what is raised?", "The lamp", "The flag", "The voice"],
+    superHard: ["No knocking needed. What told Ibn Mas'ud he could come in?", "A light at the window", "Bilal's call", "A sign from Aishah"],
+    extreme: ["His permission to enter was a raised curtain, or what else?", "A clap of hands", "The adhan", "A word from Anas"]
+  },
+  "Until when did this permission last?": {
+    answer: "Until he ﷺ forbade him",
+    harder: ["Muslim 2169: hatta anhak: until when?", "Until the hijrah", "Until he grew up", "Until Ramadan"],
+    expert: ["Hatta anhak: until when could Ibn Mas'ud come in?", "Until Badr", "For one year", "Until he married"],
+    superHard: ["The curtain was his sign of permission. How long did that hold?", "Only at night", "Only on journeys", "Until Umar came"],
+    extreme: ["Ibn Mas'ud's open permission had no set end. When would it stop?", "When he was told to knock", "When the house was full", "At sunset"]
+  },
+  "Ibn Mas'ud had to ask each time before coming in.": {
+    answer: "False",
+    harder: "Muslim 2169: Ibn Mas'ud had to ask permission every time before entering.",
+    expert: "Ibn Mas'ud waited at the door like any visitor, every time.",
+    superHard: "Ibn Mas'ud could never come in unless called by name.",
+    extreme: "Ibn Mas'ud had no standing permission to enter his ﷺ house."
+  },
+  "Ibn Mas'ud was called the keeper of his ﷺ sawad. What does it mean?": {
+    answer: "His secret",
+    harder: ["Siyar 1/469: sahib sawad rasulillah: what is the sawad?", "His shield", "His tent", "His flag"],
+    expert: ["As-sawad: as-sirar: what is it?", "His horse", "His cloak", "His purse"],
+    superHard: ["Adh-Dhahabi explains sawad as private talk. So what did Ibn Mas'ud keep?", "His sandals only", "His letters", "His treasury"],
+    extreme: ["Keeper of the sawad, of the pillow, of the siwak: the first means what?", "His seat", "His army", "His water"]
+  },
+  "What did Ibn Mas'ud carry as he walked ahead of him ﷺ?": {
+    answer: "The staff",
+    harder: ["Siyar 1/469: walking ahead of him ﷺ, Ibn Mas'ud held what?", "A torch", "A banner", "A spear"],
+    expert: ["Yamshi amamahu bil-____: with what?", "Sword", "Lamp", "Shield"],
+    superHard: ["At the sitting place, Ibn Mas'ud gave him ﷺ back what?", "A cup", "A cloak", "A mat"],
+    extreme: ["Al-Qasim says he went into the room ahead of him ﷺ with what?", "The water jug", "The pillow", "A lamp"]
+  },
+  "At the sitting place, where did he keep the sandals?": {
+    answer: "In his arm",
+    harder: ["Siyar 1/469: when he ﷺ sat, where did Ibn Mas'ud put the sandals?", "At the door", "Under the mat", "In a bag"],
+    expert: ["Fa-adkhalahuma fi dhira'ih: where?", "On his head", "In the window", "Beside the staff"],
+    superHard: ["He took off his ﷺ sandals and held them where?", "On a shelf", "In his lap", "Behind him"],
+    extreme: ["Ready to put them back on him ﷺ, where did Ibn Mas'ud hold the sandals?", "With Bilal", "In the corner", "Outside the house"]
+  },
+  "Besides the sandals, what else did he look after?": {
+    answer: "His siwak, pillow and water",
+    harder: ["Siyar 1/469: Ubaydullah names what Ibn Mas'ud kept for him ﷺ on journeys?", "His sword, shield and bow", "His camel and saddle", "His books and pens"],
+    expert: ["Wisaduhu wa siwakuhu wa tahuruhu: what are these?", "His tent, lamp and rope", "His food, dates and milk", "His robe, turban and belt"],
+    superHard: ["On journeys, Ibn Mas'ud kept which things for him ﷺ?", "His treasury", "His letters", "His banners"],
+    extreme: ["Keeper of the pillow, the siwak and the water jug: which items?", "His armor and helmet", "His horse and spear", "His ring and seal"]
+  },
+  "Abu ad-Darda called Ibn Mas'ud the keeper of the sandals and pillow.": {
+    answer: "True",
+    harder: "Siyar 1/495: Abu ad-Darda called Ibn Umm Abd the keeper of the sandals, pillow and water jug.",
+    expert: "Sahib an-na'layn wal-wisad wal-mithara: Abu ad-Darda says this of Ibn Mas'ud.",
+    superHard: "Abu ad-Darda asked Alqamah: is not the keeper of the sandals among you in Kufa?",
+    extreme: "In Sham, Abu ad-Darda named Ibn Mas'ud by the things he kept for him ﷺ."
+  },
+  // Bukhari 3962, Siyar 1/478 and Muslim 2459: Badr and after.
+  "Who went to see what had happened to Abu Jahl?": {
+    answer: "Ibn Mas'ud",
+    harder: ["Bukhari 3962: who went to see what had happened to Abu Jahl?", "Zayd ibn Harithah", "Bilal", "Ammar"],
+    expert: ["Fa-ntalaqa ____ fa-wajadahu: who went?", "Abu Ubaydah", "Az-Zubayr", "Sa'd"],
+    superHard: ["The one who once could not help at the Ka'bah stood over Abu Jahl. Who?", "Khabbab", "Suhayb", "Mus'ab"],
+    extreme: ["Anas says one man went out to find Abu Jahl after Badr. Who?", "Anas himself", "Abu Talhah", "Usamah"]
+  },
+  "Who had struck Abu Jahl down?": {
+    answer: "The two sons of Afra",
+    harder: ["Bukhari 3962: whom did Ibn Mas'ud find had struck Abu Jahl?", "Two men of Aws", "Hamzah and Ubaydah", "Az-Zubayr and Talhah"],
+    expert: ["Ibna ____ qad darabahu: who?", "Ibna Rabi'ah", "Ibna Harithah", "Ibna Jahsh"],
+    superHard: ["Two young Ansar, named after their mother, struck him. Who?", "The two sons of Umm Sulaym", "The two sons of Hind", "The two sons of Asma"],
+    extreme: ["Before Ibn Mas'ud came, who had already struck Abu Jahl?", "Bilal and Ammar", "Abu Bakr and Umar", "Khalid and Amr"]
+  },
+  "Who asked who would go and see?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Bukhari 3962: man yanzuru ma sana'a Abu Jahl: who asked?", "Umar", "Abu Bakr", "Hamzah"],
+    expert: ["After Badr, who wanted to know what had become of Abu Jahl?", "Sa'd ibn Mu'adh", "Ibn Mas'ud", "Anas"],
+    superHard: ["Who sent Ibn Mas'ud's eyes to look for Abu Jahl?", "Abu Ubaydah", "Az-Zubayr", "Talhah"],
+    extreme: ["Anas reports the question: who will go and see? Whose question?", "Bilal's", "Al-Miqdad's", "Mus'ab's"]
+  },
+  "Ibn Mas'ud took Abu Jahl by the beard and asked: are you Abu Jahl?": {
+    answer: "True",
+    harder: "Bukhari 3962: Ibn Mas'ud took Abu Jahl by the beard and asked: are you Abu Jahl?",
+    expert: "Anta Abu Jahl? Ibn Mas'ud asked, holding his beard.",
+    superHard: "The man who could not help at the Ka'bah held Abu Jahl's beard at Badr.",
+    extreme: "At Badr, Ibn Mas'ud stood over the chief of Quraysh and held his beard."
+  },
+  "Why had Ibn Mas'ud climbed the tree?": {
+    answer: "To bring him ﷺ something",
+    harder: ["Siyar 1/478: why did Ibn Mas'ud go up the tree?", "To keep watch", "To cut a branch for a staff", "To hide from the sun"],
+    expert: ["Fa-sa'ida shajaratan ya'tihi minha bi-shay': why?", "To call the adhan", "To pick fruit for himself", "To look for the enemy"],
+    superHard: ["He ﷺ gave Ibn Mas'ud a task at a tree. What was it?", "To sit in its shade", "To tie a camel to it", "To cut it down"],
+    extreme: ["Ibn Mas'ud's thin legs showed as he did what for him ﷺ?", "Ran a race", "Waded a river", "Rode a camel"]
+  },
+  "What made the Companions laugh?": {
+    answer: "His thin shins",
+    harder: ["Siyar 1/478: hamushatu saqayhi: what made them laugh?", "His big turban", "His short arms", "His slow climbing"],
+    expert: ["Diqqatu saqayhi: what did they laugh at?", "His torn cloak", "His fall", "His voice"],
+    superHard: ["Seeing him up the tree, what did the men laugh at?", "His white hair", "His bare feet", "His small hands"],
+    extreme: ["Ibn Mas'ud said shyly that his shins were thin. What made them laugh that day?", "His fear of heights", "His dark skin", "His old sandals"]
+  },
+  "His leg will be heavier in the Scale than what?": {
+    answer: "The mountain of Uhud",
+    harder: ["Siyar 1/478: athqalu fil-mizan yawm al-qiyamah min ____: what?", "Hira", "Thawr", "Sal'"],
+    expert: ["Than which mountain will Ibn Mas'ud's leg weigh more?", "The mountains of Makkah", "Abu Qubays", "Ar-Rumah"],
+    superHard: ["The mountain of the battle near Madinah: his leg outweighs it. Which?", "Mount Arafat", "Mount Sinai", "Mount Hira"],
+    extreme: ["Qurrah and Ali both report the same comparison. What is lighter than his leg?", "The Ka'bah", "The earth", "The sky"]
+  },
+  "In Allah's Scale, a man is weighed by the size of his body.": {
+    answer: "False",
+    harder: "Siyar 1/478: in the Scale, thin legs count for little, he ﷺ said.",
+    expert: "Ibn Mas'ud's thin leg weighs less in the Scale than a strong man's.",
+    superHard: "Thin shins mean a light weight on the Day of Resurrection.",
+    extreme: "A man's body size decides his weight in the Scale."
+  },
+  "What did he ﷺ tell Ibn Mas'ud about ayah 5:93?": {
+    answer: "You are one of them",
+    harder: ["Muslim 2459: when 5:93 came down, what did he ﷺ say to Ibn Mas'ud?", "Read it in the prayer", "Teach it to the Ansar", "Learn its tafsir"],
+    expert: ["Qila li: anta minhum: what does it mean?", "You must fear it", "You are not of them", "You will teach it"],
+    superHard: ["Those who believe and do good: what did he ﷺ say of Ibn Mas'ud and them?", "You will lead them", "You are below them", "Wait to be one of them"],
+    extreme: ["About the ayah on those who believe and do good, he ﷺ said what to Ibn Mas'ud?", "Be like them", "Write it for them", "Ask Allah for it"]
+  },
+  "Ayah 5:93 speaks of whom?": {
+    answer: "Those who believe and do good",
+    harder: ["Muslim 2459: laysa alal-ladhina amanu wa amilus-salihat: who?", "Those who fast", "Those who fight", "Those who give much"],
+    expert: ["Alladhina amanu wa amilus-salihat: who are they?", "Those who travel", "Those who repent late", "Those who are rich"],
+    superHard: ["No blame for what they ate before. On whom?", "The People of the Book", "The hypocrites", "Those who fled Badr"],
+    extreme: ["The ayah after the ban on wine says no blame is on whom?", "The traders of wine", "The ones who sold it", "Those who drank after"]
+  },
+  "Ayah 5:93 is in which surah?": {
+    answer: "Al-Ma'idah",
+    harder: ["Muslim 2459: surah 5, ayah 93. Which surah?", "An-Nisa", "Al-An'am", "Al-A'raf"],
+    expert: ["Al-____, ayah 93: which?", "Al-Baqarah", "Al-Anfal", "At-Tawbah"],
+    superHard: ["The surah of the table spread holds 5:93. Its name?", "Al-Hadid", "Al-Hajj", "An-Nur"],
+    extreme: ["The surah that forbids wine for good holds 5:93. Which?", "Aal Imran", "Al-Isra", "Muhammad"]
+  },
+  "The Prophet ﷺ counted Ibn Mas'ud among the believers who do good.": {
+    answer: "True",
+    harder: "Muslim 2459: he ﷺ told Ibn Mas'ud: you are one of them, about 5:93.",
+    expert: "Anta minhum: so he ﷺ said to Ibn Mas'ud about those who believe and do good.",
+    superHard: "Ibn Mas'ud was told he is one of those 5:93 speaks of.",
+    extreme: "The ayah on believers who do good was applied to Ibn Mas'ud by him ﷺ."
+  },
+  // Siyar 1/475, Bukhari 2478 and 5648: the last years with him ﷺ.
+  "What did he ﷺ keep saying as Ibn Mas'ud made dua?": {
+    answer: "Ask, it will be given",
+    harder: ["Siyar 1/475: as Abdullah made dua, what did he ﷺ keep saying?", "Say amin", "Be brief", "Ask for Paradise"],
+    expert: ["Sal tu'tah: what does it mean?", "Ask for forgiveness", "Ask your mother", "Ask after the prayer"],
+    superHard: ["Standing by with Abu Bakr and Umar, what did he ﷺ say over and over?", "Lower your voice", "Pray at home", "Finish the surah"],
+    extreme: ["Hearing the young reciter's dua at night, what did he ﷺ promise?", "It will be written", "Come to me in the morning", "Say it again tomorrow"]
+  },
+  "Which faith did Ibn Mas'ud ask Allah for?": {
+    answer: "Faith that does not turn back",
+    harder: ["Siyar 1/475: Ibn Mas'ud's dua began: I ask You faith that does what?", "Grows each day", "Moves mountains", "Knows the unseen"],
+    expert: ["Imanan la yartadd: what kind of faith?", "Faith that is hidden", "Faith of the first Muslims", "Faith with no fear"],
+    superHard: ["He asked for faith, bliss and company. Which faith?", "Faith that is rewarded", "Faith that wins wars", "Faith that is loud"],
+    extreme: ["The first of his three asks that night was faith of which kind?", "Faith of a scholar", "Faith with wealth", "Faith with no tests"]
+  },
+  "Whose company did he ask for in the highest Gardens?": {
+    answer: "The Prophet's ﷺ",
+    harder: ["Siyar 1/475: murafaqata ____ fi a'la jinan al-khuld: whose?", "The martyrs'", "Abu Bakr's", "Jibril's"],
+    expert: ["Bliss that does not end, and whose company in the highest Gardens?", "His family's", "The prophets'", "The Ansar's"],
+    superHard: ["His third ask: to be with whom in the highest Gardens of eternity?", "Umar's", "Ibrahim's", "His mother's"],
+    extreme: ["Ibn Mas'ud asked to be in the highest Gardens beside whom?", "The angels", "Musa", "Isa"]
+  },
+  "What did Umar tell Abu Bakr, who had brought the news first?": {
+    answer: "You are quick to good",
+    harder: ["Siyar 1/475: innaka la-sabbaqun bil-khayr: what did Umar say?", "You took my place", "You woke too early", "You love Ibn Mas'ud more"],
+    expert: ["Umar came to give the good news and found Abu Bakr leaving. What did he say?", "You should have waited", "I forgive you", "We are equal"],
+    superHard: ["La-sabbaqun bil-khayr: what does it mean?", "You are slow to anger", "You are the first in prayer", "You are quick to speak"],
+    extreme: ["Beaten to the good news again, what did Umar tell his friend?", "You are hard to follow", "You run too fast", "You are my teacher"]
+  },
+  "Umar said he never raced Abu Bakr to any good without Abu Bakr beating him.": {
+    answer: "True",
+    harder: "Siyar 1/500: Umar: I never raced him to any good but he beat me to it.",
+    expert: "Ma sabaqtuhu ila khayrin qatt illa sabaqani ilayh: Umar says this of Abu Bakr.",
+    superHard: "Umar went at dawn to tell Ibn Mas'ud the news, but Abu Bakr had already come.",
+    extreme: "Even in bringing good news to Ibn Mas'ud, Abu Bakr was ahead of Umar."
+  },
+  "How many idols stood around the Ka'bah?": {
+    answer: "Three hundred and sixty",
+    harder: ["Bukhari 2478: how many idols were around the Ka'bah when he ﷺ entered Makkah?", "Three hundred", "Seventy", "One thousand"],
+    expert: ["Thalathu mi'atin wa sittuna nusuban: how many?", "Thirty-six", "Six hundred", "Three thousand"],
+    superHard: ["About one for each day of a year. How many idols stood there?", "Twelve", "Forty", "Ninety-nine"],
+    extreme: ["Ibn Mas'ud counts the idols around the House. How many?", "Two hundred and forty", "Seven hundred", "Five hundred"]
+  },
+  "What did he ﷺ strike them with?": {
+    answer: "A stick in his hand",
+    harder: ["Bukhari 2478: with what did he ﷺ strike the idols?", "A spear", "An axe", "A rock"],
+    expert: ["Bi-udin fi yadih: with what?", "A bow", "A sword", "A rope"],
+    superHard: ["He ﷺ did not use a weapon on the idols. What did he use?", "A hammer", "Fire", "His sandal"],
+    extreme: ["Riding in, he ﷺ held something small that brought the idols down. What?", "A ring", "A whip", "A flag"]
+  },
+  "What did he ﷺ recite as he struck the 360 idols?": {
+    answer: "The truth has come and falsehood has vanished",
+    harder: ["Bukhari 2478: striking the idols, what did he ﷺ recite?", "Say: O disbelievers", "Allah is the Light of the heavens", "Victory has come"],
+    expert: ["Ja'a al-haqqu wa zahaqa al-batil: what does it mean?", "Allah is One", "Praise is for Allah", "There is no god but Allah"],
+    superHard: ["An ayah of Surah al-Isra: he ﷺ recited it at each idol. Which?", "Read in the name of your Lord", "The hour has drawn near", "We gave you al-Kawthar"],
+    extreme: ["Ibn Mas'ud heard him ﷺ recite 17:81 at the Ka'bah. What does it say?", "Do not walk proudly on earth", "Your Lord is near", "We sent you as a mercy"]
+  },
+  "Ibn Mas'ud was in Makkah when the idols were struck down.": {
+    answer: "True",
+    harder: "Bukhari 2478: Ibn Mas'ud tells of the idols struck when he ﷺ entered Makkah.",
+    expert: "Ibn Mas'ud saw the 360 idols fall, on the day Makkah was opened.",
+    superHard: "Ibn Mas'ud, once too weak there, came back to see the Ka'bah cleared.",
+    extreme: "Ibn Mas'ud witnessed the idols around the Ka'bah being struck down."
+  },
+  "How strong was his ﷺ fever?": {
+    answer: "As much as two men's",
+    harder: ["Bukhari 5648: how much fever did he ﷺ say he had?", "As much as one man's", "As much as three men's", "As much as a child's"],
+    expert: ["Ka-ma yu'aku rajulani minkum: how much?", "Ten of you", "Half of one of you", "All of you"],
+    superHard: ["Ibn Mas'ud said: you have a high fever. He ﷺ answered: yes, as much as whom?", "A whole army", "An old man", "A weak man"],
+    extreme: ["His ﷺ illness was doubled. As much as how many men's fever?", "Seven", "Four", "Five"]
+  },
+  "Why, Ibn Mas'ud asked, was it so strong?": {
+    answer: "For a double reward",
+    harder: ["Bukhari 5648: dhalika anna laka ajrayn: what did Ibn Mas'ud ask?", "For a long life", "For the heat of Madinah", "For being tired"],
+    expert: ["Anna laka ajrayn: what does it mean?", "You will soon be well", "Your sins are many", "You are tested alone"],
+    superHard: ["He ﷺ said yes when Ibn Mas'ud asked if the strong fever was for what?", "To teach patience", "To warn the people", "To end his work"],
+    extreme: ["Visiting the Prophet ﷺ, what did Ibn Mas'ud guess the heavy fever meant?", "A sign of death", "A test for the Companions", "A sign of anger"]
+  },
+  "Even the prick of a thorn does what for a Muslim?": {
+    answer: "Allah takes away his sins by it",
+    harder: ["Bukhari 5648: what does Allah do for a Muslim pricked by a thorn?", "Nothing", "Makes it heal at once", "Writes it as a sin"],
+    expert: ["Illa haṭṭa Allahu bihi sayyi'atih: what does it mean?", "Allah forgets it", "Allah tests him more", "Allah lowers him"],
+    superHard: ["No harm reaches a Muslim, not even a thorn, without what?", "A loss of reward", "A new illness", "A bad dream"],
+    extreme: ["Even the smallest pain, a thorn's prick, brings what to a Muslim?", "Shame", "Weakness", "Punishment"]
+  },
+  "Sins fall from the patient Muslim like what?": {
+    answer: "Leaves from a tree",
+    harder: ["Bukhari 5648: as Allah takes away sins, he ﷺ likened it to what?", "Rain from a cloud", "Dust from a cloak", "Water from a jug"],
+    expert: ["Kama tahuttu ash-shajaratu waraqaha: like what?", "Fruit from a branch", "Stones from a hill", "Snow from a roof"],
+    superHard: ["Like a tree in autumn: what falls from the patient sick Muslim?", "His wealth", "His friends", "His strength"],
+    extreme: ["He ﷺ gave Ibn Mas'ud a picture of sins falling. What was it?", "Sand in the wind", "Feathers from a bird", "Ash from a fire"]
+  },
+  // Siyar 1/471-497 and Bukhari 70, 6736: the teacher of Kufa.
+  "Who said it as Ibn Mas'ud got up and left?": {
+    answer: "Abu Mas'ud al-Ansari",
+    harder: ["Siyar 1/471: who said none was left more knowing of the Book than this man standing?", "Abu Musa al-Ash'ari", "Abu Hurayrah", "Abu Sa'id al-Khudri"],
+    expert: ["Ma a'lamu an-nabiyya ﷺ taraka a'lama bi-kitabillah min hadha al-qa'im: who said it?", "Hudhayfah", "Abu ad-Darda", "Abu al-Ahwas"],
+    superHard: ["They sat at Abu Musa's, looking at a mushaf. Which guest spoke as Ibn Mas'ud left?", "Alqamah", "Masruq", "Zayd ibn Wahb"],
+    extreme: ["An Ansari of Badr's time, sharing a name with Ibn Mas'ud, said it. Who?", "Abu Ayyub al-Ansari", "Abu Talhah al-Ansari", "Abu Dujanah"]
+  },
+  "What would Ibn Mas'ud do if he knew someone who knew more?": {
+    answer: "Ride to him by camel",
+    harder: ["Siyar 1/471: law a'lamu ahadan a'lama minni tablughuhu al-ibil: what would he do?", "Send him a gift", "Ask him by letter", "Wait for Hajj"],
+    expert: ["La-ataytuh: what would he do?", "Send his son", "Write to him", "Tell Umar"],
+    superHard: ["If camels could reach a man more knowing of the Book, what would he do?", "Stay and teach", "Send his students", "Ask Allah for him"],
+    extreme: ["Ibn Mas'ud swore what about anyone more knowing of Allah's Book than him?", "He would doubt him", "He would test him", "He would hide it"]
+  },
+  "What did Ibn Mas'ud know about every ayah?": {
+    answer: "Where and about what it came down",
+    harder: ["Siyar 1/472: of each ayah, Ibn Mas'ud said he knew what?", "Its number", "Its scribe", "Its reader"],
+    expert: ["A'lamu ayna nazalat wa fima nazalat: what did he know?", "Who first wrote it", "How long it is", "When it was abrogated"],
+    superHard: ["Not one ayah came down without him knowing two things about it. Which?", "Its letters and words", "Its sound and rhythm", "Its reward and its rule"],
+    extreme: ["Masruq heard him say what he knew of every ayah. What?", "Its meaning in Persian", "Its place in the mushaf only", "The man who memorized it first"]
+  },
+  "Abu Mas'ud said many still knew the Book better than Ibn Mas'ud.": {
+    answer: "False",
+    harder: "Siyar 1/471: Abu Mas'ud said many men knew Allah's Book better than Ibn Mas'ud.",
+    expert: "Abu Mas'ud said Ibn Mas'ud was only one of many who knew the Book best.",
+    superHard: "At Abu Musa's, Abu Mas'ud said others had left behind more knowledge of the Book.",
+    extreme: "Abu Mas'ud thought Ibn Mas'ud knew the Book less than others."
+  },
+  "Why could the seated men nearly hide Ibn Mas'ud?": {
+    answer: "He was so short",
+    harder: ["Siyar 1/491: why did those seated nearly hide him, says Zayd ibn Wahb?", "He bowed low", "He sat on the floor", "He came at night"],
+    expert: ["Fa-kada al-julusu yuwarunahu min qisarih: why?", "He was so thin", "He was so dark", "He was so quiet"],
+    superHard: ["He stood while they sat, yet they nearly hid him. Why?", "He stood far away", "He hid behind a pillar", "He wore a hood"],
+    extreme: ["Umar laughed when he saw him come in. What made the seated men nearly hide him?", "The crowd", "The dark room", "His bowed head"]
+  },
+  "How did Umar greet Ibn Mas'ud?": {
+    answer: "He laughed and talked with a bright face",
+    harder: ["Siyar 1/491: how did Umar treat Ibn Mas'ud as he stood over him?", "He gave him a seat and was silent", "He stood up and hugged him", "He scolded him kindly"],
+    expert: ["Yatahallalu wajhuhu wa yudahikuh: what did Umar do?", "He frowned and asked questions", "He gave him a gift", "He called the people"],
+    superHard: ["Umar, known for being stern, greeted Ibn Mas'ud how?", "With a hard look", "With silence", "With a test"],
+    extreme: ["Zayd ibn Wahb watched Umar meet Ibn Mas'ud. What did Umar's face show?", "Anger", "Worry", "Tiredness"]
+  },
+  "What did Umar call him as he left?": {
+    answer: "A little bag filled with knowledge",
+    harder: ["Siyar 1/491: watching him go, what did Umar say of Ibn Mas'ud?", "The best reader of all", "A man of Badr", "The teacher of Kufa"],
+    expert: ["Kunayfun muli'a ilman: what does it mean?", "A small house of the poor", "A short man of Hudhayl", "A treasure for the people"],
+    superHard: ["Umar's words for the short scholar were what?", "A lamp of the mosque", "A sword of the Quran", "A tree of wisdom"],
+    extreme: ["Asad ibn Wada'ah reports the same words, adding Umar gave him to al-Qadisiyyah. Which words?", "A gift from Madinah", "The best of the Muhajirun", "A man of the night prayer"]
+  },
+  "Umar told the people of Kufa: with him I put you before whom?": {
+    answer: "Myself",
+    harder: ["Siyar 1/491: Umar wrote: atharttukum bihi ala ____: before whom?", "My sons", "The people of Madinah", "The people of Sham"],
+    expert: ["Ala nafsi: before whom did Umar put Kufa?", "The Ansar", "Uthman", "Abu Musa"],
+    superHard: ["Umar needed Ibn Mas'ud, yet sent him to Kufa. He put them before whom?", "The army of Iraq", "The people of Makkah", "His family"],
+    extreme: ["Moving him from Hims to Kufa, Umar said: take from him, I put you before whom?", "Hims", "Basrah", "Egypt"]
+  },
+  "On which day of the week did Ibn Mas'ud teach the people?": {
+    answer: "Thursday",
+    harder: ["Bukhari 70: Abdullah gave the people a talk on which day?", "Friday", "Monday", "Saturday"],
+    expert: ["Fi kulli khamis: on which day?", "Wednesday", "Sunday", "Tuesday"],
+    superHard: ["Abu Wa'il says Ibn Mas'ud taught once a week, on the day before Friday. Which?", "Saturday", "Monday", "Sunday"],
+    extreme: ["Ibn Mirdas says he stood and taught every khamis. Which day is that?", "Friday", "Tuesday", "Wednesday"]
+  },
+  "Why would he not teach every day?": {
+    answer: "He hated to bore them",
+    harder: ["Bukhari 70: why did Ibn Mas'ud not teach daily?", "He was busy judging", "He was weak", "He had little to say"],
+    expert: ["Akrahu an umillakum: why not every day?", "He wanted to rest", "His house was small", "Umar forbade it"],
+    superHard: ["A man begged for a daily talk. What kept Ibn Mas'ud from it?", "He feared mistakes", "He feared the governor", "He had to travel"],
+    extreme: ["He chose the time for them as the Prophet ﷺ did. Why?", "So they would miss him", "So fewer came", "So he could write"]
+  },
+  "Whose way was he following in this?": {
+    answer: "The Prophet's ﷺ",
+    harder: ["Bukhari 70: whose way did Ibn Mas'ud follow in spacing his talks?", "Abu Bakr's", "Umar's", "Mu'adh's"],
+    expert: ["Kama kana an-nabiyyu ﷺ yatakhawwaluna biha: whose way?", "Ammar's", "Abu Hurayrah's", "Ubayy's"],
+    superHard: ["Spacing out lessons so no one tires: whose way was this first?", "The Ansar's", "Abu Musa's", "Salman's"],
+    extreme: ["Ibn Mas'ud says someone used to choose the time for them, fearing boredom. Who?", "His mother", "The caliph", "Az-Zubayr"]
+  },
+  "His listeners wished his talks were longer.": {
+    answer: "True",
+    harder: "Siyar 1/472: Abdullah ibn Mirdas: he taught us every Thursday, and we wished he would say more.",
+    expert: "Fa-nashtahi an yazid: Ibn Mirdas says this of Ibn Mas'ud's talks.",
+    superHard: "Ibn Mas'ud's weekly talks left people wanting more.",
+    extreme: "Those who heard Ibn Mas'ud on Thursdays did not tire of him."
+  },
+  "How many ayahs did they learn at a time?": {
+    answer: "Ten",
+    harder: ["Siyar 1/490: how many ayahs did they learn from him ﷺ before moving on?", "Five", "Twenty", "Seven"],
+    expert: ["Kunna idha ta'allamna ____ ayat: how many?", "Three", "Forty", "Thirty"],
+    superHard: ["Abu Abd ar-Rahman as-Sulami reports the count they learned at once. How many?", "Two", "A hundred", "Fifteen"],
+    extreme: ["They did not take the next set until they knew this one. How many in a set?", "One", "Twelve", "Sixty"]
+  },
+  "When did they move on to the next ten?": {
+    answer: "Once they knew what was in them",
+    harder: ["Siyar 1/490: hatta na'lama ma fiha: when did they go on?", "Once they could write them", "After a month", "When the next came down"],
+    expert: ["Until they knew what was in them, meaning what?", "Its letters", "Its tune", "Its number"],
+    superHard: ["Learning the Quran, what came before taking more ayahs?", "Reciting them fast", "Teaching them once", "Writing them on bones"],
+    extreme: ["Ibn Mas'ud's rule: ten ayahs, then what before the next ten?", "A rest day", "A test from Umar", "A journey"]
+  },
+  "What did Ali say about Ibn Mas'ud?": {
+    answer: "He read the Quran and stopped at its limits",
+    harder: ["Siyar 1/490: asked about Ibn Mas'ud, how did Ali describe him?", "He was the best judge", "He was the oldest of them", "He wrote the most"],
+    expert: ["Qara'a al-Qur'ana thumma waqafa indah: what does it mean?", "He read and then forgot", "He read it in one night", "He read and stopped teaching"],
+    superHard: ["Wa kafa bih: and that is enough. What had Ali just said of him?", "He fasted every day", "He gave all his wealth", "He never left Kufa"],
+    extreme: ["Ali summed up Ibn Mas'ud's life with the Quran. How?", "He knew every reading", "He never made a mistake", "He taught only Hudhayl"]
+  },
+  "Whose answer did Ibn Mas'ud set right?": {
+    answer: "Abu Musa's",
+    harder: ["Bukhari 6736: who had first answered the inheritance question?", "Abu Hurayrah", "Abu ad-Darda", "Hudhayfah"],
+    expert: ["The one who said: go to Ibn Mas'ud, he will agree with me. Who was he?", "Umar", "Uthman", "Salman"],
+    superHard: ["Half to the daughter, half to the sister: whose answer was that?", "Zayd ibn Thabit", "Mu'adh ibn Jabal", "Ubayy ibn Ka'b"],
+    extreme: ["The governor of Kufa and Basrah, a great reciter, had answered first. Who?", "Sa'd ibn Abi Waqqas", "Ammar ibn Yasir", "Al-Mughirah"]
+  },
+  "By his ruling, what did the son's daughter get?": {
+    answer: "One sixth",
+    harder: ["Bukhari 6736: what did Ibn Mas'ud give the son's daughter?", "One eighth", "One quarter", "Two thirds"],
+    expert: ["As-sudus: what share is it?", "One fifth", "One tenth", "One seventh"],
+    superHard: ["Half to the daughter, and enough to make two thirds to the son's daughter. What is that?", "One third", "One half", "One twelfth"],
+    extreme: ["The daughter took half, the sister the rest. The son's daughter's share?", "Nothing", "A quarter", "An eighth"]
+  },
+  "Whose ruling did Ibn Mas'ud follow?": {
+    answer: "The Prophet's ﷺ",
+    harder: ["Bukhari 6736: Ibn Mas'ud said: I will judge as whom did?", "Umar", "Abu Bakr", "Zayd"],
+    expert: ["Aqdi fiha bima qada an-nabiyy ﷺ: whose ruling?", "Abu Musa's", "The judge of Kufa's", "His own"],
+    superHard: ["If I gave the same answer I would stray, he said. Whose ruling did he give?", "The caliph's", "The scholars of Madinah's", "The Ansar's"],
+    extreme: ["Ibn Mas'ud did not give his own view. Whose ruling did he repeat?", "Zayd's", "Ubayy's", "Mu'adh's"]
+  },
+  "What did Abu Musa say when he heard it?": {
+    answer: "Do not ask me while he is among you",
+    harder: ["Bukhari 6736: what did Abu Musa say of Ibn Mas'ud's ruling?", "I was right too", "Ask Umar about it", "Let us vote"],
+    expert: ["La tas'aluni ma dama hadha al-hibru fikum: what does it mean?", "Ask me after Asr", "Ask him only", "Ask the caliph first"],
+    superHard: ["Corrected in public, what did the great Abu Musa say?", "I will not change my answer", "We are both right", "He is too young"],
+    extreme: ["Huzayl brought the answer back. Abu Musa's reply?", "Tell him to come here", "Write it down", "I will ask the Prophet ﷺ"]
+  },
+  "Abu Musa said one sitting with Ibn Mas'ud was surer to him than a year's deeds.": {
+    answer: "True",
+    harder: "Siyar 1/493: Abu Musa: a sitting with Ibn Mas'ud is surer in my heart than a year of deeds.",
+    expert: "Majlisun kuntu ujalisuhu ibn Mas'ud awthaqu fi nafsi min amali sanah: Abu Musa said it.",
+    superHard: "Abu Musa trusted one sitting with Ibn Mas'ud more than a year of his own deeds.",
+    extreme: "Abu Musa valued sitting with Ibn Mas'ud above a year of deeds."
+  },
+  "How long was Amr ibn Maymun with Ibn Mas'ud?": {
+    answer: "Eighteen months",
+    harder: ["Siyar 1/494: Amr ibn Maymun: I was with Abdullah how long?", "Eight months", "Eighteen years", "Eighteen days"],
+    expert: ["Thamaniyata ashara shahran: how long?", "Twelve months", "Twenty months", "Eight years"],
+    superHard: ["A year and a half: how long was Amr with him?", "Six months", "Two years", "Ten months"],
+    extreme: ["Amr ibn Maymun counted his time with Ibn Mas'ud. How long?", "Three years", "Forty days", "Seven months"]
+  },
+  "How many hadiths did Amr hear him tell in that time?": {
+    answer: "Only one",
+    harder: ["Siyar 1/494: in all that time, how many hadiths did Amr hear him tell from him ﷺ?", "Ten", "Seven", "Two"],
+    expert: ["Illa hadithan wahidan: how many?", "Three", "Five", "A hundred"],
+    superHard: ["A great scholar, yet slow to say 'he ﷺ said'. How many did Amr hear?", "Seventy", "Forty", "Twelve"],
+    extreme: ["Over a year and a half with him, Amr heard how many hadiths?", "None", "Thirty", "Hundreds"]
+  },
+  "After trembling, what did he add?": {
+    answer: "Like this, or close to it",
+    harder: ["Siyar 1/494: after saying 'the Prophet ﷺ said', what did Ibn Mas'ud add?", "These are his exact words", "Do not tell others", "Allah knows best only"],
+    expert: ["Nahwa dha aw shabihan bi-dha: what does it mean?", "Exactly so", "Never this", "I forget"],
+    superHard: ["Masruq saw his clothes shake as he spoke. Then he added what?", "I heard it twice", "Write it as I say", "This is the last hadith"],
+    extreme: ["Careful never to add a word to him ﷺ, what did Ibn Mas'ud say after a hadith?", "I am sure", "Ask Abu Musa", "I made it up"]
+  },
+  "What did Ubaydullah hear from him at night?": {
+    answer: "A hum like bees",
+    harder: ["Siyar 1/494: when eyes were still, what did Ubaydullah hear from Abdullah?", "Loud weeping", "The adhan", "Talking with guests"],
+    expert: ["Dawiyyan ka-dawiyy an-nahl: what did he hear?", "A cry like a bird", "Snoring", "A song"],
+    superHard: ["He rose when others slept, and his reciting sounded like what?", "Rain", "Wind", "A drum"],
+    extreme: ["Ibn Mas'ud's night prayer made what sound, says Ubaydullah?", "A whistle", "Silence", "A shout"]
+  },
+  "What had weeping left by his eyes?": {
+    answer: "Two dark marks",
+    harder: ["Siyar 1/495: Zayd ibn Wahb saw what by Ibn Mas'ud's eyes?", "Two red lines", "A white scar", "Deep wrinkles"],
+    expert: ["Atharayni aswadayni minal-buka: what?", "Two white spots", "Swollen eyes", "Blind eyes"],
+    superHard: ["So much did he weep that his face showed what?", "A bruise", "A burn", "Nothing"],
+    extreme: ["Zayd ibn Wahb swore he saw them with his own eyes. What?", "A broken nose", "Gray eyebrows", "A cut lip"]
+  },
+  "If people knew his sins, he said, what would they not do?": {
+    answer: "Walk behind him",
+    harder: ["Siyar 1/472: law ta'lamuna dhunubi ma wati'a aqibi rajulan: what would not happen?", "Pray behind him", "Greet him", "Eat with him"],
+    expert: ["Ma wati'a aqibi rajulan: what does it mean?", "No two men would sit with me", "No two men would ask me", "No two men would visit me"],
+    superHard: ["The teacher of Kufa, followed by crowds, said they would not do what if they knew his sins?", "Learn from him", "Love him", "Speak to him"],
+    extreme: ["Humble about his crowds, what did he say no two men would do?", "Ride with him", "Write from him", "Stand for him"]
+  },
+  "When crowds gathered, he said they would throw what on his head?": {
+    answer: "Dust",
+    harder: ["Siyar 1/495: la-hathaytum at-turaba ala ra'si: what?", "Water", "Stones", "Ash"],
+    expert: ["At-turab: what would they throw?", "Flowers", "Perfume", "Coins"],
+    superHard: ["If you knew what I know, he said, you would throw what on my head?", "Sand mixed with rose water", "Leaves", "Salt"],
+    extreme: ["The crowd around him grew. What did he say they would throw if they knew?", "Gold", "Bread", "Dates"]
+  },
+  "His dua: fearful and seeking refuge, repenting and seeking forgiveness.": {
+    answer: "True",
+    harder: "Siyar 1/496: Ibn Mas'ud would say in his dua: fearful, seeking refuge; repenting, seeking forgiveness.",
+    expert: "Kha'ifun mustajir, ta'ibun mustaghfir: so Ibn Mas'ud would say in his dua.",
+    superHard: "Ibn Mas'ud described himself to Allah as afraid, repenting and hoping.",
+    extreme: "Al-Qasim heard Ibn Mas'ud call himself fearful and repenting in his dua."
+  },
+  "Being content with Allah's share makes you what?": {
+    answer: "Among the richest of people",
+    harder: ["Siyar 1/497: irda bima qasama Allah takun min ____: what?", "The most loved", "The strongest", "The happiest"],
+    expert: ["Takun min aghna an-nas: what does it mean?", "Among the wisest", "Among the bravest", "Among the oldest"],
+    superHard: ["Wealth is not in much money, Ibn Mas'ud taught. Contentment makes you what?", "A good trader", "A known man", "A leader"],
+    extreme: ["Pleased with what Allah gave, you become what, said Ibn Mas'ud?", "Among the most careful", "Among the best worshippers", "Among the scholars"]
+  },
+  "What makes you among the best worshippers, he said?": {
+    answer: "Doing what is made a duty",
+    harder: ["Siyar 1/497: addi ma iftarada alayk: what does it make you?", "Fasting all year", "Praying all night", "Living in the mosque"],
+    expert: ["Addi ma-ftarada alayka takun min a'bad an-nas: what makes the best worshipper?", "Leaving the world", "Many journeys", "Long silence"],
+    superHard: ["Not extra deeds first: what did Ibn Mas'ud say makes the best worshipper?", "Giving all your wealth", "Never marrying", "Being a hermit"],
+    extreme: ["Of his three sayings, which one makes you among the best worshippers?", "Being content", "Avoiding the forbidden", "Sitting with scholars"]
+  },
+  "Keeping away from what makes you most careful?": {
+    answer: "The forbidden",
+    harder: ["Siyar 1/497: ijtanib al-____ takun min awra' an-nas: what?", "Markets", "Strangers", "Cities"],
+    expert: ["Al-maharim: what are they?", "Wealth", "People", "Sleep"],
+    superHard: ["Wara' means being careful. Ibn Mas'ud: keep away from what to have it?", "Food", "Talk", "Travel"],
+    extreme: ["Of his three sayings, being most careful comes from avoiding what?", "The poor", "Gatherings", "Leaders"]
+  },
+  "He said: the God-fearing are masters, the scholars are what?": {
+    answer: "Leaders",
+    harder: ["Siyar 1/497: al-muttaquna sadah, wal-fuqaha ____: what?", "Judges", "Servants", "Friends"],
+    expert: ["Qadah: what are the scholars?", "Traders", "Poets", "Soldiers"],
+    superHard: ["And sitting with them is increase. Who are the scholars, he said?", "Students", "Guests", "Writers"],
+    extreme: ["Ibn Mas'ud ranked the God-fearing as masters. And the scholars?", "Kings", "Guards", "Elders"]
+  },
+  // Siyar 1/489-499: his last years and death.
+  "When the caliph called him to Madinah, what did the people offer?": {
+    answer: "To keep him and protect him",
+    harder: ["Siyar 1/489: aqim fa-la takhruj: what did the people of Kufa offer?", "To pay for his trip", "To come with him", "To write to the caliph for him"],
+    expert: ["Wa nahnu namna'uka: what did they offer?", "To give him a house", "To make him governor", "To hide him in the mosque"],
+    superHard: ["The Kufans loved their teacher. When he was called away, they said what?", "Go and come back soon", "Take us all", "Send a student instead"],
+    extreme: ["Stay and do not leave, they told him. What did they promise?", "Gold for the road", "A new mosque", "A letter of thanks"]
+  },
+  "What did he say he owed the caliph?": {
+    answer: "Obedience",
+    harder: ["Siyar 1/489: inna lahu alayya ____: what?", "A debt", "A promise", "Thanks"],
+    expert: ["Ta'ah: what did he owe him?", "Money", "An answer", "A visit"],
+    superHard: ["He has a right over me, said Ibn Mas'ud. Which right?", "Friendship", "Kinship", "Service"],
+    extreme: ["Why go when the people would protect him? He said he owed the caliph what?", "Nothing", "A report", "An apology"]
+  },
+  "What did he not want to be the first to do?": {
+    answer: "Open the door to trials",
+    harder: ["Siyar 1/489: la uhibbu an akuna awwala man fatahaha: open what?", "The gates of Madinah", "A new school", "The treasury"],
+    expert: ["There will be matters and fitan. What did he not want to be first to do?", "Leave Kufa", "Speak in Madinah", "Teach the young"],
+    superHard: ["Ibn Mas'ud feared trials among the Muslims. He refused to be the first to do what?", "Make a new mushaf", "Write a book", "Ride to Sham"],
+    extreme: ["Choosing obedience, Ibn Mas'ud said he would not be the first to do what?", "Greet the caliph", "Pray in Madinah", "Sell his land"]
+  },
+  "Ibn Mas'ud stayed in Kufa, as the people asked.": {
+    answer: "False",
+    harder: "Siyar 1/489: Ibn Mas'ud let the people of Kufa keep him back from the caliph.",
+    expert: "Fa-radda an-nas: Ibn Mas'ud stayed with the people and did not go.",
+    superHard: "Ibn Mas'ud took the Kufans' offer and stayed with them.",
+    extreme: "Ibn Mas'ud chose to stay in Kufa rather than answer the caliph."
+  },
+  "After Allah, to whom did Ibn Mas'ud leave his will?": {
+    answer: "Az-Zubayr and his son Abdullah",
+    harder: ["Siyar 1/497: inna wasiyyati ilallah wa ila ____: to whom?", "His son Abd ar-Rahman", "Abu Musa and Abu Mas'ud", "Ammar and his son"],
+    expert: ["Ilaz-Zubayr ibn al-Awwam wa ila ibnihi: who are they?", "Talhah and his son", "Sa'd and his son", "Umar and Ibn Umar"],
+    superHard: ["His brother in faith from the hijrah, and that man's son: who were they?", "Abu Talhah and Anas", "Mu'adh and his son", "Ubayy and his son"],
+    extreme: ["Amir ibn Abdullah ibn az-Zubayr reports the will. To whom was it left?", "Alqamah and Masruq", "His wife and daughter", "The caliph and his deputy"]
+  },
+  "Whom did he ask to lead his funeral prayer?": {
+    answer: "Az-Zubayr",
+    harder: ["Siyar 1/499: awsa ila ____ an yusalliya alayh: who?", "Ammar", "Abu Dharr", "Uthman"],
+    expert: ["Abu Ishaq says Ibn Mas'ud's will named who to pray over him?", "His son", "Alqamah", "Abu Musa"],
+    superHard: ["His brother in faith from Madinah's first days would lead his funeral prayer. Who?", "Talhah", "Sa'd", "Abdur-Rahman"],
+    extreme: ["The same man held his will and was to pray over him. Who?", "Abu ad-Darda", "Hudhayfah", "Salman"]
+  },
+  "The man he trusted at the end was the one the Prophet ﷺ made his brother.": {
+    answer: "True",
+    harder: "Siyar 1/497: Ibn Mas'ud left his will to az-Zubayr, his brother in faith.",
+    expert: "Az-Zubayr, joined to Ibn Mas'ud as brothers, held his will at the end.",
+    superHard: "Ibn Mas'ud's will went to the man the Prophet ﷺ paired him with.",
+    extreme: "From brotherhood in Madinah to the last will, az-Zubayr stood with Ibn Mas'ud."
+  },
+  "Where was Ibn Mas'ud buried?": {
+    answer: "Al-Baqi",
+    harder: ["Siyar 1/499: wa dufina bil-____: where?", "Uhud", "Quba", "Ma'la"],
+    expert: ["Ubaydullah says he died in Madinah and was buried where?", "Kufa", "Hims", "Makkah"],
+    superHard: ["He rests in the graveyard of Madinah's people. Its name?", "Badr", "Rabadhah", "Jabiyah"],
+    extreme: ["Ibn Mas'ud came from Kufa to Madinah and was buried where?", "Mina", "Ta'if", "Yanbu"]
+  },
+  "In which year did Ibn Mas'ud pass away?": {
+    answer: "32",
+    harder: ["Siyar 1/499: sanata ithnatayn wa thalathin: which year?", "22", "42", "23"],
+    expert: ["Ubaydullah and many others date his death to which year?", "30", "35", "12"],
+    superHard: ["Sa'id ibn al-Musayyib saw him in Madinah in the year he died. Which?", "18", "21", "40"],
+    extreme: ["Some say three years before Uthman's death in 35. Which year?", "38", "29", "25"]
+  },
+  "How long did he live, says Yahya ibn Abi Utbah?": {
+    answer: "Sixty-three years",
+    harder: ["Siyar 1/499: Yahya ibn Abi Utbah: he lived how long?", "Seventy-three years", "Fifty-three years", "Sixty years"],
+    expert: ["Thalathan wa sittina sanah: how long?", "Thirty-six years", "Eighty years", "Forty-three years"],
+    superHard: ["Awn says sixty-some. Yahya gives an exact number. Which?", "Sixty-eight years", "Sixty-one years", "Sixty-nine years"],
+    extreme: ["A boy shepherd in Makkah, a scholar in Kufa: he died at what age, Yahya says?", "Seventy years", "Fifty-eight years", "Ninety years"]
+  },
+  "Ibn Mas'ud died in Kufa.": {
+    answer: "False",
+    harder: "Siyar 1/499: Ibn Mas'ud died in Kufa and was buried there.",
+    expert: "Mata ibn Mas'ud bil-Kufah: so Ubaydullah says.",
+    superHard: "Ibn Mas'ud spent his last days teaching in Kufa and died there.",
+    extreme: "Ibn Mas'ud's grave is in Kufa, where he taught."
   }
 };
