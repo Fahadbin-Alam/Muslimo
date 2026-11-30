@@ -1,5 +1,5 @@
 import { COMPANION_UNITS } from "./companionUnits";
-import { hadith, type DeepUnit } from "./deepKit";
+import { hadith, siyar, type DeepUnit } from "./deepKit";
 
 // Deeper lessons for ten more companions, each joining the companion's own unit in the Sahabah topic after its
 // starter circles. Every lesson rests on a sahih hadith (Bukhari or Muslim), or a hadith of the Sunan graded sahih or
@@ -80,31 +80,30 @@ const BILAL: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "first-adhan",
-      title: "Bilal, stand and call!",
-      line: "In Madinah, Bilal was told: stand and call to prayer.",
-      facts: ["Before, people guessed the prayer time.", "Bells and horns were turned down.", "Umar suggested a man who calls out."],
-      source: hadith("bukhari", "604", "Ibn Umar", "Sahih", "The Muslims in Madinah discussed how to call to prayer; the Prophet ﷺ said: O Bilal, stand and call to prayer."),
-      difficulty: 2,
+      slug: "under-his-arm",
+      title: "Food under Bilal's arm",
+      line: "He ﷺ and Bilal had only what Bilal could hide under his arm.",
+      facts: ["Told by Anas ibn Malik", "No one was harmed for Allah as he ﷺ was", "Bilal was with him in those hungry days"],
+      source: hadith("ibnmajah", "151", "Anas ibn Malik", "Hasan (Darussalam)", "Anas ibn Malik said: the Messenger of Allah ﷺ said: I have been harmed for the sake of Allah as no one else has, and I have feared for the sake of Allah as no one else has. There were days when Bilal and I had no food that any living being could eat, except what could be hidden under the armpit of Bilal.", "could be concealed in the armpit of Bilal"),
+      difficulty: 3,
       questions: [
-        { q: "Whom did the Prophet ﷺ tell to call the adhan?", a: "Bilal", wrong: ["Umar", "Anas", "Abu Hurairah"], why: "He said: O Bilal, get up and call." },
-        { q: "Before the adhan, how did Muslims know the prayer time?", a: "They guessed it", wrong: ["Ringing a bell", "Blowing a horn", "Lighting a fire"], why: "They gathered by guessing the time." },
-        { q: "Which ideas did the Muslims NOT choose?", a: "A bell or a horn", wrong: ["A man calling", "Bilal's voice", "Calling aloud"], why: "They chose a human voice, not a bell or horn." },
-        { q: "Who first suggested that a man should call people to prayer?", a: "Umar", wrong: ["Bilal", "Uthman", "Ali"], why: "Umar suggested it; then Bilal was chosen." }
+        { q: "Where did Bilal carry the little food they had?", a: "Under his arm", wrong: ["In a clay jar", "In a leather bag", "In his sandal"], why: "No food but what could be hidden under the armpit of Bilal, he ﷺ said." },
+        { q: "What did he ﷺ say he went through for Allah, as no one else had?", a: "Harm and fear", wrong: ["Wealth and ease", "Rest and comfort", "Feasts and gifts"], why: "I have been harmed and made to fear for Allah as no one else has, he ﷺ said." },
+        { q: "Bilal shared hard, hungry days with him ﷺ.", tf: true, why: "Bilal and I had no food that any living being could eat, he ﷺ said." }
       ]
     },
     {
-      slug: "footsteps",
-      title: "Footsteps in Paradise",
-      line: "Bilal prayed after every wudu, a deed heard in Paradise.",
-      facts: ["He prayed after every wudu.", "He was asked at the Fajr prayer."],
-      source: hadith("bukhari", "1149", "Abu Hurairah", "Sahih", "I heard your footsteps before me in Paradise. Bilal said: whenever I made wudu, I prayed after it."),
-      difficulty: 3,
+      slug: "bought-under-stones",
+      title: "Bought from under the stones",
+      line: "Abu Bakr bought Bilal while he was held down under stones.",
+      facts: ["Told by Qays ibn Abi Hazim", "The price: five uqiyah of gold", "Adh-Dhahabi calls its chain strong"],
+      source: siyar(1, 353, "Bilal ibn Rabah", "Qays ibn Abi Hazim said: Abu Bakr bought Bilal while he was buried under stones, for five uqiyah of gold. They said: had you offered only one uqiyah, we would have sold him to you. He said: had you asked a hundred, I would have taken him. Adh-Dhahabi says its chain is strong.", "اشترى أبو بكر بلالا وهو مدفون في الحجارة"),
+      difficulty: 2,
       questions: [
-        { q: "What did the Prophet ﷺ hear in Paradise?", a: "Bilal's footsteps", wrong: ["Bilal's adhan", "Bilal's voice reciting", "Bilal's laugh"], why: "He heard his footsteps ahead of him." },
-        { q: "Which deed did Bilal say he did?", a: "Praying after every wudu", wrong: ["Fasting every day", "Giving all his money", "Reading all night"], why: "Whenever he made wudu, he prayed after it." },
-        { q: "A small habit, done always, can be very great.", tf: true, why: "Bilal's steady habit was praised." },
-        { q: "When did the Prophet ﷺ ask Bilal about this?", a: "At the Fajr prayer", wrong: ["At Isha", "On Eid", "In Ramadan"], why: "He asked him at the time of Fajr." }
+        { q: "When Abu Bakr bought Bilal, where was Bilal?", a: "Held down under stones", wrong: ["Asleep in his house", "Out in the market", "Away on a trade trip"], why: "He was buried under stones when Abu Bakr bought him, Qays said." },
+        { q: "What did Abu Bakr pay for Bilal?", a: "Five uqiyah of gold", wrong: ["One silver coin", "Two sheep", "A load of wheat"], why: "He bought him for five uqiyah of gold, Qays said." },
+        { q: "The sellers said they would have sold Bilal for just one uqiyah.", tf: true, why: "Had you offered only one uqiyah, we would have sold him, they told Abu Bakr." },
+        { q: "What did Abu Bakr answer the sellers?", a: "He would have paid a hundred", wrong: ["He asked for a lower price", "He paid with camels instead", "He went home to think"], why: "Had you asked a hundred uqiyah, I would have taken him, Abu Bakr said." }
       ]
     },
     {
@@ -122,6 +121,47 @@ const BILAL: DeepUnit = {
       ]
     },
     {
+      slug: "first-adhan",
+      title: "Bilal, stand and call!",
+      line: "In Madinah, Bilal was told: stand and call to prayer.",
+      facts: ["Before, people guessed the prayer time.", "Bells and horns were turned down.", "Umar suggested a man who calls out."],
+      source: hadith("bukhari", "604", "Ibn Umar", "Sahih", "The Muslims in Madinah discussed how to call to prayer; the Prophet ﷺ said: O Bilal, stand and call to prayer."),
+      difficulty: 2,
+      questions: [
+        { q: "Whom did the Prophet ﷺ tell to call the adhan?", a: "Bilal", wrong: ["Umar", "Anas", "Abu Hurairah"], why: "He said: O Bilal, get up and call." },
+        { q: "Before the adhan, how did Muslims know the prayer time?", a: "They guessed it", wrong: ["Ringing a bell", "Blowing a horn", "Lighting a fire"], why: "They gathered by guessing the time." },
+        { q: "Which ideas did the Muslims NOT choose?", a: "A bell or a horn", wrong: ["A man calling", "Bilal's voice", "Calling aloud"], why: "They chose a human voice, not a bell or horn." },
+        { q: "Who first suggested that a man should call people to prayer?", a: "Umar", wrong: ["Bilal", "Uthman", "Ali"], why: "Umar suggested it; then Bilal was chosen." }
+      ]
+    },
+    {
+      slug: "louder-voice",
+      title: "A louder voice",
+      line: "Abdullah ibn Zayd saw the adhan in a dream and taught Bilal.",
+      facts: ["Told by Abdullah ibn Zayd", "He ﷺ called it a true dream", "Umar had seen the same"],
+      source: hadith("abudawud", "499", "Abdullah ibn Zayd", "Hasan Sahih (Al-Albani)", "Abdullah ibn Zayd saw in a dream a man with a bell, who taught him the words of the adhan and the iqamah. The Prophet ﷺ said: it is a true dream; teach it to Bilal, for his voice is louder than yours. Umar heard the adhan and came out saying he had seen the same.", "for he has a louder voice than you have"),
+      difficulty: 3,
+      questions: [
+        { q: "Why was Bilal the one to call the words of the dream?", a: "His voice was louder", wrong: ["He was the oldest", "He was the richest", "He had seen the dream"], why: "Teach it to Bilal, for he has a louder voice than you, he ﷺ said." },
+        { q: "What did he ﷺ call Abdullah ibn Zayd's dream?", a: "A genuine vision", wrong: ["Just a wish", "A bad dream", "A story to forget"], why: "It is a genuine vision, he ﷺ told Abdullah ibn Zayd." },
+        { q: "In the dream, what was the man carrying?", a: "A bell", wrong: ["A drum", "A horn", "A lamp"], why: "A man carrying a bell appeared, and Abdullah asked to buy it." },
+        { q: "Umar said he had seen the same words.", tf: true, why: "Umar came out trailing his cloak and said he had seen the same." }
+      ]
+    },
+    {
+      slug: "at-badr",
+      title: "From the first days to Badr",
+      line: "Bilal was an early Muslim, harmed for Allah, and fought at Badr.",
+      facts: ["Adh-Dhahabi on Bilal", "He ﷺ named Bilal for Paradise", "Bilal was his ﷺ caller to prayer"],
+      source: siyar(1, 347, "Bilal ibn Rabah", "Adh-Dhahabi says Bilal was the caller to prayer of the Messenger of Allah ﷺ, one of the first Muslims who were harmed for Allah, that he was at Badr, and that the Prophet ﷺ named him as one of the people of Paradise.", "من السابقين الأولين الذين عذبوا في الله"),
+      difficulty: 2,
+      questions: [
+        { q: "Bilal was at the Battle of Badr.", tf: true, why: "He was one of the first Muslims, and he was at Badr, adh-Dhahabi says." },
+        { q: "What did he ﷺ say Bilal would have?", a: "Paradise", wrong: ["A big house in Makkah", "A lot of wealth", "Rule over Sham"], why: "He ﷺ named Bilal as one of the people of Paradise, adh-Dhahabi says." },
+        { q: "Adh-Dhahabi counts Bilal among which Muslims?", a: "The first ones, harmed for Allah", wrong: ["Those who came late to Islam", "The rulers of Sham", "The poets of Makkah"], why: "He was one of the first Muslims, who were harmed for Allah." }
+      ]
+    },
+    {
       slug: "two-callers",
       title: "Before Fajr",
       line: "Bilal called before dawn; eat until the second adhan.",
@@ -135,16 +175,98 @@ const BILAL: DeepUnit = {
       ]
     },
     {
-      slug: "under-his-arm",
-      title: "Food under Bilal's arm",
-      line: "He ﷺ and Bilal had only what Bilal could hide under his arm.",
-      facts: ["Told by Anas ibn Malik", "No one was harmed for Allah as he ﷺ was", "Bilal was with him in those hungry days"],
-      source: hadith("ibnmajah", "151", "Anas ibn Malik", "Hasan (Darussalam)", "Anas ibn Malik said: the Messenger of Allah ﷺ said: I have been harmed for the sake of Allah as no one else has, and I have feared for the sake of Allah as no one else has. There were days when Bilal and I had no food that any living being could eat, except what could be hidden under the armpit of Bilal.", "could be concealed in the armpit of Bilal"),
+      slug: "footsteps",
+      title: "Footsteps in Paradise",
+      line: "Bilal prayed after every wudu, a deed heard in Paradise.",
+      facts: ["He prayed after every wudu.", "He was asked at the Fajr prayer."],
+      source: hadith("bukhari", "1149", "Abu Hurairah", "Sahih", "I heard your footsteps before me in Paradise. Bilal said: whenever I made wudu, I prayed after it."),
       difficulty: 3,
       questions: [
-        { q: "Where did Bilal carry the little food they had?", a: "Under his arm", wrong: ["In a clay jar", "In a leather bag", "In his sandal"], why: "No food but what could be hidden under the armpit of Bilal, he ﷺ said." },
-        { q: "What did he ﷺ say he went through for Allah, as no one else had?", a: "Harm and fear", wrong: ["Wealth and ease", "Rest and comfort", "Feasts and gifts"], why: "I have been harmed and made to fear for Allah as no one else has, he ﷺ said." },
-        { q: "Bilal shared hard, hungry days with him ﷺ.", tf: true, why: "Bilal and I had no food that any living being could eat, he ﷺ said." }
+        { q: "What did the Prophet ﷺ hear in Paradise?", a: "Bilal's footsteps", wrong: ["Bilal's adhan", "Bilal's voice reciting", "Bilal's laugh"], why: "He heard his footsteps ahead of him." },
+        { q: "Which deed did Bilal say he did?", a: "Praying after every wudu", wrong: ["Fasting every day", "Giving all his money", "Reading all night"], why: "Whenever he made wudu, he prayed after it." },
+        { q: "A small habit, done always, can be very great.", tf: true, why: "Bilal's steady habit was praised." },
+        { q: "When did the Prophet ﷺ ask Bilal about this?", a: "At the Fajr prayer", wrong: ["At Isha", "On Eid", "In Ramadan"], why: "He asked him at the time of Fajr." }
+      ]
+    },
+    {
+      slug: "two-for-one",
+      title: "Two for one",
+      line: "Bilal swapped poor dates two for one, and learned it was riba.",
+      facts: ["Told by Abu Sa'id al-Khudri", "Barni: a fine kind of dates", "The right way: sell, then buy"],
+      source: hadith("bukhari", "2312", "Abu Sa'id al-Khudri", "Sahih", "Bilal brought the Prophet ﷺ good Barni dates. He had swapped two sa' of poor dates for one sa' of them, to give the Prophet ﷺ to eat. He ﷺ said: this is riba itself; do not do it. Sell the poor dates for money, then buy the good ones with it.", "I had some inferior type of dates and exchanged two Sas of it for one Sa of Barni dates"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Bilal give to get the good Barni dates?", a: "Two sa' of poor dates", wrong: ["One silver coin", "A sheep", "A load of wheat"], why: "He swapped two sa' of poor dates for one sa' of Barni, Bilal said." },
+        { q: "What did he ﷺ call the two-for-one swap?", a: "Riba", wrong: ["Charity", "A fair trade", "A gift"], why: "This is definitely riba, he ﷺ said; do not do so." },
+        { q: "What is the right way to get the better dates?", a: "Sell the poor dates, then buy", wrong: ["Swap three for one", "Ask for them as a gift", "Mix the two kinds"], why: "Sell the poor dates for money, then buy the good ones with it, he ﷺ said." },
+        { q: "Bilal got the Barni dates for the Prophet ﷺ to eat.", tf: true, why: "He swapped them in order to give the Prophet ﷺ to eat, Bilal said." }
+      ]
+    },
+    {
+      slug: "wedding-mats",
+      title: "Mats for the wedding feast",
+      line: "After Khaybar, Bilal spread the mats for his ﷺ wedding feast.",
+      facts: ["Told by Anas ibn Malik", "He ﷺ married Safiyyah on the way back", "No meat or bread, only simple food"],
+      source: hadith("bukhari", "4213", "Anas ibn Malik", "Sahih", "On the way back from Khaybar the Prophet ﷺ married Safiyyah. At the wedding feast there was no meat or bread; he told Bilal to spread leather mats, and dates, dried yogurt and butter were put on them.", "the Prophet ordered Bilal to spread the leather mats"),
+      difficulty: 3,
+      questions: [
+        { q: "What did he ﷺ ask Bilal to spread at the wedding feast?", a: "Leather mats", wrong: ["Silk carpets", "Palm leaves", "Woolen cloaks"], why: "He ﷺ ordered Bilal to spread the leather mats, Anas said." },
+        { q: "What food was put on the mats?", a: "Dates, dried yogurt and butter", wrong: ["Meat and bread", "Roast lamb", "Honey cakes"], why: "There was neither meat nor bread; dates, dried yogurt and butter were put on them." },
+        { q: "Whom did he ﷺ marry on the way back from Khaybar?", a: "Safiyyah bint Huyayy", wrong: ["Khadijah", "Sawdah", "Hafsah"], why: "He ﷺ stayed three nights between Khaybar and Madinah and married Safiyyah." },
+        { q: "There was plenty of meat at that wedding feast.", tf: false, why: "No. There was neither meat nor bread at that wedding feast, Anas said." }
+      ]
+    },
+    {
+      slug: "good-news",
+      title: "Good news at Al-Ji'ranah",
+      line: "At Al-Ji'ranah, Bilal and Abu Musa took the good news he ﷺ gave.",
+      facts: ["Told by Abu Musa al-Ash'ari", "A Bedouin turned the good news down", "He ﷺ gave them blessed water"],
+      source: hadith("bukhari", "4328", "Abu Musa al-Ash'ari", "Sahih", "At Al-Ji'ranah a Bedouin turned down the good news the Prophet ﷺ gave him. He ﷺ said to Abu Musa and Bilal: he has refused the good news, so you two accept it. They said: we accept. He washed his hands and face in a bowl of water and told them to drink from it, and Umm Salamah asked them to leave some for her.", "The bedouin has refused the good tidings, so you both accept them"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two did he ﷺ tell to accept the good news?", a: "Bilal and Abu Musa", wrong: ["Abu Bakr and Umar", "Ali and Uthman", "Anas and Jabir"], why: "He ﷺ turned to Abu Musa and Bilal: so you both accept them." },
+        { q: "Who had turned the good news down?", a: "A Bedouin", wrong: ["Abu Sufyan", "A trader from Sham", "A man of Quraysh"], why: "The Bedouin has refused the good tidings, he ﷺ said." },
+        { q: "Who asked them to leave some of the water for her?", a: "Umm Salamah", wrong: ["Aishah", "Fatimah", "Asma"], why: "Umm Salamah called from behind a screen: keep some for your mother." },
+        { q: "Bilal and Abu Musa said: we accept them.", tf: true, why: "Bilal and I said: we accept them, Abu Musa said." }
+      ]
+    },
+    {
+      slug: "short-spear",
+      title: "The short spear at Al-Abtah",
+      line: "At Al-Abtah, Bilal set a short spear before him ﷺ for prayer.",
+      facts: ["Told by Abu Juhayfah", "The spear marked the place in front of him ﷺ", "Then Bilal called the iqamah"],
+      source: hadith("bukhari", "633", "Abu Juhayfah", "Sahih", "Abu Juhayfah saw the Prophet ﷺ at Al-Abtah. Bilal came and told him the prayer had come, then brought out a short spear, planted it in front of him ﷺ and called the iqamah.", "Bilal came and informed him about the prayer and then came out with a short spear"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Bilal plant in front of him ﷺ at Al-Abtah?", a: "A short spear", wrong: ["A palm branch", "A flag", "A big stone"], why: "Bilal came out with a short spear and planted it in front of him ﷺ." },
+        { q: "What did Bilal call after planting the spear?", a: "The iqamah", wrong: ["A poem", "A war cry", "The market news"], why: "He planted it in front of him ﷺ and pronounced the iqamah." },
+        { q: "What did Bilal tell him ﷺ first?", a: "That the prayer had come", wrong: ["That a guest had come", "That rain was coming", "That the army was ready"], why: "Bilal came and informed him about the prayer, Abu Juhayfah said." }
+      ]
+    },
+    {
+      slug: "adhan-in-sham",
+      title: "One more adhan in Sham",
+      line: "When Umar came to Sham, Bilal called the adhan, and people wept.",
+      facts: ["Told by Aslam, who came with Umar", "The people remembered the Prophet ﷺ", "Aslam never saw a day of more tears"],
+      source: siyar(1, 357, "Bilal ibn Rabah", "Aslam, the freed man of Umar, said: we came to Sham with Umar, and Bilal called the adhan. The people remembered the Prophet ﷺ, and I never saw a day with more weeping.", "قدمنا الشام مع عمر، فأذن بلال"),
+      difficulty: 3,
+      questions: [
+        { q: "Bilal called the adhan in Sham when which caliph came?", a: "Umar", wrong: ["Abu Bakr", "Uthman", "Umar ibn Abdul-Aziz"], why: "We came to Sham with Umar, and Bilal called the adhan, Aslam said." },
+        { q: "Whom did the people remember when they heard Bilal?", a: "The Prophet ﷺ", wrong: ["Their old homes", "Their lost trade", "Their old battles"], why: "The people remembered the Prophet ﷺ, and many wept, Aslam said." },
+        { q: "Aslam never saw a day with more weeping than that one.", tf: true, why: "I never saw a day with more people weeping, Aslam said." }
+      ]
+    },
+    {
+      slug: "in-damascus",
+      title: "Back to his Lord in Sham",
+      line: "Bilal passed away in Damascus in the year 20 after the Hijrah.",
+      facts: ["Ibn Ishaq and others say so", "He was in his sixties", "Forty-four hadiths came from him"],
+      source: siyar(1, 359, "Bilal ibn Rabah", "Muhammad ibn Ibrahim at-Taymi, Ibn Ishaq and others say Bilal passed away in Damascus in the year 20; al-Waqidi says he was in his sixties.", "توفي بلال سنة عشرين بدمشق"),
+      difficulty: 4,
+      questions: [
+        { q: "In which land did Bilal pass away?", a: "Sham", wrong: ["Yemen", "Iraq", "Egypt"], why: "Bilal passed away in Damascus, in Sham, in the year 20, adh-Dhahabi says." },
+        { q: "In which year after the Hijrah did Bilal pass away, most say?", a: "The year 20", wrong: ["The year 1", "The year 11", "The year 60"], why: "Ibn Ishaq and others say Bilal passed away in the year 20." },
+        { q: "How many hadiths came from Bilal, adh-Dhahabi says?", a: "Forty-four", wrong: ["Five thousand", "Only two", "One thousand"], why: "Forty-four hadiths came from Bilal, four of them in the two Sahihs.", source: siyar(1, 360, "Bilal ibn Rabah", "Adh-Dhahabi says forty-four hadiths came from Bilal, four of them in the two Sahih books.", "جاء عنه: أربعة وأربعون حديثا") }
       ]
     }
   ]
@@ -490,6 +612,32 @@ const ABU_DHARR: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "prayed-before",
+      title: "Praying before he met him ﷺ",
+      line: "Before he met the Prophet ﷺ, Abu Dharr already prayed to Allah.",
+      facts: ["Told by Abu Dharr to Abdullah ibn as-Samit", "His tribe, Ghifar, broke the sacred months", "He faced where Allah turned him"],
+      source: hadith("muslim", "2473a", "Abu Dharr", "Sahih", "Abu Dharr said: we left our tribe Ghifar, who made the sacred months lawful. He said: I prayed for years before I met the Messenger of Allah ﷺ. I asked: for whom? He said: for Allah. I asked: which way did you face? He said: wherever my Lord turned me.", "I used to observe prayer three years before my meeting"),
+      difficulty: 2,
+      questions: [
+        { q: "Before he met the Prophet ﷺ, to whom did Abu Dharr pray?", a: "To Allah", wrong: ["To the idols of Makkah", "To the sun", "To no one"], why: "For whom did you pray? For Allah, Abu Dharr said." },
+        { q: "Which way did Abu Dharr face when he prayed back then?", a: "Wherever Allah turned him", wrong: ["Toward the sunrise", "Toward Jerusalem", "Toward his tent"], why: "I turned my face as Allah directed me to turn it, Abu Dharr said." },
+        { q: "What did Abu Dharr's tribe, Ghifar, do with the sacred months?", a: "Made them lawful", wrong: ["Kept them carefully", "Fasted in them", "Went to Hajj in them"], why: "We set out from our tribe Ghifar, who took the sacred months as lawful." }
+      ]
+    },
+    {
+      slug: "unays",
+      title: "What his brother heard",
+      line: "His brother Unays, a poet, said: he is truthful, they are liars.",
+      facts: ["Unays was one of the poets", "Makkah called him ﷺ a poet or a kahin", "Unays said: not like poetry at all"],
+      source: hadith("muslim", "2473a", "Abu Dharr", "Sahih", "Abu Dharr's brother Unays went to Makkah and came back saying: I met a man there on your religion, who says Allah sent him. People call him a poet, a kahin or a magician. I know the words of kahins and of poets, and his words are like neither. By Allah, he is truthful and they are liars.", "By Allah, he is truthful and they are liars"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Unays, Abu Dharr's brother, known as?", a: "One of the poets", wrong: ["A rich trader", "A judge", "A soldier"], why: "Unays was himself one of the poets, Abu Dharr said." },
+        { q: "What did Unays say of the man in Makkah and his enemies?", a: "He is truthful, they are liars", wrong: ["He is a poet like me", "He is a kahin", "No one can tell"], why: "By Allah, he is truthful and they are liars, Unays said." },
+        { q: "Unays said the Prophet's ﷺ words were just like poetry.", tf: false, why: "No. Unays said his words could not be uttered by any poet." }
+      ]
+    },
+    {
       slug: "search",
       title: "Looking for the truth",
       line: "Abu Dharr sought the Prophet ﷺ in Makkah; Ali led him.",
@@ -503,6 +651,32 @@ const ABU_DHARR: DeepUnit = {
       ]
     },
     {
+      slug: "zamzam",
+      title: "Thirty days on Zamzam",
+      line: "In Makkah, Abu Dharr lived on Zamzam alone for thirty days.",
+      facts: ["He was hurt for asking about the Prophet ﷺ", "He felt no hunger at all", "He ﷺ said: it is blessed, and it is food"],
+      source: hadith("muslim", "2473a", "Abu Dharr", "Sahih", "Abu Dharr stayed in Makkah for thirty days and nights with no food but the water of Zamzam. He grew fat and felt no hunger. The Prophet ﷺ asked: who has been feeding you? He said: only Zamzam. He ﷺ said: it is blessed, and it is food.", "There has been no food for me but the water of Zamzam"),
+      difficulty: 3,
+      questions: [
+        { q: "How long did Abu Dharr live on Zamzam water in Makkah?", a: "Thirty days and nights", wrong: ["Three days", "One night", "A whole year"], why: "I have been here for thirty nights or days, Abu Dharr said." },
+        { q: "What did he ﷺ say about Zamzam water?", a: "It is blessed, and it is food", wrong: ["It is only for wudu", "It is too salty", "It is for the sick only"], why: "It is blessed water, and it also serves as food, he ﷺ said." },
+        { q: "Abu Dharr felt hungry all through those days on Zamzam.", tf: false, why: "No. He grew fat and did not feel any hunger, Abu Dharr said." }
+      ]
+    },
+    {
+      slug: "first-salam",
+      title: "The first to say salam to him ﷺ",
+      line: "Abu Dharr was the first to greet him ﷺ with the salam.",
+      facts: ["He ﷺ had just prayed at the Ka'bah", "He ﷺ asked: where are you from?", "Abu Bakr hosted him with raisins of Ta'if"],
+      source: hadith("muslim", "2473a", "Abu Dharr", "Sahih", "When the Messenger of Allah ﷺ finished his prayer at the Ka'bah, Abu Dharr said: I was the first to greet him with the greeting of peace. He ﷺ replied: and upon you, and the mercy of Allah. Who are you? I said: from Ghifar. Abu Bakr asked to host me that night and gave me raisins of Ta'if, the first food I ate there.", "I was the first to greet him with the salutation of peace"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu Dharr the first person to do?", a: "Greet him ﷺ with the salam", wrong: ["Write down the Quran", "Pray in the Masjid of Madinah", "Call the adhan"], why: "I was the first to greet him with the salutation of peace, Abu Dharr said." },
+        { q: "Who asked to host Abu Dharr that night?", a: "Abu Bakr", wrong: ["Abu Jahl", "Abu Lahab", "Al-Abbas"], why: "Let me host him tonight, Abu Bakr said." },
+        { q: "What was the first food Abu Dharr ate in Makkah?", a: "Raisins of Ta'if", wrong: ["Roast meat", "Barley bread", "Fresh fish"], why: "Abu Bakr brought us raisins of Ta'if, the first food I ate there." }
+      ]
+    },
+    {
       slug: "aloud",
       title: "Said out loud",
       line: "Abu Dharr declared the shahadah aloud in the Masjid al-Haram.",
@@ -513,6 +687,32 @@ const ABU_DHARR: DeepUnit = {
         { q: "Where did Abu Dharr declare his Islam aloud?", a: "In the Masjid al-Haram", wrong: ["In his tent", "In Madinah", "In Sham"], why: "He went to the Masjid in Makkah." },
         { q: "Who protected him from the angry people?", a: "Al-Abbas", wrong: ["Abu Lahab", "Abu Sufyan", "Khalid"], why: "Al-Abbas reminded them his tribe was on their trade road." },
         { q: "The Prophet ﷺ first told him to go back to his people.", tf: true, why: "He said: go back and tell them." }
+      ]
+    },
+    {
+      slug: "half-of-ghifar",
+      title: "Half of Ghifar, then the rest",
+      line: "Half of Ghifar became Muslim through Abu Dharr; the rest later.",
+      facts: ["His brother and mother came first", "The rest waited for Madinah", "Then Aslam came too"],
+      source: hadith("muslim", "2473a", "Abu Dharr", "Sahih", "He ﷺ told Abu Dharr: will you take my message to your people? His brother Unays and his mother became Muslim, then half of Ghifar. The other half said: when he comes to Madinah. When he ﷺ came to Madinah, they became Muslim too, and so did Aslam.", "and half of the tribe embraced Islam and their chief"),
+      difficulty: 3,
+      questions: [
+        { q: "Who became Muslim first, after Abu Dharr came home?", a: "His brother and his mother", wrong: ["His uncle's whole tribe", "The chief of Quraysh", "No one at all"], why: "Unays embraced Islam, then our mother, Abu Dharr said." },
+        { q: "How much of Ghifar became Muslim at first?", a: "Half of the tribe", wrong: ["All of it", "One man only", "None"], why: "We came to our tribe, and half of the tribe embraced Islam." },
+        { q: "When did the other half of Ghifar become Muslim?", a: "When he ﷺ came to Madinah", wrong: ["After the Battle of Badr", "Before Abu Dharr came", "Never"], why: "When he ﷺ came to Madinah, the other half also embraced Islam." }
+      ]
+    },
+    {
+      slug: "to-madinah",
+      title: "With his people, then Madinah",
+      line: "Abu Dharr stayed with his people, then came to Madinah for good.",
+      facts: ["He stayed home as he ﷺ told him", "After the Hijrah he came to Madinah", "He stayed close to him ﷺ and fought with him"],
+      source: siyar(2, 46, "Abu Dharr al-Ghifari", "Adh-Dhahabi says Abu Dharr went back to his people's land and stayed there as the Prophet ﷺ told him. When the Prophet ﷺ made the Hijrah, Abu Dharr came to him, kept close to him and fought with him.", "ثم إنه رد إلى بلاد قومه، فأقام بها بأمر النبي"),
+      difficulty: 3,
+      questions: [
+        { q: "After becoming Muslim, where did Abu Dharr stay at first?", a: "With his own people", wrong: ["In Abyssinia", "In Abu Bakr's house", "In Sham"], why: "He went back to his people's land and stayed there, as he ﷺ told him." },
+        { q: "When did Abu Dharr come to live in Madinah?", a: "After the Hijrah", wrong: ["Before the Hijrah", "After the Prophet ﷺ died", "Never"], why: "When the Prophet ﷺ made the Hijrah, Abu Dharr went to him." },
+        { q: "In Madinah, Abu Dharr stayed close to him ﷺ and fought with him.", tf: true, why: "He kept close to him ﷺ and fought with him, adh-Dhahabi says." }
       ]
     },
     {
@@ -543,6 +743,19 @@ const ABU_DHARR: DeepUnit = {
       ]
     },
     {
+      slug: "not-even-two",
+      title: "Not even over two",
+      line: "He ﷺ told Abu Dharr: do not lead even two people.",
+      facts: ["He ﷺ said: I love for you what I love for myself", "Nor look after an orphan's wealth", "Advice given out of love"],
+      source: hadith("muslim", "1826", "Abu Dharr", "Sahih", "The Messenger of Allah ﷺ said: Abu Dharr, I see that you are weak, and I love for you what I love for myself. Do not rule over even two people, and do not take charge of an orphan's wealth.", "I like for thee what I like for myself"),
+      difficulty: 3,
+      questions: [
+        { q: "Over how many people did he ﷺ tell Abu Dharr not to rule?", a: "Not even two", wrong: ["Not more than ten", "Not over his tribe", "Not over a city"], why: "Do not rule over even two persons, he ﷺ told Abu Dharr." },
+        { q: "Whose wealth did he ﷺ tell Abu Dharr not to look after?", a: "An orphan's", wrong: ["A trader's", "His own tribe's", "The masjid's"], why: "Do not manage the property of an orphan, he ﷺ said." },
+        { q: "He ﷺ said: I love for you what I love for myself.", tf: true, why: "I like for you what I like for myself, he ﷺ told Abu Dharr." }
+      ]
+    },
+    {
       slug: "smile",
       title: "Even a cheerful face",
       line: "Never belittle any good, even a cheerful face.",
@@ -553,6 +766,72 @@ const ABU_DHARR: DeepUnit = {
         { q: "Which small good deed is named in the hadith?", a: "Meeting your brother with a cheerful face", wrong: ["Building a masjid", "Giving gold", "Fasting a year"], why: "Even a cheerful face counts." },
         { q: "What should we never think little of?", a: "Any good deed", wrong: ["Any sin", "Any game", "Any meal"], why: "Small good deeds still matter." },
         { q: "A smile can be a good deed.", tf: true, why: "A cheerful face is named as good." }
+      ]
+    },
+    {
+      slug: "on-time",
+      title: "Pray it on time",
+      line: "If rulers delay prayer, pray on time, he ﷺ told Abu Dharr.",
+      facts: ["Told by Abu Dharr", "Leaders after him ﷺ would delay it", "Praying with them again is extra reward"],
+      source: hadith("muslim", "648b", "Abu Dharr", "Sahih", "The Messenger of Allah ﷺ said: Abu Dharr, after me there will be rulers who let the prayer die. Pray it at its time. If you then pray with them, it is an extra prayer for you; if not, you have kept your prayer safe.", "you would soon find after me rulers who would make their prayers dead"),
+      difficulty: 4,
+      questions: [
+        { q: "What would some rulers after him ﷺ do with the prayer?", a: "Delay it past its time", wrong: ["Make it longer", "Pray it in the street", "Add a new prayer"], why: "After me there will be rulers who would make their prayers dead, he ﷺ said." },
+        { q: "What did he ﷺ tell Abu Dharr to do then?", a: "Pray at its proper time", wrong: ["Stop going to the masjid", "Pray only at home", "Wait for the rulers"], why: "Say the prayer at its prescribed time, he ﷺ told Abu Dharr." },
+        { q: "If he then prayed with them, what would that prayer be?", a: "An extra prayer for him", wrong: ["A wasted prayer", "A sin", "His only prayer"], why: "If you pray with them, it would be a supererogatory prayer for you." }
+      ]
+    },
+    {
+      slug: "seven-things",
+      title: "Seven things he was told",
+      line: "Abu Dharr's beloved friend ﷺ told him to love the poor and more.",
+      facts: ["Look at those below you, not above", "Say the truth, even when bitter", "Say often: la hawla wa la quwwata illa billah"],
+      source: siyar(2, 64, "Abu Dharr al-Ghifari", "Abu Dharr said: my beloved friend ﷺ told me seven things: to love the poor and be close to them, to look at those below me, to ask no one for anything, to keep ties of kin even when they turn away, to say the truth even if it is bitter, not to fear blame for Allah, and to say often: la hawla wa la quwwata illa billah, a treasure from under the Throne.", "أمرني بحب المساكين، والدنو منهم"),
+      difficulty: 4,
+      questions: [
+        { q: "Whom was Abu Dharr told to love and stay close to?", a: "The poor", wrong: ["The rich", "The rulers", "The poets"], why: "He ﷺ told me to love the poor and be close to them, Abu Dharr said." },
+        { q: "At whom was Abu Dharr told to look, to stay thankful?", a: "Those below him", wrong: ["Those above him", "The kings", "The traders"], why: "He ﷺ told me to look at those below me, Abu Dharr said." },
+        { q: "How was Abu Dharr told to say the truth?", a: "Even if it is bitter", wrong: ["Only when it is easy", "Only in secret", "Only to friends"], why: "He ﷺ told me to say the truth even if it is bitter, Abu Dharr said." },
+        { q: "Abu Dharr was told to keep ties of kin only with those who are kind to him.", tf: false, why: "No. He was told to keep ties of kin even when they turn away." }
+      ]
+    },
+    {
+      slug: "teacher",
+      title: "Teaching under three caliphs",
+      line: "Abu Dharr answered questions on the deen under three caliphs.",
+      facts: ["People came to him with their questions", "He was there when Jerusalem was opened", "He was a leader in truth and simple living"],
+      source: siyar(2, 46, "Abu Dharr al-Ghifari", "Adh-Dhahabi says Abu Dharr gave fatwa, answers on the deen, in the caliphates of Abu Bakr, Umar and Uthman.", "وكان يفتي في خلافة أبي بكر، وعمر، وعثمان"),
+      difficulty: 4,
+      questions: [
+        { q: "Under which caliphs did Abu Dharr give answers on the deen?", a: "Abu Bakr, Umar and Uthman", wrong: ["Only Ali", "No caliph at all", "Only the Abbasids"], why: "He gave fatwa in the caliphates of Abu Bakr, Umar and Uthman, adh-Dhahabi says." },
+        { q: "Which city's opening did Abu Dharr see with Umar?", a: "Jerusalem", wrong: ["Constantinople", "Cairo", "Samarkand"], why: "He was there when Bayt al-Maqdis was opened, with Umar, adh-Dhahabi says.", source: siyar(2, 47, "Abu Dharr al-Ghifari", "Adh-Dhahabi says Abu Dharr was there, with Umar, when Bayt al-Maqdis (Jerusalem) was opened.", "وقد شهد فتح بيت المقدس مع عمر") },
+        { q: "Adh-Dhahabi calls Abu Dharr a leader in simple living and truthfulness.", tf: true, why: "He was a leader in zuhd, truthfulness, knowledge and deeds, adh-Dhahabi says.", source: siyar(2, 47, "Abu Dharr al-Ghifari", "Adh-Dhahabi says Abu Dharr was a leader in zuhd (simple living), truthfulness, knowledge and deeds, saying the truth and fearing no blame for Allah.", "وكان رأسا في الزهد، والصدق، والعلم، والعمل") }
+      ]
+    },
+    {
+      slug: "ar-rabadhah",
+      title: "His few camels at ar-Rabadhah",
+      line: "Abu Dharr chose to live at ar-Rabadhah with his few camels.",
+      facts: ["Told by Abdullah ibn as-Samit", "Uthman asked him to live near him in Madinah", "He turned down camels from the charity"],
+      source: siyar(2, 67, "Abu Dharr al-Ghifari", "Abdullah ibn as-Samit said: Uthman told Abu Dharr: we sent for you so you would live near us in Madinah. He said: I have no need of that; let me go to ar-Rabadhah. Uthman said yes, and offered him camels from the charity. He said: I have no need of them; Abu Dharr's few camels are enough for him.", "يكفي أبا ذر صريمته"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did Abu Dharr ask to go and live?", a: "Ar-Rabadhah", wrong: ["Damascus", "Kufah", "Yemen"], why: "Let me go to ar-Rabadhah, Abu Dharr told Uthman." },
+        { q: "What did Uthman offer him for his new home?", a: "Camels from the charity", wrong: ["A big house", "A post as governor", "A bag of gold"], why: "Uthman said yes, and offered him camels from the charity." },
+        { q: "Abu Dharr said his own few camels were enough for him.", tf: true, why: "Abu Dharr's few camels are enough for him, he told Uthman." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Back to his Lord at ar-Rabadhah",
+      line: "Abu Dharr passed away at ar-Rabadhah in the year 32.",
+      facts: ["Al-Fallas and others give the year", "Some say it was in Dhul-Hijjah", "Two hundred and eighty-one hadiths came from him"],
+      source: siyar(2, 74, "Abu Dharr al-Ghifari", "Al-Fallas, al-Haytham ibn Adi and others say Abu Dharr passed away in the year 32; some say in Dhul-Hijjah.", "مات سنة اثنتين وثلاثين"),
+      difficulty: 4,
+      questions: [
+        { q: "In which year after the Hijrah did Abu Dharr pass away?", a: "The year 32", wrong: ["The year 3", "The year 60", "The year 11"], why: "Al-Fallas and others say Abu Dharr passed away in the year 32." },
+        { q: "Where were Abu Dharr's last days?", a: "Ar-Rabadhah", wrong: ["Makkah", "Damascus", "Basrah"], why: "He passed away at ar-Rabadhah, where he had asked to live.", source: siyar(2, 67, "Abu Dharr al-Ghifari", "Abdullah ibn as-Samit said: Abu Dharr asked Uthman to let him go to ar-Rabadhah, and Uthman said yes.", "ائذن لي إلى الربذة") },
+        { q: "How many hadiths came from Abu Dharr, adh-Dhahabi says?", a: "Two hundred and eighty-one", wrong: ["Forty-four", "Five thousand", "Only ten"], why: "Two hundred and eighty-one hadiths came from him, twelve in both Sahihs.", source: siyar(2, 75, "Abu Dharr al-Ghifari", "Adh-Dhahabi says two hundred and eighty-one hadiths came from Abu Dharr; al-Bukhari and Muslim agree on twelve of them.", "وله مائتا حديث وأحد وثمانون حديثا") }
       ]
     }
   ]

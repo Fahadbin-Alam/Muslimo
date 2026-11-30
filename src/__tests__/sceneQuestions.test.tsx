@@ -167,8 +167,11 @@ describe("which questions are asked on a scene", () => {
     // he said salam, why he ﷺ sent Abu Rafi' back at first, what he ﷺ said about the water of the sea, and where he ﷺ
     // told the woman to sit. Sawdah's lesson in the Mothers of the Believers now teaches her giving her day to Aishah
     // (Muslim 1463b) in place of "married after Khadijah", which that hadith does not say, so one more place asks a
-    // question of Sawdah's scene.
-    expect(places).toBe(5702);
+    // question of Sawdah's scene. Bilal's and Abu Dharr's units now tell their lives from start to finish, so each
+    // gets review cards and a new final quiz: four more places ask one of their scene questions (whom he ﷺ told to
+    // call the adhan, what he ﷺ heard in Paradise, who led and who protected Abu Dharr, what Abu Dharr had done
+    // wrong, which small deed is named), and every one of them is still asked in its own lesson.
+    expect(places).toBe(5706);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
