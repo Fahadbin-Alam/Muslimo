@@ -21,6 +21,7 @@ import { SAHABAH_EXTREME } from "./sahabahExtreme";
 import { QURAN1_EXTREME } from "./quran1Extreme";
 import { QURAN2_EXTREME } from "./quran2Extreme";
 import { QURAN3_EXTREME } from "./quran3Extreme";
+import { QURAN4_EXTREME } from "./quran4Extreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -51,4 +52,5 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...QURAN1_EXTREME,
   ...QURAN2_EXTREME,
   ...QURAN3_EXTREME,
+  ...QURAN4_EXTREME,
 };
