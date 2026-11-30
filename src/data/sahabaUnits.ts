@@ -2162,6 +2162,48 @@ const ANAS: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Hamzah of Banu an-Najjar",
+      line: "Anas ibn Malik was an Ansari of Banu an-Najjar.",
+      facts: ["His kunya was Abu Hamzah", "His mother was Umm Sulaym bint Milhan", "Adh-Dhahabi calls him the narrator of Islam"],
+      source: siyar(3, 395, "Anas ibn Malik", "Adh-Dhahabi begins the life of Anas ibn Malik ibn an-Nadr ibn Damdam al-Ansari, of Banu an-Najjar.", "أنس بن مالك بن النضر بن ضمضم الأنصاري"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Anas ibn Malik's kunya?", a: "Abu Hamzah", wrong: ["Abu Hurairah", "Abu Talhah", "Abu Ayyub"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "أبو حمزة الأنصاري، الخزرجي، النجاري"), why: "Abu Hamzah al-Ansari, of the Khazraj and Banu an-Najjar." },
+        { q: "Which clan of the Ansar was Anas from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Zafar"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "أبو حمزة الأنصاري، الخزرجي، النجاري"), why: "Al-Khazraji, an-Najjari: of Banu an-Najjar." },
+        { q: "Who was Anas's mother?", a: "Umm Sulaym bint Milhan", wrong: ["Umm Haram bint Milhan", "Umm Ayman", "Umm Salamah"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "وأمه أم سليم بنت ملحان، وخالته أم حرام"), why: "His mother Umm Sulaym bint Milhan; Umm Haram was his aunt." },
+        { q: "Adh-Dhahabi calls Anas the narrator of Islam.", tf: true, source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "الإمام، المفتي، المقرئ، المحدث، راوية الإسلام"), why: "The imam, the mufti, the reciter, the narrator of Islam." }
+      ]
+    },
+    {
+      slug: "ten-years-old",
+      title: "Ten years old",
+      line: "Anas's mother and aunts kept urging the young boy on.",
+      facts: ["He was twenty when the Prophet ﷺ died", "His mother and aunts urged him to serve", "So he served him for ten years"],
+      source: hadith("bukhari", "5166", "Anas ibn Malik", "Sahih", "Anas: I was ten years old when the Messenger of Allah ﷺ arrived in Madinah. My mother and aunts urged me to serve the Prophet ﷺ, and I served him for ten years. When he died I was twenty.", "My mother and aunts used to urge me to serve the Prophet"),
+      difficulty: 1,
+      questions: [
+        { q: "How old was Anas when the Prophet ﷺ came to Madinah?", a: "Ten", wrong: ["Five", "Fifteen", "Twenty"], why: "I was ten years old when he arrived at Madinah." },
+        { q: "How old was Anas when the Prophet ﷺ died?", a: "Twenty", wrong: ["Ten", "Thirty", "Forty"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "المدينة وأنا ابن عشر، ومات وأنا ابن عشرين"), why: "He came when I was ten and died when I was twenty." },
+        { q: "Who urged young Anas to keep serving the Prophet ﷺ?", a: "His mother and aunts", wrong: ["His older brothers", "The Muhajirun", "His teachers"], why: "My mother and aunts used to urge me to serve him." },
+        { q: "Anas served the Prophet ﷺ for about ten years.", tf: true, why: "He came at ten and the Prophet ﷺ died when Anas was twenty." }
+      ]
+    },
+    {
+      slug: "half-khimar",
+      title: "Half of her headcover",
+      line: "Umm Sulaym dressed Anas in her own headcover to serve.",
+      facts: ["She cut a garment from half her khimar", "She called him Unays, little Anas", "She asked the Prophet ﷺ to make dua for him"],
+      source: hadith("muslim", "2481b", "Anas ibn Malik", "Sahih", "Anas: my mother came to the Messenger of Allah ﷺ. She had made my lower garment from half of her headcover and covered me with the other half. She said: this is my son Unays, I have brought him to serve you, so make dua for him.", "she prepared my lower garment out of the half of her headdress"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Umm Sulaym make Anas's garment from?", a: "Half of her headcover", wrong: ["Her husband's cloak", "A gift from Khadijah", "A new robe she bought"], why: "She prepared my lower garment out of half of her headdress." },
+        { q: "What name did Umm Sulaym use for her son?", a: "Unays", wrong: ["Hamzah", "Umayr", "Malik"], source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "هذا أنيس ابني، أتيتك به يخدمك، فادع الله له"), why: "This is Unays, my son; I brought him to serve you." },
+        { q: "Why did Umm Sulaym bring Anas to the Prophet ﷺ?", a: "To serve him", wrong: ["To learn trade", "To be his scribe", "To join the army"], why: "I have brought him to you to serve you." },
+        { q: "Umm Sulaym used her own headcover to dress Anas.", tf: true, source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "قد أزرتني بنصف خمارها، وردتني ببعضه"), why: "She used half her khimar as his lower garment and the rest on top." }
+      ]
+    },
+    {
       slug: "brought",
       title: "A wise boy",
       line: "Abu Talhah brought young Anas to serve the Prophet ﷺ.",
@@ -2175,16 +2217,17 @@ const ANAS: DeepUnit = {
       ]
     },
     {
-      slug: "never-uff",
-      title: "Never once \"uff\"",
-      line: "He ﷺ never said 'uff' or 'why did you?' to Anas.",
-      facts: ["Uff: a word of annoyance", "Never 'why did you do that?'"],
-      source: hadith("bukhari", "6038", "Anas", "Sahih", "I served the Prophet ﷺ for ten years, and he never said 'uff' to me, nor 'why did you do this?'"),
+      slug: "fasting-visit",
+      title: "I am fasting",
+      line: "He ﷺ visited Umm Sulaym while fasting and made dua for Anas.",
+      facts: ["She brought dates and butter", "He ﷺ prayed a voluntary prayer in her house", "Her special request: your servant Anas"],
+      source: hadith("bukhari", "1982", "Anas ibn Malik", "Sahih", "The Prophet ﷺ visited Umm Sulaym and she brought him dates and butter. He said: put the butter and dates back in their containers, for I am fasting. Then he prayed a voluntary prayer in her house and made dua for her and her family. She said: I have a special request: your servant Anas. He left nothing good of this world or the next without asking it for me.", "Replace the ghee and dates in their respective containers for I am fasting"),
       difficulty: 2,
       questions: [
-        { q: "How long did Anas serve the Prophet ﷺ?", a: "Ten years", wrong: ["One year", "Three years", "Forty years"], why: "Anas said ten years." },
-        { q: "What did the Prophet ﷺ never say to him?", a: "Uff", wrong: ["Salam", "Thank you", "Bismillah"], why: "Not even a small word of annoyance." },
-        { q: "What can we learn for those who help us?", a: "Be gentle and patient with them", wrong: ["Blame them for everything", "Never thank them", "Shout to be quick"], why: "This was his gentle way." }
+        { q: "What did Umm Sulaym offer the Prophet ﷺ on his visit?", a: "Dates and butter", wrong: ["Bread and meat", "Milk and honey", "Barley soup"], why: "She placed before him dates and ghee." },
+        { q: "Why did the Prophet ﷺ not eat Umm Sulaym's dates?", a: "He was fasting", wrong: ["He was full", "They were not ripe", "He was travelling"], why: "Put them back in their containers, for I am fasting." },
+        { q: "What was Umm Sulaym's special request?", a: "A dua for her son Anas", wrong: ["A house near the mosque", "A share of booty", "A wife for Anas"], why: "I have a special request: your servant Anas." },
+        { q: "He ﷺ asked for only worldly good for Anas.", tf: false, why: "He left nothing good of this world or the next that he did not ask for him." }
       ]
     },
     {
@@ -2201,6 +2244,61 @@ const ANAS: DeepUnit = {
       ]
     },
     {
+      slug: "a-hundred",
+      title: "Over a hundred",
+      line: "The dua came true: Anas had great wealth and many children.",
+      facts: ["His children and grandchildren were about a hundred", "He was among the Ansar with the most wealth", "His vineyard bore fruit twice a year"],
+      source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "فوالله إن مالي لكثير، وإن ولدي وولد ولدي يتعادون على نحو من مائة اليوم"),
+      difficulty: 2,
+      questions: [
+        { q: "About how many children and grandchildren did Anas have?", a: "About a hundred", wrong: ["About ten", "About twenty", "About forty"], why: "My children and grandchildren number about a hundred today." },
+        { q: "Among the Ansar, where did Anas stand in wealth?", a: "Among the richest", wrong: ["Among the poorest", "In the middle", "He had no wealth"], source: hadith("bukhari", "1982", "Anas ibn Malik", "Sahih", "Anas: so I am one of the richest of the Ansar.", "I am one of the richest among the Ansar"), why: "I am one of the richest among the Ansar." },
+        { q: "How often did Anas's vineyard bear fruit?", a: "Twice a year", wrong: ["Once a year", "Every other year", "Every month"], source: siyar(3, 399, "Anas ibn Malik", "Anas: Allah gave me much wealth, so that a vineyard of mine bore fruit twice a year. The Prophet ﷺ visited Umm Sulaym, and she brought him dates and butter. He said: put your dates back in their container and your butter in its skin, for I am fasting. Then he prayed a voluntary prayer and made dua for her household. She said: I have a special one: your servant Anas. He left no good of this world or the next without asking it for me. Anas: I am among the Ansar with the most wealth.", "حتى إن كرما لي لتحمل في السنة مرتين"), why: "A vineyard of mine bore fruit twice a year." },
+        { q: "Anas swore by Allah that his wealth had become great.", tf: true, why: "By Allah, my wealth is great." }
+      ]
+    },
+    {
+      slug: "fruit-twice",
+      title: "Basil like musk",
+      line: "Abu al-Aliyah described the blessed garden of Anas.",
+      facts: ["Anas served the Prophet ﷺ ten years", "The Prophet ﷺ made dua for him", "His garden's basil smelled of musk"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "وكان فيها ريحان يجيء منه ريح المسك"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the basil in Anas's garden smell like?", a: "Musk", wrong: ["Roses", "Rain", "Fresh bread"], why: "There was basil in it that smelled of musk." },
+        { q: "Who described Anas's garden with basil like musk?", a: "Abu al-Aliyah", wrong: ["Abu Hurairah", "Thabit al-Bunani", "Ibn Sirin"], why: "Abu al-Aliyah: he served him ten years, and he made dua for him." },
+        { q: "Abu al-Aliyah was asked whether Anas heard from the Prophet ﷺ. His answer?", a: "He served him ten years", wrong: ["He met him once", "He only saw him", "He heard from others"], why: "He served him ten years and he made dua for him." },
+        { q: "Thumamah also said Anas's vineyard bore fruit twice a year.", tf: true, source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "كان كرم أنس يحمل في السنة مرتين"), why: "Thumamah: the vineyard of Anas bore fruit twice a year." }
+      ]
+    },
+    {
+      slug: "never-uff",
+      title: "Never once \"uff\"",
+      line: "He ﷺ never said 'uff' or 'why did you?' to Anas.",
+      facts: ["Uff: a word of annoyance", "Never 'why did you do that?'"],
+      source: hadith("bukhari", "6038", "Anas", "Sahih", "I served the Prophet ﷺ for ten years, and he never said 'uff' to me, nor 'why did you do this?'"),
+      difficulty: 2,
+      questions: [
+        { q: "How long did Anas serve the Prophet ﷺ?", a: "Ten years", wrong: ["One year", "Three years", "Forty years"], why: "Anas said ten years." },
+        { q: "What did the Prophet ﷺ never say to him?", a: "Uff", wrong: ["Salam", "Thank you", "Bismillah"], why: "Not even a small word of annoyance." },
+        { q: "What can we learn for those who help us?", a: "Be gentle and patient with them", wrong: ["Blame them for everything", "Never thank them", "Shout to be quick"], why: "This was his gentle way." }
+      ]
+    },
+    {
+      slug: "unays-errand",
+      title: "Unays, did you go?",
+      line: "Anas stopped by children playing, and he ﷺ only smiled.",
+      facts: ["He sent Anas on an errand", "Anas stopped by children playing", "He ﷺ held his neck from behind, smiling"],
+      source: hadith("muslim", "2310a", "Anas ibn Malik", "Sahih", "Anas: he ﷺ sent me on an errand. I said: by Allah I will not go, though in myself I meant to go. I went out and came upon children playing in the street. Then he ﷺ took hold of the back of my neck from behind. I looked at him and he was smiling. He said: Unays, did you go where I told you? I said: yes, I am going, O Messenger of Allah.", "I found him smiling"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Anas stop to do on his errand?", a: "Watch children playing", wrong: ["Buy dates", "Sleep in the shade", "Visit his mother"], why: "I came across children who were playing in the street." },
+        { q: "How did the Prophet ﷺ look when he found Anas?", a: "Smiling", wrong: ["Angry", "Tired", "Sad"], why: "As I looked toward him I found him smiling." },
+        { q: "What did he ﷺ ask the boy he found playing?", a: "Unays, did you go?", wrong: ["Why are you late?", "Who are your friends?", "Are you hungry?"], why: "Unays, did you go where I commanded you to go?" },
+        { q: "The Prophet ﷺ scolded Anas in front of the children.", tf: false, why: "He held his neck gently from behind, smiling, and asked if he had gone." }
+      ]
+    },
+    {
       slug: "secret",
       title: "Keeping a secret",
       line: "Anas kept the Prophet's ﷺ secret, even from his own mother.",
@@ -2211,6 +2309,271 @@ const ANAS: DeepUnit = {
         { q: "What was Anas doing when the Prophet ﷺ sent him on an errand?", a: "Playing with friends", wrong: ["Sleeping", "Praying", "Eating"], why: "He was playing with other boys." },
         { q: "Whom did Anas refuse to tell the secret?", a: "His own mother", wrong: ["No one asked", "The Prophet ﷺ", "Abu Bakr"], why: "He kept it even from her." },
         { q: "What did his mother say about the secret?", a: "Never tell it to anyone", wrong: ["Tell me now", "Tell your friends", "Write it down"], why: "She taught him to keep trusts." }
+      ]
+    },
+    {
+      slug: "abu-umayr",
+      title: "Abu Umayr's little bird",
+      line: "He ﷺ joked with Anas's little brother about his bird.",
+      facts: ["The Prophet ﷺ mixed with the family", "Anas's younger brother was Abu Umayr", "An-nughayr: a small bird"],
+      source: hadith("bukhari", "6129", "Anas ibn Malik", "Sahih", "Anas: the Prophet ﷺ used to mix with us, so much that he would say to a younger brother of mine: O Abu Umayr, what did the nughayr do?", "he would say to a younger brother of mine"),
+      difficulty: 1,
+      questions: [
+        { q: "Whom did the Prophet ﷺ ask about the nughayr?", a: "Anas's younger brother", wrong: ["Anas's son", "Abu Talhah", "A boy of Makkah"], why: "He would say to a younger brother of mine: O Abu Umayr." },
+        { q: "What was the nughayr?", a: "A small bird", wrong: ["A toy sword", "A little goat", "A wooden horse"], why: "What did the nughayr, a kind of bird, do?" },
+        { q: "What did the Prophet ﷺ call Anas's little brother?", a: "Abu Umayr", wrong: ["Abu Hamzah", "Abu Bakr", "Abu Hurairah"], why: "O Abu Umayr, what did the nughayr do?" },
+        { q: "The Prophet ﷺ was kind and playful with children.", tf: true, why: "He used to mix with us and joke with Anas's little brother." }
+      ]
+    },
+    {
+      slug: "uhud-water",
+      title: "Water at Uhud",
+      line: "At Uhud, Anas saw Aishah and his mother carrying water.",
+      facts: ["Some people had moved back from the Prophet ﷺ", "Aishah and Umm Sulaym hurried with waterskins", "They poured water into people's mouths"],
+      source: hadith("bukhari", "2880", "Anas ibn Malik", "Sahih", "Anas: on the day of Uhud, when some people moved back from the Prophet ﷺ, I saw Aishah bint Abi Bakr and Umm Sulaym hurrying with their waterskins. They poured water into the people's mouths, then went back to fill them again.", "pour the water in the mouths of the people"),
+      difficulty: 2,
+      questions: [
+        { q: "Which two women did Anas see carrying water at Uhud?", a: "Aishah and Umm Sulaym", wrong: ["Hafsah and Zaynab", "Fatimah and Asma", "Umm Haram and Sawdah"], why: "I saw Aishah bint Abi Bakr and Umm Sulaym." },
+        { q: "What were Aishah and Umm Sulaym carrying at Uhud?", a: "Waterskins", wrong: ["Swords", "Arrows", "Bread"], why: "Hurrying with their water skins." },
+        { q: "What did the two women do with the water at Uhud?", a: "Poured it into people's mouths", wrong: ["Washed the horses", "Saved it for later", "Put out a fire"], why: "They would pour the water in the mouths of the people." },
+        { q: "They gave water once and then left the field.", tf: false, why: "They went back to fill the waterskins again and came back." }
+      ]
+    },
+    {
+      slug: "the-hijab",
+      title: "When the hijab came down",
+      line: "Anas knew best how the verses of the hijab came down.",
+      facts: ["It was at the wedding of Zaynab bint Jahsh", "Some guests stayed long after the meal", "He ﷺ drew a curtain between him and Anas"],
+      source: hadith("bukhari", "5166", "Anas ibn Malik", "Sahih", "Anas: I knew best of all people about the hijab when it came down. It came down when the Messenger of Allah ﷺ married Zaynab bint Jahsh. He invited people to a meal; some stayed long. He went out and I with him, then came back. When they had left, he drew a curtain between me and him, and the verses of the hijab came down.", "drew a curtain between me and him"),
+      difficulty: 3,
+      questions: [
+        { q: "At whose wedding did the verses of the hijab come down?", a: "Zaynab bint Jahsh", wrong: ["Aishah bint Abi Bakr", "Hafsah bint Umar", "Safiyyah bint Huyayy"], why: "It was revealed when he married Zaynab bint Jahsh." },
+        { q: "What did the Prophet ﷺ do once the guests had left?", a: "Drew a curtain between him and Anas", wrong: ["Closed the mosque", "Sent Anas home", "Asked for more food"], why: "The Prophet ﷺ drew a curtain between me and him." },
+        { q: "What did Anas say he knew best of all people?", a: "How the hijab came down", wrong: ["The battles of Badr", "The rules of zakat", "The house of Abu Bakr"], why: "I knew about the order of the hijab more than anyone." },
+        { q: "All the guests left right after eating.", tf: false, why: "A few stayed with the Prophet ﷺ for a long time." }
+      ]
+    },
+    {
+      slug: "two-ears",
+      title: "O you with two ears",
+      line: "The Prophet ﷺ joked with Anas: O you with two ears.",
+      facts: ["Dhul-udhunayn: the one with two ears", "Abu Usamah: he only meant it as a joke", "He ﷺ was kind and light with Anas"],
+      source: hadith("abudawud", "5002", "Anas ibn Malik", "Sahih", "Anas: the Prophet ﷺ called me: O you with the two ears.", "O you with the two ears"),
+      difficulty: 1,
+      questions: [
+        { q: "What did the Prophet ﷺ playfully call Anas?", a: "O you with two ears", wrong: ["O little lion", "O son of the desert", "O sleepy one"], why: "The Prophet ﷺ addressed me as: O you with the two ears." },
+        { q: "Ya dha al-udhunayn: what does it mean?", a: "O you with two ears", wrong: ["O you with two hands", "O you with two names", "O you with two homes"], source: siyar(3, 402, "Anas ibn Malik", "The Prophet ﷺ said to Anas: O you with two ears. Anas was present at the opening of Tustar and brought its ruler, al-Hurmuzan, to Umar; al-Hurmuzan became Muslim and his Islam was good.", "يا ذا الأذنين"), why: "He said to Anas: O you with two ears." },
+        { q: "The Prophet ﷺ said it to Anas as a joke.", tf: true, source: hadith("tirmidhi", "1992", "Anas ibn Malik", "Sahih", "He said: O possessor of two ears. Abu Usamah said: he only meant it as a joke.", "He only meant it as a joke"), why: "Abu Usamah said: he only meant it as a joke." }
+      ]
+    },
+    {
+      slug: "eight-campaigns",
+      title: "Eight campaigns",
+      line: "Anas went out on eight campaigns and pledged under the tree.",
+      facts: ["His son Musa counted eight campaigns", "He gave the pledge under the tree", "He stayed with the Prophet ﷺ from hijrah to death"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "أن أنسا غزا ثمان غزوات"),
+      difficulty: 2,
+      questions: [
+        { q: "How many campaigns did Anas go on, says his son Musa?", a: "Eight", wrong: ["Two", "Twenty", "Forty"], why: "Musa ibn Anas: Anas went on eight campaigns." },
+        { q: "Which pledge did Anas take part in?", a: "The pledge under the tree", wrong: ["The first Aqabah", "The pledge of women", "No pledge at all"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "وغزا معه غير مرة، وبايع تحت الشجرة"), why: "He went on campaigns with him more than once and pledged under the tree." },
+        { q: "Who reports the number of Anas's campaigns?", a: "His son Musa", wrong: ["Abu Hurairah", "His mother", "Umar"], why: "Musa ibn Anas: Anas went on eight campaigns." },
+        { q: "Anas stayed close to the Prophet ﷺ from the hijrah to his death.", tf: true, source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "ولازمه أكمل الملازمة منذ هاجر، وإلى أن مات"), why: "He kept with him from the hijrah until he died." }
+      ]
+    },
+    {
+      slug: "last-look",
+      title: "The last look",
+      line: "On his last Monday, he ﷺ lifted the curtain and smiled.",
+      facts: ["Abu Bakr was leading the prayer", "His face was like a page of the mushaf", "He ﷺ died that same day"],
+      source: hadith("bukhari", "680", "Anas ibn Malik", "Sahih", "Anas: Abu Bakr led the people in prayer in the Prophet's ﷺ last illness. On Monday, while they stood in rows, the Prophet ﷺ lifted the curtain of his room and looked at us. His face was like a page of the mushaf, and he smiled. He signalled us to finish our prayer, let the curtain fall, and died that same day.", "he smiled cheerfully"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was leading the prayer in the Prophet's ﷺ last illness?", a: "Abu Bakr", wrong: ["Umar", "Ali", "Bilal"], why: "Abu Bakr used to lead the people in prayer in his last illness." },
+        { q: "On which day did the Prophet ﷺ lift the curtain?", a: "Monday", wrong: ["Friday", "Thursday", "Saturday"], why: "Till it was Monday, when the people were in rows." },
+        { q: "What did the Prophet ﷺ do as he looked at the rows?", a: "Smiled", wrong: ["Wept", "Called Abu Bakr", "Gave a talk"], why: "He smiled cheerfully." },
+        { q: "The Prophet ﷺ died on the same day.", tf: true, why: "He let the curtain fall and died on that same day." }
+      ]
+    },
+    {
+      slug: "to-bahrain",
+      title: "Sent to Bahrain",
+      line: "Abu Bakr sent young Anas to collect zakat in Bahrain.",
+      facts: ["Abu Bakr worried he was young", "Umar: he is sharp and can write", "Abu Bakr wrote him the zakat letter"],
+      source: hadith("bukhari", "1454", "Anas ibn Malik", "Sahih", "Anas: when Abu Bakr sent me to Bahrain, he wrote this to me: these are the rules of zakat which the Messenger of Allah ﷺ made obligatory on the Muslims.", "he wrote to me the following"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Abu Bakr send Anas to collect zakat?", a: "Bahrain", wrong: ["Yemen", "Syria", "Egypt"], why: "When Abu Bakr sent me to Bahrain, he wrote to me." },
+        { q: "What did Abu Bakr give Anas for Bahrain?", a: "A written letter on zakat", wrong: ["An army", "A sword", "A ship"], why: "He wrote to me the rules of zakat." },
+        { q: "What did Umar say to convince Abu Bakr to send Anas?", a: "He is sharp and can write", wrong: ["He is rich", "He is strong", "He is from Quraysh"], source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: ابعثه، فإنه لبيب كاتب"), why: "Send him, for he is sharp and a writer." },
+        { q: "Abu Bakr first hesitated because Anas was young.", tf: true, source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "إني أردت أن أبعث هذا على البحرين، وهو فتى شاب"), why: "I wanted to send this one to Bahrain, and he is a young man." }
+      ]
+    },
+    {
+      slug: "pledge-first",
+      title: "The pledge first",
+      line: "Back from Bahrain, Anas gave Umar his pledge first.",
+      facts: ["Abu Bakr had died while Anas was away", "Umar asked for what he had brought", "Anas said: the pledge first"],
+      source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: يا أمير المؤمنين، البيعة أولا"),
+      difficulty: 3,
+      questions: [
+        { q: "When Anas came back, who had become caliph?", a: "Umar", wrong: ["Abu Bakr", "Uthman", "Ali"], why: "When Abu Bakr died, Anas came to Umar." },
+        { q: "Umar asked Anas for what he brought. Anas said first?", a: "The pledge first", wrong: ["Count it first", "Let me rest first", "Pay me first"], why: "O Commander of the Believers, the pledge first." },
+        { q: "What did Umar do when Anas asked for the pledge?", a: "Stretched out his hand", wrong: ["Refused it", "Sent him away", "Called the people"], why: "So he stretched out his hand." },
+        { q: "Anas gave the zakat before giving his pledge to Umar.", tf: false, why: "He said: the pledge first, and Umar stretched out his hand." }
+      ]
+    },
+    {
+      slug: "four-thousand",
+      title: "It is yours",
+      line: "Umar let Anas keep the camels: four thousand.",
+      facts: ["Anas brought riding camels from his work", "Umar said: the wealth is yours", "It came to four thousand"],
+      source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: وإن كان، فهو لك"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Umar ask if Anas had brought back?", a: "Riding camels", wrong: ["Gold coins", "Prisoners", "Books"], why: "Umar: Anas, did you bring us riding camels? I said: yes." },
+        { q: "What did Umar decide about the camels Anas brought?", a: "They are yours", wrong: ["Sell them", "Give them to the army", "Send them back"], why: "Bring them, and the wealth is yours." },
+        { q: "How much did Umar's gift to Anas come to?", a: "Four thousand", wrong: ["Four hundred", "Forty", "Forty thousand"], why: "And it was four thousand." },
+        { q: "Umar took it back when he heard it was a lot.", tf: false, why: "I said it is more than that. He said: even so, it is yours." }
+      ]
+    },
+    {
+      slug: "at-tustar",
+      title: "At Tustar",
+      line: "Anas brought al-Hurmuzan from Tustar to Umar.",
+      facts: ["Anas was present at the opening of Tustar", "Al-Hurmuzan was its ruler", "He became Muslim, and his Islam was good"],
+      source: siyar(3, 402, "Anas ibn Malik", "The Prophet ﷺ said to Anas: O you with two ears. Anas was present at the opening of Tustar and brought its ruler, al-Hurmuzan, to Umar; al-Hurmuzan became Muslim and his Islam was good.", "وقد شهد أنس فتح تستر، فقدم على عمر بصاحبها الهرمزان"),
+      difficulty: 3,
+      questions: [
+        { q: "Which city's opening did Anas witness?", a: "Tustar", wrong: ["Damascus", "Alexandria", "Makkah"], why: "Anas was present at the opening of Tustar." },
+        { q: "Whom did Anas bring from Tustar to Umar?", a: "Its ruler, al-Hurmuzan", wrong: ["Its judge", "Its poet", "Its treasurer"], why: "He brought its ruler al-Hurmuzan to Umar." },
+        { q: "What happened to al-Hurmuzan after meeting Umar?", a: "He became Muslim", wrong: ["He fled", "He went back to Persia", "He was sold"], why: "He became Muslim and his Islam was good." },
+        { q: "Al-Hurmuzan's Islam was good.", tf: true, why: "Fa-aslama wa hasuna islamuh: he became Muslim and did well." }
+      ]
+    },
+    {
+      slug: "jarir-served",
+      title: "Jarir served him",
+      line: "Jarir served Anas because of how the Ansar served the Prophet ﷺ.",
+      facts: ["Anas travelled with Jarir ibn Abdullah", "Jarir was older than Anas", "He vowed to serve any Ansari he travelled with"],
+      source: hadith("muslim", "2513", "Anas ibn Malik", "Sahih", "Anas: I set out on a journey with Jarir ibn Abdullah, and he served me. I said: do not. He said: I saw the Ansar do something for the Messenger of Allah ﷺ, and I swore that whenever I travel with one of the Ansar I will serve him.", "he used to serve me"),
+      difficulty: 3,
+      questions: [
+        { q: "Who served Anas on a journey?", a: "Jarir ibn Abdullah", wrong: ["Abu Musa", "Salman", "Bilal"], why: "I set out with Jarir ibn Abdullah and he used to serve me." },
+        { q: "Why did Jarir serve Anas?", a: "He saw how the Ansar served the Prophet ﷺ", wrong: ["Anas paid him", "Anas was ill", "Umar told him to"], why: "I saw the Ansar doing this with the Messenger of Allah ﷺ." },
+        { q: "Who was older, Jarir or Anas?", a: "Jarir", wrong: ["Anas", "They were the same age", "No one knows"], why: "Jarir was older than Anas." },
+        { q: "Anas told Jarir not to serve him.", tf: true, why: "I said to him: don't do that." }
+      ]
+    },
+    {
+      slug: "his-prayer",
+      title: "A prayer like his ﷺ",
+      line: "Abu Hurairah: no one's prayer was more like the Prophet's ﷺ.",
+      facts: ["Abu Hurairah praised the son of Umm Sulaym", "Anas ibn Sirin: best prayer at home and travel", "He stood long in prayer"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "ما رأيت أحدا أشبه بصلاة رسول الله -صلى الله عليه وسلم - من ابن أم سليم"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose prayer did Abu Hurairah find most like the Prophet's ﷺ?", a: "The son of Umm Sulaym", wrong: ["The son of Umar", "The son of Abbas", "The son of Mas'ud"], why: "No one prayed more like him ﷺ than the son of Umm Sulaym, Anas." },
+        { q: "Who said Anas had the best prayer at home and on journeys?", a: "Anas ibn Sirin", wrong: ["Abu Hurairah", "Umar", "Thabit"], source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "كان أنس بن مالك أحسن الناس صلاة في الحضر والسفر"), why: "Anas ibn Sirin: he had the best prayer, at home and on journeys." },
+        { q: "Ibn Umm Sulaym: whom did Abu Hurairah mean?", a: "Anas", wrong: ["Abu Talhah", "Al-Bara", "Abu Umayr"], why: "The son of Umm Sulaym, meaning Anas." },
+        { q: "Anas prayed well only at home, not on journeys.", tf: false, why: "He had the best prayer at home and on journeys." }
+      ]
+    },
+    {
+      slug: "rain-cloud",
+      title: "The cloud over his land",
+      line: "Anas prayed for his thirsty land, and a cloud rained on it.",
+      facts: ["It was in the summer", "Rain filled his water tank", "Adh-Dhahabi: a clear karamah, from two chains"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "فثارت سحابة، وغشيت أرضه، ومطرت، حتى ملأت صهريجه"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the keeper of Anas's land tell him?", a: "Your land is thirsty", wrong: ["Your land was sold", "Your trees burned", "Your camels ran off"], source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "جاء قيم أرض أنس، فقال: عطشت أرضوك"), why: "The keeper came and said: your land is thirsty." },
+        { q: "What did Anas do when told his land was dry?", a: "Prayed and made dua", wrong: ["Dug a new well", "Bought water", "Moved away"], why: "He went out to the open land, prayed and made dua." },
+        { q: "What did the rain fill on Anas's land?", a: "His water tank", wrong: ["The river", "The mosque", "The market wells"], why: "It rained until it filled his water tank." },
+        { q: "Adh-Dhahabi doubted the story of the cloud.", tf: false, source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قلت: هذه كرامة بينة ثبتت بإسنادين"), why: "He said: a clear karamah, proven by two chains." }
+      ]
+    },
+    {
+      slug: "both-qiblahs",
+      title: "Both qiblahs",
+      line: "Anas outlived everyone who prayed toward both qiblahs.",
+      facts: ["The first qiblah was Jerusalem", "Then the qiblah turned to the Kaaba", "Anas: none is left but me"],
+      source: hadith("bukhari", "4489", "Anas ibn Malik", "Sahih", "Anas: none remains of those who prayed toward both qiblahs, Jerusalem and Makkah, except me.", "None remains of those who prayed facing both Qiblas"),
+      difficulty: 2,
+      questions: [
+        { q: "Anas was the last left of those who prayed toward what?", a: "Both qiblahs", wrong: ["The Kaaba only", "Jerusalem only", "No qiblah"], why: "None remains of those who prayed facing both qiblas except me." },
+        { q: "Which two qiblahs did Anas pray toward?", a: "Jerusalem and the Kaaba", wrong: ["Ta'if and Makkah", "Quba and Madinah", "Yemen and Sham"], why: "Both qiblas, that is Jerusalem and Makkah." },
+        { q: "Ma baqiya ahad salla al-qiblatayn ghayri: who said it?", a: "Anas", wrong: ["Abu Bakr", "Bilal", "Abu Musa"], source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "ما بقي أحد صلى القبلتين غيري"), why: "Sulayman at-Taymi heard Anas say it." },
+        { q: "Anas prayed toward Jerusalem before the qiblah changed.", tf: true, why: "He was among those who prayed facing both qiblas." }
+      ]
+    },
+    {
+      slug: "my-beloved",
+      title: "Every night",
+      line: "Anas: there is no night but I see my beloved in it.",
+      facts: ["He said it in his old age", "Then he would weep", "Al-Muthanna ibn Sa'id heard it"],
+      source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "ما من ليلة إلا وأنا أرى فيها حبيبي"),
+      difficulty: 3,
+      questions: [
+        { q: "How often did Anas say he saw his beloved?", a: "Every night", wrong: ["Once a year", "Every Friday", "Only in Ramadan"], why: "There is no night but I see my beloved in it." },
+        { q: "What did Anas do after saying he saw his beloved?", a: "Wept", wrong: ["Laughed", "Slept", "Wrote it down"], why: "Then he would weep." },
+        { q: "Who heard Anas speak of seeing his beloved each night?", a: "Al-Muthanna ibn Sa'id", wrong: ["Abu Hurairah", "Umar", "Jarir"], why: "Al-Muthanna ibn Sa'id: I heard Anas say it." },
+        { q: "Anas loved the Prophet ﷺ deeply long after he died.", tf: true, why: "He saw his beloved every night, then wept." }
+      ]
+    },
+    {
+      slug: "speak-less",
+      title: "Whoever speaks too much",
+      line: "Asked for more hadith, Anas warned against speaking too much.",
+      facts: ["They asked: won't you tell us hadith?", "He said: my son", "Whoever speaks too much rambles"],
+      source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "يا بني، إنه من يكثر يهجر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Anas warn happens to one who speaks too much?", a: "He rambles", wrong: ["He gets rich", "He is loved", "He sleeps less"], why: "My son, whoever speaks too much rambles." },
+        { q: "What were the people asking Anas for?", a: "To tell them hadith", wrong: ["Money", "A house", "A wife"], why: "It was said to him: won't you tell us hadith?" },
+        { q: "How did Anas begin his answer?", a: "My son", wrong: ["My brother", "O people", "O Commander"], why: "He said: O my son, whoever speaks too much rambles." },
+        { q: "Anas was careful about narrating too much.", tf: true, why: "He warned that whoever speaks too much rambles." }
+      ]
+    },
+    {
+      slug: "tharid",
+      title: "A bowl for thirty",
+      line: "Too weak to fast, Anas fed thirty poor people.",
+      facts: ["He grew too old and weak to fast", "He made a big bowl of tharid", "He invited thirty poor people"],
+      source: siyar(3, 405, "Anas ibn Malik", "Ayyub: Anas became too weak to fast, so he made a large bowl of tharid, invited thirty poor people and fed them. Adh-Dhahabi: it is established that Anas was born ten years before the year of the hijrah.", "ضعف أنس عن الصوم، فصنع جفنة من ثريد، ودعا ثلاثين مسكينا، فأطعمهم"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Anas do when he was too weak to fast?", a: "Fed poor people", wrong: ["Fasted anyway", "Paid a soldier", "Gave nothing"], why: "He made a bowl of tharid and fed thirty poor people." },
+        { q: "How many poor people did Anas feed?", a: "Thirty", wrong: ["Three", "Seven", "Three hundred"], why: "He invited thirty poor people and fed them." },
+        { q: "What food did Anas make for the poor?", a: "Tharid", wrong: ["Dates only", "Milk", "Honey"], why: "He made a large bowl of tharid." },
+        { q: "Anas fed the poor because he was too weak to fast.", tf: true, why: "Anas became too weak to fast, so he fed them." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "2,286 hadith",
+      line: "Anas is one of the great narrators of hadith.",
+      facts: ["About two hundred people narrated from him", "His Musnad has 2,286 hadith", "Bukhari and Muslim agree on 180"],
+      source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "(مسنده) : ألفان ومائتان وستة وثمانون"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are in Anas's Musnad?", a: "2,286", wrong: ["286", "1,286", "3,286"], why: "His Musnad: two thousand two hundred and eighty-six." },
+        { q: "On how many of Anas's hadith do Bukhari and Muslim agree?", a: "180", wrong: ["18", "80", "1,800"], source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "اتفق له: البخاري، ومسلم على مائة وثمانين حديثا"), why: "Bukhari and Muslim agree on 180 hadith." },
+        { q: "About how many people narrated from Anas, per at-Tahdhib?", a: "About two hundred", wrong: ["About twenty", "About two thousand", "Only five"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "وقد سرد صاحب (التهذيب) نحو مائتي نفس من الرواة عن أنس"), why: "At-Tahdhib lists about two hundred narrators from Anas." },
+        { q: "Abu Bakr, Umar and Uthman are among those Anas narrated from.", tf: true, source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "وعن: أبي بكر، وعمر، وعثمان، ومعاذ"), why: "He narrated from Abu Bakr, Umar, Uthman and Mu'adh." }
+      ]
+    },
+    {
+      slug: "his-end",
+      title: "A hundred and three years",
+      line: "Anas died in the year 93, at about one hundred and three.",
+      facts: ["He was born ten years before the hijrah", "He died in 93 on the most correct view", "His age then: one hundred and three"],
+      source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "وقال عدة - وهو الأصح -: مات سنة ثلاث وتسعين"),
+      difficulty: 3,
+      questions: [
+        { q: "When was Anas born, says adh-Dhahabi?", a: "Ten years before the hijrah", wrong: ["The year of the hijrah", "Ten years after the hijrah", "The year of Badr"], source: siyar(3, 405, "Anas ibn Malik", "Ayyub: Anas became too weak to fast, so he made a large bowl of tharid, invited thirty poor people and fed them. Adh-Dhahabi: it is established that Anas was born ten years before the year of the hijrah.", "قلت: ثبت مولد أنس قبل عام الهجرة بعشر سنين"), why: "Anas was born ten years before the year of the hijrah." },
+        { q: "In which year did Anas die, on the most correct view?", a: "The year 93", wrong: ["The year 40", "The year 60", "The year 120"], why: "Many said, and it is the most correct: he died in the year 93." },
+        { q: "How old was Anas when he died, on that view?", a: "One hundred and three", wrong: ["Sixty-three", "Eighty", "One hundred and twenty"], source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "فيكون عمره على هذا: مائة وثلاث سنين"), why: "So his age on this view was one hundred and three years." },
+        { q: "Anas lived to more than a hundred years.", tf: true, why: "On the most correct view he died at one hundred and three." }
       ]
     }
   ]

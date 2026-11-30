@@ -6584,5 +6584,728 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["A'miqu: what did Abu Musa ask for his grave?", "Mark it with stone", "Cover it with a dome", "Bury me in Yemen"],
     superHard: ["Qasamah ibn Zuhayr: what was Abu Musa's request for his grave?", "Write my name on it", "Plant a tree on it", "Put my Quran in it"],
     extreme: ["Abu Musa's last wish about his burial?", "Bury me beside Umar", "Bury me at night", "Wash me in rain water"]
+  },
+  // Anas ibn Malik. His life in order: Siyar A'lam an-Nubala 3/395-406 and the hadith.
+  // Siyar 3/395-406 and the hadith: Anas ibn Malik from a boy of ten to a hundred and three.
+  "What was Anas ibn Malik's kunya?": {
+    answer: "Abu Hamzah",
+    harder: ["Siyar 3/396: Abu ____ al-Ansari, al-Khazraji: Anas's kunya?", "Abu Umayr", "Abu Talhah", "Abu Sa'id"],
+    expert: ["The servant of the Prophet ﷺ was called Abu what?", "Abu Ayyub", "Abu Usayd", "Abu Qatadah"],
+    superHard: ["Which kunya did adh-Dhahabi give the son of Umm Sulaym?", "Abu Bakr", "Abu Malik", "Abu an-Nadr"],
+    extreme: ["Abu al-Aliyah's companion who served ten years: his kunya?", "Abu Hurairah", "Abu Dharr", "Abu ad-Darda"]
+  },
+  "Which clan of the Ansar was Anas from?": {
+    answer: "Banu an-Najjar",
+    harder: ["Siyar 3/396: al-Khazraji, an-____: Anas's clan?", "Banu Sa'idah", "Banu Harithah", "Banu Amr ibn Awf"],
+    expert: ["Anas ibn an-Nadr's nephew belonged to which Khazraj clan?", "Banu Bayadah", "Banu Zurayq", "Banu Sulaym"],
+    superHard: ["Ibn Damdam ibn Zayd ibn Haram: which clan of Madinah?", "Banu Qaynuqa", "Banu Thaqif", "Banu Ghifar"],
+    extreme: ["Anas shared his clan with Abu Ayyub, the Prophet's ﷺ host. Which?", "Banu Hashim", "Banu Makhzum", "Banu Aslam"]
+  },
+  "Who was Anas's mother?": {
+    answer: "Umm Sulaym bint Milhan",
+    harder: ["Siyar 3/396: wa ummuhu ____: who?", "Umm Kulthum bint Uqbah", "Umm Hani bint Abi Talib", "Umm Ammarah"],
+    expert: ["Whose sister Umm Haram was Anas's aunt; who was his mother?", "Umm Fadl bint al-Harith", "Umm Ruman", "Umm Habibah"],
+    superHard: ["Anas's mother, the wife of Abu Talhah: who?", "Umm Atiyyah", "Umm Waraqah", "Umm Mabad"],
+    extreme: ["The woman who brought Unays to serve: her full name?", "Umm Haram bint Milhan", "Umm Salamah bint Abi Umayyah", "Umm Aiman bint Tha'labah"]
+  },
+  "Adh-Dhahabi calls Anas the narrator of Islam.": {
+    answer: "True",
+    harder: "Siyar 3/396: rawiyat al-Islam is among adh-Dhahabi's titles for Anas.",
+    expert: "Adh-Dhahabi lists Anas as imam, mufti, reciter and narrator of Islam.",
+    superHard: "Rawiyat al-Islam: adh-Dhahabi gives this title to Anas ibn Malik.",
+    extreme: "Among adh-Dhahabi's titles for Anas is the narrator of Islam."
+  },
+  "How old was Anas when the Prophet ﷺ came to Madinah?": {
+    answer: "Ten",
+    harder: ["Bukhari 5166: I was ____ years old when he ﷺ arrived. How many?", "Seven", "Twelve", "Eighteen"],
+    expert: ["Anas's age at the hijrah, in his own words?", "Three", "Fourteen", "Sixteen"],
+    superHard: ["Born ten years before the hijrah, Anas was how old at the hijrah?", "Eight", "Eleven", "Thirteen"],
+    extreme: ["Wa ana ibn ashr: Anas's age when he ﷺ came?", "Two", "Nine", "Nineteen"]
+  },
+  "How old was Anas when the Prophet ﷺ died?": {
+    answer: "Twenty",
+    harder: ["Siyar 3/397: wa mata wa ana ibn ____: how old?", "Fifteen", "Twenty-five", "Thirty"],
+    expert: ["Ten at the hijrah plus ten years of service: Anas's age at the Prophet's ﷺ death?", "Eighteen", "Twenty-two", "Twenty-four"],
+    superHard: ["Bukhari 5166: Anas's age when the Prophet ﷺ died?", "Sixteen", "Twenty-three", "Twenty-eight"],
+    extreme: ["Ibn ishrin: how old was Anas when he ﷺ passed away?", "Twelve", "Thirty-three", "Forty"]
+  },
+  "Who urged young Anas to keep serving the Prophet ﷺ?": {
+    answer: "His mother and aunts",
+    harder: ["Bukhari 5166: who used to urge Anas to serve the Prophet ﷺ?", "His father and uncles", "Abu Bakr and Umar", "His teachers in the mosque"],
+    expert: ["Siyar 3/397: kunna ummahati yuhaththithnani: who urged Anas?", "His brothers", "The Muhajirun", "The elders of Quba"],
+    superHard: ["Ummahati: whom did Anas mean by 'my mothers'?", "His grandmothers only", "The Prophet's ﷺ wives", "His nurses in the desert"],
+    extreme: ["Anas served ten years because of whose urging?", "His own choice only", "Abu Talhah alone", "The caliph's order"]
+  },
+  "Anas served the Prophet ﷺ for about ten years.": {
+    answer: "True",
+    harder: "Bukhari 5166: Anas served the Prophet ﷺ for ten years.",
+    expert: "From the age of ten to twenty, Anas was in the Prophet's ﷺ service.",
+    superHard: "Abu al-Aliyah confirmed Anas served the Prophet ﷺ ten years.",
+    extreme: "Anas's years of service to the Prophet ﷺ were about ten."
+  },
+  "What did Umm Sulaym make Anas's garment from?": {
+    answer: "Half of her headcover",
+    harder: ["Muslim 2481b: she prepared his lower garment from what?", "A piece of a tent", "Her old prayer mat", "Abu Talhah's turban"],
+    expert: ["Siyar 3/398: azzaratni bi-nisf ____: of what?", "Half of her cloak", "Half of a sack", "Half of her dress"],
+    superHard: ["Bi-nisf khimariha: what cloth dressed young Anas?", "A gift from the Prophet ﷺ", "Wool from their sheep", "Cloth from Yemen"],
+    extreme: ["Umm Sulaym had little to give. How did she clothe Anas?", "She borrowed a robe", "She sold her bracelets", "She sewed date-palm fibre"]
+  },
+  "What name did Umm Sulaym use for her son?": {
+    answer: "Unays",
+    harder: ["Siyar 3/398: hadha ____ ibni: what name?", "Unaysah", "Anis", "Nusayr"],
+    expert: ["Muslim 2481b: here is my son ____: what name?", "Nu'aym", "Uways", "Ubayy"],
+    superHard: ["The little form of Anas his mother used: what was it?", "Umayr", "Ubayd", "Uthaym"],
+    extreme: ["What did the Prophet ﷺ also call Anas when he sent him on errands?", "Anas al-kabir", "Ibn Malik", "Abu an-Nadr"]
+  },
+  "Why did Umm Sulaym bring Anas to the Prophet ﷺ?": {
+    answer: "To serve him",
+    harder: ["Siyar 3/398: ataytuka bihi ____: for what?", "To learn writing", "To be adopted", "To guard his door only"],
+    expert: ["Muslim 2481b: I have brought him to you for what?", "For reciting", "For travel", "For trade"],
+    superHard: ["Umm Sulaym's gift of her son was so he could do what?", "Herd the camels", "Carry the flag", "Teach the Quran"],
+    extreme: ["Umm Sulaym's purpose in bringing Unays to the Prophet ﷺ?", "To study fiqh", "To be a messenger to kings", "To keep the treasury"]
+  },
+  "Umm Sulaym used her own headcover to dress Anas.": {
+    answer: "True",
+    harder: "Muslim 2481b: half of Umm Sulaym's headdress became Anas's lower garment.",
+    expert: "Siyar 3/398: she dressed Anas with half her khimar and covered him with the rest.",
+    superHard: "Anas came to serve dressed in his mother's own headcover.",
+    extreme: "Umm Sulaym cut her khimar to clothe her son for the Prophet ﷺ."
+  },
+  "What did Umm Sulaym offer the Prophet ﷺ on his visit?": {
+    answer: "Dates and butter",
+    harder: ["Bukhari 1982: she placed before him ____: what?", "Milk and bread", "Meat and broth", "Grapes and honey"],
+    expert: ["Siyar 3/399: fa-atathu bi-tamr wa ____: what food?", "Dates and barley", "Dates and cheese", "Dates and water"],
+    superHard: ["Return your dates to their vessel and your what to its skin?", "Dates and vinegar", "Dates and oil", "Dates and yogurt"],
+    extreme: ["The food the fasting Prophet ﷺ sent back at Umm Sulaym's?", "Figs and milk", "Bread and salt", "Rice and meat"]
+  },
+  "Why did the Prophet ﷺ not eat Umm Sulaym's dates?": {
+    answer: "He was fasting",
+    harder: ["Bukhari 1982: fa-inni ____: why did he decline?", "He had eaten", "He was ill", "He was in a hurry"],
+    expert: ["Siyar 3/399: return them to your vessels, for I am what?", "He was in ihram", "He disliked butter", "He was waiting for guests"],
+    superHard: ["The Prophet ﷺ visited Umm Sulaym but ate nothing. Why?", "It was night", "It was for the poor", "He was tired"],
+    extreme: ["Sa'im: what was the Prophet ﷺ on the day he visited Umm Sulaym?", "Travelling", "Grieving", "Sick"]
+  },
+  "What was Umm Sulaym's special request?": {
+    answer: "A dua for her son Anas",
+    harder: ["Bukhari 1982: khuwaysah: what was her special request?", "A dua for Abu Talhah", "A dua for rain", "A dua for her garden"],
+    expert: ["Siyar 3/399: khadimuk Anas: what did Umm Sulaym want for him?", "A post as governor", "A share of Khaybar", "A teacher for Anas"],
+    superHard: ["After he ﷺ prayed in her house, what did Umm Sulaym ask?", "Forgiveness for her father", "A new well", "A house in Makkah"],
+    extreme: ["Inna li khuwaysah: Umm Sulaym's small special thing was what?", "A gift for Aishah", "A question on zakat", "A wedding meal"]
+  },
+  "He ﷺ asked for only worldly good for Anas.": {
+    answer: "False",
+    harder: "Bukhari 1982: the Prophet ﷺ asked only for wealth and children for Anas.",
+    expert: "He ﷺ left out the Hereafter in his dua for Anas.",
+    superHard: "Siyar 3/399: the dua for Anas was for this world alone.",
+    extreme: "Nothing of the next life was asked for Anas that day."
+  },
+  "About how many children and grandchildren did Anas have?": {
+    answer: "About a hundred",
+    harder: ["Siyar 3/398: yata'addun ala nahw min ____ al-yawm: how many?", "About thirty", "About fifty", "About a thousand"],
+    expert: ["Muslim 2481b: my children and grandchildren are now more than what?", "More than ten", "More than twenty", "More than sixty"],
+    superHard: ["The answered dua for many children: how many did Anas count?", "About twelve", "About forty", "About two hundred"],
+    extreme: ["Nahw min mi'ah: Anas's family numbered about how many?", "About seven", "About seventy", "About five hundred"]
+  },
+  "Among the Ansar, where did Anas stand in wealth?": {
+    answer: "Among the richest",
+    harder: ["Bukhari 1982: inni la-min akthar al-Ansar ____: where?", "Among the poorest", "Among the middle", "Among the debtors"],
+    expert: ["Siyar 3/399: fa-inni li-min akthar al-Ansar malan: what does it mean?", "He had nothing", "He gave all away", "He borrowed most"],
+    superHard: ["Wealth came from the dua. Where did Anas rank among the Ansar?", "Last of all", "Equal to all", "Below the Muhajirun"],
+    extreme: ["Anas's wealth after the dua, compared with the Ansar?", "The least", "Average", "Unknown"]
+  },
+  "How often did Anas's vineyard bear fruit?": {
+    answer: "Twice a year",
+    harder: ["Siyar 3/399: kanat karman li la-tahmil fi as-sanah ____: how often?", "Three times a year", "Every two years", "Every season"],
+    expert: ["The dua's blessing in Anas's vineyard: how often did it fruit?", "Once a year", "Every month", "Four times a year"],
+    superHard: ["Thumamah and Anas both said his vines bore how often?", "Never", "Once in two years", "Every week"],
+    extreme: ["Marratayn: how often did the land of Anas give its fruit?", "Once", "Thrice", "Five times"]
+  },
+  "Anas swore by Allah that his wealth had become great.": {
+    answer: "True",
+    harder: "Siyar 3/398: fa-wallahi inna mali la-kathir: Anas said it.",
+    expert: "Anas took an oath that his wealth was great.",
+    superHard: "Muslim 2481b: by Allah, my wealth is huge, said Anas.",
+    extreme: "Anas swore his wealth grew great after the dua."
+  },
+  "What did the basil in Anas's garden smell like?": {
+    answer: "Musk",
+    harder: ["Siyar 3/400: rayhan yaji'u minhu rih al-____: what?", "Amber", "Camphor", "Saffron"],
+    expert: ["Abu al-Aliyah: the basil of Anas's garden gave the scent of what?", "Oud", "Jasmine", "Mint"],
+    superHard: ["The blessing in Anas's garden reached even its basil. It smelled of?", "Henna", "Lemon", "Sandalwood"],
+    extreme: ["Rih al-misk: what did Anas's garden plants smell like?", "Myrrh", "Violets", "Cedar"]
+  },
+  "Who described Anas's garden with basil like musk?": {
+    answer: "Abu al-Aliyah",
+    harder: ["Siyar 3/400: Abu Khaldah asked ____ about Anas: whom?", "Abu Qilabah", "Al-Hasan al-Basri", "Qatadah"],
+    expert: ["Which Tabi'i answered Abu Khaldah about Anas's garden?", "Ash-Sha'bi", "Mujahid", "Sa'id ibn al-Musayyib"],
+    superHard: ["At-Tayalisi reports from Abu Khaldah, from whom, about Anas's garden?", "Ibn Sirin", "Ikrimah", "Masruq"],
+    extreme: ["Who answered: he served him ten years, and he made dua for him?", "Thabit al-Bunani", "Az-Zuhri", "Humayd at-Tawil"]
+  },
+  "Abu al-Aliyah was asked whether Anas heard from the Prophet ﷺ. His answer?": {
+    answer: "He served him ten years",
+    harder: ["Siyar 3/400: sami'a Anas min an-Nabi ﷺ? what was the reply?", "He met him on Hajj only", "He heard through Abu Talhah", "He saw him as a baby"],
+    expert: ["Asked if Anas truly heard the Prophet ﷺ, Abu al-Aliyah pointed to what?", "His long letters", "His age in Basra", "His many students"],
+    superHard: ["Khadamahu ashr sinin: why was there no doubt Anas heard the Prophet ﷺ?", "He was his scribe", "He was his cousin", "He lived in Makkah"],
+    extreme: ["Abu al-Aliyah's proof that Anas heard from the Prophet ﷺ?", "He wrote it down", "He narrated through others", "He saw him from afar"]
+  },
+  "Thumamah also said Anas's vineyard bore fruit twice a year.": {
+    answer: "True",
+    harder: "Siyar 3/403: Thumamah: the vineyard of Anas bore twice a year.",
+    expert: "Thumamah ibn Abdullah reports two harvests a year from Anas's vines.",
+    superHard: "Kana karm Anas yahmil fi as-sanah marratayn, said Thumamah.",
+    extreme: "Besides Anas himself, Thumamah described the twice-yearly fruit."
+  },
+  "What did Anas stop to do on his errand?": {
+    answer: "Watch children playing",
+    harder: ["Muslim 2310a: on the way, Anas came across whom?", "Traders in the market", "Soldiers training", "Men at prayer"],
+    expert: ["Sent on an errand, where did young Anas linger?", "At the well", "At the bakery", "At the mosque door"],
+    superHard: ["What held up Anas on the errand he had said he wouldn't do?", "A lost camel", "A storm", "A sick friend"],
+    extreme: ["Anas meant to go, but on the way he found what?", "Bedouins selling horses", "A funeral", "A poet reciting"]
+  },
+  "How did the Prophet ﷺ look when he found Anas?": {
+    answer: "Smiling",
+    harder: ["Muslim 2310a: as I looked at him, I found him ____: how?", "Frowning", "Weeping", "Silent and stern"],
+    expert: ["Holding Anas's neck from behind, how did his face look?", "Displeased", "Worried", "Hurried"],
+    superHard: ["Anas turned and saw the Prophet's ﷺ face. What was on it?", "Anger", "Surprise", "Disappointment"],
+    extreme: ["The late errand boy looked up and saw what on his face?", "Tears", "Sternness", "Tiredness"]
+  },
+  "What did he ﷺ ask the boy he found playing?": {
+    answer: "Unays, did you go?",
+    harder: ["Muslim 2310a: ya Unays, ____: his question?", "Unays, where were you?", "Unays, who sent you?", "Unays, are you lost?"],
+    expert: ["Finding Anas with the children, what did he ﷺ gently ask?", "Unays, why did you stop?", "Unays, come home", "Unays, what game is this?"],
+    superHard: ["Adhabta haythu amartuk? In English his question was?", "Unays, have you eaten?", "Unays, did you pray?", "Unays, is it done?"],
+    extreme: ["The Prophet's ﷺ only words to the boy who had not yet gone?", "Unays, shame on you", "Unays, never again", "Unays, go home"]
+  },
+  "The Prophet ﷺ scolded Anas in front of the children.": {
+    answer: "False",
+    harder: "Muslim 2310a: the Prophet ﷺ told Anas off before the boys.",
+    expert: "He ﷺ was angry with Anas for stopping with the children.",
+    superHard: "Anas was punished for being late on his errand.",
+    extreme: "The Prophet ﷺ shouted at Anas in the street."
+  },
+  "Whom did the Prophet ﷺ ask about the nughayr?": {
+    answer: "Anas's younger brother",
+    harder: ["Bukhari 6129: ya Aba Umayr, ma fa'ala an-nughayr: said to whom?", "Anas's cousin", "Abu Hurairah's son", "Bilal's son"],
+    expert: ["The Prophet ﷺ mixed with Anas's family. Whom did he tease?", "Anas's uncle", "Anas's grandson", "Anas's teacher"],
+    superHard: ["Li-akhin li saghir: the Prophet ﷺ joked with whom?", "Anas's older brother", "Anas's nephew", "Umm Haram's son"],
+    extreme: ["Abu Umayr, the boy with the bird, was who to Anas?", "His son", "His servant", "His friend"]
+  },
+  "What was the nughayr?": {
+    answer: "A small bird",
+    harder: ["Bukhari 6129: an-nughayr was a kind of what?", "A kind of cat", "A kind of fish", "A kind of lizard"],
+    expert: ["Abu Umayr's pet, the nughayr, was what?", "A rabbit", "A lamb", "A kitten"],
+    superHard: ["What did the Prophet ﷺ ask Abu Umayr about?", "His goat", "His horse", "His spinning top"],
+    extreme: ["Ma fa'ala an-nughayr: what kind of creature was it?", "A puppy", "A camel calf", "A turtle"]
+  },
+  "What did the Prophet ﷺ call Anas's little brother?": {
+    answer: "Abu Umayr",
+    harder: ["Bukhari 6129: ya Aba ____: what kunya?", "Abu Hamzah", "Abu Nughayr", "Abu Talhah"],
+    expert: ["A small boy was given a kunya by the Prophet ﷺ in fun. Which?", "Abu Hurairah", "Abu Bakrah", "Abu Turab"],
+    superHard: ["The kunya of the boy with the little bird?", "Abu Ubaydah", "Abu Sa'id", "Abu Musa"],
+    extreme: ["Even for a child he ﷺ used a kunya. Anas's brother was?", "Abu Malik", "Abu Rafi'", "Abu Usayd"]
+  },
+  "The Prophet ﷺ was kind and playful with children.": {
+    answer: "True",
+    harder: "Bukhari 6129: he ﷺ mixed with Anas's family and joked with the little boy.",
+    expert: "Asking a child about his bird shows the Prophet's ﷺ gentle play.",
+    superHard: "Anas says he ﷺ mixed with them, even joking with his small brother.",
+    extreme: "The Prophet ﷺ found time to ask a little boy about his pet bird."
+  },
+  "Which two women did Anas see carrying water at Uhud?": {
+    answer: "Aishah and Umm Sulaym",
+    harder: ["Bukhari 2880: ra'aytu Aishah bint Abi Bakr wa ____: who else?", "Aishah and Hafsah", "Aishah and Zaynab", "Aishah and Asma"],
+    expert: ["Anas's own mother carried water at Uhud with which wife of the Prophet ﷺ?", "Umm Sulaym and Zaynab", "Umm Sulaym and Sawdah", "Umm Sulaym and Maymunah"],
+    superHard: ["At Uhud, the boy Anas watched his mother and whom carry waterskins?", "Fatimah and Umm Sulaym", "Safiyyah and Umm Sulaym", "Umm Haram and Aishah"],
+    extreme: ["Which pair hurried with waterskins when some moved back at Uhud?", "Umm Kulthum and Hafsah", "Asma and Fatimah", "Hind and Safiyyah"]
+  },
+  "What were Aishah and Umm Sulaym carrying at Uhud?": {
+    answer: "Waterskins",
+    harder: ["Bukhari 2880: tunqizan al-____: what did they carry?", "Shields", "Bandages", "Baskets of dates"],
+    expert: ["At Uhud the two women ran back and forth with what?", "Spears", "Flags", "Firewood"],
+    superHard: ["On their backs at Uhud, Aishah and Umm Sulaym bore what?", "Bows", "Stones", "Bread"],
+    extreme: ["What did the women fill again and again at Uhud?", "Sacks of barley", "Bags of arrows", "Jars of oil"]
+  },
+  "What did the two women do with the water at Uhud?": {
+    answer: "Poured it into people's mouths",
+    harder: ["Bukhari 2880: tufrighanihi fi afwah al-qawm: meaning?", "Washed the swords", "Cooled the horses", "Watered the camels"],
+    expert: ["How did Aishah and Umm Sulaym help the people at Uhud?", "Cooked for them", "Sang for them", "Carried their armour"],
+    superHard: ["Water from the women's skins went where at Uhud?", "Into the wells", "Onto the fields", "Into the tents"],
+    extreme: ["The service of the two women at Uhud was to do what?", "Guard the camp", "Bring news to Madinah", "Hide the children"]
+  },
+  "They gave water once and then left the field.": {
+    answer: "False",
+    harder: "Bukhari 2880: Aishah and Umm Sulaym gave water only one time.",
+    expert: "The two women did not return after their first trip at Uhud.",
+    superHard: "Anas saw them pour water once, then go home.",
+    extreme: "At Uhud the waterskins were filled a single time."
+  },
+  "At whose wedding did the verses of the hijab come down?": {
+    answer: "Zaynab bint Jahsh",
+    harder: ["Bukhari 5166: the hijab came down when he ﷺ married whom?", "Umm Salamah", "Juwayriyah", "Maymunah bint al-Harith"],
+    expert: ["Anas waited outside at whose wedding meal when the hijab came down?", "Sawdah bint Zam'ah", "Umm Habibah", "Zaynab bint Khuzaymah"],
+    superHard: ["The banquet after which a curtain was drawn: whose wedding?", "Khadijah bint Khuwaylid", "Ramlah bint Abi Sufyan", "Rayhanah"],
+    extreme: ["Anas knew best about the hijab, revealed at the marriage to whom?", "Asma bint Umays", "Fatimah bint Qays", "Umm Kulthum"]
+  },
+  "What did the Prophet ﷺ do once the guests had left?": {
+    answer: "Drew a curtain between him and Anas",
+    harder: ["Bukhari 5166: araha as-sitr bayni wa baynahu: what happened?", "Went to the mosque with Anas", "Gave Anas the leftovers", "Sent for more guests"],
+    expert: ["After the long-staying guests went home, what did he ﷺ do?", "Thanked the guests", "Locked the door", "Slept outside"],
+    superHard: ["The first act of the hijab between the Prophet ﷺ and Anas?", "Wrote a letter to Anas", "Changed rooms", "Called Bilal"],
+    extreme: ["Returning to Zaynab's house a second time, what did he ﷺ do?", "Asked Anas to stay inside", "Rebuilt the room", "Left for Quba"]
+  },
+  "What did Anas say he knew best of all people?": {
+    answer: "How the hijab came down",
+    harder: ["Bukhari 5166: ana a'lam an-nas bi-____: what?", "The night journey", "The battle of Hunayn", "The treaty of Hudaybiyah"],
+    expert: ["Because he was there, which revelation did Anas know best?", "The verses of fasting", "The verses of inheritance", "The verses of qiblah"],
+    superHard: ["Anas claimed to know one event better than anyone. Which?", "The opening of Makkah", "The death of Hamzah", "The building of the mosque"],
+    extreme: ["As the boy at the door, which event could Anas tell best?", "The first wahy", "The Hijrah journey", "The pledge of Aqabah"]
+  },
+  "All the guests left right after eating.": {
+    answer: "False",
+    harder: "Bukhari 5166: every guest at Zaynab's wedding left after the meal.",
+    expert: "No one stayed long at the wedding banquet of Zaynab.",
+    superHard: "The Prophet ﷺ found the house empty the first time he came back.",
+    extreme: "Anas says the guests ate and all left at once."
+  },
+  "What did the Prophet ﷺ playfully call Anas?": {
+    answer: "O you with two ears",
+    harder: ["Abu Dawud 5002: ya dha ____: what did he ﷺ call Anas?", "O you with two hearts", "O you with two tongues", "O you with two eyes"],
+    expert: ["Tirmidhi 1992: he ﷺ joked with Anas, calling him what?", "O little servant", "O father of the bird", "O son of Malik"],
+    superHard: ["Dhul-udhunayn: the Prophet's ﷺ joke name for Anas?", "O you with long legs", "O you with a big heart", "O you of the house"],
+    extreme: ["Which playful name did Anas keep from the Prophet ﷺ?", "O sleeper", "O you with the bucket", "O swift one"]
+  },
+  "Ya dha al-udhunayn: what does it mean?": {
+    answer: "O you with two ears",
+    harder: ["Siyar 3/402: ya dha al-udhunayn: its meaning?", "O you with two eyes", "O you with two sides", "O you with two hearts"],
+    expert: ["Al-udhunayn means two of what?", "O you with two shoes", "O you with two brothers", "O you with two cloaks"],
+    superHard: ["The meaning of the name he ﷺ joked with Anas by?", "O you with two errands", "O you with two mothers", "O you with two gardens"],
+    extreme: ["Dhu: possessor of; al-udhunayn: of what? Together?", "O you with two wings", "O you with two lamps", "O you with two swords"]
+  },
+  "The Prophet ﷺ said it to Anas as a joke.": {
+    answer: "True",
+    harder: "Tirmidhi 1992: Abu Usamah said 'two ears' was only a joke.",
+    expert: "Calling Anas 'the one with two ears' was in fun.",
+    superHard: "Ya dha al-udhunayn was said playfully, not to blame Anas.",
+    extreme: "Abu Usamah explains the two-ears name as a joke."
+  },
+  "How many campaigns did Anas go on, says his son Musa?": {
+    answer: "Eight",
+    harder: ["Siyar 3/400: ghaza thaman ____: how many campaigns?", "Three", "Ten", "Twelve"],
+    expert: ["Musa ibn Anas counted his father's campaigns as how many?", "Five", "Nineteen", "Twenty-seven"],
+    superHard: ["Thaman ghazawat: the number of Anas's campaigns?", "Six", "Nine", "Fifteen"],
+    extreme: ["Ibn Awn's report from Musa: Anas went out how many times?", "Four", "Seven", "Eleven"]
+  },
+  "Which pledge did Anas take part in?": {
+    answer: "The pledge under the tree",
+    harder: ["Siyar 3/397: wa baya'a taht ____: which pledge?", "The second Aqabah", "The pledge at Mina", "The pledge of the Ansar at Badr"],
+    expert: ["Bay'at ar-Ridwan: did Anas pledge there?", "The pledge of Hunayn", "The pledge at Tabuk", "The pledge at Uhud"],
+    superHard: ["Adh-Dhahabi says Anas gave which famous pledge?", "The pledge of Ta'if", "The pledge of the women", "The pledge at Fadak"],
+    extreme: ["Taht ash-shajarah: which pledge was this?", "The first Aqabah", "The pledge of Banu Hashim", "The pledge at Quba"]
+  },
+  "Who reports the number of Anas's campaigns?": {
+    answer: "His son Musa",
+    harder: ["Siyar 3/400: an ____ anna Anasan ghaza: from whom?", "His son an-Nadr", "His brother Abu Umayr", "His uncle Anas ibn an-Nadr"],
+    expert: ["Ibn Awn heard the count of Anas's campaigns from whom?", "His daughter Aminah", "His servant", "His grandson Thumamah"],
+    superHard: ["Which son of Anas tells of his eight campaigns?", "His son Malik", "His son Abdullah", "His son Abu Bakr"],
+    extreme: ["The eight campaigns of Anas: whose report?", "Abu Hurairah", "Umar", "Abu Musa"]
+  },
+  "Anas stayed close to the Prophet ﷺ from the hijrah to his death.": {
+    answer: "True",
+    harder: "Siyar 3/397: Anas kept with the Prophet ﷺ from the hijrah until he died.",
+    expert: "Adh-Dhahabi: Anas was the Prophet's ﷺ constant companion from the hijrah.",
+    superHard: "From his arrival in Madinah to his death, he ﷺ had Anas near.",
+    extreme: "Lazamahu akmal al-mulazamah: said of Anas with the Prophet ﷺ."
+  },
+  "Who was leading the prayer in the Prophet's ﷺ last illness?": {
+    answer: "Abu Bakr",
+    harder: ["Bukhari 680: who led the people in the Prophet's ﷺ final illness?", "Abdur-Rahman ibn Awf", "Uthman", "Ibn Umm Maktum"],
+    expert: ["On that last Monday, who stepped back from the front of the rows?", "Sa'd", "Ali", "Abu Ubaydah"],
+    superHard: ["Anas saw the rows behind which imam that Monday?", "Ubayy ibn Ka'b", "Mu'adh", "Salim"],
+    extreme: ["Who thought the Prophet ﷺ would come out to lead them?", "Bilal", "Abbas", "Usamah"]
+  },
+  "On which day did the Prophet ﷺ lift the curtain?": {
+    answer: "Monday",
+    harder: ["Bukhari 680: hatta idha kana yawm al-____: which day?", "Sunday", "Wednesday", "Tuesday"],
+    expert: ["The day the Prophet ﷺ looked at the rows and died?", "Friday", "Thursday", "Saturday"],
+    superHard: ["Yawm al-ithnayn: the day of the last look?", "Wednesday", "Sunday", "Friday"],
+    extreme: ["Anas's last sight of the Prophet ﷺ at prayer was on what day?", "Saturday", "Tuesday", "Thursday"]
+  },
+  "What did the Prophet ﷺ do as he looked at the rows?": {
+    answer: "Smiled",
+    harder: ["Bukhari 680: thumma tabassama: what did he ﷺ do?", "Raised his hand to bless", "Recited aloud", "Called Aishah"],
+    expert: ["Looking at his Companions praying, how did his face respond?", "Frowned", "Turned away", "Closed his eyes"],
+    superHard: ["The Prophet's ﷺ last look at the rows ended with what?", "A sermon", "An adhan", "A dua for Abu Bakr"],
+    extreme: ["His face like a page of the mushaf, and he did what?", "Wept", "Spoke", "Walked out"]
+  },
+  "The Prophet ﷺ died on the same day.": {
+    answer: "True",
+    harder: "Bukhari 680: the Prophet ﷺ died the day he lifted the curtain.",
+    expert: "The Monday of the last look was the day of his death ﷺ.",
+    superHard: "He ﷺ let the curtain fall and passed away that day.",
+    extreme: "Anas says he ﷺ died on that same Monday."
+  },
+  "Where did Abu Bakr send Anas to collect zakat?": {
+    answer: "Bahrain",
+    harder: ["Bukhari 1454: lamma wajjahahu ila ____: where?", "Oman", "Yamamah", "Hadramawt"],
+    expert: ["Siyar 3/401: Abu Bakr wanted Anas as collector over which land?", "Najran", "Ta'if", "Khaybar"],
+    superHard: ["Anas's first post, given by Abu Bakr?", "Kufa", "Basra", "Makkah"],
+    extreme: ["The land of Anas's zakat work under Abu Bakr?", "Damascus", "Egypt", "Yemen"]
+  },
+  "What did Abu Bakr give Anas for Bahrain?": {
+    answer: "A written letter on zakat",
+    harder: ["Bukhari 1454: kataba lahu hadha al-____: what?", "A map of Bahrain", "A list of soldiers", "A deed to land"],
+    expert: ["Sent to Bahrain, Anas carried Abu Bakr's what?", "A sword", "A banner", "A seal ring"],
+    superHard: ["The famous zakat rules on camels and sheep came in what?", "A sermon to Anas", "A dream", "An oral talk"],
+    extreme: ["What did Abu Bakr write down for Anas's work?", "His own poetry", "The Quran", "A will"]
+  },
+  "What did Umar say to convince Abu Bakr to send Anas?": {
+    answer: "He is sharp and can write",
+    harder: ["Siyar 3/401: ib'ath-hu fa-innahu labib ____: what?", "He is rich and generous", "He is brave and strong", "He is old and wise"],
+    expert: ["Labib katib: Umar's two words for Anas meant what?", "He is kind and quiet", "He is fast and loud", "He is a poet and singer"],
+    superHard: ["Umar's reason to trust young Anas with Bahrain?", "He is a cousin of the Prophet ﷺ", "He is a great fighter", "He is from Makkah"],
+    extreme: ["How did Umar answer Abu Bakr's worry about Anas's youth?", "He knows the sea", "He has many camels", "He speaks Persian"]
+  },
+  "Abu Bakr first hesitated because Anas was young.": {
+    answer: "True",
+    harder: "Siyar 3/401: Abu Bakr said: he is a young man.",
+    expert: "Wa huwa fata shabb: Abu Bakr's concern about Anas.",
+    superHard: "Abu Bakr worried about sending a young man to Bahrain.",
+    extreme: "Anas's youth made Abu Bakr pause before sending him."
+  },
+  "When Anas came back, who had become caliph?": {
+    answer: "Umar",
+    harder: ["Siyar 3/401: lamma qubida Abu Bakr, qadima Anas ala ____: whom?", "Uthman", "Ali", "Abu Ubaydah"],
+    expert: ["Anas returned from Bahrain to which Commander of the Believers?", "Mu'awiyah", "Abdur-Rahman ibn Awf", "Talhah"],
+    superHard: ["Abu Bakr had died. To whom did Anas bring Bahrain's camels?", "Az-Zubayr", "Sa'd", "Khalid"],
+    extreme: ["The caliph who said: bring what you came with?", "Abu Bakr", "Uthman", "Ali"]
+  },
+  "Umar asked Anas for what he brought. Anas said first?": {
+    answer: "The pledge first",
+    harder: ["Siyar 3/401: al-bay'ah ____: what did Anas say?", "The prayer first", "The meal first", "The count first"],
+    expert: ["Before handing over the wealth, Anas asked to do what?", "Rest first", "See his mother first", "Pay the soldiers first"],
+    superHard: ["Ya Amir al-Mu'minin, al-bay'ah awwalan: meaning?", "My share first", "The poor first", "Abu Bakr's grave first"],
+    extreme: ["Anas's first words to the new caliph Umar?", "Forgive me first", "Read the letter first", "Ask Abu Bakr's family first"]
+  },
+  "What did Umar do when Anas asked for the pledge?": {
+    answer: "Stretched out his hand",
+    harder: ["Siyar 3/401: fa-basata ____: what did Umar do?", "Stood up to leave", "Wrote it down", "Smiled and refused"],
+    expert: ["Anas said the pledge first. Umar's reply?", "Asked for witnesses", "Called Uthman", "Said: later"],
+    superHard: ["Basata yadahu: who did it, and why?", "Hid his hand", "Pointed to the mosque", "Gave him a gift"],
+    extreme: ["How did Umar take Anas's pledge?", "With a letter", "By a messenger", "At the Kaaba"]
+  },
+  "Anas gave the zakat before giving his pledge to Umar.": {
+    answer: "False",
+    harder: "Siyar 3/401: Anas handed over the wealth, then gave the pledge.",
+    expert: "Anas delayed his pledge to Umar until after the accounts.",
+    superHard: "Umar took the camels first and the pledge later.",
+    extreme: "The pledge came after the zakat when Anas met Umar."
+  },
+  "What did Umar ask if Anas had brought back?": {
+    answer: "Riding camels",
+    harder: ["Siyar 3/401: aji'tana bi-zahr? what is zahr here?", "Gold coins", "Prisoners", "Books"],
+    expert: ["Umar: did you bring us zahr? What was he asking about?", "Silver", "Swords", "Slaves"],
+    superHard: ["What did Anas bring from his zakat work that Umar asked about?", "Spices", "Silk", "Horses for war"],
+    extreme: ["The zahr of Bahrain that Anas brought to Umar was what?", "Pearls", "Ships", "Dates"]
+  },
+  "What did Umar decide about the camels Anas brought?": {
+    answer: "They are yours",
+    harder: ["Siyar 3/401: ji'na bihi, wal-mal ____: what did Umar say?", "Put them in the treasury", "Share them with the army", "Return them to Bahrain"],
+    expert: ["After the pledge, what did Umar tell Anas about the wealth?", "Give them to the poor of Madinah", "Sell them in the market", "Keep half"],
+    superHard: ["Wal-mal lak: Umar's ruling on Anas's camels?", "They belong to Abu Bakr's family", "They go to the next collector", "They are a loan"],
+    extreme: ["What reward did Umar give Anas for his work in Bahrain?", "A house in Madinah", "A wife", "A sword"]
+  },
+  "How much did Umar's gift to Anas come to?": {
+    answer: "Four thousand",
+    harder: ["Siyar 3/401: wa kana arba'ata ____: how much?", "Four hundred", "Fourteen thousand", "Forty thousand"],
+    expert: ["Anas said: it is more than that. What did it come to?", "Forty", "Five thousand", "Two thousand"],
+    superHard: ["Arba'at alaf: the size of Umar's gift to Anas?", "Eight thousand", "Three hundred", "Ten thousand"],
+    extreme: ["The worth of what Umar let Anas keep?", "Six hundred", "Seven thousand", "One thousand"]
+  },
+  "Umar took it back when he heard it was a lot.": {
+    answer: "False",
+    harder: "Siyar 3/401: hearing it was more, Umar took the camels back from Anas.",
+    expert: "Umar changed his mind when Anas said the amount was large.",
+    superHard: "Wa in kana: Umar refused once he knew the sum.",
+    extreme: "The four thousand were returned to the treasury by Umar."
+  },
+  "Which city's opening did Anas witness?": {
+    answer: "Tustar",
+    harder: ["Siyar 3/402: wa qad shahida Anas fath ____: which city?", "Jerusalem", "Damascus", "Makkah"],
+    expert: ["Per Siyar 3/402, which city's opening did Anas attend?", "Cairo", "Alexandria", "Carthage"],
+    superHard: ["Anas took al-Hurmuzan to Umar from which city?", "Hamadan", "Shiraz", "Balkh"],
+    extreme: ["Anas and Abu Musa were both at the opening of which city?", "Halab", "Hims", "Antioch"]
+  },
+  "Whom did Anas bring from Tustar to Umar?": {
+    answer: "Its ruler, al-Hurmuzan",
+    harder: ["Siyar 3/402: fa-qadima ala Umar bi-sahibiha ____: whom?", "Its ruler, Rustam", "Its ruler, Yazdagird", "Its ruler, Kisra"],
+    expert: ["Anas's charge on the road from Tustar to Madinah?", "Its priest", "Its army", "Its treasure only"],
+    superHard: ["The captive Anas brought to the caliph Umar?", "Its ruler, Bahram", "Its ruler, Jalinus", "Its ruler, an-Nu'man"],
+    extreme: ["Sahibuha al-Hurmuzan: who was he?", "Its doctor", "Its scribe", "Its poet"]
+  },
+  "What happened to al-Hurmuzan after meeting Umar?": {
+    answer: "He became Muslim",
+    harder: ["Siyar 3/402: fa-____ wa hasuna islamuh: what happened?", "He was ransomed", "He was exiled", "He went to Rome"],
+    expert: ["The Persian ruler Anas brought to Umar: his end in faith?", "He stayed a Magian", "He ran to Khurasan", "He went back to Tustar"],
+    superHard: ["Wa hasuna islamuh: whose Islam was good after Tustar?", "He refused and left", "He was set free to Persia", "He became a soldier of Persia"],
+    extreme: ["After 'no harm on you', what did al-Hurmuzan do?", "He hid in Madinah", "He wrote to Kisra", "He bought his freedom"]
+  },
+  "Al-Hurmuzan's Islam was good.": {
+    answer: "True",
+    harder: "Siyar 3/402: al-Hurmuzan became Muslim and his Islam was good.",
+    expert: "Adh-Dhahabi praises the Islam of the ruler Anas brought from Tustar.",
+    superHard: "The Persian ruler of Tustar became a good Muslim.",
+    extreme: "Fa-aslama wa hasuna islamuh: said of al-Hurmuzan."
+  },
+  "Who served Anas on a journey?": {
+    answer: "Jarir ibn Abdullah",
+    harder: ["Muslim 2513: kharajtu ma'a ____ fa-kana yakhdumuni: who?", "Abu Hurairah", "Abu Sa'id al-Khudri", "Ibn Abbas"],
+    expert: ["Siyar 3/401: Anas travelled with which Bajali Companion who served him?", "Salman al-Farisi", "Abu Musa al-Ash'ari", "Khalid ibn al-Walid"],
+    superHard: ["The chief of Bajilah who waited on Anas on a journey?", "Uyaynah ibn Hisn", "Adi ibn Hatim", "Al-Ash'ath ibn Qays"],
+    extreme: ["Which older Companion insisted on serving Anas?", "Abu Bakr", "Abbas", "Zayd ibn Thabit"]
+  },
+  "Why did Jarir serve Anas?": {
+    answer: "He saw how the Ansar served the Prophet ﷺ",
+    harder: ["Muslim 2513: inni ra'aytu al-Ansar yasna'un: why did Jarir serve?", "He wanted his garden", "Umar ordered it", "He was his servant by trade"],
+    expert: ["Jarir's oath: serve every Ansari I travel with. Why?", "They were richer", "They were older", "They paid him"],
+    superHard: ["What moved Jarir to wait on Anas, who was younger?", "Anas was the leader", "Anas was ill", "Anas lost his camel"],
+    extreme: ["Jarir's reason, in his own words, for serving Anas?", "He owed him money", "He was his student", "He was his guest"]
+  },
+  "Who was older, Jarir or Anas?": {
+    answer: "Jarir",
+    harder: ["Muslim 2513: wa kana Jarir ____ min Anas: who was older?", "Anas", "Equal in age", "Unknown"],
+    expert: ["The servant on that journey was older or younger than Anas?", "Anas, the one served", "Both twenty", "The book does not say"],
+    superHard: ["Ibn Bashshar adds: one was older. Which one?", "Anas", "Neither", "Abu Talhah"],
+    extreme: ["An older man served a younger one. Who was the older?", "Anas", "Their guide", "Umar"]
+  },
+  "Anas told Jarir not to serve him.": {
+    answer: "True",
+    harder: "Muslim 2513: Anas said to Jarir: don't do that.",
+    expert: "Anas objected when Jarir began serving him.",
+    superHard: "La taf'al: Anas's words to Jarir on the journey.",
+    extreme: "Anas tried to stop the older Jarir from serving him."
+  },
+  "Whose prayer did Abu Hurairah find most like the Prophet's ﷺ?": {
+    answer: "The son of Umm Sulaym",
+    harder: ["Siyar 3/400: ashbah bi-salat Rasulillah ﷺ min ibn ____: whose son?", "The son of Ayman", "The son of Abu Quhafah", "The son of al-Khattab"],
+    expert: ["Thabit reports Abu Hurairah praising whose prayer?", "The son of Abd al-Muttalib", "The son of Rawahah", "The son of Jabal"],
+    superHard: ["Abu Hurairah: none prayed more like him ﷺ than whom?", "The son of az-Zubayr", "The son of Amr", "The son of Hudhayfah"],
+    extreme: ["Ibn Umm Sulaym: Abu Hurairah's name for the best-praying man?", "The son of Ka'b", "The son of Mu'adh", "The son of Mas'ud"]
+  },
+  "Who said Anas had the best prayer at home and on journeys?": {
+    answer: "Anas ibn Sirin",
+    harder: ["Siyar 3/400: ahsan an-nas salatan fil-hadar was-safar: who said it?", "Muhammad ibn Sirin", "Al-Hasan al-Basri", "Abu Qilabah"],
+    expert: ["Which brother of the famous Ibn Sirin praised Anas's prayer?", "Khalid ibn Sirin", "Ma'bad ibn Sirin", "Yahya ibn Sirin"],
+    superHard: ["Named after Anas, who praised his prayer at home and travel?", "Anas ibn an-Nadr", "Anas ibn Malik al-Ka'bi", "Anas ibn Iyad"],
+    extreme: ["Who says no one prayed better than Anas, at home or away?", "Ayyub", "Qatadah", "Hammad"]
+  },
+  "Ibn Umm Sulaym: whom did Abu Hurairah mean?": {
+    answer: "Anas",
+    harder: ["Siyar 3/400: ya'ni ____: whom did Thabit explain it meant?", "Abu Umayr", "Ubayy ibn Ka'b", "Abu Talhah"],
+    expert: ["Umm Sulaym's son, praised for prayer: who?", "Ibn Abbas", "Abu Sa'id", "Zayd ibn Arqam"],
+    superHard: ["The son of Umm Sulaym whose prayer was like the Prophet's ﷺ?", "Abdullah ibn Umar", "Usamah", "Malik"],
+    extreme: ["Ibn Umm Sulaym in Abu Hurairah's words is which Companion?", "Jabir", "Abu Hurairah himself", "Salman"]
+  },
+  "Anas prayed well only at home, not on journeys.": {
+    answer: "False",
+    harder: "Siyar 3/400: Anas's prayer was fine at home but poor on journeys.",
+    expert: "Anas ibn Sirin praised only Anas's prayer at home.",
+    superHard: "Fil-hadar dun as-safar: said of Anas's prayer.",
+    extreme: "On journeys Anas's prayer was hurried, says Anas ibn Sirin."
+  },
+  "What did the keeper of Anas's land tell him?": {
+    answer: "Your land is thirsty",
+    harder: ["Siyar 3/400: atishat ____: what did the keeper say?", "Your land is flooded", "Your land is stolen", "Your land is ready"],
+    expert: ["Qayyim ard Anas came with what news?", "Your dates are ripe", "Your workers left", "Your well is full"],
+    superHard: ["What problem did Anas's land have in summer?", "Too much rain", "Locusts", "Wild animals"],
+    extreme: ["The news that made Anas go out to pray in the open land?", "Your camel is sick", "Your house is old", "Your son is ill"]
+  },
+  "What did Anas do when told his land was dry?": {
+    answer: "Prayed and made dua",
+    harder: ["Siyar 3/400: tharda wa kharaja ila al-bariyyah fa-____: what?", "Hired diggers", "Sold the land", "Bought a well"],
+    expert: ["Anas's answer to a thirsty field in summer?", "Moved his trees", "Waited for winter", "Asked a neighbour for water"],
+    superHard: ["Wrapped in his cloak, what did Anas do in the open land?", "Slept", "Planted", "Cried for help"],
+    extreme: ["The karamah of the rain came after Anas did what?", "Fasted three days", "Gave charity only", "Sacrificed a sheep"]
+  },
+  "What did the rain fill on Anas's land?": {
+    answer: "His water tank",
+    harder: ["Siyar 3/400: hatta mala'at ____: what was filled?", "His fields only", "His well in Makkah", "His jars"],
+    expert: ["Sahrij: what did the rain cloud fill for Anas?", "His pool for fish", "His neighbour's well", "His roof"],
+    superHard: ["The cloud rained until what was full?", "The valley", "The town", "The mosque"],
+    extreme: ["What on Anas's land overflowed with summer rain?", "His stable", "His storeroom", "His cellar"]
+  },
+  "Adh-Dhahabi doubted the story of the cloud.": {
+    answer: "False",
+    harder: "Siyar 3/401: adh-Dhahabi called the rain story weak.",
+    expert: "Adh-Dhahabi rejected the karamah of Anas's cloud.",
+    superHard: "The cloud over Anas's land has only one weak chain, says adh-Dhahabi.",
+    extreme: "Adh-Dhahabi says the rain story is not proven."
+  },
+  "Anas was the last left of those who prayed toward what?": {
+    answer: "Both qiblahs",
+    harder: ["Bukhari 4489: lam yabqa man salla ila ____ ghayri: what?", "The Kaaba only", "Jerusalem only", "The Masjid of Quba"],
+    expert: ["Siyar 3/403: ma baqiya ahad salla al-____ ghayri: what?", "The Eid prayers", "The night prayer", "The fear prayer"],
+    superHard: ["Anas outlived everyone who prayed facing what?", "The first mosque", "The Prophet ﷺ himself", "The sea"],
+    extreme: ["Al-qiblatayn: the two directions only Anas still remembered praying to?", "The two mosques", "The two Eids", "The two Fridays"]
+  },
+  "Which two qiblahs did Anas pray toward?": {
+    answer: "Jerusalem and the Kaaba",
+    harder: ["Bukhari 4489: both qiblahs, that is ____: which?", "Quba and the Kaaba", "Jerusalem and Madinah", "Damascus and Makkah"],
+    expert: ["Before and after the change, Anas prayed facing which two?", "The Kaaba and Mount Uhud", "Jerusalem and Yemen", "Sinai and Makkah"],
+    superHard: ["Al-qiblatayn for Anas meant which two directions?", "The east and the west", "Makkah and Ta'if", "Jerusalem and Damascus"],
+    extreme: ["The first and second qiblah of Anas's prayers?", "Madinah and Makkah", "Hira and the Kaaba", "Al-Aqsa and Quba"]
+  },
+  "Ma baqiya ahad salla al-qiblatayn ghayri: who said it?": {
+    answer: "Anas",
+    harder: ["Siyar 3/403: Sulayman at-Taymi heard whom say it?", "Jabir", "Abu Sa'id al-Khudri", "Sahl ibn Sa'd"],
+    expert: ["Bukhari 4489: who said no one was left who prayed to both qiblahs but him?", "Ibn Umar", "Al-Bara ibn Azib", "Abu Hurairah"],
+    superHard: ["The last man left who prayed toward Jerusalem with the Prophet ﷺ, by his own words?", "Abu at-Tufayl", "Ibn Abbas", "Zayd ibn Arqam"],
+    extreme: ["Ghayri: who meant himself as the last of the two-qiblah people?", "Abu Umamah", "Abdullah ibn Busr", "Sahl ibn Hunayf"]
+  },
+  "Anas prayed toward Jerusalem before the qiblah changed.": {
+    answer: "True",
+    harder: "Bukhari 4489: Anas was among those who prayed facing both qiblas.",
+    expert: "Anas was old enough to pray toward Jerusalem in Madinah.",
+    superHard: "Siyar 3/403: Anas prayed to the first qiblah as well as the Kaaba.",
+    extreme: "The young Anas saw the qiblah change and prayed both ways."
+  },
+  "How often did Anas say he saw his beloved?": {
+    answer: "Every night",
+    harder: ["Siyar 3/403: ma min ____ illa wa ana ara fiha habibi: how often?", "Every Friday", "Every Eid", "Every month"],
+    expert: ["In his old age, how often did Anas see his beloved ﷺ in sleep?", "Once a year", "Every Ramadan", "Only twice"],
+    superHard: ["Al-Muthanna heard Anas say he saw his beloved how often?", "Every Monday", "Every Hajj", "Every few years"],
+    extreme: ["Ma min laylah: Anas's words on how often he saw his beloved?", "Every week", "Every year", "Never again"]
+  },
+  "What did Anas do after saying he saw his beloved?": {
+    answer: "Wept",
+    harder: ["Siyar 3/403: thumma ____: what did Anas do?", "Smiled", "Prayed", "Slept"],
+    expert: ["Speaking of seeing his beloved each night, Anas then did what?", "Laughed", "Left", "Recited poetry"],
+    superHard: ["Al-Muthanna saw Anas do what after his words about his beloved?", "Write it down", "Stand up", "Fall silent"],
+    extreme: ["Yabki: what followed Anas's words about his beloved?", "He fasted", "He gave charity", "He travelled"]
+  },
+  "Who heard Anas speak of seeing his beloved each night?": {
+    answer: "Al-Muthanna ibn Sa'id",
+    harder: ["Siyar 3/403: qala ____: sami'tu Anasan yaqul: ma min laylah: who?", "Sulayman at-Taymi", "Thabit al-Bunani", "Humayd"],
+    expert: ["Who reports Anas weeping as he spoke of his beloved?", "Abu al-Aliyah", "Ibn Sirin", "Az-Zuhri"],
+    superHard: ["The narrator of 'every night I see my beloved'?", "Qatadah", "Thumamah", "Ayyub"],
+    extreme: ["Which Basran heard Anas's words about seeing his beloved?", "Al-Hasan", "Abu Khaldah", "Hammam"]
+  },
+  "Anas loved the Prophet ﷺ deeply long after he died.": {
+    answer: "True",
+    harder: "Siyar 3/403: Anas wept when he spoke of seeing his beloved every night.",
+    expert: "Decades after the Prophet ﷺ died, Anas still wept for him.",
+    superHard: "Habibi: Anas's word for the Prophet ﷺ in his old age.",
+    extreme: "Anas's love for the Prophet ﷺ stayed strong all his life."
+  },
+  "What did Anas warn happens to one who speaks too much?": {
+    answer: "He rambles",
+    harder: ["Siyar 3/403: innahu man yukthir ____: what happens?", "He gets tired", "He is honoured", "He grows wise"],
+    expert: ["Man yukthir yahjur: what is Anas's warning?", "He is forgotten", "He becomes rich", "He wins debates"],
+    superHard: ["Asked for hadith, Anas warned the one who says much will do what?", "Lose his voice", "Need water", "Be praised"],
+    extreme: ["Anas's reason for not narrating more on demand?", "Speaking is tiring", "The caliph forbade it", "He forgot much"]
+  },
+  "What were the people asking Anas for?": {
+    answer: "To tell them hadith",
+    harder: ["Siyar 3/403: qila lahu: ala ____: what did they ask?", "To lead the prayer", "To give them money", "To judge between them"],
+    expert: ["Ala tuhaddithuna: what did they want from Anas?", "To write them a letter", "To show his garden", "To feed them"],
+    superHard: ["Thabit reports they asked Anas for what?", "Stories of Persia", "A wedding meal", "A loan"],
+    extreme: ["What did the people want before Anas said: my son?", "A dua for rain", "A ride to Basra", "A gift"]
+  },
+  "How did Anas begin his answer?": {
+    answer: "My son",
+    harder: ["Siyar 3/403: ya ____, innahu man yukthir yahjur: how did he start?", "My friend", "My brother", "My people"],
+    expert: ["Ya bunayya: how did Anas address the one asking him?", "My student", "My lord", "My guest"],
+    superHard: ["Anas's warm first words to the one asking for hadith?", "O stranger", "O governor", "O Basrans"],
+    extreme: ["Before his warning, Anas called the asker what?", "My nephew", "My master", "My servant"]
+  },
+  "Anas was careful about narrating too much.": {
+    answer: "True",
+    harder: "Siyar 3/403: Anas warned that the one who speaks much rambles.",
+    expert: "Asked for more hadith, Anas answered with caution.",
+    superHard: "Anas held back from narrating more than needed.",
+    extreme: "Man yukthir yahjur: Anas's reason for care in narrating."
+  },
+  "What did Anas do when he was too weak to fast?": {
+    answer: "Fed poor people",
+    harder: ["Siyar 3/405: da'ufa Anas an as-sawm fa-____: what did he do?", "Fasted half days", "Prayed more instead", "Asked his son to fast"],
+    expert: ["Too old to fast, how did Anas make up for it?", "Fasted in winter only", "Freed a slave", "Gave his garden away"],
+    superHard: ["Ayyub reports Anas's way when fasting became too hard. What?", "Stopped all worship", "Went on Hajj", "Gave gold to the mosque"],
+    extreme: ["Jafnah min tharid: why did Anas prepare it?", "For his family's wedding", "For Eid", "For guests from Madinah"]
+  },
+  "How many poor people did Anas feed?": {
+    answer: "Thirty",
+    harder: ["Siyar 3/405: wa da'a ____ miskinan: how many?", "Ten", "Sixty", "Seventy"],
+    expert: ["The number of poor Anas invited to his bowl of tharid?", "Twenty", "Forty", "One hundred"],
+    superHard: ["Thalathin miskinan: how many did Anas feed?", "Twelve", "Fifty", "Eighty"],
+    extreme: ["For the fasts he could not do, Anas fed how many?", "Seven", "Twenty-five", "Three hundred"]
+  },
+  "What food did Anas make for the poor?": {
+    answer: "Tharid",
+    harder: ["Siyar 3/405: fa-sana'a jafnah min ____: what food?", "Lentils", "Dates", "Barley bread"],
+    expert: ["Bread soaked in broth: what Anas cooked for thirty poor?", "Rice", "Porridge", "Roast meat"],
+    superHard: ["The dish the Prophet ﷺ praised, which Anas served the poor?", "Hays", "Milk", "Honey"],
+    extreme: ["Jafnah: a large bowl of what did Anas make?", "Soup of beans", "Cheese", "Figs"]
+  },
+  "Anas fed the poor because he was too weak to fast.": {
+    answer: "True",
+    harder: "Siyar 3/405: weakness from fasting led Anas to feed thirty poor people.",
+    expert: "Ayyub says Anas fed the poor when he could not fast.",
+    superHard: "Da'ufa an as-sawm: why Anas fed thirty poor.",
+    extreme: "Old age stopped Anas fasting, so he fed the needy."
+  },
+  "How many hadith are in Anas's Musnad?": {
+    answer: "2,286",
+    harder: ["Siyar 3/406: alfan wa mi'atan wa sittah wa thamanun: how many?", "2,268", "2,826", "2,086"],
+    expert: ["Musnad Anas, as adh-Dhahabi counts it?", "1,286", "2,186", "2,386"],
+    superHard: ["Two thousand, two hundred and eighty-six: whose Musnad?", "2,282", "1,268", "3,268"],
+    extreme: ["The size of Anas's Musnad by adh-Dhahabi's count?", "226", "2,866", "12,286"]
+  },
+  "On how many of Anas's hadith do Bukhari and Muslim agree?": {
+    answer: "180",
+    harder: ["Siyar 3/406: ittafaqa lahu al-Bukhari wa Muslim ala ____: how many?", "108", "190", "280"],
+    expert: ["Mi'ah wa thamanin: agreed hadith of Anas?", "160", "200", "800"],
+    superHard: ["Besides 80 in Bukhari alone and 90 in Muslim alone, how many in both?", "90", "100", "170"],
+    extreme: ["Muttafaq alayh hadith of Anas, by adh-Dhahabi?", "81", "118", "1,080"]
+  },
+  "About how many people narrated from Anas, per at-Tahdhib?": {
+    answer: "About two hundred",
+    harder: ["Siyar 3/397: nahw mi'atay nafs: how many narrators?", "About twelve", "About fifty", "About a thousand"],
+    expert: ["The author of at-Tahdhib listed about how many who narrated from Anas?", "About thirty", "About five hundred", "About ninety"],
+    superHard: ["Al-Hasan, Ibn Sirin and Thabit were among about how many from Anas?", "About sixty", "About seven hundred", "About fifteen"],
+    extreme: ["Mi'atay nafs: the number of Anas's narrators?", "About forty", "About one hundred", "About four hundred"]
+  },
+  "Abu Bakr, Umar and Uthman are among those Anas narrated from.": {
+    answer: "True",
+    harder: "Siyar 3/396: Anas narrated from Abu Bakr, Umar and Uthman.",
+    expert: "Besides the Prophet ﷺ, Anas narrated from the first three caliphs.",
+    superHard: "Anas's teachers included Abu Bakr, Umar, Uthman and Mu'adh.",
+    extreme: "Adh-Dhahabi lists Abu Bakr, Umar and Uthman among Anas's sources."
+  },
+  "When was Anas born, says adh-Dhahabi?": {
+    answer: "Ten years before the hijrah",
+    harder: ["Siyar 3/405: thabata mawlid Anas qabl am al-hijrah bi-____: when?", "Twenty years before the hijrah", "Three years before the hijrah", "Five years after the hijrah"],
+    expert: ["The year of Anas's birth, counted from the hijrah?", "The year of the Elephant", "Thirteen years before", "At the hijrah itself"],
+    superHard: ["Adh-Dhahabi: it is established Anas was born when?", "Forty years before the hijrah", "Two years after the hijrah", "The year of Badr"],
+    extreme: ["Bi-ashr sinin: Anas's birth before the hijrah by how long?", "Thirty years before", "One year before", "Seven years before"]
+  },
+  "In which year did Anas die, on the most correct view?": {
+    answer: "The year 93",
+    harder: ["Siyar 3/406: wa huwa al-asahh: mata sanat ____: which year?", "The year 81", "The year 85", "The year 99"],
+    expert: ["The most correct year of Anas's death, held by Ibn Ulayyah and others?", "The year 73", "The year 83", "The year 103"],
+    superHard: ["Thalath wa tis'in: what does it date for Anas?", "The year 39", "The year 63", "The year 90"],
+    extreme: ["Adh-Dhahabi prefers which year for Anas's death?", "The year 50", "The year 70", "The year 110"]
+  },
+  "How old was Anas when he died, on that view?": {
+    answer: "One hundred and three",
+    harder: ["Siyar 3/406: fa-yakunu umruhu: mi'ah wa ____: how old?", "Ninety-three", "One hundred and thirty", "Seventy-three"],
+    expert: ["Born ten years before the hijrah, died in 93: Anas's age?", "Eighty-three", "Ninety", "One hundred and thirteen"],
+    superHard: ["Mi'ah wa thalath sinin: whose age at death?", "Ninety-nine", "One hundred and one", "One hundred and nine"],
+    extreme: ["Anas's age on the most correct view of his death?", "Sixty", "Seventy", "One hundred and fifty"]
+  },
+  "Anas lived to more than a hundred years.": {
+    answer: "True",
+    harder: "Siyar 3/406: on the most correct view Anas lived to one hundred and three.",
+    expert: "Anas died after reaching more than a century of age.",
+    superHard: "Mi'ah wa thalath sinin: Anas lived over a hundred years.",
+    extreme: "Born before the hijrah and dying in 93, Anas passed a hundred."
   }
 };
