@@ -18,15 +18,21 @@ export function writeLessonPacks(out: string) {
     ...story,
     scenes: story.scenes.map((scene) => (scene.question ? { ...scene, question: withTiers(scene.question) } : scene))
   }));
+  // As code, a "__proto__" key would set an object's prototype instead of holding data.
+  if (JSON.stringify(index).includes('"__proto__":') || packs.some((pack) => JSON.stringify(pack).includes('"__proto__":'))) {
+    throw new Error("lesson data has a __proto__ key; it cannot be written as code");
+  }
   const temp = `${out}.making`;
   fs.rmSync(temp, { recursive: true, force: true });
   fs.mkdirSync(path.join(temp, "packs"), { recursive: true });
   const head = "// Made from the lesson files by scripts/lesson-packs when the app is bundled. Do not edit.\n";
-  // Text read with JSON.parse: much quicker for a phone to load than the same data written as code.
-  fs.writeFileSync(path.join(temp, "lessonIndex.js"), `${head}module.exports = JSON.parse(${JSON.stringify(JSON.stringify(index))});\n`);
+  // Written as plain data (object literals), not as JSON text: Hermes keeps one copy of each repeated string for the
+  // whole app, and a long text holding even one non-Latin letter is stored at two bytes a letter. As text the packs
+  // made the phone bundle about 4x bigger (97 MB against 31 MB as data, measured with hermesc).
+  fs.writeFileSync(path.join(temp, "lessonIndex.js"), `${head}module.exports = ${JSON.stringify(index)};\n`);
   const names = packs.map((_, number) => `p${String(number).padStart(4, "0")}`);
   packs.forEach((pack, number) => {
-    fs.writeFileSync(path.join(temp, "packs", `${names[number]}.js`), `${head}module.exports = () => ${JSON.stringify(JSON.stringify(pack))};\n`);
+    fs.writeFileSync(path.join(temp, "packs", `${names[number]}.js`), `${head}module.exports = () => (${JSON.stringify(pack)});\n`);
   });
   fs.writeFileSync(
     path.join(temp, "packs.js"),

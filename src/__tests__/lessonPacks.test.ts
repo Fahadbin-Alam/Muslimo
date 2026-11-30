@@ -34,9 +34,9 @@ describe("lesson packs", () => {
   test("the written files hold the same index and packs", () => {
     const written = require(path.join(dir, "generated", "lessonIndex.js")) as LessonIndex;
     expect(written).toEqual(plain(index));
-    const files = require(path.join(dir, "generated", "packs.js")) as Array<() => () => string>;
+    const files = require(path.join(dir, "generated", "packs.js")) as Array<() => () => LessonPack>;
     expect(files).toHaveLength(packs.length);
-    packs.forEach((pack, number) => expect(JSON.parse(files[number]()())).toEqual(plain(pack)));
+    packs.forEach((pack, number) => expect(files[number]()()).toEqual(plain(pack)));
   });
 
   test("every lesson and question comes back the same, in the same order", () => {
