@@ -306,7 +306,7 @@ import { setsFinishedBy, type AlbumSet } from "./data/albumSets";
 import { isUpdateAvailable, openStore } from "./services/appUpdate";
 import { maybeAskForRating } from "./services/ratingPrompt";
 import { ensureLanguage, isLanguageReady } from "./translations";
-import { attemptOrder, ExerciseView, LearnCard, LessonComplete, LessonScreen, OrderGame, HarderSheet, QuitSheet, QuizComplete, isPlayablePractice, lessonStars } from "./ui/lesson";
+import { attemptOrder, ExerciseView, LearnCard, LessonComplete, LessonScreen, OrderGame, HarderSheet, QuitSheet, QuizComplete, ReviewChoiceSheet, isPlayablePractice, lessonStars } from "./ui/lesson";
 import { getBranchArabic, getLessonArabic, getNodeArabic, getTopicArabic, isFirstUseOfWord, surahArabicName } from "./data/arabicTerms";
 import { questionSource, shortReference } from "./services/questionSource";
 import { openSource } from "./services/sourceLink";
@@ -520,6 +520,11 @@ interface AppState {
   easierDeclined: boolean;
   /** Ids of the harder questions added in this lesson: making it easier takes the ones still waiting out. */
   climbIds: string[];
+  /**
+   * What the learner chose when questions from earlier lessons (REVIEW) came up in this lesson: "review" asks them
+   * (and later ones without asking again), "skip" leaves them out. Unset: not asked yet.
+   */
+  reviewChoice?: "review" | "skip";
   loading: boolean;
 }
 
@@ -554,7 +559,9 @@ type Action =
   | { type: "make_harder"; challenges: LessonSession["lesson"]["challenges"]; level: ChallengeLevel; from: ChallengeLevel; user?: UserProfile }
   | { type: "make_easier"; level: ChallengeLevel; user?: UserProfile }
   | { type: "keep_difficulty" }
-  | { type: "keep_easier" };
+  | { type: "keep_easier" }
+  | { type: "review_now" }
+  | { type: "skip_reviews" };
 
 // The newsletter tick box in Settings reads and saves the choice on the server.
 const NEWSLETTER_LINK = { load: fetchNewsletterChoice, save: setNewsletterChoice };
@@ -605,7 +612,8 @@ const NO_LESSON = {
   climbs: 0,
   climbIds: [] as string[],
   lessonStart: undefined as ChallengeLevel | undefined,
-  harderChosen: false
+  harderChosen: false,
+  reviewChoice: undefined as "review" | "skip" | undefined
 };
 
 // How long the app waits for the server's copy of a signed-in learner before opening on the phone's own copy.
@@ -756,7 +764,10 @@ function reducer(state: AppState, action: Action): AppState {
         return state;
       }
       const start = state.activeSession.lesson.challenges.length;
-      const added: FlowStep[] = action.challenges.map((_, offset) => ({ index: start + offset, attempt: 0 }));
+      // After "Keep going with this lesson", no questions from earlier lessons come back in with a step up.
+      const added: FlowStep[] = action.challenges.flatMap((challenge, offset) =>
+        state.reviewChoice === "skip" && challenge.isReview ? [] : [{ index: start + offset, attempt: 0 }]
+      );
       const queue = [...state.lessonQueue.slice(0, state.stepIndex + 1), ...added, ...state.lessonQueue.slice(state.stepIndex + 1)];
       // The questions still to come are asked in their harder wording, when they have one (questionTiers.ts).
       const tier = tierForLevel(action.level);
@@ -811,9 +822,45 @@ function reducer(state: AppState, action: Action): AppState {
       return { ...state, harderDeclined: true };
     case "keep_easier":
       return { ...state, easierDeclined: true, levelWrong: 0 };
+    case "review_now":
+      return { ...state, reviewChoice: "review" };
+    case "skip_reviews": {
+      // "Keep going with this lesson": the questions from earlier lessons still waiting (the one on screen too) are
+      // not asked, and the lesson goes on to its next step. With nothing of the lesson left, the one on screen stays
+      // until the lesson ends (continueLesson).
+      const skipped = skipReviewQueue(state.lessonQueue, state.stepIndex, state.activeSession?.lesson.challenges ?? []);
+      const removed = state.lessonQueue.length - skipped.queue.length;
+      return {
+        ...state,
+        reviewChoice: "skip",
+        lessonQueue: skipped.queue,
+        lessonTotal: Math.max(state.doneCount, state.lessonTotal - removed),
+        ...(skipped.ends ? {} : { screen: screenForStep(skipped.queue[state.stepIndex]), selectedChoiceId: undefined, answerState: undefined })
+      };
+    }
     default:
       return state;
   }
+}
+
+/** True for a first try of a question from an earlier lesson (REVIEW / YOU MISSED THIS BEFORE). */
+function isReviewStep(step: FlowStep | undefined, challenges: Challenge[]) {
+  return isQuestionStep(step) && step.attempt === 0 && Boolean(challenges[step.index]?.isReview);
+}
+
+/** The queue without the review questions from `from` on (first tries only). */
+function withoutReviewSteps(queue: FlowStep[], from: number, challenges: Challenge[]) {
+  return queue.filter((step, at) => at < from || !isReviewStep(step, challenges));
+}
+
+/**
+ * Skipping the review questions with the one at `position` on screen: they are all taken out, unless that leaves
+ * nothing after it (`ends`), when the one on screen stays as the last step so the lesson can end there.
+ */
+export function skipReviewQueue(queue: FlowStep[], position: number, challenges: Challenge[]) {
+  const without = withoutReviewSteps(queue, position, challenges);
+  if (without.length > position) return { queue: without, ends: false };
+  return { queue: withoutReviewSteps(queue, position + 1, challenges), ends: true };
 }
 
 /** The questions already asked (or on screen now), by their index in lesson.challenges: their wording stays. */
@@ -2741,6 +2788,22 @@ export default function TopicApp() {
     void continueLesson(nextUser);
   }
 
+  // Fahad: questions from earlier lessons (REVIEW) in a lesson are the learner's choice. "Review now" asks them (and
+  // any later ones in this lesson without asking again); "Keep going with this lesson" leaves them out, costing
+  // nothing, and ends the lesson when nothing of it is left.
+  function reviewNow() {
+    challengeStartedAtRef.current = Date.now();
+    dispatch({ type: "review_now" });
+  }
+
+  function skipReviews() {
+    const user = state.user;
+    const skipped = skipReviewQueue(state.lessonQueue, state.stepIndex, state.activeSession?.lesson.challenges ?? []);
+    challengeStartedAtRef.current = Date.now();
+    dispatch({ type: "skip_reviews" });
+    if (skipped.ends && user) void continueLesson(user, skipped.queue);
+  }
+
   // Asked again on each learn card until a voice turns up (the speech engine can still be starting).
   useEffect(() => {
     if (arabicVoiceId) {
@@ -2825,7 +2888,7 @@ export default function TopicApp() {
     }
   }
 
-  async function continueLesson(user = state.user) {
+  async function continueLesson(user = state.user, queue = state.lessonQueue) {
     if (!user || !state.activeSession) {
       return;
     }
@@ -2834,7 +2897,7 @@ export default function TopicApp() {
     const testLost = (state.activeSession.mode === "test_out" || Boolean(state.activeSession.unitTest)) && isTestLost(state.activeSession, state.sessionMistakes);
 
     // The queue already holds a miss that this answer sent to the end: the lesson ends only once all are right.
-    if (!testLost && !isLastLessonStep(state.lessonQueue, state.stepIndex)) {
+    if (!testLost && !isLastLessonStep(queue, state.stepIndex)) {
       challengeStartedAtRef.current = Date.now();
       dispatch({ type: "next_challenge" });
       return;
@@ -4265,7 +4328,7 @@ export default function TopicApp() {
     return (
       <View style={styles.loadingScreen} testID="safe-area">
         <StatusBar barStyle="dark-content" />
-        <StartScreen message={strings.loadingPath} />
+        <StartScreen />
       </View>
     );
   }
@@ -4430,6 +4493,17 @@ export default function TopicApp() {
     onCheck: answerChallenge,
     onContinue: continueFromFeedback
   };
+  // Questions from earlier lessons up next in a lesson: ask first whether to review them or keep going (once a lesson).
+  // Not in a review circle, a test, practice, a quiz or the Review deck, which are all review by choice already.
+  const reviewAsk = (() => {
+    const none = { visible: false, count: 0, endsLesson: false };
+    if (state.screen !== "lesson_question" || !lessonSession || !lesson || state.reviewChoice || harderOfferOpen) return none;
+    if ((lessonSession.mode && lessonSession.mode !== "standard") || isTestSession(lessonSession) || lessonSession.unitTest || lessonSession.reviewDeck) return none;
+    if (isRecallLesson(lesson) || !isReviewStep(queuedStep, lesson.challenges)) return none;
+    const skipped = skipReviewQueue(state.lessonQueue, state.stepIndex, lesson.challenges);
+    const count = state.lessonQueue.slice(state.stepIndex).filter((step) => isReviewStep(step, lesson.challenges)).length;
+    return { visible: true, count, endsLesson: skipped.ends };
+  })();
   const quitSheet = (
     <QuitSheet
       visible={quitLessonVisible}
@@ -4468,6 +4542,15 @@ export default function TopicApp() {
             accent={lessonAccent}
             onHarder={() => (harderOffer.direction === "easier" ? chooseEasier(true) : chooseHarder(true))}
             onKeep={() => (harderOffer.direction === "easier" ? chooseEasier(false) : chooseHarder(false))}
+          />
+          <ReviewChoiceSheet
+            visible={reviewAsk.visible}
+            count={reviewAsk.count}
+            endsLesson={reviewAsk.endsLesson}
+            mascotVariant={lessonMascot}
+            accent={lessonAccent}
+            onReview={reviewNow}
+            onSkip={skipReviews}
           />
         </>
       }

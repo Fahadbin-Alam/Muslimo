@@ -1098,5 +1098,12 @@
   "Deeper questions on this same topic, with the same sources. You can change it in Settings.": "أسئلة أعمق في الموضوع نفسه، من المصادر نفسها. يمكنك تغيير ذلك من الإعدادات.",
   "Medium": "متوسط",
   "Super hard": "صعب جدًا",
-  "Extremely hard": "صعب للغاية"
+  "Extremely hard": "صعب للغاية",
+  "Review earlier lessons?": "هل تريد مراجعة الدروس السابقة؟",
+  "1 question from a lesson you finished is next.": "التالي سؤال واحد من درس أنهيته.",
+  "{count} questions from lessons you finished are next.": "التالي {count} أسئلة من دروس أنهيتها.",
+  "Reviewing keeps them fresh. Skipping costs nothing.": "المراجعة تثبّت ما تعلمته، والتخطي لا يكلّفك شيئًا.",
+  "Review now": "راجع الآن",
+  "Keep going with this lesson": "تابع هذا الدرس",
+  "Skip and finish the lesson": "تخطَّ وأنهِ الدرس"
 }

@@ -1,85 +1,88 @@
-import React, { useEffect, useRef, useState } from "react";
-import { Animated, Easing, Platform, StyleSheet, Text, View } from "react-native";
+import React, { useState } from "react";
+import { StyleSheet, View } from "react-native";
 import { Camel } from "./Camel";
+import Svg, { Circle, Defs, Ellipse, LinearGradient, Path, Rect, Stop } from "./svg";
 
-// What the learner sees while the app opens, in place of a plain white screen: the app's camel walking across a
-// sand dune on the phone's own opening screen colour (app.json "splash" and "backgroundColor"), the app's name and
-// three hopping dots. A tap on the camel plays one of its little shows, as on the path. It imports none of the
-// lessons, so it shows before they are read. Its fonts are the phone's own, because the app's may still be loading.
-// The walk and the dots move on the phone's drawing thread (useNativeDriver), so they keep moving while the app
-// reads its lessons.
+// What the learner sees while the app opens, in place of a plain white screen: the whole screen is a desert, a warm
+// sky over sand dunes from edge to edge, and the app's camel walks along the sand at the bottom. No words and no
+// loading dots: just the scene. A tap on the camel plays one of its little shows, as on the path. It imports none
+// of the lessons, so it shows before they are read. The camel's walk moves on the phone's drawing thread, so it
+// keeps moving while the app reads its lessons. The sky's top colour is also the phone's own opening screen colour
+// (app.json "splash" and "backgroundColor"), so the phone's first picture moves straight into this one.
 
-export const START_BACKGROUND = "#F4FBF7";
+export const START_BACKGROUND = "#FFC46B";
+const SKY_TOP = START_BACKGROUND;
+const SKY_HORIZON = "#FFE9B8";
+const SUN = "#FFF1B0";
+const DUNE_FAR = "#F2C47E";
+const DUNE_MID = "#EBC172";
 const SAND = "#F6D58E";
-const SAND_DEEP = "#EBC172";
-const CAMEL_SIZE = 110;
-const DOT_COLORS = ["#21B573", "#FFC21A", "#FF8A1F"];
+const CAMEL_SIZE = 120;
 
-function HoppingDots() {
-  const hops = useRef(DOT_COLORS.map(() => new Animated.Value(0))).current;
-  useEffect(() => {
-    const native = Platform.OS !== "web";
-    const loops = hops.map((hop, index) =>
-      Animated.loop(
-        Animated.sequence([
-          Animated.delay(index * 160),
-          Animated.timing(hop, { toValue: 1, duration: 320, easing: Easing.out(Easing.quad), useNativeDriver: native }),
-          Animated.timing(hop, { toValue: 0, duration: 320, easing: Easing.in(Easing.quad), useNativeDriver: native }),
-          Animated.delay((DOT_COLORS.length - 1 - index) * 160 + 200)
-        ])
-      )
-    );
-    loops.forEach((loop) => loop.start());
-    return () => loops.forEach((loop) => loop.stop());
-  }, [hops]);
+/** The desert: sky, sun, far dunes and the sand the camel walks on, drawn to fill a w by h screen. */
+function Desert({ w, h }: { w: number; h: number }) {
+  const horizon = h * 0.62;
+  const ground = h * 0.78;
   return (
-    <View style={styles.dots}>
-      {hops.map((hop, index) => (
-        <Animated.View
-          key={DOT_COLORS[index]}
-          style={[styles.dot, { backgroundColor: DOT_COLORS[index], transform: [{ translateY: hop.interpolate({ inputRange: [0, 1], outputRange: [0, -9] }) }] }]}
-        />
-      ))}
-    </View>
+    <Svg width={w} height={h} style={StyleSheet.absoluteFill} pointerEvents="none">
+      <Defs>
+        <LinearGradient id="startSky" x1="0" y1="0" x2="0" y2="1">
+          <Stop offset="0" stopColor={SKY_TOP} />
+          <Stop offset="1" stopColor={SKY_HORIZON} />
+        </LinearGradient>
+      </Defs>
+      <Rect x={0} y={0} width={w} height={h} fill="url(#startSky)" />
+      <Circle cx={w * 0.7} cy={horizon - h * 0.08} r={Math.min(w, h) * 0.24} fill={SUN} opacity={0.45} />
+      <Circle cx={w * 0.7} cy={horizon - h * 0.08} r={Math.min(w, h) * 0.17} fill={SUN} />
+      <Ellipse cx={w * 0.22} cy={h * 0.2} rx={w * 0.11} ry={h * 0.018} fill="#FFFFFF" opacity={0.55} />
+      <Ellipse cx={w * 0.3} cy={h * 0.19} rx={w * 0.07} ry={h * 0.022} fill="#FFFFFF" opacity={0.55} />
+      <Ellipse cx={w * 0.8} cy={h * 0.3} rx={w * 0.09} ry={h * 0.014} fill="#FFFFFF" opacity={0.45} />
+      {/* Far dunes along the horizon. */}
+      <Path
+        d={`M0 ${horizon} Q ${w * 0.2} ${horizon - h * 0.07} ${w * 0.45} ${horizon - h * 0.01} T ${w} ${horizon - h * 0.03} L ${w} ${h} L 0 ${h} Z`}
+        fill={DUNE_FAR}
+      />
+      <Path
+        d={`M0 ${h * 0.7} Q ${w * 0.35} ${h * 0.63} ${w * 0.7} ${h * 0.71} T ${w * 1.4} ${h * 0.69} L ${w} ${h} L 0 ${h} Z`}
+        fill={DUNE_MID}
+      />
+      {/* The sand in front, where the camel walks, down to the bottom of the screen. */}
+      <Path d={`M0 ${ground} Q ${w * 0.5} ${ground - h * 0.035} ${w} ${ground} L ${w} ${h} L 0 ${h} Z`} fill={SAND} />
+      <Path d={`M${w * 0.08} ${h * 0.88} q ${w * 0.06} -${h * 0.008} ${w * 0.12} 0`} stroke={DUNE_MID} strokeWidth={3} strokeLinecap="round" fill="none" />
+      <Path d={`M${w * 0.62} ${h * 0.92} q ${w * 0.07} -${h * 0.009} ${w * 0.14} 0`} stroke={DUNE_MID} strokeWidth={3} strokeLinecap="round" fill="none" />
+    </Svg>
   );
 }
 
-export function StartScreen({ message }: { message?: string }) {
-  const [width, setWidth] = useState(0);
+export function StartScreen() {
+  const [box, setBox] = useState({ w: 0, h: 0 });
+  const { w, h } = box;
   return (
-    <View style={styles.screen} testID="start-screen" accessibilityLabel="Muslimo is opening" onLayout={(event) => setWidth(Math.round(event.nativeEvent.layout.width))}>
-      <Text style={styles.name}>Muslimo</Text>
-      <View style={styles.desert}>
-        <View style={styles.sun} />
-        <View style={styles.dune} />
-        <View style={styles.duneFront} />
-        {width > 0 ? (
-          <Camel size={CAMEL_SIZE} wrapWidth={width} home={Math.round((width - CAMEL_SIZE) / 2)} walking tappable style={styles.camel} testID="start-camel" />
-        ) : null}
-      </View>
-      <HoppingDots />
-      {message ? <Text style={styles.message}>{message}</Text> : null}
+    <View
+      style={styles.screen}
+      testID="start-screen"
+      accessibilityLabel="Muslimo is opening"
+      onLayout={(event) => setBox({ w: Math.round(event.nativeEvent.layout.width), h: Math.round(event.nativeEvent.layout.height) })}
+    >
+      {w > 0 && h > 0 ? (
+        <>
+          <Desert w={w} h={h} />
+          <Camel
+            size={CAMEL_SIZE}
+            wrapWidth={w}
+            home={Math.round((w - CAMEL_SIZE) / 2)}
+            walking
+            tappable
+            style={[styles.camel, { bottom: Math.round(h * 0.12) }]}
+            testID="start-camel"
+          />
+        </>
+      ) : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  screen: {
-    flex: 1,
-    backgroundColor: START_BACKGROUND,
-    alignItems: "center",
-    justifyContent: "center",
-    overflow: "hidden"
-  },
-  name: { fontSize: 34, fontWeight: "900", color: "#1F2D27", letterSpacing: 0.5, marginBottom: 12 },
-  desert: { alignSelf: "stretch", height: 170, overflow: "hidden" },
-  sun: { position: "absolute", alignSelf: "center", top: 4, width: 96, height: 96, borderRadius: 48, backgroundColor: "#FFE08A", opacity: 0.7, marginLeft: 120 },
-  // Two wide ovals, mostly below the band, show as gentle dunes.
-  // Two big circles stretched wide, mostly below the band, show as gentle dunes.
-  dune: { position: "absolute", left: -120, bottom: -205, width: 300, height: 300, borderRadius: 150, backgroundColor: SAND_DEEP, transform: [{ scaleX: 1.9 }] },
-  duneFront: { position: "absolute", right: -160, bottom: -265, width: 340, height: 340, borderRadius: 170, backgroundColor: SAND, transform: [{ scaleX: 2.1 }] },
-  camel: { position: "absolute", left: 0, bottom: 22 },
-  dots: { flexDirection: "row", marginTop: 18, height: 24, alignItems: "flex-end" },
-  dot: { width: 12, height: 12, borderRadius: 6, marginHorizontal: 5 },
-  message: { marginTop: 14, fontSize: 16, fontWeight: "700", color: "#6A7A73", textAlign: "center" }
+  screen: { flex: 1, backgroundColor: START_BACKGROUND, overflow: "hidden" },
+  camel: { position: "absolute", left: 0 }
 });
