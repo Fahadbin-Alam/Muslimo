@@ -1107,5 +1107,12 @@
   "Deeper questions on this same topic, with the same sources. You can change it in Settings.": "Des questions plus profondes sur le même sujet, avec les mêmes sources. Tu peux changer cela dans les Réglages.",
   "Medium": "Moyen",
   "Super hard": "Très difficile",
-  "Extremely hard": "Extrêmement difficile"
+  "Extremely hard": "Extrêmement difficile",
+  "Review earlier lessons?": "Réviser les leçons d'avant ?",
+  "1 question from a lesson you finished is next.": "La suite : 1 question d'une leçon que tu as finie.",
+  "{count} questions from lessons you finished are next.": "La suite : {count} questions de leçons que tu as finies.",
+  "Reviewing keeps them fresh. Skipping costs nothing.": "Réviser aide à retenir. Passer ne coûte rien.",
+  "Review now": "Réviser maintenant",
+  "Keep going with this lesson": "Continuer cette leçon",
+  "Skip and finish the lesson": "Passer et finir la leçon"
 }
