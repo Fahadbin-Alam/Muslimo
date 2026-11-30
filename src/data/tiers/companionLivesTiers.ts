@@ -5791,5 +5791,798 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Ja'far ibn Amr and Ubaydullah went to Hims to hear Wahshi's story of Hamzah.",
     superHard: "Wahshi agreed to tell them as he had told the Prophet ﷺ.",
     extreme: "Bukhari 4072: will you tell us how Hamzah was slain? Yes, said Wahshi."
+  },
+  // Abu Musa al-Ash'ari. His life in order: Siyar A'lam an-Nubala 2/380-402 and the hadith of Bukhari.
+  // Siyar 2/380-402: Abu Musa al-Ash'ari from Yemen to Basra.
+  "What was Abu Musa al-Ash'ari's own name?": {
+    answer: "Abdullah ibn Qays",
+    harder: ["Siyar 2/380: Abu Musa al-Ash'ari, ____ ibn Sulaym: whose name?", "Abdullah ibn Mas'ud", "Abdullah ibn Rawahah", "Abdullah ibn Salam"],
+    expert: ["The Prophet ﷺ once called Abu Musa by his own name. Which?", "Abdullah ibn Umar", "Abd ar-Rahman ibn Awf", "Abdullah ibn Zayd"],
+    superHard: ["Ibn Sulaym ibn Hiddar ibn Harb: whose son was this Companion?", "Abdullah ibn Abbas", "Abdullah ibn Ja'far", "Abdullah ibn Unays"],
+    extreme: ["The Ash'ari Companion whose son was Abu Burdah: his real name?", "Abdullah ibn Hudhafah", "Abdullah ibn Jahsh", "Abdullah ibn Atik"]
+  },
+  "Which two titles does adh-Dhahabi give Abu Musa?": {
+    answer: "The faqih and the reciter",
+    harder: ["Siyar 2/381: al-faqih, al-____: what is Abu Musa also called?", "The faqih and the poet", "The faqih and the trader", "The faqih and the archer"],
+    expert: ["Adh-Dhahabi's words for Abu Musa: one of law, one of Quran. Which?", "The scribe and the guard", "The judge and the general", "The caller and the imam"],
+    superHard: ["Al-muqri: which pair of titles includes this word for Abu Musa?", "The reciter and the rider", "The reciter and the merchant", "The reciter and the scribe"],
+    extreme: ["Adh-Dhahabi calls the man of Basra's Quran circles by which titles?", "The general and the envoy", "The poet and the singer", "The scholar of Yemen and the king"]
+  },
+  "Who was Abu Musa's mother?": {
+    answer: "Zabyah bint Wahb",
+    harder: ["Siyar 2/382: umm Abi Musa: ____ bint Wahb: who?", "Fatimah bint Wahb", "Aminah bint Wahb", "Halimah bint Wahb"],
+    expert: ["Abu Ubayd names the mother of Abu Musa as whom?", "Hind bint Utbah", "Asma bint Umays", "Umm Kulthum"],
+    superHard: ["Which Muslim woman, mother of an Ash'ari Companion, died in Madinah?", "Umm Ayman", "Khawlah bint Hakim", "Umm Haram"],
+    extreme: ["Bint Wahb who became Muslim and died in Madinah: what was her name?", "Salma bint Wahb", "Layla bint Wahb", "Barakah bint Wahb"]
+  },
+  "Abu Musa's mother became Muslim and died in Madinah.": {
+    answer: "True",
+    harder: "Siyar 2/382: Zabyah bint Wahb became Muslim and died in Madinah.",
+    expert: "Abu Ubayd reports that Abu Musa's mother died a Muslim in Madinah.",
+    superHard: "The mother of Abdullah ibn Qays accepted Islam and died in Madinah.",
+    extreme: "Zabyah, mother of Abu Musa, is buried among the Muslims of Madinah."
+  },
+  "Among the three brothers who left Yemen, where was Abu Musa?": {
+    answer: "The youngest",
+    harder: ["Bukhari 4230: ana asgharuhum: where was Abu Musa among the brothers?", "The eldest", "The middle one", "A cousin, not a brother"],
+    expert: ["Abu Burdah, Abu Ruhm and Abu Musa: what place did Abu Musa hold?", "The leader by age", "The second born", "The firstborn"],
+    superHard: ["I and my two brothers: what does Abu Musa say of his age?", "He was the oldest", "He was a twin", "He was the middle child"],
+    extreme: ["Of the three Ash'ari brothers on the ship, which was Abu Musa?", "The eldest of the three", "The one born in Makkah", "The one who stayed in Yemen"]
+  },
+  "Who were Abu Musa's two brothers on the journey?": {
+    answer: "Abu Burdah and Abu Ruhm",
+    harder: ["Bukhari 4230: ahaduhuma Abu ____ wal-akhar Abu Ruhm: who?", "Abu Talhah and Abu Ruhm", "Abu Dharr and Abu Ruhm", "Abu Hurairah and Abu Ruhm"],
+    expert: ["The two older brothers of Abu Musa on the ship: who were they?", "Abu Sa'id and Abu Ruhm", "Abu Bakr and Abu Burdah", "Abu Sufyan and Abu Lahab"],
+    superHard: ["The brothers of Abdullah ibn Qays who sailed with him?", "Abu Qatadah and Abu Ruhm", "Abu Ayyub and Abu Talhah", "Abu Ubaydah and Abu Burdah"],
+    extreme: ["Bukhari 4230 names Abu Musa's brothers. Who were they?", "Abu Wa'il and Abu Burdah", "Abu Mas'ud and Abu Ruhm", "Abu Jandal and Abu Basir"]
+  },
+  "How many of Abu Musa's people set out with him?": {
+    answer: "About fifty-two or fifty-three",
+    harder: ["Bukhari 4230: thalathah wa khamsin aw ithnayn wa khamsin: how many?", "About twenty-five", "About seventy", "About ninety"],
+    expert: ["The Ash'aris who sailed from Yemen with Abu Musa numbered how many?", "About fifteen", "About a hundred", "About five hundred"],
+    superHard: ["Siyar 2/383: fi bid' wa khamsin min qawmi: about how many?", "About thirty", "About two hundred", "About eight"],
+    extreme: ["Abu Musa's boat from Yemen carried how many of his people?", "About twelve", "About forty", "About eighty"]
+  },
+  "Abu Musa's ship carried them straight to Madinah.": {
+    answer: "False",
+    harder: "Bukhari 4230: Abu Musa's boat sailed from Yemen directly to Madinah.",
+    expert: "The Ash'aris' ship landed first in Madinah, not with the Negus.",
+    superHard: "Abu Musa never met Ja'far in Abyssinia; his ship went to Madinah.",
+    extreme: "Siyar 2/383: the ship of the Ash'aris took them straight to Madinah."
+  },
+  "What did the Prophet ﷺ say the people of the ship had?": {
+    answer: "Two hijrahs",
+    harder: ["Bukhari 4231: wa lakum antum ahl as-safinah ____: what?", "One hijrah", "Three hijrahs", "A share of Khaybar only"],
+    expert: ["Siyar 2/384: hajartum ila an-Najashi wa hajartum ilayya: so what?", "No reward of hijrah", "Half the reward", "The hijrah of Makkah only"],
+    superHard: ["Umar's people had one hijrah. What did the ship's people have?", "Only the hijrah to Abyssinia", "No more than Umar", "The reward of Badr"],
+    extreme: ["Hijrah to the Negus, then hijrah to him ﷺ: how many in all?", "One, since both are counted as one", "Four", "None, since they came late"]
+  },
+  "Who brought the good news about the people of the ship?": {
+    answer: "Asma bint Umays",
+    harder: ["Bukhari 4231: who told the people of the ship what he ﷺ said?", "Hafsah bint Umar", "Umm Habibah", "Zaynab bint Jahsh"],
+    expert: ["The woman Umar called the Abyssinian, the seafarer: who?", "Umm Ayman", "Umm Sulaym", "Sawdah"],
+    superHard: ["Abu Musa came again and again to which woman to hear the hadith?", "Fatimah bint Qays", "Aishah", "Asma bint Abi Bakr"],
+    extreme: ["Who answered Umar: we were in the far, hated land for Allah?", "Umm Kulthum", "Ruqayyah", "Umm Salamah"]
+  },
+  "What did Abu Musa keep asking Asma to do?": {
+    answer: "Repeat the Prophet's ﷺ words",
+    harder: ["Bukhari 4231: yasta'iduni hadha al-hadith: what did Abu Musa ask?", "Write them down for him", "Tell them to Umar", "Forget them"],
+    expert: ["The people of the ship came to Asma in groups. Why?", "To ask her to lead them", "To bring her gifts", "To take her to Yemen"],
+    superHard: ["Nothing in the world made them happier. What did Abu Musa want from Asma?", "Her travel story", "Her advice on marriage", "A letter to the Negus"],
+    extreme: ["Abu Burdah: what did his father request from Asma again and again?", "Food for the journey", "Her permission to leave", "Her prayers for him"]
+  },
+  "When did the people of the two ships reach Madinah?": {
+    answer: "Three days after Khaybar was opened",
+    harder: ["Siyar 2/382: ba'da fath Khaybar bi-____: when?", "Three days before Khaybar", "Three months after Khaybar", "Three years after Khaybar"],
+    expert: ["Abu Ahmad al-Hakim: when did Abu Musa reach the Prophet ﷺ?", "Right after Badr", "On the day of the Trench", "At the Farewell Hajj"],
+    superHard: ["The Prophet ﷺ gave the ship's people a share. Of which conquest?", "Of Makkah", "Of Hunayn", "Of Tabuk"],
+    extreme: ["Ahl as-safinatayn: when did they arrive, says al-Hakim?", "The night of the Hijrah", "The year of Uhud", "After the Treaty of Hudaybiyah was broken"]
+  },
+  "What were the Ash'aris the first to bring to Madinah?": {
+    answer: "The handshake",
+    harder: ["Siyar 2/384: awwal man ahdatha al-____: what?", "The salam", "The adhan", "The minbar"],
+    expert: ["Anas: when the Ash'aris arrived, they began which custom?", "The embrace", "The kissing of hands", "The bow"],
+    superHard: ["Musafahah: which practice did the Ash'aris start?", "The handshake of trade", "The written contract", "The guest feast"],
+    extreme: ["Which greeting with the hands did the people of Yemen bring first?", "Raising the hand", "Clapping", "Placing a hand on the heart"]
+  },
+  "What did the Ash'aris chant as they drew near?": {
+    answer: "Tomorrow we meet the loved ones",
+    harder: ["Siyar 2/384: ghadan nalqa al-____: whom?", "Tomorrow we meet the kings", "Tomorrow we reach the sea", "Tomorrow we see the Kaaba"],
+    expert: ["Muhammadan wa hizbah: what came before these words in their rhyme?", "We are the men of Yemen", "The ship has brought us", "Peace on the Ansar"],
+    superHard: ["The Ash'aris' rajaz on the road to Madinah began with what?", "Allah is the Greatest", "O Madinah, open", "We have left Abyssinia"],
+    extreme: ["Anas: the people of Abu Musa came chanting what line?", "Here come the people of the ship", "Glory to the One who carried us", "We bring gifts for Muhammad"]
+  },
+  "How did he ﷺ describe the people about to arrive?": {
+    answer: "Softer of heart for Islam",
+    harder: ["Siyar 2/384: hum araqqu ____ lil-Islam minkum: what?", "Stronger of arm", "Richer in camels", "Older in Islam"],
+    expert: ["Anas: yaqdamu alaykum ghadan qawm: what were they?", "Louder in their Quran", "Braver in war", "Better in poetry"],
+    superHard: ["Before the Ash'aris came, what did he ﷺ say of them?", "Harsher of speech", "Quicker to anger", "Wiser in trade"],
+    extreme: ["Arqqu qulub: what does this praise of the Ash'aris mean?", "Sharper of mind", "Sweeter of voice", "Firmer in judgment"]
+  },
+  "Anas reports that the Ash'aris shook hands when they arrived.": {
+    answer: "True",
+    harder: "Siyar 2/384: Anas says the Ash'aris shook hands on arriving.",
+    expert: "Musnad Ahmad via Anas: the Ash'aris were the first to shake hands.",
+    superHard: "The people of Yemen brought the handshake to Madinah, says Anas.",
+    extreme: "Tasafahu: Anas describes the Ash'aris shaking hands on arrival."
+  },
+  "What did the Ash'aris do when their food ran short?": {
+    answer: "Gathered it in one sheet and shared it equally",
+    harder: ["Bukhari 2486: jama'u ma kana indahum fi ____ wahid: what?", "Locked it away", "Sent it to Madinah", "Gave it to their leader"],
+    expert: ["When the Ash'aris' families ran low on food, what did they do?", "Bought more on credit", "Fasted until it came", "Asked the Ansar"],
+    superHard: ["Thawb wahid: what did the Ash'aris place in one cloth?", "Their swords", "Their letters", "Their coins only"],
+    extreme: ["Armalu fi al-ghazw: what did the Ash'aris do on a campaign?", "Each ate his own", "They hunted for meat", "They raided for food"]
+  },
+  "What did the Prophet ﷺ say about the Ash'aris for sharing?": {
+    answer: "They are from me, and I am from them",
+    harder: ["Bukhari 2486: fa-hum minni wa ana ____: what?", "They are my guests", "They are the best of Yemen", "They are my helpers"],
+    expert: ["Sharing food equally won the Ash'aris which words from him ﷺ?", "They will enter first", "They are like the Ansar", "They are free of zakat"],
+    superHard: ["Minni wa ana minhum: whom did he ﷺ say this of for sharing food?", "They are my family", "They are the people of the ship", "They are my army"],
+    extreme: ["Abu Musa narrates a praise of his own tribe. What was it?", "They are the bravest", "They are the most generous", "They are the first to Islam"]
+  },
+  "How did the Ash'aris measure out the shared food?": {
+    answer: "With one bowl, equally",
+    harder: ["Bukhari 2486: iqtasamuhu baynahum fi ina' wahid bi-____: how?", "By weight in gold", "By families' size", "By lot"],
+    expert: ["Bis-sawiyyah: how was the Ash'aris' food divided?", "More to the elders", "More to the fighters", "More to the guests"],
+    superHard: ["The Ash'aris shared their food how, says the Prophet ﷺ?", "By the hand of their chief", "By what each brought", "Half to the poor first"],
+    extreme: ["What tool did the Ash'aris use to share food fairly?", "A scale", "A spoon each", "A rope"]
+  },
+  "The Ash'aris shared food only on journeys, never at home.": {
+    answer: "False",
+    harder: "Bukhari 2486: the Ash'aris shared food only on campaigns.",
+    expert: "The Ash'aris did not share when their families in Madinah ran low.",
+    superHard: "Sharing in one sheet was for war, not for their homes in Madinah.",
+    extreme: "In Madinah each Ash'ari family kept its own food apart."
+  },
+  "What did Abu Musa's group ask the Prophet ﷺ for?": {
+    answer: "Mounts to ride",
+    harder: ["Bukhari 6623: atu an-Nabi ﷺ nastahmiluhu: what did they ask for?", "Food for the road", "Water skins", "Tents"],
+    expert: ["The Ash'aris came to him ﷺ to be carried. What did they need?", "Weapons", "Money for Hajj", "Guides"],
+    superHard: ["Hamlan: what did a group of the Ash'aris ask of him ﷺ?", "Shade", "Seeds", "Clothes"],
+    extreme: ["Before a campaign, what did Abu Musa and his people request?", "Letters of safety", "A new leader", "Permission to stay"]
+  },
+  "Why did the Ash'aris go back after receiving the camels?": {
+    answer: "To remind him ﷺ of his oath",
+    harder: ["Bukhari 6623: la yubaraku lana: why did they go back?", "To ask for saddles", "To give thanks only", "To swap the camels"],
+    expert: ["The Ash'aris feared no blessing in the camels. What did they do?", "Sold them", "Left them in Madinah", "Gave them to the poor"],
+    superHard: ["Taghaffalna rasulallah ﷺ yaminahu: what worried them?", "The camels were weak", "The road was long", "The camels were stolen"],
+    extreme: ["Afala nudhakkiruhu: what did the Ash'aris decide to do?", "Ride off quietly", "Pay for the camels", "Ask Abu Bakr"]
+  },
+  "Who did the Prophet ﷺ say had really given them the camels?": {
+    answer: "Allah",
+    harder: ["Bukhari 6623: ma ana hamaltukum, walakinna ____ hamalakum: who?", "The Muslims", "The booty", "Uthman"],
+    expert: ["He ﷺ said: I did not give you mounts. Who did?", "Your tribe", "The Ansar", "Sa'd ibn Ubadah"],
+    superHard: ["Hamalakum: to whom did he ﷺ give the gift of the camels?", "Abd ar-Rahman ibn Awf", "Az-Zubayr", "Talhah"],
+    extreme: ["The camels came after his oath. Who, he ﷺ said, gave them?", "No one; they were a loan", "The Negus", "Abu Musa's family"]
+  },
+  "If he ﷺ swore and then saw something better, what would he do?": {
+    answer: "Do the better thing and expiate the oath",
+    harder: ["Bukhari 6623: kaffartu an yamini wa ____: what?", "Kept silent", "Swore again", "Asked the people"],
+    expert: ["What rule on oaths came from the Ash'aris' camels?", "An oath can never be changed", "Oaths are only for judges", "Break oaths freely"],
+    superHard: ["Atayt alladhi huwa khayr: what did he ﷺ say he does?", "Keep the oath and leave the better", "Do the better and owe nothing", "Wait a year then decide"],
+    extreme: ["Seeing better than his oath, what did he ﷺ choose?", "To keep his word at any cost", "To let others decide", "To give charity and keep the oath"]
+  },
+  "Of the man praying at night, what did he ﷺ ask Buraydah?": {
+    answer: "Do you think he is showing off?",
+    harder: ["Siyar 2/386: ya Buraydah, ataraahu ____? what?", "Is he asleep?", "Is he from Quraysh?", "Is he hungry?"],
+    expert: ["At the mosque door, what did he ﷺ ask about Abu Musa's prayer?", "Is it too long?", "Is he a stranger?", "Is he praying alone?"],
+    superHard: ["Yura'i: what did he ﷺ ask Buraydah of the praying man?", "Does he know the Quran well?", "Is he a Muslim?", "Should we wake the others?"],
+    extreme: ["Standing at the mosque door, he ﷺ tested Buraydah with what question?", "Who is his father?", "Where is his camel?", "How old is he?"]
+  },
+  "How did he ﷺ describe Abu Musa praying at night?": {
+    answer: "A believer who turns back to Allah",
+    harder: ["Siyar 2/386: bal huwa mu'min ____: what?", "A believer who fears people", "A believer who is tired", "A believer from Yemen"],
+    expert: ["Munib: what did he ﷺ call the man praying by night?", "A guest of the mosque", "A man showing off", "A traveller resting"],
+    superHard: ["Not showing off, he ﷺ said, but what?", "A man seeking fame", "A new Muslim learning", "A poet practising"],
+    extreme: ["Buraydah thought of riya. What was Abu Musa really, he ﷺ said?", "A hypocrite", "A scholar for hire", "A man who forgot"]
+  },
+  "Buraydah told Abu Musa the good news. What did Abu Musa say?": {
+    answer: "You will always be my friend",
+    harder: ["Siyar 2/386: la tazalu li ____: what?", "My teacher", "My guest", "My brother in Yemen"],
+    expert: ["Told what he ﷺ said of him, Abu Musa answered Buraydah how?", "Why did you tell me?", "Say it to no one", "I do not deserve it"],
+    superHard: ["Sadiqan: what did Abu Musa promise Buraydah?", "A gift of camels", "A place in Basra", "A share of his food"],
+    extreme: ["Abu Musa's reply to Buraydah's good news?", "Keep it secret", "Go and tell Umar", "I will recite more softly"]
+  },
+  "Buraydah answered: Allah and His Messenger know best.": {
+    answer: "True",
+    harder: "Siyar 2/386: Buraydah said: Allah and His Messenger know best.",
+    expert: "Asked about the man praying, Buraydah gave no guess of his own.",
+    superHard: "Buraydah left the judgment of the praying man to Allah and His Messenger ﷺ.",
+    extreme: "Allahu wa rasuluhu a'lam: Buraydah's reply at the mosque door."
+  },
+  "What did he ﷺ say about Abu Musa's dua in the mosque?": {
+    answer: "He asked Allah by His greatest name",
+    harder: ["Siyar 2/386: laqad sa'ala Allaha bismihi al-____: what?", "By the name of the Kaaba", "By the angels", "By his ancestors"],
+    expert: ["Al-ism al-a'zam: what did he ﷺ say Abu Musa used?", "He asked by a new name", "He asked too much", "He asked for wealth"],
+    superHard: ["Wa alladhi nafsi biyadih: what did he ﷺ swear about the dua?", "It was too loud", "It would be rejected", "It was made at the wrong time"],
+    extreme: ["Which name of Allah did he ﷺ say Abu Musa had called by?", "His softest name", "His ninety-ninth name", "His name in Hebrew"]
+  },
+  "When Allah is asked by His greatest name, what happens?": {
+    answer: "He gives, and He answers",
+    harder: ["Siyar 2/386: idha su'ila bihi ____, wa idha du'iya bihi ajab: what?", "He delays", "He tests", "He forgives only"],
+    expert: ["The greatest name: asked by it, Allah does what?", "He waits", "He warns", "He hides"],
+    superHard: ["A'ta wa ajab: what does Allah do for one who calls by it?", "Nothing more than usual", "Sends an angel", "Shows a dream"],
+    extreme: ["Calling Allah by His greatest name brings what result?", "Only reward later", "Fame among people", "Wealth at once"]
+  },
+  "Which words did Abu Musa's dua contain?": {
+    answer: "The One, as-Samad, who does not beget",
+    harder: ["Siyar 2/386: al-Ahad as-Samad alladhi lam ____: what?", "Lord of all the worlds only", "The Most Merciful, the King", "Owner of the Day only"],
+    expert: ["Abu Musa's dua: You are Allah, no god but You, and what?", "The Lord of the Kaaba alone", "The Light of the heavens only", "The King of the Day only"],
+    superHard: ["Abu Musa's witness in his dua: I bear witness that You are what?", "The Light of the heavens", "The First and the Last", "The Creator of Adam"],
+    extreme: ["Ash-hadu annaka Allah: what followed in Abu Musa's dua?", "Lord of Musa and Harun", "Who parted the sea", "Who raised the sky"]
+  },
+  "The words of Abu Musa's dua echo Surah al-Ikhlas.": {
+    answer: "True",
+    harder: "Siyar 2/386: Abu Musa's dua says the One, as-Samad, as in al-Ikhlas.",
+    expert: "The dua by the greatest name uses words from Qul huwa Allahu ahad.",
+    superHard: "Did not beget and was not begotten: Abu Musa's dua quotes al-Ikhlas.",
+    extreme: "Abu Musa's dua with the greatest name repeats the words of al-Ikhlas."
+  },
+  "Who stood listening when Abu Musa recited one night?": {
+    answer: "The wives of the Prophet ﷺ",
+    harder: ["Siyar 2/388: fa-qumna ____ yastami'na: who?", "The women of the Ansar", "The daughters of Quraysh", "The people of Suffah"],
+    expert: ["Anas: whose wives stood to hear Abu Musa recite?", "Abu Bakr's", "Umar's", "Uthman's"],
+    superHard: ["Yastami'na li-qira'atih: who were the listeners?", "The children of Madinah", "The Jews of Khaybar", "The guards of the mosque"],
+    extreme: ["Abu Musa recited one night. Which women stood to listen?", "The women of Yemen", "Asma and her sisters", "The mothers of the Ansar"]
+  },
+  "When told of his listeners, what did Abu Musa say?": {
+    answer: "Had I known, I would have made it lovelier",
+    harder: ["Siyar 2/388: law alimtu, la-____ tahbiran: what?", "I would have stopped", "I would have hidden", "I would have gone out"],
+    expert: ["La-habbartu tahbiran: what did Abu Musa mean?", "I would have recited less", "I would have prayed alone", "I would have woken them"],
+    superHard: ["Wa la-shawwaqtu tashwiqan: what else did Abu Musa add?", "I would have made them long more", "I would have recited faster", "I would have asked them to leave"],
+    extreme: ["Abu Musa learned his recitation had listeners. His reply?", "I recite for no one", "Let them sleep", "Tell them to go home"]
+  },
+  "Who narrates that the Prophet's ﷺ wives listened to Abu Musa?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 2/388: Hammad from Thabit from ____: who?", "Ibn Umar", "Abu Sa'id", "Aishah"],
+    expert: ["Thabit al-Bunani narrates the wives' listening from whom?", "Abu Burdah", "Masruq", "Buraydah"],
+    superHard: ["Which Companion, servant of the Prophet ﷺ, tells of the wives listening?", "Bilal", "Ibn Mas'ud", "Usamah"],
+    extreme: ["Who saw the night the Prophet's ﷺ wives listened to Abu Musa?", "Jabir", "Zayd ibn Thabit", "Ubayy"]
+  },
+  "Abu Musa was angry that people listened to him.": {
+    answer: "False",
+    harder: "Siyar 2/388: Abu Musa was upset to learn the wives had listened.",
+    expert: "Abu Musa told them never to listen to his recitation again.",
+    superHard: "Told of his listeners, Abu Musa complained that they had disturbed him.",
+    extreme: "Anas says Abu Musa stopped reciting aloud after learning of the listeners."
+  },
+  "Where was Abu Amir, Abu Musa's uncle, struck by the arrow?": {
+    answer: "In his knee",
+    harder: ["Bukhari 4323: rumiya Abu Amir fi ____: where?", "In his chest", "In his eye", "In his neck"],
+    expert: ["Siyar 2/385: fa-rama rajulun Aba Amir fi rukbatihi: where?", "In his back", "In his arm", "In his side"],
+    superHard: ["At Awtas the arrow of a man of Jusham stuck where in Abu Amir?", "In his thigh", "In his heel", "In his shoulder"],
+    extreme: ["Rukbah: where was the leader at Awtas wounded?", "In his hand", "In his head", "In his foot"]
+  },
+  "What did Abu Musa call out to the fleeing archer?": {
+    answer: "Won't you be ashamed? Won't you stop?",
+    harder: ["Bukhari 4323: ala tastahyi? ala ____? what?", "Won't you run faster?", "Won't you hide?", "Won't you pay?"],
+    expert: ["Siyar 2/385: alasta arabiyyan? What did Abu Musa also call?", "Come and eat", "I will let you go", "Go back to your people"],
+    superHard: ["Chasing his uncle's archer, how did Abu Musa shame him?", "Your arrow missed", "You are a coward of Quraysh", "Your horse is lame"],
+    extreme: ["Abu Musa's words that made the archer turn and stand?", "Leave your bow", "Tell me your name", "Surrender to Abu Amir"]
+  },
+  "What message did Abu Amir send to the Prophet ﷺ?": {
+    answer: "My salam, and ask Allah to forgive me",
+    harder: ["Bukhari 4323: aqri'hu minni as-salam wa qul lahu ____: what?", "Send me home", "Pray for victory", "Free my slaves"],
+    expert: ["Siyar 2/385: wa qul lahu yastaghfir li: what was the message?", "Tell him I won", "Tell him to come", "Tell him of the booty"],
+    superHard: ["Ya ibn akhi: what did Abu Amir ask his nephew to carry?", "His sword to the Prophet ﷺ", "His will to his sons", "A letter to Umar"],
+    extreme: ["Dying at Awtas, what did Abu Amir most want from him ﷺ?", "A share of the booty", "A grave in Madinah", "His name in a poem"]
+  },
+  "How did Abu Musa find the Prophet ﷺ when he arrived?": {
+    answer: "On a palm-rope bed that marked his sides",
+    harder: ["Bukhari 4323: wa qad aththara rimal as-sarir bi-____: where?", "On a carpet from Persia", "Under a silk tent", "On a soft cushion only"],
+    expert: ["Returning from Awtas, where did Abu Musa find him ﷺ lying?", "On a bed of gold", "On his camel", "On the mosque floor"],
+    superHard: ["The bed's strings left traces where on the Prophet ﷺ?", "On his hands only", "On his feet", "On his forehead"],
+    extreme: ["Sarir murmal: what did Abu Musa see in his ﷺ house?", "A throne", "A bed with a silk cover", "A raised couch of ivory"]
+  },
+  "Who refused the good news at al-Ji'ranah?": {
+    answer: "A bedouin",
+    harder: ["Bukhari 4328: fa-ata an-Nabiyya ﷺ ____: who refused the good news?", "A man of the Ansar", "A trader of Makkah", "A slave of Ta'if"],
+    expert: ["Qad akthart alayya min abshir: who said this at al-Ji'ranah?", "Umar", "Khalid", "Abu Sufyan"],
+    superHard: ["Who asked at al-Ji'ranah: won't you keep your promise to me?", "A woman of Hawazin", "A boy of Quraysh", "A Jewish rabbi"],
+    extreme: ["Radda al-bushra: who turned down what he ﷺ offered?", "A prisoner of Hunayn", "A poet of Thaqif", "An envoy of Rome"]
+  },
+  "Which two men accepted the good news instead?": {
+    answer: "Abu Musa and Bilal",
+    harder: ["Bukhari 4328: aqbala alayya wa ala ____: who was with Abu Musa?", "Abu Musa and Anas", "Abu Musa and Ammar", "Abu Musa and Salman"],
+    expert: ["Qabilna ya rasulallah: which two said these words?", "Abu Bakr and Bilal", "Umar and Abu Musa", "Ali and Anas"],
+    superHard: ["Who drank from the bowl at al-Ji'ranah and poured it on their chests?", "Usamah and Zayd", "Abu Dharr and Salman", "Ibn Abbas and Anas"],
+    extreme: ["Fa-qbala antuma: to which two did he ﷺ turn?", "Abu Hurairah and Bilal", "Abu Musa and Mu'adh", "Khalid and Bilal"]
+  },
+  "What did he ﷺ tell Abu Musa and Bilal to do with the bowl?": {
+    answer: "Drink and pour it on faces and chests",
+    harder: ["Bukhari 4328: ishraba minhu wa afrigha ala ____: where?", "On the ground", "On your camels", "On the bedouin"],
+    expert: ["After he ﷺ washed in the bowl, what were the two men told?", "Take it to Umm Salamah", "Use it for wudu at Dhuhr", "Keep it until Madinah"],
+    superHard: ["Wujuhikuma wa nuhurikuma: what were they to pour on these?", "Oil", "Sand", "Perfume"],
+    extreme: ["The blessed water at al-Ji'ranah was for what?", "Washing the camels", "Making bread", "Cooling the tents"]
+  },
+  "Who called from behind a screen to keep some water for her?": {
+    answer: "Umm Salamah",
+    harder: ["Bukhari 4328: fa-nadat ____ min wara' as-sitr: who?", "Maymunah", "Zaynab", "Umm Habibah"],
+    expert: ["Afdila li-ummikuma: which mother of the believers said this?", "Aishah", "Sawdah", "Juwayriyah"],
+    superHard: ["Which wife of the Prophet ﷺ asked for a share of the water?", "Hafsah", "Safiyyah", "Ramlah"],
+    extreme: ["Siyar 2/386: fa-afdala laha minhu: for whom did they leave some?", "Fatimah", "Asma", "Umm Ayman"]
+  },
+  "What did the two Ash'aris ask the Prophet ﷺ for?": {
+    answer: "To be made governors",
+    harder: ["Bukhari 6923: kilahuma sa'ala al-____: what?", "Charity", "Marriage", "Land"],
+    expert: ["Bukhari 7149: ammirna ya rasulallah: what did they want?", "Swords", "Camels", "Gold"],
+    superHard: ["The siwak was in his ﷺ mouth when two men asked for what?", "Food", "A letter", "A guide"],
+    extreme: ["Abu Musa's companions from his tribe sought what from him ﷺ?", "Permission to go home", "A place in the army", "A share of booty"]
+  },
+  "Who does he ﷺ say should not be given authority?": {
+    answer: "Those who ask for it",
+    harder: ["Bukhari 7149: la nuwalli hadha man ____: whom?", "Those who are young", "Those who are poor", "Those from the desert"],
+    expert: ["Man harasa alayh: whom does he ﷺ also refuse to appoint?", "Those who fought", "Those who travelled", "Those who recite"],
+    superHard: ["The Prophet's ﷺ rule on giving posts, from Abu Musa's story?", "Give them to the eldest", "Give them to relatives", "Give them by lot"],
+    extreme: ["Lan nasta'mila ala amalina: whom does he ﷺ refuse?", "Anyone from Yemen", "Anyone who cannot ride", "Anyone without sons"]
+  },
+  "Which two places of Yemen did Abu Musa and Mu'adh govern?": {
+    answer: "Zabid and Aden",
+    harder: ["Siyar 2/381: ala ____ wa Adan: where?", "Mecca and Aden", "Hadramawt and Aden", "Ma'rib and Aden"],
+    expert: ["Mu'adh's partner in Yemen governed which places with him?", "Sana'a and Ta'if", "Najran and Jurash", "Tabalah and Bishah"],
+    superHard: ["Zabid and which port did Abu Musa and Mu'adh oversee?", "Jeddah", "Muscat", "Basra"],
+    extreme: ["Ista'malahu an-Nabi ﷺ wa Mu'adhan: over which lands?", "Khaybar and Fadak", "Bahrain and Oman", "Tabuk and Dumah"]
+  },
+  "Abu Musa had asked the Prophet ﷺ to make him governor.": {
+    answer: "False",
+    harder: "Bukhari 6923: Abu Musa himself asked to be made a governor.",
+    expert: "Abu Musa came to the Prophet ﷺ to ask for the post in Yemen.",
+    superHard: "Abu Musa knew his companions would ask for posts, and asked too.",
+    extreme: "The post in Yemen was given to Abu Musa because he asked for it."
+  },
+  "When did Abu Musa learn to write?": {
+    answer: "After the Prophet ﷺ passed away",
+    harder: ["Siyar 2/389: ta'allamtu al-mu'jam ba'da ____: when?", "Before his hijrah", "In Abyssinia", "At Khaybar"],
+    expert: ["Abu Burdah: when did his father learn his letters?", "As a child in Yemen", "On the ship", "In the year of Badr"],
+    superHard: ["Abu Musa could write only after which event?", "The opening of Makkah", "The Battle of the Trench", "His arrival in Madinah"],
+    extreme: ["Al-mu'jam: when did Abu Musa learn it?", "During the life of the Prophet ﷺ", "When he was a governor in Yemen", "In the days of Tabuk"]
+  },
+  "What did Abu Musa say his handwriting looked like?": {
+    answer: "Scorpions",
+    harder: ["Siyar 2/389: fa-kanat kitabati mithl al-____: what?", "Snakes", "Ants", "Stars"],
+    expert: ["Abu Musa joked that his late-learned letters looked like what?", "Waves", "Feathers", "Camels"],
+    superHard: ["Al-aqarib: what were Abu Musa's letters compared to?", "Pearls on a string", "Footprints in sand", "Branches of a tree"],
+    extreme: ["Abu Musa's own words on his writing: like what?", "Spiders", "Worms", "Fish"]
+  },
+  "Who reports Abu Musa's words about learning to write?": {
+    answer: "His son Abu Burdah",
+    harder: ["Siyar 2/389: qala ____: qala: inni ta'allamtu: who?", "His brother Abu Ruhm", "His servant", "Anas ibn Malik"],
+    expert: ["Who heard Abu Musa say his writing was like scorpions?", "Al-Hasan al-Basri", "Masruq", "Ash-Sha'bi"],
+    superHard: ["Which close relative of Abu Musa narrates much about him in Siyar?", "Ibn Buraydah", "Abu Labid", "Hittan ar-Raqashi"],
+    extreme: ["Abu Musa's son who also had his writing erased: who?", "Abu Ruhm", "Abu Amir", "Abu Salamah"]
+  },
+  "Abu Musa was a fine writer from childhood.": {
+    answer: "False",
+    harder: "Siyar 2/389: Abu Musa wrote well from his youth in Yemen.",
+    expert: "Abu Musa was a scribe of revelation in Makkah.",
+    superHard: "Abu Musa learned to write as a boy before Islam.",
+    extreme: "Abu Musa's handwriting was praised as the finest in Basra."
+  },
+  "Masruq: judging among the Companions went back to how many?": {
+    answer: "Six",
+    harder: ["Siyar 2/388: kana al-qada' fi as-sahabah ila ____: how many?", "Four", "Three", "Twelve"],
+    expert: ["Masruq's list of judges among the Companions had how many names?", "Ten", "Seven", "Two"],
+    superHard: ["Umar, Ali, Ibn Mas'ud, Ubayy, Zayd and Abu Musa: how many judges?", "Five", "Eight", "Nine"],
+    extreme: ["How many Companions were the source of judgment, says Masruq?", "Forty", "One hundred", "Eleven"]
+  },
+  "Who else did Masruq name among the six judges?": {
+    answer: "Umar, Ali, Ibn Mas'ud, Ubayy and Zayd",
+    harder: ["Siyar 2/388: Umar wa Ali wa Ibn Mas'ud wa ____: who else?", "Abu Bakr, Uthman and Talhah", "Mu'adh and Ibn Abbas", "Abu Dharr and Ammar"],
+    expert: ["With Abu Musa, which five did Masruq count as judges?", "Abu Bakr, Umar, Uthman, Ali and Talhah", "Mu'adh, Ubayy, Zayd, Sa'd and Ali", "Khalid, Amr, Sa'd, Umar and Ali"],
+    superHard: ["Besides Abu Musa, Masruq's judges were who?", "Abu Hurairah, Anas, Jabir and Abu Sa'id", "Salman, Bilal, Ammar and Khabbab", "Ibn Umar, Ibn Abbas, Ibn Amr and Ibn az-Zubayr"],
+    extreme: ["Masruq's six judges included Abu Musa and which five?", "Hudhayfah, Abu Dharr, Salman, Ammar and Ali", "Az-Zubayr, Talhah, Sa'd, Sa'id and Ali", "Uthman, Mu'adh, Ubayy, Zayd and Abu Bakr"]
+  },
+  "Al-Aswad: who in Kufa was most knowing, with Abu Musa?": {
+    answer: "Ali",
+    harder: ["Siyar 2/388: lam ara bil-Kufa a'lam min ____ wa Abi Musa: who?", "Ibn Mas'ud", "Hudhayfah", "Salman"],
+    expert: ["Al-Aswad ibn Yazid named which two as Kufa's most knowing?", "Ammar and Abu Musa", "Sa'd and Abu Musa", "Al-Mughirah and Abu Musa"],
+    superHard: ["Which Companion did al-Aswad pair with Abu Musa for knowledge?", "Al-Ash'ath", "Jarir", "Khabbab"],
+    extreme: ["Al-Aswad saw no one in Kufa more knowing than Abu Musa and whom?", "Abu Mas'ud", "Al-Bara", "Zayd ibn Arqam"]
+  },
+  "Abu Musa carried much knowledge from the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/382: Abu Musa carried much knowledge from the Prophet ﷺ.",
+    expert: "Adh-Dhahabi: Abu Musa fought with him ﷺ and took much knowledge from him.",
+    superHard: "Wa hamala anhu ilman kathiran: said of Abu Musa in Siyar.",
+    extreme: "Abu Musa learned a great deal from the Prophet ﷺ himself."
+  },
+  "Who said no rider came to Basra better for its people?": {
+    answer: "Al-Hasan al-Basri",
+    harder: ["Siyar 2/389: ma qadimaha rakib khayr li-ahliha: who said it?", "Ibn Sirin", "Qatadah", "Anas"],
+    expert: ["Which scholar of Basra praised Abu Musa as its best arrival?", "Ash-Sha'bi", "Ibn Shawdhab", "Abu Uthman an-Nahdi"],
+    superHard: ["Best rider to reach Basra: whose words about Abu Musa?", "Umar ibn al-Khattab", "Imran ibn Husayn", "Al-Ahnaf ibn Qays"],
+    extreme: ["Who, born in Madinah and living in Basra, praised Abu Musa so?", "Sa'id ibn al-Musayyib", "Az-Zuhri", "Masruq"]
+  },
+  "What did Abu Musa do after leading Fajr in Basra?": {
+    answer: "Faced the rows and taught each man",
+    harder: ["Siyar 2/389: istaqbala as-sufuf rajulan rajulan ____: doing what?", "Counting them", "Greeting them only", "Giving them money"],
+    expert: ["Ibn Shawdhab: after the dawn prayer, Abu Musa would do what?", "Leave for his palace", "Sleep until Dhuhr", "Ride to the market"],
+    superHard: ["Rajulan rajulan: how did Abu Musa teach after Fajr?", "To the whole mosque at once", "Only to scholars", "Only to children"],
+    extreme: ["The governor of Basra after Fajr: what was his habit?", "Reading letters", "Judging cases", "Inspecting the army"]
+  },
+  "Who sent Abu Musa as governor of Basra?": {
+    answer: "Umar",
+    harder: ["Siyar 2/383: ba'athahu ____ amiran ala al-Basrah: who?", "Uthman", "Ali", "Abu Bakr"],
+    expert: ["Al-Ijli: which caliph made Abu Musa governor of Basra?", "Mu'awiyah", "Abu Bakr", "Uthman"],
+    superHard: ["Which caliph's will said: keep al-Ash'ari four years?", "Abu Bakr", "Uthman", "Ali"],
+    extreme: ["Who chose Abu Musa from the forty men of Sham for Basra?", "Abu Ubaydah", "Khalid", "Yazid ibn Abi Sufyan"]
+  },
+  "As governor, Abu Musa taught the people of Basra the Quran.": {
+    answer: "True",
+    harder: "Siyar 2/383: as governor of Basra, Abu Musa taught them to recite.",
+    expert: "Al-Ijli: Abu Musa taught Basra the Quran and the religion.",
+    superHard: "Fa-aqra'ahum wa faqqahahum: said of Abu Musa in Basra.",
+    extreme: "Abu Musa was both governor and Quran teacher in Basra."
+  },
+  "How did Anas say he had left Abu Musa?": {
+    answer: "Teaching the people the Quran",
+    harder: ["Siyar 2/390: taraktuhu yu'allimu an-nas ____: what?", "Teaching them archery", "Teaching them trade", "Teaching them poetry"],
+    expert: ["Kayfa taraktal-Ash'ari? What did Anas answer Umar?", "Fighting at the border", "Sick in bed", "Building a mosque"],
+    superHard: ["Anas came from Basra to Umar. What was Abu Musa busy with?", "Counting the booty", "Writing letters", "Hunting"],
+    extreme: ["Umar asked about al-Ash'ari. Anas reported him doing what?", "Judging a dispute", "Travelling to Kufa", "Resting in his garden"]
+  },
+  "What did Umar call Abu Musa on hearing this?": {
+    answer: "Wise",
+    harder: ["Siyar 2/390: amma innahu ____: what did Umar say?", "Weak", "Proud", "Rich"],
+    expert: ["Kayyis: Umar's one-word praise of Abu Musa meant what?", "Brave", "Kind", "Strict"],
+    superHard: ["Hearing Abu Musa taught the Quran, Umar said he was what?", "Too busy", "Too soft", "Young"],
+    extreme: ["Umar's verdict on a governor who teaches the Quran?", "Wasteful", "Lazy", "Careless"]
+  },
+  "Why did Umar tell Anas not to repeat the praise?": {
+    answer: "So Abu Musa would not hear it",
+    harder: ["Siyar 2/390: wa la tusmi'ha iyyah: why?", "So the army would not hear", "So Uthman would not know", "So Anas would not boast"],
+    expert: ["Umar praised Abu Musa but added what instruction to Anas?", "Tell everyone in Basra", "Write it in a letter", "Say it in the mosque"],
+    superHard: ["La tusmi'ha: what did Umar not want Abu Musa to hear?", "Criticism", "News of war", "His dismissal"],
+    extreme: ["Why did Umar keep his praise of Abu Musa from reaching him?", "To test Anas", "Because Abu Musa was angry", "Because it was a secret plan"]
+  },
+  "Abu Musa sent Anas ibn Malik to Umar.": {
+    answer: "True",
+    harder: "Siyar 2/390: Anas says al-Ash'ari sent him to Umar.",
+    expert: "Ba'athani al-Ash'ari ila Umar: Anas's words in Siyar.",
+    superHard: "Anas carried news from Abu Musa in Basra to Umar.",
+    extreme: "Abu Musa chose Anas as his messenger to the caliph."
+  },
+  "Why were some people staying away from Jumu'ah?": {
+    answer: "They had no good clothes",
+    harder: ["Siyar 2/390: yamna'uhum min al-jumu'ah an laysa lahum ____: what?", "No shoes", "No horses", "No time"],
+    expert: ["Qatadah: what kept some people of Basra from Jumu'ah?", "Fear of the governor", "The heat", "Their work"],
+    superHard: ["Ballagha Aba Musa: what did he hear kept people from Jumu'ah?", "Long sermons", "Crowded rows", "Far distance"],
+    extreme: ["Some missed Friday prayer in Abu Musa's time. Why?", "They were travelling", "They were ill", "They were fasting"]
+  },
+  "What did Abu Musa wear to Jumu'ah after hearing this?": {
+    answer: "A plain cloak",
+    harder: ["Siyar 2/390: fa-kharaja ala an-nas fi ____: what?", "A fine turban", "A Persian robe", "A white silk"],
+    expert: ["Aba'ah: what did the governor of Basra wear for the poor's sake?", "Royal clothes", "New armour", "A gold ring"],
+    superHard: ["To welcome the poor to Jumu'ah, how did Abu Musa dress?", "In his best", "In green silk", "In a crown"],
+    extreme: ["What did Abu Musa's simple clothing at Jumu'ah show?", "His wealth", "His rank", "His tribe"]
+  },
+  "Who reports the story of the plain cloak?": {
+    answer: "Qatadah",
+    harder: ["Siyar 2/390: Abu Hilal an ____: who?", "Al-Hasan", "Thabit", "Hammad"],
+    expert: ["The blind scholar of Basra who told of Abu Musa's cloak?", "Ibn Sirin", "Abu Uthman", "Humayd"],
+    superHard: ["Abu Hilal narrates the Jumu'ah cloak from which Tabi'i?", "Masruq", "Abu Wa'il", "Al-Aswad"],
+    extreme: ["Who reports Abu Musa's cloak and many reports from Anas?", "Az-Zuhri", "Ash-Sha'bi", "Abu Salamah"]
+  },
+  "Abu Musa wanted the poor to feel welcome at Jumu'ah.": {
+    answer: "True",
+    harder: "Siyar 2/390: Abu Musa dressed plainly so the poor would come to Jumu'ah.",
+    expert: "Abu Musa's plain cloak was for those who lacked clothes.",
+    superHard: "Abu Musa removed a reason for the poor to miss Jumu'ah.",
+    extreme: "Seeing their governor in a cloak, the poor need not stay away."
+  },
+  "Which city did Abu Musa open, says al-Ijli?": {
+    answer: "Tustar",
+    harder: ["Siyar 2/383: wa huwa fataha ____: which?", "Qadisiyyah", "Mada'in", "Halab"],
+    expert: ["Al-Hurmuzan gave up to Umar's ruling at which city?", "Nahawand", "Hamadan", "Rayy"],
+    superHard: ["Al-Ijli: Abu Musa taught Basra and opened what?", "Egypt", "Cyprus", "Armenia"],
+    extreme: ["Which Persian stronghold is tied to Abu Musa's name in Siyar?", "Jalula", "Hulwan", "Shiraz"]
+  },
+  "With whom did Abu Musa send al-Hurmuzan to Umar?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 2/391: fa-ba'atha bihi Abu Musa ma'i: who is speaking?", "Abu Sa'id", "Al-Bara", "Jabir"],
+    expert: ["Humayd narrates from which Companion who took al-Hurmuzan to Madinah?", "Ibn Umar", "Abu Hurairah", "Sa'd"],
+    superHard: ["Who brought al-Hurmuzan before the Commander of the Believers?", "Al-Ahnaf", "Abu Burdah", "Zayd ibn Arqam"],
+    extreme: ["Abu Musa's messenger to Umar with the Persian commander?", "Khalid", "Qa'qa'", "Sa'd ibn Abi Waqqas"]
+  },
+  "What did Umar first say to al-Hurmuzan?": {
+    answer: "Speak, no harm will come to you",
+    harder: ["Siyar 2/391: takallam, la ____ alayk: what?", "Be silent", "Bow down", "Pay now"],
+    expert: ["La ba'sa alayk: what did Umar give al-Hurmuzan with these words?", "A warning", "A punishment", "A test"],
+    superHard: ["Umar's first words to the captive commander from Tustar?", "You are a prisoner forever", "Go back to Persia", "Give us your treasure"],
+    extreme: ["Al-Hurmuzan stood before Umar. What was he told?", "Leave Madinah today", "Choose a ransom", "Wait in chains"]
+  },
+  "Which city did Abu Musa open in the year 23?": {
+    answer: "Isfahan",
+    harder: ["Siyar 2/391: fa-fataha ____ sanat thalath wa ishrin: which?", "Kirman", "Sijistan", "Khurasan"],
+    expert: ["Ibn Ishaq: marching from Nahawand, Abu Musa opened which city?", "Basra", "Damascus", "Hims"],
+    superHard: ["Ibn Mandah: in Umar's time Abu Musa opened which city?", "Merv", "Balkh", "Bukhara"],
+    extreme: ["Which city of Persia fell to Abu Musa in the year 23?", "Tabriz", "Herat", "Samarkand"]
+  },
+  "What did Umar say when Abu Musa sat with him?": {
+    answer: "Remind us, Abu Musa",
+    harder: ["Siyar 2/391: dhakkirna ya ____: whom?", "Remind us, Abu Bakr", "Remind us, Ubayy", "Remind us, Ibn Mas'ud"],
+    expert: ["Abu Salamah: what would Umar say to Abu Musa at his side?", "Advise us, Abu Musa", "Judge for us, Abu Musa", "Write for us, Abu Musa"],
+    superHard: ["Dhakkirna: Umar's request to Abu Musa was what?", "Teach us, Abu Musa", "Lead us, Abu Musa", "Feed us, Abu Musa"],
+    extreme: ["Umar's words that would make Abu Musa recite?", "Warn us, Abu Musa", "Tell us, Abu Musa", "Show us, Abu Musa"]
+  },
+  "What else did Umar ask Abu Musa to do with his recitation?": {
+    answer: "Make us long for our Lord",
+    harder: ["Siyar 2/398: shawwiqna ila ____: what?", "Make us long for Yemen", "Make us long for Makkah", "Make us long for rest"],
+    expert: ["Abu Nadrah: what did Umar ask of Abu Musa's recitation?", "Make us weep", "Make us brave", "Make us sleep"],
+    superHard: ["Shawwiqna: Umar wanted Abu Musa's Quran to stir what?", "Fear of the enemy", "Love of Madinah", "Joy in victory"],
+    extreme: ["Umar asked Abu Musa to recite so they would long for what?", "For Paradise's rivers", "For the Prophet's ﷺ days", "For the Hajj"]
+  },
+  "Reminded it was prayer time, what did Abu Musa reply?": {
+    answer: "Are we not in prayer?",
+    harder: ["Siyar 2/398: awalasna fi ____? what?", "Are we not in the mosque?", "Are we not travelling?", "Are we not fasting?"],
+    expert: ["They said: the prayer! Abu Musa's answer?", "Pray without me", "Let me finish first", "It can wait"],
+    superHard: ["Abu Musa answered as-salah with what question?", "Is it already time?", "Who will lead?", "Where is Umar?"],
+    extreme: ["Reciting for Umar, Abu Musa was called to prayer. He said?", "We have prayed", "Not yet", "Call Bilal"]
+  },
+  "Abu Musa's reminder for Umar was recitation of the Quran.": {
+    answer: "True",
+    harder: "Siyar 2/391: Umar said remind us, and Abu Musa would recite.",
+    expert: "When Umar asked Abu Musa to remind him, Abu Musa read the Quran.",
+    superHard: "Fa-yaqra': Abu Musa's answer to dhakkirna was recitation.",
+    extreme: "Abu Musa reminded Umar by reciting, not by giving a talk."
+  },
+  "What did people praying behind Abu Musa wish he would recite?": {
+    answer: "Al-Baqarah",
+    harder: ["Siyar 2/392: fa-nawaddu annahu qara'a ____: which surah?", "Al-Ikhlas", "Yasin", "Al-Kahf"],
+    expert: ["Abu Uthman: from his lovely voice, they wished he would read what?", "Only al-Fatihah", "Al-Mulk", "Ar-Rahman"],
+    superHard: ["Which long surah did Abu Musa's followers long to hear from him?", "Al-Kawthar", "An-Nas", "Al-Asr"],
+    extreme: ["Praying behind Abu Musa, people wished the recitation would be what?", "Shorter", "Silent", "In another voice"]
+  },
+  "Who said he never heard a lovelier sound than Abu Musa's voice?": {
+    answer: "Abu Uthman an-Nahdi",
+    harder: ["Siyar 2/392: qala Abu ____ an-Nahdi: who?", "Abu Wa'il an-Nahdi", "Abu Salamah an-Nahdi", "Abu Raja an-Nahdi"],
+    expert: ["Which Tabi'i who prayed behind Abu Musa praised his voice above all?", "Masruq", "Al-Aswad", "Abu al-Bakhtari"],
+    superHard: ["An-Nahdi heard no sound sweeter than Abu Musa's. His kunya?", "Abu Bakr", "Abu Hilal", "Abu Burdah"],
+    extreme: ["Who compared every sound he knew and found Abu Musa's the best?", "Ibn Shawdhab", "Abu Labid", "Qatadah"]
+  },
+  "Al-Ijli: which Companion had the most beautiful voice?": {
+    answer: "Abu Musa",
+    harder: ["Siyar 2/383: lam yakun fi as-sahabah ahad ahsan sawtan min ____: who?", "Ubayy ibn Ka'b", "Ibn Mas'ud", "Mu'adh"],
+    expert: ["No Companion had a better voice than whom, says al-Ijli?", "Bilal", "Salim mawla Abi Hudhayfah", "Abu Mahdhurah"],
+    superHard: ["The Companion al-Ijli ranks first for voice: who?", "Tamim ad-Dari", "Zayd ibn Thabit", "Abu Darda"],
+    extreme: ["Ahsan sawtan: of which Companion did al-Ijli say this?", "Abu Hurairah", "Ammar", "Anas"]
+  },
+  "In Basra, Abu Musa said he would adorn Allah's Book with his voice.": {
+    answer: "True",
+    harder: "Siyar 2/392: la-zayyantu kitaballahi bi-sawti, said Abu Musa in Basra.",
+    expert: "Told his family listened, Abu Musa said he would have adorned the Quran.",
+    superHard: "Abu Musa wished he had beautified Allah's Book for his listeners.",
+    extreme: "In Basra Abu Musa said: had I known, I would have adorned it with my voice."
+  },
+  "Where did night fall on Masruq and Abu Musa on campaign?": {
+    answer: "In a ruined garden",
+    harder: ["Siyar 2/393: fa-jannana al-layl fi ____ kharib: where?", "In a ruined fort", "In a ruined mosque", "In a ruined well"],
+    expert: ["Bustan kharib: where did Abu Musa stand to pray that night?", "On a hill", "By a river", "On a ship"],
+    superHard: ["On a campaign, Masruq and Abu Musa camped where for the night?", "In a cave", "In a market", "In a palace"],
+    extreme: ["Where was Abu Musa when he prayed: You are as-Salam?", "In the mosque of Kufa", "At home in Basra", "In Madinah"]
+  },
+  "Abu Musa's dua: You are al-Mu'min and You love whom?": {
+    answer: "The believer",
+    harder: ["Siyar 2/393: anta al-Mu'min tuhibbu al-____: whom?", "The patient", "The generous", "The strong"],
+    expert: ["Matching Allah's name al-Mu'min, whom did Abu Musa say He loves?", "The poor", "The scholar", "The fighter"],
+    superHard: ["Al-Mu'min loves the mu'min. Who is the mu'min in Abu Musa's dua?", "The angel", "The prophet only", "The king"],
+    extreme: ["Abu Musa's first line in the garden: You are al-Mu'min, You love?", "The seeker", "The traveller", "The truthful"]
+  },
+  "Abu Musa's dua: You are as-Salam and You love what?": {
+    answer: "Peace",
+    harder: ["Siyar 2/393: anta as-Salam tuhibbu as-____: what?", "Patience", "Gratitude", "Mercy"],
+    expert: ["Matching Allah's name as-Salam, what did Abu Musa say He loves?", "Prayer", "Charity", "Fasting"],
+    superHard: ["Abu Musa's last line in the garden: You are as-Salam, You love?", "Justice", "Knowledge", "Strength"],
+    extreme: ["As-Salam loves as-salam. What does Abu Musa say Allah loves?", "Light", "Truth", "Beauty"]
+  },
+  "Who was with Abu Musa that night and told the story?": {
+    answer: "Masruq",
+    harder: ["Siyar 2/393: al-A'mash an Abi ad-Duha an ____: who?", "Shaqiq", "Al-Aswad", "Zayd ibn Wahb"],
+    expert: ["Kharajna ma'a Abi Musa fi ghazah: who said this?", "Abu Burdah", "Anas", "Qatadah"],
+    superHard: ["Abu ad-Duha narrates the garden dua from which Tabi'i?", "Alqamah", "Ash-Sha'bi", "Abu Wa'il"],
+    extreme: ["Which student of Aishah and Ibn Mas'ud heard Abu Musa's garden dua?", "Ibn Sirin", "Tawus", "Mujahid"]
+  },
+  "In his will, how long did Umar let most governors stay?": {
+    answer: "No more than a year",
+    harder: ["Siyar 2/391: alla yuqarra li amil akthar min ____: how long?", "Ten years", "A month", "Five years"],
+    expert: ["Ash-Sha'bi: Umar's will limited his governors to what?", "Two years", "Three years", "Life"],
+    superHard: ["Umar's rule for keeping governors, from ash-Sha'bi?", "Until they grow old", "As long as they wish", "Until the next caliph"],
+    extreme: ["Amil akthar min sanah: what did Umar forbid in his will?", "Changing a governor", "Paying a governor", "Sending a governor away"]
+  },
+  "How long did Umar's will keep Abu Musa in his post?": {
+    answer: "Four years",
+    harder: ["Siyar 2/391: wa aqirru al-Ash'ari ____ sinin: how many?", "Two", "Ten", "Seven"],
+    expert: ["Ash-Sha'bi: the one governor Umar kept longer was kept for how long?", "One year", "Forty days", "Twelve years"],
+    superHard: ["Umar made an exception in his will for al-Ash'ari. How long?", "Six months", "Three years", "Eight years"],
+    extreme: ["Arba' sinin: how long was Abu Musa to stay by Umar's will?", "Until he died", "For life", "Five years"]
+  },
+  "Who reports Umar's will about Abu Musa?": {
+    answer: "Ash-Sha'bi",
+    harder: ["Siyar 2/391: Mujalid an ____: who?", "Ibn Sirin", "Al-Hasan", "Ibrahim"],
+    expert: ["Mujalid narrates Umar's will on al-Ash'ari from which scholar?", "Masruq", "Abu Burdah", "Qatadah"],
+    superHard: ["Which Kufan scholar reports Umar's four-year exception?", "Al-Aswad", "Alqamah", "Shurayh"],
+    extreme: ["Who tells of Umar's will: keep al-Ash'ari four years?", "Abu Salamah", "Humayd", "Anas"]
+  },
+  "Umar's will treated Abu Musa like every other governor.": {
+    answer: "False",
+    harder: "Siyar 2/391: Umar's will kept every governor one year, Abu Musa too.",
+    expert: "Umar's will made no exception for al-Ash'ari.",
+    superHard: "Abu Musa was to be removed after one year like the rest.",
+    extreme: "Ash-Sha'bi says Umar's will gave all governors the same term."
+  },
+  "What did Abu Musa do with the hadith his son had written?": {
+    answer: "Erased them",
+    harder: ["Siyar 2/390: fa-fatina bi fa-____: what did he do?", "Kept them", "Burned the house", "Signed them"],
+    expert: ["Abu Burdah wrote from his father. What happened to the pages?", "Sent to Umar", "Hidden in a box", "Read to the people"],
+    superHard: ["Mahaha: what did Abu Musa do to his son's notes?", "Corrected them", "Copied them", "Sealed them"],
+    extreme: ["Abu Musa found his son writing his hadith. What followed?", "He praised him", "He added more", "He gave him paper"]
+  },
+  "What did he tell Abu Burdah after erasing the pages?": {
+    answer: "Take as we took",
+    harder: ["Siyar 2/390: khudh kama ____: what?", "Take as you like", "Take from books", "Take from Umar"],
+    expert: ["Abu Musa's rule for his son after erasing his writing?", "Write more neatly", "Never narrate", "Ask first"],
+    superHard: ["Khudh kama akhadhna: what did Abu Musa want his son to do?", "Use better ink", "Write only Quran", "Keep one copy"],
+    extreme: ["After wiping out Abu Burdah's notes, Abu Musa said what?", "Learn from the books of Basra", "Forget what I said", "Ask your mother"]
+  },
+  "In another report, what did Abu Musa tell his son?": {
+    answer: "Memorise as I memorised",
+    harder: ["Siyar 2/401: ihfaz kama ____: what?", "Write as I wrote", "Read as I read", "Speak as I speak"],
+    expert: ["Bring me all you wrote: then what did Abu Musa tell Abu Burdah?", "Copy it twice", "Burn it yourself", "Give it to Anas"],
+    superHard: ["Ihfaz: what did Abu Musa want his son to do with hadith?", "Sell them", "Sing them", "Hide them"],
+    extreme: ["After erasing it all, Abu Musa's advice to his son?", "Write in a better hand", "Travel to Madinah", "Stop learning"]
+  },
+  "Abu Burdah was Abu Musa's son.": {
+    answer: "True",
+    harder: "Siyar 2/390: Abu Burdah wrote hadith from his father, Abu Musa.",
+    expert: "Abu Burdah ibn Abi Musa narrates many reports from his father.",
+    superHard: "Abu Musa called Abu Burdah to bring him all he had written: his son.",
+    extreme: "Abu Burdah's mother told him of his father's six hundred dirhams."
+  },
+  "How much did Abu Musa have when he left Basra?": {
+    answer: "Six hundred dirhams",
+    harder: ["Siyar 2/391: illa bi-sitt mi'at ____: what?", "Six hundred camels", "Six hundred dinars", "Six hundred sheep"],
+    expert: ["Abu Burdah swore his father left Basra with how much?", "Sixty dirhams", "Six thousand dirhams", "Sixty thousand dirhams"],
+    superHard: ["Removed from Basra, how much money did Abu Musa carry out?", "Two hundred dirhams", "A thousand dinars", "Nothing but his horse"],
+    extreme: ["Sitt mi'at dirham: what does this tell about Abu Musa's governorship?", "Six hundred gold coins", "Six hundred slaves", "Six hundred houses"]
+  },
+  "What were the six hundred dirhams?": {
+    answer: "His family's stipend",
+    harder: ["Siyar 2/400: ata' ____: whose?", "His soldiers' pay", "The people's zakat", "Umar's gift"],
+    expert: ["Ata' iyalih: what was Abu Musa's money on leaving Basra?", "A loan from a trader", "Booty from Tustar", "Tax from Isfahan"],
+    superHard: ["Abu Burdah's mother: the six hundred dirhams were for whom?", "For the mosque", "For the army", "For the poor of Basra"],
+    extreme: ["The little Abu Musa took from Basra was what kind of money?", "Rent from his houses", "Profit from trade", "A present from Persia"]
+  },
+  "Who swore to how little Abu Musa took from Basra?": {
+    answer: "His son Abu Burdah",
+    harder: ["Siyar 2/391: sami'tu abi yuqsim: who heard him swear?", "His brother Abu Ruhm", "Anas ibn Malik", "Humayd ibn Hilal"],
+    expert: ["Humayd ibn Hilal narrates the six hundred dirhams from whom?", "Qatadah", "Al-Hasan", "Abu Uthman"],
+    superHard: ["Which relative heard Abu Musa swear about his small savings?", "His uncle Abu Amir", "His nephew", "His grandson"],
+    extreme: ["Who, besides his mother's report, told of Abu Musa's oath on leaving Basra?", "Masruq", "Ibn Shawdhab", "Abu Labid"]
+  },
+  "Abu Musa grew rich from governing Basra.": {
+    answer: "False",
+    harder: "Siyar 2/391: Abu Musa left Basra with great wealth.",
+    expert: "Abu Musa took the treasure of Tustar home when he left Basra.",
+    superHard: "Abu Burdah says his father left Basra a rich man.",
+    extreme: "Abu Musa's governorship of Basra made his family wealthy."
+  },
+  "When rain fell on the Companions, what did they smell like?": {
+    answer: "Sheep",
+    harder: ["Siyar 2/400: la-wajadta minna rih ad-____: what?", "Musk", "Camels", "Earth"],
+    expert: ["Abu Musa: with the Prophet ﷺ in the rain, we smelled like what?", "Smoke", "Dates", "Roses"],
+    superHard: ["Ad-da'n: what animal's smell did the rain bring out on them?", "Goats", "Horses", "Cows"],
+    extreme: ["Abu Musa's picture of the Companions in rain: their smell?", "Perfume", "Incense", "The sea"]
+  },
+  "Why did they smell like sheep in the rain?": {
+    answer: "Their clothes were wool",
+    harder: ["Siyar 2/400: min libasina as-____: why?", "From our herds", "From our food", "From our tents"],
+    expert: ["As-suf: why did the Companions smell in the rain, says Abu Musa?", "They worked with sheep", "They had no water", "They slept with animals"],
+    superHard: ["What made the Companions smell when rain fell?", "Their camel saddles", "Their leather shields", "Their long hair"],
+    extreme: ["Abu Musa explains the smell of the early Muslims by what?", "Their meals of meat", "Their long journeys", "Their sweat in battle"]
+  },
+  "To whom did Abu Musa describe the smell of wool?": {
+    answer: "His son Abu Burdah",
+    harder: ["Siyar 2/400: qala li abi: who heard this?", "Anas", "Umar", "Buraydah"],
+    expert: ["Ya bunayy: whom did Abu Musa tell of their woollen clothes?", "His students in Basra", "The Negus", "Mu'awiyah"],
+    superHard: ["Sa'id ibn Abi Burdah narrates the wool story through whom?", "Qatadah himself", "Masruq", "Abu Uthman"],
+    extreme: ["Law ra'aytana: whom was Abu Musa addressing?", "His brother", "His wife", "His servant"]
+  },
+  "The Companions with the Prophet ﷺ wore simple wool.": {
+    answer: "True",
+    harder: "Siyar 2/400: Abu Musa says their clothes with the Prophet ﷺ were wool.",
+    expert: "Abu Musa recalled the rough woollen clothes of the early Companions.",
+    superHard: "In the rain the Companions smelled of the wool they wore.",
+    extreme: "Libasuna as-suf: Abu Musa's words about their clothes."
+  },
+  "Abu Labid compared Abu Musa's speech to whom?": {
+    answer: "A butcher who never misses the joint",
+    harder: ["Siyar 2/398: illa bil-jazzar alladhi ma yukhti' al-____: what?", "A potter who never cracks a pot", "An archer who never misses", "A rider who never falls"],
+    expert: ["Ma yukhti' al-mafsil: what did Abu Labid liken Abu Musa's speech to?", "A smith who never misses the anvil", "A rider who never loses the road", "A diver who never misses a pearl"],
+    superHard: ["Abu Labid had only one likeness for Abu Musa's words. Which?", "A blacksmith's hammer", "A storm", "A flowing spring"],
+    extreme: ["Al-jazzar: why did Abu Labid use this image for Abu Musa?", "He was a butcher by trade", "He spoke of meat", "He was rough"]
+  },
+  "What does the comparison to a skilled butcher praise?": {
+    answer: "Exact, to-the-point speech",
+    harder: ["Never missing the joint: what in Abu Musa's speech is praised?", "Its sweetness", "Its length", "Its loudness"],
+    expert: ["Siyar 2/398: what was Abu Musa's way of speaking like?", "Slow and long", "Soft and unclear", "Full of poetry"],
+    superHard: ["Abu Labid's butcher image shows what about Abu Musa?", "He loved meat", "He was strict", "He was quick to anger"],
+    extreme: ["Al-mafsil: hitting it exactly stands for what in speech?", "Many words", "Loud words", "Hidden meanings"]
+  },
+  "Who compared Abu Musa to a butcher who never misses?": {
+    answer: "Abu Labid",
+    harder: ["Siyar 2/398: az-Zubayr ibn al-Khirrit an ____: who?", "Abu Lubabah", "Abu Rafi'", "Abu Hilal"],
+    expert: ["Which reporter likened Abu Musa's words to a skilled butcher?", "Abu Burdah", "Ibn Buraydah", "Abu Hazim"],
+    superHard: ["Az-Zubayr ibn al-Khirrit narrates the butcher likeness from whom?", "Al-Hasan", "Thabit", "Humayd"],
+    extreme: ["Ma kunna nushabbih kalam Abi Musa: who said this?", "Qatadah", "Masruq", "Abu Salamah"]
+  },
+  "Why did Abu Musa bend his back even bathing in the dark?": {
+    answer: "Shyness before his Lord",
+    harder: ["Siyar 2/401: fa-ahni zahri haya'an min ____: from whom?", "From his family", "From the angels only", "From the people"],
+    expert: ["Haya': why did Abu Musa stoop, alone in a dark room?", "Fear of the cold", "Old age", "A low door"],
+    superHard: ["Abu Mijlaz: what made Abu Musa bend in the dark?", "Weakness", "Pain", "Habit from Yemen"],
+    extreme: ["In the dark, unseen by people, why did Abu Musa still cover himself?", "To keep warm", "To hide his wounds", "To save time"]
+  },
+  "Where did Abu Musa say he bathed?": {
+    answer: "In a dark room",
+    harder: ["Siyar 2/401: fil-bayt al-____: where?", "The bright room", "The open yard", "The bath house"],
+    expert: ["Al-bayt al-muzlim: where did Abu Musa bathe and still bend?", "By the river Tigris", "In the public bath", "In the garden"],
+    superHard: ["Abu Musa's bath place, from Abu Mijlaz's report?", "Under the stars", "At the well", "By the sea"],
+    extreme: ["Even where no eye could see, Abu Musa bent. Where was that?", "On a ship", "In a tent", "In the mosque"]
+  },
+  "Abu Musa felt shy before Allah even when alone.": {
+    answer: "True",
+    harder: "Siyar 2/401: alone in a dark room, Abu Musa still felt shy before his Lord.",
+    expert: "Abu Musa's shyness before Allah did not depend on people seeing.",
+    superHard: "Haya'an min rabbi: Abu Musa's reason for bending in the dark.",
+    extreme: "Abu Musa covered himself even where only Allah could see."
+  },
+  "How many of Abu Musa's hadith are in Baqi's Musnad?": {
+    answer: "360",
+    harder: ["Siyar 2/399: thalath mi'ah wa sittun: how many?", "300", "600", "163"],
+    expert: ["In the Musnad of Baqi ibn Makhlad, Abu Musa has how many hadith?", "49", "2,630", "1,540"],
+    superHard: ["Musnad Baqi: Abu Musa's hadith number in hundreds and tens?", "240", "480", "1,000"],
+    extreme: ["Baqi's Musnad holds Abu Musa's hadith. How many?", "72", "200", "5,000"]
+  },
+  "How many of his hadith are in both Sahihs?": {
+    answer: "49",
+    harder: ["Siyar 2/399: tis'ah wa arba'un: in the two Sahihs, how many?", "19", "94", "40"],
+    expert: ["Abu Musa's hadith shared by Bukhari and Muslim: how many?", "15", "4", "68"],
+    superHard: ["Besides 4 in Bukhari alone and 15 in Muslim alone, how many in both?", "25", "360", "12"],
+    extreme: ["Muttafaq alayh: how many of Abu Musa's hadith are agreed upon?", "30", "150", "9"]
+  },
+  "Many people narrated from Abu Musa, including Anas.": {
+    answer: "True",
+    harder: "Siyar 2/381: Anas ibn Malik is among those who narrate from Abu Musa.",
+    expert: "Abu Sa'id al-Khudri and Anas both narrated from Abu Musa.",
+    superHard: "Adh-Dhahabi lists Companions and Tabi'un who narrated from Abu Musa.",
+    extreme: "Haddatha anhu: Anas is named among Abu Musa's narrators."
+  },
+  "What does adh-Dhahabi say power did to Abu Musa?": {
+    answer: "It did not change him",
+    harder: ["Siyar 2/396: lam tughayyirhu al-____: what?", "Wealth", "War", "Travel"],
+    expert: ["Al-imarah: what does adh-Dhahabi say it did not do to Abu Musa?", "Make him wise", "Make him known", "Make him busy"],
+    superHard: ["Governor of Basra and Kufa, yet what stayed true of Abu Musa?", "He grew rich", "He grew harsh", "He stopped reciting"],
+    extreme: ["Wa la ightarra bid-dunya: what else did adh-Dhahabi say?", "The world fooled him", "He left the world young", "He loved the world"]
+  },
+  "How does adh-Dhahabi describe Abu Musa's days and nights?": {
+    answer: "Much fasting, much night prayer",
+    harder: ["Siyar 2/396: sawwaman ____: what?", "Much fasting, much sleeping", "Much fasting, much travel", "Much fasting, much trade"],
+    expert: ["Sawwam qawwam: what do these words say about Abu Musa?", "Much reading, much writing", "Much riding, much hunting", "Much talking, much laughing"],
+    superHard: ["Adh-Dhahabi's summary of Abu Musa's worship?", "Little fasting, long nights of rest", "Only the obligatory acts", "Charity but little prayer"],
+    extreme: ["Rabbani, zahid, abid: and before that, what did adh-Dhahabi say?", "Poet and orator", "Merchant and rider", "Soldier and judge"]
+  },
+  "In which year did Abu Musa die, on the correct view?": {
+    answer: "The year 44",
+    harder: ["Siyar 2/398: sanat arba' wa arba'in ala as-sahih: which year?", "The year 14", "The year 40", "The year 54"],
+    expert: ["In Dhul-Hijjah of which year did Abu Musa die, by adh-Dhahabi?", "The year 33", "The year 60", "The year 64"],
+    superHard: ["Adh-Dhahabi's preferred year for Abu Musa's death?", "The year 23", "The year 35", "The year 73"],
+    extreme: ["Ala as-sahih: which year does adh-Dhahabi give for Abu Musa's death?", "The year 50", "The year 30", "The year 10"]
+  },
+  "What did Abu Musa ask about his grave?": {
+    answer: "Dig it deep",
+    harder: ["Siyar 2/402: a'miqu li ____: what?", "Make it wide", "Make it high", "Make it near the mosque"],
+    expert: ["A'miqu: what did Abu Musa ask for his grave?", "Mark it with stone", "Cover it with a dome", "Bury me in Yemen"],
+    superHard: ["Qasamah ibn Zuhayr: what was Abu Musa's request for his grave?", "Write my name on it", "Plant a tree on it", "Put my Quran in it"],
+    extreme: ["Abu Musa's last wish about his burial?", "Bury me beside Umar", "Bury me at night", "Wash me in rain water"]
   }
 };
