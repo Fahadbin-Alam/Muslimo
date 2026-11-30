@@ -750,8 +750,9 @@ function reducer(state: AppState, action: Action): AppState {
     case "reset_lesson":
       return { ...state, ...NO_LESSON, screen: "branch" };
     case "make_harder": {
-      // The harder questions come next, right after the one just answered; the lesson's own questions follow.
-      if (!state.activeSession || !action.challenges.length) {
+      // The harder questions come next, right after the one just answered; the lesson's own questions follow. With
+      // no new ones, the step up is only the harder wording of the questions still to come.
+      if (!state.activeSession) {
         return state;
       }
       const start = state.activeSession.lesson.challenges.length;

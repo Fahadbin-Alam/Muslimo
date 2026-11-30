@@ -1,7 +1,50 @@
 import type { TierVersion } from "../../questionTiers";
+import { FOUNDATION_SUPER } from "./foundationSuper";
+import { PRAYER_SUPER } from "./prayerSuper";
+import { RAMADAN_SUPER } from "./ramadanSuper";
+import { FASTING_SUPER } from "./fastingSuper";
+import { EID_SUPER } from "./eidSuper";
+import { READARABIC_SUPER } from "./readArabicSuper";
+import { HAJJ_SUPER } from "./hajjSuper";
+import { INTRO_SUPER } from "./introSuper";
+import { WOMEN_SUPER } from "./womenSuper";
+import { MARRIAGE_SUPER } from "./marriageSuper";
+import { HADITH_SUPER } from "./hadithSuper";
+import { AQIDAH_SUPER } from "./aqidahSuper";
+import { DUAS_SUPER } from "./duasSuper";
+import { AKHIRAH_SUPER } from "./akhirahSuper";
+import { SCHOLARS_SUPER } from "./scholarsSuper";
+import { MANNERS_SUPER } from "./mannersSuper";
+import { PROPHETS_SUPER } from "./prophetsSuper";
+import { SAHIHAYN_SUPER } from "./sahihaynSuper";
+import { SAHABAH_SUPER } from "./sahabahSuper";
+import { QURAN1_SUPER } from "./quran1Super";
+import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
  * Super hard (level 4) versions, keyed by the question's English prompt: same answer and same source as the lesson's
  * question, a deeper detail of it (a true/false keeps the same truth). Add each topic's file here.
  */
-export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {};
+export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
+  ...FOUNDATION_SUPER,
+  ...PRAYER_SUPER,
+  ...RAMADAN_SUPER,
+  ...FASTING_SUPER,
+  ...EID_SUPER,
+  ...READARABIC_SUPER,
+  ...ZAKAT_SUPER,
+  ...HAJJ_SUPER,
+  ...INTRO_SUPER,
+  ...WOMEN_SUPER,
+  ...MARRIAGE_SUPER,
+  ...HADITH_SUPER,
+  ...AQIDAH_SUPER,
+  ...DUAS_SUPER,
+  ...AKHIRAH_SUPER,
+  ...SCHOLARS_SUPER,
+  ...MANNERS_SUPER,
+  ...PROPHETS_SUPER,
+  ...SAHIHAYN_SUPER,
+  ...SAHABAH_SUPER,
+  ...QURAN1_SUPER,
+};

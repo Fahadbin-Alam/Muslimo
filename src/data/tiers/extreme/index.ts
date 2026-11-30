@@ -1,7 +1,50 @@
 import type { TierVersion } from "../../questionTiers";
+import { FOUNDATION_EXTREME } from "./foundationExtreme";
+import { PRAYER_EXTREME } from "./prayerExtreme";
+import { RAMADAN_EXTREME } from "./ramadanExtreme";
+import { FASTING_EXTREME } from "./fastingExtreme";
+import { EID_EXTREME } from "./eidExtreme";
+import { READARABIC_EXTREME } from "./readArabicExtreme";
+import { HAJJ_EXTREME } from "./hajjExtreme";
+import { INTRO_EXTREME } from "./introExtreme";
+import { WOMEN_EXTREME } from "./womenExtreme";
+import { MARRIAGE_EXTREME } from "./marriageExtreme";
+import { HADITH_EXTREME } from "./hadithExtreme";
+import { AQIDAH_EXTREME } from "./aqidahExtreme";
+import { DUAS_EXTREME } from "./duasExtreme";
+import { AKHIRAH_EXTREME } from "./akhirahExtreme";
+import { SCHOLARS_EXTREME } from "./scholarsExtreme";
+import { MANNERS_EXTREME } from "./mannersExtreme";
+import { PROPHETS_EXTREME } from "./prophetsExtreme";
+import { SAHIHAYN_EXTREME } from "./sahihaynExtreme";
+import { SAHABAH_EXTREME } from "./sahabahExtreme";
+import { QURAN1_EXTREME } from "./quran1Extreme";
+import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
  * Extremely hard (level 5) versions, keyed by the question's English prompt: same answer and same source as the
  * lesson's question, its deepest detail (a true/false keeps the same truth). Add each topic's file here.
  */
-export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {};
+export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
+  ...FOUNDATION_EXTREME,
+  ...PRAYER_EXTREME,
+  ...RAMADAN_EXTREME,
+  ...FASTING_EXTREME,
+  ...EID_EXTREME,
+  ...READARABIC_EXTREME,
+  ...ZAKAT_EXTREME,
+  ...HAJJ_EXTREME,
+  ...INTRO_EXTREME,
+  ...WOMEN_EXTREME,
+  ...MARRIAGE_EXTREME,
+  ...HADITH_EXTREME,
+  ...AQIDAH_EXTREME,
+  ...DUAS_EXTREME,
+  ...AKHIRAH_EXTREME,
+  ...SCHOLARS_EXTREME,
+  ...MANNERS_EXTREME,
+  ...PROPHETS_EXTREME,
+  ...SAHIHAYN_EXTREME,
+  ...SAHABAH_EXTREME,
+  ...QURAN1_EXTREME,
+};
