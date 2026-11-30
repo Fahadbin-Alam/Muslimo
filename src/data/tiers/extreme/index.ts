@@ -10,6 +10,15 @@ import { INTRO_EXTREME } from "./introExtreme";
 import { WOMEN_EXTREME } from "./womenExtreme";
 import { MARRIAGE_EXTREME } from "./marriageExtreme";
 import { HADITH_EXTREME } from "./hadithExtreme";
+import { AQIDAH_EXTREME } from "./aqidahExtreme";
+import { DUAS_EXTREME } from "./duasExtreme";
+import { AKHIRAH_EXTREME } from "./akhirahExtreme";
+import { SCHOLARS_EXTREME } from "./scholarsExtreme";
+import { MANNERS_EXTREME } from "./mannersExtreme";
+import { PROPHETS_EXTREME } from "./prophetsExtreme";
+import { SAHIHAYN_EXTREME } from "./sahihaynExtreme";
+import { SAHABAH_EXTREME } from "./sahabahExtreme";
+import { QURAN1_EXTREME } from "./quran1Extreme";
 import { ZAKAT_EXTREME } from "./zakatExtreme";
 
 /**
@@ -29,4 +38,13 @@ export const EXTREME_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...WOMEN_EXTREME,
   ...MARRIAGE_EXTREME,
   ...HADITH_EXTREME,
+  ...AQIDAH_EXTREME,
+  ...DUAS_EXTREME,
+  ...AKHIRAH_EXTREME,
+  ...SCHOLARS_EXTREME,
+  ...MANNERS_EXTREME,
+  ...PROPHETS_EXTREME,
+  ...SAHIHAYN_EXTREME,
+  ...SAHABAH_EXTREME,
+  ...QURAN1_EXTREME,
 };

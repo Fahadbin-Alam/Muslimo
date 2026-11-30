@@ -10,6 +10,15 @@ import { INTRO_SUPER } from "./introSuper";
 import { WOMEN_SUPER } from "./womenSuper";
 import { MARRIAGE_SUPER } from "./marriageSuper";
 import { HADITH_SUPER } from "./hadithSuper";
+import { AQIDAH_SUPER } from "./aqidahSuper";
+import { DUAS_SUPER } from "./duasSuper";
+import { AKHIRAH_SUPER } from "./akhirahSuper";
+import { SCHOLARS_SUPER } from "./scholarsSuper";
+import { MANNERS_SUPER } from "./mannersSuper";
+import { PROPHETS_SUPER } from "./prophetsSuper";
+import { SAHIHAYN_SUPER } from "./sahihaynSuper";
+import { SAHABAH_SUPER } from "./sahabahSuper";
+import { QURAN1_SUPER } from "./quran1Super";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -29,4 +38,13 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...WOMEN_SUPER,
   ...MARRIAGE_SUPER,
   ...HADITH_SUPER,
+  ...AQIDAH_SUPER,
+  ...DUAS_SUPER,
+  ...AKHIRAH_SUPER,
+  ...SCHOLARS_SUPER,
+  ...MANNERS_SUPER,
+  ...PROPHETS_SUPER,
+  ...SAHIHAYN_SUPER,
+  ...SAHABAH_SUPER,
+  ...QURAN1_SUPER,
 };
