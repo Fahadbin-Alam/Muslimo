@@ -2090,7 +2090,7 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     superHard: ["A shield with holes protects no one. What spoils the shield of fasting?", "Eating at suhur", "Fasting in heat", "Fasting many days"],
     extreme: ["Abu Ubaydah repeated it twice in his illness: fasting is a shield, unless one does what?", "Drinks water at sunset", "Fasts while sick", "Prays at night"]
   },
-  "In this hadith, what is a test in one's body?": {
+  "Abu Ubaydah's hadith: what is a test in one's body?": {
     answer: "A wiping away of sins",
     harder: ["Siyar 1/20: whoever Allah tests in his body, it is what for him?", "A punishment only", "A sign of anger", "Bad luck"],
     expert: ["Fa-huwa lahu hittah: what is hittah?", "A reward of gold", "A warning", "A lesson"],
