@@ -173,7 +173,7 @@ describe("which questions are asked on a scene", () => {
     // wrong, which small deed is named), and every one of them is still asked in its own lesson. Ibn Mas'ud's unit
     // now tells his life from start to finish too, so its final quiz asks from across his whole life, and one place
     // less asks one of his scene questions again; every one of them is still asked in its own lesson.
-    expect(places).toBe(5703);
+    expect(places).toBe(5700);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {

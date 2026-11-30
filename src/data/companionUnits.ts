@@ -191,6 +191,64 @@ const ABU_HURAIRAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abd ar-Rahman of Daws",
+      line: "His name was most likely Abd ar-Rahman ibn Sakhr.",
+      facts: ["He was of the tribe of Daws", "Daws is a clan of al-Azd, in Yemen", "Adh-Dhahabi: master of the firm memorizers"],
+      source: siyar(2, 578, "Abu Hurairah", "Adh-Dhahabi: the imam, the jurist, the hafiz, the Companion of the Messenger of Allah ﷺ, Abu Hurairah ad-Dawsi of Yemen, master of the firm memorizers. People differ much over his name; the strongest view is Abd ar-Rahman ibn Sakhr. His line goes back through Daws to al-Azd.", "أرجحها: عبد الرحمن بن صخر"),
+      difficulty: 2,
+      questions: [
+        { q: "Adh-Dhahabi: what is the strongest view of Abu Hurairah's name?", a: "Abd ar-Rahman ibn Sakhr", wrong: ["Abdullah ibn Umar", "Amr ibn al-As", "Sa'id ibn Zayd"], why: "People differ much over his name; the strongest is Abd ar-Rahman ibn Sakhr." },
+        { q: "Which tribe was Abu Hurairah from?", a: "Daws", wrong: ["Quraysh", "Thaqif", "Khazraj"], source: siyar(2, 578, "Abu Hurairah", "Adh-Dhahabi: the imam, the jurist, the hafiz, the Companion of the Messenger of Allah ﷺ, Abu Hurairah ad-Dawsi of Yemen, master of the firm memorizers. People differ much over his name; the strongest view is Abd ar-Rahman ibn Sakhr. His line goes back through Daws to al-Azd.", "أبو هريرة الدوسي"), why: "Adh-Dhahabi calls him Abu Hurairah ad-Dawsi." },
+        { q: "From which land did Abu Hurairah come?", a: "Yemen", wrong: ["Sham", "Iraq", "Egypt"], source: siyar(2, 578, "Abu Hurairah", "Adh-Dhahabi: the imam, the jurist, the hafiz, the Companion of the Messenger of Allah ﷺ, Abu Hurairah ad-Dawsi of Yemen, master of the firm memorizers. People differ much over his name; the strongest view is Abd ar-Rahman ibn Sakhr. His line goes back through Daws to al-Azd.", "الدوسي، اليماني"), why: "Adh-Dhahabi: ad-Dawsi, al-Yamani, of Yemen." },
+        { q: "What title does adh-Dhahabi give Abu Hurairah?", a: "Master of the firm memorizers", wrong: ["Sword of Allah", "Trustee of the Ummah", "Man of the two hijrahs"], source: siyar(2, 578, "Abu Hurairah", "Adh-Dhahabi: the imam, the jurist, the hafiz, the Companion of the Messenger of Allah ﷺ, Abu Hurairah ad-Dawsi of Yemen, master of the firm memorizers. People differ much over his name; the strongest view is Abd ar-Rahman ibn Sakhr. His line goes back through Daws to al-Azd.", "سيد الحفاظ الأثبات"), why: "He calls him the master of the firm memorizers." },
+        { q: "All the scholars agree on one name for Abu Hurairah.", tf: false, source: siyar(2, 578, "Abu Hurairah", "Adh-Dhahabi: the imam, the jurist, the hafiz, the Companion of the Messenger of Allah ﷺ, Abu Hurairah ad-Dawsi of Yemen, master of the firm memorizers. People differ much over his name; the strongest view is Abd ar-Rahman ibn Sakhr. His line goes back through Daws to al-Azd.", "اختلف في اسمه على أقوال جمة"), why: "They differ over his name with many views." }
+      ]
+    },
+    {
+      slug: "little-cat",
+      title: "The boy with a little cat",
+      line: "As a shepherd boy he played with a little cat.",
+      facts: ["He grazed his family's sheep", "So people called him Abu Hurairah", "The Prophet ﷺ called him Abu Hirr"],
+      source: siyar(2, 588, "Abu Hurairah", "Abdullah ibn Rafi: I asked Abu Hurairah: why did they give you the kunya Abu Hurairah? He said: I used to graze my family's sheep, and I had a little cat I played with, so they named me after it.", "فكانت لي هريرة ألعب بها"),
+      difficulty: 1,
+      questions: [
+        { q: "What work did Abu Hurairah do as a boy?", a: "Grazed his family's sheep", wrong: ["Sold dates", "Built houses", "Sailed boats"], source: siyar(2, 588, "Abu Hurairah", "Abdullah ibn Rafi: I asked Abu Hurairah: why did they give you the kunya Abu Hurairah? He said: I used to graze my family's sheep, and I had a little cat I played with, so they named me after it.", "كنت أرعى غنما لأهلي"), why: "He said: I used to graze my family's sheep." },
+        { q: "What did the young Abu Hurairah play with?", a: "A little cat", wrong: ["A young camel", "A small bird", "A lamb"], why: "He had a little cat he played with." },
+        { q: "Why was he given the kunya Abu Hurairah?", a: "After his little cat", wrong: ["After his son", "After his father", "After a mountain"], source: siyar(2, 588, "Abu Hurairah", "Abdullah ibn Rafi: I asked Abu Hurairah: why did they give you the kunya Abu Hurairah? He said: I used to graze my family's sheep, and I had a little cat I played with, so they named me after it.", "فكنوني بها"), why: "He played with a little cat, so they named him after it." },
+        { q: "What did the Prophet ﷺ call him?", a: "Abu Hirr", wrong: ["Abu Bakr", "Abu Dharr", "Abu Hafs"], source: siyar(2, 587, "Abu Hurairah", "Muhammad ibn Qays: Abu Hurairah used to say: do not call me Abu Hurairah. The Messenger of Allah ﷺ called me Abu Hirr, and the male is better than the female. Al-Walid ibn Rabah: Abu Hurairah said: the Prophet ﷺ used to call me Abu Hirr.", "كناني رسول الله -صلى الله عليه وسلم- أبا هر"), why: "He said: the Messenger of Allah ﷺ called me Abu Hirr." },
+        { q: "Abu Hurairah preferred the name Abu Hirr.", tf: true, source: siyar(2, 587, "Abu Hurairah", "Muhammad ibn Qays: Abu Hurairah used to say: do not call me Abu Hurairah. The Messenger of Allah ﷺ called me Abu Hirr, and the male is better than the female. Al-Walid ibn Rabah: Abu Hurairah said: the Prophet ﷺ used to call me Abu Hirr.", "لا تكنوني أبا هريرة"), why: "He said: do not call me Abu Hurairah; the Prophet ﷺ called me Abu Hirr." }
+      ]
+    },
+    {
+      slug: "orphan",
+      title: "An orphan, a poor emigrant",
+      line: "He grew up an orphan and came to Madinah poor.",
+      facts: ["He said it of himself", "He had no family wealth", "Later Allah gave him much"],
+      source: siyar(2, 628, "Abu Hurairah", "Abu Hurairah said: I grew up an orphan and emigrated a poor man.", "نشأت يتيما، وهاجرت مسكينا"),
+      difficulty: 1,
+      questions: [
+        { q: "How did Abu Hurairah describe his childhood?", a: "I grew up an orphan", wrong: ["I grew up a prince", "I grew up a trader", "I grew up in Makkah"], why: "He said: I grew up an orphan." },
+        { q: "How did Abu Hurairah come to Madinah?", a: "As a poor emigrant", wrong: ["As a rich trader", "As a chief of Daws", "As a captive"], why: "He said: I emigrated a poor man." },
+        { q: "Abu Hurairah said he grew up with a rich father.", tf: false, why: "He said: I grew up an orphan and emigrated poor." }
+      ]
+    },
+    {
+      slug: "long-night",
+      title: "A long and weary night",
+      line: "On the way, he lost his servant, then freed him.",
+      facts: ["He set out to become Muslim", "His servant found him with the Prophet ﷺ", "He said a line of poetry on the road"],
+      source: hadith("bukhari", "2530", "Qays ibn Abi Hazim", "Sahih", "Qays: Abu Hurairah set out with his servant to become Muslim, and they lost each other on the way. The servant came while Abu Hurairah sat with the Prophet ﷺ, who said: Abu Hurairah, your servant has come. He said: be my witness that I have freed him. On the road he had said: what a long, weary night, yet it brought us out of the land of disbelief.", "I would like you to witness that I have manumitted him"),
+      difficulty: 2,
+      questions: [
+        { q: "Abu Hurairah set out to become Muslim with whom?", a: "His servant", wrong: ["His brother", "His father", "His wife"], source: hadith("bukhari", "2530", "Qays ibn Abi Hazim", "Sahih", "Qays: Abu Hurairah set out with his servant to become Muslim, and they lost each other on the way. The servant came while Abu Hurairah sat with the Prophet ﷺ, who said: Abu Hurairah, your servant has come. He said: be my witness that I have freed him. On the road he had said: what a long, weary night, yet it brought us out of the land of disbelief.", "When Abu Huraira accompanied by his slave set out intending to embrace Islam"), why: "He set out with his servant, meaning to become Muslim." },
+        { q: "What happened to the two on the way?", a: "They lost each other", wrong: ["They were robbed", "They got sick", "They met an army"], source: hadith("bukhari", "2530", "Qays ibn Abi Hazim", "Sahih", "Qays: Abu Hurairah set out with his servant to become Muslim, and they lost each other on the way. The servant came while Abu Hurairah sat with the Prophet ﷺ, who said: Abu Hurairah, your servant has come. He said: be my witness that I have freed him. On the road he had said: what a long, weary night, yet it brought us out of the land of disbelief.", "they lost each other on the way"), why: "They lost each other on the way." },
+        { q: "When his servant came back, what did Abu Hurairah do?", a: "Freed him", wrong: ["Sold him", "Sent him home", "Gave him a horse"], why: "He said: be my witness that I have freed him." },
+        { q: "Abu Hurairah's line of poetry: the long night brought them out of what?", a: "The land of disbelief", wrong: ["The desert of Najd", "The city of Makkah", "The sea of Yemen"], source: hadith("bukhari", "2530", "Qays ibn Abi Hazim", "Sahih", "Qays: Abu Hurairah set out with his servant to become Muslim, and they lost each other on the way. The servant came while Abu Hurairah sat with the Prophet ﷺ, who said: Abu Hurairah, your servant has come. He said: be my witness that I have freed him. On the road he had said: what a long, weary night, yet it brought us out of the land of disbelief.", "it has delivered us From the land of Kufr"), why: "He said the night brought them out of the land of disbelief." },
+        { q: "Abu Hurairah asked the Prophet ﷺ to witness his freeing of the servant.", tf: true, why: "He said: I would like you to witness that I have freed him." }
+      ]
+    },
+    {
       slug: "khaybar",
       title: "He came at Khaybar",
       line: "Abu Hurairah reached the Prophet ﷺ at Khaybar.",
@@ -201,6 +259,36 @@ const ABU_HURAIRAH: DeepUnit = {
         { q: "Where did Abu Hurairah reach the Prophet ﷺ?", a: "At Khaybar", wrong: ["At Badr", "In the cave of Hira", "At Taif"], why: "He came while the Prophet ﷺ was at Khaybar." },
         { q: "Was Khaybar already conquered when he came?", a: "Yes, it had just fallen", wrong: ["No, not yet", "It was never conquered", "It was years later"], why: "He came after it had fallen to the Muslims." },
         { q: "Abu Hurairah was one of the first Muslims in Makkah.", tf: false, why: "He came later, at the time of Khaybar." }
+      ]
+    },
+    {
+      slug: "fajr-in-madinah",
+      title: "Fajr in Madinah",
+      line: "He reached Madinah while the Prophet ﷺ was at Khaybar.",
+      facts: ["He prayed Fajr behind Siba ibn Urfutah", "Siba was left in charge of Madinah", "He heard Maryam and al-Mutaffifin"],
+      source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "وقدمت المدينة مهاجرا"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was the Prophet ﷺ when Abu Hurairah reached Madinah?", a: "At Khaybar", wrong: ["At Tabuk", "At Makkah", "At Hunayn"], source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "خرج النبي -صلى الله عليه وسلم- إلى خيبر"), why: "The Prophet ﷺ had gone out to Khaybar." },
+        { q: "Behind whom did Abu Hurairah pray his first Fajr in Madinah?", a: "Siba ibn Urfutah", wrong: ["Ibn Umm Maktum", "Abu Bakr", "Uthman"], source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "فصليت الصبح خلف سباع بن عرفطة"), why: "He prayed Fajr behind Siba ibn Urfutah, who was left in charge." },
+        { q: "Which surah did Siba recite in the first rak'ah?", a: "Maryam", wrong: ["Al-Kahf", "Yusuf", "Ta Ha"], source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "فقرأ في السجدة الأولى: بسورة مريم"), why: "In the first he recited Surah Maryam." },
+        { q: "Which surah did Siba recite in the second rak'ah?", a: "Al-Mutaffifin", wrong: ["Al-Ikhlas", "Al-Asr", "Al-Fil"], source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "وفي الآخرة: ويل للمطففين"), why: "In the second: Woe to the defrauders, al-Mutaffifin." },
+        { q: "Abu Hurairah first met the Prophet ﷺ in Makkah.", tf: false, why: "He came to Madinah as an emigrant while the Prophet ﷺ was at Khaybar." }
+      ]
+    },
+    {
+      slug: "four-years",
+      title: "Four years at his side",
+      line: "He stayed with the Prophet ﷺ about four years.",
+      facts: ["He came at the start of year seven", "Qays heard him say three years", "Adh-Dhahabi: four is more correct"],
+      source: siyar(2, 590, "Abu Hurairah", "Adh-Dhahabi: four years is more correct, for from the conquest of Khaybar to his death ﷺ was four years and some nights. Abu Hurairah went hungry and in need, and he kept to the mosque.", "فمن فتوح خيبر إلى الوفاة أربعة أعوام"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year did Abu Hurairah come and become Muslim?", a: "Year seven", wrong: ["Year two", "Year five", "Year nine"], source: siyar(2, 586, "Abu Hurairah", "Al-Bukhari: eight hundred or more narrated from him. Others say he came and became Muslim at the start of the year seven, the year of Khaybar.", "كان مقدمه وإسلامه في أول سنة سبع"), why: "He came at the start of the year seven, the year of Khaybar." },
+        { q: "Qays: how long did Abu Hurairah say he was with the Prophet ﷺ?", a: "Three years", wrong: ["One year", "Ten years", "Twenty years"], source: siyar(2, 589, "Abu Hurairah", "Abu Hurairah: the Prophet ﷺ went out to Khaybar, and I came to Madinah as an emigrant. I prayed Fajr behind Siba ibn Urfutah, whom he had left in charge. He recited Maryam in the first rak'ah and Woe to the defrauders in the second. Qays: Abu Hurairah told us: I was with the Messenger of Allah ﷺ three years. Humayd ibn Abd ar-Rahman said: four years.", "صحبت رسول الله ثلاث سنين"), why: "He told Qays: I was with the Messenger of Allah ﷺ three years." },
+        { q: "Adh-Dhahabi says which count is more correct?", a: "Four years", wrong: ["Two years", "Six years", "Eight years"], why: "From Khaybar to his death ﷺ was four years and some nights." },
+        { q: "After coming, where did the poor Abu Hurairah stay?", a: "In the mosque", wrong: ["In the market", "In Quba", "In a palm garden"], source: siyar(2, 590, "Abu Hurairah", "Adh-Dhahabi: four years is more correct, for from the conquest of Khaybar to his death ﷺ was four years and some nights. Abu Hurairah went hungry and in need, and he kept to the mosque.", "ولزم المسجد"), why: "He went hungry and in need and kept to the mosque." },
+        { q: "Abu Hurairah was with the Prophet ﷺ for more than ten years.", tf: false, why: "From Khaybar to his death ﷺ was about four years." }
       ]
     },
     {
@@ -258,6 +346,36 @@ const ABU_HURAIRAH: DeepUnit = {
       ]
     },
     {
+      slug: "fainting",
+      title: "Fainting from hunger",
+      line: "Hunger made him fall between the minbar and Aishah's room.",
+      facts: ["People thought he had lost his mind", "It was only hunger", "Years later he wore linen"],
+      source: hadith("bukhari", "7324", "Muhammad ibn Sirin", "Sahih", "Ibn Sirin: we were with Abu Hurairah in two linen garments. He wiped his nose on one and said: well done, Abu Hurairah wipes his nose on linen! I remember falling down between the minbar of the Messenger of Allah ﷺ and Aishah's room, and a passer-by would put his foot on my neck thinking I was mad. I was not mad; it was nothing but hunger.", "I suffered nothing but hunger"),
+      difficulty: 2,
+      questions: [
+        { q: "Where would Abu Hurairah fall down from hunger?", a: "Between the minbar and Aishah's room", wrong: ["At the gate of Madinah", "In the market", "By the well of Rumah"], source: hadith("bukhari", "7324", "Muhammad ibn Sirin", "Sahih", "Ibn Sirin: we were with Abu Hurairah in two linen garments. He wiped his nose on one and said: well done, Abu Hurairah wipes his nose on linen! I remember falling down between the minbar of the Messenger of Allah ﷺ and Aishah's room, and a passer-by would put his foot on my neck thinking I was mad. I was not mad; it was nothing but hunger.", "between the pulpit of Allah"), why: "He fell between the minbar and Aishah's room." },
+        { q: "What did passers-by think was wrong with him?", a: "That he was mad", wrong: ["That he was asleep", "That he was sick with fever", "That he was praying"], source: hadith("bukhari", "7324", "Muhammad ibn Sirin", "Sahih", "Ibn Sirin: we were with Abu Hurairah in two linen garments. He wiped his nose on one and said: well done, Abu Hurairah wipes his nose on linen! I remember falling down between the minbar of the Messenger of Allah ﷺ and Aishah's room, and a passer-by would put his foot on my neck thinking I was mad. I was not mad; it was nothing but hunger.", "considering me a mad man"), why: "They put a foot on his neck, thinking him mad." },
+        { q: "What was really wrong with him?", a: "Hunger", wrong: ["Fever", "Sorrow", "A wound"], why: "He said: I had no madness; it was nothing but hunger." },
+        { q: "Years later, what was Abu Hurairah wearing when he told it?", a: "Linen", wrong: ["Wool", "Silk", "Leather"], source: hadith("bukhari", "7324", "Muhammad ibn Sirin", "Sahih", "Ibn Sirin: we were with Abu Hurairah in two linen garments. He wiped his nose on one and said: well done, Abu Hurairah wipes his nose on linen! I remember falling down between the minbar of the Messenger of Allah ﷺ and Aishah's room, and a passer-by would put his foot on my neck thinking I was mad. I was not mad; it was nothing but hunger.", "two linen garments"), why: "He was wearing two linen garments." },
+        { q: "Ibn Sirin was the one who heard Abu Hurairah tell it.", tf: true, why: "Muhammad ibn Sirin said: we were with Abu Hurairah." }
+      ]
+    },
+    {
+      slug: "two-dates",
+      title: "A date kept for his mother",
+      line: "Given two dates, he saved one for his mother.",
+      facts: ["The Prophet ﷺ gave each man two dates", "Two dates with water for the day", "He ﷺ gave him two more for her"],
+      source: siyar(2, 592, "Abu Hurairah", "Abu Hurairah: I went out one day from hunger and found others who had gone out for the same. We went in to the Messenger of Allah ﷺ. He called for a plate of dates and gave each of us two dates, and said: eat these two dates and drink water after them, for they will be enough for you this day. I ate one and put the other away. He said: Abu Hurairah, why did you keep it?", "فأعطى كل رجل منا تمرتين"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did Abu Hurairah and the others go out that day?", a: "Hunger", wrong: ["A battle", "A funeral", "A wedding"], source: siyar(2, 592, "Abu Hurairah", "Abu Hurairah: I went out one day from hunger and found others who had gone out for the same. We went in to the Messenger of Allah ﷺ. He called for a plate of dates and gave each of us two dates, and said: eat these two dates and drink water after them, for they will be enough for you this day. I ate one and put the other away. He said: Abu Hurairah, why did you keep it?", "ما أخرجنا إلا الجوع"), why: "They said: nothing brought us out but hunger." },
+        { q: "How many dates did he ﷺ give each man?", a: "Two", wrong: ["One", "Seven", "Ten"], why: "He gave each of us two dates." },
+        { q: "What did he ﷺ tell them to drink with the dates?", a: "Water", wrong: ["Milk", "Honey", "Nabidh"], source: siyar(2, 592, "Abu Hurairah", "Abu Hurairah: I went out one day from hunger and found others who had gone out for the same. We went in to the Messenger of Allah ﷺ. He called for a plate of dates and gave each of us two dates, and said: eat these two dates and drink water after them, for they will be enough for you this day. I ate one and put the other away. He said: Abu Hurairah, why did you keep it?", "واشربوا عليهما من الماء"), why: "Eat these two dates and drink water after them." },
+        { q: "For whom did Abu Hurairah keep one date?", a: "His mother", wrong: ["His wife", "A poor man", "His servant"], source: siyar(2, 593, "Abu Hurairah", "Abu Hurairah said: I kept it for my mother. He ﷺ said: eat it, and we will give you two dates for her. At-Tufawi: I stayed with Abu Hurairah in Madinah six months, and I saw none of the Companions of the Messenger of Allah ﷺ more hard-working or more caring for a guest than Abu Hurairah.", "قلت: لأمي"), why: "He said: I kept it for my mother." },
+        { q: "The Prophet ﷺ told him to eat it and promised two more for his mother.", tf: true, source: siyar(2, 593, "Abu Hurairah", "Abu Hurairah said: I kept it for my mother. He ﷺ said: eat it, and we will give you two dates for her. At-Tufawi: I stayed with Abu Hurairah in Madinah six months, and I saw none of the Companions of the Messenger of Allah ﷺ more hard-working or more caring for a guest than Abu Hurairah.", "كلها، فسنعطيك لها تمرتين"), why: "He said: eat it, and we will give you two dates for her." }
+      ]
+    },
+    {
       slug: "never-forgot",
       title: "He never forgot",
       line: "Abu Hurairah spread his cloak, and after that he never forgot.",
@@ -268,19 +386,6 @@ const ABU_HURAIRAH: DeepUnit = {
         { q: "What was Abu Hurairah's problem?", a: "He forgot the hadith he heard", wrong: ["He could not read", "He had no clothes", "He lived too far"], why: "He told the Prophet ﷺ he forgot them." },
         { q: "What did the Prophet ﷺ tell him to spread?", a: "His cloak", wrong: ["His hands", "A prayer mat", "A scroll"], why: "Then he told him to wrap it around himself." },
         { q: "After that day, Abu Hurairah never forgot anything.", tf: true, why: "After that I never forgot any thing." }
-      ]
-    },
-    {
-      slug: "why-so-many",
-      title: "Why so many hadith?",
-      line: "Others traded and farmed; he stayed by the Prophet ﷺ.",
-      facts: ["The Muhajirun were busy in the markets.", "The Ansar were busy with their farms.", "He was happy with just enough food to fill his stomach."],
-      source: hadith("bukhari", "118", "Abu Hurairah", "Sahih", "People say Abu Hurairah narrates a lot. Were it not for two ayahs (2:159-160) I would not narrate a single hadith. My brothers were busy in the markets and the farms, while I stayed with the Prophet ﷺ, content with what filled my stomach.", "contented with what will fill my stomach"),
-      difficulty: 3,
-      questions: [
-        { q: "Why do we have so many hadith from Abu Hurairah?", a: "He stayed close to the Prophet ﷺ", wrong: ["He wrote books", "He lived in Makkah", "He was a king"], why: "He was there when others were busy." },
-        { q: "What kept the Ansar busy?", a: "Their farms", wrong: ["The market", "Travel", "Poetry"], why: "And the Muhajirun were busy trading." },
-        { q: "Ayahs of the Quran warn against hiding knowledge.", tf: true, why: "Abu Hurairah said those ayahs (2:159-160) made him narrate." }
       ]
     },
     {
@@ -308,6 +413,331 @@ const ABU_HURAIRAH: DeepUnit = {
         { q: "Which prayer did he pray in the late morning?", a: "Duha", wrong: ["Tahajjud", "Eid", "Janazah"], why: "The Duha prayer was one of the three." },
         { q: "When did he pray witr?", a: "Before sleeping", wrong: ["After Fajr", "Only in Ramadan", "At noon"], why: "Witr before sleeping." },
         { q: "Abu Hurairah stopped these deeds when he grew old.", tf: false, why: "He said he would not leave them until he died." }
+      ]
+    },
+    {
+      slug: "the-host",
+      title: "The best of hosts",
+      line: "A guest stayed six months and never saw a better host.",
+      facts: ["At-Tufawi stayed with him in Madinah", "None worked harder in worship", "None cared more for a guest"],
+      source: siyar(2, 593, "Abu Hurairah", "Abu Hurairah said: I kept it for my mother. He ﷺ said: eat it, and we will give you two dates for her. At-Tufawi: I stayed with Abu Hurairah in Madinah six months, and I saw none of the Companions of the Messenger of Allah ﷺ more hard-working or more caring for a guest than Abu Hurairah.", "نزلت على أبي هريرة بالمدينة ستة أشهر"),
+      difficulty: 2,
+      questions: [
+        { q: "How long did at-Tufawi stay as Abu Hurairah's guest?", a: "Six months", wrong: ["Three days", "One week", "Two years"], why: "He said: I stayed with Abu Hurairah in Madinah six months." },
+        { q: "At-Tufawi: none of the Companions was more caring toward whom?", a: "A guest", wrong: ["An orphan", "A soldier", "A ruler"], source: siyar(2, 594, "Abu Hurairah", "At-Tufawi: none of the Companions was more hard-working, or more caring for a guest, than Abu Hurairah.", "أقوم على ضيف من أبي هريرة"), why: "None was more caring for a guest than Abu Hurairah." },
+        { q: "At-Tufawi saw no Companion more hard-working than Abu Hurairah.", tf: true, source: siyar(2, 593, "Abu Hurairah", "Abu Hurairah said: I kept it for my mother. He ﷺ said: eat it, and we will give you two dates for her. At-Tufawi: I stayed with Abu Hurairah in Madinah six months, and I saw none of the Companions of the Messenger of Allah ﷺ more hard-working or more caring for a guest than Abu Hurairah.", "رجلا أشد تشميرا"), why: "He saw none more hard-working or more caring for a guest." }
+      ]
+    },
+    {
+      slug: "night-in-thirds",
+      title: "The night in three parts",
+      line: "He, his wife and his servant shared the night in prayer.",
+      facts: ["Each prayed a third, then woke the next", "Abu Uthman was his guest seven days", "He fasted three days each month"],
+      source: hadith("bukhari", "5441", "Abu Uthman an-Nahdi", "Sahih", "Abu Uthman: I was a guest of Abu Hurairah for seven days. He, his wife and his servant took turns through the night in thirds; each prayed, then woke the next. I heard him say: the Messenger of Allah ﷺ shared out dates, and I got seven, one of them a hard dried date.", "remain awake for one-third of the night by turns"),
+      difficulty: 2,
+      questions: [
+        { q: "How long was Abu Uthman an-Nahdi a guest of Abu Hurairah?", a: "Seven days", wrong: ["Three days", "A month", "A year"], source: hadith("bukhari", "5441", "Abu Uthman an-Nahdi", "Sahih", "Abu Uthman: I was a guest of Abu Hurairah for seven days. He, his wife and his servant took turns through the night in thirds; each prayed, then woke the next. I heard him say: the Messenger of Allah ﷺ shared out dates, and I got seven, one of them a hard dried date.", "I was a guest of Abu Huraira for seven days"), why: "He said: I was a guest of Abu Hurairah for seven days." },
+        { q: "Into how many parts did the household divide the night?", a: "Three", wrong: ["Two", "Four", "Seven"], why: "They took the night by turns in thirds." },
+        { q: "Who shared the night prayer with Abu Hurairah?", a: "His wife and his servant", wrong: ["His sons", "The people of the Suffah", "His mother"], source: hadith("bukhari", "5441", "Abu Uthman an-Nahdi", "Sahih", "Abu Uthman: I was a guest of Abu Hurairah for seven days. He, his wife and his servant took turns through the night in thirds; each prayed, then woke the next. I heard him say: the Messenger of Allah ﷺ shared out dates, and I got seven, one of them a hard dried date.", "Abu Huraira, his wife and his slave"), why: "Abu Hurairah, his wife and his servant took turns." },
+        { q: "Asked how he fasted, what did Abu Hurairah say?", a: "Three days from the start of each month", wrong: ["Every other day", "Only in Ramadan", "The whole of Sha'ban"], source: siyar(2, 609, "Abu Hurairah", "Abu Uthman an-Nahdi: I was a guest of Abu Hurairah seven days. He, his wife and his servant took the night in thirds: one prayed, then woke the next. I asked: how do you fast? He said: I fast three days from the start of each month.", "أصوم من أول الشهر ثلاثا"), why: "He said: I fast three days from the start of the month." },
+        { q: "Shurahbil says Abu Hurairah fasted Monday and Thursday.", tf: true, source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "كان يصوم الاثنين والخميس"), why: "Abu Hurairah used to fast Monday and Thursday." }
+      ]
+    },
+    {
+      slug: "twelve-thousand",
+      title: "Twelve thousand glorifications",
+      line: "Each day he glorified Allah twelve thousand times.",
+      facts: ["Ikrimah reports it", "He said subhan Allah through the day", "Dhikr was part of his day"],
+      source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "يسبح كل يوم اثني عشر ألف تسبيحة"),
+      difficulty: 2,
+      questions: [
+        { q: "Ikrimah: how many times a day did Abu Hurairah glorify Allah?", a: "Twelve thousand", wrong: ["One hundred", "One thousand", "Thirty-three"], why: "He glorified Allah twelve thousand times each day." },
+        { q: "Who reports Abu Hurairah's daily glorification?", a: "Ikrimah", wrong: ["Ibn Sirin", "Al-Hasan", "Ata"], why: "Ikrimah: Abu Hurairah glorified Allah twelve thousand times a day." },
+        { q: "Abu Hurairah glorified Allah only on Fridays.", tf: false, why: "Ikrimah says he did it every day." }
+      ]
+    },
+    {
+      slug: "busrah",
+      title: "The hired man and Busrah",
+      line: "He once worked for Busrah; later Allah made her his wife.",
+      facts: ["He drove for them when they rode", "He served them when they stopped", "At night he said Allahu akbar in thanks"],
+      source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "فزوجنيها الله، فهي امرأتي"),
+      difficulty: 3,
+      questions: [
+        { q: "Mudarib heard a man saying takbir at night. Who was it?", a: "Abu Hurairah", wrong: ["Bilal", "Abu Dharr", "Salman"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "قال: أبو هريرة"), why: "He asked who it was, and he said: Abu Hurairah." },
+        { q: "Why was Abu Hurairah saying Allahu akbar that night?", a: "To give thanks", wrong: ["To call the adhan", "To scare a wolf", "To start a battle"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "قال: شكر"), why: "Asked what the takbir was, he said: thanks." },
+        { q: "What did he once work for Busrah bint Ghazwan for?", a: "His food and turns riding", wrong: ["A bag of gold", "A share of land", "A sword"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "بعقبة رجلي، وطعام بطني"), why: "He worked for her for his food and his turns on the mount." },
+        { q: "What did Abu Hurairah do when Busrah's people stopped?", a: "Served them", wrong: ["Slept", "Went hunting", "Sold their goods"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "وإذا نزلوا خدمتهم"), why: "When they rode he drove for them, and when they stopped he served them." },
+        { q: "Allah later married Busrah bint Ghazwan to Abu Hurairah.", tf: true, why: "He said: then Allah married me to her, and she is my wife." }
+      ]
+    },
+    {
+      slug: "why-so-many",
+      title: "Why so many hadith?",
+      line: "Others traded and farmed; he stayed by the Prophet ﷺ.",
+      facts: ["The Muhajirun were busy in the markets.", "The Ansar were busy with their farms.", "He was happy with just enough food to fill his stomach."],
+      source: hadith("bukhari", "118", "Abu Hurairah", "Sahih", "People say Abu Hurairah narrates a lot. Were it not for two ayahs (2:159-160) I would not narrate a single hadith. My brothers were busy in the markets and the farms, while I stayed with the Prophet ﷺ, content with what filled my stomach.", "contented with what will fill my stomach"),
+      difficulty: 3,
+      questions: [
+        { q: "Why do we have so many hadith from Abu Hurairah?", a: "He stayed close to the Prophet ﷺ", wrong: ["He wrote books", "He lived in Makkah", "He was a king"], why: "He was there when others were busy." },
+        { q: "What kept the Ansar busy?", a: "Their farms", wrong: ["The market", "Travel", "Poetry"], why: "And the Muhajirun were busy trading." },
+        { q: "Ayahs of the Quran warn against hiding knowledge.", tf: true, why: "Abu Hurairah said those ayahs (2:159-160) made him narrate." }
+      ]
+    },
+    {
+      slug: "the-qirat",
+      title: "Aishah confirms the qirat",
+      line: "Questioned on a hadith, he took Ibn Umar to Aishah.",
+      facts: ["Whoever follows a funeral has a qirat", "Aishah said: by Allah, yes", "Ibn Umar praised him after"],
+      source: siyar(2, 616, "Abu Hurairah", "Ibn Umar passed Abu Hurairah as he was narrating: whoever follows a funeral has a qirat. He said: look at what you narrate from the Messenger of Allah ﷺ. Abu Hurairah stood, took him by the hand to Aishah, and asked her: by Allah, did you hear the Messenger of Allah ﷺ say: whoever follows a funeral? She said: by Allah, yes.", "فقالت: اللهم نعم"),
+      difficulty: 3,
+      questions: [
+        { q: "Which hadith did Ibn Umar question?", a: "Whoever follows a funeral has a qirat", wrong: ["Whoever fasts Ramadan is forgiven", "Prayer is the key of Paradise", "Smiling is charity"], source: siyar(2, 616, "Abu Hurairah", "Ibn Umar passed Abu Hurairah as he was narrating: whoever follows a funeral has a qirat. He said: look at what you narrate from the Messenger of Allah ﷺ. Abu Hurairah stood, took him by the hand to Aishah, and asked her: by Allah, did you hear the Messenger of Allah ﷺ say: whoever follows a funeral? She said: by Allah, yes.", "من تبع جنازة، فله قيراط"), why: "Abu Hurairah was narrating: whoever follows a funeral has a qirat." },
+        { q: "To whom did Abu Hurairah take Ibn Umar?", a: "Aishah", wrong: ["Umar", "Ali", "Hafsah"], source: siyar(2, 616, "Abu Hurairah", "Ibn Umar passed Abu Hurairah as he was narrating: whoever follows a funeral has a qirat. He said: look at what you narrate from the Messenger of Allah ﷺ. Abu Hurairah stood, took him by the hand to Aishah, and asked her: by Allah, did you hear the Messenger of Allah ﷺ say: whoever follows a funeral? She said: by Allah, yes.", "فأخذ بيده إلى عائشة"), why: "He took him by the hand to Aishah." },
+        { q: "What did Aishah answer?", a: "By Allah, yes", wrong: ["I do not know", "Ask Umar", "No, never"], why: "She said: by Allah, yes." },
+        { q: "What did Abu Hurairah seek from the Prophet ﷺ instead of trade?", a: "A word to learn or a bite to eat", wrong: ["A post to govern", "A share of spoils", "A horse to ride"], source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "كلمة يعلمنيها، أو أكلة يطعمنيها"), why: "He sought a word he would teach me or a bite he would feed me." },
+        { q: "Afterwards, Ibn Umar said Abu Hurairah stayed closest to the Prophet ﷺ.", tf: true, source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "كنت ألزمنا لرسول الله"), why: "Ibn Umar: you stayed closest of us and knew his hadith best." }
+      ]
+    },
+    {
+      slug: "talhah-speaks",
+      title: "Talhah vouches for him",
+      line: "Talhah said: he heard what we did not hear.",
+      facts: ["We had houses, flocks and work", "He was a guest at the Prophet's ﷺ door", "Abu Ayyub narrated from him too"],
+      source: siyar(2, 606, "Abu Hurairah", "Talhah ibn Ubaydullah was asked whether Abu Hurairah knew more of the hadith than them. He said: that he heard what we did not hear, I do not doubt. We were people of houses, flocks and work, and came to the Messenger of Allah ﷺ at the two ends of the day. He was a poor man, a guest at the door of the Messenger of Allah ﷺ, his hand with his hand. Ash'ath's father found Abu Ayyub in Madinah narrating from Abu Hurairah from the Prophet ﷺ, and Abu Ayyub said: he has heard.", "أما أن يكون سمع ما لم نسمع، فلا أشك"),
+      difficulty: 3,
+      questions: [
+        { q: "Which Companion was asked if Abu Hurairah knew more than them?", a: "Talhah ibn Ubaydullah", wrong: ["Az-Zubayr", "Sa'd", "Abd ar-Rahman ibn Awf"], source: siyar(2, 605, "Abu Hurairah", "A man came to Talhah ibn Ubaydullah and asked whether Abu Hurairah knew the hadith better than them.", "جاء رجل إلى طلحة بن عبيد الله"), why: "A man came to Talhah ibn Ubaydullah and asked him." },
+        { q: "What did Talhah say had kept them busy?", a: "Houses, flocks and work", wrong: ["Wars and journeys", "Poems and markets", "Farms in Sham"], source: siyar(2, 606, "Abu Hurairah", "Talhah ibn Ubaydullah was asked whether Abu Hurairah knew more of the hadith than them. He said: that he heard what we did not hear, I do not doubt. We were people of houses, flocks and work, and came to the Messenger of Allah ﷺ at the two ends of the day. He was a poor man, a guest at the door of the Messenger of Allah ﷺ, his hand with his hand. Ash'ath's father found Abu Ayyub in Madinah narrating from Abu Hurairah from the Prophet ﷺ, and Abu Ayyub said: he has heard.", "إنا كنا أهل بيوتات وغنم وعمل"), why: "We were people of houses, flocks and work." },
+        { q: "When did Talhah and others come to the Prophet ﷺ?", a: "At the two ends of the day", wrong: ["Only on Fridays", "Only at night", "Once a month"], source: siyar(2, 606, "Abu Hurairah", "Talhah ibn Ubaydullah was asked whether Abu Hurairah knew more of the hadith than them. He said: that he heard what we did not hear, I do not doubt. We were people of houses, flocks and work, and came to the Messenger of Allah ﷺ at the two ends of the day. He was a poor man, a guest at the door of the Messenger of Allah ﷺ, his hand with his hand. Ash'ath's father found Abu Ayyub in Madinah narrating from Abu Hurairah from the Prophet ﷺ, and Abu Ayyub said: he has heard.", "طرفي النهار"), why: "We came to him at the two ends of the day." },
+        { q: "Which Companion narrated in Madinah from Abu Hurairah?", a: "Abu Ayyub", wrong: ["Abu Bakr", "Umar", "Bilal"], source: siyar(2, 606, "Abu Hurairah", "Talhah ibn Ubaydullah was asked whether Abu Hurairah knew more of the hadith than them. He said: that he heard what we did not hear, I do not doubt. We were people of houses, flocks and work, and came to the Messenger of Allah ﷺ at the two ends of the day. He was a poor man, a guest at the door of the Messenger of Allah ﷺ, his hand with his hand. Ash'ath's father found Abu Ayyub in Madinah narrating from Abu Hurairah from the Prophet ﷺ, and Abu Ayyub said: he has heard.", "فإذا أبو أيوب يحدث عن أبي هريرة"), why: "Abu Ayyub was narrating from Abu Hurairah from the Prophet ﷺ." },
+        { q: "Talhah said Abu Hurairah was a guest at the door of the Prophet ﷺ.", tf: true, source: siyar(2, 606, "Abu Hurairah", "Talhah ibn Ubaydullah was asked whether Abu Hurairah knew more of the hadith than them. He said: that he heard what we did not hear, I do not doubt. We were people of houses, flocks and work, and came to the Messenger of Allah ﷺ at the two ends of the day. He was a poor man, a guest at the door of the Messenger of Allah ﷺ, his hand with his hand. Ash'ath's father found Abu Ayyub in Madinah narrating from Abu Hurairah from the Prophet ﷺ, and Abu Ayyub said: he has heard.", "ضيفا على باب رسول الله"), why: "He was a poor man, a guest at the door of the Messenger ﷺ." }
+      ]
+    },
+    {
+      slug: "the-elders",
+      title: "Among the elder Companions",
+      line: "Elders forgot hadith he told, then came to remember them.",
+      facts: ["Some ten elder Companions sat with him", "This happened again and again", "Muhammad ibn Umarah saw it"],
+      source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "فعرفت يومئذ أنه أحفظ الناس"),
+      difficulty: 3,
+      questions: [
+        { q: "About how many elder Companions sat with Abu Hurairah?", a: "Some ten", wrong: ["Two", "Fifty", "A hundred"], source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "بضعة عشر رجلا"), why: "There were some ten-odd elder Companions." },
+        { q: "When some did not know his hadith, what happened?", a: "They went over it and remembered", wrong: ["They left angrily", "They wrote to Umar", "They told him to stop"], source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "ثم يتراجعون فيه، فيعرفه بعضهم"), why: "They went over it until some of them knew it." },
+        { q: "What did Muhammad ibn Umarah learn that day?", a: "He was the best memorizer", wrong: ["He was the oldest", "He was the richest", "He was a poet"], why: "I knew that day he was the best memorizer of the Messenger's ﷺ words." },
+        { q: "The elders forgot and remembered only once that day.", tf: false, source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "حتى فعل ذلك مرارا"), why: "He did that again and again." }
+      ]
+    },
+    {
+      slug: "bahrain",
+      title: "Governor of Bahrain",
+      line: "Umar made him governor of Bahrain and checked his wealth.",
+      facts: ["He came back with ten thousand", "It came from horses, servants and gifts", "They checked and found it true"],
+      source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "استعمل أبا هريرة على البحرين"),
+      difficulty: 3,
+      questions: [
+        { q: "Which land did Umar make Abu Hurairah governor of?", a: "Bahrain", wrong: ["Yemen", "Egypt", "Kufa"], why: "Umar made Abu Hurairah governor of Bahrain." },
+        { q: "How much did Abu Hurairah bring back from Bahrain?", a: "Ten thousand", wrong: ["One thousand", "A hundred thousand", "Nothing"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "فقدم بعشرة آلاف"), why: "He came back with ten thousand." },
+        { q: "Where did he say his wealth came from?", a: "Horses that bred, servants' earnings and gifts", wrong: ["The zakat of Bahrain", "A treasure he found", "Selling his house"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "خيل نتجت، وغلة رقيق لي، وأعطية تتابعت"), why: "Horses that bred, earnings of my servants, and gifts one after another." },
+        { q: "How did Abu Hurairah sum up being governor, to Umar?", a: "Sent unwilling, removed when he loved it", wrong: ["Easy and sweet", "A burden he never felt", "Better than the Suffah"], source: siyar(2, 617, "Abu Hurairah", "Abu Hurairah said: planting palm saplings and trading in the markets did not keep me from the Messenger of Allah ﷺ. I only sought a word he would teach me or a bite he would feed me. Ibn Umar said: you stayed closest of us to the Messenger of Allah ﷺ and knew his hadith best. Muhammad ibn Umarah sat in a gathering with Abu Hurairah and some ten elder Companions. Abu Hurairah told them a hadith and some did not know it, then they went over it until they knew it, again and again. He said: I knew that day that he was the best memorizer of the Messenger of Allah ﷺ. Umar asked Abu Hurairah: how did you find being governor? He said: you sent me while I was unwilling,", "بعثتني وأنا كاره"), why: "He said: you sent me unwilling, and removed me when I had come to love it." },
+        { q: "When they looked into his wealth, they found it as he said.", tf: true, source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "فنظروا، فوجدوه كما قال"), why: "They looked and found it as he said." }
+      ]
+    },
+    {
+      slug: "five-fears",
+      title: "Five things he feared",
+      line: "Asked to govern again, he refused for five fears.",
+      facts: ["Umar reminded him of Yusuf", "He said: Yusuf was a prophet", "He feared for his knowledge and honor"],
+      source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "أخشى أن أقول بغير علم"),
+      difficulty: 4,
+      questions: [
+        { q: "When Umar called him to govern again, what did he do?", a: "He refused", wrong: ["He agreed at once", "He asked for Kufa", "He sent his son"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "دعاه عمر ليوليه، فأبى"), why: "Umar called him to govern again, and he refused." },
+        { q: "Which prophet did Umar say had asked for a post?", a: "Yusuf", wrong: ["Musa", "Dawud", "Sulayman"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "يوسف -عليه السلام-"), why: "Umar said: one better than you asked for a post, Yusuf." },
+        { q: "What was the first thing Abu Hurairah feared?", a: "Speaking without knowledge", wrong: ["Getting rich", "Growing old", "Losing his memory"], why: "He said: I fear to speak without knowledge." },
+        { q: "What did he fear in judging?", a: "Judging without forbearance", wrong: ["Judging too slowly", "Judging the rich", "Judging in Arabic"], source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "وأقضي بغير حلم"), why: "He feared to judge without forbearance." },
+        { q: "He also feared his honor being insulted.", tf: true, source: siyar(2, 612, "Abu Hurairah", "Mudarib ibn Hazn: I was riding at night when a man was saying Allahu akbar. It was Abu Hurairah. I asked: what is this takbir? He said: thanks. I used to work for Busrah bint Ghazwan for my food and turns riding. When they rode I drove for them, and when they stopped I served them. Then Allah married me to her, and she is my wife. Ibn Sirin: Umar made Abu Hurairah governor of Bahrain. He came back with ten thousand. Umar asked where it came from. He said: horses that bred, earnings of my servants, and gifts that came one after another. They looked and found it as he said. Later Umar called him to govern again and he refused, saying: I fear to speak without knowledge, to judge without forbearance, and that my back be struck, my wealth taken and my honor insulted.", "ويشتم عرضي"), why: "He feared his back struck, his wealth taken and his honor insulted." }
+      ]
+    },
+    {
+      slug: "the-warning",
+      title: "He began with a warning",
+      line: "He opened his hadith with: whoever lies about me...",
+      facts: ["Let him take his seat in the Fire", "The Prophet ﷺ warned of lying on purpose", "Kulayb heard him"],
+      source: siyar(2, 603, "Abu Hurairah", "Kulayb heard Abu Hurairah, who used to begin his hadith by saying: the Messenger of Allah ﷺ said: whoever lies about me on purpose, let him take his seat in the Fire.", "وكان يبتدئ حديثه بأن يقول"),
+      difficulty: 2,
+      questions: [
+        { q: "How did Abu Hurairah begin his hadith?", a: "With the warning against lying", wrong: ["With a poem", "With his family line", "With a joke"], why: "He would begin: whoever lies about me on purpose, let him take his seat in the Fire." },
+        { q: "Whoever lies about the Prophet ﷺ on purpose takes his seat where?", a: "In the Fire", wrong: ["In the back row", "Outside the mosque", "Far from the ruler"], source: siyar(2, 603, "Abu Hurairah", "Kulayb heard Abu Hurairah, who used to begin his hadith by saying: the Messenger of Allah ﷺ said: whoever lies about me on purpose, let him take his seat in the Fire.", "فليتبوأ مقعده من النار"), why: "Let him take his seat in the Fire." },
+        { q: "Kulayb heard Abu Hurairah start with the warning.", tf: true, why: "Kulayb heard Abu Hurairah begin his hadith so." }
+      ]
+    },
+    {
+      slug: "best-memorizer",
+      title: "The best memorizer of his time",
+      line: "Ash-Shafi'i: the best memorizer of hadith in his time.",
+      facts: ["He knew none who remembered more", "Eight hundred or more learned from him", "His hadith reached the whole Ummah"],
+      source: siyar(2, 599, "Abu Hurairah", "Ash-Shafi'i: Abu Hurairah was the best memorizer of all who narrated hadith in his time. Abdullah ibn Shaqiq: Abu Hurairah said: I know of no one among the Companions of the Messenger of Allah ﷺ who remembers his hadith better than I do.", "أبو هريرة أحفظ من روى الحديث في دهره"),
+      difficulty: 3,
+      questions: [
+        { q: "Which imam called Abu Hurairah the best memorizer of his time?", a: "Ash-Shafi'i", wrong: ["Malik", "Abu Hanifah", "Ahmad"], why: "Ash-Shafi'i: Abu Hurairah was the best memorizer of all who narrated in his time." },
+        { q: "Al-Bukhari: how many people narrated from Abu Hurairah?", a: "Eight hundred or more", wrong: ["About fifty", "About a hundred", "Ten thousand"], source: siyar(2, 586, "Abu Hurairah", "Al-Bukhari: eight hundred or more narrated from him. Others say he came and became Muslim at the start of the year seven, the year of Khaybar.", "روى عنه ثمان مائة أو أكثر"), why: "Al-Bukhari: eight hundred or more narrated from him." },
+        { q: "Abu Hurairah said he knew none who remembered the hadith better than him.", tf: true, source: siyar(2, 599, "Abu Hurairah", "Ash-Shafi'i: Abu Hurairah was the best memorizer of all who narrated hadith in his time. Abdullah ibn Shaqiq: Abu Hurairah said: I know of no one among the Companions of the Messenger of Allah ﷺ who remembers his hadith better than I do.", "أحفظ لحديثه مني"), why: "He said: I know of none of the Companions who remembers his hadith better than I." }
+      ]
+    },
+    {
+      slug: "hard-question",
+      title: "A hard question at Aishah's",
+      line: "Ibn Abbas said: answer him, Abu Hurairah.",
+      facts: ["They were at Aishah's house", "Ibn Abbas called it a hard question", "Ibn Abbas then said the same"],
+      source: siyar(2, 607, "Abu Hurairah", "A man asked about one who divorced three times before the marriage was lived. He was sent to Abu Hurairah and Ibn Abbas, who were with Aishah. Ibn Abbas said to Abu Hurairah: give him the answer, Abu Hurairah, for a hard question has come to you. He answered, and Ibn Abbas said the same.", "أفته يا أبا هريرة، فقد جاءتك معضلة"),
+      difficulty: 3,
+      questions: [
+        { q: "Where were Abu Hurairah and Ibn Abbas when the man came?", a: "With Aishah", wrong: ["In the market", "At Quba", "In Bahrain"], source: siyar(2, 607, "Abu Hurairah", "A man asked about one who divorced three times before the marriage was lived. He was sent to Abu Hurairah and Ibn Abbas, who were with Aishah. Ibn Abbas said to Abu Hurairah: give him the answer, Abu Hurairah, for a hard question has come to you. He answered, and Ibn Abbas said the same.", "وكانا عند عائشة"), why: "They were with Aishah." },
+        { q: "Whom did Ibn Abbas ask to answer first?", a: "Abu Hurairah", wrong: ["Aishah", "Ibn Umar", "The man himself"], why: "Ibn Abbas said: give him the answer, Abu Hurairah." },
+        { q: "After Abu Hurairah answered, Ibn Abbas said the same.", tf: true, source: siyar(2, 607, "Abu Hurairah", "A man asked about one who divorced three times before the marriage was lived. He was sent to Abu Hurairah and Ibn Abbas, who were with Aishah. Ibn Abbas said to Abu Hurairah: give him the answer, Abu Hurairah, for a hard question has come to you. He answered, and Ibn Abbas said the same.", "وقال ابن عباس مثله"), why: "Ibn Abbas said the like of it." }
+      ]
+    },
+    {
+      slug: "the-test",
+      title: "Tested after a year",
+      line: "A year later he told the same hadith, word for word.",
+      facts: ["A scribe wrote behind the couch", "A year later he was asked again", "Nothing added and nothing missing"],
+      source: siyar(2, 598, "Abu Hurairah", "Abu az-Zu'ayzi'ah, the scribe of Marwan: Marwan sent for Abu Hurairah and began asking him, and sat me behind the couch writing. At the end of the year he called him again, seated him behind a curtain, and asked him about what was written. He added nothing and left nothing out, and put nothing before or after. Adh-Dhahabi: this is how memory should be.", "فما زاد ولا نقص"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the scribe sit while writing Abu Hurairah's words?", a: "Behind the couch", wrong: ["On the roof", "In the market", "Beside the door"], source: siyar(2, 598, "Abu Hurairah", "Abu az-Zu'ayzi'ah, the scribe of Marwan: Marwan sent for Abu Hurairah and began asking him, and sat me behind the couch writing. At the end of the year he called him again, seated him behind a curtain, and asked him about what was written. He added nothing and left nothing out, and put nothing before or after. Adh-Dhahabi: this is how memory should be.", "وأجلسني خلف السرير"), why: "He sat me behind the couch, writing." },
+        { q: "How long until Abu Hurairah was asked again?", a: "A year", wrong: ["A day", "A week", "Ten years"], source: siyar(2, 598, "Abu Hurairah", "Abu az-Zu'ayzi'ah, the scribe of Marwan: Marwan sent for Abu Hurairah and began asking him, and sat me behind the couch writing. At the end of the year he called him again, seated him behind a curtain, and asked him about what was written. He added nothing and left nothing out, and put nothing before or after. Adh-Dhahabi: this is how memory should be.", "حتى إذا كان رأس الحول"), why: "At the end of the year he called him again." },
+        { q: "What did Abu Hurairah add or leave out the second time?", a: "Nothing", wrong: ["One word", "Half of it", "The chains"], why: "He added nothing and left nothing out." },
+        { q: "What did adh-Dhahabi say of the test?", a: "This is how memory should be", wrong: ["The test was unfair", "He used a book", "Anyone could do it"], source: siyar(2, 598, "Abu Hurairah", "Abu az-Zu'ayzi'ah, the scribe of Marwan: Marwan sent for Abu Hurairah and began asking him, and sat me behind the couch writing. At the end of the year he called him again, seated him behind a curtain, and asked him about what was written. He added nothing and left nothing out, and put nothing before or after. Adh-Dhahabi: this is how memory should be.", "هكذا فليكن الحفظ"), why: "Adh-Dhahabi: this is how memory should be." },
+        { q: "The second time, he changed the order of the hadith.", tf: false, source: siyar(2, 598, "Abu Hurairah", "Abu az-Zu'ayzi'ah, the scribe of Marwan: Marwan sent for Abu Hurairah and began asking him, and sat me behind the couch writing. At the end of the year he called him again, seated him behind a curtain, and asked him about what was written. He added nothing and left nothing out, and put nothing before or after. Adh-Dhahabi: this is how memory should be.", "ولا قدم ولا أخر"), why: "He put nothing before or after." }
+      ]
+    },
+    {
+      slug: "make-way",
+      title: "Make way for the amir",
+      line: "Standing in as governor, he carried his own firewood.",
+      facts: ["He rode a donkey with a plain saddle-cloth", "He joked: the road! The amir has come", "He carried firewood through the market"],
+      source: siyar(2, 614, "Abu Hurairah", "Abu Rafi: when Abu Hurairah stood in for the governor of Madinah, he would ride a donkey with a simple saddle-cloth and a rope of palm fiber on its head, and when he met a man he would say: the road! The amir has come. Tha'labah: Abu Hurairah came through the market carrying a bundle of firewood, while he was the deputy, and said: make room on the road for the amir.", "أوسع الطريق للأمير"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Abu Hurairah ride while standing in as governor of Madinah?", a: "A donkey", wrong: ["A fine horse", "A camel litter", "A mule with silver"], source: siyar(2, 614, "Abu Hurairah", "Abu Rafi: when Abu Hurairah stood in for the governor of Madinah, he would ride a donkey with a simple saddle-cloth and a rope of palm fiber on its head, and when he met a man he would say: the road! The amir has come. Tha'labah: Abu Hurairah came through the market carrying a bundle of firewood, while he was the deputy, and said: make room on the road for the amir.", "فيركب حمارا ببرذعة"), why: "He rode a donkey with a simple saddle-cloth." },
+        { q: "What was on the donkey's head?", a: "A rope of palm fiber", wrong: ["A silver bridle", "A silk cloth", "A bell"], source: siyar(2, 614, "Abu Hurairah", "Abu Rafi: when Abu Hurairah stood in for the governor of Madinah, he would ride a donkey with a simple saddle-cloth and a rope of palm fiber on its head, and when he met a man he would say: the road! The amir has come. Tha'labah: Abu Hurairah came through the market carrying a bundle of firewood, while he was the deputy, and said: make room on the road for the amir.", "وفي رأسه خلبة من ليف"), why: "On its head was a rope of palm fiber." },
+        { q: "What did he carry through the market as deputy governor?", a: "A bundle of firewood", wrong: ["A bag of coins", "A jar of honey", "A sword"], source: siyar(2, 614, "Abu Hurairah", "Abu Rafi: when Abu Hurairah stood in for the governor of Madinah, he would ride a donkey with a simple saddle-cloth and a rope of palm fiber on its head, and when he met a man he would say: the road! The amir has come. Tha'labah: Abu Hurairah came through the market carrying a bundle of firewood, while he was the deputy, and said: make room on the road for the amir.", "يحمل حزمة حطب"), why: "He came through the market carrying a bundle of firewood." },
+        { q: "What did he call out with the firewood on his back?", a: "Make room for the amir", wrong: ["Buy my wood", "Help me, people", "Prayer is near"], why: "He said: make room on the road for the amir." },
+        { q: "Abu Hurairah rode out with guards as governor.", tf: false, why: "He rode a donkey with a palm-fiber rope and carried his own wood." }
+      ]
+    },
+    {
+      slug: "bread-at-last",
+      title: "Bread after dates and water",
+      line: "Filled with bread, he praised Allah for the days of hunger.",
+      facts: ["Three loaves with oil and salt", "Once his food was dates and water", "He told Humayd to care for his sheep"],
+      source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "الحمد لله الذي أشبعنا من الخبز"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was Abu Hurairah's land, where guests came to him?", a: "Al-Aqiq", wrong: ["Khaybar", "Ta'if", "Quba"], source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "في أرضه بالعقيق"), why: "Humayd sat with him on his land at al-Aqiq." },
+        { q: "What did his mother send out for the guests?", a: "Three loaves with oil and salt", wrong: ["A roasted sheep", "A bowl of milk", "Honey and butter"], source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "فوضعت ثلاثة أقراص في الصحفة"), why: "She put three loaves with some oil and salt on a dish." },
+        { q: "What were the two black things that were once his only food?", a: "Dates and water", wrong: ["Olives and bread", "Raisins and milk", "Barley and salt"], source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "الأسودين: التمر والماء"), why: "Our food was only the two black things: dates and water." },
+        { q: "Abu Hurairah said sheep are of the animals of what?", a: "Paradise", wrong: ["The desert", "The prophets", "The poor"], source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "فإنها من دواب الجنة"), why: "Be good to your sheep, for they are of the animals of Paradise." },
+        { q: "He told Humayd to keep his sheep's pen clean and pray near them.", tf: true, source: siyar(2, 610, "Abu Hurairah", "Shurahbil: Abu Hurairah used to fast Monday and Thursday. Ikrimah: Abu Hurairah glorified Allah twelve thousand times each day. Humayd ibn Malik: I sat with Abu Hurairah on his land at al-Aqiq when guests came. He sent me to his mother, who put three loaves with some oil and salt on a dish. When it was set before them, he said Allahu akbar and: praise be to Allah who filled us with bread after our food was only the two black things, dates and water. Then he said: nephew, be good to your sheep, wipe their noses, keep their pen clean and pray near them, for they are of the animals of Paradise.", "وأطب مراحها، وصل في ناحيتها"), why: "Keep their pen clean and pray near them." }
+      ]
+    },
+    {
+      slug: "morning-evening",
+      title: "When a funeral passed",
+      line: "Seeing a funeral, he said: we are coming after you.",
+      facts: ["Go in the morning, we go in the evening", "Al-Hasan reports it", "He kept death close in mind"],
+      source: siyar(2, 615, "Abu Hurairah", "Al-Hasan: when a funeral passed Abu Hurairah, he would say: go in the morning, for we are going in the evening; go in the evening, for we are going in the morning.", "اغدوا، فإنا رائحون"),
+      difficulty: 2,
+      questions: [
+        { q: "What would Abu Hurairah say when a funeral passed?", a: "Go now, we are going after you", wrong: ["Hurry, the sun is setting", "Hurry and bury him", "Who was he?"], why: "Go in the morning, for we are going in the evening." },
+        { q: "Who reports Abu Hurairah's words at a funeral?", a: "Al-Hasan", wrong: ["Ikrimah", "Ibn Sirin", "Ash-Sha'bi"], why: "Al-Hasan: when a funeral passed him, he would say so." },
+        { q: "His words reminded people that they too would follow soon.", tf: true, why: "Go in the evening, for we are going in the morning." }
+      ]
+    },
+    {
+      slug: "friday-minbar",
+      title: "Before the Friday khutbah",
+      line: "On Fridays he stood at the minbar telling hadith.",
+      facts: ["He held the two knobs of the minbar", "The truthful, the believed told us", "He sat when the imam came out"],
+      source: siyar(2, 623, "Abu Hurairah", "Muhammad ibn Zayd: I saw Abu Hurairah come out on Friday, hold the two knobs of the minbar standing, and say: Abu al-Qasim ﷺ, the truthful and the believed, told us. He kept narrating until he heard the door open for the imam to come out, then he sat.", "فيقبض على رمانتي المنبر قائما"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Hurairah hold on Fridays as he narrated?", a: "The two knobs of the minbar", wrong: ["His staff", "A book", "A bow"], why: "He held the two knobs of the minbar, standing." },
+        { q: "How did Abu Hurairah open his Friday narrating?", a: "Abu al-Qasim, the truthful, the believed, told us", wrong: ["O people of Madinah, listen", "I swear by my mother", "Write what I say"], source: siyar(2, 623, "Abu Hurairah", "Muhammad ibn Zayd: I saw Abu Hurairah come out on Friday, hold the two knobs of the minbar standing, and say: Abu al-Qasim ﷺ, the truthful and the believed, told us. He kept narrating until he heard the door open for the imam to come out, then he sat.", "حدثنا أبو القاسم -صلى الله عليه وسلم- الصادق المصدوق"), why: "He said: Abu al-Qasim ﷺ, the truthful, the believed, told us." },
+        { q: "When did Abu Hurairah stop and sit down?", a: "When the imam's door opened", wrong: ["At sunrise", "When the adhan of Asr came", "After one hour"], source: siyar(2, 623, "Abu Hurairah", "Muhammad ibn Zayd: I saw Abu Hurairah come out on Friday, hold the two knobs of the minbar standing, and say: Abu al-Qasim ﷺ, the truthful and the believed, told us. He kept narrating until he heard the door open for the imam to come out, then he sat.", "حتى يسمع فتح باب المقصورة لخروج الإمامة"), why: "He kept narrating until he heard the door open for the imam." },
+        { q: "Abu Hurairah gave the Friday khutbah himself every week.", tf: false, why: "He narrated before it and sat when the imam came out." }
+      ]
+    },
+    {
+      slug: "quran-teacher",
+      title: "Reader of the Quran",
+      line: "He read the Quran to Ubayy, and al-A'raj read to him.",
+      facts: ["His teacher in the Quran was Ubayy ibn Ka'b", "Al-A'raj and Abu Ja'far took from him", "A leader in Quran, Sunnah and fiqh"],
+      source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "وأنه قرأ على أبي بن كعب"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did Abu Hurairah read the Quran?", a: "Ubayy ibn Ka'b", wrong: ["Ibn Mas'ud", "Zayd ibn Thabit", "Mu'adh ibn Jabal"], why: "He read the Quran to Ubayy ibn Ka'b." },
+        { q: "Which reader of Madinah took the Quran from Abu Hurairah?", a: "Al-A'raj", wrong: ["Asim", "Hamzah", "Al-Kisa'i"], source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "أخذ عنه: الأعرج، وأبو جعفر"), why: "Al-A'raj, Abu Ja'far and a group took it from him." },
+        { q: "Adh-Dhahabi: in what was Abu Hurairah a leader?", a: "The Quran, the Sunnah and fiqh", wrong: ["Poetry and war", "Trade and farming", "Medicine and stars"], source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "فهو رأس في القرآن، وفي السنة، وفي الفقه"), why: "He was a leader in the Quran, the Sunnah and fiqh." },
+        { q: "Abu Hurairah knew only hadith and not the Quran.", tf: false, why: "He read the Quran to Ubayy and taught it to others." }
+      ]
+    },
+    {
+      slug: "last-tears",
+      title: "Tears for the long journey",
+      line: "Dying, he wept for his far journey and little provision.",
+      facts: ["Not for this world, he said", "The way down leads to Paradise or the Fire", "He did not know which it would be"],
+      source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "ولكن على بعد سفري، وقلة زادي"),
+      difficulty: 3,
+      questions: [
+        { q: "Abu Hurairah said he did not weep for what?", a: "This world", wrong: ["His sins", "His journey", "The Hereafter"], source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "ما أبكي على دنياكم هذه"), why: "He said: I do not weep for this world of yours." },
+        { q: "What two things made him weep in his last illness?", a: "A far journey and little provision", wrong: ["Debt and hunger", "His children and wife", "Pain and old age"], why: "He wept for how far my journey is and how little my provision." },
+        { q: "His slope's way down leads where, he said?", a: "To Paradise or the Fire", wrong: ["To Makkah or Madinah", "To his grave only", "To his family"], source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "ومهبطه على جنة أو نار"), why: "A slope whose way down leads to Paradise or the Fire." },
+        { q: "He said he was sure which way he would be taken.", tf: false, source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "فلا أدري أيهما يؤخذ بي"), why: "He said: I do not know which of the two I will be taken to." }
+      ]
+    },
+    {
+      slug: "love-to-meet",
+      title: "I love to meet You",
+      line: "His last dua: O Allah, I love to meet You.",
+      facts: ["Marwan visited him in his illness", "He prayed: so love to meet me", "He died soon after"],
+      source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "اللهم إني أحب لقاءك، فأحب لقائي"),
+      difficulty: 2,
+      questions: [
+        { q: "Who visited Abu Hurairah in his last illness and wished him a cure?", a: "Marwan", wrong: ["Mu'awiyah", "Ibn Umar", "Abu Sa'id"], source: siyar(2, 625, "Abu Hurairah", "Salm ibn Bashir: Abu Hurairah wept in his last illness. He was asked: why do you weep? He said: I do not weep for this world of yours, but for how far my journey is and how little my provision. I have come up a slope whose way down leads to Paradise or the Fire, and I do not know which I will be taken to. Al-Maqburi: Marwan visited Abu Hurairah in his illness and said: may Allah cure you. He said: O Allah, I love to meet You, so love to meet me.", "دخل مروان على أبي هريرة في شكواه"), why: "Marwan visited him in his illness and said: may Allah cure you." },
+        { q: "Finish his dua: O Allah, I love to meet You, so...", a: "Love to meet me", wrong: ["Give me more years", "Cure my body", "Forgive Marwan"], why: "He said: O Allah, I love to meet You, so love to meet me." },
+        { q: "Abu Hurairah asked Allah for a long life at the end.", tf: false, why: "He said: O Allah, I love to meet You." }
+      ]
+    },
+    {
+      slug: "al-baqi",
+      title: "Laid to rest in al-Baqi",
+      line: "He died about the year fifty-seven and lies in al-Baqi.",
+      facts: ["Hisham: he and Aishah died in 57", "Others say 58 or 59", "Ibn Umar and Abu Sa'id walked with him"],
+      source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "ودفن بالبقيع"),
+      difficulty: 3,
+      questions: [
+        { q: "Hisham ibn Urwah: in which year did Abu Hurairah die?", a: "Fifty-seven", wrong: ["Forty", "Sixty-five", "Thirty"], source: siyar(2, 626, "Abu Hurairah", "Hisham ibn Urwah: Aishah and Abu Hurairah both died in the year fifty-seven.", "ماتا سنة سبع وخمسين"), why: "Aishah and Abu Hurairah both died in the year fifty-seven." },
+        { q: "Who died the same year, says Hisham ibn Urwah?", a: "Aishah", wrong: ["Ali", "Umar", "Bilal"], source: siyar(2, 626, "Abu Hurairah", "Hisham ibn Urwah: Aishah and Abu Hurairah both died in the year fifty-seven.", "أن عائشة، وأبا هريرة ماتا"), why: "Aishah and Abu Hurairah died in fifty-seven." },
+        { q: "Which two Companions walked with his funeral?", a: "Ibn Umar and Abu Sa'id", wrong: ["Abu Bakr and Umar", "Talhah and Zubayr", "Bilal and Salman"], source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "وشيعه ابن عمر، وأبو سعيد"), why: "Ibn Umar and Abu Sa'id walked with it." },
+        { q: "Where was Abu Hurairah buried?", a: "Al-Baqi", wrong: ["Uhud", "Quba", "Daws"], why: "He was buried in al-Baqi." },
+        { q: "His funeral prayer was after Asr.", tf: true, source: siyar(2, 627, "Abu Hurairah", "Others say the year fifty-eight or fifty-nine. Al-Walid ibn Utbah, the governor, led his funeral prayer after Asr. Ibn Umar and Abu Sa'id walked with it, and he was buried in al-Baqi. He read the Quran to Ubayy ibn Ka'b, and al-A'raj and Abu Ja'far took it from him. Adh-Dhahabi: he was a leader in the Quran, the Sunnah and fiqh.", "بعد العصر"), why: "Al-Walid ibn Utbah led his funeral prayer after Asr." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "5,374 hadith",
+      line: "His musnad holds 5,374 hadith.",
+      facts: ["Al-Bukhari and Muslim share 326", "Al-Bukhari alone has 93", "Muslim alone has 98"],
+      source: siyar(2, 632, "Abu Hurairah", "His musnad: five thousand three hundred and seventy-four hadith. Al-Bukhari and Muslim agree on three hundred and twenty-six of them. Al-Bukhari alone has ninety-three, and Muslim alone ninety-eight.", "مسنده: خمسة آلاف وثلاث مائة وأربعة وسبعون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are in Abu Hurairah's musnad?", a: "5,374", wrong: ["374", "1,000", "12,000"], why: "His musnad: five thousand three hundred and seventy-four hadith." },
+        { q: "How many of his hadith do al-Bukhari and Muslim both have?", a: "326", wrong: ["26", "93", "1,326"], source: siyar(2, 632, "Abu Hurairah", "His musnad: five thousand three hundred and seventy-four hadith. Al-Bukhari and Muslim agree on three hundred and twenty-six of them. Al-Bukhari alone has ninety-three, and Muslim alone ninety-eight.", "ثلاث مائة وستة وعشرون"), why: "They agree on three hundred and twenty-six." },
+        { q: "How many of his hadith are in al-Bukhari alone?", a: "93", wrong: ["98", "326", "9"], source: siyar(2, 632, "Abu Hurairah", "His musnad: five thousand three hundred and seventy-four hadith. Al-Bukhari and Muslim agree on three hundred and twenty-six of them. Al-Bukhari alone has ninety-three, and Muslim alone ninety-eight.", "وانفرد البخاري: بثلاثة وتسعين حديثا"), why: "Al-Bukhari alone has ninety-three." },
+        { q: "How many of his hadith are in Muslim alone?", a: "98", wrong: ["93", "326", "8"], source: siyar(2, 632, "Abu Hurairah", "His musnad: five thousand three hundred and seventy-four hadith. Al-Bukhari and Muslim agree on three hundred and twenty-six of them. Al-Bukhari alone has ninety-three, and Muslim alone ninety-eight.", "ومسلم: بثمانية وتسعين حديثا"), why: "Muslim alone has ninety-eight." },
+        { q: "Muslim alone has fewer of his hadith than al-Bukhari alone.", tf: false, why: "Muslim alone has 98, al-Bukhari alone 93." }
       ]
     }
   ]
