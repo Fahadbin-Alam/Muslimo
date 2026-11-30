@@ -1089,5 +1089,501 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Adh-Dhahabi writes that the report of Salman living 250 years is sound.",
     superHard: "In the Siyar, adh-Dhahabi keeps what he wrote in his big history: Salman lived 250 years.",
     extreme: "Ana as-sa'ah artadi dhalika wa usahhihuhu: adh-Dhahabi says this of the 250 years."
+  },
+  // Khalid ibn al-Walid. His life in order: Siyar A'lam an-Nubala 1/366-384 and the hadith books.
+  // Siyar 1/366: his name and family.
+  "What was Khalid's kunyah?": {
+    answer: "Abu Sulayman",
+    harder: ["Siyar 1/366: Khalid was called Abu ____. Which name?", "Abu Ubaydah", "Abu Dharr", "Abu Musa"],
+    expert: ["Which kunyah did adh-Dhahabi give the Sword of Allah?", "Abu Abdur-Rahman", "Abu Muhammad", "Abu Hafs"],
+    superHard: ["Khalid's kunyah is the name of a prophet, son of Dawud. Which?", "Abu Yusuf", "Abu Ibrahim", "Abu Musa"],
+    extreme: ["The horseman of Islam, of Makhzum, was known by which kunyah?", "Abu Ishaq", "Abu Bakr", "Abu Turab"]
+  },
+  "Which clan of Quraysh was Khalid from?": {
+    answer: "Makhzum",
+    harder: ["Siyar 1/366: Khalid ibn al-Walid ibn al-Mughirah belonged to which clan?", "Zuhrah", "Adi", "Asad"],
+    expert: ["Al-Makhzumi, adh-Dhahabi calls Khalid. Which clan does that name?", "Jumah", "Sahm", "Nawfal"],
+    superHard: ["Ibn Makhzum ibn Yaqazah is in Khalid's line. Which clan is his?", "Abd ad-Dar", "Amir ibn Lu'ayy", "Abd Shams"],
+    extreme: ["The clan of al-Mughirah, Khalid's grandfather, was which?", "Kinanah", "Thaqif", "Hudhayl"]
+  },
+  "Which Mother of the Believers was Khalid's aunt?": {
+    answer: "Maymunah bint al-Harith",
+    harder: ["Siyar 1/366: Khalid was the son of the sister of which Mother of the Believers?", "Zaynab bint Jahsh", "Umm Salamah", "Juwayriyah"],
+    expert: ["In whose house did Khalid eat the roasted dabb, his own aunt's?", "Safiyyah", "Ramlah", "Zaynab bint Khuzaymah"],
+    superHard: ["Ibn Abbas and Khalid shared which aunt, a wife of the Prophet ﷺ?", "Khadijah", "Hafsah", "Sawdah"],
+    extreme: ["Wa-bnu ukhti umm al-mu'minin ____: whose nephew was Khalid?", "Aishah", "Umm Habibah", "Zaynab bint Jahsh"]
+  },
+  "Khalid grew up in Madinah.": {
+    answer: "False",
+    harder: "Siyar 1/366: Khalid was a man of Madinah by birth.",
+    expert: "Adh-Dhahabi calls Khalid al-Madani, a man of Madinah.",
+    superHard: "Khalid of Makhzum grew up among the Ansar of Madinah.",
+    extreme: "Before his hijrah in the year 8, Khalid lived in Madinah."
+  },
+  // Abu Dawud 1236: Usfan.
+  "Who led the unbelievers at Usfan?": {
+    answer: "Khalid ibn al-Walid",
+    harder: ["Abu Dawud 1236: at Usfan, who was the chief of the unbelievers?", "Amr ibn al-As", "Abu Sufyan", "Suhayl ibn Amr"],
+    expert: ["Abu Ayyash saw a future Sword of Allah lead the idolaters at Usfan. Who?", "Ikrimah ibn Abi Jahl", "Safwan ibn Umayyah", "Khalid ibn Sa'id"],
+    superHard: ["The prayer of fear came down at Usfan facing which leader of the idolaters?", "Uthman ibn Talhah", "Hakim ibn Hizam", "Al-Harith ibn Hisham"],
+    extreme: ["Wa ala al-mushrikina ____: who led the idolaters at Usfan?", "Abu Jahl", "Umayyah ibn Khalaf", "Utbah ibn Rabi'ah"]
+  },
+  "After Zuhr, what did the unbelievers wish they had done?": {
+    answer: "Attacked during the prayer",
+    harder: ["Abu Dawud 1236: what did the idolaters say they had missed at Usfan?", "A chance to make peace", "A chance to trade", "A chance to rest"],
+    expert: ["We were careless, they said. What should they have done?", "Gone back to Makkah", "Called more men", "Sent a messenger"],
+    superHard: ["Watching the Muslims pray Zuhr, Khalid's men regretted not doing what?", "Joining their rows", "Asking for terms", "Taking their camels"],
+    extreme: ["La-qad asabna ghirrah: what had the idolaters wished to do at Usfan?", "Leave before Asr", "Hear the Quran", "Count the Muslims"]
+  },
+  "What did Allah send down after that Zuhr at Usfan?": {
+    answer: "The prayer in times of fear",
+    harder: ["Abu Dawud 1236: between Zuhr and Asr at Usfan, which verse came down?", "The verse of wudu", "The verse of the qiblah", "The verse of Hajj"],
+    expert: ["At Usfan, facing Khalid's horsemen, the Muslims were taught a new way to pray. Which?", "The night prayer", "The Eid prayer", "The prayer for rain"],
+    superHard: ["Ayat at-taqsir came down at Usfan. What did it teach?", "Praying Jumu'ah", "Praying at home", "Praying on a mount"],
+    extreme: ["The Asr at Usfan, in two rows, was which kind of prayer?", "The prayer of eclipse", "The funeral prayer", "The prayer of need"]
+  },
+  "At Asr that day, every row prostrated at the same time.": {
+    answer: "False",
+    harder: "Abu Dawud 1236: at Usfan's Asr, both rows went down to prostrate together.",
+    expert: "No row stood guard at Usfan; all prostrated as one.",
+    superHard: "At Usfan the second row prostrated with him while the first stood guard.",
+    extreme: "In the prayer of fear at Usfan, nobody stayed standing to watch the enemy."
+  },
+  // Bukhari 2731: al-Ghamim.
+  "Where were Khalid and the horsemen of Quraysh waiting?": {
+    answer: "At al-Ghamim",
+    harder: ["Bukhari 2731: on the way to Hudaybiyah, where was Khalid with Quraysh's horsemen?", "At Hunayn", "At Tabuk", "At Mu'tah"],
+    expert: ["He ﷺ took the right-hand road because Khalid was waiting where?", "At Quba", "At Ta'if", "At Dumah"],
+    superHard: ["The front of Quraysh's army under Khalid stood at which place?", "At Badr", "At Hamra al-Asad", "At Khandaq"],
+    extreme: ["Inna Khalid ibn al-Walid bil-____: where was he?", "At Arafah", "At Mina", "At Uhud"]
+  },
+  "To pass Khalid at al-Ghamim, what did he ﷺ tell the Muslims?": {
+    answer: "Take the way on the right",
+    harder: ["Bukhari 2731: Khalid is at al-Ghamim, so do what?", "Wait for Khalid", "Send him a letter", "Go back home"],
+    expert: ["Khudhu dhat al-yamin: what did he ﷺ order?", "Take the left road", "Climb the mountain", "Camp at once"],
+    superHard: ["To keep away from Quraysh's front riders, the Muslims went which way?", "Straight at them", "Back to Madinah", "Along the sea"],
+    extreme: ["Which road did he ﷺ choose so as not to meet Khalid's horsemen?", "The road through al-Ghamim", "Back the way they came", "Through Khalid's camp"]
+  },
+  "How did Khalid learn the Muslims had passed?": {
+    answer: "He saw the army's dust",
+    harder: ["Bukhari 2731: Khalid did not notice the Muslims until what reached him?", "A letter from Makkah", "The sound of drums", "A runaway camel"],
+    expert: ["Qatarat al-jaysh: what made Khalid ride back to warn Quraysh?", "News from a shepherd", "Fires at night", "A captured scout"],
+    superHard: ["Khalid only learned the Muslims had gone around him when he saw what?", "Their tents", "Their flags", "Their footprints"],
+    extreme: ["After seeing what did Khalid gallop back to warn Quraysh?", "A dream", "A sign in the sky", "The Ka'bah's smoke"]
+  },
+  "Khalid was already a Muslim at Hudaybiyah.": {
+    answer: "False",
+    harder: "Bukhari 2731: at Hudaybiyah, Khalid rode with the Muslims.",
+    expert: "At al-Ghamim, Khalid was guarding the Muslims' road.",
+    superHard: "Khalid became Muslim before the Treaty of Hudaybiyah.",
+    extreme: "When the dust reached him at al-Ghamim, Khalid went to greet the Muslims."
+  },
+  // Siyar 1/366: his hijrah.
+  "In which year did Khalid come to Madinah as a Muslim?": {
+    answer: "The year 8",
+    harder: ["Siyar 1/366: Khalid's hijrah as a Muslim was in which year?", "The year 3", "The year 6", "The year 9"],
+    expert: ["Khalid came as a Muslim just before Mu'tah. Which year?", "The year 4", "The year 7", "The year 11"],
+    superHard: ["Sanata thaman: when did Khalid come as a Muslim?", "The year 1", "The year 5", "The year 12"],
+    extreme: ["Khalid came as a Muslim in Safar of which year, months before Makkah opened?", "The year 2", "The year 10", "The year 6"]
+  },
+  "In which month did Khalid come as a Muslim?": {
+    answer: "Safar",
+    harder: ["Siyar 1/366: in which month of the year 8 did Khalid come?", "Rajab", "Dhul-Hijjah", "Rabi al-Awwal"],
+    expert: ["Hajara musliman fi ____: in which month?", "Sha'ban", "Jumada", "Dhul-Qa'dah"],
+    superHard: ["Khalid's hijrah came in the second month of the year. Which?", "Muharram", "Ramadan", "Shawwal"],
+    extreme: ["The month after Muharram, in the year 8, saw Khalid arrive. Which month?", "Rabi ath-Thani", "Jumada al-Ula", "Rajab"]
+  },
+  "Which battle did Khalid go to soon after?": {
+    answer: "Mu'tah",
+    harder: ["Siyar 1/366: after his hijrah, which battle did Khalid see first?", "Khaybar", "Tabuk", "Hunayn"],
+    expert: ["Soon after coming as a Muslim, Khalid rode north to which battle?", "Yarmuk", "Qadisiyyah", "Badr"],
+    superHard: ["Khalid's first battle as a Muslim, where three leaders fell, was which?", "Uhud", "Khandaq", "Yamamah"],
+    extreme: ["Fa-shahida ghazwata ____: which battle came after his hijrah?", "Dumat al-Jandal", "Bani Qurayzah", "Hamra al-Asad"]
+  },
+  "Khalid became Muslim after Makkah was opened.": {
+    answer: "False",
+    harder: "Siyar 1/366: Khalid's hijrah came after the opening of Makkah.",
+    expert: "Khalid came to Islam only once Makkah had fallen.",
+    superHard: "Khalid was among those freed at the opening of Makkah, the tulaqa.",
+    extreme: "Khalid came as a Muslim in Ramadan of the year 8, with the army that opened Makkah."
+  },
+  // Bukhari 1246: not named a leader.
+  "Had Khalid been named as a leader before Mu'tah?": {
+    answer: "No, he had not",
+    harder: ["Bukhari 1246: did the Prophet ﷺ name Khalid as a leader for Mu'tah?", "Yes, as the fourth", "Yes, as the only one", "Yes, over Zaid"],
+    expert: ["Min ghayri imrah, says Anas. Had Khalid been made a leader before?", "Yes, he was named first", "Yes, by Abu Bakr", "Yes, by Ja'far"],
+    superHard: ["Khalid took the flag at Mu'tah. Had the Prophet ﷺ named him beforehand?", "Yes, in a letter", "Yes, at Badr", "Yes, in Madinah's masjid"],
+    extreme: ["Was Khalid among the leaders named in order for Mu'tah?", "Yes, after Ibn Rawahah", "Yes, before Zaid", "Yes, beside Ja'far"]
+  },
+  "Who held the flag just before Khalid?": {
+    answer: "Abdullah ibn Rawahah",
+    harder: ["Bukhari 1246: the third to fall with the flag at Mu'tah was who?", "Ja'far", "Zaid", "Bilal"],
+    expert: ["Khalid took the flag after which poet of the Ansar fell?", "Hassan ibn Thabit", "Ka'b ibn Malik", "Zaid ibn Harithah"],
+    superHard: ["Zaid, then Ja'far, then who, before Khalid?", "Usamah ibn Zaid", "Abu Ubaydah", "Umar"],
+    extreme: ["Thumma akhadha ____ fa-usib: who fell just before Khalid took it?", "Hamzah", "Mus'ab", "Sa'd ibn Mu'adh"]
+  },
+  "What came after Khalid took the flag?": {
+    answer: "Victory from Allah",
+    harder: ["Bukhari 1246: once Khalid took the flag, what was he blessed with?", "A long siege", "A wound", "Many captives"],
+    expert: ["Fa-futiha lahu: what came after Khalid held the flag?", "Defeat", "A truce for ten years", "A storm"],
+    superHard: ["The fourth to hold the flag at Mu'tah, what did Allah give him?", "Rule over Sham", "Great wealth", "Martyrdom"],
+    extreme: ["After three martyrs, the man not named a leader brought what?", "Retreat to Madinah", "Loss of the army", "Capture of the flag"]
+  },
+  // Bukhari 4280: the opening of Makkah.
+  "From which side did Khalid enter Makkah on the day it was opened?": {
+    answer: "From its upper part",
+    harder: ["Bukhari 4280: he ﷺ ordered Khalid to enter Makkah from where?", "From the Ka'bah's door", "From the side of Jeddah", "From Mina"],
+    expert: ["Khalid came in from Kada while he ﷺ came in from Kuda. Which part of Makkah was Khalid's?", "From the valley of Mina", "From the road to Ta'if only", "From the sea"],
+    superHard: ["Min a'la Makkah: which way did Khalid's riders come into the city?", "From under the city", "From inside the Haram", "From Hira's cave"],
+    extreme: ["On the day of the Fath, the Sword of Allah's men took which side of Makkah?", "Its lower part", "Its eastern market", "Its southern wells"]
+  },
+  "How many of Khalid's horsemen were martyred that day?": {
+    answer: "Two",
+    harder: ["Bukhari 4280: how many of Khalid's riders were killed on the day Makkah opened?", "Seven", "Twelve", "Forty"],
+    expert: ["Hubaysh ibn al-Ash'ar and Kurz ibn Jabir: how many martyrs is that from Khalid's riders?", "One", "Three", "Four"],
+    superHard: ["The martyrs of Khalid's horsemen at the Fath numbered how many?", "Five", "Thirty", "A hundred"],
+    extreme: ["Rajulani min khayli Khalid: how many?", "Six", "Nine", "Twenty"]
+  },
+  "Khalid and the Prophet ﷺ entered Makkah by the same road.": {
+    answer: "False",
+    harder: "Bukhari 4280: Khalid and he ﷺ both came in from Kuda.",
+    expert: "On the day of the Fath, Khalid rode beside him ﷺ through the same pass.",
+    superHard: "Khalid was ordered into Makkah from below, with him ﷺ.",
+    extreme: "Kada and Kuda are two names for one road, which both Khalid and he ﷺ took."
+  },
+  // Siyar 1/370: Hunayn.
+  "At which battle was Khalid wounded, in this report?": {
+    answer: "Hunayn",
+    harder: ["Siyar 1/370: Abdur-Rahman ibn Azhar saw him ﷺ seeking Khalid's camp on which day?", "Khaybar", "Tabuk", "Yarmuk"],
+    expert: ["Az-Zuhri's report of him ﷺ checking Khalid's wound is from which battle?", "Badr", "Khandaq", "Uhud"],
+    superHard: ["The battle after the opening of Makkah, where Khalid was hurt, was which?", "Mu'tah", "Dumat al-Jandal", "Yamamah"],
+    extreme: ["Yawma ____ yatakhallalu an-nas: which day?", "Ajnadayn", "Qadisiyyah", "Uhud"]
+  },
+  "At Hunayn, what was he ﷺ asking the people for?": {
+    answer: "Khalid's camp",
+    harder: ["Siyar 1/370: going through the people at Hunayn, what did he ﷺ ask about?", "The water wells", "The enemy's camp", "The captives"],
+    expert: ["Yas'alu an rahli Khalid: what was he ﷺ looking for?", "Khalid's horse", "Khalid's flag", "Khalid's sword"],
+    superHard: ["To see Khalid's wound, he ﷺ first asked to be shown what?", "The spoils", "The prisoners", "The road to Ta'if"],
+    extreme: ["Weaving through the army at Hunayn, he ﷺ wanted to find what?", "Abu Sufyan's tent", "The Hawazin's women", "The tribe's idols"]
+  },
+  "What did he ﷺ do when he found Khalid's camp?": {
+    answer: "Looked at his wound",
+    harder: ["Siyar 1/370: shown Khalid's camp, what did he ﷺ do?", "Gave him a new sword", "Made him leader of Hawazin", "Told him to rest in Makkah"],
+    expert: ["Fa-nazara ila jurhihi: what did he ﷺ look at?", "His horse", "His armor", "His captives"],
+    superHard: ["The narrator thought he ﷺ blew on something of Khalid's. What?", "His hands", "His food", "His flag"],
+    extreme: ["Abdur-Rahman ibn Azhar watched him ﷺ do what for Khalid at Hunayn?", "Lead his funeral", "Take his flag", "Free his slaves"]
+  },
+  // Tirmidhi 3846: an excellent servant.
+  "Who told the Prophet ﷺ the names of the people passing by?": {
+    answer: "Abu Hurayrah",
+    harder: ["Tirmidhi 3846: who named each passer-by when he ﷺ asked who is this?", "Bilal", "Usamah", "Anas"],
+    expert: ["The man of the bench, Abd ar-Rahman ibn Sakhr, named the passers-by. By what is he known?", "Abu Dharr", "Abu Musa", "Abu Talhah"],
+    superHard: ["When Khalid passed by the camp, who told him ﷺ: this is Khalid?", "Abu Bakr", "Ibn Mas'ud", "Mu'adh"],
+    extreme: ["Man hadha ya Aba ____? Whom did he ﷺ ask?", "Abu Ayyub", "Abu Sa'id", "Abu Qatadah"]
+  },
+  "What did he ﷺ say when Khalid passed?": {
+    answer: "What an excellent servant of Allah",
+    harder: ["Tirmidhi 3846: of Khalid, what did he ﷺ say?", "What a bad servant of Allah", "Who let him in?", "Let him wait outside"],
+    expert: ["Ni'ma abdullah: what did he ﷺ say of Khalid?", "Keep away from him", "He is not one of us", "He talks too much"],
+    superHard: ["Of some passers-by he ﷺ said: what a bad servant. Of Khalid?", "Nothing at all", "Call him back", "He is late again"],
+    extreme: ["Among many who passed the camp, which words did he ﷺ use for Khalid?", "He has forgotten his prayer", "Tell him to go home", "He will not succeed"]
+  },
+  "What else did he ﷺ call Khalid then?": {
+    answer: "A sword from Allah's swords",
+    harder: ["Tirmidhi 3846: besides an excellent servant, Khalid was called what?", "A gate of knowledge", "The trustworthy one", "The lion of Allah"],
+    expert: ["Sayfun min suyufillah: what did he ﷺ call Khalid?", "A star of guidance", "The best reciter", "A pillar of the masjid"],
+    superHard: ["The same name he ﷺ gave Khalid at Mu'tah came again here. Which?", "The disciple", "The truthful one", "The two-winged one"],
+    extreme: ["Ni'ma abdullah Khalid, and what more did he ﷺ say?", "The best of the Ansar", "A friend of the poor", "The scholar of the ummah"]
+  },
+  // Abu Dawud 3037: Ukaydir.
+  "To whom did the Prophet ﷺ send Khalid?": {
+    answer: "Ukaydir of Dumah",
+    harder: ["Abu Dawud 3037: Khalid was sent to which ruler?", "The ruler of Yamamah", "The king of Yemen", "The Negus"],
+    expert: ["Anas says Khalid was sent to a ruler of Dumah. Who?", "Hurmuz", "Al-Muqawqis", "Musaylimah"],
+    superHard: ["The ruler caught and brought back by Khalid was who?", "Abu Sufyan", "Ka'b ibn al-Ashraf", "Abu Jahl"],
+    extreme: ["Ila Ukaydir ____: where was he ruler?", "Ukaydir of Ta'if", "Ukaydir of Khaybar", "Ukaydir of Najran"]
+  },
+  "What happened to Ukaydir when he was brought in?": {
+    answer: "His life was spared",
+    harder: ["Abu Dawud 3037: what did he ﷺ do with Ukaydir?", "Had him killed", "Sent him to Persia", "Kept him a slave"],
+    expert: ["Fa-haqana damahu: what happened to Ukaydir?", "He was exiled to Rome", "He was beaten", "He was held for ransom"],
+    superHard: ["Caught by Khalid's riders, Ukaydir met what?", "Death", "Life in prison", "Sale at the market"],
+    extreme: ["Ukaydir of Dumah, once seized, was dealt with how?", "Put to death", "Left in chains", "Given to Quraysh"]
+  },
+  "On what condition was peace made with Ukaydir?": {
+    answer: "That he pay the jizyah",
+    harder: ["Abu Dawud 3037: peace with Ukaydir rested on what?", "That he leave his city", "That he fight Rome", "That he marry into Quraysh"],
+    expert: ["Sallahahu ala al-____: what did Ukaydir agree to pay?", "Zakat", "A ransom of camels", "A tenth of his dates"],
+    superHard: ["Ukaydir's life was spared, and his town kept peace by doing what?", "Giving up his religion", "Sending hostages", "Breaking his idols"],
+    extreme: ["The peace terms Anas reports for Ukaydir were what?", "Handing over Khalid's killers", "Giving all his horses", "Serving in the army"]
+  },
+  // Tirmidhi 3455: the milk.
+  "Who sat on the Prophet's ﷺ left when the milk came?": {
+    answer: "Khalid",
+    harder: ["Tirmidhi 3455: in Maymunah's house, who was on his ﷺ left?", "Umar", "Ali", "Usamah"],
+    expert: ["Ibn Abbas sat on the right. Who sat on the left?", "Anas", "Abu Hurayrah", "Bilal"],
+    superHard: ["The other nephew of Maymunah at that meal sat on his ﷺ left. Who?", "Abu Bakr", "Zaid", "Ja'far"],
+    extreme: ["Ibn Abbas: I was on his right, and ____ on his left. Who?", "Ibn Umar", "Mu'awiyah", "Amr"]
+  },
+  "In Maymunah's house, whose turn was it to drink next?": {
+    answer: "Ibn Abbas, on the right",
+    harder: ["Tirmidhi 3455: after he ﷺ drank, whose turn came first?", "Khalid, on the left", "Maymunah, who served it", "The oldest man present"],
+    expert: ["Ash-sharbah laka: to whom did he ﷺ say the turn belongs?", "Khalid, being older", "Maymunah, the host", "Whoever is thirstiest"],
+    superHard: ["By the sunnah of starting on the right, who drank next in Maymunah's house?", "Khalid, the guest of honour", "No one, it was finished", "Maymunah herself"],
+    extreme: ["He ﷺ asked one boy if he would give up his turn to Khalid. Whose turn was it?", "Khalid's own turn", "Maymunah's turn", "Umar's turn"]
+  },
+  "What dua did he ﷺ teach for milk?": {
+    answer: "O Allah, bless it for us and give us more of it",
+    harder: ["Tirmidhi 3455: whoever is given milk should say what?", "O Allah, give us better than it", "Praise be to Allah who fed us", "In the name of Allah, the Merciful"],
+    expert: ["Allahumma barik lana fihi wa ____: how does the milk dua end?", "O Allah, feed us better than it", "O Allah, forgive us", "O Allah, guide us"],
+    superHard: ["For food he ﷺ taught: and feed us better than it. For milk, what?", "O Allah, keep it from us", "O Allah, make it last a year", "O Allah, make it sweet"],
+    extreme: ["Nothing takes the place of food and drink but milk, he ﷺ said. Its dua?", "O Allah, protect us from it", "O Allah, cool it for us", "O Allah, cover our sins"]
+  },
+  "Ibn Abbas gave his turn to Khalid.": {
+    answer: "False",
+    harder: "Tirmidhi 3455: Ibn Abbas let Khalid drink first.",
+    expert: "Asked if he would give the drink to Khalid, Ibn Abbas said yes.",
+    superHard: "Ibn Abbas put Khalid before himself for what the Prophet ﷺ left.",
+    extreme: "La u'thiru ala su'rika ahadan, said Khalid to Ibn Abbas, and drank first."
+  },
+  // Ibn Majah 455: complete the wudu.
+  "What did Khalid and three others hear the Prophet ﷺ say about wudu?": {
+    answer: "Complete the wudu",
+    harder: ["Ibn Majah 455: what did the four men hear about wudu?", "Wudu once a day is enough", "Leave out the feet when cold", "Wash only the face"],
+    expert: ["Asbighu al-wudu': what did they hear?", "Speed up the wudu", "Use only sand", "Make wudu sitting"],
+    superHard: ["Khalid, Yazid, Shurahbil and Amr all heard what command?", "Pray in the open", "Fast on Mondays", "Wear white"],
+    extreme: ["Before woe to the heels, which order did he ﷺ give?", "Use hot water", "Wipe the head twice", "Pray before wudu"]
+  },
+  "Which part of the body did he ﷺ warn about?": {
+    answer: "The heels",
+    harder: ["Ibn Majah 455: woe to which part from the Fire?", "The hands", "The knees", "The neck"],
+    expert: ["Waylun lil-a'qab: which part is that?", "The toes", "The ankles' bones", "The palms"],
+    superHard: ["The part most often missed in washing the feet, which he ﷺ warned of, is which?", "The forehead", "The beard", "The wrists"],
+    extreme: ["Woe to the ____ because of the Fire, the four heard. Which part?", "Tongues", "Eyes", "Shoulders"]
+  },
+  "Which of these heard it together with Khalid?": {
+    answer: "Amr ibn al-As",
+    harder: ["Ibn Majah 455: who heard it with Khalid?", "Abu Lahab", "Umayyah ibn Khalaf", "Utbah"],
+    expert: ["Khalid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasanah and who?", "Abu Sufyan", "Suhayl", "Ikrimah"],
+    superHard: ["The four narrators were Khalid, Yazid, Shurahbil and which conqueror of Egypt?", "Sa'd ibn Abi Waqqas", "Abu Musa", "An-Nu'man ibn Muqarrin"],
+    extreme: ["Which Qurashi who became Muslim the same year as Khalid also heard it?", "Abu Jahl", "Walid ibn Utbah", "Abu al-Bakhtari"]
+  },
+  // Siyar 1/374: a letter to Persia.
+  "To whom did Khalid write this letter?": {
+    answer: "The Persians",
+    harder: ["Siyar 1/374: Abu Wa'il says Khalid wrote to whom?", "The Abyssinians", "The Jews of Khaybar", "The Arabs of Najd"],
+    expert: ["Kataba Khalid ila al-____: to whom?", "The Turks", "The people of Sham", "The Byzantines"],
+    superHard: ["The letter likening love of death to love of wine went to which nation?", "The Egyptians", "The people of Yemen", "The Indians"],
+    extreme: ["Khalid's warning letter from Iraq went to the people of which land?", "Rome", "Abyssinia", "Sind"]
+  },
+  "What did Khalid say his soldiers loved?": {
+    answer: "Being killed for Allah",
+    harder: ["Siyar 1/374: what did Khalid tell the Persians his army loved?", "Peace treaties", "Hunting", "Poetry"],
+    expert: ["Yuhibbuna al-qatl: what do his men love?", "Rest", "Feasting", "Trade"],
+    superHard: ["Khalid's men loved what as much as Persia loved its wine?", "Wealth", "Their homes", "Sleep"],
+    extreme: ["An army that loves what, Khalid warned Persia?", "Long life", "Silk clothes", "Their camels"]
+  },
+  "Khalid said his men love death as Persia loves what?": {
+    answer: "Wine",
+    harder: ["Siyar 1/374: as Persia loves what, Khalid wrote?", "Its kings", "Its fire", "Its rivers"],
+    expert: ["Kama tuhibbu Faris al-____: what?", "Silk", "Horses", "Palaces"],
+    superHard: ["In the letter to Persia, the thing Persia loved was what?", "Its gold", "Its gardens", "Its songs"],
+    extreme: ["Khalid compared his soldiers' love of death with Persia's love of which drink?", "Milk", "Water", "Honey"]
+  },
+  // Siyar 1/366-367: Iraq to Sham.
+  "How many nights did Khalid's desert crossing take?": {
+    answer: "Five",
+    harder: ["Siyar 1/366: Khalid crossed from Iraq to Sham in how many nights?", "Ten", "Three", "Forty"],
+    expert: ["Fi khamsi layal: how many?", "Seven", "Two", "Twelve"],
+    superHard: ["The waterless crossing of the desert by Khalid's army lasted how many nights?", "A hundred", "Fifteen", "Nine"],
+    extreme: ["As-samawah desert, from Iraq's edge to Sham's start: how many nights?", "One", "Twenty", "Sixty"]
+  },
+  "From where to where did Khalid cross the desert?": {
+    answer: "From Iraq to Sham",
+    harder: ["Siyar 1/366: Khalid's desert crossing went from where to where?", "From Yemen to Makkah", "From Egypt to Sham", "From Sham to Iraq"],
+    expert: ["Min hadd al-Iraq ila awwal ash-Sham: what is that?", "From Persia to India", "From Madinah to Iraq", "From Sham to Rome"],
+    superHard: ["After his wars in Iraq, Khalid led his army across the desert to which land?", "From Iraq to Persia", "From Iraq to Yemen", "From Iraq to Egypt"],
+    extreme: ["Khalid's famous crossing joined which two fronts?", "From Najd to Hijaz", "From Bahrain to Oman", "From Egypt to Libya"]
+  },
+  "Which city did Khalid open with Abu Ubaydah?": {
+    answer: "Damascus",
+    harder: ["Siyar 1/367: Khalid besieged and opened which city with Abu Ubaydah?", "Jerusalem", "Antioch", "Alexandria"],
+    expert: ["Hasara ____ fa-ftatahaha: which city?", "Hims", "Aleppo", "Basra"],
+    superHard: ["The great city of Sham opened by Khalid and Abu Ubaydah together was which?", "Kufa", "Mosul", "Ctesiphon"],
+    extreme: ["Khalid and Abu Ubaydah besieged it, then opened it. Which?", "Makkah", "Ta'if", "Khaybar"]
+  },
+  "Abu Bakr set Khalid over all the leaders of the armies.": {
+    answer: "True",
+    harder: "Siyar 1/367: as-Siddiq made Khalid leader over all the army leaders.",
+    expert: "Ammarahu as-Siddiq ala sa'ir umara' al-ajnad: Abu Bakr put Khalid over every army leader.",
+    superHard: "In Abu Bakr's time, the other leaders of the armies in Sham were under Khalid.",
+    extreme: "The man Abu Bakr placed above all the leaders of the Muslim armies was Khalid."
+  },
+  // Bukhari 3069: Ibn Umar's horse.
+  "Who had made Khalid leader of this army?": {
+    answer: "Abu Bakr",
+    harder: ["Bukhari 3069: who appointed Khalid over the army fighting Rome?", "Abu Ubaydah", "Ali", "Uthman"],
+    expert: ["Ammarahu Abu ____: who put Khalid in charge?", "Umar", "Talhah", "Sa'd"],
+    superHard: ["Ibn Umar fought under Khalid. Which caliph had made Khalid leader then?", "Umar", "Uthman", "Mu'awiyah"],
+    extreme: ["The first caliph's choice of leader against the Romans was Khalid. Who chose him?", "The Ansar", "Amr ibn al-As", "Yazid ibn Abi Sufyan"]
+  },
+  "Whose horse did the enemy take?": {
+    answer: "Ibn Umar's",
+    harder: ["Bukhari 3069: the Romans took a horse from which young Companion?", "Ibn Abbas's", "Usamah's", "Anas's"],
+    expert: ["The son of Umar lost his mount to the Romans. Whose horse was it?", "Khalid's", "Umar's", "Abu Ubaydah's"],
+    superHard: ["Ibn Umar rode it; the enemy took it. Whose horse?", "Bilal's", "Abu Bakr's", "Ja'far's"],
+    extreme: ["Faras li-bni ____: whose horse was taken?", "Ibn Mas'ud's", "Ibn Rawahah's", "Ibn Jubayr's"]
+  },
+  "What did Khalid do with the horse after the victory?": {
+    answer: "Gave it back to Ibn Umar",
+    harder: ["Bukhari 3069: when the Romans were beaten, what became of Ibn Umar's horse?", "Khalid rode it", "It went to the treasury", "It was sold"],
+    expert: ["Raddahu alayhi Khalid: what did Khalid do?", "Kept it for the army", "Gave it to Abu Bakr", "Set it free"],
+    superHard: ["Khalid did not count Ibn Umar's horse as spoils. What did he do?", "Split its price", "Gave it to the poor", "Sent it to Madinah"],
+    extreme: ["Ibn Umar's horse, recovered from the Romans, went where?", "Into the fifth for Allah", "To Khalid's stable", "To the bravest fighter"]
+  },
+  // Siyar 1/375: a cold night.
+  "What night did Khalid love more than a wedding night?": {
+    answer: "An icy night before battle",
+    harder: ["Siyar 1/375: what was dearer to Khalid than a night with a bride he loved?", "A night of poetry", "A night in the masjid", "A night with his horse"],
+    expert: ["Laylatun shadidat al-bard, kathirat al-jalid: what kind of night?", "A hot summer night", "A night of rain at home", "A moonlit night of travel"],
+    superHard: ["Khalid preferred a night in a raid, reaching the enemy at dawn, when it was what?", "Warm and calm", "Dark and quiet", "Long and starry"],
+    extreme: ["Which night was better to Khalid than one when a bride was brought to him?", "A night of Eid", "A feast night", "A night at the market"]
+  },
+  "What did Khalid say jihad kept him from?": {
+    answer: "Much reading",
+    harder: ["Siyar 1/375: man'ani al-jihad kathiran min ____. What?", "Trade", "Sleep", "Hunting"],
+    expert: ["Qays heard Khalid regret that jihad kept him from what?", "His children", "Building houses", "Riding for sport"],
+    superHard: ["Busy in battles, Khalid said he could not do much of what?", "Fighting", "Travel", "Leading armies"],
+    extreme: ["What did Khalid miss because of jihad, Qays reports?", "Marriage", "Fasting", "Prayer"]
+  },
+  "Who heard Khalid say jihad kept him from much reading?": {
+    answer: "Qays ibn Abi Hazim",
+    harder: ["Siyar 1/375: who reports Khalid's words on jihad and reading?", "Abu Wa'il", "Nafi", "Az-Zuhri"],
+    expert: ["The Kufan who met many Companions and heard Khalid say it was who?", "Al-Hasan al-Basri", "Ibn Sirin", "Mujahid"],
+    superHard: ["Ibn Abi Khalid reports it from which man, who heard Khalid?", "Sa'id ibn al-Musayyib", "Ata", "Ikrimah"],
+    extreme: ["Sami'tu Khalidan yaqul: who said this?", "Ash-Sha'bi", "Ibrahim an-Nakha'i", "Tawus"]
+  },
+  // Siyar 1/373 and 1/380: Abu Ubaydah.
+  "Whom did Umar make leader over Sham?": {
+    answer: "Abu Ubaydah",
+    harder: ["Siyar 1/373: Umar put whom over Sham, in Khalid's place?", "Mu'awiyah", "Yazid ibn Abi Sufyan", "Shurahbil"],
+    expert: ["Ista'mala Umar ____ ala ash-Sham: whom?", "Amr ibn al-As", "Sa'd ibn Abi Waqqas", "Ammar"],
+    superHard: ["The trustworthy one of the ummah became leader of Sham under Umar. Who?", "Mu'adh ibn Jabal", "Abu ad-Darda", "Bilal"],
+    extreme: ["When Umar took the command in Sham from Khalid, who was given it?", "Habib ibn Maslamah", "Abu Musa", "Al-Mughirah ibn Shu'bah"]
+  },
+  "What did Abu Ubaydah then say of Khalid?": {
+    answer: "A sword of Allah's swords",
+    harder: ["Siyar 1/373: taking command, what did Abu Ubaydah report about Khalid?", "He should rest now", "He is a man of trade", "He is the best reciter"],
+    expert: ["Sami'tu rasulallah ﷺ yaqul: Khalid ____. What?", "The trustworthy one", "The disciple of the Prophet", "The lion of Allah"],
+    superHard: ["Abu Ubaydah spoke up for Khalid with a hadith. What did it call him?", "A gate of Paradise", "A friend of the poor", "The truthful one"],
+    extreme: ["The hadith Abu Ubaydah recalled about Khalid in Sham said what?", "A man of the Fire", "A lover of the world", "A man without fault"]
+  },
+  "Abu Ubaydah called Khalid the best young man of what?": {
+    answer: "The clan",
+    harder: ["Siyar 1/373: ni'ma fata al-____. Of what?", "The Ansar", "The army", "Quraysh's poets"],
+    expert: ["Abu Ubaydah, in Ahmad's report, called Khalid the best young man of which group?", "The city", "The desert Arabs", "The traders"],
+    superHard: ["After a sword of Allah, the hadith Abu Ubaydah told adds: the best young man of what?", "The night", "The masjid", "The market"],
+    extreme: ["Khalid sayfun min suyufillah, ni'ma fata ____. What is missing?", "Al-Madinah", "Makkah", "Al-Yaman"]
+  },
+  "How did Khalid learn he no longer led the army?": {
+    answer: "From other people",
+    harder: ["Siyar 1/380: who told Khalid he no longer led the army?", "Abu Ubaydah at once", "Umar in person", "A letter from Abu Bakr"],
+    expert: ["Hatta alima min al-ghayr: how did the news reach Khalid?", "From Abu Ubaydah's own letter", "From the Romans", "From his son"],
+    superHard: ["Abu Ubaydah held back the news. How did Khalid come to know it?", "Abu Ubaydah announced it", "Umar wrote to him", "He read it on the flag"],
+    extreme: ["Umar's order reached Abu Ubaydah, but Khalid heard it how?", "From the herald in the masjid", "From Bilal's adhan", "From a dream"]
+  },
+  "What did Khalid say first to Abu Ubaydah?": {
+    answer: "May Allah have mercy on you",
+    harder: ["Siyar 1/380: on learning the news, Khalid first said to Abu Ubaydah what?", "You have betrayed me", "Return the army to me", "I will go to Umar"],
+    expert: ["Yarhamuka Allah: who said it to whom?", "You are not fit to lead", "I am going home", "Keep your secret"],
+    superHard: ["Before asking why he was not told, Khalid made what dua for Abu Ubaydah?", "May Allah punish you", "May Allah ask you about this", "May Allah never forgive you"],
+    extreme: ["Khalid's first words, on hearing he had been replaced, were what?", "I will fight you", "Umar has wronged me", "I refuse"]
+  },
+  "Why had Abu Ubaydah kept quiet?": {
+    answer: "He did not want to alarm Khalid",
+    harder: ["Siyar 1/380: why did Abu Ubaydah not tell Khalid?", "He wanted the command for himself", "Umar ordered secrecy", "He thought Khalid knew"],
+    expert: ["Karihtu an aru'aka: what did Abu Ubaydah mean?", "I wanted to surprise you", "I was too busy", "I did not trust you"],
+    superHard: ["Asked why he kept quiet, what reason did Abu Ubaydah give?", "He was saving it for Friday", "He wanted Umar to tell it", "He was ill"],
+    extreme: ["The trustworthy one of the ummah hid Umar's order for what reason?", "To test Khalid", "To win a battle first", "He forgot"]
+  },
+  "Khalid answered Abu Ubaydah in anger.": {
+    answer: "False",
+    harder: "Siyar 1/380: Khalid shouted at Abu Ubaydah when he learned the news.",
+    expert: "Khalid's first words were a complaint, not a dua.",
+    superHard: "On learning of his removal, Khalid cursed the one who hid it from him.",
+    extreme: "Abu Ubaydah kept the news to spare Khalid, and Khalid met him with anger."
+  },
+  // Siyar 1/381: his last wish.
+  "What did Khalid ask to be done with his weapons and horse?": {
+    answer: "Kept ready for Allah's cause",
+    harder: ["Siyar 1/381: dying, what did Khalid say to do with his weapons and horse?", "Sold to pay his debts", "Sent to his mother", "Given to his sons"],
+    expert: ["Fa-j'aluhu uddatan fi sabilillah: what does it mean?", "Bury them in Hims", "Give them to Rome", "Break them"],
+    superHard: ["Khalid's war gear, after his death, was to go where?", "To Umar's house", "To the market", "To the Ka'bah"],
+    extreme: ["Look to my weapons and my horse, Khalid said, and then what?", "Burn them", "Hide them", "Leave them alone"]
+  },
+  "After tawhid, which deed gave Khalid the most hope?": {
+    answer: "A rainy night on guard",
+    harder: ["Siyar 1/381: which deed did Khalid hope in most, after tawhid?", "The opening of Damascus", "Killing Hurmuz", "His many battles"],
+    expert: ["Laylatun bittuha wa ana mutatarris: what kind of night?", "A night of feasting", "A night of travel", "A night of sleep"],
+    superHard: ["Behind his shield, the sky pouring, waiting for dawn: what was that to Khalid?", "His worst night", "A night he regretted", "A night of fear only"],
+    extreme: ["Arja shay'in indi ba'd at-tawhid: what was it?", "His wealth", "His leadership", "His family"]
+  },
+  "Where did Khalid say it was decreed for him to die?": {
+    answer: "In his bed",
+    harder: ["Siyar 1/381: I sought death in its places, but it was decreed I die where?", "In battle", "In Madinah's masjid", "In prison"],
+    expert: ["Ala firashi: where did Khalid die?", "At sea", "On the road", "On his horse"],
+    superHard: ["Khalid sought to be killed in battle; instead he died how?", "Killed by poison", "Killed in a duel", "Lost in the desert"],
+    extreme: ["Lam yuqaddar li illa an amuta ____. Where?", "In the field", "At Yarmuk", "At the Ka'bah"]
+  },
+  // Siyar 1/383: what he left.
+  "What did Khalid leave behind when he died?": {
+    answer: "His horse, weapons and servant",
+    harder: ["Siyar 1/383: Nafi says Khalid left only what?", "A great house and gold", "Farms in Sham", "Many camels"],
+    expert: ["Lam yada' illa farasahu wa silahahu wa ghulamah: what was it?", "His sword and a ring", "A palace in Hims", "Gold coins"],
+    superHard: ["The Sword of Allah, after all his battles, left what estate?", "Shops in Makkah", "A fortune in silver", "A herd of horses"],
+    extreme: ["Nafi lists three things Khalid left. What were they?", "Books, land and slaves", "Tents, camels and gold", "A mosque, a well and a farm"]
+  },
+  "What did Umar say of Khalid then?": {
+    answer: "He was as we thought of him",
+    harder: ["Siyar 1/383: when he heard what Khalid left, Umar said what?", "He was too rich", "He wasted his wealth", "I was right to remove him"],
+    expert: ["Kana ala ma zanannahu bih: what did Umar mean?", "He fell short", "He left debts", "He spent too little"],
+    superHard: ["May Allah have mercy on Abu Sulayman, Umar said, and what?", "He was a hard man", "He made many mistakes", "He loved the world"],
+    extreme: ["Umar's words on Khalid's small estate were what?", "He hid his gold", "He should have saved more", "He owed the treasury"]
+  },
+  "When the women of Banu al-Mughirah wept, what did Umar allow?": {
+    answer: "Tears, with no wailing",
+    harder: ["Siyar 1/383: in Khalid's house, what did Umar allow the weeping women?", "Wailing aloud", "Throwing dust", "Nothing at all"],
+    expert: ["Ma lam yakun naq'an aw laqlaqah: what did Umar allow?", "Shrieking", "Dust on the head", "Tearing the hair"],
+    superHard: ["Naq' is dust on the head, laqlaqah is shrieking. What did Umar permit?", "Both, for one day", "Shrieking only", "Dust only"],
+    extreme: ["The women of Khalid's clan wept for him. Umar's ruling was what?", "They must stop at once", "They must leave the house", "They must wail softly"]
+  },
+  // Siyar 1/383-384: his death.
+  "In which city did Khalid pass away?": {
+    answer: "Hims",
+    harder: ["Siyar 1/383: Abu Ubayd says Khalid died in which city?", "Jerusalem", "Aleppo", "Basra"],
+    expert: ["Mata Khalid bi-____: where?", "Al-Mada'in", "Kufa", "Ta'if"],
+    superHard: ["Duhaym said Madinah, but adh-Dhahabi says Khalid died where?", "Makkah", "Damascus", "Yarmuk"],
+    extreme: ["The Sword of Allah lived out his last years on guard in which city of Sham?", "Antioch", "Gaza", "Tabuk"]
+  },
+  "In which year did Khalid pass away?": {
+    answer: "The year 21",
+    harder: ["Siyar 1/383: in which year did Khalid die in Hims?", "The year 15", "The year 30", "The year 13"],
+    expert: ["Sanata ihda wa ishrin: which year?", "The year 12", "The year 25", "The year 36"],
+    superHard: ["Abu Ubayd, Ibn Numayr and Ibrahim ibn al-Mundhir agree on which year?", "The year 18", "The year 23", "The year 11"],
+    extreme: ["Khalid died two years before Umar. In which year?", "The year 19", "The year 24", "The year 17"]
+  },
+  "About how long did Khalid live?": {
+    answer: "Sixty years",
+    harder: ["Siyar 1/367: Khalid lived how many years?", "Forty years", "Seventy years", "Eighty years"],
+    expert: ["Asha sittina sanah: how long?", "Fifty years", "Forty-five years", "Seventy-five years"],
+    superHard: ["The Sword of Allah, who died in his bed, lived about how long?", "Thirty-five years", "Ninety years", "A hundred years"],
+    extreme: ["Adh-Dhahabi gives Khalid's age at death as what?", "Thirty years", "Fifty years", "Eighty years"]
+  },
+  "Adh-Dhahabi says the sound view is that Khalid died in Madinah.": {
+    answer: "False",
+    harder: "Siyar 1/384: adh-Dhahabi agrees with Duhaym that Khalid died in Madinah.",
+    expert: "As-sahih mawtuhu bil-Madinah, adh-Dhahabi writes of Khalid.",
+    superHard: "Adh-Dhahabi prefers Duhaym's word over Abu Ubayd's on where Khalid died.",
+    extreme: "Of the two views, Hims or Madinah, adh-Dhahabi judges Madinah to be sound."
   }
 };
