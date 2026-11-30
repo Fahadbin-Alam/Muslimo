@@ -5285,5 +5285,511 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Al-Bukhari alone has more of Abu Hurairah's hadith than Muslim alone.",
     superHard: "Muslim alone has 93 of his hadith and al-Bukhari alone 98.",
     extreme: "Al-Bukhari's own share of his hadith is larger than Muslim's own share."
+  },
+  // Hamzah. His life in order: Siyar A'lam an-Nubala 1/171-184 and the hadith of Bukhari, Abu Dawud and Ibn Majah.
+  // Siyar 1/171-184: Hamzah's name, Badr, Uhud and the martyrs.
+  "What title does adh-Dhahabi give Hamzah?": {
+    answer: "The lion of Allah",
+    harder: ["Siyar 1/172: al-batal, ad-dirgham, ____: which title?", "The sword of Islam", "The firm one", "The hero of Hunayn"],
+    expert: ["Ad-Dirgham, the fierce one, is followed in Siyar by which title of Hamzah?", "The guardian of the Kaaba", "The father of the poor", "The sword of Allah"],
+    superHard: ["Asad Allah: what does Hamzah's famous title mean?", "The pride of Quraysh", "The servant of the Kaaba", "The friend of Allah"],
+    extreme: ["Adh-Dhahabi's list for Hamzah: the imam, the hero, the fierce one, and what?", "The scholar of Makkah", "The first caller to prayer", "The guardian of the poor"]
+  },
+  "Which kunya was Hamzah known by?": {
+    answer: "Abu Umarah",
+    harder: ["Siyar 1/172: Abu ____, wa Abu Ya'la: which kunya?", "Abu Hafs", "Abu Sulayman", "Abu Muhammad"],
+    expert: ["Besides Abu Ya'la, by which kunya was the lion of Allah known?", "Abu Turab", "Abu al-Fadl", "Abu Abdillah"],
+    superHard: ["Hamzah's kunyas in Siyar are Abu Ya'la and which other?", "Abu Talib", "Abu Salamah", "Abu Ishaq"],
+    extreme: ["Which kunya, after a son, did Hamzah carry first in Siyar?", "Abu Sufyan", "Abu Ubaydah", "Abu Bakr"]
+  },
+  "Which clan of Quraysh was Hamzah from?": {
+    answer: "Banu Hashim",
+    harder: ["Siyar 1/172: al-Qurashi, al-____, al-Makki: which clan?", "Banu Zuhrah", "Banu Adiyy", "Banu Asad"],
+    expert: ["The uncle of the Prophet ﷺ belonged to which clan, like Abd al-Muttalib?", "Banu Nawfal", "Banu Jumah", "Banu Sahm"],
+    superHard: ["Hamzah ibn Abd al-Muttalib ibn Hashim: which clan does his name show?", "Banu Abd Shams", "Banu Taym", "Banu Makhzum"],
+    extreme: ["Adh-Dhahabi calls Hamzah al-Hashimi. Which clan is that?", "Banu Umayyah", "Banu Kinanah", "Banu Amir"]
+  },
+  "Hamzah was both a man of Badr and a martyr.": {
+    answer: "True",
+    harder: "Siyar 1/172: adh-Dhahabi calls Hamzah al-Badri, ash-Shahid.",
+    expert: "Hamzah fought at Badr and fell as a martyr at Uhud.",
+    superHard: "Hamzah's titles in Siyar include both Badri and martyr.",
+    extreme: "Adh-Dhahabi lists Hamzah among the men of Badr and the martyrs."
+  },
+  "When Hamzah became Muslim, what did Quraysh understand?": {
+    answer: "The Prophet ﷺ was now protected",
+    harder: ["Siyar 1/172: alimat Quraysh anna rasulallah ﷺ qad ____: what?", "He would leave Makkah", "He would stop preaching", "He had become a king"],
+    expert: ["Ibn Ishaq: Hamzah's Islam showed Quraysh what about the Prophet ﷺ?", "He had many followers", "He had wealth", "He would fight them at once"],
+    superHard: ["Imtana': what did Quraysh see had changed for the Prophet ﷺ?", "He had left Banu Hashim", "He was going to Ta'if", "He had stopped praying at the Kaaba"],
+    extreme: ["Quraysh knew Hamzah would stand by the Prophet ﷺ. What did that mean for him?", "He would be driven out", "He would lose his uncle", "He would need to hide"]
+  },
+  "What did Quraysh do after Hamzah became Muslim?": {
+    answer: "Held back from some of their harm",
+    harder: ["Siyar 1/172: fa-kaffu an ba'di ____: what?", "They made peace", "They left Makkah", "They asked for a duel"],
+    expert: ["Ibn Ishaq: after Hamzah's Islam, Quraysh did what to their harm?", "Doubled it", "Hid it", "Turned it on Hamzah only"],
+    superHard: ["Kaffu: with Hamzah standing by him ﷺ, Quraysh did what?", "Made Hamzah their chief", "Sent him to Abyssinia", "Asked Abu Talib to judge"],
+    extreme: ["How did Quraysh treat the Prophet ﷺ once Hamzah was Muslim?", "Exactly as before", "Much worse", "With full respect"]
+  },
+  "Who reports how Quraysh changed when Hamzah became Muslim?": {
+    answer: "Ibn Ishaq",
+    harder: ["Siyar 1/172: qala ____: lamma aslama Hamzah: who said it?", "Az-Zuhri", "Musa ibn Uqbah", "Urwah"],
+    expert: ["The writer of the Sirah who says Quraysh held back after Hamzah's Islam?", "Ibn Hisham", "Al-Waqidi", "Ibn Sa'd"],
+    superHard: ["Which early historian does adh-Dhahabi quote on Hamzah's Islam?", "At-Tabari", "Ibn Kathir", "Al-Baladhuri"],
+    extreme: ["The Sirah writer quoted in Siyar 1/172 on Hamzah's Islam?", "Abu Ishaq as-Sabi'i", "Ishaq ibn Rahawayh", "Ibn Abi Ishaq"]
+  },
+  "Quraysh became harsher on the Prophet ﷺ after Hamzah's Islam.": {
+    answer: "False",
+    harder: "Siyar 1/172: after Hamzah's Islam, Quraysh did more harm to the Prophet ﷺ.",
+    expert: "Ibn Ishaq says Hamzah's Islam made Quraysh harm the Prophet ﷺ more.",
+    superHard: "Quraysh saw Hamzah's Islam as a reason to attack the Prophet ﷺ harder.",
+    extreme: "Hamzah's Islam gave the Prophet ﷺ no protection in Makkah."
+  },
+  "At Badr, whom did the Prophet ﷺ tell Ali to call?": {
+    answer: "Hamzah",
+    harder: ["Siyar 1/172: qala li rasulullah ﷺ: nadi ____: whom?", "Ubaydah", "Mus'ab", "Bilal"],
+    expert: ["Ali was told on the day of Badr to call which man?", "Sa'd ibn Mu'adh", "Umar", "Abu Bakr"],
+    superHard: ["Harithah ibn Mudarrib from Ali: Call him, he ﷺ said. Who?", "Az-Zubayr", "Abu Ubaydah", "Talhah"],
+    extreme: ["Before the man on the red camel was named, he ﷺ told Ali to call whom?", "Al-Abbas", "Ja'far", "Zayd"]
+  },
+  "Whom did Hamzah face in single combat at Badr?": {
+    answer: "Utbah ibn Rabi'ah",
+    harder: ["Siyar 1/172: fa-baraza yawma'idhin Hamzah ____: whom?", "Shaybah ibn Rabi'ah", "Al-Walid ibn Utbah", "Umayyah ibn Khalaf"],
+    expert: ["Hamzah's opponent at Badr was a chief of Abd Shams. Who?", "Zam'ah ibn al-Aswad", "Uqbah ibn Abi Mu'ayt", "Al-Walid ibn al-Mughirah"],
+    superHard: ["Hamzah named the man on the red camel. Who was he, his foe that day?", "Abu Jahl", "Abu Lahab", "An-Nadr ibn al-Harith"],
+    extreme: ["Mubarazah at Badr: Hamzah's man was Shaybah's brother. Who?", "Amr ibn Hisham", "Ubayy ibn Khalaf", "Nawfal ibn Khuwaylid"]
+  },
+  "Who tells of the call to Hamzah at Badr?": {
+    answer: "Ali",
+    harder: ["Siyar 1/172: Abu Ishaq an Harithah ibn Mudarrib an ____: from whom?", "Ibn Mas'ud", "Al-Bara", "Ammar"],
+    expert: ["Harithah ibn Mudarrib narrates the red camel story from which Companion?", "Abu Talhah", "Az-Zubayr", "Sa'd"],
+    superHard: ["The Companion who was told: call Hamzah, and narrates it?", "Ubaydah", "Abu Bakr", "Bilal"],
+    extreme: ["Which of the three Badr duelists narrates the call to Hamzah?", "Ubaydah ibn al-Harith", "Hamzah himself", "Mus'ab"]
+  },
+  "Utbah won the duel against Hamzah.": {
+    answer: "False",
+    harder: "Siyar 1/172: Utbah overcame Hamzah in the duel at Badr.",
+    expert: "Ali reports that Hamzah fell to Utbah at Badr.",
+    superHard: "Hamzah lost his duel at Badr and was carried away.",
+    extreme: "The man on the red camel defeated Hamzah at Badr."
+  },
+  "Whose slave was Wahshi?": {
+    answer: "Jubayr ibn Mut'im",
+    harder: ["Siyar 1/174: kuntu abda ____: whose slave?", "Hind", "Abu Sufyan", "Ikrimah"],
+    expert: ["Wahshi's master, whose uncle fell at Badr, was who?", "Tu'aymah ibn Adiyy", "Safwan ibn Umayyah", "Amr ibn al-As"],
+    superHard: ["Bukhari 4072: my master said to me: who was Wahshi's master?", "Suhayl ibn Amr", "Abu Jahl", "Ubayy ibn Khalaf"],
+    extreme: ["The Qurashi who promised Wahshi freedom, later a Companion, was who?", "Hakim ibn Hizam", "Abu al-As", "Khalid ibn al-Walid"]
+  },
+  "Whose death at Badr made Jubayr want revenge?": {
+    answer: "His uncle Tu'aymah",
+    harder: ["Bukhari 4072: in revenge for ____: whom?", "His cousin Nawfal", "His father Mut'im", "His brother Adiyy"],
+    expert: ["Hamzah had struck down Tu'aymah ibn Adiyy at Badr. Who was he to Jubayr?", "His son", "His father", "His teacher"],
+    superHard: ["Siyar 1/174: wa kana ammuhu ____ qutila yawma Badr: who?", "His cousin Abu Sufyan", "His brother Ma'bad", "His nephew Ubaydullah"],
+    extreme: ["Jubayr wanted Hamzah for which relative fallen at Badr?", "His grandfather", "His father-in-law", "His servant"]
+  },
+  "What kind of fighter was Wahshi?": {
+    answer: "A spear thrower who seldom missed",
+    harder: ["Siyar 1/175: wa kuntu sahiba ____ armi: of what?", "An archer who never missed", "A fast swordsman", "A strong wrestler"],
+    expert: ["Qalla ma ukhti'u biha: Wahshi said this of what weapon?", "A sling stone", "A bow", "A dagger"],
+    superHard: ["Wahshi of Abyssinia was known for what skill?", "Fighting on horseback", "Night raids", "Breaking shields"],
+    extreme: ["Why could Wahshi strike from far behind a rock?", "He was a skilled archer", "He had a long sword", "He set a trap"]
+  },
+  "Wahshi was promised his freedom.": {
+    answer: "True",
+    harder: "Siyar 1/174-175: Jubayr said: if you strike down Hamzah, you are free.",
+    expert: "Bukhari 4072: Wahshi's master offered him his freedom for Hamzah.",
+    superHard: "Wahshi fought at Uhud to win his freedom from Jubayr.",
+    extreme: "Fa-anta hurr: Jubayr promised Wahshi he would be set free."
+  },
+  "What is Aynayn?": {
+    answer: "A mountain below Uhud",
+    harder: ["Siyar 1/178: wa Aynun: ____ tahta Uhud: what?", "A well", "A valley", "A town"],
+    expert: ["The year of Aynayn is named after what place?", "A mountain near Badr", "A spring in Makkah", "A fort of Khaybar"],
+    superHard: ["Bukhari 4072 explains Aynayn as what?", "A hill near Quba", "A market of Ta'if", "A pass near Hunayn"],
+    extreme: ["Sanat Aynayn: Wahshi's name for the year of Uhud comes from what?", "A battle of the Ansar", "A drought", "A peace treaty"]
+  },
+  "What lies between Aynayn and Uhud?": {
+    answer: "A valley",
+    harder: ["Siyar 1/178: baynahu wa bayna Uhud ____: what?", "A river", "A wall", "A trench"],
+    expert: ["Between the mountain Aynayn and Uhud lies what, says the report?", "A palm grove", "A well", "A plain of sand"],
+    superHard: ["Bukhari 4072: what separates Aynayn from Uhud?", "A road", "A town", "A fort"],
+    extreme: ["Aynun, a mountain below Uhud, has what between it and Uhud?", "Nothing at all", "A camp", "A lake"]
+  },
+  "Who called out for a duel before Hamzah answered?": {
+    answer: "Siba'",
+    harder: ["Siyar 1/178: qala ____: hal min mubariz? Who?", "Talhah ibn Abi Talhah", "Ubayy ibn Khalaf", "Ikrimah"],
+    expert: ["At Uhud, who cried: is there anyone to duel?", "Abu Sufyan", "Khalid ibn al-Walid", "Amr ibn al-As"],
+    superHard: ["Hamzah answered the call to duel of which man of Khuza'ah?", "Wahshi", "Jubayr", "Safwan"],
+    extreme: ["Ibn Umm Anmar called for a duel at Uhud. What was his name?", "Utbah", "Shaybah", "Tu'aymah"]
+  },
+  "Aynayn is a mountain near Badr.": {
+    answer: "False",
+    harder: "Siyar 1/178: Aynayn is a mountain beside Badr.",
+    expert: "The year of Aynayn is named after a hill at Badr.",
+    superHard: "Bukhari 4072 places Aynayn next to the wells of Badr.",
+    extreme: "Aynun lies between Makkah and Badr."
+  },
+  "What did Hamzah look like among the people at Uhud, Wahshi said?": {
+    answer: "A grey camel",
+    harder: ["Siyar 1/175: mithla al-jamal al-____: what colour?", "White", "Red", "Black"],
+    expert: ["Wahshi compared Hamzah in the ranks at Uhud to what?", "A roaring lion", "A tall tree", "A falling rock"],
+    superHard: ["Al-awraq: what did Wahshi say Hamzah was like?", "A desert wolf", "A swift horse", "A storm cloud"],
+    extreme: ["In the thick of the people, Wahshi saw Hamzah as what?", "A red camel", "A white horse", "A black bull"]
+  },
+  "What was Wahshi doing when the armies met at Uhud?": {
+    answer: "Looking for Hamzah",
+    harder: ["Siyar 1/175: wa kharajtu anzuru ____: what?", "Guarding Hind", "Holding the banner", "Carrying water"],
+    expert: ["Wahshi took his spear at Uhud and went out to do what?", "Fight anyone near", "Watch the camels", "Bring back arrows"],
+    superHard: ["Akhadhtu harbati: what did Wahshi then do at Uhud?", "Hid it in the camp", "Gave it to Jubayr", "Threw it at Ali"],
+    extreme: ["Once the armies met, Wahshi's only aim at Uhud was what?", "Taking spoils", "Saving Jubayr", "Running away"]
+  },
+  "Who came at Hamzah before Wahshi could?": {
+    answer: "Siba' of Khuza'ah",
+    harder: ["Siyar 1/175: taqaddamani ilayhi ____: who?", "Talhah of Abd ad-Dar", "Ikrimah of Makhzum", "Ubayy of Jumah"],
+    expert: ["Siba' ibn Abd al-Uzza went ahead of Wahshi. Which tribe was he from?", "Thaqif", "Hawazin", "Kinanah"],
+    superHard: ["As Wahshi got ready, who stepped toward Hamzah first?", "Abu Sufyan", "Khalid", "Wahshi's master"],
+    extreme: ["The man of Khuza'ah who stepped toward Hamzah first: name and tribe?", "Utbah of Abd Shams", "Amr of Sahm", "Abu Jahl of Makhzum"]
+  },
+  "Wahshi says Hamzah fought bravely at Uhud.": {
+    answer: "True",
+    harder: "Siyar 1/175: Wahshi saw Hamzah cutting through the people with his sword.",
+    expert: "Like a grey camel, Hamzah pressed through the ranks at Uhud.",
+    superHard: "Wahshi said nothing stood before Hamzah's sword at Uhud.",
+    extreme: "Even his foe Wahshi describes Hamzah's courage at Uhud."
+  },
+  "Whose women did he ﷺ hear weeping after Uhud?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Ibn Majah 1591: nisa' Bani ____: which clan?", "Banu Salimah", "Banu Awf", "Banu Sa'idah"],
+    expert: ["Siyar 1/174: the women of which Ansari clan wept for their dead?", "Banu an-Najjar", "Banu Zafar", "Banu Harithah"],
+    superHard: ["Sa'd ibn Mu'adh's clan: whose women wept after Uhud?", "Banu Qurayzah", "Banu Qaynuqa", "Banu Bayadah"],
+    extreme: ["Returning from Uhud, he ﷺ passed the weeping women of which clan?", "Banu Muttalib", "Banu Hashim", "Banu Ghifar"]
+  },
+  "What did the Prophet ﷺ say about Hamzah then?": {
+    answer: "He has no one to weep for him",
+    harder: ["Ibn Majah 1591: lakin Hamzah la ____ lahu: what?", "Grave", "Shroud", "Son"],
+    expert: ["Siyar 1/174: hearing the women, what did he ﷺ say of Hamzah?", "He is the best of them", "Let no one weep for him", "He was far from home"],
+    superHard: ["La bawakiya lah: what did he ﷺ mean about Hamzah?", "He had no grave", "He had no shroud", "He had no sons"],
+    extreme: ["Ibn Umar: what did he ﷺ say that made the Ansar women weep for Hamzah?", "Hamzah is in Paradise", "Hamzah was my uncle", "Hamzah fought best"]
+  },
+  "What did he ﷺ tell the women when he woke?": {
+    answer: "Go home and stop wailing",
+    harder: ["Ibn Majah 1591: murūhunna fal-yarji'na: what then?", "Stay until Fajr", "Weep for Hamzah too", "Come to the mosque"],
+    expert: ["Siyar 1/174: waking to find them still weeping, he ﷺ said what?", "Let them weep all night", "Bring food for them", "Call their men"],
+    superHard: ["La yabkina ala halik ba'd al-yawm: what did he ﷺ forbid?", "Visiting graves", "Praying for the dead", "Washing the dead"],
+    extreme: ["After the women wept for Hamzah by his door, he ﷺ said what?", "Thank you, stay", "Weep in the mosque", "Come back tomorrow"]
+  },
+  "Hamzah had many relatives in Madinah to weep for him.": {
+    answer: "False",
+    harder: "Ibn Majah 1591: many women of Hamzah's family wept for him in Madinah.",
+    expert: "Siyar 1/174: the Banu Abd al-Ashhal women were already weeping for Hamzah.",
+    superHard: "He ﷺ said Hamzah had more mourners than anyone.",
+    extreme: "The Ansar women did not weep for Hamzah."
+  },
+  "What was Hamzah shrouded in?": {
+    answer: "A short striped cloak",
+    harder: ["Siyar 1/177: wa kuffina fi ____: what?", "A white sheet", "His armor", "A silk robe"],
+    expert: ["Namirah: what was the cloth that shrouded Hamzah?", "Three Yemeni cloths", "A long woolen blanket", "A cotton gown"],
+    superHard: ["Anas: Hamzah was shrouded in one piece of what?", "Linen from Egypt", "A tent cloth", "A cloak of Persia"],
+    extreme: ["Tirmidhi 1016: what was called for to shroud Hamzah?", "A Yemeni burdah", "A woolen kisa", "A white izar"]
+  },
+  "When the cloak covered his head, what happened?": {
+    answer: "His feet showed",
+    harder: ["Siyar 1/177: idha khummira ra'suhu badat ____: what?", "Hands", "Shoulders", "Chest"],
+    expert: ["Anas: pulling the namirah over Hamzah's head left what bare?", "His face", "His arms", "Nothing"],
+    superHard: ["Tirmidhi 1016: the cloak covered the head and showed what?", "His back", "His hair", "His chest"],
+    extreme: ["Musa ibn Uqbah: raised to his head, the cloak showed what?", "His knees", "His hands", "His side"]
+  },
+  "How did they cover Hamzah's feet?": {
+    answer: "With plants",
+    harder: ["Siyar 1/179: fa-ghattaw qadamayhi bi-shay'in min al-____: what?", "Sand", "Cloth", "Stones"],
+    expert: ["Musa ibn Uqbah: the cloak was short, so Hamzah's feet were covered with what?", "Palm leaves only", "Sheepskin", "His shield"],
+    superHard: ["When the cloak could not reach Hamzah's feet, what was used?", "Another cloak", "His turban", "Earth"],
+    extreme: ["Min ash-shajar: what covered Hamzah's feet in the grave?", "Leather", "A second shroud", "Wool"]
+  },
+  "Hamzah was buried in rich, long cloth.": {
+    answer: "False",
+    harder: "Siyar 1/177: Hamzah was shrouded in a long cloak that covered all of him.",
+    expert: "Anas says Hamzah's shroud reached from his head to his feet.",
+    superHard: "Hamzah was buried in fine new cloth from Makkah.",
+    extreme: "Musa ibn Uqbah: there was cloth to spare for Hamzah's shroud."
+  },
+  "Who brought two cloths for Hamzah at Uhud?": {
+    answer: "Safiyyah, his sister",
+    harder: ["Siyar 1/183: ja'at ____ yawma Uhud ma'aha thawban: who?", "Fatimah, his niece", "Umm Ayman", "Nusaybah"],
+    expert: ["Urwah: which woman came on the day of Uhud with two cloths?", "Hind", "Asma", "Umm Sulaym"],
+    superHard: ["Az-Zubayr's mother came to Uhud with cloths for her brother. Who?", "Khadijah", "Arwa", "Atikah"],
+    extreme: ["Hamzah's sister, aunt of the Prophet ﷺ, came with two cloths. Her name?", "Umm Salamah", "Ruqayyah", "Umm Kulthum"]
+  },
+  "Whom did the Prophet ﷺ send to hold Safiyyah back?": {
+    answer: "Az-Zubayr",
+    harder: ["Siyar 1/183: fa-ba'atha ilayha ____ yahbisuha: whom?", "Ali", "Talhah", "Abu Bakr"],
+    expert: ["He ﷺ did not want Safiyyah to see Hamzah. Which son did he send to her?", "Mus'ab", "Abdullah", "Zayd"],
+    superHard: ["Urwah: who was sent to stop Safiyyah and take the two cloths?", "Umar", "Ammar", "Sa'd"],
+    extreme: ["Safiyyah's son, sent to hold her back at Uhud, was who?", "Ja'far", "Al-Abbas", "Abu Ubaydah"]
+  },
+  "Who lay beside Hamzah when Safiyyah came?": {
+    answer: "A man of the Ansar",
+    harder: ["Siyar 1/183: wa kana ila janbi Hamzah qatil min al-____: whom?", "Muhajirun", "Quraysh", "Bedouins"],
+    expert: ["Urwah: the man beside Hamzah, who shared the cloths, was from where?", "From Makkah", "From Abyssinia", "From Daws"],
+    superHard: ["Beside Hamzah at Uhud lay a fallen man. Who was he?", "Mus'ab ibn Umayr", "Abdullah ibn Jahsh", "His own son"],
+    extreme: ["The second cloth went to whom, says Urwah?", "Wahshi", "A man of Quraysh", "Safiyyah"]
+  },
+  "How were the two cloths shared?": {
+    answer: "By drawing lots",
+    harder: ["Siyar 1/183: fa-____ baynahuma: how?", "They cut them", "They asked Safiyyah", "They gave both to Hamzah"],
+    expert: ["Ashimu baynahuma: what did he ﷺ order for the two cloths?", "Give both to the Ansari", "Keep them for later", "Burn one"],
+    superHard: ["Urwah: whichever got the better cloth by what method kept it?", "By age", "By tribe", "By who fell first"],
+    extreme: ["How was it decided which man got the better of Safiyyah's cloths?", "Hamzah came first as uncle", "The Ansar chose", "Safiyyah chose"]
+  },
+  "They gave Hamzah the better cloth because he was the Prophet's ﷺ uncle.": {
+    answer: "False",
+    harder: "Siyar 1/183: the better cloth went to Hamzah as the Prophet's ﷺ uncle.",
+    expert: "Urwah says the Ansari got the smaller cloth because Hamzah came first.",
+    superHard: "No lots were drawn: Hamzah was given the finer of Safiyyah's cloths.",
+    extreme: "They chose the better cloth for Hamzah without asking."
+  },
+  "How did he ﷺ choose who went first into the grave?": {
+    answer: "Who knew more Quran",
+    harder: ["Bukhari 1343: ayyuhum akthar akhdhan li-l-____? For what?", "Wealth", "Battles", "Years"],
+    expert: ["Of two martyrs in one grave at Uhud, which was placed first?", "The elder one", "The first to fall", "The one of Quraysh"],
+    superHard: ["Jabir: he ﷺ asked a question before each burial at Uhud. About what?", "Their tribes", "Their debts", "Their children"],
+    extreme: ["Anas in Tirmidhi 1016: who was put nearer the qiblah in a shared grave?", "The bravest", "The youngest", "The one with sons"]
+  },
+  "What did he ﷺ say over the martyrs of Uhud?": {
+    answer: "I will be a witness over these",
+    harder: ["Bukhari 1343: ana ____ ala ha'ula'i yawm al-qiyamah: what?", "An intercessor for", "A host for", "A guard over"],
+    expert: ["Jabir: burying the martyrs of Uhud, he ﷺ said he would be what for them?", "Their imam in Paradise", "Their avenger", "Their heir"],
+    superHard: ["Siyar 1/177: ana shahidun alaykum: what did he ﷺ say over Uhud's dead?", "Bury them in Makkah", "Wash them well", "Let them be named"],
+    extreme: ["On the Day of Resurrection, what will he ﷺ be for Uhud's martyrs?", "Their judge", "Their scribe", "Their guide only"]
+  },
+  "How were Hamzah and the other martyrs of Uhud buried?": {
+    answer: "With their blood, unwashed",
+    harder: ["Bukhari 1343: bi-dima'ihim, wa lam ____: what was not done?", "Prayed over in Makkah", "Wrapped", "Named"],
+    expert: ["Jabir: what did he ﷺ order about washing the martyrs of Uhud?", "Wash them three times", "Wash only the faces", "Wash them with lote leaves"],
+    superHard: ["The martyrs of Uhud went into the earth how, says Jabir?", "After a full wash", "In new white shrouds", "Each alone"],
+    extreme: ["Lam yughassalu: what is the ruling Jabir shows for those martyrs?", "Washed like others", "Washed by family", "Washed after Asr"]
+  },
+  "Two martyrs could share one cloth at Uhud.": {
+    answer: "True",
+    harder: "Bukhari 1343: he ﷺ gathered every two martyrs of Uhud in one cloth.",
+    expert: "Jabir says the martyrs of Uhud were shrouded two to one cloth.",
+    superHard: "Siyar 1/177: two and three men were shrouded in one cloth.",
+    extreme: "With few cloths and many dead, martyrs shared shrouds at Uhud."
+  },
+  "Where did Allah put the souls of the martyrs of Uhud?": {
+    answer: "In green birds",
+    harder: ["Abu Dawud 2520: fi ajwafi tayrin ____: what colour?", "White", "Golden", "Blue"],
+    expert: ["Ibn Abbas: when your brothers fell at Uhud, where were their souls placed?", "In white doves", "In lamps of silver", "In rivers of milk"],
+    superHard: ["Siyar 1/183: arwahahum fi ajwafi tayr: what kind of birds?", "Black birds", "Red birds", "Sea birds"],
+    extreme: ["Which birds go down to the rivers of Paradise holding the martyrs' souls?", "Golden eagles", "White swans", "Silver hawks"]
+  },
+  "Where do the green birds of the martyrs rest?": {
+    answer: "In lamps of gold under the Throne",
+    harder: ["Abu Dawud 2520: ta'wi ila qanadil min ____: of what?", "Silver in the gardens", "Light in the sky", "Pearl by the rivers"],
+    expert: ["Ibn Abbas: hung in the shade of the Throne are what, where the birds rest?", "Nests of pearl", "Trees of gold", "Tents of silk"],
+    superHard: ["Siyar 1/183: mu'allaqah fi zill al-arsh: what hangs there?", "Gardens", "Cups", "Palaces"],
+    extreme: ["After eating from Paradise, where do the martyrs' birds go to rest?", "Under the Lote Tree", "On the Kaaba of the sky", "In the clouds"]
+  },
+  "Which ayah came down about the martyrs in green birds?": {
+    answer: "3:169",
+    harder: ["Abu Dawud 2520: wa la tahsabanna alladhina qutilu: which ayah?", "2:154", "4:69", "47:4"],
+    expert: ["Siyar 1/184: Al Imran: what number is the ayah sent down for them?", "3:154", "3:139", "3:200"],
+    superHard: ["Do not think those slain in Allah's way are dead. Which ayah?", "9:111", "61:4", "22:58"],
+    extreme: ["Allah said: I will tell them, and sent down which ayah of Al Imran?", "3:110", "3:103", "3:185"]
+  },
+  "The martyrs asked who would tell their brothers, and Allah said: I will.": {
+    answer: "True",
+    harder: "Abu Dawud 2520: Allah said: I will tell them about you.",
+    expert: "Siyar 1/183: ana uballighuhum ankum, said Allah to the martyrs.",
+    superHard: "The martyrs wanted their brothers to know they were alive in Paradise.",
+    extreme: "Allah answered the martyrs' wish by sending down 3:169."
+  },
+  "What did he ﷺ wish when he remembered the people of Uhud?": {
+    answer: "To have stayed with them",
+    harder: ["Siyar 1/184: lawadidtu anni ghudirtu: what did he ﷺ wish?", "To have won that day", "To have saved Hamzah", "To have prayed there each week"],
+    expert: ["Jabir: speaking of Uhud's people, what did he ﷺ say he wished, by Allah?", "To be buried in Makkah", "To see Uhud again", "To fight them again"],
+    superHard: ["Ghudirtu: what did he ﷺ long for, remembering Uhud?", "A long life", "A great victory", "A new mosque"],
+    extreme: ["Mentioning the martyrs of Uhud, he ﷺ swore and wished for what?", "To bring them back", "To raise a building there", "To have their names written"]
+  },
+  "Where did he ﷺ say his companions were left?": {
+    answer: "At the foot of the mountain",
+    harder: ["Siyar 1/184: ashab ____ al-jabal: where?", "The peak of", "The far side of", "A cave in"],
+    expert: ["Fahs al-jabal: where did the people of Uhud lie, in his ﷺ words?", "On the hilltop", "Inside the valley of Aqiq", "Beside the well"],
+    superHard: ["Jabir: by Allah, I wish I had stayed with the companions of where?", "The trench", "The tree", "The cave"],
+    extreme: ["Where were Uhud's martyrs left, in the words he ﷺ swore by?", "In al-Baqi", "At Quba", "By the Kaaba"]
+  },
+  "Which Companion reports his ﷺ wish?": {
+    answer: "Jabir ibn Abdullah",
+    harder: ["Siyar 1/184: an Abd ar-Rahman ibn Jabir an ____: from whom?", "Anas ibn Malik", "Ibn Abbas", "Abu Hurairah"],
+    expert: ["Abd ar-Rahman narrates the wish about Uhud from his father. Who?", "Abu Sa'id", "Al-Bara", "Ka'b ibn Malik"],
+    superHard: ["Whose father, Abdullah, fell at Uhud, and who narrates this wish?", "Sa'd ibn Abi Waqqas", "Talhah", "Ibn Mas'ud"],
+    extreme: ["Ibn Ishaq: Asim ibn Umar from Abd ar-Rahman from his father. Who?", "Ubayy ibn Ka'b", "Zayd ibn Thabit", "Ibn Umar"]
+  },
+  "He ﷺ meant he wished he had fallen with them.": {
+    answer: "True",
+    harder: "Siyar 1/184: yaqul: qutiltu ma'ahum, explaining his ﷺ wish.",
+    expert: "Jabir explains: he ﷺ meant he wished he had died with them.",
+    superHard: "To be left with them at the foot of the mountain meant falling with them.",
+    extreme: "His ﷺ wish was to have been a martyr of Uhud with them."
+  },
+  "What did Hamzah's daughter call as the Prophet ﷺ left Makkah?": {
+    answer: "Uncle, uncle!",
+    harder: ["Bukhari 4251: tunadi: ya ____, ya ____: what?", "Father, father!", "Brother, brother!", "Mother, mother!"],
+    expert: ["Leaving Makkah after the Umrah, a little girl ran after him ﷺ calling what?", "Take me with you!", "Help me!", "Do not go!"],
+    superHard: ["Al-Bara: what did the daughter of Hamzah cry out as she followed?", "Who will feed me?", "Where is my father?", "Wait, wait!"],
+    extreme: ["Ya amm, ya amm: what words did the girl call out?", "My father! My father!", "Help me, help me!", "Wait for me!"]
+  },
+  "Which three men asked to raise her?": {
+    answer: "Ali, Ja'far and Zayd",
+    harder: ["Bukhari 4251: fakhtasama fiha ____: who disputed over her?", "Ali, Hasan and Husayn", "Ja'far, Aqil and Ali", "Zayd, Usamah and Ali"],
+    expert: ["Al-Bara: in Madinah, who quarreled over Hamzah's daughter?", "Abu Bakr, Umar and Ali", "Al-Abbas, Ali and Zayd", "Ja'far, Talhah and Ali"],
+    superHard: ["My uncle's daughter, my uncle's daughter, my brother's daughter: who said these?", "Ali, Aqil and Zayd", "Ja'far, Al-Abbas and Zayd", "Ali, Ja'far and Usamah"],
+    extreme: ["Three men wanted Hamzah's girl. Who were they?", "Uthman, Ali and Zayd", "Ali, Ja'far and Az-Zubayr", "Ja'far, Zayd and Usamah"]
+  },
+  "To whom did he ﷺ give Hamzah's daughter?": {
+    answer: "Her mother's sister",
+    harder: ["Bukhari 4251: fa-qada biha li-____: for whom?", "Her uncle Ali", "Her grandmother", "Her brother"],
+    expert: ["Ja'far's wife was the girl's aunt. Who got the child?", "Ali, the cousin", "Zayd, the brother", "Fatimah"],
+    superHard: ["Al-Bara: the Prophet ﷺ ruled the girl should live with whom?", "The eldest man", "The nearest by blood", "Whoever found her"],
+    extreme: ["Khalatuha: to which relative did the girl go?", "Her father's sister", "Her mother", "Her cousin"]
+  },
+  "What did he ﷺ say about a mother's sister?": {
+    answer: "She is like the mother",
+    harder: ["Bukhari 4251: al-khalah bi-manzilat al-____: what?", "The aunt", "The sister", "The grandmother"],
+    expert: ["Ruling for Ja'far's wife, he ﷺ said a mother's sister has what standing?", "Like a stranger", "Like a servant", "Like a guest"],
+    superHard: ["Al-Bara: what rule came from the dispute over Hamzah's daughter?", "The father's sister comes first", "The eldest man decides", "Lots are drawn"],
+    extreme: ["Bi-manzilat al-umm: what did he ﷺ say of the khalah?", "She is like a sister", "She is like a guest", "She has no right"]
+  },
+  "Zayd said she was the daughter of his brother.": {
+    answer: "True",
+    harder: "Bukhari 4251: Zayd said: she is the daughter of my brother.",
+    expert: "Zayd ibn Harithah called Hamzah his brother when asking for the girl.",
+    superHard: "Al-Bara: Zayd claimed the girl as his brother's daughter.",
+    extreme: "Zayd's claim rested on his brotherhood with Hamzah."
+  },
+  "Where did Wahshi flee when Makkah was opened?": {
+    answer: "Ta'if",
+    harder: ["Siyar 1/175: harabtu ila al-____: where?", "Yamamah", "Hims", "Jeddah"],
+    expert: ["After the opening of Makkah, which town did Wahshi run to?", "Khaybar", "Najran", "Tabuk"],
+    superHard: ["Bukhari 4072: Wahshi stayed in Makkah until Islam spread, then left for where?", "Sham", "Yemen", "Bahrain"],
+    extreme: ["Wahshi later came to Madinah with the messengers of which town he had fled to?", "Makkah", "Jeddah", "Najd"]
+  },
+  "Which lands did Wahshi think of running to?": {
+    answer: "Sham or Yemen",
+    harder: ["Siyar 1/175: alhaqu bi-____ aw al-Yaman: where?", "Iraq", "Egypt", "Abyssinia"],
+    expert: ["When Ta'if sent its delegation, Wahshi thought of fleeing where?", "Persia or Rome", "Abyssinia or Egypt", "Najd or Bahrain"],
+    superHard: ["Wahshi said: I will go to Sham, or ____, or any land: which?", "Iraq", "Oman", "Persia"],
+    extreme: ["Wahshi's plan, when the earth felt narrow, was to go where?", "Back to Makkah", "To Musaylimah", "To Khaybar"]
+  },
+  "What did a man tell the worried Wahshi?": {
+    answer: "He does not put to death anyone who enters his religion",
+    harder: ["Siyar 1/175: inna Muhammad la yaqtulu ahadan ____: who?", "He will take you as a slave", "He sends his foes away", "He pays those who come"],
+    expert: ["What words made Wahshi go to Madinah instead of fleeing?", "He forgives only Quraysh", "He wants a ransom", "He is far away"],
+    superHard: ["Bukhari 4072: Wahshi was told the Prophet ﷺ does not harm whom?", "Children", "Traders", "Old men"],
+    extreme: ["Dakhala fi dinih: what did the man say about those who enter Islam?", "They must leave Makkah", "They must pay zakat first", "They must fight Ta'if"]
+  },
+  "Wahshi felt safe and calm in Ta'if.": {
+    answer: "False",
+    harder: "Siyar 1/175: in Ta'if, Wahshi felt at peace and stayed for years.",
+    expert: "When Ta'if sent its delegation, Wahshi was happy to stay behind.",
+    superHard: "Wahshi never thought of leaving Ta'if for Sham or Yemen.",
+    extreme: "Daqat alayya al-ard: Wahshi said the land felt wide and safe."
+  },
+  "When did he ﷺ pray over the martyrs of Uhud as over the dead?": {
+    answer: "A few days before his death",
+    harder: ["Siyar 1/181: fa-hadha kana qabla mawtihi ____: when?", "On the day of the battle", "At the next Eid", "After Badr"],
+    expert: ["Adh-Dhahabi: the prayer over Uhud's dead in Uqbah's hadith came when?", "Right after the burial", "On the way back from Hunayn", "In the year of Khaybar"],
+    superHard: ["Uqbah's report: after praying over Uhud's dead he ﷺ went up the minbar. When was it?", "A month after Uhud", "At the Farewell Hajj", "On the night of Isra"],
+    extreme: ["Jabir says they were not prayed over at Uhud. When did he ﷺ pray for them?", "Never", "At the conquest of Makkah", "In the year of Tabuk"]
+  },
+  "Which Companion reports that prayer?": {
+    answer: "Uqbah ibn Amir",
+    harder: ["Bukhari 1344: an ____: who narrates the prayer over Uhud's dead?", "Jabir ibn Abdullah", "Abu Sa'id", "Anas ibn Malik"],
+    expert: ["Siyar 1/181: from the hadith of whom, in the two Sahihs?", "Abu Hurairah", "Ibn Abbas", "Ammar"],
+    superHard: ["The Companion of Juhaynah who saw him ﷺ pray for Uhud's martyrs?", "Abu Musa", "Ka'b ibn Malik", "Mu'adh"],
+    extreme: ["Who told of the prayer for Uhud's martyrs and the warning about the world?", "Abu Dharr", "Sahl ibn Sa'd", "Ibn Mas'ud"]
+  },
+  "What did he ﷺ say he feared for his people after him?": {
+    answer: "Competing for the world",
+    harder: ["Bukhari 1344: akhafu an tanafasu ____: in what?", "Leaving prayer", "Weak faith", "War with Rome"],
+    expert: ["After the prayer for Uhud's dead, what did he ﷺ warn of from the minbar?", "Idol worship", "Forgetting Uhud", "Losing Madinah"],
+    superHard: ["Uqbah: I see my pool now, he ﷺ said, and I fear for you what?", "Hunger", "Poverty", "Plague"],
+    extreme: ["Not shirk, but what did he ﷺ fear most for his Companions?", "Disobeying their leaders", "Losing battles", "Leaving Arabia"]
+  },
+  "He ﷺ said he feared his people would go back to idols.": {
+    answer: "False",
+    harder: "Bukhari 1344: he ﷺ said he feared his people would worship others after him.",
+    expert: "From the minbar he ﷺ warned that his people would return to idols.",
+    superHard: "Uqbah: his fear for them was shirk, not the world.",
+    extreme: "He ﷺ said: I fear you will worship others with Allah after me."
+  },
+  "Which spear did Wahshi carry against Musaylimah?": {
+    answer: "The one that struck Hamzah",
+    harder: ["Siyar 1/176: bi-harbati allati ____ biha Hamzah: which?", "A spear from Ta'if", "A spear given by Khalid", "A broken spear"],
+    expert: ["Wahshi went to Yamamah with which weapon, by his words in Siyar?", "Abu Bakr's sword", "A bow", "A new lance"],
+    superHard: ["Bukhari 4072: Wahshi went out against Musaylimah to make amends with what?", "A sword of Quraysh", "A Persian spear", "His bare hands"],
+    extreme: ["Harbati: what did Wahshi say of the spear he took to Yamamah?", "A gift from Abu Bakr", "A new one from Ta'if", "It belonged to Khalid"]
+  },
+  "Who struck Musaylimah together with Wahshi?": {
+    answer: "A man of the Ansar",
+    harder: ["Siyar 1/176: wa idha rajulun min al-____ yuriduhu: of whom?", "Muhajirun", "Thaqif", "Bedouins"],
+    expert: ["Bukhari 4072: who struck Musaylimah on the head with a sword?", "Khalid", "Wahshi himself", "Abu Bakr's son"],
+    superHard: ["Wahshi did not strike alone. Who came from the other side?", "A man of Quraysh", "A man of Daws", "A man of Yemen"],
+    extreme: ["Fa-rabbuka a'lamu: who else struck Musaylimah?", "A slave of Ta'if", "A man of Hims", "Musaylimah's guard"]
+  },
+  "Wahshi said that if he struck down Musaylimah, he had struck whom?": {
+    answer: "The best after the Prophet ﷺ and the worst of people",
+    harder: ["Siyar 1/176: khayr an-nas ba'd rasulillah ﷺ wa ____: and whom?", "Two good men", "Two of Quraysh", "Two leaders of Makkah"],
+    expert: ["Hamzah and Musaylimah: how did Wahshi sum up the two men he struck?", "The bravest and the richest", "The oldest and the youngest", "Two kings"],
+    superHard: ["Wahshi weighed his two spear throws. What were the two men to him?", "Two strangers", "Two brothers", "Two enemies alike"],
+    extreme: ["Wa qataltu sharr an-nas: how did Wahshi sum up his two throws?", "Both were the worst", "Both were the best", "Both were kings"]
+  },
+  "Where did Wahshi see Musaylimah standing?": {
+    answer: "In a gap in a wall",
+    harder: ["Siyar 1/179: qa'im fi thulmati ____: in a gap of what?", "A tent", "A fort tower", "A hill"],
+    expert: ["Bukhari 4072: Musaylimah stood near what, like an ash-coloured camel?", "A well", "A gate", "A palm tree"],
+    superHard: ["Wahshi saw a man with wild hair standing where?", "On his horse", "In the market", "On a roof"],
+    extreme: ["Like a grey camel, his hair messy: where was Musaylimah?", "Behind his army", "Inside his house", "On a rock"]
+  },
+  "Wahshi was sure that he alone felled Musaylimah.": {
+    answer: "False",
+    harder: "Siyar 1/176: Wahshi said he alone felled Musaylimah.",
+    expert: "Wahshi claimed Musaylimah without doubt.",
+    superHard: "No one else struck Musaylimah, Wahshi said.",
+    extreme: "Fa-rabbuka a'lam: Wahshi swore he alone was the one."
+  },
+  "In which town did Wahshi live in his old age?": {
+    answer: "Hims",
+    harder: ["Siyar 1/174: fa-mararna bi-____, wa kana Wahshi biha: where?", "Damascus", "Basra", "Kufa"],
+    expert: ["Ja'far ibn Amr found Wahshi in which town of Sham?", "Jerusalem", "Aleppo", "Tabuk"],
+    superHard: ["In the time of Mu'awiyah, the old Wahshi was living where?", "Ta'if", "Makkah", "Yamamah"],
+    extreme: ["Bukhari 4072: Wahshi used to live in which place in Syria?", "Antioch", "Ba'albak", "Ayla"]
+  },
+  "Who went with Ubaydullah ibn Adiyy to ask Wahshi?": {
+    answer: "Ja'far ibn Amr",
+    harder: ["Siyar 1/174: kharajtu ana wa Ubaydullah: who is the speaker?", "Sulayman ibn Yasar", "Ja'far ibn Abi Talib", "Abdullah ibn al-Fadl"],
+    expert: ["Bukhari 4072: the narrator who went out with Ubaydullah to Hims?", "Ibn Ishaq", "Ibn Umar", "Abd al-Aziz"],
+    superHard: ["The son of Amr ibn Umayyah ad-Damri who visited Wahshi was who?", "Amr ibn Umayyah himself", "Ja'far ibn Abi Talib", "Ubaydullah's brother"],
+    extreme: ["Who tells the story of the visit to Wahshi in his own words?", "Ubaydullah ibn Adiyy", "Wahshi's son", "Jubayr ibn Mut'im"]
+  },
+  "How much of Ubaydullah could Wahshi see?": {
+    answer: "Only his eyes and feet",
+    harder: ["Siyar 1/178: ma yara Wahshi illa ____: what?", "His beard and hands", "His face and hair", "His back"],
+    expert: ["Ubaydullah wrapped his turban so Wahshi saw what?", "Nothing at all", "His whole face", "Only his mouth"],
+    superHard: ["Bukhari 4072: wearing his turban, Ubaydullah showed only what?", "His hands and nose", "His forehead", "His hair"],
+    extreme: ["Mu'tajir bi-imamatihi: what was left uncovered of Ubaydullah?", "His face", "His arms", "His shoulders"]
+  },
+  "How did Wahshi know Ubaydullah?": {
+    answer: "From his feet as a baby",
+    harder: ["Siyar 1/178: la-ka'anni anzuru ila ____: to what?", "Your eyes", "Your father", "Your hands"],
+    expert: ["Wahshi had once carried baby Ubaydullah to whom?", "His grandmother", "His father", "The Kaaba"],
+    superHard: ["Bukhari 4072: what made Wahshi think he knew the veiled man?", "His voice", "His horse", "His name"],
+    extreme: ["How did the old Wahshi guess who the veiled man was?", "From his turban", "From his sword", "From his companion"]
+  },
+  "They asked Wahshi to tell how Hamzah fell.": {
+    answer: "True",
+    harder: "Siyar 1/178: Ubaydullah uncovered his face and asked about Hamzah.",
+    expert: "Ja'far ibn Amr and Ubaydullah went to Hims to hear Wahshi's story of Hamzah.",
+    superHard: "Wahshi agreed to tell them as he had told the Prophet ﷺ.",
+    extreme: "Bukhari 4072: will you tell us how Hamzah was slain? Yes, said Wahshi."
   }
 };
