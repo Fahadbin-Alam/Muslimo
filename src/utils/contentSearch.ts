@@ -32,6 +32,8 @@ export type ContentHit = {
   source?: Pick<LessonSource, "url" | "highlight" | "summary">;
 };
 
+export type ContentEntry = Entry;
+
 type Entry = ContentHit & {
   rank: number;
   /** Book and number keys ("bukhari 5090"). */
@@ -265,15 +267,43 @@ function onePerReference(entries: readonly Entry[], limit: number): ContentHit[]
  * hundred lessons per step, so the screen never stops); `search` finds whatever is read so far, and `onReady` says
  * when more has been read so the screen can look again.
  */
-export function createContentSearch(sections: readonly LearningSection[], lessonsById: Readonly<Record<string, Lesson>>, chunk = 400) {
+export function createContentSearch(
+  sections: readonly LearningSection[],
+  lessonsById: Readonly<Record<string, Lesson>>,
+  chunk = 400,
+  /**
+   * In the app the list is made with the course and downloaded the first time search opens (lessonContent.ts):
+   * `entries` reads it once it is on the phone, `fetch` downloads it. Without this it is made from the lessons.
+   */
+  made?: { entries: () => Entry[] | undefined; fetch: () => Promise<boolean> }
+) {
   let entries: Entry[] | undefined;
+  let fetching = false;
+  let wanted: readonly SupportedLanguage[] = [];
   const words: Partial<Record<SupportedLanguage, string[]>> = {};
   const queue: SupportedLanguage[] = [];
   const listeners = new Set<() => void>();
   let working = false;
   let waits = 0;
 
-  const all = () => (entries ??= buildContentEntries(sections, lessonsById));
+  const all = (): Entry[] => {
+    if (entries) return entries;
+    if (!made) return (entries = buildContentEntries(sections, lessonsById));
+    entries = made.entries();
+    if (entries) return entries;
+    // Not on the phone yet: download it once (again on a later search, if there was no internet).
+    if (!fetching) {
+      fetching = true;
+      void made
+        .fetch()
+        .catch(() => false)
+        .then((saved) => {
+          fetching = false;
+          if (saved && made.entries()) want(wanted);
+        });
+    }
+    return [];
+  };
   const step = () => {
     const list = all();
     const language = queue[0];
@@ -303,6 +333,7 @@ export function createContentSearch(sections: readonly LearningSection[], lesson
     setTimeout(step, STEP_REST_MS);
   };
   const want = (languages: readonly SupportedLanguage[]) => {
+    wanted = languages;
     for (const language of languages) {
       if (!queue.includes(language) && (words[language]?.length ?? 0) < all().length) queue.push(language);
     }

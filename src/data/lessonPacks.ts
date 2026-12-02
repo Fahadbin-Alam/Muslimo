@@ -4,8 +4,12 @@ import type { StoryPlan } from "./stories";
 /**
  * Lesson packs: how the app keeps the course light, the way Duolingo does. The course (the map of topics, units and
  * circles, and each lesson's page without its questions) is small and stays in memory. The questions, over 40,000 of
- * them, live in packs of a few dozen lessons each and are opened only when a lesson that needs them is played; a
- * few packs stay open at a time and the rest are let go.
+ * them, live in one pack per unit and are opened only when a lesson that needs them is played; a few packs stay open
+ * at a time and the rest are let go.
+ *
+ * Only the first unit of each topic ships inside the app. The rest are downloaded a unit at a time, in the learner's
+ * language only, and saved on the phone (src/services/lessonContent.ts), so the app stays small however many lessons
+ * are added.
  *
  * The packs are made from the lesson files every time the app is bundled (scripts/lesson-packs, run by
  * metro.config.js), so they always hold exactly what courseBuild.ts builds: edit the lesson files as before.
@@ -46,8 +50,8 @@ export type LessonIndex = {
   course: LearningCourse;
   /** Each lesson as courseBuild.ts makes it, without its PACKED_FIELDS. */
   lessons: Record<string, Partial<Lesson>>;
-  /** The pack (by number) holding each lesson's packed part. */
-  packOf: Record<string, number>;
+  /** The pack (by its key: the lesson's unit) holding each lesson's packed part. */
+  packOf: Record<string, string>;
   /** Which PACKED_FIELDS each lesson has, as bits (bit i: PACKED_FIELDS[i]). */
   fieldsOf: Record<string, number>;
   battle: BattleLessons;
@@ -58,36 +62,37 @@ export type LessonIndex = {
 /** One pack: lesson id to its packed part. */
 export type LessonPack = Record<string, Partial<Pick<Lesson, PackedField>>>;
 
-/** About how much question text goes in a pack, so opening one stays quick on a cheap phone. */
-export const PACK_BYTES = 250_000;
+/** The pack of lessons that sit in no circle (a few lessons other screens open by id). */
+export const LOOSE_PACK = "~loose";
+
+/** A unit's pack key: its unit id, kept to letters, digits and dashes so it can name a file. */
+export function packKeyOf(branchId: string) {
+  return branchId.replace(/[^A-Za-z0-9_-]/g, "_");
+}
 
 /**
- * Splits the course into the index and the packs. Lessons go into packs in the order the course teaches them, so the
- * lessons of one unit (and the next few) share a pack and playing through a unit opens one or two packs.
+ * Splits the course into the index and the packs: one pack per unit, the way Duolingo sends a unit when the learner
+ * gets to it. A unit's pack keeps its key from one version of the app to the next, so a learner's saved units stay
+ * saved. A lesson in more than one circle goes in the pack of the first.
  */
 export function packCourse(
   course: LearningCourse,
   lessonsById: Record<string, Lesson>,
   battle: BattleLessons,
   /** Fills in what a packed question carries with it (its harder versions: questionTiers.ts). */
-  decorate: (challenge: Challenge) => Challenge = (challenge) => challenge,
-  packBytes = PACK_BYTES
-): { index: LessonIndex; packs: LessonPack[] } {
-  const order: string[] = [];
-  const placed = new Set<string>();
-  const place = (id: string) => {
-    if (!placed.has(id) && lessonsById[id]) {
-      placed.add(id);
-      order.push(id);
+  decorate: (challenge: Challenge) => Challenge = (challenge) => challenge
+): { index: LessonIndex; packs: Record<string, LessonPack> } {
+  const packOf: Record<string, string> = {};
+  for (const section of course.sections) {
+    for (const node of section.nodes) {
+      for (const id of node.lessonIds) if (lessonsById[id] && packOf[id] === undefined) packOf[id] = packKeyOf(node.branchId);
     }
-  };
-  for (const section of course.sections) for (const node of section.nodes) node.lessonIds.forEach(place);
-  Object.keys(lessonsById).forEach(place);
+  }
 
   // Keep the lessons in the order courseBuild.ts made them: some screens list Object.values(LESSONS_BY_ID).
   const lessons: LessonIndex["lessons"] = {};
   const fieldsOf: Record<string, number> = {};
-  const packed: Record<string, LessonPack[string]> = {};
+  const packs: Record<string, LessonPack> = {};
   for (const [id, lesson] of Object.entries(lessonsById)) {
     const light: Partial<Lesson> = {};
     const heavy: Record<string, unknown> = {};
@@ -103,51 +108,38 @@ export function packCourse(
     }
     lessons[id] = light;
     fieldsOf[id] = bits;
-    packed[id] = heavy as LessonPack[string];
+    const key = (packOf[id] ??= LOOSE_PACK);
+    (packs[key] ??= {})[id] = heavy as LessonPack[string];
   }
-
-  const packs: LessonPack[] = [];
-  const packOf: Record<string, number> = {};
-  let current: LessonPack = {};
-  let size = 0;
-  for (const id of order) {
-    const bytes = JSON.stringify(packed[id]).length;
-    if (size > 0 && size + bytes > packBytes) {
-      packs.push(current);
-      current = {};
-      size = 0;
-    }
-    current[id] = packed[id];
-    size += bytes;
-    packOf[id] = packs.length;
-  }
-  if (size > 0 || !packs.length) packs.push(current);
   return { index: { course, lessons, packOf, fieldsOf, battle }, packs };
 }
 
 /**
  * The lessons as the app uses them: a lesson's packed part (questions and page) is read from its pack when the
- * lesson asks for it, and the last few packs opened are kept (a lesson asks many times while it is played).
+ * lesson asks for it, and the last few packs opened are kept (a lesson asks many times while it is played). A pack
+ * that is not on the phone yet (lessonContent.ts downloads it) reads as a lesson with no questions and no page, and
+ * is looked for again the next time it is asked for.
  */
 export function lessonsFromPacks(
   index: LessonIndex,
-  openPack: (pack: number) => LessonPack,
-  keepOpen = 6
-): { lessons: Record<string, Lesson>; packsOpened: () => number } {
-  const open = new Map<number, LessonPack>();
+  openPack: (key: string) => LessonPack | undefined,
+  keepOpen = 8
+): { lessons: Record<string, Lesson>; packsOpened: () => number; openKeys: () => string[] } {
+  const open = new Map<string, LessonPack>();
   let opened = 0;
-  const packFor = (pack: number) => {
-    let found = open.get(pack);
+  const packFor = (key: string) => {
+    let found = open.get(key);
     if (found) {
       // Most recently used last, so the oldest is the first let go.
-      open.delete(pack);
-      open.set(pack, found);
+      open.delete(key);
+      open.set(key, found);
       return found;
     }
-    found = openPack(pack);
+    found = openPack(key);
+    if (!found) return undefined;
     opened += 1;
-    open.set(pack, found);
-    if (open.size > keepOpen) open.delete(open.keys().next().value as number);
+    open.set(key, found);
+    if (open.size > keepOpen) open.delete(open.keys().next().value as string);
     return found;
   };
 
@@ -155,8 +147,8 @@ export function lessonsFromPacks(
   // do not each carry their own small functions.
   const accessors = PACKED_FIELDS.map((field) => ({
     get(this: Lesson) {
-      const pack = index.packOf[this.id];
-      const value = pack === undefined ? undefined : packFor(pack)[this.id]?.[field];
+      const key = index.packOf[this.id];
+      const value = key === undefined ? undefined : packFor(key)?.[this.id]?.[field];
       return value ?? (field === "challenges" ? [] : undefined);
     },
     // Nothing in the app changes a lesson; if something ever does, the lesson keeps its own copy of that part.
@@ -176,7 +168,7 @@ export function lessonsFromPacks(
     });
     lessons[id] = lesson;
   }
-  return { lessons, packsOpened: () => opened };
+  return { lessons, packsOpened: () => opened, openKeys: () => [...open.keys()] };
 }
 
 /** Battle questions (by id, in order) as the ready-made list: each lesson once, with the places of its questions. */

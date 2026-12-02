@@ -25,6 +25,8 @@ import { useBackToClose } from "./sheetParts";
 export type StorySheetProps = {
   visible: boolean;
   onClose: () => void;
+  /** Gets a story's lessons onto the phone before it opens (they may not be downloaded yet); false keeps it shut. */
+  prepareStory?: (story: Story) => Promise<boolean>;
   /** Every story, in order (src/data/stories.ts). */
   stories: readonly Story[];
   /** Ids of the stories already read to the end. */
@@ -323,7 +325,7 @@ function StoryPlayer({
  * a story is read scene by scene, the teacher telling each one with its source, and a question after every
  * second scene. A wrong answer can be tried again; only first-try answers give XP.
  */
-export function StorySheet({ visible, onClose, stories, readIds, group = "seerah", storyId, language, mascotVariant, accent, onFinish, topGap = 40, bottomInset = 0 }: StorySheetProps) {
+export function StorySheet({ visible, onClose, prepareStory, stories, readIds, group = "seerah", storyId, language, mascotVariant, accent, onFinish, topGap = 40, bottomInset = 0 }: StorySheetProps) {
   const [shelf, setShelf] = useState<StoryGroup>(group);
   const [openId, setOpenId] = useState<string | undefined>(storyId);
   const [round, setRound] = useState(0);
@@ -338,7 +340,9 @@ export function StorySheet({ visible, onClose, stories, readIds, group = "seerah
     }
   }, [group, storyId, visible]);
 
-  const openStory = (id: string) => {
+  const openStory = async (id: string) => {
+    const story = stories.find((item) => item.id === id);
+    if (story && prepareStory && !(await prepareStory(story))) return;
     setRound((value) => value + 1);
     setOpenId(id);
   };
@@ -374,7 +378,7 @@ export function StorySheet({ visible, onClose, stories, readIds, group = "seerah
           accent={accent}
           bottomInset={bottomInset}
           onFinish={(right) => onFinish(open.id, right)}
-          onNext={() => next && openStory(next.id)}
+          onNext={() => next && void openStory(next.id)}
           onDone={() => setOpenId(undefined)}
         />
       ) : (
@@ -404,9 +408,9 @@ export function StorySheet({ visible, onClose, stories, readIds, group = "seerah
                 <Text style={styles.heroCount}>{t("{done} of {total} read", { done: readCount, total: list.length })}</Text>
               </View>
             </View>
-            {firstUnread ? <GameButton label={t(readCount ? "Keep reading" : "Start reading")} fullWidth onPress={() => openStory(firstUnread.id)} testID="story-start" style={styles.start} /> : null}
+            {firstUnread ? <GameButton label={t(readCount ? "Keep reading" : "Start reading")} fullWidth onPress={() => void openStory(firstUnread.id)} testID="story-start" style={styles.start} /> : null}
             {list.map((story) => (
-              <StoryRow key={story.id} story={story} read={readIds.has(story.id)} accent={accent} onPress={() => openStory(story.id)} />
+              <StoryRow key={story.id} story={story} read={readIds.has(story.id)} accent={accent} onPress={() => void openStory(story.id)} />
             ))}
           </ScrollView>
         </>

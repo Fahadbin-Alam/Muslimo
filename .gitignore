@@ -32,3 +32,5 @@ targets/*/Assets.xcassets/
 # Copied from src/translations/content by metro.config.js at every bundle.
 assets/languages/
 src/data/generated/
+# The downloaded units' files, made with the lesson packs (scripts/lesson-packs); published to the website by CI.
+public/content/

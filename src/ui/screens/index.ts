@@ -42,3 +42,4 @@ export { UmmahRanks, ProfileBadge, arenaName, type RankingsState, type UmmahRank
 export { BattleView, type BattleViewProps } from "./BattleView";
 export { SecretContext, SecretTap } from "./SecretTap";
 export { HadithCardSheet, HadithListSheet, SecretListSheet, SecretSheet } from "./SecretSheet";
+export { GettingUnitReady } from "./GettingUnitReady";

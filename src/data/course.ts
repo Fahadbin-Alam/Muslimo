@@ -2,9 +2,9 @@ import type { ShopItem, UserProfile } from "../types";
 // The whole course. Tests build it from the lesson files (courseBuild.ts); the app reads the copy made from those
 // files when it is bundled (courseContent.ts, lessonPacks.ts), and holds a lesson's questions only while they are
 // in use, the way Duolingo loads a lesson when it opens.
-import { COURSE, LESSONS_BY_ID } from "./courseContent";
+import { CONTENT_SETUP, COURSE, LESSONS_BY_ID } from "./courseContent";
 
-export { COURSE, LESSONS_BY_ID };
+export { CONTENT_SETUP, COURSE, LESSONS_BY_ID };
 
 const now = new Date();
 const today = `${now.getFullYear()}-${`${now.getMonth() + 1}`.padStart(2, "0")}-${`${now.getDate()}`.padStart(2, "0")}`;

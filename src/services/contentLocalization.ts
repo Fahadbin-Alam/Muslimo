@@ -73,7 +73,7 @@ function localizeSource(source: LessonSource, language: SupportedLanguage): Less
   };
 }
 
-function localizeChallenge(challenge: Challenge, language: SupportedLanguage): Challenge {
+export function localizeChallenge(challenge: Challenge, language: SupportedLanguage): Challenge {
   return {
     ...challenge,
     prompt: translateStudyText(challenge.prompt, language),

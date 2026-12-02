@@ -3968,3 +3968,8 @@ export const tierTableNow = (): Readonly<Record<string, TierEntry>> =>
 /** Ready-made battle questions come with the bundled course only (courseContent.ts); here battles find their own. */
 export const BATTLE_LESSONS: BattleLessons | undefined = undefined;
 export const packsOpened = () => 0;
+/** Here every lesson is in memory, so nothing is downloaded (the app's courseContent.ts says what is). */
+export const CONTENT_SETUP:
+  | { manifest: import("./contentManifest").ContentManifest; bundled: import("./contentManifest").BundledContent; packOf: Readonly<Record<string, string>> }
+  | undefined = undefined;
+export const openContentPack = (_key: string): unknown => undefined;

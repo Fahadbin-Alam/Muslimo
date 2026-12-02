@@ -1,5 +1,10 @@
 import type { Lesson, LearningSection, SupportedLanguage } from "../types";
-import { createContentSearch, type ContentHit } from "./contentSearch";
+import { createContentSearch, type ContentEntry, type ContentHit } from "./contentSearch";
+import { CONTENT_SETUP } from "../data/course";
+import { openContentPack } from "../data/courseContent";
+import { SEARCH_PACK } from "../data/contentManifest";
+import { pinContent } from "../translations";
+import { ensureUnits } from "../services/lessonContent";
 import { createCourseSearch, searchLanguages, type TopicSearchHit } from "./topicSearch";
 
 // The app's one search: topics, people, surahs and lessons by name (topicSearch.ts), and every hadith and ayah the
@@ -22,7 +27,19 @@ function wordLanguages(text: string, learnerLanguage: SupportedLanguage): Suppor
 
 export function createAppSearch(sections: readonly LearningSection[], lessonsById: Readonly<Record<string, Lesson>>) {
   const names = createCourseSearch(sections);
-  const content = createContentSearch(sections, lessonsById);
+  // The hadith and ayah list comes down the first time search opens (lessonContent.ts), with its words in the
+  // learner's language, which stay looked up from then on.
+  const made = CONTENT_SETUP
+    ? {
+        entries: () => {
+          const list = openContentPack(SEARCH_PACK) as ContentEntry[] | undefined;
+          if (list) pinContent(SEARCH_PACK, true);
+          return list;
+        },
+        fetch: () => ensureUnits([SEARCH_PACK])
+      }
+    : undefined;
+  const content = createContentSearch(sections, lessonsById, 400, made);
   return {
     /** Gets the search ready for the learner's language: names at once, the lessons' words a little at a time. */
     prepare(learnerLanguage: SupportedLanguage) {

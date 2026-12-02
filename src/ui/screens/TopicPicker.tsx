@@ -7,6 +7,7 @@ import { ProgressBar } from "../ProgressBar";
 import { Sheet } from "../Sheet";
 import { Tappable } from "../Tappable";
 import { ScholarTree } from "./ScholarTree";
+import { TopicOfflineRow } from "./TopicOfflineRow";
 import { colors, darken, fonts, lighten, text, topicPalette } from "../theme";
 import { getActiveLanguage, isRtlLanguage, t } from "../../i18n";
 import { isContentHit, type SearchHit } from "../../utils/appSearch";
@@ -57,6 +58,8 @@ export type TopicPickerProps = {
   startSearching?: boolean;
   /** Opens a hadith's or ayah's source at its words. Without it there is no source button. */
   onOpenSource?: (source: NonNullable<ContentHit["source"]>) => void;
+  /** "Download for offline" on a topic's list of units: whether the learner has Premium, and the way to get it. */
+  offline?: { premium: boolean; onGetPremium: () => void };
   /** Gap above the sheet. Default 40. */
   topGap?: number;
   /** Bottom safe-area inset; tiles scroll to the screen edge and clear it. Default 0. */
@@ -310,13 +313,15 @@ function UnitList({
   activeUnitId,
   onPick,
   topics,
-  onPickElsewhere
+  onPickElsewhere,
+  offline
 }: {
   topic: TopicPickerTopic;
   activeUnitId?: string;
   onPick: (unitId?: string) => void;
   topics: TopicPickerTopic[];
   onPickElsewhere: (topicId: string, unitId: string) => void;
+  offline?: TopicPickerProps["offline"];
 }) {
   const palette = topicPalette(topic.accent);
   return (
@@ -335,6 +340,7 @@ function UnitList({
           {t("All of {topic}", { topic: topic.title })}
         </Text>
       </Tappable>
+      {offline ? <TopicOfflineRow topicId={topic.topicId} premium={offline.premium} onGetPremium={offline.onGetPremium} /> : null}
       {(topic.units ?? []).every((unit) => unit.tree) ? (
         <ScholarTree
           units={topic.units ?? []}
@@ -367,6 +373,7 @@ export function TopicPicker({
   prepareSearch,
   startSearching = false,
   onOpenSource,
+  offline,
   topGap = 40,
   bottomInset = 0
 }: TopicPickerProps) {
