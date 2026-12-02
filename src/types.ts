@@ -449,6 +449,11 @@ export interface Challenge {
   level?: 2 | 3 | 4 | 5;
   /** The lesson's own question this harder one was made from: same answer, same source. */
   tierBase?: Challenge;
+  /**
+   * Its harder versions, carried with the question in its lesson pack (src/data/lessonPacks.ts); null when it has
+   * none. Unset on questions built from the lesson files, which look them up in src/data/questionTierTable.ts.
+   */
+  tierEntry?: import("./data/questionTiers").TierEntry | null;
   /** A question the learner missed before, back from the Review deck; the cue says "You missed this before". */
   missedBefore?: boolean;
   /**

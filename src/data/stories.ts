@@ -1,10 +1,7 @@
 import type { Challenge, Lesson, LessonSource, TopicId } from "../types";
-import { COURSE, LESSONS_BY_ID } from "./course";
-import { DEEP_UNITS } from "./deepUnits";
-import type { DeepUnit } from "./deepKit";
-import { pictureForLesson, pictureForText, type LessonPicture } from "./lessonPictures";
-import { SAHABA_UNITS } from "./sahabaUnits";
-import { SEERAH_UNITS } from "./seerahUnits";
+import { LESSONS_BY_ID } from "./course";
+import { storyPlansNow } from "./courseContent";
+import { getLessonPicture, type LessonPicture } from "./lessonPictures";
 
 // Story mode: the Seerah and the lives of the Companions told as stories, chapter by chapter. A story is made
 // of the deep lessons already in the course (src/data/seerahUnits.ts, deepUnits.ts, sahabaUnits.ts), in their
@@ -43,104 +40,40 @@ export type Story = {
   cover?: LessonPicture;
 };
 
-/** The Companions told as stories, in the order the Sahabah topic teaches them. */
-const SAHABA_KEYS = ["abubakr", "umar", "uthman", "ali", ...SAHABA_UNITS.map((unit) => unit.key), "muhajirun"];
+/** A story as it ships with the course: each scene names its lesson and picture (storyBuild.ts makes these). */
+export type StoryPlan = Omit<Story, "scenes" | "cover"> & {
+  coverId?: string;
+  scenes: Array<{ lessonId: string; pictureId?: string; question?: Challenge }>;
+};
 
-/** A part is at most this many scenes, so a story takes a few minutes. */
-export const MAX_SCENES = 7;
-
-function lessonsOf(unit: DeepUnit): Lesson[] {
-  return unit.lessons.flatMap((item) => {
-    const lesson = LESSONS_BY_ID[`lesson-deep-${unit.key}-${item.slug}`];
-    return lesson ? [lesson] : [];
-  });
-}
-
-/** Splits n scenes into parts as even as can be, none longer than MAX_SCENES. */
-export function partSizes(count: number): number[] {
-  if (count <= 0) return [];
-  const parts = Math.ceil(count / MAX_SCENES);
-  const base = Math.floor(count / parts);
-  const extra = count % parts;
-  return Array.from({ length: parts }, (_, index) => base + (index < extra ? 1 : 0));
-}
-
-const longWords = (text: string) =>
-  text
-    .toLowerCase()
-    .replace(/[^a-z0-9' ]/g, " ")
-    .split(/\s+/)
-    .filter((word) => word.length > 3);
-
-/** Whether a scene says a question's answer: a true/false always can; a choice needs a word of its answer in the scene. */
-export function sceneAnswers(lesson: Lesson, source: LessonSource | undefined, question: Challenge) {
-  if (question.type === "true_false") return true;
-  const told = [lesson.title, lesson.learnLine, lesson.intro, ...(lesson.learnFacts ?? []), source?.summary].join(" ").toLowerCase();
-  const answer = question.choices.find((choice) => choice.id === question.correctChoiceId)?.label ?? "";
-  return longWords(answer).some((word) => told.includes(word.replace(/s$/, "")));
-}
+export { MAX_SCENES, partSizes, sceneAnswers } from "./storyParts";
 
 /**
- * The question after a scene: one of the scene's own lesson questions whose answer the scene just said, turning
- * through them from scene to scene so true/false and multiple choice both come up.
+ * The stories, from the plans made with the course. A scene's lesson and source are read when the scene is shown,
+ * so listing the stories opens no lesson.
  */
-function questionFor(lesson: Lesson, source: LessonSource | undefined, sceneNumber: number): Challenge | undefined {
-  const own = lesson.challenges.filter((challenge) => challenge.type === "multiple_choice" || challenge.type === "true_false");
-  if (!own.length) return undefined;
-  const turned = own.map((_, index) => own[(sceneNumber + index) % own.length]);
-  const picked = turned.find((challenge) => sceneAnswers(lesson, source, challenge));
-  return picked ? { ...picked, id: `story-${picked.id}`, sourceLessonId: lesson.id, sourceNodeId: lesson.nodeId } : undefined;
-}
-
-function buildStories(group: StoryGroup, units: DeepUnit[]): Story[] {
-  return units.flatMap((unit) => {
-    const lessons = lessonsOf(unit);
-    const section = COURSE.sections.find((item) => item.topicId === unit.topicId);
-    const branch = section?.branches.find((item) => item.id === unit.branchId);
-    if (!lessons.length || !branch) return [];
-    const sizes = partSizes(lessons.length);
-    let start = 0;
-    return sizes.map((size, index) => {
-      const chunk = lessons.slice(start, start + size);
-      start += size;
-      const shown = new Set<string>();
-      const scenes = chunk.map((lesson, sceneIndex): StoryScene => {
-        const source = lesson.learnSource ?? lesson.sources[0];
-        const found = pictureForLesson(lesson) ?? pictureForText(lesson.learnFacts?.join("\n"));
-        const picture = found && !shown.has(found.id) ? found : undefined;
-        if (picture) shown.add(picture.id);
-        const asks = sceneIndex % 2 === 1 || sceneIndex === chunk.length - 1;
-        const question = asks ? questionFor(lesson, source, sceneIndex) : undefined;
-        return { lesson, source, ...(picture ? { picture } : {}), ...(question ? { question } : {}) };
-      });
-      return {
-        id: `story-${unit.key}-${index + 1}`,
-        group,
-        topicId: unit.topicId,
-        unitId: unit.branchId,
-        title: branch.title,
-        description: branch.description,
-        part: index + 1,
-        parts: sizes.length,
-        scenes,
-        ...(scenes.find((scene) => scene.picture) ? { cover: scenes.find((scene) => scene.picture)!.picture } : {})
-      };
-    });
+function fromPlans(plans: readonly StoryPlan[]): Story[] {
+  return plans.map(({ coverId, scenes, ...story }) => {
+    const cover = coverId ? getLessonPicture(coverId) : undefined;
+    return {
+      ...story,
+      scenes: scenes.map(({ lessonId, pictureId, question }) => {
+        const lesson = LESSONS_BY_ID[lessonId];
+        const picture = pictureId ? getLessonPicture(pictureId) : undefined;
+        const scene = { lesson, ...(picture ? { picture } : {}), ...(question ? { question } : {}) } as StoryScene;
+        Object.defineProperty(scene, "source", {
+          enumerable: true,
+          configurable: true,
+          get: () => lesson.learnSource ?? lesson.sources[0]
+        });
+        return scene;
+      }),
+      ...(cover ? { cover } : {})
+    };
   });
 }
 
-const byKey = new Map(DEEP_UNITS.map((unit) => [unit.key, unit]));
-
-export const STORIES: readonly Story[] = [
-  ...buildStories("seerah", [...SEERAH_UNITS]),
-  ...buildStories(
-    "sahaba",
-    SAHABA_KEYS.flatMap((key) => {
-      const unit = byKey.get(key);
-      return unit ? [unit] : [];
-    })
-  )
-];
+export const STORIES: readonly Story[] = fromPlans(storyPlansNow());
 
 export function getStory(id: string): Story | undefined {
   return STORIES.find((story) => story.id === id);

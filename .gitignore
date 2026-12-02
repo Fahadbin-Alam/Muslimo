@@ -31,3 +31,4 @@ targets/*/Assets.xcassets/
 
 # Copied from src/translations/content by metro.config.js at every bundle.
 assets/languages/
+src/data/generated/

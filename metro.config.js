@@ -19,6 +19,43 @@ for (const language of LANGUAGES) {
   }
 }
 
+// The course ships as lesson packs (src/data/lessonPacks.ts): made from the lesson files whenever any file under src
+// changed since they were last made, so a build always carries the course the files say.
+const crypto = require("crypto");
+const { execFileSync } = require("child_process");
+
+function sourceStamp() {
+  const hash = crypto.createHash("sha1");
+  const walk = (dir) => {
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1))) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (entry.name !== "generated" && entry.name !== "__tests__") walk(full);
+      } else {
+        hash.update(path.relative(__dirname, full));
+        hash.update(fs.readFileSync(full));
+      }
+    }
+  };
+  walk(path.join(__dirname, "src"));
+  walk(path.join(__dirname, "scripts", "lesson-packs"));
+  hash.update(fs.readFileSync(path.join(__dirname, "package-lock.json")));
+  return hash.digest("hex");
+}
+
+const packsDir = path.join(__dirname, "src/data/generated");
+const stampFile = path.join(packsDir, "stamp.txt");
+const stamp = sourceStamp();
+if (!fs.existsSync(stampFile) || fs.readFileSync(stampFile, "utf8") !== stamp) {
+  console.log("Making the lesson packs from the lesson files (src/data/lessonPacks.ts)...");
+  execFileSync(
+    process.execPath,
+    [require.resolve("jest/bin/jest"), "-c", path.join(__dirname, "scripts/lesson-packs/jest.config.js"), "--silent=false"],
+    { cwd: __dirname, stdio: "inherit" }
+  );
+  fs.writeFileSync(stampFile, stamp);
+}
+
 const config = getDefaultConfig(__dirname);
 config.resolver.assetExts.push("lang");
 
