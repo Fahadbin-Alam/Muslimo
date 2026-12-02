@@ -20,6 +20,25 @@ import { PROPHETS_EXPERT } from "./prophetsExpert";
 import { SAHIHAYN_EXPERT } from "./sahihaynExpert";
 import { SAHABAH_EXPERT } from "./sahabahExpert";
 import { QURAN_EXPERT_1 } from "./quranExpert1";
+import { QURAN_EXPERT_2 } from "./quranExpert2";
+import { QURAN_EXPERT_3 } from "./quranExpert3";
+import { QURAN_EXPERT_4 } from "./quranExpert4";
+import { QURAN_EXPERT_5 } from "./quranExpert5";
+import { QURAN_EXPERT_6 } from "./quranExpert6";
+import { QURAN_EXPERT_7 } from "./quranExpert7";
+import { QURAN_EXPERT_8 } from "./quranExpert8";
+import { QURAN_EXPERT_9 } from "./quranExpert9";
+import { QURAN_EXPERT_10 } from "./quranExpert10";
+import { QURAN_EXPERT_11 } from "./quranExpert11";
+import { QURAN_EXPERT_12 } from "./quranExpert12";
+import { QURAN_EXPERT_13 } from "./quranExpert13";
+import { QURAN_EXPERT_14 } from "./quranExpert14";
+import { QURAN_EXPERT_15 } from "./quranExpert15";
+import { QURAN_EXPERT_16 } from "./quranExpert16";
+import { QURAN_EXPERT_17 } from "./quranExpert17";
+import { QURAN_EXPERT_18 } from "./quranExpert18";
+import { QURAN_EXPERT_19 } from "./quranExpert19";
+import { QURAN_EXPERT_20 } from "./quranExpert20";
 
 /**
  * Expert versions (tier 3), written after the Harder ones: keyed by the same English prompt, they ask the same answer
@@ -48,4 +67,23 @@ export const EXPERT_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...SAHIHAYN_EXPERT,
   ...SAHABAH_EXPERT,
   ...QURAN_EXPERT_1,
+  ...QURAN_EXPERT_2,
+  ...QURAN_EXPERT_3,
+  ...QURAN_EXPERT_4,
+  ...QURAN_EXPERT_5,
+  ...QURAN_EXPERT_6,
+  ...QURAN_EXPERT_7,
+  ...QURAN_EXPERT_8,
+  ...QURAN_EXPERT_9,
+  ...QURAN_EXPERT_10,
+  ...QURAN_EXPERT_11,
+  ...QURAN_EXPERT_12,
+  ...QURAN_EXPERT_13,
+  ...QURAN_EXPERT_14,
+  ...QURAN_EXPERT_15,
+  ...QURAN_EXPERT_16,
+  ...QURAN_EXPERT_17,
+  ...QURAN_EXPERT_18,
+  ...QURAN_EXPERT_19,
+  ...QURAN_EXPERT_20,
 };

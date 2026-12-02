@@ -1115,5 +1115,12 @@
   "Deeper questions on this same topic, with the same sources. You can change it in Settings.": "Pertanyaan lebih dalam tentang topik yang sama, dengan sumber yang sama. Kamu bisa mengubahnya di Pengaturan.",
   "Medium": "Sedang",
   "Super hard": "Sangat sulit",
-  "Extremely hard": "Luar biasa sulit"
+  "Extremely hard": "Luar biasa sulit",
+  "Review earlier lessons?": "Mau mengulas pelajaran sebelumnya?",
+  "1 question from a lesson you finished is next.": "Berikutnya 1 soal dari pelajaran yang sudah kamu selesaikan.",
+  "{count} questions from lessons you finished are next.": "Berikutnya {count} soal dari pelajaran yang sudah kamu selesaikan.",
+  "Reviewing keeps them fresh. Skipping costs nothing.": "Mengulas membuatnya tetap ingat. Melewatinya tidak merugikan apa pun.",
+  "Review now": "Ulas sekarang",
+  "Keep going with this lesson": "Lanjutkan pelajaran ini",
+  "Skip and finish the lesson": "Lewati dan selesaikan pelajaran"
 }

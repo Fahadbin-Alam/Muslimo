@@ -19,6 +19,25 @@ import { PROPHETS_SUPER } from "./prophetsSuper";
 import { SAHIHAYN_SUPER } from "./sahihaynSuper";
 import { SAHABAH_SUPER } from "./sahabahSuper";
 import { QURAN1_SUPER } from "./quran1Super";
+import { QURAN2_SUPER } from "./quran2Super";
+import { QURAN3_SUPER } from "./quran3Super";
+import { QURAN4_SUPER } from "./quran4Super";
+import { QURAN5_SUPER } from "./quran5Super";
+import { QURAN6_SUPER } from "./quran6Super";
+import { QURAN7_SUPER } from "./quran7Super";
+import { QURAN8_SUPER } from "./quran8Super";
+import { QURAN9_SUPER } from "./quran9Super";
+import { QURAN10_SUPER } from "./quran10Super";
+import { QURAN11_SUPER } from "./quran11Super";
+import { QURAN12_SUPER } from "./quran12Super";
+import { QURAN13_SUPER } from "./quran13Super";
+import { QURAN14_SUPER } from "./quran14Super";
+import { QURAN15_SUPER } from "./quran15Super";
+import { QURAN16_SUPER } from "./quran16Super";
+import { QURAN17_SUPER } from "./quran17Super";
+import { QURAN18_SUPER } from "./quran18Super";
+import { QURAN19_SUPER } from "./quran19Super";
+import { QURAN20_SUPER } from "./quran20Super";
 import { ZAKAT_SUPER } from "./zakatSuper";
 
 /**
@@ -47,4 +66,23 @@ export const SUPER_HARD_VERSIONS: Readonly<Record<string, TierVersion>> = {
   ...SAHIHAYN_SUPER,
   ...SAHABAH_SUPER,
   ...QURAN1_SUPER,
+  ...QURAN2_SUPER,
+  ...QURAN3_SUPER,
+  ...QURAN4_SUPER,
+  ...QURAN5_SUPER,
+  ...QURAN6_SUPER,
+  ...QURAN7_SUPER,
+  ...QURAN8_SUPER,
+  ...QURAN9_SUPER,
+  ...QURAN10_SUPER,
+  ...QURAN11_SUPER,
+  ...QURAN12_SUPER,
+  ...QURAN13_SUPER,
+  ...QURAN14_SUPER,
+  ...QURAN15_SUPER,
+  ...QURAN16_SUPER,
+  ...QURAN17_SUPER,
+  ...QURAN18_SUPER,
+  ...QURAN19_SUPER,
+  ...QURAN20_SUPER,
 };

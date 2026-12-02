@@ -1,5 +1,5 @@
 import { COMPANION_UNITS } from "./companionUnits";
-import { hadith, siyar, type DeepUnit } from "./deepKit";
+import { hadith, quranQuote, siyar, type DeepUnit } from "./deepKit";
 
 // Deeper lessons for ten more companions, each joining the companion's own unit in the Sahabah topic after its
 // starter circles. Every lesson rests on a sahih hadith (Bukhari or Muslim), or a hadith of the Sunan graded sahih or
@@ -13,6 +13,62 @@ const KHALID: DeepUnit = {
   kind: "story",
   lessonType: "story",
   lessons: [
+    {
+      slug: "son-of-al-mughirah",
+      title: "Son of al-Mughirah",
+      line: "Khalid was Abu Sulayman, of Banu Makhzum in Makkah.",
+      facts: ["His kunyah: Abu Sulayman", "His clan: Makhzum of Quraysh", "His aunt: Maymunah, Mother of the Believers"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi calls Khalid ibn al-Walid ibn al-Mughirah the Sword of Allah and the horseman of Islam: Abu Sulayman, of Quraysh, of Makhzum, of Makkah, and the son of the sister of Maymunah bint al-Harith, Mother of the Believers.", "أبو سليمان القرشي، المخزومي، المكي"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Khalid's kunyah?", a: "Abu Sulayman", wrong: ["Abu Hafs", "Abu Turab", "Abu Bakr"], why: "Adh-Dhahabi names him Abu Sulayman, of Quraysh." },
+        { q: "Which clan of Quraysh was Khalid from?", a: "Makhzum", wrong: ["Hashim", "Umayyah", "Taym"], why: "He was Khalid ibn al-Walid ibn al-Mughirah, of Makhzum." },
+        { q: "Which Mother of the Believers was Khalid's aunt?", a: "Maymunah bint al-Harith", wrong: ["Aishah", "Hafsah", "Sawdah"], why: "His mother was Maymunah's sister." },
+        { q: "Khalid grew up in Madinah.", tf: false, why: "He was of Quraysh, from Makkah, adh-Dhahabi says." }
+      ]
+    },
+    {
+      slug: "at-usfan",
+      title: "Facing the Muslims at Usfan",
+      line: "At Usfan, Khalid led the idolaters against the Muslims.",
+      facts: ["They wished they had struck during prayer", "Allah sent down the prayer of fear", "One row stood guard while one prostrated"],
+      source: hadith("abudawud", "1236", "Abu Ayyash az-Zuraqi", "Hasan Sahih (Al-Albani)", "Abu Ayyash az-Zuraqi said: we were with the Messenger of Allah ﷺ at Usfan, and Khalid ibn al-Walid led the unbelievers. After we prayed Zuhr they said: we missed our chance; we should have attacked them while they prayed. Then the verse on shortening the prayer in fear came down, and at Asr the Muslims prayed in two rows, one row standing guard while the other prostrated.", "Khalid ibn al-Walid was the chief of unbelievers"),
+      difficulty: 2,
+      questions: [
+        { q: "Who led the unbelievers at Usfan?", a: "Khalid ibn al-Walid", wrong: ["Abu Sufyan", "Ikrimah", "Safwan"], why: "Abu Ayyash said Khalid ibn al-Walid was their chief that day." },
+        { q: "After Zuhr, what did the unbelievers wish they had done?", a: "Attacked during the prayer", wrong: ["Gone home", "Joined the Muslims", "Prayed with them"], why: "They said: we should have attacked them while they were praying." },
+        { q: "What did Allah send down after that Zuhr at Usfan?", a: "The prayer in times of fear", wrong: ["The fast of Ramadan", "The rules of zakat", "The change of qiblah"], why: "The verse on praying in danger came down between Zuhr and Asr." },
+        { q: "At Asr that day, every row prostrated at the same time.", tf: false, why: "One row stood guard while the row near him prostrated." }
+      ]
+    },
+    {
+      slug: "at-al-ghamim",
+      title: "Horsemen at al-Ghamim",
+      line: "On the way to Hudaybiyah, Khalid's horsemen waited at al-Ghamim.",
+      facts: ["He ﷺ took the way on the right", "Khalid saw only the army's dust", "He rode back to warn Quraysh"],
+      source: hadith("bukhari", "2731", "Al-Miswar and Marwan", "Sahih", "On the way to al-Hudaybiyah the Prophet ﷺ said: Khalid ibn al-Walid, at the head of Quraysh's horsemen, is at al-Ghamim, so take the way on the right. Khalid did not notice the Muslims until he saw the dust of the army, and he hurried back to warn Quraysh.", "Khalid bin Al-Walid leading the cavalry of Quraish constituting the front of the army, is at a place called Al-Ghamim"),
+      difficulty: 2,
+      questions: [
+        { q: "Where were Khalid and the horsemen of Quraysh waiting?", a: "At al-Ghamim", wrong: ["At Badr", "At Uhud", "At Khaybar"], why: "He ﷺ said: Khalid is at a place called al-Ghamim." },
+        { q: "To pass Khalid at al-Ghamim, what did he ﷺ tell the Muslims?", a: "Take the way on the right", wrong: ["Attack Khalid at once", "Go back to Madinah", "Wait for the night"], why: "He led them on another road, away from Khalid's horsemen." },
+        { q: "How did Khalid learn the Muslims had passed?", a: "He saw the army's dust", wrong: ["A spy told him", "He heard the adhan", "He saw their fires"], why: "He did not notice them until the dust of the army reached him." },
+        { q: "Khalid was already a Muslim at Hudaybiyah.", tf: false, why: "He still led Quraysh's horsemen, before he became Muslim." }
+      ]
+    },
+    {
+      slug: "came-in-safar",
+      title: "A Muslim in Safar",
+      line: "Khalid came to Madinah as a Muslim in Safar, year 8.",
+      facts: ["He came in Safar", "It was the year 8", "Soon he rode out to Mu'tah"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid came to Madinah as a Muslim in Safar of the year 8, then went out to fight and was at the Battle of Mu'tah.", "هاجر مسلما في صفر، سنة ثمان"),
+      difficulty: 2,
+      questions: [
+        { q: "In which year did Khalid come to Madinah as a Muslim?", a: "The year 8", wrong: ["The year 2", "The year 5", "The year 10"], why: "He came as a Muslim in the year 8, adh-Dhahabi says." },
+        { q: "In which month did Khalid come as a Muslim?", a: "Safar", wrong: ["Ramadan", "Muharram", "Shawwal"], why: "He came in Safar of the year 8." },
+        { q: "Which battle did Khalid go to soon after?", a: "Mu'tah", wrong: ["Badr", "Uhud", "Khandaq"], why: "He went out to fight and was at Mu'tah." },
+        { q: "Khalid became Muslim after Makkah was opened.", tf: false, why: "He came as a Muslim in Safar of the year 8, before the opening of Makkah." }
+      ]
+    },
     {
       slug: "sword-of-allah",
       title: "One of Allah's swords",
@@ -42,6 +98,58 @@ const KHALID: DeepUnit = {
       ]
     },
     {
+      slug: "no-one-named-him",
+      title: "No one had named him",
+      line: "At Mu'tah, Khalid took the flag unnamed as leader.",
+      facts: ["Three leaders fell one after another", "Khalid was not named beforehand", "Allah gave victory through him"],
+      source: hadith("bukhari", "1246", "Anas bin Malik", "Sahih", "The Prophet ﷺ said, with his eyes full of tears: Zaid took the flag and was martyred, then Ja'far, then Abdullah ibn Rawahah. Then Khalid ibn al-Walid took the flag without being named a leader before, and Allah gave him victory.", "Then Khalid bin Al-Walid took the flag without being nominated as a chief (before hand) and was blessed with victory"),
+      difficulty: 3,
+      questions: [
+        { q: "Had Khalid been named as a leader before Mu'tah?", a: "No, he had not", wrong: ["Yes, as the first", "Yes, as the second", "Yes, as the third"], why: "He took the flag without being named a leader beforehand." },
+        { q: "Who held the flag just before Khalid?", a: "Abdullah ibn Rawahah", wrong: ["Zaid", "Ja'far", "Usamah"], why: "Zaid, then Ja'far, then Ibn Rawahah fell before Khalid took it." },
+        { q: "What came after Khalid took the flag?", a: "Victory from Allah", wrong: ["A long retreat", "A peace treaty", "His capture"], why: "He took the flag and was blessed with victory." }
+      ]
+    },
+    {
+      slug: "from-the-upper-side",
+      title: "Into Makkah from above",
+      line: "When Makkah was opened, Khalid came in from above.",
+      facts: ["He ﷺ himself came in from Kuda", "Two of Khalid's horsemen were martyred", "Hubaysh and Kurz ibn Jabir"],
+      source: hadith("bukhari", "4280", "Urwah", "Sahih", "On the day of the conquest the Messenger of Allah ﷺ ordered Khalid ibn al-Walid to enter Makkah from its upper part, from Kada, while he himself entered from Kuda. Two horsemen of Khalid's, Hubaysh ibn al-Ash'ar and Kurz ibn Jabir al-Fihri, were martyred that day.", "ordered Khalid bin Al-Walid to enter Mecca from its upper part"),
+      difficulty: 3,
+      questions: [
+        { q: "From which side did Khalid enter Makkah on the day it was opened?", a: "From its upper part", wrong: ["From the sea", "From its lower part", "He stayed outside"], why: "He ﷺ ordered Khalid to enter from the upper part of Makkah." },
+        { q: "How many of Khalid's horsemen were martyred that day?", a: "Two", wrong: ["None", "Ten", "Seventy"], why: "Hubaysh ibn al-Ash'ar and Kurz ibn Jabir were martyred." },
+        { q: "Khalid and the Prophet ﷺ entered Makkah by the same road.", tf: false, why: "Khalid came in from the upper part, while he ﷺ came in from Kuda." }
+      ]
+    },
+    {
+      slug: "wound-at-hunayn",
+      title: "A wound at Hunayn",
+      line: "At Hunayn, the Prophet ﷺ came to see Khalid's wound.",
+      facts: ["He ﷺ asked where Khalid's camp was", "He looked at the wound himself", "He blew on it, the narrator thought"],
+      source: siyar(1, 370, "Khalid ibn al-Walid", "Az-Zuhri, from Abdur-Rahman ibn Azhar: I saw the Messenger of Allah ﷺ on the day of Hunayn going through the people, asking for Khalid's camp. He was shown it, looked at his wound, and I think he blew on it.", "يسأل عن رحل خالد، فدل عليه، فنظر إلى جرحه"),
+      difficulty: 3,
+      questions: [
+        { q: "At which battle was Khalid wounded, in this report?", a: "Hunayn", wrong: ["Badr", "Uhud", "Mu'tah"], why: "Abdur-Rahman ibn Azhar saw this on the day of Hunayn." },
+        { q: "At Hunayn, what was he ﷺ asking the people for?", a: "Khalid's camp", wrong: ["Water", "His sword", "The spoils"], why: "He went through the people asking for Khalid's camp." },
+        { q: "What did he ﷺ do when he found Khalid's camp?", a: "Looked at his wound", wrong: ["Gave him a flag", "Sent him home", "Scolded him"], why: "He looked at his wound, and the narrator thought he blew on it." }
+      ]
+    },
+    {
+      slug: "excellent-servant",
+      title: "An excellent servant of Allah",
+      line: "As Khalid passed by, he ﷺ said: what an excellent servant!",
+      facts: ["Abu Hurayrah named each passer-by", "He ﷺ praised some and not others", "Of Khalid: a sword of Allah's swords"],
+      source: hadith("tirmidhi", "3846", "Abu Hurairah", "Sahih (Al-Albani)", "Abu Hurayrah said: we camped with the Messenger of Allah ﷺ and people passed by. He would ask: who is this? and I would tell him. When Khalid ibn al-Walid passed, he said: what an excellent servant of Allah is Khalid ibn al-Walid, a sword from among the swords of Allah.", "What an excellent slave of Allah is Khalid bin Al-Walid"),
+      difficulty: 2,
+      questions: [
+        { q: "Who told the Prophet ﷺ the names of the people passing by?", a: "Abu Hurayrah", wrong: ["Anas", "Bilal", "Ibn Abbas"], why: "Abu Hurayrah said: he would ask who is this, and I would tell him." },
+        { q: "What did he ﷺ say when Khalid passed?", a: "What an excellent servant of Allah", wrong: ["Here comes trouble", "Call him to me", "Let him lead the prayer"], why: "He said: what an excellent servant of Allah is Khalid ibn al-Walid." },
+        { q: "What else did he ﷺ call Khalid then?", a: "A sword from Allah's swords", wrong: ["A shield of Islam", "The lion of Allah", "The trustworthy one"], why: "He added: a sword from among the swords of Allah." }
+      ]
+    },
+    {
       slug: "armor-for-allah",
       title: "Armor kept for Allah",
       line: "Khalid kept his armor and weapons for Allah's cause.",
@@ -56,6 +164,19 @@ const KHALID: DeepUnit = {
       ]
     },
     {
+      slug: "ukaydir",
+      title: "Sent to Ukaydir",
+      line: "The Prophet ﷺ sent Khalid to Ukaydir, ruler of Dumah.",
+      facts: ["Ukaydir was caught and brought back", "His life was spared", "Peace was made, and he paid the jizyah"],
+      source: hadith("abudawud", "3037", "Anas ibn Malik", "Hasan (Al-Albani)", "The Prophet ﷺ sent Khalid ibn al-Walid to Ukaydir of Dumah. He was caught and brought to him; he spared his life and made peace with him on the condition that he pay the jizyah.", "The Prophet (ﷺ) sent Khalid ibn al-Walid to Ukaydir of Dumah"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did the Prophet ﷺ send Khalid?", a: "Ukaydir of Dumah", wrong: ["The king of Persia", "Heraclius", "Musaylimah"], why: "He sent Khalid ibn al-Walid to Ukaydir of Dumah." },
+        { q: "What happened to Ukaydir when he was brought in?", a: "His life was spared", wrong: ["He was killed", "He was jailed for life", "He was sold"], why: "He spared his life and made peace with him." },
+        { q: "On what condition was peace made with Ukaydir?", a: "That he pay the jizyah", wrong: ["That he leave Dumah", "That he give his sons", "That he send soldiers"], why: "Peace was made on condition that he pay the jizyah." }
+      ]
+    },
+    {
       slug: "lizard",
       title: "Not haram, just disliked",
       line: "Khalid ate a dish the Prophet ﷺ disliked but did not forbid.",
@@ -66,6 +187,153 @@ const KHALID: DeepUnit = {
         { q: "Khalid asked if the roasted lizard was haram. What was the answer?", a: "No, but I dislike it", wrong: ["Yes, it is haram", "Only on Fridays", "Only for kids"], why: "Not haram, just not food of his people's land." },
         { q: "Why did the Prophet ﷺ not eat it?", a: "It was not found in his people's land", wrong: ["It was haram", "He was fasting", "It was too hot"], why: "He was not used to it, so he disliked it." },
         { q: "What does this teach about food?", a: "Disliking a food does not make it haram", wrong: ["Every disliked food is haram", "Never eat new food", "Only eat what others eat"], why: "Only Allah and His Messenger ﷺ make things haram." }
+      ]
+    },
+    {
+      slug: "milk-on-the-left",
+      title: "Milk passed to the right",
+      line: "Khalid sat on the left when milk was served in Maymunah's house.",
+      facts: ["Ibn Abbas sat on the right", "The right has the first turn", "He ﷺ taught a dua for milk"],
+      source: hadith("tirmidhi", "3455", "Ibn Abbas", "Hasan (Al-Albani)", "Ibn Abbas said: Khalid ibn al-Walid and I went in with the Messenger of Allah ﷺ to Maymunah, and she brought milk. He drank; I was on his right and Khalid on his left. He said to me: the turn is yours, but if you wish you may give it to Khalid. I said: I will not put anyone before me for what you leave. He taught: whoever is given milk, let him say: O Allah, bless it for us and give us more of it.", "I was upon his right and Khalid was upon left"),
+      difficulty: 3,
+      questions: [
+        { q: "Who sat on the Prophet's ﷺ left when the milk came?", a: "Khalid", wrong: ["Ibn Abbas", "Abu Bakr", "Maymunah"], why: "Ibn Abbas said: I was on his right and Khalid was on his left." },
+        { q: "In Maymunah's house, whose turn was it to drink next?", a: "Ibn Abbas, on the right", wrong: ["Khalid, the older one", "Maymunah, the host", "No one's"], why: "He ﷺ said to Ibn Abbas: the turn is yours." },
+        { q: "What dua did he ﷺ teach for milk?", a: "O Allah, bless it for us and give us more of it", wrong: ["O Allah, forgive me", "In the name of Allah only", "Praise be to Allah, Lord of all"], why: "For milk, say: Allahumma barik lana fihi wa zidna minhu." },
+        { q: "Ibn Abbas gave his turn to Khalid.", tf: false, why: "He said: I will not put anyone before me for what you leave." }
+      ]
+    },
+    {
+      slug: "woe-to-the-heels",
+      title: "Complete the wudu",
+      line: "Khalid was one of four men who heard: complete the wudu.",
+      facts: ["With Yazid, Shurahbil and Amr", "Woe to the heels from the Fire", "All four heard it themselves"],
+      source: hadith("ibnmajah", "455", "Khalid, Yazid, Shurahbil and Amr", "Sahih (Al-Albani)", "Khalid ibn al-Walid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasanah and Amr ibn al-As all heard the Messenger of Allah ﷺ say: complete the wudu; woe to the heels from the Fire.", "Complete the ablution. Woe to the heels because of Hell-fire"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Khalid and three others hear the Prophet ﷺ say about wudu?", a: "Complete the wudu", wrong: ["Make it quick", "Wash once only", "Skip the feet"], why: "They heard: complete the ablution." },
+        { q: "Which part of the body did he ﷺ warn about?", a: "The heels", wrong: ["The ears", "The elbows", "The hair"], why: "Woe to the heels because of the Fire, he ﷺ said." },
+        { q: "Which of these heard it together with Khalid?", a: "Amr ibn al-As", wrong: ["Abu Jahl", "Musaylimah", "Ukaydir"], why: "Khalid, Yazid ibn Abi Sufyan, Shurahbil ibn Hasanah and Amr ibn al-As." }
+      ]
+    },
+    {
+      slug: "letter-to-persia",
+      title: "A letter to the Persians",
+      line: "Khalid wrote to Persia: my men love death as you love wine.",
+      facts: ["Reported by Abu Wa'il", "Written to the Persians", "Death for Allah was dear to his men"],
+      source: siyar(1, 374, "Khalid ibn al-Walid", "Abu Wa'il said: Khalid wrote to the Persians: with me is an army that loves being killed for Allah as Persia loves wine.", "إن معي جندا يحبون القتل كما تحب فارس الخمر"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did Khalid write this letter?", a: "The Persians", wrong: ["The Romans", "The people of Makkah", "The Copts"], why: "Abu Wa'il said: Khalid wrote to the Persians." },
+        { q: "What did Khalid say his soldiers loved?", a: "Being killed for Allah", wrong: ["Gold and silver", "Long journeys", "Fine horses"], why: "He wrote: with me is an army that loves being killed." },
+        { q: "Khalid said his men love death as Persia loves what?", a: "Wine", wrong: ["Gold", "Fire", "Music"], why: "As Persia loves wine, he wrote." }
+      ]
+    },
+    {
+      slug: "five-nights",
+      title: "Five nights across the desert",
+      line: "Khalid crossed the desert from Iraq to Sham in five nights.",
+      facts: ["Abu Bakr set him over all the leaders", "He fought the wars of Sham", "He opened Damascus with Abu Ubaydah"],
+      source: siyar(1, 366, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid fought the apostates and Musaylimah, went into Iraq, then crossed the waterless desert from the edge of Iraq to the start of Sham in five nights with an army, and fought the wars of Sham.", "قطع المفازة من حد العراق إلى أول الشام في خمس ليال"),
+      difficulty: 2,
+      questions: [
+        { q: "How many nights did Khalid's desert crossing take?", a: "Five", wrong: ["Fifty", "Two", "Thirty"], why: "He crossed from the edge of Iraq to Sham in five nights." },
+        { q: "From where to where did Khalid cross the desert?", a: "From Iraq to Sham", wrong: ["From Makkah to Yemen", "From Sham to Egypt", "From Madinah to Makkah"], why: "From the edge of Iraq to the first of Sham, adh-Dhahabi says." },
+        { q: "Which city did Khalid open with Abu Ubaydah?", a: "Damascus", source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Abu Bakr made Khalid leader over all the leaders of the armies, and he besieged Damascus and opened it with Abu Ubaydah.", "وحاصر دمشق، فافتتحها هو وأبو عبيدة"), wrong: ["Baghdad", "Cairo", "Constantinople"], why: "He besieged Damascus and opened it with Abu Ubaydah." },
+        { q: "Abu Bakr set Khalid over all the leaders of the armies.", tf: true, source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Abu Bakr made Khalid leader over all the leaders of the armies, and he besieged Damascus and opened it with Abu Ubaydah.", "أمره الصديق على سائر أمراء الأجناد"), why: "Adh-Dhahabi says as-Siddiq made him leader over all the army leaders." }
+      ]
+    },
+    {
+      slug: "ibn-umars-horse",
+      title: "Ibn Umar's horse",
+      line: "Leading the army, Khalid gave back Ibn Umar's lost horse.",
+      facts: ["Abu Bakr had made him the leader", "The enemy took the horse", "After victory it went back to its owner"],
+      source: hadith("bukhari", "3069", "Ibn Umar", "Sahih", "Ibn Umar was riding a horse on the day the Muslims fought the Romans, and the leader of the Muslims was Khalid ibn al-Walid, whom Abu Bakr had appointed. The enemy took the horse, and when they were beaten Khalid gave it back to him.", "the commander of the Muslim army was Khalid bin Al-Walid who had been appointed by Abu Bakr"),
+      difficulty: 3,
+      questions: [
+        { q: "Who had made Khalid leader of this army?", a: "Abu Bakr", wrong: ["Umar", "Uthman", "Abu Ubaydah"], why: "Ibn Umar says Khalid had been appointed by Abu Bakr." },
+        { q: "Whose horse did the enemy take?", a: "Ibn Umar's", wrong: ["Khalid's", "Abu Bakr's", "Bilal's"], why: "Ibn Umar was riding it, and the enemy took it." },
+        { q: "What did Khalid do with the horse after the victory?", a: "Gave it back to Ibn Umar", wrong: ["Kept it for himself", "Sold it", "Shared it in the spoils"], why: "When the enemy was beaten, Khalid returned it to him." }
+      ]
+    },
+    {
+      slug: "a-cold-night",
+      title: "Better than a wedding night",
+      line: "Khalid loved an icy night before battle over a wedding night.",
+      facts: ["A cold, icy night in a raid", "The enemy reached at dawn", "Jihad kept him from much reading"],
+      source: siyar(1, 375, "Khalid ibn al-Walid", "Khalid said: no night when a bride I love is brought to me is dearer to me than a very cold, icy night in a raid, reaching the enemy at dawn. Qays heard him say: jihad kept me from much reading.", "من ليلة شديدة البرد، كثيرة الجليد، في سرية أصبح فيها العدو"),
+      difficulty: 3,
+      questions: [
+        { q: "What night did Khalid love more than a wedding night?", a: "An icy night before battle", wrong: ["A night of feasting", "A night at home", "A night in Makkah"], why: "A very cold, icy night in a raid, reaching the enemy at dawn." },
+        { q: "What did Khalid say jihad kept him from?", a: "Much reading", wrong: ["Sleep", "Hajj", "His family"], why: "Qays heard him say: jihad kept me from much reading." },
+        { q: "Who heard Khalid say jihad kept him from much reading?", a: "Qays ibn Abi Hazim", wrong: ["Ibn Abbas", "Abu Hurayrah", "Umar"], why: "Qays ibn Abi Hazim said: I heard Khalid say it." }
+      ]
+    },
+    {
+      slug: "best-of-the-clan",
+      title: "Abu Ubaydah speaks of Khalid",
+      line: "When Umar made him leader over Sham, Abu Ubaydah praised Khalid.",
+      facts: ["Umar set Abu Ubaydah over Sham", "Khalid served on under him", "A sword of Allah, the best young man of the clan"],
+      source: siyar(1, 373, "Khalid ibn al-Walid", "Ahmad reports from Abdul-Malik ibn Umayr: Umar made Abu Ubaydah leader over Sham and took the command from Khalid. Abu Ubaydah said: I heard the Messenger of Allah ﷺ say: Khalid is a sword of the swords of Allah, the best young man of the clan.", "خالد سيف من سيوف الله، نعم فتى العشيرة"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar make leader over Sham?", a: "Abu Ubaydah", wrong: ["Khalid", "Amr ibn al-As", "Sa'd"], why: "Umar made Abu Ubaydah leader over Sham." },
+        { q: "What did Abu Ubaydah then say of Khalid?", a: "A sword of Allah's swords", wrong: ["He must go home", "He made mistakes", "He is too young"], why: "He said he heard: Khalid is a sword of the swords of Allah." },
+        { q: "Abu Ubaydah called Khalid the best young man of what?", a: "The clan", wrong: ["Madinah", "The Ansar", "Persia"], why: "He said: the best young man of the clan." }
+      ]
+    },
+    {
+      slug: "not-to-alarm-you",
+      title: "Kept to spare him",
+      line: "Abu Ubaydah held back the news, not wanting to alarm Khalid.",
+      facts: ["Khalid learned it from others", "May Allah have mercy on you, he said", "I disliked to alarm you, came the reply"],
+      source: siyar(1, 380, "Khalid ibn al-Walid", "Zayd ibn Aslam from his father: Umar took the command from Khalid, and Abu Ubaydah did not tell him until he learned it from others. Khalid said: may Allah have mercy on you, why did you not tell me? He said: I disliked to alarm you.", "كرهت أن أروعك"),
+      difficulty: 4,
+      questions: [
+        { q: "How did Khalid learn he no longer led the army?", a: "From other people", wrong: ["From a letter to him", "From Umar's own mouth", "In a dream"], why: "Abu Ubaydah did not tell him until he learned it from others." },
+        { q: "What did Khalid say first to Abu Ubaydah?", a: "May Allah have mercy on you", wrong: ["You wronged me", "I am leaving", "Give me back the flag"], why: "He said: may Allah have mercy on you, why did you not tell me?" },
+        { q: "Why had Abu Ubaydah kept quiet?", a: "He did not want to alarm Khalid", wrong: ["He forgot", "Umar told him to hide it", "He was afraid of Khalid"], why: "He said: I disliked to alarm you." },
+        { q: "Khalid answered Abu Ubaydah in anger.", tf: false, why: "He began with: may Allah have mercy on you." }
+      ]
+    },
+    {
+      slug: "weapons-for-allah",
+      title: "His weapons for Allah",
+      line: "Dying, Khalid left his weapons and horse for Allah's cause.",
+      facts: ["He had sought death in battle", "His best hope after tawhid: a rainy night on guard", "Umar walked at his funeral"],
+      source: siyar(1, 381, "Khalid ibn al-Walid", "Abu Wa'il said: when death came to Khalid he said: I sought to be killed where it is found, but it was decreed that I die in my bed. After tawhid, nothing I did gives me more hope than a night I spent behind my shield, the sky pouring on me, waiting for dawn to attack the disbelievers. Then he said: when I die, look to my weapons and my horse, and make them ready for Allah's cause.", "فانظروا إلى سلاحي وفرسي، فاجعلوه عدة في سبيل الله"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Khalid ask to be done with his weapons and horse?", a: "Kept ready for Allah's cause", wrong: ["Buried with him", "Sold for his family", "Given to Umar"], why: "He said: make them ready for the path of Allah." },
+        { q: "After tawhid, which deed gave Khalid the most hope?", a: "A rainy night on guard", wrong: ["His wealth", "Opening Damascus", "His big house"], why: "A night he spent behind his shield in the rain, waiting for dawn." },
+        { q: "Where did Khalid say it was decreed for him to die?", a: "In his bed", wrong: ["In battle", "At sea", "In Makkah"], why: "He sought death in battle, but it was decreed he die in his bed." }
+      ]
+    },
+    {
+      slug: "as-we-thought",
+      title: "As we thought of him",
+      line: "Khalid left only his horse, his weapons and his servant.",
+      facts: ["Told by Nafi", "Umar said: he was as we thought of him", "Tears are allowed, wailing is not, Umar said"],
+      source: siyar(1, 383, "Khalid ibn al-Walid", "Nafi said: when Khalid died he left only his horse, his weapons and his servant. Umar said: may Allah have mercy on Abu Sulayman, he was as we thought of him.", "رحم الله أبا سليمان، كان على ما ظنناه به"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Khalid leave behind when he died?", a: "His horse, weapons and servant", wrong: ["Great palaces", "Chests of gold", "Many farms"], why: "Nafi said he left only his horse, his weapons and his servant." },
+        { q: "What did Umar say of Khalid then?", a: "He was as we thought of him", wrong: ["He wasted his wealth", "He was too harsh", "He left debts"], why: "May Allah have mercy on Abu Sulayman, he was as we thought of him." },
+        { q: "When the women of Banu al-Mughirah wept, what did Umar allow?", a: "Tears, with no wailing", wrong: ["Loud wailing", "Nothing at all", "Tearing clothes"], why: "No harm in their tears, as long as there is no dust on heads or shrieking." , source: siyar(1, 383, "Khalid ibn al-Walid", "Abu Wa'il said: the women of Banu al-Mughirah gathered in Khalid's house weeping for him. Umar said: there is no harm in their shedding tears, as long as there is no dust thrown on heads and no shrieking.", "ما عليهن أن يرقن من دموعهن، ما لم يكن نقعا أو لقلقة") }
+      ]
+    },
+    {
+      slug: "died-in-hims",
+      title: "Back to his Lord in Hims",
+      line: "Khalid passed away in Hims in the year 21.",
+      facts: ["He lived about sixty years", "Duhaym said Madinah", "Adh-Dhahabi: Hims is correct"],
+      source: siyar(1, 383, "Khalid ibn al-Walid", "Muhammad ibn Abdullah ibn Numayr, Ibrahim ibn al-Mundhir and Abu Ubayd said: Khalid died in Hims in the year 21. Duhaym said he died in Madinah.", "مات خالد بحمص، سنة إحدى وعشرين"),
+      difficulty: 2,
+      questions: [
+        { q: "In which city did Khalid pass away?", a: "Hims", wrong: ["Makkah", "Damascus", "Kufa"], why: "He died in Hims, Abu Ubayd and others said." },
+        { q: "In which year did Khalid pass away?", a: "The year 21", wrong: ["The year 8", "The year 11", "The year 40"], why: "He died in Hims in the year 21." },
+        { q: "About how long did Khalid live?", a: "Sixty years", wrong: ["Thirty years", "Ninety years", "A hundred years"], why: "He lived sixty years, adh-Dhahabi says.", source: siyar(1, 367, "Khalid ibn al-Walid", "Adh-Dhahabi says Khalid lived sixty years, killed many champions, and died in his bed.", "عاش ستين سنة") },
+        { q: "Adh-Dhahabi says the sound view is that Khalid died in Madinah.", tf: false, why: "He says: the sound view is that he died in Hims.", source: siyar(1, 384, "Khalid ibn al-Walid", "Adh-Dhahabi says: the sound view is that he died in Hims. He has two hadiths in the two Sahihs and seventy-one in the Musnad of Baqi.", "الصحيح موته بحمص") }
       ]
     }
   ]
@@ -281,29 +549,58 @@ const ABU_UBAYDAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "amin",
-      title: "The trustworthy one",
-      line: "Every nation has a trustworthy one; ours is Abu Ubaydah.",
-      facts: ["Amin: trustworthy", "He was one of the ten promised Paradise."],
-      source: hadith("bukhari", "3744", "Anas ibn Malik", "Sahih", "Every nation has an amin, a trustworthy one, and the amin of this nation is Abu Ubaydah ibn al-Jarrah."),
-      difficulty: 2,
+      slug: "of-fihr",
+      title: "A man of Fihr",
+      line: "Abu Ubaydah's line meets the Prophet's ﷺ line at Fihr.",
+      facts: ["His own name: Amir", "His clan: Fihr of Quraysh", "One of the first to accept Islam"],
+      source: siyar(1, 6, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi says Abu Ubaydah's line and the Prophet's ﷺ meet in Fihr. The Prophet ﷺ bore witness that he is in Paradise and named him the trustworthy one of the ummah. He has one hadith in Sahih Muslim.", "يجتمع في النسب هو والنبي"),
+      difficulty: 1,
       questions: [
-        { q: "What title did the Prophet ﷺ give Abu Ubaydah?", a: "The trustworthy one of this nation", wrong: ["The sword of Allah", "The first muezzin", "The best reciter"], why: "He called him the amin of this nation." },
-        { q: "What does amin mean?", a: "Trustworthy", wrong: ["Brave", "Rich", "Fast"], why: "Amin: someone you can trust fully." },
-        { q: "Abu Ubaydah is one of the ten given good news of Paradise.", tf: true, why: "Tirmidhi 3747 names him among the ten." }
+        { q: "What was Abu Ubaydah's own name?", a: "Amir ibn Abdullah", wrong: ["Abdullah ibn Amir", "Amr ibn Abdullah", "Ubaydah ibn Amir"], source: siyar(1, 5, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Abu Ubaydah ibn al-Jarrah is Amir ibn Abdullah ibn al-Jarrah, of Fihr of Quraysh, from Makkah. He was one of the first forerunners in Islam.", "عامر بن عبد الله"), why: "Adh-Dhahabi names him Amir ibn Abdullah ibn al-Jarrah." },
+        { q: "Abu Ubaydah's line meets the Prophet's ﷺ line at which forefather?", a: "Fihr", wrong: ["Hashim", "Abd Manaf", "Qusayy"], why: "Adh-Dhahabi says the two lines meet at Fihr." },
+        { q: "Adh-Dhahabi counts Abu Ubaydah among the first forerunners in Islam.", tf: true, source: siyar(1, 5, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Abu Ubaydah ibn al-Jarrah is Amir ibn Abdullah ibn al-Jarrah, of Fihr of Quraysh, from Makkah. He was one of the first forerunners in Islam.", "أحد السابقين الأولين"), why: "He calls him one of the first forerunners." },
+        { q: "How many of Abu Ubaydah's hadiths are in Sahih Muslim, says adh-Dhahabi?", a: "One", wrong: ["Fifteen", "Ten", "None"], why: "Adh-Dhahabi says he has one hadith in Sahih Muslim." }
       ]
     },
     {
-      slug: "najran",
-      title: "Sent to Najran",
-      line: "Najran asked for an honest man; the Prophet ﷺ chose Abu Ubaydah.",
-      facts: ["Every companion hoped to be chosen.", "Najran: a land south of Makkah"],
-      source: hadith("bukhari", "4380", "Hudhaifah", "Sahih", "Najran's leaders asked for a trustworthy man; the Prophet ﷺ said: get up, Abu Ubaydah. This is the trustworthy one of this nation."),
+      slug: "brother-of-abu-talhah",
+      title: "Brothers with Abu Talhah",
+      line: "The Prophet ﷺ made Abu Ubaydah and Abu Talhah brothers.",
+      facts: ["Brotherhood in faith, not by birth", "Abu Talhah was of the Ansar", "Anas reported it"],
+      source: hadith("muslim", "2528", "Anas ibn Malik", "Sahih", "The Messenger of Allah ﷺ made a bond of brotherhood between Abu Ubaydah ibn al-Jarrah and Abu Talhah.", "established fraternity between Abu Ubaida b. Jarrah and Abu Talha"),
+      difficulty: 1,
+      questions: [
+        { q: "Whom did the Prophet ﷺ make Abu Ubaydah's brother in faith?", a: "Abu Talhah", wrong: ["Umar", "Bilal", "Abu Hurayrah"], why: "Anas says he ﷺ joined Abu Ubaydah and Abu Talhah as brothers." },
+        { q: "Who reported the bond between Abu Ubaydah and Abu Talhah?", a: "Anas ibn Malik", wrong: ["Jabir", "Ibn Abbas", "Aishah"], why: "It is Anas's report in Sahih Muslim." },
+        { q: "Abu Ubaydah and Abu Talhah were brothers by birth.", tf: false, why: "The Prophet ﷺ made them brothers in faith." }
+      ]
+    },
+    {
+      slug: "poured-out",
+      title: "When wine was forbidden",
+      line: "Anas poured out their date drink when wine was forbidden.",
+      facts: ["Anas was serving the drink", "With him: Abu Talhah and Ubayy", "They obeyed at once"],
+      source: hadith("bukhari", "5582", "Anas ibn Malik", "Sahih", "Anas was serving Abu Ubaydah, Abu Talhah and Ubayy ibn Ka'b a drink of dates. A man came and said: wine has been forbidden. Abu Talhah said: get up, Anas, and pour it out.", "a drink prepared from ripe and unripe dates"),
+      difficulty: 2,
+      questions: [
+        { q: "Anas was serving a drink to Abu Ubaydah and which two men?", a: "Abu Talhah and Ubayy ibn Ka'b", wrong: ["Abu Bakr and Umar", "Bilal and Salman", "Khalid and Amr"], why: "Anas served Abu Ubaydah, Abu Talhah and Ubayy ibn Ka'b." },
+        { q: "What news did a man bring while they drank?", a: "Wine had been forbidden", wrong: ["An army was coming", "Rain had fallen", "A caravan had come"], why: "He said: alcoholic drinks have been forbidden." },
+        { q: "What was done with the drink?", a: "It was poured out", wrong: ["They finished it", "It was sold", "It was kept for later"], why: "Abu Talhah said: get up, Anas, and pour it out." },
+        { q: "They waited to ask questions before pouring the drink out.", tf: false, why: "Abu Talhah told Anas at once to pour it out." }
+      ]
+    },
+    {
+      slug: "gave-up-the-command",
+      title: "He gave up the command",
+      line: "At Dhat as-Salasil, Abu Ubaydah handed the command to Amr.",
+      facts: ["Abu Bakr and Umar were in his group", "Amr said: you came to help me", "He followed the Prophet's ﷺ order"],
+      source: siyar(1, 9, "Abu Ubaydah ibn al-Jarrah", "Musa ibn Uqbah: Amr ibn al-As asked for help at Dhat as-Salasil. The Prophet ﷺ sent leading Muhajirun, Abu Bakr and Umar among them, under Abu Ubaydah. Amr said: I am your leader. Abu Ubaydah, gentle and keeping to the Prophet's ﷺ order, handed the command to Amr.", "فسلم الإمارة لعمرو"),
       difficulty: 3,
       questions: [
-        { q: "What kind of man did the people of Najran ask for?", a: "A trustworthy, honest man", wrong: ["A strong fighter", "A rich trader", "A poet"], why: "They wanted only an honest man." },
-        { q: "How did the companions feel before he chose?", a: "Each hoped to be chosen", wrong: ["No one wanted to go", "They were scared", "They did not care"], why: "Everyone wished for that honor." },
-        { q: "Whom did the Prophet ﷺ send?", a: "Abu Ubaydah", wrong: ["Khalid", "Umar", "Bilal"], why: "He said: get up, O Abu Ubaydah." }
+        { q: "At Dhat as-Salasil, whose army did Abu Ubaydah bring help to?", a: "Amr ibn al-As", wrong: ["Khalid ibn al-Walid", "Zayd ibn Harithah", "Usamah ibn Zayd"], source: siyar(1, 8, "Abu Ubaydah ibn al-Jarrah", "Musa ibn Uqbah: the raid of Amr ibn al-As is the raid of Dhat as-Salasil, on the edges of Sham. Amr feared that side and asked the Prophet ﷺ for help.", "غزوة عمرو بن العاص هي غزوة ذات السلاسل"), why: "It was Amr ibn al-As's raid, and he asked for help." },
+        { q: "Which two great men were in Abu Ubaydah's group of helpers?", a: "Abu Bakr and Umar", wrong: ["Talhah and Zubayr", "Khalid and Bilal", "Sa'd and Sa'id"], why: "He ﷺ called up Abu Bakr and Umar among the leading Muhajirun." },
+        { q: "When Amr said 'I am your leader', what did Abu Ubaydah do?", a: "Handed him the command", wrong: ["Argued with him", "Went back to Madinah", "Split the army"], why: "He handed the command over to Amr." },
+        { q: "Adh-Dhahabi's source calls Abu Ubaydah good-natured and gentle.", tf: true, why: "He was a man of good character and soft nature." }
       ]
     },
     {
@@ -321,6 +618,220 @@ const ABU_UBAYDAH: DeepUnit = {
       ]
     },
     {
+      slug: "one-date-a-day",
+      title: "One date a day",
+      line: "Abu Ubaydah shared out one date a day to each man.",
+      facts: ["A bag of dates was all their food", "The sea gave them al-Anbar", "He saw them as sent in Allah's path"],
+      source: hadith("muslim", "1935", "Jabir ibn Abdullah", "Sahih", "Jabir: the Prophet ﷺ sent us under Abu Ubaydah with a bag of dates. Abu Ubaydah gave each of us one date a day. The sea gave us a huge creature called al-Anbar. Abu Ubaydah said: it is dead. Then he said: no, we were sent by the Messenger of Allah ﷺ in Allah's path and you are in need, so eat.", "Abu Ubaida gave each of us one date (everyday)"),
+      difficulty: 3,
+      questions: [
+        { q: "How many dates did Abu Ubaydah give each man a day?", a: "One", wrong: ["Three", "Ten", "Seven"], why: "Jabir says: Abu Ubaydah gave each of us one date." },
+        { q: "Finding the sea creature dead, why did Abu Ubaydah still say eat?", a: "They were in Allah's path and in need", wrong: ["It was still fresh", "He was too hungry to care", "Others had eaten first"], why: "He said: we were sent in Allah's path and you are in need, so eat." },
+        { q: "How many men sat inside the creature's eye socket?", a: "Thirteen", wrong: ["Three", "Thirty", "Three hundred"], why: "Abu Ubaydah made thirteen men sit in its eye socket." },
+        { q: "What did he ﷺ call the creature when they told him?", a: "Provision Allah brought out for you", wrong: ["Something to leave alone", "A test of patience", "Food only for the poor"], why: "He ﷺ said: that was provision Allah brought out for you." }
+      ]
+    },
+    {
+      slug: "riding-into-makkah",
+      title: "Riding into Makkah",
+      line: "At Makkah's opening, Abu Ubaydah was one of three on the horses.",
+      facts: ["The other two: Zubayr and Khalid", "Whoever entered his house was safe", "Quraysh then pledged on Islam"],
+      source: hadith("abudawud", "3024", "Abu Hurayrah", "Sahih", "When the Prophet ﷺ entered Makkah he put az-Zubayr, Abu Ubaydah and Khalid ibn al-Walid on the horses. He said: whoever enters a house is safe, whoever throws down his weapon is safe. Then the people pledged to him on Islam.", "he left Al Zubair bin Al Awwam, Abu ‘Ubaidah bin Al Jarrah and Khalid bin Al Walid on the horses"),
+      difficulty: 2,
+      questions: [
+        { q: "Entering Makkah, he ﷺ put Abu Ubaydah on the horses with which two?", a: "Zubayr and Khalid", wrong: ["Hamzah and Ali", "Abu Bakr and Umar", "Sa'd and Talhah"], why: "He ﷺ put az-Zubayr, Abu Ubaydah and Khalid on the horses." },
+        { q: "On the day Makkah opened, who did he ﷺ say was safe?", a: "Whoever entered a house", wrong: ["Only those in the Ka'bah", "No one of Quraysh", "Only the old"], why: "He ﷺ said: he who enters a house is safe." },
+        { q: "Whom did he ﷺ tell to call the Ansar that day?", a: "Abu Hurayrah", wrong: ["Bilal", "Abu Ubaydah", "Anas"], why: "He ﷺ said: Abu Hurayrah, call the Ansar." }
+      ]
+    },
+    {
+      slug: "wealth-of-bahrain",
+      title: "The wealth from Bahrain",
+      line: "Abu Ubaydah brought the jizyah of Bahrain back to Madinah.",
+      facts: ["Al-Ala al-Hadrami governed Bahrain", "The Ansar came to Fajr that day", "He ﷺ feared the world, not poverty"],
+      source: hadith("bukhari", "3158", "Amr ibn Awf", "Sahih", "The Prophet ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah. The Ansar heard he had come and prayed Fajr with the Prophet ﷺ. He smiled and said: rejoice. By Allah, it is not poverty I fear for you, but that the world opens to you as it did to those before you, and you compete for it.", "to Bahrain to collect the Jizya"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did he ﷺ send Abu Ubaydah to collect the jizyah?", a: "Bahrain", wrong: ["Yemen", "Najran", "Khaybar"], why: "He ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah." },
+        { q: "Who was governor of Bahrain when Abu Ubaydah was sent?", a: "Al-Ala ibn al-Hadrami", wrong: ["Mu'adh ibn Jabal", "Khalid ibn al-Walid", "Abu Musa"], why: "He ﷺ had made al-Ala ibn al-Hadrami its governor." },
+        { q: "Hearing Abu Ubaydah had come, which prayer did the Ansar come to?", a: "Fajr", wrong: ["Isha", "Jumu'ah", "Asr"], why: "They came to the morning prayer with him ﷺ." },
+        { q: "What did he ﷺ say he feared for them, more than poverty?", a: "The world opening to them", wrong: ["Hunger", "Their enemies", "Long journeys"], source: hadith("bukhari", "3158", "Amr ibn Awf", "Sahih", "The Prophet ﷺ sent Abu Ubaydah to Bahrain to bring its jizyah. The Ansar heard he had come and prayed Fajr with the Prophet ﷺ. He smiled and said: rejoice. By Allah, it is not poverty I fear for you, but that the world opens to you as it did to those before you, and you compete for it.", "I am not afraid of your poverty"), why: "He ﷺ said: I am not afraid of your poverty, but of a life of plenty." }
+      ]
+    },
+    {
+      slug: "najran",
+      title: "Sent to Najran",
+      line: "Najran asked for an honest man; the Prophet ﷺ chose Abu Ubaydah.",
+      facts: ["Every companion hoped to be chosen.", "Najran: a land south of Makkah"],
+      source: hadith("bukhari", "4380", "Hudhaifah", "Sahih", "Najran's leaders asked for a trustworthy man; the Prophet ﷺ said: get up, Abu Ubaydah. This is the trustworthy one of this nation."),
+      difficulty: 3,
+      questions: [
+        { q: "What kind of man did the people of Najran ask for?", a: "A trustworthy, honest man", wrong: ["A strong fighter", "A rich trader", "A poet"], why: "They wanted only an honest man." },
+        { q: "How did the companions feel before he chose?", a: "Each hoped to be chosen", wrong: ["No one wanted to go", "They were scared", "They did not care"], why: "Everyone wished for that honor." },
+        { q: "Whom did the Prophet ﷺ send?", a: "Abu Ubaydah", wrong: ["Khalid", "Umar", "Bilal"], why: "He said: get up, O Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "teacher-for-yemen",
+      title: "A teacher for Yemen",
+      line: "Asked for a teacher, he ﷺ took Abu Ubaydah by the hand.",
+      facts: ["Yemen asked for the Sunnah and Islam", "Anas reported it", "He called him the trusted one"],
+      source: hadith("muslim", "2419", "Anas ibn Malik", "Sahih", "The people of Yemen came and said: send with us a man to teach us the Sunnah and Islam. He ﷺ took Abu Ubaydah by the hand and said: this is the trusted one of this ummah.", "caught hold of the hand of Ubaida"),
+      difficulty: 2,
+      questions: [
+        { q: "Which people asked for a man to teach them the Sunnah and Islam?", a: "The people of Yemen", wrong: ["The people of Persia", "The people of Ta'if", "The people of Egypt"], why: "Anas says the people of Yemen came and asked." },
+        { q: "What did he ﷺ do when they asked for a teacher?", a: "Took Abu Ubaydah by the hand", wrong: ["Sent them a letter", "Went with them himself", "Sent Bilal"], why: "He ﷺ took hold of Abu Ubaydah's hand." },
+        { q: "Holding his hand, what did he ﷺ call Abu Ubaydah?", a: "The man of trust of this ummah", wrong: ["The sword of Allah", "The best reciter", "The first muezzin"], why: "He ﷺ said: he is the man of trust of this ummah." }
+      ]
+    },
+    {
+      slug: "amin",
+      title: "The trustworthy one",
+      line: "Every nation has a trustworthy one; ours is Abu Ubaydah.",
+      facts: ["Amin: trustworthy", "He was one of the ten promised Paradise."],
+      source: hadith("bukhari", "3744", "Anas ibn Malik", "Sahih", "Every nation has an amin, a trustworthy one, and the amin of this nation is Abu Ubaydah ibn al-Jarrah."),
+      difficulty: 2,
+      questions: [
+        { q: "What title did the Prophet ﷺ give Abu Ubaydah?", a: "The trustworthy one of this nation", wrong: ["The sword of Allah", "The first muezzin", "The best reciter"], why: "He called him the amin of this nation." },
+        { q: "What does amin mean?", a: "Trustworthy", wrong: ["Brave", "Rich", "Fast"], why: "Amin: someone you can trust fully." },
+        { q: "Abu Ubaydah is one of the ten given good news of Paradise.", tf: true, why: "Tirmidhi 3747 names him among the ten." }
+      ]
+    },
+    {
+      slug: "most-beloved",
+      title: "Most loved, after two",
+      line: "Aishah: after Abu Bakr and Umar, the most loved was Abu Ubaydah.",
+      facts: ["Abdullah ibn Shaqiq asked her", "Then she said no more", "Muslim 2385 gives the same order"],
+      source: hadith("tirmidhi", "3657", "Abdullah ibn Shaqiq", "Sahih", "I asked Aishah: which Companions were most beloved to the Messenger of Allah ﷺ? She said: Abu Bakr. I said: then who? She said: Umar. I said: then who? She said: Abu Ubaydah ibn al-Jarrah. Then she was silent.", "Then she was silent"),
+      difficulty: 3,
+      questions: [
+        { q: "Asked who was most loved by the Prophet ﷺ, whom did Aishah name third?", a: "Abu Ubaydah", wrong: ["Khalid", "Salman", "Bilal"], why: "She said: Abu Bakr, then Umar, then Abu Ubaydah." },
+        { q: "What did Aishah do after naming Abu Ubaydah?", a: "She was silent", wrong: ["She named many more", "She laughed", "She asked why"], why: "Abdullah ibn Shaqiq says: then she was silent." },
+        { q: "In Muslim 2385, whom did Aishah name as his ﷺ choice after Umar?", a: "Abu Ubaydah", wrong: ["Khalid", "Mu'adh", "Sa'd"], source: hadith("muslim", "2385", "Ibn Abi Mulaykah", "Sahih", "Aishah was asked whom the Prophet ﷺ would have named to follow him, had he named anyone. She said: Abu Bakr; then Umar; then Abu Ubaydah ibn al-Jarrah. Then she said no more.", "She said: Abu `Ubaida b. al-Jarrah"), why: "She said: Abu Bakr, then Umar, then Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "excellent-man",
+      title: "What an excellent man",
+      line: "He ﷺ said: what an excellent man is Abu Ubaydah ibn al-Jarrah.",
+      facts: ["Abu Hurayrah reported it", "Abu Bakr and Umar are named first", "Mu'adh and Usayd are named too"],
+      source: hadith("tirmidhi", "3795", "Abu Hurayrah", "Sahih", "The Messenger of Allah ﷺ said: what an excellent man is Abu Bakr, what an excellent man is Umar, what an excellent man is Abu Ubaydah ibn al-Jarrah, and he named Usayd, Thabit ibn Qays, Mu'adh ibn Jabal and Mu'adh ibn Amr.", "Al-Jarrah, what an excellent man is Usaid bin Hudair"),
+      difficulty: 2,
+      questions: [
+        { q: "In Tirmidhi 3795, who is named right after Abu Bakr and Umar?", a: "Abu Ubaydah", wrong: ["Uthman", "Usayd ibn Hudayr", "Mu'adh ibn Jabal"], why: "He ﷺ said: what an excellent man is Abu Ubaydah, third in the list." },
+        { q: "Who reported 'what an excellent man is Abu Ubaydah'?", a: "Abu Hurayrah", wrong: ["Anas", "Aishah", "Jabir"], why: "It is Abu Hurayrah's report in Tirmidhi." },
+        { q: "In the same hadith, Mu'adh ibn Jabal is praised as well.", tf: true, why: "He ﷺ also said: what an excellent man is Mu'adh ibn Jabal." }
+      ]
+    },
+    {
+      slug: "one-of-these-two",
+      title: "One of these two",
+      line: "At the Saqifah, Abu Bakr put forward Umar or Abu Ubaydah.",
+      facts: ["The Saqifah of Banu Sa'idah", "Umar pledged to Abu Bakr instead", "Then the people pledged too"],
+      source: hadith("bukhari", "3668", "Aishah", "Sahih", "At the Saqifah, Abu Bakr said: choose Umar or Abu Ubaydah ibn al-Jarrah as your ruler. Umar said: no, we pledge to you, for you are our chief, the best of us and the most loved of us by the Messenger of Allah ﷺ. Umar took his hand and pledged, and the people pledged.", "bin Al-Jarrah as your ruler"),
+      difficulty: 3,
+      questions: [
+        { q: "At the Saqifah, which two men did Abu Bakr put forward?", a: "Umar and Abu Ubaydah", wrong: ["Khalid and Amr", "Sa'd and Talhah", "Bilal and Salman"], why: "He said: elect either Umar or Abu Ubaydah." },
+        { q: "What did Umar say to Abu Bakr instead?", a: "We pledge to you", wrong: ["Choose Abu Ubaydah", "Let us wait a year", "Let the Ansar choose"], why: "Umar said: no, we pledge to you, for you are our chief." },
+        { q: "Abu Bakr said at the Saqifah: I am pleased for you with one of two men.", tf: true, source: siyar(1, 8, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: when the Messenger of Allah ﷺ died, Abu Bakr said at the Saqifah of Banu Sa'idah: I am pleased for you with one of these two men, Umar and Abu Ubaydah.", "قد رضيت لكم أحد هذين الرجلين"), why: "He said: I am pleased for you with one of these two: Umar and Abu Ubaydah." }
+      ]
+    },
+    {
+      slug: "sent-to-sham",
+      title: "Sent to Sham",
+      line: "Abu Bakr sent Abu Ubaydah to lead in Sham in year 13.",
+      facts: ["First he looked after the Muslims' wealth", "Umar made the first treasury", "Umar then made him leader of all"],
+      source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the Muslims' wealth, then sent him to Sham as a leader in the year 13. That year Umar became caliph, removed Khalid and made Abu Ubaydah leader.", "ثم وجهه أبو بكر إلى الشام سنة ثلاث عشرة أميرا"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Bakr first put Abu Ubaydah in charge of?", a: "The Muslims' wealth", wrong: ["The adhan", "Building the masjid", "The Hajj"], source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the treasury. Adh-Dhahabi: he means the Muslims' wealth, for there was no treasury house yet; the first to set one up was Umar.", "وقد كان أبو بكر ولى أبا عبيدة بيت المال"), why: "Khalifah says Abu Bakr put him over the treasury, the Muslims' wealth." },
+        { q: "Who first set up a treasury house, adh-Dhahabi says?", a: "Umar", wrong: ["Abu Bakr", "Abu Ubaydah", "Uthman"], source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Khalifah ibn Khayyat: Abu Bakr put Abu Ubaydah over the treasury. Adh-Dhahabi: he means the Muslims' wealth, for there was no treasury house yet; the first to set one up was Umar.", "فأول من اتخذه عمر"), why: "Adh-Dhahabi says: the first to set one up was Umar." },
+        { q: "In which year did Abu Bakr send Abu Ubaydah to Sham?", a: "The year 13", wrong: ["The year 8", "The year 18", "The year 21"], why: "Khalifah says he sent him as a leader in the year 13." }
+      ]
+    },
+    {
+      slug: "khalid-held-back",
+      title: "Khalid would not go ahead",
+      line: "Khalid would not lead the prayer ahead of Abu Ubaydah.",
+      facts: ["At the siege of Damascus", "Jabir was in Khalid's army", "Khalid recalled the amin hadith"],
+      source: siyar(1, 12, "Abu Ubaydah ibn al-Jarrah", "Jabir: I was in Khalid's army sent to help Abu Ubaydah at the siege of Damascus. Abu Ubaydah said to Khalid: go forward and lead the prayer, you have more right, for you came to help me. Khalid said: I would not go ahead of a man of whom I heard the Messenger of Allah ﷺ say: every nation has a trusted one, and the trusted one of this nation is Abu Ubaydah.", "ما كنت لأتقدم رجلا"),
+      difficulty: 3,
+      questions: [
+        { q: "At Damascus, what did Abu Ubaydah ask Khalid to do?", a: "Lead the prayer", wrong: ["Take the army home", "Write to Umar", "Open the gate"], why: "He said: go forward and lead the prayer." },
+        { q: "Why did Khalid refuse to go ahead of Abu Ubaydah?", a: "He was the trusted one of the ummah", wrong: ["He was older", "He was ill", "Umar had forbidden it"], why: "Khalid recalled: the trusted one of this nation is Abu Ubaydah." },
+        { q: "Which Companion, in Khalid's army, reports this?", a: "Jabir", wrong: ["Anas", "Ibn Umar", "Abu Hurayrah"], why: "Jabir says: I was in the army with Khalid." }
+      ]
+    },
+    {
+      slug: "kept-it-hidden",
+      title: "He kept the letter hidden",
+      line: "Made leader of all, Abu Ubaydah hid it until Damascus opened.",
+      facts: ["Gentle and patient, says adh-Dhahabi", "Damascus opened by his hand", "He led the Muslims at Yarmuk"],
+      source: siyar(1, 21, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: Umar removed Khalid and set Abu Ubaydah over all. The letter of command came, and he hid it for a while, all from his religion, gentleness and patience. Damascus was opened by his hand.", "فجاءه التقليد، فكتمه مدة"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu Ubaydah do when Umar's letter of command came?", a: "Hid it for a while", wrong: ["Read it to all", "Sent it back", "Gave it to Khalid"], why: "Adh-Dhahabi says: the letter came, and he hid it for a while." },
+        { q: "Adh-Dhahabi says this came from his religion, gentleness and what?", a: "Patience", wrong: ["Fear", "Pride", "Shyness"], why: "All of this was from his religion, his gentleness and his patience." },
+        { q: "Which gate of Damascus opened to Abu Ubaydah in peace?", a: "Al-Jabiyah gate", wrong: ["The east gate", "The Yemen gate", "The Makkah gate"], source: siyar(1, 22, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: the Romans opened the Jabiyah gate to Abu Ubaydah in peace, while Khalid took the city by force from the east gate; Abu Ubaydah kept the peace terms. Then Abu Ubaydah was the head of Islam at Yarmuk.", "ففتحوا له باب الجابية صلحا"), why: "They opened the Jabiyah gate to him in peace; Khalid came in from the east gate." },
+        { q: "At which battle was Abu Ubaydah the head of the Muslims?", a: "Yarmuk", wrong: ["Qadisiyyah", "Mu'tah", "Nahawand"], source: siyar(1, 22, "Abu Ubaydah ibn al-Jarrah", "Adh-Dhahabi: the Romans opened the Jabiyah gate to Abu Ubaydah in peace, while Khalid took the city by force from the east gate; Abu Ubaydah kept the peace terms. Then Abu Ubaydah was the head of Islam at Yarmuk.", "ثم كان أبو عبيدة رأس الإسلام يوم وقعة اليرموك"), why: "Adh-Dhahabi says he was the head of Islam on the day of Yarmuk." }
+      ]
+    },
+    {
+      slug: "two-eases",
+      title: "No hardship beats two eases",
+      line: "Umar wrote to Abu Ubaydah: no hardship beats two eases.",
+      facts: ["Abu Ubaydah was besieged in Sham", "Umar quoted Al Imran 200", "He answered with Al-Hadid 20"],
+      source: siyar(1, 15, "Abu Ubaydah ibn al-Jarrah", "Zayd ibn Aslam from his father: Umar heard Abu Ubaydah was besieged in Sham. He wrote: no hardship comes to a believer but Allah brings relief after it, and one hardship will not beat two eases. Abu Ubaydah wrote back: Allah says, know that the life of this world is but play and amusement.", "وإنه لا يغلب عسر يسرين"),
+      difficulty: 4,
+      questions: [
+        { q: "Umar wrote: one hardship will never beat how many eases?", a: "Two", wrong: ["Three", "Seven", "Ten"], why: "He wrote: one hardship will not overcome two eases." },
+        { q: "What ayah did Abu Ubaydah send back to Umar?", a: "This world is but play and amusement", wrong: ["Allah is with the patient", "Help is near", "Fight in Allah's way"], why: "He wrote back with Al-Hadid 20: the life of this world is play and amusement." },
+        { q: "What did Umar then tell the people of Madinah?", a: "Long for jihad", wrong: ["Go to your homes", "Send your money", "Pray for rain"], source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Umar took Abu Ubaydah's letter and read it on the pulpit. He said: people of Madinah, Abu Ubaydah is hinting at you, or at me: long for jihad.", "ارغبوا في الجهاد"), why: "He said: Abu Ubaydah is hinting at you; long for jihad." },
+        { q: "Umar read Abu Ubaydah's letter out on the pulpit.", tf: true, source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Umar took Abu Ubaydah's letter and read it on the pulpit. He said: people of Madinah, Abu Ubaydah is hinting at you, or at me: long for jihad.", "فقرأه على المنبر"), why: "Umar went out with the letter and read it on the pulpit." }
+      ]
+    },
+    {
+      slug: "empty-house",
+      title: "The governor's empty house",
+      line: "Umar wept to see the governor of Sham's home almost empty.",
+      facts: ["A felt mat, a bowl and a waterskin", "A few dry pieces of bread", "Enough to reach the midday rest"],
+      source: siyar(1, 17, "Abu Ubaydah ibn al-Jarrah", "Ibn Umar: when Umar came to Sham he went to Abu Ubaydah's house and saw only a felt mat, a bowl and a waterskin. Abu Ubaydah brought out a few dry pieces of bread, and Umar wept. Umar said: the world has changed all of us except you, Abu Ubaydah.", "غيرتنا الدنيا كلنا، غيرك يا أبا عبيدة"),
+      difficulty: 3,
+      questions: [
+        { q: "What food did Abu Ubaydah bring out for Umar?", a: "A few dry pieces of bread", wrong: ["A roasted lamb", "Dates and milk", "Meat and broth"], why: "He took a few dry pieces of bread from a basket." },
+        { q: "What did Umar say the world had done to all of them but Abu Ubaydah?", a: "Changed them", wrong: ["Made them rich", "Made them weak", "Forgotten them"], why: "He said: the world has changed all of us except you." },
+        { q: "What did Abu Ubaydah say was enough for him?", a: "What gets us to the midday rest", wrong: ["A house in Damascus", "A full storeroom", "A fine horse"], why: "He said: enough for you is what gets you to the midday rest." },
+        { q: "In Urwah's report, what did Umar see in Abu Ubaydah's house?", a: "His sword, shield and saddle", wrong: ["Gold and silver", "Silk cushions", "Many servants"], source: siyar(1, 16, "Abu Ubaydah ibn al-Jarrah", "Urwah: Umar came to Sham and asked: where is my brother Abu Ubaydah? He came on a camel led by a rope, and Umar went with him to his home. He saw nothing in it but his sword, his shield and his saddle.", "فلم ير في بيته إلا سيفه وترسه ورحله"), why: "He saw nothing in his house but his sword, shield and saddle." }
+      ]
+    },
+    {
+      slug: "shared-it-out",
+      title: "Shared out at once",
+      line: "Umar sent Abu Ubaydah money, and he shared it all out.",
+      facts: ["Umar told the messenger to watch", "Mu'adh did the same", "Umar praised Allah for such men"],
+      source: siyar(1, 17, "Abu Ubaydah ibn al-Jarrah", "Malik: Umar sent Abu Ubaydah four thousand, or four hundred dinars, and told the messenger: see what he does with it. Abu Ubaydah shared it out. Umar sent the like to Mu'adh, and he shared it out too. Umar said: praise be to Allah, who put in Islam people who do this.", "فقسمها أبو عبيدة"),
+      difficulty: 3,
+      questions: [
+        { q: "Sending money to Abu Ubaydah, what did Umar tell the messenger?", a: "See what he does with it", wrong: ["Bring it back", "Give it to his wife", "Hide it"], why: "He said: see what he does with it." },
+        { q: "What did Abu Ubaydah do with Umar's money?", a: "Shared it out", wrong: ["Built a house", "Saved it", "Sent it back"], why: "Malik says: Abu Ubaydah shared it out." },
+        { q: "Who was sent the same money next, and shared it out too?", a: "Mu'adh", wrong: ["Khalid", "Amr ibn al-As", "Yazid"], why: "Umar sent the like to Mu'adh, and he shared it out." },
+        { q: "What did Umar say on hearing what they did?", a: "Praise Allah who put such men in Islam", wrong: ["They should have saved it", "I will send no more", "Bring it to me"], why: "He said: praise be to Allah, who put in Islam people who do this." }
+      ]
+    },
+    {
+      slug: "clean-clothes",
+      title: "Clean clothes, stained faith",
+      line: "Abu Ubaydah: many a man has clean clothes and stained faith.",
+      facts: ["He said it walking through the camp", "Wipe old sins with new good deeds", "Taqwa, not tribe, makes one better"],
+      source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Imran ibn Nimran: Abu Ubaydah would walk through the camp saying: many a man whitens his clothes and soils his religion; many a man honours himself while he disgraces it. Hurry to wipe out old bad deeds with new good deeds.", "ألا رب مبيض لثيابه، مدنس لدينه"),
+      difficulty: 4,
+      questions: [
+        { q: "Abu Ubaydah warned of a man who whitens his clothes but does what?", a: "Soils his religion", wrong: ["Skips his meals", "Loses his horse", "Forgets his family"], why: "He said: many whiten their clothes and soil their religion." },
+        { q: "What did he tell the army to wipe old bad deeds with?", a: "New good deeds", wrong: ["Tears", "Fasting only", "Gold"], why: "He said: hurry to wipe old bad deeds with new good deeds." },
+        { q: "Abu Ubaydah said: whoever beats me in taqwa, I wish I were in his what?", a: "Skin", wrong: ["House", "Army", "Place in the row"], source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Thabit al-Bunani: Abu Ubaydah said: people, I am a man of Quraysh, and there is none of you, red or black, who beats me in taqwa but I wish I were in his skin.", "إلا وددت أني في مسلاخه"), why: "He said: red or black, whoever beats me in taqwa, I wish I were in his skin." }
+      ]
+    },
+    {
       slug: "decree",
       title: "From decree to decree",
       line: "Umar to Abu Ubaydah: we go from Allah's decree to His decree.",
@@ -331,6 +842,48 @@ const ABU_UBAYDAH: DeepUnit = {
         { q: "Why did Umar decide not to enter Sham?", a: "A sickness had spread there", wrong: ["The roads were closed", "It was winter", "He was ill"], why: "An epidemic broke out in Sham." },
         { q: "What did Abu Ubaydah ask Umar?", a: "Are you running from Allah's decree?", wrong: ["Why are you late?", "Who will lead us?", "Where is the army?"], why: "He questioned turning back." },
         { q: "What was Umar's answer?", a: "From Allah's decree to Allah's decree", wrong: ["Decree does not matter", "We will never return", "We will fight it"], why: "Taking care is also by Allah's decree." }
+      ]
+    },
+    {
+      slug: "with-his-soldiers",
+      title: "I will not leave my soldiers",
+      line: "In the plague, Abu Ubaydah would not leave his soldiers.",
+      facts: ["Umar wrote: come to me quickly", "He knew Umar wanted to save him", "Umar wept on reading his reply"],
+      source: siyar(1, 18, "Abu Ubaydah ibn al-Jarrah", "Tariq ibn Shihab: in the plague Umar wrote to Abu Ubaydah: a need has come up and I cannot do without you, so come to me quickly. Abu Ubaydah said: I know what the Commander of the Believers needs; he wants to keep alive one who will not stay. He wrote: I am in one of the armies of the Muslims and I will not keep myself away from them.", "يريد أن يستبقي من ليس بباق"),
+      difficulty: 4,
+      questions: [
+        { q: "In the plague, what did Umar write to Abu Ubaydah?", a: "Come to me quickly", wrong: ["Send me the army", "Stay where you are", "Make peace with Rome"], why: "He wrote: I have a need for you, so come to me quickly." },
+        { q: "What did Abu Ubaydah understand Umar really wanted?", a: "To keep him alive", wrong: ["To punish him", "To give him wealth", "To make him caliph"], why: "He said: he wants to keep alive one who will not stay." },
+        { q: "Why would Abu Ubaydah not leave Sham in the plague?", a: "He was one of the army", wrong: ["He was too ill", "He feared Umar", "Rome blocked the road"], source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah wrote: I am in one of the armies of the Muslims and I will not keep myself away from them. Umar read it and wept. He was asked: has Abu Ubaydah died? He said: no, but it is as if he has. Abu Ubaydah died, and the plague lifted.", "لا أرغب بنفسي عنهم"), why: "He wrote: I am in an army of the Muslims and will not keep myself from them." },
+        { q: "Umar wept at the reply. Asked if Abu Ubaydah had died, what did he say?", a: "No, but it is as if he has", wrong: ["Yes, he has died", "No, he will live long", "I do not know"], source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah wrote: I am in one of the armies of the Muslims and I will not keep myself away from them. Umar read it and wept. He was asked: has Abu Ubaydah died? He said: no, but it is as if he has. Abu Ubaydah died, and the plague lifted.", "قال: لا، وكأن قد"), why: "He said: no, but it is as if he has." }
+      ]
+    },
+    {
+      slug: "fasting-is-a-shield",
+      title: "Fasting is a shield",
+      line: "Ill, Abu Ubaydah told his visitors: fasting is a shield.",
+      facts: ["Iyad ibn Ghutayf visited him", "Spending in Allah's way: seven hundred", "Illness wipes away sins"],
+      source: siyar(1, 19, "Abu Ubaydah ibn al-Jarrah", "Iyad ibn Ghutayf visited Abu Ubaydah in his illness. He said he heard the Messenger of Allah ﷺ say: whoever spends in Allah's way gets seven hundred; whoever spends on his family or visits the sick gets ten for each good deed; fasting is a shield as long as one does not tear it; and whoever Allah tests in his body, it wipes away his sins.", "من أنفق نفقة فاضلة في سبيل الله، فبسبع مائة"),
+      difficulty: 4,
+      questions: [
+        { q: "Spending in Allah's way is rewarded how many times over, he ﷺ said?", a: "Seven hundred", wrong: ["Ten", "Seventy", "Two"], why: "He ﷺ said: whoever spends in Allah's way, seven hundred." },
+        { q: "Fasting is a shield as long as one does not do what to it?", a: "Tear it", wrong: ["Break it at night", "Tell others of it", "Sleep through it"], source: siyar(1, 20, "Abu Ubaydah ibn al-Jarrah", "The hadith Abu Ubaydah told in his illness ends: fasting is a shield as long as one does not tear it, and whoever Allah tests in his body, it wipes away his sins.", "جنة ما لم يخرقها"), why: "He ﷺ said: fasting is a shield as long as one does not tear it." },
+        { q: "Abu Ubaydah's hadith: what is a test in one's body?", a: "A wiping away of sins", wrong: ["A punishment only", "A sign of anger", "Bad luck"], source: siyar(1, 20, "Abu Ubaydah ibn al-Jarrah", "The hadith Abu Ubaydah told in his illness ends: fasting is a shield as long as one does not tear it, and whoever Allah tests in his body, it wipes away his sins.", "فهو له حطة"), why: "Whoever Allah tests in his body, it is a wiping away of sins for him." },
+        { q: "Who visited Abu Ubaydah in his illness and reports this?", a: "Iyad ibn Ghutayf", wrong: ["Mu'adh ibn Jabal", "Umar", "Khalid"], why: "Iyad ibn Ghutayf says: I went in to Abu Ubaydah in his illness." }
+      ]
+    },
+    {
+      slug: "plague-of-amwas",
+      title: "The plague of Amwas",
+      line: "Al-Fallas: Abu Ubaydah passed away in year 18, aged fifty-eight.",
+      facts: ["He left Mu'adh in charge", "Amwas: between ar-Ramlah and Jerusalem", "He was fifty-eight"],
+      source: siyar(1, 23, "Abu Ubaydah ibn al-Jarrah", "Al-Fallas: Abu Ubaydah died in the year 18, aged fifty-eight. The plague of Amwas is named after the village of Amwas, between ar-Ramlah and Bayt al-Maqdis.", "توفي أبو عبيدة في سنة ثمان عشرة، وله ثمان وخمسون سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year did Abu Ubaydah die?", a: "The year 18", wrong: ["The year 13", "The year 21", "The year 25"], why: "Al-Fallas says he died in the year 18." },
+        { q: "How old was Abu Ubaydah when he died?", a: "Fifty-eight", wrong: ["Forty", "Seventy-five", "Thirty-five"], why: "He was fifty-eight, al-Fallas says." },
+        { q: "Setting out for Bayt al-Maqdis, whom did he leave in charge?", a: "Mu'adh ibn Jabal", wrong: ["Khalid", "Amr ibn al-As", "Yazid"], source: siyar(1, 23, "Abu Ubaydah ibn al-Jarrah", "Abu Ubaydah set out from al-Jabiyah to Bayt al-Maqdis to pray, and left Mu'adh ibn Jabal in charge of the people. His end came at Fihl, near Baysan.", "فاستخلف على الناس معاذ بن جبل"), why: "He left Mu'adh ibn Jabal in charge of the people." },
+        { q: "Where is the village that gave the plague of Amwas its name?", a: "Between ar-Ramlah and Jerusalem", wrong: ["Near Makkah", "In Iraq", "In Yemen"], why: "Amwas is between ar-Ramlah and Bayt al-Maqdis." }
       ]
     }
   ]
@@ -561,16 +1114,171 @@ const SALMAN: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "pleiades",
-      title: "Faith at the stars",
-      line: "Faith at the far stars? Salman's people would reach it.",
-      facts: ["He put his hand on Salman's shoulder.", "Pleiades: a far star group", "He said it when Surah Al-Jumu'ah came down."],
-      source: hadith("bukhari", "4897", "Abu Hurairah", "Sahih", "The Prophet ﷺ put his hand on Salman and said: if faith were at the Pleiades, men from these people would reach it."),
+      slug: "keeper-of-the-fire",
+      title: "Keeper of the fire",
+      line: "Salman grew up near Isfahan, keeping his people's fire alight.",
+      facts: ["His village: Jayy, near Isfahan", "His father was the village chief", "He never let the fire die down"],
+      source: siyar(1, 506, "Salman al-Farisi", "Salman told Ibn Abbas: I was a Persian from Isfahan, from a village called Jayy, where my father was the chief. He loved me more than anyone and kept me at home like a girl is kept. I worked hard in the fire religion until I was the one who kept the fire lit, never letting it die down for an hour.", "وكان أبي دهقانها، وكنت أحب خلق الله إليه"),
+      difficulty: 1,
+      questions: [
+        { q: "Near which city did Salman grow up?", a: "Isfahan", wrong: ["Damascus", "Makkah", "Baghdad"], why: "I was a Persian from Isfahan, from a village called Jayy, Salman said." },
+        { q: "What was Salman's father in their village?", a: "Its chief", wrong: ["Its blacksmith", "Its poet", "Its shepherd"], why: "My father was the dihqan, the chief of the village, Salman said." },
+        { q: "What was Salman's task in his people's fire religion?", a: "Keeping the fire burning", wrong: ["Reading their book", "Leading their army", "Selling their goods"], why: "He kept the fire lit and never let it die down for an hour." },
+        { q: "Salman's father loved him so much that he kept him at home.", tf: true, why: "He loved me most and kept me in his house, Salman said." }
+      ]
+    },
+    {
+      slug: "the-church",
+      title: "Prayers in a church",
+      line: "Salman heard Christians praying and liked it over fire worship.",
+      facts: ["He stayed with them until sunset", "They said: the religion began in Sham", "His father put iron on his feet"],
+      source: siyar(1, 507, "Salman al-Farisi", "His father sent him to their farm. On the way Salman passed a church, heard the people praying, went in and liked their prayer. He stayed until sunset and asked where the religion came from; they said Sham. When he told his father that it was better than their religion, his father feared for him, chained his feet and kept him in the house.", "فوالله ما تركتهم حتى غربت الشمس"),
+      difficulty: 1,
+      questions: [
+        { q: "Where was Salman going when he passed the church?", a: "To his father's farm", wrong: ["To the market", "To a wedding", "To the fire temple"], why: "His father was busy building, so he sent Salman to see to the farm." },
+        { q: "How long did Salman stay with the praying Christians?", a: "Until the sun set", wrong: ["One hour", "Three days", "Until noon"], why: "By Allah, I did not leave them until the sun set, Salman said." },
+        { q: "Where did they say their religion came from?", a: "Sham", wrong: ["Egypt", "Yemen", "Persia"], why: "Salman asked where its root was, and they said: in Sham." },
+        { q: "What did Salman's father do when Salman praised that religion?", a: "Put iron on his feet", wrong: ["Sent him to Sham", "Gave him a gift", "Made him a chief"], why: "He feared for me, chained my feet and kept me in his house, Salman said." }
+      ]
+    },
+    {
+      slug: "to-sham",
+      title: "Off to Sham",
+      line: "Salman threw off his chains and left with a caravan for Sham.",
+      facts: ["The Christians sent word of a caravan", "He went with traders from Sham", "He asked to serve the bishop"],
+      source: siyar(1, 507, "Salman al-Farisi", "Salman sent word to the Christians: when traders come from Sham, tell me. When the caravan was about to go home, they told him. He threw the iron off his feet and went with them to Sham. There he asked who was best in that religion; they said the bishop, so he asked to serve him, learn from him and pray with him.", "فألقيت الحديد من رجلي، ثم خرجت معهم حتى قدمت الشام"),
       difficulty: 2,
       questions: [
-        { q: "Where did the Prophet ﷺ put his hand as he spoke of the Pleiades?", a: "On Salman", wrong: ["On Abu Hurairah", "On the Ka'bah", "On a book"], why: "He put his hand on Salman al-Farisi." },
-        { q: "What did he say Salman's people would reach?", a: "Faith, even at the stars", wrong: ["Gold", "Rome", "The sea"], why: "Even far as the Pleiades, they would reach it." },
-        { q: "Salman came from Persia.", tf: true, why: "Al-Farisi means the Persian." }
+        { q: "How did Salman learn that a caravan from Sham had come?", a: "The Christians told him", wrong: ["His father told him", "He saw it from the roof", "A dream showed him"], why: "He had asked them to tell him when traders came from Sham." },
+        { q: "What did Salman do with the iron on his feet?", a: "Threw it off", wrong: ["Sold it", "Wore it to Sham", "Gave it to his father"], why: "I threw the iron off my feet and went with them, Salman said." },
+        { q: "In Sham, whom did Salman ask to serve?", a: "The bishop of the church", wrong: ["The governor", "A rich merchant", "A soldier"], why: "They said the best of them was the bishop, so Salman went to him." },
+        { q: "Salman asked the bishop to let him serve, learn and pray with him.", tf: true, why: "I want to be with you, serve you, learn from you and pray with you, he said." }
+      ]
+    },
+    {
+      slug: "two-bishops",
+      title: "Two bishops",
+      line: "The first bishop hid the charity; the next one was truly good.",
+      facts: ["He hid seven jars of gold and silver", "Salman showed the people his store", "Salman loved the next bishop dearly"],
+      source: siyar(1, 508, "Salman al-Farisi", "The bishop told people to give charity, then kept it for himself and gave nothing to the poor, until he had seven jars of gold and silver. When he died, Salman showed the people the jars, and they would not bury him with honour. The man they put in his place was devoted day and night and wanted nothing of this world; Salman loved him more than anything before.", "حتى جمع سبع قلال من ذهب وورق"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the first bishop do with the charity?", a: "Kept it for himself", wrong: ["Gave it to the poor", "Built a church with it", "Sent it to Rome"], why: "He hoarded it and gave nothing to the poor, Salman said." },
+        { q: "How many jars of gold and silver had the bishop stored?", a: "Seven", wrong: ["Three", "Ten", "Forty"], why: "He gathered seven jars of gold and silver, Salman said." },
+        { q: "Who showed the people where the bishop hid his store?", a: "Salman", wrong: ["The new bishop", "A thief", "His servant"], why: "Salman showed them the place of the seven full jars." },
+        { q: "Salman loved the bishop who came next more than anything before him.", tf: true, why: "I never loved anything as I loved him, Salman said of the second bishop." }
+      ]
+    },
+    {
+      slug: "teacher-to-teacher",
+      title: "From teacher to teacher",
+      line: "Each dying teacher sent Salman on to the next good man.",
+      facts: ["Sham, then Mosul", "Then Nusaybin", "Then Amuriyah, in the land of Rum"],
+      source: siyar(1, 508, "Salman al-Farisi", "When the good bishop was dying, Salman asked whom to go to. He said: I know only a man in Mosul. Salman stayed with him until his death, and he sent him to a man in Nusaybin, who at his death sent him to a man of Amuriyah in the land of the Romans.", "ما أعلمه إلا رجلا بالموصل"),
+      difficulty: 2,
+      questions: [
+        { q: "To whom did the good bishop of Sham send Salman?", a: "A man in Mosul", wrong: ["A man in Makkah", "A man in Persia", "A man in Egypt"], why: "I know only a man in Mosul, go to him, the bishop said." },
+        { q: "Where did the man of Mosul send Salman?", a: "Nusaybin", wrong: ["Baghdad", "Jerusalem", "Aden"], why: "I know only a man in Nusaybin, the man of Mosul said." },
+        { q: "In which land was Amuriyah, the town of his last teacher?", a: "The land of the Romans", wrong: ["Persia", "Abyssinia", "Yemen"], why: "He sent him to a man of Amuriyah in the land of Rum." },
+        { q: "Salman stayed with each teacher until that teacher died.", tf: true, why: "Each time he stayed until death came, then asked whom to go to next." }
+      ]
+    },
+    {
+      slug: "the-signs",
+      title: "Signs of a coming prophet",
+      line: "His last teacher told Salman the signs of a prophet to come.",
+      facts: ["Sent from the Haram", "He moves to a land of palms", "He eats a gift, not charity"],
+      source: siyar(1, 509, "Salman al-Farisi", "The man of Amuriyah said: I know no one left on our way, but the time of a prophet is near. He will be sent from the Haram and move to a land of palms between two lava fields. His signs are clear: the seal of prophethood between his shoulders, and he eats a gift but not charity.", "بين كتفيه خاتم النبوة، يأكل الهدية، ولا يأكل الصدقة"),
+      difficulty: 3,
+      questions: [
+        { q: "From where would the coming prophet be sent, the teacher said?", a: "From the Haram", wrong: ["From Rome", "From Persia", "From Egypt"], why: "A prophet will be sent from the Haram, the man of Amuriyah said." },
+        { q: "To what land would that prophet move?", a: "A land of palms between two lava fields", wrong: ["A land of snow", "An island in the sea", "A city of towers"], why: "He moves to a salty land of palms between two harrahs, he said." },
+        { q: "What would be between the prophet's shoulders?", a: "The seal of prophethood", wrong: ["A scar from battle", "A written name", "A silver ring"], why: "Between his shoulders is the seal of prophethood, the teacher said." },
+        { q: "Which would that prophet eat, a gift or charity?", a: "A gift, not charity", wrong: ["Charity, not a gift", "Both of them", "Neither of them"], why: "He eats a gift and does not eat charity, the teacher said." }
+      ]
+    },
+    {
+      slug: "sold-at-wadi-al-qura",
+      title: "Sold at Wadi al-Qura",
+      line: "Traders of Kalb broke their word and sold Salman as a slave.",
+      facts: ["He paid them all he had", "A man of Qurayzah bought him", "He knew Madinah from its signs"],
+      source: siyar(1, 509, "Salman al-Farisi", "Salman gave traders of Kalb all he had to take him to Arabia. At Wadi al-Qura they wronged him and sold him as a slave to a Jewish man. Then a man of Banu Qurayzah bought him and took him to Madinah, and as soon as Salman saw it he knew it was the land he had been told of.", "حتى إذا جاؤوا بي وادي القرى ظلموني"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Salman pay the traders of Kalb to take him?", a: "All that he owned", wrong: ["Nothing at all", "A sack of gold", "His father's sword"], why: "He gave them his small flock and herd so they would carry him." },
+        { q: "Where did the traders wrong Salman and sell him?", a: "At Wadi al-Qura", wrong: ["In Makkah", "In Damascus", "In Ta'if"], why: "When they brought me to Wadi al-Qura they wronged me, Salman said." },
+        { q: "Who bought Salman next and took him to Madinah?", a: "A man of Banu Qurayzah", wrong: ["A man of Quraysh", "A Persian trader", "A Roman soldier"], why: "A man of Banu Qurayzah bought him and took him to Madinah." },
+        { q: "When Salman saw Madinah, he knew it from the signs.", tf: true, why: "As soon as I saw it, I knew it from what I was told, Salman said." }
+      ]
+    },
+    {
+      slug: "news-at-quba",
+      title: "News at Quba",
+      line: "At work in a palm, Salman heard of the Prophet ﷺ at Quba.",
+      facts: ["People gathered at Quba", "Salman shook all over", "His master struck him"],
+      source: siyar(1, 509, "Salman al-Farisi", "Salman was up a palm working for his master when a cousin came and said: the Ansar are gathered at Quba around a man from Makkah who says he is a prophet. Salman shook so much he thought he would fall on his master. He climbed down asking about the news, and his master struck him and told him to get back to work.", "حتى ظننت لأسقطن على صاحبي"),
+      difficulty: 2,
+      questions: [
+        { q: "Where were people gathered around the man from Makkah?", a: "At Quba", wrong: ["At Badr", "At Uhud", "At Khaybar"], why: "They are gathered at Quba around a man from Makkah, the cousin said." },
+        { q: "How did Salman feel when he heard the news?", a: "He shook so much he nearly fell", wrong: ["He laughed aloud", "He felt nothing", "He fell asleep"], why: "A shiver took me, until I thought I would fall on my master, Salman said." },
+        { q: "What did Salman's master do when Salman asked about it?", a: "Struck him hard", wrong: ["Set him free", "Took him to Quba", "Gave him food"], why: "My master raised his hand and struck me hard, Salman said." },
+        { q: "Salman's master told him to mind his own work.", tf: true, why: "What is this to you? Get on with your work, his master said." }
+      ]
+    },
+    {
+      slug: "charity-and-gift",
+      title: "Charity, then a gift",
+      line: "Salman tested two signs: charity first, then a gift.",
+      facts: ["At Quba he brought charity", "In Madinah he brought a gift", "Two signs, Salman said to himself"],
+      source: siyar(1, 510, "Salman al-Farisi", "In the evening Salman took some food to the Prophet ﷺ at Quba and said: this is charity. He ﷺ held back and told his companions to eat. Later in Madinah Salman brought more and said: I saw you do not eat charity, and this is a gift. He ﷺ ate, and his companions ate. Salman said to himself: that is two signs.", "إني قد رأيتك لا تأكل الصدقة، وهذه هدية"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ do with the charity Salman brought?", a: "Gave it to his companions", wrong: ["Ate it all", "Threw it away", "Sent it back to him"], why: "He held back and told his companions: eat." },
+        { q: "What did Salman bring the next time, in Madinah?", a: "A gift", wrong: ["More charity", "A letter", "A sword"], why: "I saw you do not eat charity, and this is a gift, Salman said." },
+        { q: "Who ate from Salman's gift?", a: "He ﷺ and his companions", wrong: ["Only his companions", "No one at all", "Only Salman"], why: "The Messenger of Allah ﷺ ate, and his companions ate." },
+        { q: "He ﷺ ate from the charity Salman brought at Quba.", tf: false, why: "He held back from the charity and told his companions to eat it." }
+      ]
+    },
+    {
+      slug: "the-seal",
+      title: "The seal of prophethood",
+      line: "Salman saw the seal of prophethood and wept as he kissed it.",
+      facts: ["He ﷺ was following a funeral", "He let his cloak fall from his back", "Slavery kept Salman from Badr and Uhud"],
+      source: siyar(1, 510, "Salman al-Farisi", "Salman came while the Prophet ﷺ was following a funeral and walked round to look at his back. He ﷺ knew what Salman was looking for and let his cloak fall from his back. Salman saw the seal, knew it, and bent over it kissing it and weeping. Then he told his story. Being a slave, he missed Badr and Uhud.", "فنظرت إلى الخاتم، فعرفته، فانكببت عليه أقبله وأبكي"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was the Prophet ﷺ when Salman looked for the seal?", a: "Following a funeral", wrong: ["In the masjid", "At the market", "On a journey"], why: "I came while he was following a funeral among his companions, Salman said." },
+        { q: "What did he ﷺ do when he saw Salman looking?", a: "Let his cloak fall from his back", wrong: ["Turned to face him", "Walked away", "Called for Bilal"], why: "He knew what I sought, so he let his cloak drop from his back, Salman said." },
+        { q: "What did Salman do when he saw the seal?", a: "Kissed it and wept", wrong: ["Ran home", "Laughed aloud", "Said nothing"], why: "I bent over it, kissing it and weeping, Salman said." },
+        { q: "Which battles did Salman miss while still a slave?", a: "Badr and Uhud", wrong: ["Khandaq and Khaybar", "Hunayn and Tabuk", "Makkah and Ta'if"], why: "Slavery kept Salman busy until he missed Badr and Uhud." }
+      ]
+    },
+    {
+      slug: "three-hundred-palms",
+      title: "Three hundred palms",
+      line: "The Prophet ﷺ planted 300 young palms to free Salman.",
+      facts: ["He ﷺ said: help your brother", "Friends gave 30, 20 or 15 shoots each", "Not one shoot died"],
+      source: siyar(1, 511, "Salman al-Farisi", "Salman agreed with his master to plant 300 palms and pay forty uqiyah. The Prophet ﷺ told his companions: help your brother. They gave young palms, thirty, twenty or fifteen each, until there were 300. Salman dug the holes, and he ﷺ set each one in the ground with his own hand. By the One in whose hand is Salman's soul, not one of them died.", "فوالذي نفس سلمان بيده، ما ماتت منها ودية واحدة"),
+      difficulty: 2,
+      questions: [
+        { q: "How many young palms did Salman agree to plant for his master?", a: "300", wrong: ["30", "100", "1,000"], why: "He made his deal of freedom for three hundred palms, Salman said." },
+        { q: "What did he ﷺ tell his companions about Salman?", a: "Help your brother", wrong: ["Leave him be", "Buy him yourselves", "Wait for next year"], why: "Help your brother, he ﷺ told his companions." },
+        { q: "Who set the young palms in the ground?", a: "He ﷺ, with his own hand", wrong: ["Salman alone", "Salman's master", "The Ansar's children"], why: "Salman dug, and he ﷺ placed each shoot with his own hand." },
+        { q: "Some of the young palms died that year.", tf: false, why: "By the One who holds my soul, not one of them died, Salman said." }
+      ]
+    },
+    {
+      slug: "gold-like-an-egg",
+      title: "Gold like an egg",
+      line: "A lump of gold like an egg paid Salman's last debt.",
+      facts: ["He still owed forty uqiyah", "He ﷺ said: Allah will pay it for you", "Free, he was at al-Khandaq"],
+      source: siyar(1, 511, "Salman al-Farisi", "The palms were paid but the money was left. Gold the size of a hen's egg was brought to the Prophet ﷺ from a campaign, and he said: take it and pay what you owe. Salman asked: how far will this go? He ﷺ said: take it, Allah will pay your debt with it. Salman weighed out forty uqiyah from it, was set free, and was at al-Khandaq as a free man, then missed no battle with him.", "بمثل بيضة دجاجة من ذهب"),
+      difficulty: 3,
+      questions: [
+        { q: "Besides the palms, how much did Salman still owe?", a: "Forty uqiyah", wrong: ["Four uqiyah", "Ten camels", "A house"], why: "His deal was 300 palms and forty uqiyah, Salman said." },
+        { q: "How big was the gold he ﷺ gave Salman?", a: "Like a hen's egg", wrong: ["Like a date stone", "Like a man's fist", "Like a small coin"], why: "Gold like a hen's egg was brought from one of the campaigns." },
+        { q: "Salman feared it was too little. What did he ﷺ say?", a: "Allah will pay your debt with it", wrong: ["Then sell it", "Ask Abu Bakr for more", "Keep it for later"], why: "Take it, for Allah will pay it off for you, he ﷺ said." },
+        { q: "Which battle was Salman's first as a free man?", a: "Al-Khandaq", wrong: ["Badr", "Uhud", "Khaybar"], why: "I was at al-Khandaq as a free man, then missed no battle, Salman said." }
       ]
     },
     {
@@ -588,6 +1296,19 @@ const SALMAN: DeepUnit = {
       ]
     },
     {
+      slug: "pleiades",
+      title: "Faith at the stars",
+      line: "Faith at the far stars? Salman's people would reach it.",
+      facts: ["He put his hand on Salman's shoulder.", "Pleiades: a far star group", "He said it when Surah Al-Jumu'ah came down."],
+      source: hadith("bukhari", "4897", "Abu Hurairah", "Sahih", "The Prophet ﷺ put his hand on Salman and said: if faith were at the Pleiades, men from these people would reach it."),
+      difficulty: 2,
+      questions: [
+        { q: "Where did the Prophet ﷺ put his hand as he spoke of the Pleiades?", a: "On Salman", wrong: ["On Abu Hurairah", "On the Ka'bah", "On a book"], why: "He put his hand on Salman al-Farisi." },
+        { q: "What did he say Salman's people would reach?", a: "Faith, even at the stars", wrong: ["Gold", "Rome", "The sea"], why: "Even far as the Pleiades, they would reach it." },
+        { q: "Salman came from Persia.", tf: true, why: "Al-Farisi means the Persian." }
+      ]
+    },
+    {
       slug: "six-hundred",
       title: "Between Isa and Muhammad ﷺ",
       line: "Salman said: between Isa and Muhammad ﷺ there were 600 years.",
@@ -598,6 +1319,115 @@ const SALMAN: DeepUnit = {
         { q: "How many years were between Isa and Muhammad ﷺ, Salman said?", a: "600", wrong: ["60", "1,000", "100"], why: "He said six hundred years." },
         { q: "Which prophet came just before Muhammad ﷺ?", a: "Isa", wrong: ["Musa", "Ibrahim", "Nuh"], why: "Isa was the last before him." },
         { q: "Who reported the 600 years between Isa and Muhammad ﷺ?", a: "Salman", wrong: ["Abu Hurairah", "Anas", "Aishah"], why: "Bukhari 3948 is narrated from Salman." }
+      ]
+    },
+    {
+      slug: "four-to-learn-from",
+      title: "Four to learn from",
+      line: "Dying, Mu'adh named Salman among four men to learn from.",
+      facts: ["Told by Yazid ibn Umayrah", "Also named: Abu ad-Darda", "And Ibn Mas'ud, and Abdullah ibn Salam"],
+      source: hadith("tirmidhi", "3804", "Yazid ibn Umayrah", "Sahih (Al-Albani)", "When death came to Mu'adh ibn Jabal, people asked him for advice. He said: knowledge and faith stay in their place; whoever seeks them will find them. Seek knowledge from four men: Abu ad-Darda, Salman al-Farisi, Abdullah ibn Mas'ud and Abdullah ibn Salam.", "Indeed, knowledge and faith are at their place, whoever desires them shall find them"),
+      difficulty: 3,
+      questions: [
+        { q: "Who, as he was dying, told people to seek knowledge from Salman?", a: "Mu'adh ibn Jabal", wrong: ["Umar ibn al-Khattab", "Abu Bakr", "Anas ibn Malik"], why: "When death came to Mu'adh ibn Jabal, he named four teachers." },
+        { q: "How many teachers did Mu'adh name?", a: "Four", wrong: ["Two", "Seven", "Ten"], why: "Seek knowledge from four men, Mu'adh said." },
+        { q: "Which of these did Mu'adh also name with Salman?", a: "Ibn Mas'ud", wrong: ["Khalid ibn al-Walid", "Abu Sufyan", "Amr ibn al-As"], why: "Abu ad-Darda, Salman, Ibn Mas'ud and Abdullah ibn Salam were the four." },
+        { q: "Mu'adh said knowledge and faith can still be found by whoever seeks them.", tf: true, why: "Knowledge and faith are in their place; whoever wants them finds them, he said." }
+      ]
+    },
+    {
+      slug: "governor-in-a-cloak",
+      title: "A governor in one cloak",
+      line: "Leading thirty thousand, Salman gave away all he was paid.",
+      facts: ["His stipend: five thousand", "Half his cloak was his mat", "He ate from his own handwork"],
+      source: siyar(1, 547, "Salman al-Farisi", "Al-Hasan said: Salman's stipend was five thousand, and he was over thirty thousand people. He gave the khutbah in one cloak, half of it spread under him and half of it worn. When his stipend came out he gave it away, and he ate from the work of his own hands.", "يخطب في عباءة، يفرش نصفها، ويلبس نصفها"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Salman's stipend as governor, al-Hasan said?", a: "Five thousand", wrong: ["Five hundred", "Fifty thousand", "Nothing at all"], why: "Salman's stipend was five thousand, al-Hasan said." },
+        { q: "How many people was Salman in charge of?", a: "Thirty thousand", wrong: ["Three hundred", "Three thousand", "A million"], why: "He was over thirty thousand people, al-Hasan said." },
+        { q: "What did Salman do with his stipend?", a: "Gave it all away", wrong: ["Saved it", "Built a house", "Bought horses"], why: "When his stipend came out he spent it all on others, al-Hasan said." },
+        { q: "Salman ate from the stipend he was paid as governor.", tf: false, why: "He gave his stipend away and ate from the work of his own hands." }
+      ]
+    },
+    {
+      slug: "palm-leaf-baskets",
+      title: "One dirham, three dirhams",
+      line: "Salman wove palm leaves and split what he earned three ways.",
+      facts: ["Seen at work in al-Mada'in", "Leaves for one dirham, sold for three", "One back to work, one family, one charity"],
+      source: siyar(1, 547, "Salman al-Farisi", "An-Nu'man ibn Humayd said: I went with my uncle to Salman in al-Mada'in while he was weaving palm leaves. He said: I buy leaves for a dirham, work them and sell them for three dirhams. I put one dirham back into it, spend one on my family and give one in charity. Even if Umar forbade me, I would not stop.", "أشتري خوصا بدرهم، فأعمله، فأبيعه بثلاثة دراهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did an-Nu'man ibn Humayd find Salman weaving?", a: "In al-Mada'in", wrong: ["In Makkah", "In Damascus", "In Isfahan"], why: "I went with my uncle to Salman in al-Mada'in, an-Nu'man said." },
+        { q: "For how much did Salman sell what he made from one dirham of leaves?", a: "Three dirhams", wrong: ["Two dirhams", "Ten dirhams", "One dirham"], why: "I buy leaves for a dirham and sell them for three, Salman said." },
+        { q: "What did Salman do with one of the three dirhams?", a: "Gave it in charity", wrong: ["Hid it away", "Paid a servant", "Bought perfume"], why: "One went back into the work, one to his family, one in charity." },
+        { q: "Salman said he would stop weaving if Umar forbade it.", tf: false, why: "Even if Umar forbade me, I would not stop, Salman said." }
+      ]
+    },
+    {
+      slug: "no-house",
+      title: "A house he could touch",
+      line: "Salman had no house and sat in the shade wherever it moved.",
+      facts: ["Told by Imam Malik", "He agreed to a tiny house", "Standing, his head would touch its roof"],
+      source: siyar(1, 547, "Salman al-Farisi", "Malik said: Salman would sit in the shade wherever it moved, and he had no house. He was asked: shall we build you a house to shelter in? He said yes. Then he asked how it would be built. The man said: if you stand, it touches your head; if you lie down, it touches your feet.", "كان يستظل بالفيء حيث ما دار، ولم يكن له بيت"),
+      difficulty: 2,
+      questions: [
+        { q: "Having no house, where did Salman sit?", a: "In the shade, wherever it moved", wrong: ["In the masjid only", "In a rented room", "In the governor's palace"], why: "He sat in the shade wherever it went, and had no house, Malik said." },
+        { q: "What kind of house did Salman agree to?", a: "One his head and feet would touch", wrong: ["A large stone house", "A house with a garden", "A tent of silk"], why: "Stand, and it touches your head; lie down, and it touches your feet." },
+        { q: "Who tells of Salman having no house?", a: "Imam Malik", wrong: ["Imam Ahmad", "Ibn Abbas", "Abu Hurairah"], why: "Adh-Dhahabi gives it from Ma'n, from Malik." }
+      ]
+    },
+    {
+      slug: "be-humble",
+      title: "Be humble, Jarir",
+      line: "Salman told Jarir: whoever is humble, Allah raises him.",
+      facts: ["Jarir found him asleep in the sun", "Rolled in a cloak, food under his head", "The darkness of the Fire: wronging people"],
+      source: siyar(1, 548, "Salman al-Farisi", "Jarir ibn Abdullah stopped on a hot day and found a man asleep in the sun under a tree, rolled in a cloak with his food bag under his head. He had him shaded, and it was Salman. Salman said: Jarir, be humble in this world, for whoever is humble, Allah raises him on the Day of Resurrection. Do you know the darkness of the Fire? It is wronging people.", "تواضع في الدنيا، فإنه من تواضع يرفعه الله يوم القيامة"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Jarir find Salman on a hot day?", a: "Asleep in the sun in a cloak", wrong: ["Praying in a tent", "Riding a horse", "Eating with soldiers"], why: "A man slept in the heat, rolled in a cloak, and it was Salman, Jarir said." },
+        { q: "What did Salman say Allah does to whoever is humble?", a: "Raises him on the Day of Resurrection", wrong: ["Makes him rich", "Makes him a ruler", "Gives him a long life"], why: "Whoever is humble, Allah raises him on the Day of Resurrection, Salman said." },
+        { q: "What is the darkness of the Fire, Salman told Jarir?", a: "Wronging people", wrong: ["Missing a prayer", "Telling a joke", "Sleeping late"], why: "Do you know the darkness of the Fire? It is wronging people, Salman said." }
+      ]
+    },
+    {
+      slug: "land-makes-no-one-holy",
+      title: "No land makes you holy",
+      line: "Salman wrote: no land makes anyone holy; deeds make him holy.",
+      facts: ["From the Muwatta of Malik", "Abu ad-Darda invited him to Sham", "Abu ad-Darda then judged with more care"],
+      source: siyar(1, 549, "Salman al-Farisi", "Abu ad-Darda wrote to Salman: come to the Holy Land. Salman wrote back: no land makes anyone holy; a man is made holy by his deeds. I hear you have been made a healer: if you truly heal, good for you, but if you only pretend, beware of harming someone. After that, when Abu ad-Darda judged between two men, he would call them back and say: tell me your case again.", "إن الأرض لا تقدس أحدا، وإنما يقدس المرء عمله"),
+      difficulty: 4,
+      questions: [
+        { q: "To which land did Abu ad-Darda invite Salman?", a: "The Holy Land", wrong: ["Persia", "Yemen", "Egypt"], why: "Come to the Holy Land, Abu ad-Darda wrote to Salman." },
+        { q: "What makes a person holy, Salman wrote?", a: "His own deeds", wrong: ["The land he lives in", "His family name", "His wealth"], why: "No land makes anyone holy; a man is made holy by his deeds, he wrote." },
+        { q: "After Salman's letter, Abu ad-Darda judged with more care.", tf: true, why: "He would call two men back and say: tell me your case again." }
+      ]
+    },
+    {
+      slug: "three-at-night",
+      title: "Three kinds at night",
+      line: "Salman taught Tariq: keep to the middle way in worship.",
+      facts: ["Told by Tariq ibn Shihab", "Salman slept, then prayed before dawn", "The five prayers wipe out sins between them"],
+      source: siyar(1, 550, "Salman al-Farisi", "Salman said: at night people are three: one who gains and loses nothing, who prays while others sleep; one who loses, who walks in sin in the dark; and one who neither gains nor loses, who sleeps till morning. Tariq ibn Shihab travelled with him and saw him sleep, remember Allah, then pray four rak'ahs before dawn. Salman told him: the five prayers wipe out what is between them; keep to the middle way, for it goes furthest.", "عليك بالقصد، فإنه أبلغ"),
+      difficulty: 4,
+      questions: [
+        { q: "Into how many kinds did Salman divide people at night?", a: "Three", wrong: ["Two", "Five", "Seven"], why: "At night people are in three places, Salman said." },
+        { q: "Who gains at night and loses nothing, Salman said?", a: "One who prays while others sleep", wrong: ["One who sleeps all night", "One who walks in the dark", "One who eats late"], why: "He uses the people's sleep and the dark to pray, so it is for him." },
+        { q: "Who travelled with Salman and watched how he spent the night?", a: "Tariq ibn Shihab", wrong: ["Jarir ibn Abdullah", "Abu ad-Darda", "Sa'd ibn Abi Waqqas"], why: "Tariq said: I will keep this man company, and went out with him." },
+        { q: "What advice did Salman give Tariq at the end?", a: "Keep to the middle way", wrong: ["Never sleep at night", "Fast every day", "Pray only alone"], why: "Keep to the middle way, for it reaches furthest, Salman told Tariq." }
+      ]
+    },
+    {
+      slug: "in-al-madain",
+      title: "Back to his Lord in al-Mada'in",
+      line: "Salman's last days were in al-Mada'in, in the time of Uthman.",
+      facts: ["Al-Waqidi: in Uthman's caliphate", "Abu Ubayd: the year 36", "Adh-Dhahabi: likely in his seventies"],
+      source: siyar(1, 554, "Salman al-Farisi", "Al-Waqidi said: Salman died in the caliphate of Uthman in al-Mada'in, and so said Ibn Zanjawayh. Abu Ubayd and others said he died in the year 36 in al-Mada'in.", "مات سلمان في خلافة عثمان بالمدائن"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Salman pass away?", a: "Al-Mada'in", wrong: ["Madinah", "Isfahan", "Damascus"], why: "Salman died in al-Mada'in, al-Waqidi said." },
+        { q: "In whose caliphate did Salman pass away, al-Waqidi says?", a: "Uthman's", wrong: ["Abu Bakr's", "Umar's", "Abdul-Malik's"], why: "Salman died in the caliphate of Uthman, al-Waqidi said." },
+        { q: "Which year does Abu Ubayd give for Salman's death?", a: "The year 36", wrong: ["The year 11", "The year 60", "The year 100"], why: "Abu Ubayd and others said he died in the year 36 in al-Mada'in." },
+        { q: "Adh-Dhahabi accepts the story that Salman lived 250 years.", tf: false, source: siyar(1, 556, "Salman al-Farisi", "Adh-Dhahabi says: I wrote in my big history that he lived 250 years, but now I do not accept that or call it sound. Salman seems to have been in his seventies or eighties.", "وأنا الساعة لا أرتضي ذلك، ولا أصححه"), why: "I do not accept that now, nor call it sound, adh-Dhahabi says." }
       ]
     }
   ]
@@ -846,16 +1676,257 @@ const IBN_MASUD: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "learn-from-four",
-      title: "Learn the Quran from four",
-      line: "Learn the Quran from four; Ibn Mas'ud was named first.",
-      facts: ["The others were Salim, Ubayy and Mu'adh.", "Reported by Ibn Amr"],
-      source: hadith("bukhari", "3758", "Masruq", "Sahih", "Learn the Quran from four: Abdullah ibn Mas'ud, Salim, Ubayy ibn Ka'b and Mu'adh ibn Jabal."),
+      slug: "ally-of-zuhrah",
+      title: "Ally of Banu Zuhrah",
+      line: "In Makkah, Ibn Mas'ud was an ally of Banu Zuhrah.",
+      facts: ["His kunya: Abu Abd ar-Rahman", "Adh-Dhahabi: the faqih of the ummah", "At Yarmuk he was over the spoils"],
+      source: siyar(1, 461, "Abdullah ibn Mas'ud", "Adh-Dhahabi: Abdullah ibn Mas'ud, the imam, the scholar, the faqih of the ummah, Abu Abd ar-Rahman, from Makkah, an ally of Banu Zuhrah. He was one of the first forerunners, was at Badr, made both hijrahs, and at Yarmuk was over the spoils.", "حليف بني زهرة"),
+      difficulty: 1,
+      questions: [
+        { q: "In Makkah, Ibn Mas'ud was the ally of which clan?", a: "Banu Zuhrah", wrong: ["Banu Hashim", "Banu Makhzum", "Banu Umayyah"], why: "Adh-Dhahabi calls him the ally of Banu Zuhrah." },
+        { q: "Who gave Ibn Mas'ud the kunya Abu Abd ar-Rahman?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "His mother", "Umar"], source: siyar(1, 462, "Abdullah ibn Mas'ud", "Qays ibn Abi Hazim: I saw him brown and light of flesh. Ubaydullah: Abdullah was thin, short, deep brown, and did not change his gray hair. Ibrahim: he was gentle and sharp. Adh-Dhahabi: he was counted among the clever scholars. Ibn Sa'd: his mother is Umm Abd bint Abd Wudd, of Banu Zuhrah. Abdullah: the Prophet ﷺ gave me the kunya Abu Abd ar-Rahman, before a child was born to me.", "كناني النبي"), why: "Ibn Mas'ud said: the Prophet ﷺ named me Abu Abd ar-Rahman." },
+        { q: "What was Ibn Mas'ud's mother called?", a: "Umm Abd", wrong: ["Umm Ayman", "Umm Sulaym", "Umm Salamah"], source: siyar(1, 462, "Abdullah ibn Mas'ud", "Qays ibn Abi Hazim: I saw him brown and light of flesh. Ubaydullah: Abdullah was thin, short, deep brown, and did not change his gray hair. Ibrahim: he was gentle and sharp. Adh-Dhahabi: he was counted among the clever scholars. Ibn Sa'd: his mother is Umm Abd bint Abd Wudd, of Banu Zuhrah. Abdullah: the Prophet ﷺ gave me the kunya Abu Abd ar-Rahman, before a child was born to me.", "أمه: هي أم عبد"), why: "Ibn Sa'd: his mother was Umm Abd bint Abd Wudd." },
+        { q: "What was Ibn Mas'ud in charge of at Yarmuk?", a: "The spoils", wrong: ["The right wing", "The water", "The horses"], why: "Adh-Dhahabi: at Yarmuk he was over the spoils." },
+        { q: "Ibn Mas'ud made both hijrahs and was at Badr.", tf: true, source: siyar(1, 461, "Abdullah ibn Mas'ud", "Adh-Dhahabi: Abdullah ibn Mas'ud, the imam, the scholar, the faqih of the ummah, Abu Abd ar-Rahman, from Makkah, an ally of Banu Zuhrah. He was one of the first forerunners, was at Badr, made both hijrahs, and at Yarmuk was over the spoils.", "شهد بدرا، وهاجر الهجرتين"), why: "He was at Badr and made the two hijrahs, says adh-Dhahabi." }
+      ]
+    },
+    {
+      slug: "how-he-looked",
+      title: "Small and sharp",
+      line: "Ibn Mas'ud was thin and short, and left his gray hair undyed.",
+      facts: ["His skin was a deep brown", "Ibrahim: gentle and sharp-witted", "Counted among the clever scholars"],
+      source: siyar(1, 462, "Abdullah ibn Mas'ud", "Qays ibn Abi Hazim: I saw him brown and light of flesh. Ubaydullah: Abdullah was thin, short, deep brown, and did not change his gray hair. Ibrahim: he was gentle and sharp. Adh-Dhahabi: he was counted among the clever scholars. Ibn Sa'd: his mother is Umm Abd bint Abd Wudd, of Banu Zuhrah. Abdullah: the Prophet ﷺ gave me the kunya Abu Abd ar-Rahman, before a child was born to me.", "كان عبد الله رجلا نحيفا، قصيرا"),
+      difficulty: 1,
+      questions: [
+        { q: "How does Ubaydullah describe Ibn Mas'ud's build?", a: "Thin and short", wrong: ["Tall and broad", "Heavy and tall", "Plump, of middle height"], why: "He says: Abdullah was a thin, short man." },
+        { q: "What did Ibn Mas'ud do with his gray hair?", a: "Left it as it was", wrong: ["Dyed it with henna", "Dyed it black", "Shaved it off"], why: "Ubaydullah says he did not change his gray hair." },
+        { q: "Adh-Dhahabi counts Ibn Mas'ud among which scholars?", a: "The clever ones", wrong: ["The slow ones", "The poets", "The traders"], source: siyar(1, 462, "Abdullah ibn Mas'ud", "Qays ibn Abi Hazim: I saw him brown and light of flesh. Ubaydullah: Abdullah was thin, short, deep brown, and did not change his gray hair. Ibrahim: he was gentle and sharp. Adh-Dhahabi: he was counted among the clever scholars. Ibn Sa'd: his mother is Umm Abd bint Abd Wudd, of Banu Zuhrah. Abdullah: the Prophet ﷺ gave me the kunya Abu Abd ar-Rahman, before a child was born to me.", "كان معدودا في أذكياء العلماء"), why: "Adh-Dhahabi: he was counted among the clever scholars." },
+        { q: "His freed man said Ibn Mas'ud wore fine white clothes and smelled good.", tf: true, source: siyar(1, 463, "Abdullah ibn Mas'ud", "Nuwayfi, Ibn Mas'ud's freed man: Abdullah wore the finest white clothes of the people, and had the best scent.", "من أجود الناس ثوبا أبيض"), why: "Nuwayfi said he wore the finest white clothes and smelled best." }
+      ]
+    },
+    {
+      slug: "a-taught-boy",
+      title: "A boy who is taught",
+      line: "The Prophet ﷺ called the young shepherd a boy who is taught.",
+      facts: ["He herded for Uqbah ibn Abi Mu'ayt", "He said: I am trusted with them", "Adh-Dhahabi: its chain is sound"],
+      source: siyar(1, 465, "Abdullah ibn Mas'ud", "Ibn Mas'ud: I was herding sheep for Uqbah ibn Abi Mu'ayt. The Prophet ﷺ and Abu Bakr passed and asked: boy, is there milk? I said: yes, but I am trusted with them. He asked for a ewe no male had covered, wiped her udder, and milk came down. He drank and gave Abu Bakr, then told the udder: shrink, and it shrank. Later I said: teach me this saying. He wiped my head and said: may Allah have mercy on you, you are a little boy who is taught. Adh-Dhahabi: its chain is sound.", "إنك غليم معلم"),
       difficulty: 2,
       questions: [
-        { q: "Who was named first of the four to learn the Quran from?", a: "Abdullah ibn Mas'ud", wrong: ["Abu Hurairah", "Khalid", "Bilal"], why: "The Prophet ﷺ began with Ibn Mas'ud." },
-        { q: "Which of these was also one of the four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Jahl", "Abu Sufyan", "Khalid"], why: "The four: Ibn Mas'ud, Salim, Ubayy, Mu'adh." },
-        { q: "How many teachers of the Quran did the Prophet ﷺ name?", a: "Four", wrong: ["Two", "Seven", "Ten"], why: "He said: learn it from four." }
+        { q: "Why did young Ibn Mas'ud first say he could not give milk?", a: "He was trusted with the sheep", wrong: ["The sheep were dry", "He was fasting", "The milk was sold"], why: "He said: yes, but I am trusted with them." },
+        { q: "Which ewe did the Prophet ﷺ ask for?", a: "One no male had covered", wrong: ["The fattest one", "The oldest one", "One with a lamb"], why: "He asked for a ewe no male had covered." },
+        { q: "After drinking, what did he ﷺ tell the udder?", a: "Shrink back", wrong: ["Grow bigger", "Stay full", "Give more"], why: "He told the udder: shrink, and it shrank." },
+        { q: "What did Ibn Mas'ud ask when he came again?", a: "Teach me this saying", wrong: ["Give me a ewe", "Take me with you", "Make me rich"], why: "He said: Messenger of Allah, teach me this saying." },
+        { q: "He ﷺ wiped Ibn Mas'ud's head and prayed for mercy on him.", tf: true, why: "He wiped his head and said: may Allah have mercy on you." }
+      ]
+    },
+    {
+      slug: "among-the-first",
+      title: "Before Dar al-Arqam",
+      line: "Ibn Mas'ud became Muslim before the Prophet ﷺ used Dar al-Arqam.",
+      facts: ["Ibn Ishaq: after twenty-two people", "Yazid ibn Ruman: before Dar al-Arqam"],
+      source: siyar(1, 464, "Abdullah ibn Mas'ud", "Ibn Mas'ud: I saw myself the sixth of six, with no other Muslim on earth. Ibn Ishaq: Ibn Mas'ud became Muslim after twenty-two people. Yazid ibn Ruman: Abdullah became Muslim before the Prophet ﷺ entered Dar al-Arqam.", "أسلم عبد الله قبل دخول النبي"),
+      difficulty: 2,
+      questions: [
+        { q: "Ibn Ishaq says Ibn Mas'ud became Muslim after how many people?", a: "Twenty-two", wrong: ["Forty", "Seven", "A hundred"], source: siyar(1, 464, "Abdullah ibn Mas'ud", "Ibn Mas'ud: I saw myself the sixth of six, with no other Muslim on earth. Ibn Ishaq: Ibn Mas'ud became Muslim after twenty-two people. Yazid ibn Ruman: Abdullah became Muslim before the Prophet ﷺ entered Dar al-Arqam.", "أسلم ابن مسعود بعد اثنين وعشرين نفسا"), why: "Ibn Ishaq: he became Muslim after twenty-two people." },
+        { q: "Yazid ibn Ruman says Ibn Mas'ud became Muslim before what?", a: "The Prophet ﷺ entered Dar al-Arqam", wrong: ["The hijrah to Abyssinia", "The Battle of Badr", "The Night Journey"], why: "Before the Prophet ﷺ entered Dar al-Arqam, says Yazid." },
+        { q: "Ibn Mas'ud was one of the last people of Makkah to become Muslim.", tf: false, why: "He was among the very first: before Dar al-Arqam." }
+      ]
+    },
+    {
+      slug: "do-not-drive-away",
+      title: "Do not drive them away",
+      line: "Quraysh said: send these poor men away. Allah revealed 6:52.",
+      facts: ["Told by Sa'd ibn Abi Waqqas", "They were six men", "Ibn Mas'ud was one of them"],
+      quote: quranQuote(6, 52),
+      source: siyar(1, 466, "Abdullah ibn Mas'ud", "Sa'd: we were six with the Messenger of Allah ﷺ. The idolaters said: drive these away from you, so they do not dare against us. I was one, with Ibn Mas'ud, a man of Hudhayl and two others. Allah revealed: Do not drive away those who call upon their Lord morning and evening (6:52).", "اطرد هؤلاء عنك"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the idolaters ask the Prophet ﷺ to do with the six?", a: "Drive them away", wrong: ["Make them leaders", "Send them to Abyssinia", "Pay them"], why: "They said: drive these away from you." },
+        { q: "Who reported it, being one of the six?", a: "Sa'd ibn Abi Waqqas", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Ibn Abbas"], why: "Sa'd said: we were six, and I was one, with Ibn Mas'ud." },
+        { q: "What did Allah reveal about them?", a: "Do not drive away those who call upon their Lord", wrong: ["Leave the poor to themselves", "Seat the chiefs first", "Fight those who mock"], why: "Allah revealed 6:52: do not drive away those who call upon their Lord." },
+        { q: "Do not drive away those who call on their Lord: in which surah?", a: "Al-An'am", wrong: ["Al-Baqarah", "Al-Anfal", "Abasa"], why: "It is ayah 52 of Surah al-An'am." }
+      ]
+    },
+    {
+      slug: "camel-entrails",
+      title: "Too weak to help",
+      line: "Ibn Mas'ud watched Quraysh harm him ﷺ, too weak to stop them.",
+      facts: ["At the Ka'bah, in Makkah", "Fatimah cleared it away", "He wished he had people to defend him"],
+      source: hadith("bukhari", "240", "Abdullah ibn Mas'ud", "Sahih", "As the Prophet ﷺ prostrated at the Ka'bah, one of Abu Jahl's men put a camel's entrails on his back. Ibn Mas'ud said: I was watching but could do nothing; I wish I had people to stand up to them. Fatimah came and threw it off. Later I saw those men dead in the well of Badr.", "I was watching but could not do any thing"),
+      difficulty: 2,
+      questions: [
+        { q: "Where was the Prophet ﷺ praying when this happened?", a: "At the Ka'bah", wrong: ["In his house", "In Ta'if", "At Quba"], why: "He ﷺ was praying at the Ka'bah." },
+        { q: "Why could Ibn Mas'ud not stop them?", a: "He had no people to defend him", wrong: ["He was not there", "He was asleep", "He agreed with them"], why: "He said: I wish I had people to stand up to them." },
+        { q: "Who came and threw it off his ﷺ back?", a: "Fatimah", wrong: ["Khadijah", "Abu Bakr", "Hamzah"], why: "Fatimah came and threw it away from his back." },
+        { q: "Ibn Mas'ud later saw those men dead in the well of Badr.", tf: true, why: "He said: I saw their bodies in the well of Badr." }
+      ]
+    },
+    {
+      slug: "to-abyssinia",
+      title: "To Abyssinia and back",
+      line: "Ibn Mas'ud went to Abyssinia, came back, then moved to Madinah.",
+      facts: ["Abyssinia's ruler: an-Najashi", "Then he made the hijrah to Madinah"],
+      source: hadith("bukhari", "1199", "Abdullah ibn Mas'ud", "Sahih", "We used to greet the Prophet ﷺ while he prayed, and he answered. When we returned from an-Najashi, we greeted him and he did not answer, and said after: in the prayer one is busy.", "When we returned from An-Najashi"),
+      difficulty: 3,
+      questions: [
+        { q: "Back from an-Najashi, what changed when they greeted him ﷺ in prayer?", a: "He no longer answered", wrong: ["He answered aloud", "He stopped praying", "He waved to them"], why: "When we returned from an-Najashi, he did not answer us." },
+        { q: "Why did he ﷺ not answer during the prayer?", a: "The prayer keeps one busy", wrong: ["He did not hear", "He was upset", "It was too late"], why: "He said: in the prayer one is busy." },
+        { q: "Musa ibn Uqbah says Ibn Mas'ud came back to Makkah from which hijrah?", a: "The first hijrah to Abyssinia", wrong: ["The hijrah to Ta'if", "The hijrah to Yemen", "The hijrah to Madinah"], source: siyar(1, 467, "Abdullah ibn Mas'ud", "Abu Dawud in his Sunan, from Anas: the Prophet ﷺ made az-Zubayr and Ibn Mas'ud brothers. Adh-Dhahabi: most of those he ﷺ made brothers were a Muhajir and an Ansari. Musa ibn Uqbah: among those who came back to the Messenger of Allah ﷺ in Makkah from the first hijrah to Abyssinia was Abdullah ibn Mas'ud; then he made the hijrah to Madinah.", "عبد الله بن مسعود، ثم هاجر إلى المدينة"), why: "Musa ibn Uqbah names him among those back from the first hijrah to Abyssinia." },
+        { q: "After coming back, Ibn Mas'ud later made the hijrah to Madinah.", tf: true, source: siyar(1, 467, "Abdullah ibn Mas'ud", "Abu Dawud in his Sunan, from Anas: the Prophet ﷺ made az-Zubayr and Ibn Mas'ud brothers. Adh-Dhahabi: most of those he ﷺ made brothers were a Muhajir and an Ansari. Musa ibn Uqbah: among those who came back to the Messenger of Allah ﷺ in Makkah from the first hijrah to Abyssinia was Abdullah ibn Mas'ud; then he made the hijrah to Madinah.", "عبد الله بن مسعود، ثم هاجر إلى المدينة"), why: "Musa ibn Uqbah: then he made the hijrah to Madinah." }
+      ]
+    },
+    {
+      slug: "moon-split",
+      title: "The moon split",
+      line: "Ibn Mas'ud saw the moon split while they were at Mina.",
+      facts: ["He ﷺ said: be witnesses", "A piece went toward the mountain"],
+      source: hadith("bukhari", "3869", "Abdullah ibn Mas'ud", "Sahih", "The moon was split while we were with the Prophet ﷺ at Mina. He said: be witnesses. Then a piece of the moon went toward the mountain.", "went towards the mountain"),
+      difficulty: 2,
+      questions: [
+        { q: "Where was Ibn Mas'ud with him ﷺ when the moon split?", a: "Mina", wrong: ["Badr", "Ta'if", "Madinah"], why: "We were with the Prophet ﷺ at Mina." },
+        { q: "What did he ﷺ tell those at Mina as the moon split?", a: "Be witnesses", wrong: ["Do not look", "Go home", "Hide yourselves"], why: "He said: be witnesses." },
+        { q: "Where did a piece of the moon go?", a: "Toward the mountain", wrong: ["Into the sea", "Over Madinah", "Behind the Ka'bah"], why: "A piece of the moon went toward the mountain." },
+        { q: "Ibn Mas'ud saw the moon split with his own eyes.", tf: true, why: "He tells it as one who was there with him ﷺ at Mina." }
+      ]
+    },
+    {
+      slug: "night-of-the-jinn",
+      title: "The worst night",
+      line: "They lost him ﷺ one night and searched the valleys till dawn.",
+      facts: ["Alqamah asked: was Ibn Mas'ud with him?", "He ﷺ came at dawn from near Hira", "He had gone to recite to the jinn"],
+      source: hadith("muslim", "450", "Alqamah, from Ibn Mas'ud", "Sahih", "Ibn Mas'ud was not with him ﷺ on the night of the jinn. They missed him one night and searched the valleys and hills; it was the worst night people could spend. At dawn he came from near Hira and said: a caller came from the jinn, and I went and recited the Quran to them. Do not clean yourselves with bones and dung, for they are the food of your brothers.", "We spent the worst night which people could ever spend"),
+      difficulty: 3,
+      questions: [
+        { q: "Was Ibn Mas'ud with him ﷺ on the night of the jinn?", a: "No, they had lost him", wrong: ["Yes, he held his hand", "Yes, he led the way", "No, he was in Abyssinia"], why: "He said: no, but we missed him one night." },
+        { q: "How did they spend that night, Ibn Mas'ud said?", a: "The worst night people could spend", wrong: ["In deep sleep", "In a feast", "In battle"], why: "We spent the worst night people could ever spend." },
+        { q: "From which side did he ﷺ come at dawn?", a: "From near Hira", wrong: ["From Ta'if", "From Quba", "From the sea"], why: "At dawn they saw him coming from the side of Hira." },
+        { q: "Why had he ﷺ gone that night?", a: "To recite the Quran to the jinn", wrong: ["To meet a caravan", "To pray at the Ka'bah", "To visit Ta'if"], why: "A caller came from the jinn, and he recited the Quran to them." },
+        { q: "What did he ﷺ say not to clean oneself with?", a: "Bones and dung", wrong: ["Water", "Stones", "Leaves"], why: "They are the food of your brothers, the jinn, he said." }
+      ]
+    },
+    {
+      slug: "brother-of-zubayr",
+      title: "Brothers with az-Zubayr",
+      line: "He ﷺ made az-Zubayr and Ibn Mas'ud brothers in faith.",
+      facts: ["Told by Anas, in Abu Dawud", "Most pairs joined a Muhajir and an Ansari"],
+      source: siyar(1, 467, "Abdullah ibn Mas'ud", "Abu Dawud in his Sunan, from Anas: the Prophet ﷺ made az-Zubayr and Ibn Mas'ud brothers. Adh-Dhahabi: most of those he ﷺ made brothers were a Muhajir and an Ansari. Musa ibn Uqbah: among those who came back to the Messenger of Allah ﷺ in Makkah from the first hijrah to Abyssinia was Abdullah ibn Mas'ud; then he made the hijrah to Madinah.", "آخى بين الزبير وابن مسعود"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did he ﷺ make Ibn Mas'ud's brother in faith?", a: "Az-Zubayr ibn al-Awwam", wrong: ["Abu Talhah", "Salman", "Mu'adh ibn Jabal"], why: "Anas: he ﷺ made az-Zubayr and Ibn Mas'ud brothers." },
+        { q: "What were most of the pairs he ﷺ made, says adh-Dhahabi?", a: "A Muhajir with an Ansari", wrong: ["Two men of one tribe", "A father and a son", "Two Ansar"], source: siyar(1, 467, "Abdullah ibn Mas'ud", "Abu Dawud in his Sunan, from Anas: the Prophet ﷺ made az-Zubayr and Ibn Mas'ud brothers. Adh-Dhahabi: most of those he ﷺ made brothers were a Muhajir and an Ansari. Musa ibn Uqbah: among those who came back to the Messenger of Allah ﷺ in Makkah from the first hijrah to Abyssinia was Abdullah ibn Mas'ud; then he made the hijrah to Madinah.", "أكثر من آخى النبي"), why: "Most pairs were a Muhajir and an Ansari." },
+        { q: "Az-Zubayr and Ibn Mas'ud were both Muhajirun from Makkah.", tf: true, why: "Both came from Makkah, though most pairs joined a Muhajir and an Ansari." }
+      ]
+    },
+    {
+      slug: "the-curtain",
+      title: "Come in when the curtain is up",
+      line: "His sign to come in: the curtain raised, or his quiet voice.",
+      facts: ["Until I forbid you, he ﷺ said", "Sawad: his private talk", "He was called the keeper of the secret"],
+      source: hadith("muslim", "2169", "Abdullah ibn Mas'ud", "Sahih", "The Messenger of Allah ﷺ said to me: your sign of permission to come in is that the curtain is raised, or that you hear me speaking quietly, until I forbid you.", "the curtain is raised"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Ibn Mas'ud's sign that he could come in?", a: "The curtain raised", wrong: ["A knock answered", "A servant's call", "The door open at noon"], why: "He ﷺ said: your sign is that the curtain is raised." },
+        { q: "Until when did this permission last?", a: "Until he ﷺ forbade him", wrong: ["Until Badr", "For one year", "Until he married"], why: "He said: until I forbid you." },
+        { q: "Ibn Mas'ud had to ask each time before coming in.", tf: false, why: "No. A raised curtain, or his quiet voice, was his permission." },
+        { q: "Ibn Mas'ud was called the keeper of his ﷺ sawad. What does it mean?", a: "His secret", wrong: ["His sword", "His camel", "His money"], source: siyar(1, 469, "Abdullah ibn Mas'ud", "Ubaydullah ibn Abdullah: Ibn Mas'ud was the keeper of the Messenger's sawad, meaning his secret, and of his pillow, his siwak, his sandals and his water for washing; this was on journeys. Al-Qasim: Abdullah would put the sandals on the Messenger of Allah ﷺ, then walk ahead of him with the staff. At his sitting place he took off his sandals, put them in his arm, and gave him the staff.", "صاحب سواد رسول الله"), why: "Ubaydullah: the keeper of his sawad, meaning his secret." }
+      ]
+    },
+    {
+      slug: "sandals-and-staff",
+      title: "Keeper of the sandals",
+      line: "Ibn Mas'ud carried his ﷺ sandals, siwak, pillow and water.",
+      facts: ["He put the sandals on him ﷺ", "Then walked ahead with the staff", "This was on journeys"],
+      source: siyar(1, 469, "Abdullah ibn Mas'ud", "Ubaydullah ibn Abdullah: Ibn Mas'ud was the keeper of the Messenger's sawad, meaning his secret, and of his pillow, his siwak, his sandals and his water for washing; this was on journeys. Al-Qasim: Abdullah would put the sandals on the Messenger of Allah ﷺ, then walk ahead of him with the staff. At his sitting place he took off his sandals, put them in his arm, and gave him the staff.", "يلبس رسول الله"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Ibn Mas'ud carry as he walked ahead of him ﷺ?", a: "The staff", wrong: ["The flag", "A lamp", "A sword"], why: "He walked ahead of him with the staff." },
+        { q: "At the sitting place, where did he keep the sandals?", a: "In his arm", wrong: ["By the door", "In a bag", "On a shelf"], why: "He took off the sandals and put them in his arm." },
+        { q: "Besides the sandals, what else did he look after?", a: "His siwak, pillow and water", wrong: ["His sword and shield", "His camels", "The treasury"], source: siyar(1, 469, "Abdullah ibn Mas'ud", "Ubaydullah ibn Abdullah: Ibn Mas'ud was the keeper of the Messenger's sawad, meaning his secret, and of his pillow, his siwak, his sandals and his water for washing; this was on journeys. Al-Qasim: Abdullah would put the sandals on the Messenger of Allah ﷺ, then walk ahead of him with the staff. At his sitting place he took off his sandals, put them in his arm, and gave him the staff.", "وهذا يكون في السفر"), why: "He kept his pillow, siwak, sandals and water, on journeys." },
+        { q: "Abu ad-Darda called Ibn Mas'ud the keeper of the sandals and pillow.", tf: true, source: siyar(1, 495, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: I saw with my own eyes two black marks from weeping in Abdullah's eyes. When people crowded him one day, he said: by Allah, if you knew what I know, you would throw dust on my head. Alqamah: Abu ad-Darda asked me where I was from. I said: Kufa. He said: is not Ibn Umm Abd among you, the keeper of the sandals, the pillow and the water jug?", "صاحب النعلين، والوساد، والمطهرة"), why: "Abu ad-Darda: is not Ibn Umm Abd among you, keeper of the sandals and pillow?" }
+      ]
+    },
+    {
+      slug: "family",
+      title: "Like family",
+      line: "Visitors thought Ibn Mas'ud was from the Prophet's ﷺ family.",
+      facts: ["Told by Abu Musa", "He and his mother came in often."],
+      source: hadith("bukhari", "3763", "Abu Musa Al-Ash'ari", "Sahih", "We thought Ibn Mas'ud was of the Prophet's ﷺ family, as he and his mother went in so often."),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Musa first think about Ibn Mas'ud?", a: "He was from the Prophet's ﷺ family", wrong: ["He was a trader", "He was from Yemen", "He was a guard"], why: "He was in the house so often." },
+        { q: "Who came into the house with Ibn Mas'ud?", a: "His mother", wrong: ["His son", "His teacher", "His wife"], why: "He and his mother came in often." },
+        { q: "Ibn Mas'ud was very close to the Prophet ﷺ.", tf: true, why: "He was always around him." }
+      ]
+    },
+    {
+      slug: "abu-jahl",
+      title: "Abu Jahl at Badr",
+      line: "At Badr, Ibn Mas'ud found Abu Jahl struck down by Afra's sons.",
+      facts: ["The day of Badr, year 2", "He took him by the beard", "Told by Anas"],
+      source: hadith("bukhari", "3962", "Anas ibn Malik", "Sahih", "The Prophet ﷺ said: who will go and see what happened to Abu Jahl? Ibn Mas'ud went and found that the two sons of Afra had struck him down. He took him by the beard and said: are you Abu Jahl?", "Who will go and see what has happened to Abu Jahl"),
+      difficulty: 2,
+      questions: [
+        { q: "Who went to see what had happened to Abu Jahl?", a: "Ibn Mas'ud", wrong: ["Zayd ibn Harithah", "Mus'ab ibn Umayr", "Sa'd ibn Mu'adh"], why: "Ibn Mas'ud went, Anas says." },
+        { q: "Who had struck Abu Jahl down?", a: "The two sons of Afra", wrong: ["Hamzah and Ubaydah", "Bilal and Ammar", "Abu Bakr and Umar"], why: "He found that the two sons of Afra had struck him." },
+        { q: "Who asked who would go and see?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "Umar", "Hamzah"], why: "The Prophet ﷺ said: who will go and see what happened to Abu Jahl?" },
+        { q: "Ibn Mas'ud took Abu Jahl by the beard and asked: are you Abu Jahl?", tf: true, why: "He took him by the beard and asked him." }
+      ]
+    },
+    {
+      slug: "heavier-than-uhud",
+      title: "Heavier than Uhud",
+      line: "They laughed at his thin shins; he ﷺ said: heavier than Uhud.",
+      facts: ["He had climbed a tree for him ﷺ", "In the Scale on the Day of Resurrection", "Told by Ali, and by Qurrah"],
+      source: siyar(1, 478, "Abdullah ibn Mas'ud", "Ali: the Messenger of Allah ﷺ told Ibn Mas'ud to climb a tree and bring him something. His companions saw his shins and laughed at how thin they were. He ﷺ said: why do you laugh? Abdullah's leg is heavier in the Scale on the Day of Resurrection than Uhud.", "عبد الله أثقل في الميزان يوم القيامة من أحد"),
+      difficulty: 2,
+      questions: [
+        { q: "Why had Ibn Mas'ud climbed the tree?", a: "To bring him ﷺ something", wrong: ["To hide", "To pick dates for himself", "To look for the enemy"], why: "He ﷺ told him to climb it and bring him something." },
+        { q: "What made the Companions laugh?", a: "His thin shins", wrong: ["His torn clothes", "His fall", "His voice"], why: "They laughed at how thin his shins were." },
+        { q: "His leg will be heavier in the Scale than what?", a: "The mountain of Uhud", wrong: ["The Ka'bah", "Mount Hira", "Mount Sinai"], why: "He ﷺ said: heavier in the Scale than Uhud." },
+        { q: "In Allah's Scale, a man is weighed by the size of his body.", tf: false, why: "No. He ﷺ said those thin legs weigh more than Uhud." }
+      ]
+    },
+    {
+      slug: "one-of-them",
+      title: "You are one of them",
+      line: "About 5:93, he ﷺ told Ibn Mas'ud: you are one of them.",
+      facts: ["The ayah is in Surah al-Ma'idah", "About those who believe and do good"],
+      quote: quranQuote(5, 93),
+      source: hadith("muslim", "2459", "Abdullah ibn Mas'ud", "Sahih", "When this ayah came down: there is no blame on those who believe and do good for what they ate before (5:93), the Messenger of Allah ﷺ said to me: you are one of them.", "You are one amongst them"),
+      difficulty: 3,
+      questions: [
+        { q: "What did he ﷺ tell Ibn Mas'ud about ayah 5:93?", a: "You are one of them", wrong: ["Learn it by heart", "Teach it in Kufa", "Write it down"], why: "He said to me: you are one of them." },
+        { q: "Ayah 5:93 speaks of whom?", a: "Those who believe and do good", wrong: ["Those who fled Badr", "The People of the Book", "The hypocrites"], why: "No blame is on those who believe and do good deeds." },
+        { q: "Ayah 5:93 is in which surah?", a: "Al-Ma'idah", wrong: ["Al-Baqarah", "An-Nisa", "Al-Anfal"], why: "It is ayah 93 of Surah al-Ma'idah." },
+        { q: "The Prophet ﷺ counted Ibn Mas'ud among the believers who do good.", tf: true, why: "He said: you are one of them." }
+      ]
+    },
+    {
+      slug: "ask-and-be-given",
+      title: "Ask, it will be given",
+      line: "Ibn Mas'ud prayed, and he ﷺ said: ask, it will be given.",
+      facts: ["Abu Bakr and Umar were with him ﷺ", "Abu Bakr brought the good news first", "Umar: you are quick to good"],
+      source: siyar(1, 475, "Abdullah ibn Mas'ud", "Zirr from Abdullah: the Prophet ﷺ passed between Abu Bakr and Umar while Abdullah stood praying. Then Abdullah made dua, and he ﷺ kept saying: ask, it will be given. Among his duas: O Allah, I ask You faith that does not turn back, bliss that does not end, and the company of Your Prophet Muhammad ﷺ in the highest Gardens of eternity. Umar went to tell him, found Abu Bakr had gone first, and said: you are quick to good.", "إيمانا لا يرتد"),
+      difficulty: 3,
+      questions: [
+        { q: "What did he ﷺ keep saying as Ibn Mas'ud made dua?", a: "Ask, it will be given", wrong: ["Say it again", "Make it short", "Say amin"], why: "He kept saying: ask, it will be given." },
+        { q: "Which faith did Ibn Mas'ud ask Allah for?", a: "Faith that does not turn back", wrong: ["Faith with no trials", "Faith like the angels", "Faith that grows rich"], why: "O Allah, I ask You faith that does not turn back." },
+        { q: "Whose company did he ask for in the highest Gardens?", a: "The Prophet's ﷺ", wrong: ["Ibrahim's", "The angels'", "His mother's"], why: "He asked for the company of Your Prophet Muhammad ﷺ." },
+        { q: "What did Umar tell Abu Bakr, who had brought the news first?", a: "You are quick to good", wrong: ["You took my place", "You should have waited", "You are a true friend"], source: siyar(1, 475, "Abdullah ibn Mas'ud", "Zirr from Abdullah: the Prophet ﷺ passed between Abu Bakr and Umar while Abdullah stood praying. Then Abdullah made dua, and he ﷺ kept saying: ask, it will be given. Among his duas: O Allah, I ask You faith that does not turn back, bliss that does not end, and the company of Your Prophet Muhammad ﷺ in the highest Gardens of eternity. Umar went to tell him, found Abu Bakr had gone first, and said: you are quick to good.", "إنك لسباق بالخير"), why: "Umar said: you are quick to good." },
+        { q: "Umar said he never raced Abu Bakr to any good without Abu Bakr beating him.", tf: true, source: siyar(1, 500, "Abdullah ibn Mas'ud", "Umar: in the morning I went to give him the good news, and he said: Abu Bakr beat you to it. I never raced him to any good but he beat me to it.", "وما سابقته إلى خير قط، إلا سبقني إليه"), why: "Umar: I never raced him to any good but he beat me." }
+      ]
+    },
+    {
+      slug: "fresh-as-revealed",
+      title: "As fresh as it came down",
+      line: "He ﷺ said Ibn Mas'ud recited as fresh as when it came down.",
+      facts: ["Ibn Umm Abd: Ibn Mas'ud, son of Umm Abd", "Abu Bakr and Umar gave him the good news", "Fresh: just as it was first revealed"],
+      source: hadith("ibnmajah", "138", "Abdullah ibn Mas'ud", "Sahih (Darussalam)", "Abdullah ibn Mas'ud said that Abu Bakr and Umar gave him the good news that the Messenger of Allah ﷺ had said: whoever would like to recite the Quran as fresh as when it was revealed, let him recite it like Ibn Umm Abd.", "as fresh as when it was revealed"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Ibn Umm Abd?", a: "Abdullah ibn Mas'ud", wrong: ["Abdullah ibn Umar", "Abdullah ibn Abbas", "Abdullah ibn Amr"], why: "His mother was Umm Abd, so he was called Ibn Umm Abd." },
+        { q: "Who brought Ibn Mas'ud the good news?", a: "Abu Bakr and Umar", wrong: ["Bilal and Salman", "Anas and Abu Hurairah", "Khalid and Abu Ubaydah"], why: "Abu Bakr and Umar gave him the glad tidings of what he ﷺ had said." },
+        { q: "Ibn Mas'ud recited the Quran as fresh as when it was revealed.", tf: true, why: "Whoever would like to recite it fresh, let him recite like Ibn Umm Abd, he ﷺ said." }
       ]
     },
     {
@@ -873,6 +1944,47 @@ const IBN_MASUD: DeepUnit = {
       ]
     },
     {
+      slug: "idols-fall",
+      title: "The idols fall",
+      line: "On Makkah's opening, Ibn Mas'ud saw the 360 idols struck down.",
+      facts: ["He ﷺ struck them with a stick", "He recited: the truth has come", "Year 8"],
+      source: hadith("bukhari", "2478", "Abdullah ibn Mas'ud", "Sahih", "The Prophet ﷺ entered Makkah, and around the Ka'bah were three hundred and sixty idols. He struck them with a stick in his hand, reciting: the truth has come and falsehood has vanished.", "three hundred-and-sixty idols"),
+      difficulty: 2,
+      questions: [
+        { q: "How many idols stood around the Ka'bah?", a: "Three hundred and sixty", wrong: ["Forty", "One hundred", "Seven"], why: "There were three hundred and sixty idols, says Ibn Mas'ud." },
+        { q: "What did he ﷺ strike them with?", a: "A stick in his hand", wrong: ["A sword", "Stones", "His foot"], why: "He struck them with a stick he had in his hand." },
+        { q: "What did he ﷺ recite as he struck the 360 idols?", a: "The truth has come and falsehood has vanished", wrong: ["Allah is the Greatest", "Say: He is Allah, One", "Victory is from Allah"], why: "He recited: the truth has come and falsehood has vanished." },
+        { q: "Ibn Mas'ud was in Makkah when the idols were struck down.", tf: true, why: "He tells what he saw as the Prophet ﷺ entered Makkah." }
+      ]
+    },
+    {
+      slug: "the-fever",
+      title: "A double fever",
+      line: "Visiting him ﷺ in fever, Ibn Mas'ud learned of double reward.",
+      facts: ["As much fever as two men", "Even a thorn takes away sins", "Sins fall like leaves from a tree"],
+      source: hadith("bukhari", "5648", "Abdullah ibn Mas'ud", "Sahih", "I visited the Messenger of Allah ﷺ in a high fever. He said: yes, I have as much fever as two of you. I said: is it because you get a double reward? He said: yes. No Muslim is struck by harm, even the prick of a thorn, but Allah takes away his sins as a tree sheds its leaves.", "I have as much fever as two men of you"),
+      difficulty: 3,
+      questions: [
+        { q: "How strong was his ﷺ fever?", a: "As much as two men's", wrong: ["Very light", "As much as ten men's", "Only at night"], why: "He said: I have as much fever as two men of you." },
+        { q: "Why, Ibn Mas'ud asked, was it so strong?", a: "For a double reward", wrong: ["For a long life", "Because of the heat", "To test the Companions"], why: "He asked: is it because you will have a double reward? He said: yes." },
+        { q: "Even the prick of a thorn does what for a Muslim?", a: "Allah takes away his sins by it", wrong: ["Nothing at all", "Makes him weak", "Lowers his reward"], why: "Allah takes away his sins because of it." },
+        { q: "Sins fall from the patient Muslim like what?", a: "Leaves from a tree", wrong: ["Rain from a cloud", "Sand in the wind", "Water from a jug"], why: "As a tree sheds its leaves, he ﷺ said." }
+      ]
+    },
+    {
+      slug: "learn-from-four",
+      title: "Learn the Quran from four",
+      line: "Learn the Quran from four; Ibn Mas'ud was named first.",
+      facts: ["The others were Salim, Ubayy and Mu'adh.", "Reported by Ibn Amr"],
+      source: hadith("bukhari", "3758", "Masruq", "Sahih", "Learn the Quran from four: Abdullah ibn Mas'ud, Salim, Ubayy ibn Ka'b and Mu'adh ibn Jabal."),
+      difficulty: 2,
+      questions: [
+        { q: "Who was named first of the four to learn the Quran from?", a: "Abdullah ibn Mas'ud", wrong: ["Abu Hurairah", "Khalid", "Bilal"], why: "The Prophet ﷺ began with Ibn Mas'ud." },
+        { q: "Which of these was also one of the four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Jahl", "Abu Sufyan", "Khalid"], why: "The four: Ibn Mas'ud, Salim, Ubayy, Mu'adh." },
+        { q: "How many teachers of the Quran did the Prophet ﷺ name?", a: "Four", wrong: ["Two", "Seven", "Ten"], why: "He said: learn it from four." }
+      ]
+    },
+    {
       slug: "seventy",
       title: "Seventy surahs from his mouth",
       line: "Ibn Mas'ud learned 70+ surahs from the Prophet's ﷺ mouth.",
@@ -886,29 +1998,156 @@ const IBN_MASUD: DeepUnit = {
       ]
     },
     {
-      slug: "family",
-      title: "Like family",
-      line: "Visitors thought Ibn Mas'ud was from the Prophet's ﷺ family.",
-      facts: ["Told by Abu Musa", "He and his mother came in often."],
-      source: hadith("bukhari", "3763", "Abu Musa Al-Ash'ari", "Sahih", "We thought Ibn Mas'ud was of the Prophet's ﷺ family, as he and his mother went in so often."),
-      difficulty: 3,
+      slug: "most-knowing",
+      title: "None knew the Book better",
+      line: "Abu Mas'ud: none left knew Allah's Book better than Ibn Mas'ud.",
+      facts: ["They were with Abu Musa, at a mushaf", "He knew where each ayah came down", "He would ride far to learn more"],
+      source: siyar(1, 471, "Abdullah ibn Mas'ud", "Abu al-Ahwas: I came to Abu Musa, and with him were Abdullah and Abu Mas'ud al-Ansari, looking at a mushaf. Abdullah got up and left. Abu Mas'ud said: by Allah, I do not know that the Prophet ﷺ left anyone more knowing of Allah's Book than this man standing. Ibn Mas'ud said: by Him besides whom there is no god, if I knew anyone more knowing of Allah's Book than me whom camels could reach, I would go to him.", "أعلم بكتاب الله من هذا القائم"),
+      difficulty: 4,
       questions: [
-        { q: "What did Abu Musa first think about Ibn Mas'ud?", a: "He was from the Prophet's ﷺ family", wrong: ["He was a trader", "He was from Yemen", "He was a guard"], why: "He was in the house so often." },
-        { q: "Who came into the house with Ibn Mas'ud?", a: "His mother", wrong: ["His son", "His teacher", "His wife"], why: "He and his mother came in often." },
-        { q: "Ibn Mas'ud was very close to the Prophet ﷺ.", tf: true, why: "He was always around him." }
+        { q: "Who said it as Ibn Mas'ud got up and left?", a: "Abu Mas'ud al-Ansari", wrong: ["Abu Musa", "Hudhayfah", "Abu ad-Darda"], why: "Abu Mas'ud said: he left none more knowing of Allah's Book than this man." },
+        { q: "What would Ibn Mas'ud do if he knew someone who knew more?", a: "Ride to him by camel", wrong: ["Write him a letter", "Wait for him to come", "Send his students"], why: "If camels could reach him, I would go to him, he said." },
+        { q: "What did Ibn Mas'ud know about every ayah?", a: "Where and about what it came down", wrong: ["Only how to read it", "Who wrote it first", "How many letters it had"], source: siyar(1, 472, "Abdullah ibn Mas'ud", "Abdullah ibn Mirdas: Abdullah gave us a talk every Thursday, standing on his feet, and we wished he would go on. Ibn Mas'ud: if you knew my sins, not two men would walk behind me. Masruq from Abdullah: not an ayah of Allah's Book came down but I know where it came down and about what.", "إلا وأنا أعلم أين نزلت"), why: "He said: I know where it came down and about what." },
+        { q: "Abu Mas'ud said many still knew the Book better than Ibn Mas'ud.", tf: false, why: "No. He said he knew none more knowing of Allah's Book." }
       ]
     },
     {
-      slug: "fresh-as-revealed",
-      title: "As fresh as it came down",
-      line: "He ﷺ said Ibn Mas'ud recited as fresh as when it came down.",
-      facts: ["Ibn Umm Abd: Ibn Mas'ud, son of Umm Abd", "Abu Bakr and Umar gave him the good news", "Fresh: just as it was first revealed"],
-      source: hadith("ibnmajah", "138", "Abdullah ibn Mas'ud", "Sahih (Darussalam)", "Abdullah ibn Mas'ud said that Abu Bakr and Umar gave him the good news that the Messenger of Allah ﷺ had said: whoever would like to recite the Quran as fresh as when it was revealed, let him recite it like Ibn Umm Abd.", "as fresh as when it was revealed"),
+      slug: "bag-of-knowledge",
+      title: "A bag full of knowledge",
+      line: "Umar said of Ibn Mas'ud: a little bag filled with knowledge.",
+      facts: ["Seated men nearly hid him, so short was he", "Umar's face lit up as they talked", "Umar sent him to teach in Kufa"],
+      source: siyar(1, 491, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: I sat with Umar when Ibn Mas'ud came; the seated men nearly hid him, he was so short. Umar laughed when he saw him, talked with him with a bright face, then watched him go and said: a little bag filled with knowledge. Amir: Abdullah had settled in Hims; Umar moved him to Kufa and wrote to them: by Allah, I have put you before myself with him, so take from him.", "كنيف ملئ علما"),
       difficulty: 3,
       questions: [
-        { q: "Who was Ibn Umm Abd?", a: "Abdullah ibn Mas'ud", wrong: ["Abdullah ibn Umar", "Abdullah ibn Abbas", "Abdullah ibn Amr"], why: "His mother was Umm Abd, so he was called Ibn Umm Abd." },
-        { q: "Who brought Ibn Mas'ud the good news?", a: "Abu Bakr and Umar", wrong: ["Bilal and Salman", "Anas and Abu Hurairah", "Khalid and Abu Ubaydah"], why: "Abu Bakr and Umar gave him the glad tidings of what he ﷺ had said." },
-        { q: "Ibn Mas'ud recited the Quran as fresh as when it was revealed.", tf: true, why: "Whoever would like to recite it fresh, let him recite like Ibn Umm Abd, he ﷺ said." }
+        { q: "Why could the seated men nearly hide Ibn Mas'ud?", a: "He was so short", wrong: ["He sat behind them", "It was dark", "He wore dark clothes"], why: "The seated men nearly hid him, so short was he." },
+        { q: "How did Umar greet Ibn Mas'ud?", a: "He laughed and talked with a bright face", wrong: ["He turned away", "He scolded him", "He stayed silent"], why: "Umar laughed, and talked with him, his face shining." },
+        { q: "What did Umar call him as he left?", a: "A little bag filled with knowledge", wrong: ["The best reader of all", "A sword of Allah", "A lamp of Madinah"], why: "Umar said: a little bag filled with knowledge." },
+        { q: "Umar told the people of Kufa: with him I put you before whom?", a: "Myself", wrong: ["The people of Sham", "The people of Makkah", "My own sons"], source: siyar(1, 491, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: I sat with Umar when Ibn Mas'ud came; the seated men nearly hid him, he was so short. Umar laughed when he saw him, talked with him with a bright face, then watched him go and said: a little bag filled with knowledge. Amir: Abdullah had settled in Hims; Umar moved him to Kufa and wrote to them: by Allah, I have put you before myself with him, so take from him.", "آثرتكم به على نفسي"), why: "Umar wrote: I have put you before myself with him." }
+      ]
+    },
+    {
+      slug: "every-thursday",
+      title: "Teaching every Thursday",
+      line: "Ibn Mas'ud taught once a week so people would not grow bored.",
+      facts: ["His talk was every Thursday", "A man asked for a talk each day", "He followed the Prophet's ﷺ way"],
+      source: hadith("bukhari", "70", "Abu Wa'il", "Sahih", "Abdullah gave the people a talk every Thursday. A man said: I wish you would teach us every day. He said: what stops me is that I hate to bore you. I choose the time for you as the Prophet ﷺ did with us, fearing we would grow bored.", "used to give a religious talk to the people on every Thursday"),
+      difficulty: 2,
+      questions: [
+        { q: "On which day of the week did Ibn Mas'ud teach the people?", a: "Thursday", wrong: ["Friday", "Monday", "Saturday"], why: "He gave the people a talk every Thursday." },
+        { q: "Why would he not teach every day?", a: "He hated to bore them", wrong: ["He was too busy", "He was too old", "Umar forbade it"], why: "He said: I hate to bore you." },
+        { q: "Whose way was he following in this?", a: "The Prophet's ﷺ", wrong: ["Umar's", "Abu Bakr's", "The Ansar's"], why: "He chose the time as the Prophet ﷺ did with us." },
+        { q: "His listeners wished his talks were longer.", tf: true, source: siyar(1, 472, "Abdullah ibn Mas'ud", "Abdullah ibn Mirdas: Abdullah gave us a talk every Thursday, standing on his feet, and we wished he would go on. Ibn Mas'ud: if you knew my sins, not two men would walk behind me. Masruq from Abdullah: not an ayah of Allah's Book came down but I know where it came down and about what.", "يخطبنا كل خمس على رجليه"), why: "Ibn Mirdas: we wished he would say more." }
+      ]
+    },
+    {
+      slug: "ten-ayahs",
+      title: "Ten ayahs at a time",
+      line: "They learned ten ayahs, and moved on only once they knew them.",
+      facts: ["Knowing means the knowledge in them", "Ali: he read the Quran and kept to it"],
+      source: siyar(1, 490, "Abdullah ibn Mas'ud", "Abdullah: when we learned ten ayahs from the Prophet ﷺ, we did not learn the ten after them until we knew what was in them. Ali was asked about Ibn Mas'ud and said: he read the Quran, then stopped at its limits, and that is enough.", "لم نتعلم من العشر التي نزلت بعدها"),
+      difficulty: 3,
+      questions: [
+        { q: "How many ayahs did they learn at a time?", a: "Ten", wrong: ["Three", "Fifty", "A whole surah"], why: "When we learned ten ayahs, we did not go on to the next ten." },
+        { q: "When did they move on to the next ten?", a: "Once they knew what was in them", wrong: ["The next morning", "After a week", "When they could recite fast"], why: "Not until we knew what was in them, he said." },
+        { q: "What did Ali say about Ibn Mas'ud?", a: "He read the Quran and stopped at its limits", wrong: ["He read it fastest", "He wrote the first mushaf", "He never left Madinah"], source: siyar(1, 490, "Abdullah ibn Mas'ud", "Abdullah: when we learned ten ayahs from the Prophet ﷺ, we did not learn the ten after them until we knew what was in them. Ali was asked about Ibn Mas'ud and said: he read the Quran, then stopped at its limits, and that is enough.", "قرأ القرآن، ثم وقف عنده"), why: "Ali: he read the Quran, then stopped at it, and that is enough." }
+      ]
+    },
+    {
+      slug: "learned-man",
+      title: "This learned man",
+      line: "Abu Musa: do not ask me while this learned man is here.",
+      facts: ["A question of inheritance", "Ibn Mas'ud gave the Prophet's ﷺ ruling", "Told by Huzayl ibn Shurahbil"],
+      source: hadith("bukhari", "6736", "Huzayl ibn Shurahbil", "Sahih", "Abu Musa was asked about a daughter, a son's daughter and a sister, and gave half to the daughter and half to the sister. Ibn Mas'ud said: I will judge as the Prophet ﷺ did: half for the daughter, a sixth for the son's daughter, and the rest for the sister. Abu Musa said: do not ask me while this learned man is among you.", "as long as this learned man is among you"),
+      difficulty: 4,
+      questions: [
+        { q: "Whose answer did Ibn Mas'ud set right?", a: "Abu Musa's", wrong: ["Umar's", "Zayd's", "Mu'adh's"], why: "Abu Musa had answered first; Ibn Mas'ud gave the Prophet's ﷺ ruling." },
+        { q: "By his ruling, what did the son's daughter get?", a: "One sixth", wrong: ["One half", "Nothing", "One third"], why: "Half for the daughter, a sixth for the son's daughter." },
+        { q: "Whose ruling did Ibn Mas'ud follow?", a: "The Prophet's ﷺ", wrong: ["Abu Bakr's", "Umar's", "His own view"], why: "He said: I will judge as the Prophet ﷺ did." },
+        { q: "What did Abu Musa say when he heard it?", a: "Do not ask me while he is among you", wrong: ["I will not change my answer", "Ask Umar instead", "We are both right"], why: "Do not ask me as long as this learned man is among you." },
+        { q: "Abu Musa said one sitting with Ibn Mas'ud was surer to him than a year's deeds.", tf: true, source: siyar(1, 493, "Abdullah ibn Mas'ud", "Abu Ubaydah: I heard Abu Musa say: a sitting I used to sit with Ibn Mas'ud is surer in my heart than a year of deeds.", "أوثق في نفسي من عمل سنة"), why: "Abu Musa: a sitting with Ibn Mas'ud is surer to me than a year's deeds." }
+      ]
+    },
+    {
+      slug: "trembling",
+      title: "He trembled to say it",
+      line: "Ibn Mas'ud shook with fear when he said: the Prophet ﷺ said.",
+      facts: ["Then he added: like this, or near it", "He was careful with every word", "At night he hummed like bees"],
+      source: siyar(1, 494, "Abdullah ibn Mas'ud", "Amr ibn Maymun: I was with Abdullah eighteen months, and heard him tell from the Messenger of Allah ﷺ only one hadith. I saw him tremble, then he said: like this, or close to it. Ubaydullah: when eyes were still, Abdullah rose, and I heard a hum from him like the hum of bees.", "صحبت عبد الله ثمانية عشر شهرا"),
+      difficulty: 4,
+      questions: [
+        { q: "How long was Amr ibn Maymun with Ibn Mas'ud?", a: "Eighteen months", wrong: ["Three days", "Five years", "Ten years"], why: "Amr: I was with Abdullah eighteen months." },
+        { q: "How many hadiths did Amr hear him tell in that time?", a: "Only one", wrong: ["Hundreds", "Seventy", "None"], why: "He heard him tell only one hadith from him ﷺ." },
+        { q: "After trembling, what did he add?", a: "Like this, or close to it", wrong: ["Write it down", "I am sure of every word", "Tell no one"], why: "He said: like this, or close to it." },
+        { q: "What did Ubaydullah hear from him at night?", a: "A hum like bees", wrong: ["Loud weeping", "Snoring", "Poetry"], source: siyar(1, 494, "Abdullah ibn Mas'ud", "Amr ibn Maymun: I was with Abdullah eighteen months, and heard him tell from the Messenger of Allah ﷺ only one hadith. I saw him tremble, then he said: like this, or close to it. Ubaydullah: when eyes were still, Abdullah rose, and I heard a hum from him like the hum of bees.", "دويا كدوي النحل"), why: "When eyes were still, he rose, and hummed like bees." }
+      ]
+    },
+    {
+      slug: "marks-of-tears",
+      title: "Tears that marked his face",
+      line: "Ibn Mas'ud's weeping left two dark marks by his eyes.",
+      facts: ["Seen by Zayd ibn Wahb", "He said: if you knew my sins", "His dua: fearful, seeking refuge"],
+      source: siyar(1, 495, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: I saw with my own eyes two black marks from weeping in Abdullah's eyes. When people crowded him one day, he said: by Allah, if you knew what I know, you would throw dust on my head. Alqamah: Abu ad-Darda asked me where I was from. I said: Kufa. He said: is not Ibn Umm Abd among you, the keeper of the sandals, the pillow and the water jug?", "أثرين أسودين من البكاء"),
+      difficulty: 4,
+      questions: [
+        { q: "What had weeping left by his eyes?", a: "Two dark marks", wrong: ["A scar", "Wrinkles only", "Nothing"], why: "Zayd: two black marks from weeping." },
+        { q: "If people knew his sins, he said, what would they not do?", a: "Walk behind him", wrong: ["Greet him", "Pray with him", "Visit him"], source: siyar(1, 472, "Abdullah ibn Mas'ud", "Abdullah ibn Mirdas: Abdullah gave us a talk every Thursday, standing on his feet, and we wished he would go on. Ibn Mas'ud: if you knew my sins, not two men would walk behind me. Masruq from Abdullah: not an ayah of Allah's Book came down but I know where it came down and about what.", "لو تعلمون ذنوبي ما وطئ عقبي رجلان"), why: "He said: not two men would walk behind me." },
+        { q: "When crowds gathered, he said they would throw what on his head?", a: "Dust", wrong: ["Flowers", "Water", "Perfume"], why: "If you knew what I know, you would throw dust on my head." },
+        { q: "His dua: fearful and seeking refuge, repenting and seeking forgiveness.", tf: true, source: siyar(1, 496, "Abdullah ibn Mas'ud", "Al-Qasim: Ibn Mas'ud would say in his dua: fearful, seeking refuge; repenting, seeking forgiveness; hoping, afraid.", "خائف مستجير، تائب مستغفر"), why: "Al-Qasim: so he used to say in his dua." }
+      ]
+    },
+    {
+      slug: "richest-of-people",
+      title: "The richest of people",
+      line: "Ibn Mas'ud: be content with Allah's share and be the richest.",
+      facts: ["Avoid the forbidden: be most careful", "Do the duties: be the best worshipper", "The God-fearing are masters"],
+      source: siyar(1, 497, "Abdullah ibn Mas'ud", "Ibn Mas'ud would say when he sat: you pass through night and day, with lives cut short and deeds kept. The God-fearing are masters, the scholars are leaders, and sitting with them is increase. Abdullah: be content with what Allah has shared out, and you will be among the richest of people; keep away from the forbidden, and you will be among the most careful; do your duties, and you will be among the best worshippers. Amir ibn Abdullah ibn az-Zubayr: Ibn Mas'ud wrote in his will: my will is to Allah, to az-Zubayr ibn al-Awwam and to his son Abdullah.", "ارض بما قسم الله تكن من أغنى الناس"),
+      difficulty: 3,
+      questions: [
+        { q: "Being content with Allah's share makes you what?", a: "Among the richest of people", wrong: ["Among the poorest", "A leader", "Well known"], why: "Be content and you will be among the richest of people." },
+        { q: "What makes you among the best worshippers, he said?", a: "Doing what is made a duty", wrong: ["Fasting every day", "Never sleeping", "Living alone"], why: "Do your duties and you will be among the best worshippers." },
+        { q: "Keeping away from what makes you most careful?", a: "The forbidden", wrong: ["People", "Wealth", "The market"], why: "Keep away from the forbidden, and you will be most careful." },
+        { q: "He said: the God-fearing are masters, the scholars are what?", a: "Leaders", wrong: ["Servants", "Traders", "Poets"], source: siyar(1, 497, "Abdullah ibn Mas'ud", "Ibn Mas'ud would say when he sat: you pass through night and day, with lives cut short and deeds kept. The God-fearing are masters, the scholars are leaders, and sitting with them is increase. Abdullah: be content with what Allah has shared out, and you will be among the richest of people; keep away from the forbidden, and you will be among the most careful; do your duties, and you will be among the best worshippers. Amir ibn Abdullah ibn az-Zubayr: Ibn Mas'ud wrote in his will: my will is to Allah, to az-Zubayr ibn al-Awwam and to his son Abdullah.", "المتقون سادة، والفقهاء قادة"), why: "The God-fearing are masters, the scholars are leaders." }
+      ]
+    },
+    {
+      slug: "first-to-open",
+      title: "Not the first to open trials",
+      line: "Called by the caliph, Ibn Mas'ud went: I owe him obedience.",
+      facts: ["The people of Kufa offered to protect him", "He sent them back and set out"],
+      source: siyar(1, 489, "Abdullah ibn Mas'ud", "Zayd ibn Wahb: when Uthman sent for Ibn Mas'ud to come to Madinah, the people gathered and said: stay, and we will keep from you anything you dislike. He said: he has a right of obedience over me. There will be troubles and trials, and I do not want to be the first to open them. He sent the people back and went to him.", "إن له علي طاعة"),
+      difficulty: 5,
+      questions: [
+        { q: "When the caliph called him to Madinah, what did the people offer?", a: "To keep him and protect him", wrong: ["To pay his journey", "To go with him", "To write to the caliph"], why: "They said: stay, and we will keep from you what you dislike." },
+        { q: "What did he say he owed the caliph?", a: "Obedience", wrong: ["Money", "An apology", "Nothing"], why: "He said: he has a right of obedience over me." },
+        { q: "What did he not want to be the first to do?", a: "Open the door to trials", wrong: ["Leave Kufa", "Speak to the caliph", "Teach in Madinah"], why: "There will be trials, and I do not want to be the first to open them." },
+        { q: "Ibn Mas'ud stayed in Kufa, as the people asked.", tf: false, why: "No. He sent the people back and went to the caliph." }
+      ]
+    },
+    {
+      slug: "his-will",
+      title: "His will",
+      line: "Ibn Mas'ud left his will to az-Zubayr and his son Abdullah.",
+      facts: ["First of all, his will was to Allah", "Az-Zubayr was his brother in faith"],
+      source: siyar(1, 497, "Abdullah ibn Mas'ud", "Ibn Mas'ud would say when he sat: you pass through night and day, with lives cut short and deeds kept. The God-fearing are masters, the scholars are leaders, and sitting with them is increase. Abdullah: be content with what Allah has shared out, and you will be among the richest of people; keep away from the forbidden, and you will be among the most careful; do your duties, and you will be among the best worshippers. Amir ibn Abdullah ibn az-Zubayr: Ibn Mas'ud wrote in his will: my will is to Allah, to az-Zubayr ibn al-Awwam and to his son Abdullah.", "إن وصيتي إلى الله، وإلى الزبير"),
+      difficulty: 4,
+      questions: [
+        { q: "After Allah, to whom did Ibn Mas'ud leave his will?", a: "Az-Zubayr and his son Abdullah", wrong: ["Umar and his son", "Abu Musa and Hudhayfah", "His brother Utbah"], why: "My will is to Allah, to az-Zubayr and to his son Abdullah." },
+        { q: "Whom did he ask to lead his funeral prayer?", a: "Az-Zubayr", wrong: ["Abu Musa", "Ammar", "Abu ad-Darda"], source: siyar(1, 499, "Abdullah ibn Mas'ud", "Abu Ishaq: Ibn Mas'ud asked az-Zubayr in his will to pray over him. Ubaydullah: Ibn Mas'ud died in Madinah and was buried in al-Baqi in the year 32; he was thin, short and deep brown. Awn and others: he lived sixty-some years. Yahya ibn Abi Utbah: he lived sixty-three years.", "أوصى إلى الزبير أن يصلي عليه"), why: "He asked az-Zubayr in his will to pray over him." },
+        { q: "The man he trusted at the end was the one the Prophet ﷺ made his brother.", tf: true, why: "Az-Zubayr, his brother in faith, held his will." }
+      ]
+    },
+    {
+      slug: "al-baqi",
+      title: "Buried in al-Baqi",
+      line: "Ibn Mas'ud passed away in Madinah in year 32, buried in al-Baqi.",
+      facts: ["He lived sixty-some years", "Yahya ibn Abi Utbah: sixty-three"],
+      source: siyar(1, 499, "Abdullah ibn Mas'ud", "Abu Ishaq: Ibn Mas'ud asked az-Zubayr in his will to pray over him. Ubaydullah: Ibn Mas'ud died in Madinah and was buried in al-Baqi in the year 32; he was thin, short and deep brown. Awn and others: he lived sixty-some years. Yahya ibn Abi Utbah: he lived sixty-three years.", "ودفن بالبقيع سنة اثنتين وثلاثين"),
+      difficulty: 5,
+      questions: [
+        { q: "Where was Ibn Mas'ud buried?", a: "Al-Baqi", wrong: ["Kufa", "Uhud", "Hims"], why: "He was buried in al-Baqi, says Ubaydullah." },
+        { q: "In which year did Ibn Mas'ud pass away?", a: "32", wrong: ["18", "40", "11"], why: "He died in the year 32, in Madinah." },
+        { q: "How long did he live, says Yahya ibn Abi Utbah?", a: "Sixty-three years", wrong: ["Forty years", "Eighty years", "Fifty years"], source: siyar(1, 499, "Abdullah ibn Mas'ud", "Abu Ishaq: Ibn Mas'ud asked az-Zubayr in his will to pray over him. Ubaydullah: Ibn Mas'ud died in Madinah and was buried in al-Baqi in the year 32; he was thin, short and deep brown. Awn and others: he lived sixty-some years. Yahya ibn Abi Utbah: he lived sixty-three years.", "عاش ثلاثا وستين سنة"), why: "Yahya ibn Abi Utbah: he lived sixty-three years." },
+        { q: "Ibn Mas'ud died in Kufa.", tf: false, why: "No. He died in Madinah and was buried in al-Baqi." }
       ]
     }
   ]
@@ -923,6 +2162,48 @@ const ANAS: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Hamzah of Banu an-Najjar",
+      line: "Anas ibn Malik was an Ansari of Banu an-Najjar.",
+      facts: ["His kunya was Abu Hamzah", "His mother was Umm Sulaym bint Milhan", "Adh-Dhahabi calls him the narrator of Islam"],
+      source: siyar(3, 395, "Anas ibn Malik", "Adh-Dhahabi begins the life of Anas ibn Malik ibn an-Nadr ibn Damdam al-Ansari, of Banu an-Najjar.", "أنس بن مالك بن النضر بن ضمضم الأنصاري"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Anas ibn Malik's kunya?", a: "Abu Hamzah", wrong: ["Abu Hurairah", "Abu Talhah", "Abu Ayyub"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "أبو حمزة الأنصاري، الخزرجي، النجاري"), why: "Abu Hamzah al-Ansari, of the Khazraj and Banu an-Najjar." },
+        { q: "Which clan of the Ansar was Anas from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Zafar"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "أبو حمزة الأنصاري، الخزرجي، النجاري"), why: "Al-Khazraji, an-Najjari: of Banu an-Najjar." },
+        { q: "Who was Anas's mother?", a: "Umm Sulaym bint Milhan", wrong: ["Umm Haram bint Milhan", "Umm Ayman", "Umm Salamah"], source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "وأمه أم سليم بنت ملحان، وخالته أم حرام"), why: "His mother Umm Sulaym bint Milhan; Umm Haram was his aunt." },
+        { q: "Adh-Dhahabi calls Anas the narrator of Islam.", tf: true, source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "الإمام، المفتي، المقرئ، المحدث، راوية الإسلام"), why: "The imam, the mufti, the reciter, the narrator of Islam." }
+      ]
+    },
+    {
+      slug: "ten-years-old",
+      title: "Ten years old",
+      line: "Anas's mother and aunts kept urging the young boy on.",
+      facts: ["He was twenty when the Prophet ﷺ died", "His mother and aunts urged him to serve", "So he served him for ten years"],
+      source: hadith("bukhari", "5166", "Anas ibn Malik", "Sahih", "Anas: I was ten years old when the Messenger of Allah ﷺ arrived in Madinah. My mother and aunts urged me to serve the Prophet ﷺ, and I served him for ten years. When he died I was twenty.", "My mother and aunts used to urge me to serve the Prophet"),
+      difficulty: 1,
+      questions: [
+        { q: "How old was Anas when the Prophet ﷺ came to Madinah?", a: "Ten", wrong: ["Five", "Fifteen", "Twenty"], why: "I was ten years old when he arrived at Madinah." },
+        { q: "How old was Anas when the Prophet ﷺ died?", a: "Twenty", wrong: ["Ten", "Thirty", "Forty"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "المدينة وأنا ابن عشر، ومات وأنا ابن عشرين"), why: "He came when I was ten and died when I was twenty." },
+        { q: "Who urged young Anas to keep serving the Prophet ﷺ?", a: "His mother and aunts", wrong: ["His older brothers", "The Muhajirun", "His teachers"], why: "My mother and aunts used to urge me to serve him." },
+        { q: "Anas served the Prophet ﷺ for about ten years.", tf: true, why: "He came at ten and the Prophet ﷺ died when Anas was twenty." }
+      ]
+    },
+    {
+      slug: "half-khimar",
+      title: "Half of her headcover",
+      line: "Umm Sulaym dressed Anas in her own headcover to serve.",
+      facts: ["She cut a garment from half her khimar", "She called him Unays, little Anas", "She asked the Prophet ﷺ to make dua for him"],
+      source: hadith("muslim", "2481b", "Anas ibn Malik", "Sahih", "Anas: my mother came to the Messenger of Allah ﷺ. She had made my lower garment from half of her headcover and covered me with the other half. She said: this is my son Unays, I have brought him to serve you, so make dua for him.", "she prepared my lower garment out of the half of her headdress"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Umm Sulaym make Anas's garment from?", a: "Half of her headcover", wrong: ["Her husband's cloak", "A gift from Khadijah", "A new robe she bought"], why: "She prepared my lower garment out of half of her headdress." },
+        { q: "What name did Umm Sulaym use for her son?", a: "Unays", wrong: ["Hamzah", "Umayr", "Malik"], source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "هذا أنيس ابني، أتيتك به يخدمك، فادع الله له"), why: "This is Unays, my son; I brought him to serve you." },
+        { q: "Why did Umm Sulaym bring Anas to the Prophet ﷺ?", a: "To serve him", wrong: ["To learn trade", "To be his scribe", "To join the army"], why: "I have brought him to you to serve you." },
+        { q: "Umm Sulaym used her own headcover to dress Anas.", tf: true, source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "قد أزرتني بنصف خمارها، وردتني ببعضه"), why: "She used half her khimar as his lower garment and the rest on top." }
+      ]
+    },
+    {
       slug: "brought",
       title: "A wise boy",
       line: "Abu Talhah brought young Anas to serve the Prophet ﷺ.",
@@ -936,16 +2217,17 @@ const ANAS: DeepUnit = {
       ]
     },
     {
-      slug: "never-uff",
-      title: "Never once \"uff\"",
-      line: "He ﷺ never said 'uff' or 'why did you?' to Anas.",
-      facts: ["Uff: a word of annoyance", "Never 'why did you do that?'"],
-      source: hadith("bukhari", "6038", "Anas", "Sahih", "I served the Prophet ﷺ for ten years, and he never said 'uff' to me, nor 'why did you do this?'"),
+      slug: "fasting-visit",
+      title: "I am fasting",
+      line: "He ﷺ visited Umm Sulaym while fasting and made dua for Anas.",
+      facts: ["She brought dates and butter", "He ﷺ prayed a voluntary prayer in her house", "Her special request: your servant Anas"],
+      source: hadith("bukhari", "1982", "Anas ibn Malik", "Sahih", "The Prophet ﷺ visited Umm Sulaym and she brought him dates and butter. He said: put the butter and dates back in their containers, for I am fasting. Then he prayed a voluntary prayer in her house and made dua for her and her family. She said: I have a special request: your servant Anas. He left nothing good of this world or the next without asking it for me.", "Replace the ghee and dates in their respective containers for I am fasting"),
       difficulty: 2,
       questions: [
-        { q: "How long did Anas serve the Prophet ﷺ?", a: "Ten years", wrong: ["One year", "Three years", "Forty years"], why: "Anas said ten years." },
-        { q: "What did the Prophet ﷺ never say to him?", a: "Uff", wrong: ["Salam", "Thank you", "Bismillah"], why: "Not even a small word of annoyance." },
-        { q: "What can we learn for those who help us?", a: "Be gentle and patient with them", wrong: ["Blame them for everything", "Never thank them", "Shout to be quick"], why: "This was his gentle way." }
+        { q: "What did Umm Sulaym offer the Prophet ﷺ on his visit?", a: "Dates and butter", wrong: ["Bread and meat", "Milk and honey", "Barley soup"], why: "She placed before him dates and ghee." },
+        { q: "Why did the Prophet ﷺ not eat Umm Sulaym's dates?", a: "He was fasting", wrong: ["He was full", "They were not ripe", "He was travelling"], why: "Put them back in their containers, for I am fasting." },
+        { q: "What was Umm Sulaym's special request?", a: "A dua for her son Anas", wrong: ["A house near the mosque", "A share of booty", "A wife for Anas"], why: "I have a special request: your servant Anas." },
+        { q: "He ﷺ asked for only worldly good for Anas.", tf: false, why: "He left nothing good of this world or the next that he did not ask for him." }
       ]
     },
     {
@@ -962,6 +2244,61 @@ const ANAS: DeepUnit = {
       ]
     },
     {
+      slug: "a-hundred",
+      title: "Over a hundred",
+      line: "The dua came true: Anas had great wealth and many children.",
+      facts: ["His children and grandchildren were about a hundred", "He was among the Ansar with the most wealth", "His vineyard bore fruit twice a year"],
+      source: siyar(3, 398, "Anas ibn Malik", "Anas: Umm Sulaym brought me to the Messenger of Allah ﷺ. She had made me a lower garment from half of her headcover and covered my top with the rest. She said: O Messenger of Allah, this is Unays, my son; I have brought him to serve you, so make dua for him. He said: O Allah, give him much wealth and many children. Anas: by Allah, my wealth is great, and my children and grandchildren number about a hundred today.", "فوالله إن مالي لكثير، وإن ولدي وولد ولدي يتعادون على نحو من مائة اليوم"),
+      difficulty: 2,
+      questions: [
+        { q: "About how many children and grandchildren did Anas have?", a: "About a hundred", wrong: ["About ten", "About twenty", "About forty"], why: "My children and grandchildren number about a hundred today." },
+        { q: "Among the Ansar, where did Anas stand in wealth?", a: "Among the richest", wrong: ["Among the poorest", "In the middle", "He had no wealth"], source: hadith("bukhari", "1982", "Anas ibn Malik", "Sahih", "Anas: so I am one of the richest of the Ansar.", "I am one of the richest among the Ansar"), why: "I am one of the richest among the Ansar." },
+        { q: "How often did Anas's vineyard bear fruit?", a: "Twice a year", wrong: ["Once a year", "Every other year", "Every month"], source: siyar(3, 399, "Anas ibn Malik", "Anas: Allah gave me much wealth, so that a vineyard of mine bore fruit twice a year. The Prophet ﷺ visited Umm Sulaym, and she brought him dates and butter. He said: put your dates back in their container and your butter in its skin, for I am fasting. Then he prayed a voluntary prayer and made dua for her household. She said: I have a special one: your servant Anas. He left no good of this world or the next without asking it for me. Anas: I am among the Ansar with the most wealth.", "حتى إن كرما لي لتحمل في السنة مرتين"), why: "A vineyard of mine bore fruit twice a year." },
+        { q: "Anas swore by Allah that his wealth had become great.", tf: true, why: "By Allah, my wealth is great." }
+      ]
+    },
+    {
+      slug: "fruit-twice",
+      title: "Basil like musk",
+      line: "Abu al-Aliyah described the blessed garden of Anas.",
+      facts: ["Anas served the Prophet ﷺ ten years", "The Prophet ﷺ made dua for him", "His garden's basil smelled of musk"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "وكان فيها ريحان يجيء منه ريح المسك"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the basil in Anas's garden smell like?", a: "Musk", wrong: ["Roses", "Rain", "Fresh bread"], why: "There was basil in it that smelled of musk." },
+        { q: "Who described Anas's garden with basil like musk?", a: "Abu al-Aliyah", wrong: ["Abu Hurairah", "Thabit al-Bunani", "Ibn Sirin"], why: "Abu al-Aliyah: he served him ten years, and he made dua for him." },
+        { q: "Abu al-Aliyah was asked whether Anas heard from the Prophet ﷺ. His answer?", a: "He served him ten years", wrong: ["He met him once", "He only saw him", "He heard from others"], why: "He served him ten years and he made dua for him." },
+        { q: "Thumamah also said Anas's vineyard bore fruit twice a year.", tf: true, source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "كان كرم أنس يحمل في السنة مرتين"), why: "Thumamah: the vineyard of Anas bore fruit twice a year." }
+      ]
+    },
+    {
+      slug: "never-uff",
+      title: "Never once \"uff\"",
+      line: "He ﷺ never said 'uff' or 'why did you?' to Anas.",
+      facts: ["Uff: a word of annoyance", "Never 'why did you do that?'"],
+      source: hadith("bukhari", "6038", "Anas", "Sahih", "I served the Prophet ﷺ for ten years, and he never said 'uff' to me, nor 'why did you do this?'"),
+      difficulty: 2,
+      questions: [
+        { q: "How long did Anas serve the Prophet ﷺ?", a: "Ten years", wrong: ["One year", "Three years", "Forty years"], why: "Anas said ten years." },
+        { q: "What did the Prophet ﷺ never say to him?", a: "Uff", wrong: ["Salam", "Thank you", "Bismillah"], why: "Not even a small word of annoyance." },
+        { q: "What can we learn for those who help us?", a: "Be gentle and patient with them", wrong: ["Blame them for everything", "Never thank them", "Shout to be quick"], why: "This was his gentle way." }
+      ]
+    },
+    {
+      slug: "unays-errand",
+      title: "Unays, did you go?",
+      line: "Anas stopped by children playing, and he ﷺ only smiled.",
+      facts: ["He sent Anas on an errand", "Anas stopped by children playing", "He ﷺ held his neck from behind, smiling"],
+      source: hadith("muslim", "2310a", "Anas ibn Malik", "Sahih", "Anas: he ﷺ sent me on an errand. I said: by Allah I will not go, though in myself I meant to go. I went out and came upon children playing in the street. Then he ﷺ took hold of the back of my neck from behind. I looked at him and he was smiling. He said: Unays, did you go where I told you? I said: yes, I am going, O Messenger of Allah.", "I found him smiling"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Anas stop to do on his errand?", a: "Watch children playing", wrong: ["Buy dates", "Sleep in the shade", "Visit his mother"], why: "I came across children who were playing in the street." },
+        { q: "How did the Prophet ﷺ look when he found Anas?", a: "Smiling", wrong: ["Angry", "Tired", "Sad"], why: "As I looked toward him I found him smiling." },
+        { q: "What did he ﷺ ask the boy he found playing?", a: "Unays, did you go?", wrong: ["Why are you late?", "Who are your friends?", "Are you hungry?"], why: "Unays, did you go where I commanded you to go?" },
+        { q: "The Prophet ﷺ scolded Anas in front of the children.", tf: false, why: "He held his neck gently from behind, smiling, and asked if he had gone." }
+      ]
+    },
+    {
       slug: "secret",
       title: "Keeping a secret",
       line: "Anas kept the Prophet's ﷺ secret, even from his own mother.",
@@ -972,6 +2309,271 @@ const ANAS: DeepUnit = {
         { q: "What was Anas doing when the Prophet ﷺ sent him on an errand?", a: "Playing with friends", wrong: ["Sleeping", "Praying", "Eating"], why: "He was playing with other boys." },
         { q: "Whom did Anas refuse to tell the secret?", a: "His own mother", wrong: ["No one asked", "The Prophet ﷺ", "Abu Bakr"], why: "He kept it even from her." },
         { q: "What did his mother say about the secret?", a: "Never tell it to anyone", wrong: ["Tell me now", "Tell your friends", "Write it down"], why: "She taught him to keep trusts." }
+      ]
+    },
+    {
+      slug: "abu-umayr",
+      title: "Abu Umayr's little bird",
+      line: "He ﷺ joked with Anas's little brother about his bird.",
+      facts: ["The Prophet ﷺ mixed with the family", "Anas's younger brother was Abu Umayr", "An-nughayr: a small bird"],
+      source: hadith("bukhari", "6129", "Anas ibn Malik", "Sahih", "Anas: the Prophet ﷺ used to mix with us, so much that he would say to a younger brother of mine: O Abu Umayr, what did the nughayr do?", "he would say to a younger brother of mine"),
+      difficulty: 1,
+      questions: [
+        { q: "Whom did the Prophet ﷺ ask about the nughayr?", a: "Anas's younger brother", wrong: ["Anas's son", "Abu Talhah", "A boy of Makkah"], why: "He would say to a younger brother of mine: O Abu Umayr." },
+        { q: "What was the nughayr?", a: "A small bird", wrong: ["A toy sword", "A little goat", "A wooden horse"], why: "What did the nughayr, a kind of bird, do?" },
+        { q: "What did the Prophet ﷺ call Anas's little brother?", a: "Abu Umayr", wrong: ["Abu Hamzah", "Abu Bakr", "Abu Hurairah"], why: "O Abu Umayr, what did the nughayr do?" },
+        { q: "The Prophet ﷺ was kind and playful with children.", tf: true, why: "He used to mix with us and joke with Anas's little brother." }
+      ]
+    },
+    {
+      slug: "uhud-water",
+      title: "Water at Uhud",
+      line: "At Uhud, Anas saw Aishah and his mother carrying water.",
+      facts: ["Some people had moved back from the Prophet ﷺ", "Aishah and Umm Sulaym hurried with waterskins", "They poured water into people's mouths"],
+      source: hadith("bukhari", "2880", "Anas ibn Malik", "Sahih", "Anas: on the day of Uhud, when some people moved back from the Prophet ﷺ, I saw Aishah bint Abi Bakr and Umm Sulaym hurrying with their waterskins. They poured water into the people's mouths, then went back to fill them again.", "pour the water in the mouths of the people"),
+      difficulty: 2,
+      questions: [
+        { q: "Which two women did Anas see carrying water at Uhud?", a: "Aishah and Umm Sulaym", wrong: ["Hafsah and Zaynab", "Fatimah and Asma", "Umm Haram and Sawdah"], why: "I saw Aishah bint Abi Bakr and Umm Sulaym." },
+        { q: "What were Aishah and Umm Sulaym carrying at Uhud?", a: "Waterskins", wrong: ["Swords", "Arrows", "Bread"], why: "Hurrying with their water skins." },
+        { q: "What did the two women do with the water at Uhud?", a: "Poured it into people's mouths", wrong: ["Washed the horses", "Saved it for later", "Put out a fire"], why: "They would pour the water in the mouths of the people." },
+        { q: "They gave water once and then left the field.", tf: false, why: "They went back to fill the waterskins again and came back." }
+      ]
+    },
+    {
+      slug: "the-hijab",
+      title: "When the hijab came down",
+      line: "Anas knew best how the verses of the hijab came down.",
+      facts: ["It was at the wedding of Zaynab bint Jahsh", "Some guests stayed long after the meal", "He ﷺ drew a curtain between him and Anas"],
+      source: hadith("bukhari", "5166", "Anas ibn Malik", "Sahih", "Anas: I knew best of all people about the hijab when it came down. It came down when the Messenger of Allah ﷺ married Zaynab bint Jahsh. He invited people to a meal; some stayed long. He went out and I with him, then came back. When they had left, he drew a curtain between me and him, and the verses of the hijab came down.", "drew a curtain between me and him"),
+      difficulty: 3,
+      questions: [
+        { q: "At whose wedding did the verses of the hijab come down?", a: "Zaynab bint Jahsh", wrong: ["Aishah bint Abi Bakr", "Hafsah bint Umar", "Safiyyah bint Huyayy"], why: "It was revealed when he married Zaynab bint Jahsh." },
+        { q: "What did the Prophet ﷺ do once the guests had left?", a: "Drew a curtain between him and Anas", wrong: ["Closed the mosque", "Sent Anas home", "Asked for more food"], why: "The Prophet ﷺ drew a curtain between me and him." },
+        { q: "What did Anas say he knew best of all people?", a: "How the hijab came down", wrong: ["The battles of Badr", "The rules of zakat", "The house of Abu Bakr"], why: "I knew about the order of the hijab more than anyone." },
+        { q: "All the guests left right after eating.", tf: false, why: "A few stayed with the Prophet ﷺ for a long time." }
+      ]
+    },
+    {
+      slug: "two-ears",
+      title: "O you with two ears",
+      line: "The Prophet ﷺ joked with Anas: O you with two ears.",
+      facts: ["Dhul-udhunayn: the one with two ears", "Abu Usamah: he only meant it as a joke", "He ﷺ was kind and light with Anas"],
+      source: hadith("abudawud", "5002", "Anas ibn Malik", "Sahih", "Anas: the Prophet ﷺ called me: O you with the two ears.", "O you with the two ears"),
+      difficulty: 1,
+      questions: [
+        { q: "What did the Prophet ﷺ playfully call Anas?", a: "O you with two ears", wrong: ["O little lion", "O son of the desert", "O sleepy one"], why: "The Prophet ﷺ addressed me as: O you with the two ears." },
+        { q: "Ya dha al-udhunayn: what does it mean?", a: "O you with two ears", wrong: ["O you with two hands", "O you with two names", "O you with two homes"], source: siyar(3, 402, "Anas ibn Malik", "The Prophet ﷺ said to Anas: O you with two ears. Anas was present at the opening of Tustar and brought its ruler, al-Hurmuzan, to Umar; al-Hurmuzan became Muslim and his Islam was good.", "يا ذا الأذنين"), why: "He said to Anas: O you with two ears." },
+        { q: "The Prophet ﷺ said it to Anas as a joke.", tf: true, source: hadith("tirmidhi", "1992", "Anas ibn Malik", "Sahih", "He said: O possessor of two ears. Abu Usamah said: he only meant it as a joke.", "He only meant it as a joke"), why: "Abu Usamah said: he only meant it as a joke." }
+      ]
+    },
+    {
+      slug: "eight-campaigns",
+      title: "Eight campaigns",
+      line: "Anas went out on eight campaigns and pledged under the tree.",
+      facts: ["His son Musa counted eight campaigns", "He gave the pledge under the tree", "He stayed with the Prophet ﷺ from hijrah to death"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "أن أنسا غزا ثمان غزوات"),
+      difficulty: 2,
+      questions: [
+        { q: "How many campaigns did Anas go on, says his son Musa?", a: "Eight", wrong: ["Two", "Twenty", "Forty"], why: "Musa ibn Anas: Anas went on eight campaigns." },
+        { q: "Which pledge did Anas take part in?", a: "The pledge under the tree", wrong: ["The first Aqabah", "The pledge of women", "No pledge at all"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "وغزا معه غير مرة، وبايع تحت الشجرة"), why: "He went on campaigns with him more than once and pledged under the tree." },
+        { q: "Who reports the number of Anas's campaigns?", a: "His son Musa", wrong: ["Abu Hurairah", "His mother", "Umar"], why: "Musa ibn Anas: Anas went on eight campaigns." },
+        { q: "Anas stayed close to the Prophet ﷺ from the hijrah to his death.", tf: true, source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "ولازمه أكمل الملازمة منذ هاجر، وإلى أن مات"), why: "He kept with him from the hijrah until he died." }
+      ]
+    },
+    {
+      slug: "last-look",
+      title: "The last look",
+      line: "On his last Monday, he ﷺ lifted the curtain and smiled.",
+      facts: ["Abu Bakr was leading the prayer", "His face was like a page of the mushaf", "He ﷺ died that same day"],
+      source: hadith("bukhari", "680", "Anas ibn Malik", "Sahih", "Anas: Abu Bakr led the people in prayer in the Prophet's ﷺ last illness. On Monday, while they stood in rows, the Prophet ﷺ lifted the curtain of his room and looked at us. His face was like a page of the mushaf, and he smiled. He signalled us to finish our prayer, let the curtain fall, and died that same day.", "he smiled cheerfully"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was leading the prayer in the Prophet's ﷺ last illness?", a: "Abu Bakr", wrong: ["Umar", "Ali", "Bilal"], why: "Abu Bakr used to lead the people in prayer in his last illness." },
+        { q: "On which day did the Prophet ﷺ lift the curtain?", a: "Monday", wrong: ["Friday", "Thursday", "Saturday"], why: "Till it was Monday, when the people were in rows." },
+        { q: "What did the Prophet ﷺ do as he looked at the rows?", a: "Smiled", wrong: ["Wept", "Called Abu Bakr", "Gave a talk"], why: "He smiled cheerfully." },
+        { q: "The Prophet ﷺ died on the same day.", tf: true, why: "He let the curtain fall and died on that same day." }
+      ]
+    },
+    {
+      slug: "to-bahrain",
+      title: "Sent to Bahrain",
+      line: "Abu Bakr sent young Anas to collect zakat in Bahrain.",
+      facts: ["Abu Bakr worried he was young", "Umar: he is sharp and can write", "Abu Bakr wrote him the zakat letter"],
+      source: hadith("bukhari", "1454", "Anas ibn Malik", "Sahih", "Anas: when Abu Bakr sent me to Bahrain, he wrote this to me: these are the rules of zakat which the Messenger of Allah ﷺ made obligatory on the Muslims.", "he wrote to me the following"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Abu Bakr send Anas to collect zakat?", a: "Bahrain", wrong: ["Yemen", "Syria", "Egypt"], why: "When Abu Bakr sent me to Bahrain, he wrote to me." },
+        { q: "What did Abu Bakr give Anas for Bahrain?", a: "A written letter on zakat", wrong: ["An army", "A sword", "A ship"], why: "He wrote to me the rules of zakat." },
+        { q: "What did Umar say to convince Abu Bakr to send Anas?", a: "He is sharp and can write", wrong: ["He is rich", "He is strong", "He is from Quraysh"], source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: ابعثه، فإنه لبيب كاتب"), why: "Send him, for he is sharp and a writer." },
+        { q: "Abu Bakr first hesitated because Anas was young.", tf: true, source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "إني أردت أن أبعث هذا على البحرين، وهو فتى شاب"), why: "I wanted to send this one to Bahrain, and he is a young man." }
+      ]
+    },
+    {
+      slug: "pledge-first",
+      title: "The pledge first",
+      line: "Back from Bahrain, Anas gave Umar his pledge first.",
+      facts: ["Abu Bakr had died while Anas was away", "Umar asked for what he had brought", "Anas said: the pledge first"],
+      source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: يا أمير المؤمنين، البيعة أولا"),
+      difficulty: 3,
+      questions: [
+        { q: "When Anas came back, who had become caliph?", a: "Umar", wrong: ["Abu Bakr", "Uthman", "Ali"], why: "When Abu Bakr died, Anas came to Umar." },
+        { q: "Umar asked Anas for what he brought. Anas said first?", a: "The pledge first", wrong: ["Count it first", "Let me rest first", "Pay me first"], why: "O Commander of the Believers, the pledge first." },
+        { q: "What did Umar do when Anas asked for the pledge?", a: "Stretched out his hand", wrong: ["Refused it", "Sent him away", "Called the people"], why: "So he stretched out his hand." },
+        { q: "Anas gave the zakat before giving his pledge to Umar.", tf: false, why: "He said: the pledge first, and Umar stretched out his hand." }
+      ]
+    },
+    {
+      slug: "four-thousand",
+      title: "It is yours",
+      line: "Umar let Anas keep the camels: four thousand.",
+      facts: ["Anas brought riding camels from his work", "Umar said: the wealth is yours", "It came to four thousand"],
+      source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قال: وإن كان، فهو لك"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Umar ask if Anas had brought back?", a: "Riding camels", wrong: ["Gold coins", "Prisoners", "Books"], why: "Umar: Anas, did you bring us riding camels? I said: yes." },
+        { q: "What did Umar decide about the camels Anas brought?", a: "They are yours", wrong: ["Sell them", "Give them to the army", "Send them back"], why: "Bring them, and the wealth is yours." },
+        { q: "How much did Umar's gift to Anas come to?", a: "Four thousand", wrong: ["Four hundred", "Forty", "Forty thousand"], why: "And it was four thousand." },
+        { q: "Umar took it back when he heard it was a lot.", tf: false, why: "I said it is more than that. He said: even so, it is yours." }
+      ]
+    },
+    {
+      slug: "at-tustar",
+      title: "At Tustar",
+      line: "Anas brought al-Hurmuzan from Tustar to Umar.",
+      facts: ["Anas was present at the opening of Tustar", "Al-Hurmuzan was its ruler", "He became Muslim, and his Islam was good"],
+      source: siyar(3, 402, "Anas ibn Malik", "The Prophet ﷺ said to Anas: O you with two ears. Anas was present at the opening of Tustar and brought its ruler, al-Hurmuzan, to Umar; al-Hurmuzan became Muslim and his Islam was good.", "وقد شهد أنس فتح تستر، فقدم على عمر بصاحبها الهرمزان"),
+      difficulty: 3,
+      questions: [
+        { q: "Which city's opening did Anas witness?", a: "Tustar", wrong: ["Damascus", "Alexandria", "Makkah"], why: "Anas was present at the opening of Tustar." },
+        { q: "Whom did Anas bring from Tustar to Umar?", a: "Its ruler, al-Hurmuzan", wrong: ["Its judge", "Its poet", "Its treasurer"], why: "He brought its ruler al-Hurmuzan to Umar." },
+        { q: "What happened to al-Hurmuzan after meeting Umar?", a: "He became Muslim", wrong: ["He fled", "He went back to Persia", "He was sold"], why: "He became Muslim and his Islam was good." },
+        { q: "Al-Hurmuzan's Islam was good.", tf: true, why: "Fa-aslama wa hasuna islamuh: he became Muslim and did well." }
+      ]
+    },
+    {
+      slug: "jarir-served",
+      title: "Jarir served him",
+      line: "Jarir served Anas because of how the Ansar served the Prophet ﷺ.",
+      facts: ["Anas travelled with Jarir ibn Abdullah", "Jarir was older than Anas", "He vowed to serve any Ansari he travelled with"],
+      source: hadith("muslim", "2513", "Anas ibn Malik", "Sahih", "Anas: I set out on a journey with Jarir ibn Abdullah, and he served me. I said: do not. He said: I saw the Ansar do something for the Messenger of Allah ﷺ, and I swore that whenever I travel with one of the Ansar I will serve him.", "he used to serve me"),
+      difficulty: 3,
+      questions: [
+        { q: "Who served Anas on a journey?", a: "Jarir ibn Abdullah", wrong: ["Abu Musa", "Salman", "Bilal"], why: "I set out with Jarir ibn Abdullah and he used to serve me." },
+        { q: "Why did Jarir serve Anas?", a: "He saw how the Ansar served the Prophet ﷺ", wrong: ["Anas paid him", "Anas was ill", "Umar told him to"], why: "I saw the Ansar doing this with the Messenger of Allah ﷺ." },
+        { q: "Who was older, Jarir or Anas?", a: "Jarir", wrong: ["Anas", "They were the same age", "No one knows"], why: "Jarir was older than Anas." },
+        { q: "Anas told Jarir not to serve him.", tf: true, why: "I said to him: don't do that." }
+      ]
+    },
+    {
+      slug: "his-prayer",
+      title: "A prayer like his ﷺ",
+      line: "Abu Hurairah: no one's prayer was more like the Prophet's ﷺ.",
+      facts: ["Abu Hurairah praised the son of Umm Sulaym", "Anas ibn Sirin: best prayer at home and travel", "He stood long in prayer"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "ما رأيت أحدا أشبه بصلاة رسول الله -صلى الله عليه وسلم - من ابن أم سليم"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose prayer did Abu Hurairah find most like the Prophet's ﷺ?", a: "The son of Umm Sulaym", wrong: ["The son of Umar", "The son of Abbas", "The son of Mas'ud"], why: "No one prayed more like him ﷺ than the son of Umm Sulaym, Anas." },
+        { q: "Who said Anas had the best prayer at home and on journeys?", a: "Anas ibn Sirin", wrong: ["Abu Hurairah", "Umar", "Thabit"], source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "كان أنس بن مالك أحسن الناس صلاة في الحضر والسفر"), why: "Anas ibn Sirin: he had the best prayer, at home and on journeys." },
+        { q: "Ibn Umm Sulaym: whom did Abu Hurairah mean?", a: "Anas", wrong: ["Abu Talhah", "Al-Bara", "Abu Umayr"], why: "The son of Umm Sulaym, meaning Anas." },
+        { q: "Anas prayed well only at home, not on journeys.", tf: false, why: "He had the best prayer at home and on journeys." }
+      ]
+    },
+    {
+      slug: "rain-cloud",
+      title: "The cloud over his land",
+      line: "Anas prayed for his thirsty land, and a cloud rained on it.",
+      facts: ["It was in the summer", "Rain filled his water tank", "Adh-Dhahabi: a clear karamah, from two chains"],
+      source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "فثارت سحابة، وغشيت أرضه، ومطرت، حتى ملأت صهريجه"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the keeper of Anas's land tell him?", a: "Your land is thirsty", wrong: ["Your land was sold", "Your trees burned", "Your camels ran off"], source: siyar(3, 400, "Anas ibn Malik", "Abu al-Aliyah: Anas served him ten years and he made dua for him; he had a garden that gave fruit twice a year, with basil in it that smelled of musk. Musa ibn Anas: Anas went on eight campaigns. Abu Hurairah: I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym. Anas ibn Sirin: Anas had the best prayer of people, at home and on journeys. Thabit: the keeper of Anas's land came and said: your land is thirsty. Anas went out to the open land, prayed and made dua. A cloud rose, covered his land and rained until it filled his water tank, and that was in summer.", "جاء قيم أرض أنس، فقال: عطشت أرضوك"), why: "The keeper came and said: your land is thirsty." },
+        { q: "What did Anas do when told his land was dry?", a: "Prayed and made dua", wrong: ["Dug a new well", "Bought water", "Moved away"], why: "He went out to the open land, prayed and made dua." },
+        { q: "What did the rain fill on Anas's land?", a: "His water tank", wrong: ["The river", "The mosque", "The market wells"], why: "It rained until it filled his water tank." },
+        { q: "Adh-Dhahabi doubted the story of the cloud.", tf: false, source: siyar(3, 401, "Anas ibn Malik", "Adh-Dhahabi: this is a clear karamah, proven by two chains. Abu Bakr wanted to send Anas to Bahrain to collect zakat, and said: he is a young man. Umar said: send him, for he is sharp and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have. Anas said: O Commander of the Believers, the pledge first. Umar stretched out his hand. Umar told him to keep the riding camels he brought: it is yours. It was four thousand. Anas: I travelled with Jarir ibn Abdullah and he served me.", "قلت: هذه كرامة بينة ثبتت بإسنادين"), why: "He said: a clear karamah, proven by two chains." }
+      ]
+    },
+    {
+      slug: "both-qiblahs",
+      title: "Both qiblahs",
+      line: "Anas outlived everyone who prayed toward both qiblahs.",
+      facts: ["The first qiblah was Jerusalem", "Then the qiblah turned to the Kaaba", "Anas: none is left but me"],
+      source: hadith("bukhari", "4489", "Anas ibn Malik", "Sahih", "Anas: none remains of those who prayed toward both qiblahs, Jerusalem and Makkah, except me.", "None remains of those who prayed facing both Qiblas"),
+      difficulty: 2,
+      questions: [
+        { q: "Anas was the last left of those who prayed toward what?", a: "Both qiblahs", wrong: ["The Kaaba only", "Jerusalem only", "No qiblah"], why: "None remains of those who prayed facing both qiblas except me." },
+        { q: "Which two qiblahs did Anas pray toward?", a: "Jerusalem and the Kaaba", wrong: ["Ta'if and Makkah", "Quba and Madinah", "Yemen and Sham"], why: "Both qiblas, that is Jerusalem and Makkah." },
+        { q: "Ma baqiya ahad salla al-qiblatayn ghayri: who said it?", a: "Anas", wrong: ["Abu Bakr", "Bilal", "Abu Musa"], source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "ما بقي أحد صلى القبلتين غيري"), why: "Sulayman at-Taymi heard Anas say it." },
+        { q: "Anas prayed toward Jerusalem before the qiblah changed.", tf: true, why: "He was among those who prayed facing both qiblas." }
+      ]
+    },
+    {
+      slug: "my-beloved",
+      title: "Every night",
+      line: "Anas: there is no night but I see my beloved in it.",
+      facts: ["He said it in his old age", "Then he would weep", "Al-Muthanna ibn Sa'id heard it"],
+      source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "ما من ليلة إلا وأنا أرى فيها حبيبي"),
+      difficulty: 3,
+      questions: [
+        { q: "How often did Anas say he saw his beloved?", a: "Every night", wrong: ["Once a year", "Every Friday", "Only in Ramadan"], why: "There is no night but I see my beloved in it." },
+        { q: "What did Anas do after saying he saw his beloved?", a: "Wept", wrong: ["Laughed", "Slept", "Wrote it down"], why: "Then he would weep." },
+        { q: "Who heard Anas speak of seeing his beloved each night?", a: "Al-Muthanna ibn Sa'id", wrong: ["Abu Hurairah", "Umar", "Jarir"], why: "Al-Muthanna ibn Sa'id: I heard Anas say it." },
+        { q: "Anas loved the Prophet ﷺ deeply long after he died.", tf: true, why: "He saw his beloved every night, then wept." }
+      ]
+    },
+    {
+      slug: "speak-less",
+      title: "Whoever speaks too much",
+      line: "Asked for more hadith, Anas warned against speaking too much.",
+      facts: ["They asked: won't you tell us hadith?", "He said: my son", "Whoever speaks too much rambles"],
+      source: siyar(3, 403, "Anas ibn Malik", "Ibn Sirin and others describe Anas's turban and ring. Thumamah: the vineyard of Anas bore fruit twice a year. Sulayman at-Taymi: I heard Anas say: no one is left who prayed toward both qiblahs except me. Al-Muthanna: I heard Anas say: there is no night but I see my beloved in it, then he would weep. Someone said to Anas: won't you tell us hadith? He said: my son, whoever speaks too much rambles.", "يا بني، إنه من يكثر يهجر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Anas warn happens to one who speaks too much?", a: "He rambles", wrong: ["He gets rich", "He is loved", "He sleeps less"], why: "My son, whoever speaks too much rambles." },
+        { q: "What were the people asking Anas for?", a: "To tell them hadith", wrong: ["Money", "A house", "A wife"], why: "It was said to him: won't you tell us hadith?" },
+        { q: "How did Anas begin his answer?", a: "My son", wrong: ["My brother", "O people", "O Commander"], why: "He said: O my son, whoever speaks too much rambles." },
+        { q: "Anas was careful about narrating too much.", tf: true, why: "He warned that whoever speaks too much rambles." }
+      ]
+    },
+    {
+      slug: "tharid",
+      title: "A bowl for thirty",
+      line: "Too weak to fast, Anas fed thirty poor people.",
+      facts: ["He grew too old and weak to fast", "He made a big bowl of tharid", "He invited thirty poor people"],
+      source: siyar(3, 405, "Anas ibn Malik", "Ayyub: Anas became too weak to fast, so he made a large bowl of tharid, invited thirty poor people and fed them. Adh-Dhahabi: it is established that Anas was born ten years before the year of the hijrah.", "ضعف أنس عن الصوم، فصنع جفنة من ثريد، ودعا ثلاثين مسكينا، فأطعمهم"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Anas do when he was too weak to fast?", a: "Fed poor people", wrong: ["Fasted anyway", "Paid a soldier", "Gave nothing"], why: "He made a bowl of tharid and fed thirty poor people." },
+        { q: "How many poor people did Anas feed?", a: "Thirty", wrong: ["Three", "Seven", "Three hundred"], why: "He invited thirty poor people and fed them." },
+        { q: "What food did Anas make for the poor?", a: "Tharid", wrong: ["Dates only", "Milk", "Honey"], why: "He made a large bowl of tharid." },
+        { q: "Anas fed the poor because he was too weak to fast.", tf: true, why: "Anas became too weak to fast, so he fed them." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "2,286 hadith",
+      line: "Anas is one of the great narrators of hadith.",
+      facts: ["About two hundred people narrated from him", "His Musnad has 2,286 hadith", "Bukhari and Muslim agree on 180"],
+      source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "(مسنده) : ألفان ومائتان وستة وثمانون"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are in Anas's Musnad?", a: "2,286", wrong: ["286", "1,286", "3,286"], why: "His Musnad: two thousand two hundred and eighty-six." },
+        { q: "On how many of Anas's hadith do Bukhari and Muslim agree?", a: "180", wrong: ["18", "80", "1,800"], source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "اتفق له: البخاري، ومسلم على مائة وثمانين حديثا"), why: "Bukhari and Muslim agree on 180 hadith." },
+        { q: "About how many people narrated from Anas, per at-Tahdhib?", a: "About two hundred", wrong: ["About twenty", "About two thousand", "Only five"], source: siyar(3, 397, "Anas ibn Malik", "Adh-Dhahabi: the author of at-Tahdhib listed about two hundred people who narrated from Anas. Anas: the Messenger of Allah ﷺ came to Madinah when I was ten and died when I was twenty, and my mothers urged me to serve him. He went on campaigns with him more than once and gave the pledge under the tree.", "وقد سرد صاحب (التهذيب) نحو مائتي نفس من الرواة عن أنس"), why: "At-Tahdhib lists about two hundred narrators from Anas." },
+        { q: "Abu Bakr, Umar and Uthman are among those Anas narrated from.", tf: true, source: siyar(3, 396, "Anas ibn Malik", "The imam, the mufti, the reciter, the hadith scholar, the narrator of Islam: Abu Hamzah al-Ansari of the Khazraj and Banu an-Najjar, of Madinah, the servant of the Messenger of Allah ﷺ. He narrated much knowledge from the Prophet ﷺ, and from Abu Bakr, Umar, Uthman, Mu'adh, Abu Talhah, his mother Umm Sulaym bint Milhan and his maternal aunt Umm Haram.", "وعن: أبي بكر، وعمر، وعثمان، ومعاذ"), why: "He narrated from Abu Bakr, Umar, Uthman and Mu'adh." }
+      ]
+    },
+    {
+      slug: "his-end",
+      title: "A hundred and three years",
+      line: "Anas died in the year 93, at about one hundred and three.",
+      facts: ["He was born ten years before the hijrah", "He died in 93 on the most correct view", "His age then: one hundred and three"],
+      source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "وقال عدة - وهو الأصح -: مات سنة ثلاث وتسعين"),
+      difficulty: 3,
+      questions: [
+        { q: "When was Anas born, says adh-Dhahabi?", a: "Ten years before the hijrah", wrong: ["The year of the hijrah", "Ten years after the hijrah", "The year of Badr"], source: siyar(3, 405, "Anas ibn Malik", "Ayyub: Anas became too weak to fast, so he made a large bowl of tharid, invited thirty poor people and fed them. Adh-Dhahabi: it is established that Anas was born ten years before the year of the hijrah.", "قلت: ثبت مولد أنس قبل عام الهجرة بعشر سنين"), why: "Anas was born ten years before the year of the hijrah." },
+        { q: "In which year did Anas die, on the most correct view?", a: "The year 93", wrong: ["The year 40", "The year 60", "The year 120"], why: "Many said, and it is the most correct: he died in the year 93." },
+        { q: "How old was Anas when he died, on that view?", a: "One hundred and three", wrong: ["Sixty-three", "Eighty", "One hundred and twenty"], source: siyar(3, 406, "Anas ibn Malik", "The most correct view, held by many: Anas died in the year 93, so his age was one hundred and three. His hadith in his Musnad number 2,286. Bukhari and Muslim agree on 180 of them; Bukhari alone has 80 and Muslim alone 90.", "فيكون عمره على هذا: مائة وثلاث سنين"), why: "So his age on this view was one hundred and three years." },
+        { q: "Anas lived to more than a hundred years.", tf: true, why: "On the most correct view he died at one hundred and three." }
       ]
     }
   ]
