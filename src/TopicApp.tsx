@@ -294,7 +294,8 @@ import { addFamilyKid, buildFamilySnapshot, encodeFamilyCode, removeFamilyKid, s
 import { getFamilyId, loadFamilyKids, peekFamilyId, saveFamilyKids } from "./services/familyStorage";
 import { buildFamilyWeek, ownXpByDay } from "./services/familyWeek";
 import { shareApp } from "./services/shareApp";
-import { shareCertificateCard, shareRamadanCard } from "./services/shareCard";
+import { shareCertificateCard, shareLessonCard, shareRamadanCard } from "./services/shareCard";
+import { lessonShareCard, type LessonShareCard } from "./services/lessonShare";
 import { biggestFirst, buildCertificates, certificateProgress, earnedCertificateIds, recordCertificates, type CertificateProgress } from "./services/certificates";
 import { CertificatePop, CertificatesSheet } from "./ui/screens/Certificates";
 import { ALBUM_PICTURES, PictureAlbumSheet } from "./ui/screens/PictureAlbum";
@@ -454,6 +455,8 @@ type LessonCelebration = {
   surahComplete?: SurahComplete;
   /** A memorized part: in how many days it comes back for review. */
   nextReview?: number;
+  /** A finished lesson's share card (grown-ups only): the ayah or narration, or what was learned, with its source. */
+  share?: LessonShareCard;
 };
 
 interface AppState {
@@ -3092,16 +3095,20 @@ export default function TopicApp() {
     const nextUser = perfect ? { ...focusedUser, gems: focusedUser.gems + PERFECT_LESSON_DATES } : focusedUser;
     const asked = state.sessionCorrectCount + state.sessionMistakes;
 
+    const finishedTitle = getNodeTitle(state.activeSession.lesson.id, state.activeSession.lesson.title, currentLanguage);
+    const finishedLesson = localizeLessonContent(state.activeSession.lesson, currentLanguage);
     // LessonComplete plays the finish, streak and XP sounds itself, one after another.
     setLessonCompleteSummary({
-      title: getNodeTitle(state.activeSession.lesson.id, state.activeSession.lesson.title, currentLanguage),
+      title: finishedTitle,
+      // Children don't get a card to post publicly (kids mode, child accounts and the under-13 ages).
+      share: childLearner ? undefined : lessonShareCard(finishedLesson, finishedTitle, nextUser.streakDays),
       perfect,
       gemsReward: perfect ? PERFECT_LESSON_DATES : undefined,
       accuracy: asked ? Math.round((state.sessionCorrectCount / asked) * 100) : undefined,
       bestInARow: state.bestInARow,
       ...finishQuests(perfect, nextUser.totalXp - user.totalXp),
       ...collectLessonPictures(),
-      recap: lessonRecap(localizeLessonContent(state.activeSession.lesson, currentLanguage).challenges, state.missedChallengeIds),
+      recap: lessonRecap(finishedLesson.challenges, state.missedChallengeIds),
       // A replayed lesson earns nothing, so show what was actually added.
       xp: nextUser.totalXp - user.totalXp,
       streakExtended: didExtendStreak(user, nextUser),
@@ -4919,6 +4926,8 @@ export default function TopicApp() {
             finishedSets={lessonCompleteSummary.finishedSets}
             surahComplete={lessonCompleteSummary.surahComplete}
             nextReview={lessonCompleteSummary.nextReview}
+            share={lessonCompleteSummary.share}
+            onShare={(face) => shareLessonCard(face, lessonCompleteSummary.share?.title ?? lessonCompleteSummary.title)}
             mascotVariant={lessonMascot}
             accent={lessonAccent}
             nextTitle={lessonCompleteSummary.memorize ? undefined : nextLessonNode?.title}

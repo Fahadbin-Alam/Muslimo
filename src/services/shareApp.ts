@@ -60,3 +60,13 @@ export function certificateShareMessage(title: string, os?: string, iosLive?: bo
 export function shareCertificate(title: string) {
   return Share.share({ message: certificateShareMessage(title), title: "Muslimo" }).catch(() => undefined);
 }
+
+/** "📖 Today I learned: Salam for everyone, on Muslimo!" with the lesson share card's counted link (lessonShare.ts). */
+export function lessonShareMessage(title: string, link: string) {
+  return `${t("📖 Today I learned: {title}, on Muslimo!", { title })} ${t("Learn with me, one short lesson a day:")}\n${link}`;
+}
+
+/** The phone's share menu with a lesson share card's message. */
+export function shareLesson(title: string, link: string) {
+  return Share.share({ message: lessonShareMessage(title, link), title: "Muslimo" }).catch(() => undefined);
+}
