@@ -1,5 +1,6 @@
 import React from "react";
 import { Pressable, StyleSheet, Text, View } from "react-native";
+import { reportError } from "../services/analytics";
 
 /**
  * Catches an error while drawing the app, so a bug in one screen shows a friendly "try again" page instead of
@@ -17,6 +18,10 @@ export class CrashGuard extends React.Component<Props, State> {
 
   componentDidCatch(error: Error, info: React.ErrorInfo) {
     console.error("Muslimo caught a crash", error, info.componentStack);
+    // Anonymous crash report (no id, no account): see services/analytics.
+    const err = error instanceof Error ? error : new Error(String(error));
+    if (info.componentStack) err.stack = `${err.stack ?? ""}\n${info.componentStack}`;
+    reportError(err, { fatal: true, where: "screen" });
   }
 
   private retry = () => this.setState((state) => ({ error: undefined, tries: state.tries + 1 }));

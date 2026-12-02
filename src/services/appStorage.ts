@@ -43,7 +43,9 @@ const STORAGE_KEYS = [
   "sira-path-memorize-review",
   "sira-path-welcome-done",
   "sira-path-lite-motion",
-  "sira-path-rating-asks"
+  "sira-path-rating-asks",
+  "sira-path-analytics",
+  "sira-path-analytics-queue"
 ] as const;
 
 type StorageKey = (typeof STORAGE_KEYS)[number];
