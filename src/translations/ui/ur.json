@@ -1105,5 +1105,13 @@
   "Reviewing keeps them fresh. Skipping costs nothing.": "دہرانے سے یاد تازہ رہتی ہے۔ چھوڑنے سے کچھ نہیں جائے گا۔",
   "Review now": "ابھی دہراؤ",
   "Keep going with this lesson": "اسی سبق کو جاری رکھو",
-  "Skip and finish the lesson": "چھوڑ کر سبق مکمل کرو"
+  "Skip and finish the lesson": "چھوڑ کر سبق مکمل کرو",
+  "Reminder time": "یاد دہانی کا وقت",
+  "Morning": "صبح",
+  "Afternoon": "سہ پہر",
+  "Evening": "شام",
+  "Night": "رات",
+  "Your daily reminder comes at {time}.": "آپ کی روزانہ یاد دہانی {time} پر آئے گی۔",
+  "Around {time}, when you usually learn.": "تقریباً {time}، جب آپ عموماً سیکھتے ہیں۔",
+  "{time} for now. After a few days it moves to when you usually learn.": "فی الحال {time}۔ چند دن بعد یہ اس وقت پر آ جائے گی جب آپ عموماً سیکھتے ہیں۔"
 }

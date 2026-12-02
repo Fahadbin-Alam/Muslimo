@@ -1122,5 +1122,13 @@
   "Reviewing keeps them fresh. Skipping costs nothing.": "Mengulas membuatnya tetap ingat. Melewatinya tidak merugikan apa pun.",
   "Review now": "Ulas sekarang",
   "Keep going with this lesson": "Lanjutkan pelajaran ini",
-  "Skip and finish the lesson": "Lewati dan selesaikan pelajaran"
+  "Skip and finish the lesson": "Lewati dan selesaikan pelajaran",
+  "Reminder time": "Waktu pengingat",
+  "Morning": "Pagi",
+  "Afternoon": "Sore",
+  "Evening": "Petang",
+  "Night": "Malam",
+  "Your daily reminder comes at {time}.": "Pengingat harianmu datang pukul {time}.",
+  "Around {time}, when you usually learn.": "Sekitar pukul {time}, saat kamu biasa belajar.",
+  "{time} for now. After a few days it moves to when you usually learn.": "Pukul {time} untuk sekarang. Setelah beberapa hari, pindah ke waktu kamu biasa belajar."
 }

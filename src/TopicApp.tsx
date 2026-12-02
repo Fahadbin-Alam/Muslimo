@@ -174,6 +174,7 @@ import {
   scheduleIslamicReminderChecks
 } from "./services/islamicNotifications";
 import { onPrayerNudgeOpened, requestPrayerNudgePermission, schedulePrayerNudges } from "./services/prayerNudges";
+import { useReminderTimeChoice } from "./services/reminderTime";
 import { onAdhkarReminderOpened, requestAdhkarReminderPermission, scheduleAdhkarReminders } from "./services/adhkarReminders";
 import { adhkarDoneToday, adhkarRemindersOn, markAdhkarDone, saveAdhkarReminders } from "./services/adhkarProgress";
 import { adhkarTimeFor, type AdhkarTime } from "./data/adhkar";
@@ -976,6 +977,8 @@ export default function TopicApp() {
   }, []);
   // Prayer-time lessons belong to this phone (its city and notifications), not to the account.
   const [prayerPrefs, setPrayerPrefs] = useState<PrayerNudgePrefs>(loadPrayerNudgePrefs);
+  // The daily reminder's time (Settings); picking another one plans the reminders again.
+  const reminderTimeChoice = useReminderTimeChoice();
   // The daily adhkar sheet: which list it is open on (none when closed), the lists done today, and the reminders.
   const [adhkarOpen, setAdhkarOpen] = useState<AdhkarTime | null>(null);
   const [adhkarDone, setAdhkarDone] = useState<AdhkarTime[]>(() => adhkarDoneToday());
@@ -1414,7 +1417,8 @@ export default function TopicApp() {
     state.user?.reminderPreferences?.islamicReminders,
     state.user?.league?.weekStart,
     state.user?.league?.tier,
-    state.user?.league?.xp
+    state.user?.league?.xp,
+    reminderTimeChoice
   ]);
 
   // Prayer nudges skip the hour around a come-back reminder, so they are planned again whenever those are.
@@ -1430,7 +1434,8 @@ export default function TopicApp() {
     state.user?.reminderPreferences?.islamicReminders,
     state.user?.league?.weekStart,
     state.user?.league?.tier,
-    state.user?.league?.xp
+    state.user?.league?.xp,
+    reminderTimeChoice
   ]);
 
   // Tapping a prayer nudge opens the tiny lesson it promised.

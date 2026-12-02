@@ -1105,5 +1105,13 @@
   "Reviewing keeps them fresh. Skipping costs nothing.": "المراجعة تثبّت ما تعلمته، والتخطي لا يكلّفك شيئًا.",
   "Review now": "راجع الآن",
   "Keep going with this lesson": "تابع هذا الدرس",
-  "Skip and finish the lesson": "تخطَّ وأنهِ الدرس"
+  "Skip and finish the lesson": "تخطَّ وأنهِ الدرس",
+  "Reminder time": "وقت التذكير",
+  "Morning": "الصباح",
+  "Afternoon": "بعد الظهر",
+  "Evening": "المساء",
+  "Night": "الليل",
+  "Your daily reminder comes at {time}.": "يصلك تذكيرك اليومي الساعة {time}.",
+  "Around {time}, when you usually learn.": "نحو الساعة {time}، حين تتعلم عادةً.",
+  "{time} for now. After a few days it moves to when you usually learn.": "يصلك التذكير الساعة {time} مؤقتًا. وبعد أيام قليلة ينتقل إلى الوقت الذي تتعلم فيه عادةً."
 }

@@ -1105,5 +1105,13 @@
   "Reviewing keeps them fresh. Skipping costs nothing.": "রিভিউ করলে মনে থাকে। বাদ দিলে কিছুই হারাবে না।",
   "Review now": "এখন রিভিউ করো",
   "Keep going with this lesson": "এই পাঠই চালিয়ে যাও",
-  "Skip and finish the lesson": "বাদ দিয়ে পাঠ শেষ করো"
+  "Skip and finish the lesson": "বাদ দিয়ে পাঠ শেষ করো",
+  "Reminder time": "রিমাইন্ডারের সময়",
+  "Morning": "সকাল",
+  "Afternoon": "বিকেল",
+  "Evening": "সন্ধ্যা",
+  "Night": "রাত",
+  "Your daily reminder comes at {time}.": "তোমার দৈনিক রিমাইন্ডার আসবে {time}-এ।",
+  "Around {time}, when you usually learn.": "{time}-এর দিকে, যখন তুমি সাধারণত শেখো।",
+  "{time} for now. After a few days it moves to when you usually learn.": "আপাতত {time}। কয়েক দিন পর এটা সরে যাবে সেই সময়ে, যখন তুমি সাধারণত শেখো।"
 }

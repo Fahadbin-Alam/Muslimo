@@ -13,7 +13,7 @@ export interface ComebackMessage {
   body: string;
 }
 
-/** Whole days after the last lesson's day on which an evening reminder goes out. Day 1 is the streak one. */
+/** Whole days after the last lesson's day on which a daily reminder goes out (at the usual learning time). Day 1 is the streak one. */
 export const COMEBACK_DAYS = [1, 2, 3, 5, 7, 14, 30] as const;
 
 const STEP_FOR_DAY: Record<(typeof COMEBACK_DAYS)[number], ComebackStep> = {
@@ -34,7 +34,7 @@ const COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessa
     },
     streak: {
       title: "🔥 Your streak is getting nervous",
-      body: "It's not too late! One short lesson tonight keeps it alive."
+      body: "It's not too late! One short lesson today keeps it alive."
     },
     day2: {
       title: "🐪 As-salamu alaykum? Anyone there?",
@@ -68,7 +68,7 @@ const COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessa
     },
     streak: {
       title: "🔥 سلسلتك بدأت تقلق",
-      body: "لم يفت الأوان! درس قصير الليلة يحافظ عليها."
+      body: "لم يفت الأوان! درس قصير اليوم يحافظ عليها."
     },
     day2: {
       title: "🐪 السلام عليكم؟ هل من أحد هنا؟",
@@ -102,7 +102,7 @@ const COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessa
     },
     streak: {
       title: "🔥 তোমার স্ট্রিক ভয় পাচ্ছে",
-      body: "এখনও দেরি হয়নি! আজ রাতে একটা ছোট পাঠ করলেই স্ট্রিক বেঁচে যাবে।"
+      body: "এখনও দেরি হয়নি! আজ একটা ছোট পাঠ করলেই স্ট্রিক বেঁচে যাবে।"
     },
     day2: {
       title: "🐪 আসসালামু আলাইকুম? কেউ আছ?",
@@ -136,7 +136,7 @@ const COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessa
     },
     streak: {
       title: "🔥 آپ کی اسٹریک گھبرا رہی ہے",
-      body: "ابھی دیر نہیں ہوئی! آج رات ایک چھوٹا سبق اسے بچا لے گا۔"
+      body: "ابھی دیر نہیں ہوئی! آج ایک چھوٹا سبق اسے بچا لے گا۔"
     },
     day2: {
       title: "🐪 السلام علیکم؟ کوئی ہے؟",
@@ -174,7 +174,7 @@ const COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessa
 const ISLAMIC_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessage>>> = {
   en: {
     resume: { title: "🐪 Bismillah, let's finish the path!", body: "Your next circle is one tap away. Say Bismillah and go!" },
-    streak: { title: "🔥 A little good every day counts", body: "Allah loves good deeds done regularly, even small ones. One lesson tonight?" },
+    streak: { title: "🔥 A little good every day counts", body: "Allah loves good deeds done regularly, even small ones. One lesson today?" },
     day2: { title: "🐪 Your camel said Alhamdulillah... then looked for you", body: "Today is a great day to learn something new. Come back for one lesson!" },
     day3: { title: "🐪 Seeking knowledge is a path to Jannah", body: "And your camel is standing right on it. Come walk with us!" },
     day5: { title: "🐪 Smile, it's sadaqah! 😊", body: "Now come back and learn something to smile about." },
@@ -184,7 +184,7 @@ const ISLAMIC_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comeb
   },
   ar: {
     resume: { title: "🐪 بسم الله، لنكمل الطريق!", body: "دائرتك التالية على بُعد لمسة. قل بسم الله وانطلق!" },
-    streak: { title: "🔥 القليل من الخير كل يوم له قيمة", body: "«أحبّ الأعمال إلى الله أدومها وإن قلّ». درس واحد الليلة؟" },
+    streak: { title: "🔥 القليل من الخير كل يوم له قيمة", body: "«أحبّ الأعمال إلى الله أدومها وإن قلّ». درس واحد اليوم؟" },
     day2: { title: "🐪 جملك قال الحمد لله... ثم بحث عنك", body: "اليوم يوم رائع لتتعلم شيئًا جديدًا. عد لدرس واحد!" },
     day3: { title: "🐪 طلب العلم طريق إلى الجنة", body: "وجملك واقف عليه الآن. تعال وامشِ معنا!" },
     day5: { title: "🐪 ابتسم، فالابتسامة صدقة 😊", body: "والآن عد وتعلّم شيئًا يجعلك تبتسم." },
@@ -194,7 +194,7 @@ const ISLAMIC_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comeb
   },
   bn: {
     resume: { title: "🐪 বিসমিল্লাহ, চলো পথটা শেষ করি!", body: "পরের সার্কেল মাত্র এক ট্যাপ দূরে। বিসমিল্লাহ বলে শুরু করো!" },
-    streak: { title: "🔥 প্রতিদিন একটু ভালো কাজও অনেক", body: "আল্লাহ নিয়মিত ভালো কাজ ভালোবাসেন, ছোট হলেও। আজ রাতে একটা পাঠ?" },
+    streak: { title: "🔥 প্রতিদিন একটু ভালো কাজও অনেক", body: "আল্লাহ নিয়মিত ভালো কাজ ভালোবাসেন, ছোট হলেও। আজ একটা পাঠ?" },
     day2: { title: "🐪 উট আলহামদুলিল্লাহ বলল... তারপর তোমাকে খুঁজল", body: "নতুন কিছু শেখার জন্য আজ দারুণ দিন। একটা পাঠের জন্য ফিরে এসো!" },
     day3: { title: "🐪 জ্ঞান খোঁজা জান্নাতের পথ", body: "আর তোমার উট সেই পথেই দাঁড়িয়ে আছে। এসো, একসাথে হাঁটি!" },
     day5: { title: "🐪 হাসো, হাসিও সদকা 😊", body: "এখন ফিরে এসে হাসার মতো কিছু শিখে নাও।" },
@@ -204,7 +204,7 @@ const ISLAMIC_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comeb
   },
   ur: {
     resume: { title: "🐪 بسم اللہ، آئیں راستہ مکمل کریں!", body: "اگلا دائرہ بس ایک ٹیپ دور ہے۔ بسم اللہ پڑھیں اور چل پڑیں!" },
-    streak: { title: "🔥 روز تھوڑی سی نیکی بھی بہت ہے", body: "اللہ کو وہ نیک عمل پسند ہے جو ہمیشہ کیا جائے، چاہے تھوڑا ہو۔ آج رات ایک سبق؟" },
+    streak: { title: "🔥 روز تھوڑی سی نیکی بھی بہت ہے", body: "اللہ کو وہ نیک عمل پسند ہے جو ہمیشہ کیا جائے، چاہے تھوڑا ہو۔ آج ایک سبق؟" },
     day2: { title: "🐪 آپ کے اونٹ نے الحمدللہ کہا... پھر آپ کو ڈھونڈا", body: "کچھ نیا سیکھنے کے لیے آج بہترین دن ہے۔ ایک سبق کے لیے واپس آئیں!" },
     day3: { title: "🐪 علم کی تلاش جنت کا راستہ ہے", body: "اور آپ کا اونٹ اسی راستے پر کھڑا ہے۔ آئیں، ساتھ چلیں!" },
     day5: { title: "🐪 مسکرائیں، مسکراہٹ بھی صدقہ ہے 😊", body: "اب واپس آئیں اور کچھ ایسا سیکھیں جس پر مسکرا سکیں۔" },
@@ -219,7 +219,7 @@ const ISLAMIC_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comeb
 const SILLY_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, ComebackMessage>>> = {
   en: {
     resume: { title: "🐪 Your lesson is sitting all alone", body: "It keeps asking where you went. Come finish it, it's really short!" },
-    streak: { title: "🔥 Breaking news: your streak wants a snack", body: "It only eats lessons. One small one tonight will do!" },
+    streak: { title: "🔥 Breaking news: your streak wants a snack", body: "It only eats lessons. One small one today will do!" },
     day2: { title: "🐪 Your camel tried learning without you", body: "It answered \"banana\" to every question. Please help!" },
     day3: { title: "🌴 Even the palm trees are asking about you", body: "Your camel told them you'd be back today. Prove it right!" },
     day5: { title: "🐪 Your camel is practicing its sad face", body: "It's getting really good at it. One lesson turns it back into a smile!" },
@@ -229,7 +229,7 @@ const SILLY_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comebac
   },
   ar: {
     resume: { title: "🐪 درسك جالس وحده", body: "يسأل باستمرار أين ذهبت. تعال وأكمله، إنه قصير جدًا!" },
-    streak: { title: "🔥 خبر عاجل: سلسلتك جائعة", body: "إنها لا تأكل إلا الدروس. درس صغير الليلة يكفي!" },
+    streak: { title: "🔥 خبر عاجل: سلسلتك جائعة", body: "إنها لا تأكل إلا الدروس. درس صغير اليوم يكفي!" },
     day2: { title: "🐪 جملك حاول التعلّم من دونك", body: "أجاب «موزة» عن كل سؤال. أرجوك ساعده!" },
     day3: { title: "🌴 حتى النخيل يسأل عنك", body: "جملك أخبرها أنك ستعود اليوم. أثبت أنه على حق!" },
     day5: { title: "🐪 جملك يتدرّب على وجهه الحزين", body: "صار بارعًا فيه جدًا. درس واحد يعيد إليه ابتسامته!" },
@@ -239,7 +239,7 @@ const SILLY_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comebac
   },
   bn: {
     resume: { title: "🐪 তোমার পাঠটা একা বসে আছে", body: "বারবার জিজ্ঞেস করছে তুমি কোথায় গেলে। এসে শেষ করো, খুব ছোট!" },
-    streak: { title: "🔥 ব্রেকিং নিউজ: তোমার স্ট্রিকের খিদে পেয়েছে", body: "সে শুধু পাঠ খায়। আজ রাতে একটা ছোট পাঠ হলেই চলবে!" },
+    streak: { title: "🔥 ব্রেকিং নিউজ: তোমার স্ট্রিকের খিদে পেয়েছে", body: "সে শুধু পাঠ খায়। আজ একটা ছোট পাঠ হলেই চলবে!" },
     day2: { title: "🐪 তোমার উট তোমাকে ছাড়া শিখতে চেষ্টা করেছে", body: "সব প্রশ্নের উত্তর দিয়েছে \"কলা\"। প্লিজ সাহায্য করো!" },
     day3: { title: "🌴 খেজুর গাছগুলোও তোমার খোঁজ নিচ্ছে", body: "উট ওদের বলেছে তুমি আজ ফিরবে। প্রমাণ করো সে ঠিক!" },
     day5: { title: "🐪 তোমার উট মন খারাপের মুখ অনুশীলন করছে", body: "সে এতে খুব পাকা হয়ে গেছে। একটা পাঠেই আবার হাসি ফিরবে!" },
@@ -249,7 +249,7 @@ const SILLY_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comebac
   },
   ur: {
     resume: { title: "🐪 آپ کا سبق اکیلا بیٹھا ہے", body: "بار بار پوچھ رہا ہے کہ آپ کہاں گئے۔ آئیں اسے مکمل کریں، بہت چھوٹا ہے!" },
-    streak: { title: "🔥 تازہ خبر: آپ کی اسٹریک کو بھوک لگی ہے", body: "یہ صرف سبق کھاتی ہے۔ آج رات ایک چھوٹا سبق کافی ہے!" },
+    streak: { title: "🔥 تازہ خبر: آپ کی اسٹریک کو بھوک لگی ہے", body: "یہ صرف سبق کھاتی ہے۔ آج ایک چھوٹا سبق کافی ہے!" },
     day2: { title: "🐪 آپ کے اونٹ نے آپ کے بغیر سیکھنے کی کوشش کی", body: "اس نے ہر سوال کا جواب \"کیلا\" دیا۔ براہِ کرم مدد کریں!" },
     day3: { title: "🌴 کھجور کے درخت بھی آپ کا پوچھ رہے ہیں", body: "اونٹ نے انہیں بتایا کہ آپ آج آئیں گے۔ اسے سچا ثابت کریں!" },
     day5: { title: "🐪 آپ کا اونٹ اداس چہرہ بنانے کی مشق کر رہا ہے", body: "وہ اس میں ماہر ہو گیا ہے۔ ایک سبق اس کی مسکراہٹ واپس لے آئے گا!" },
@@ -264,23 +264,23 @@ const SILLY_COPY: Partial<Record<SupportedLanguage, Record<ComebackStep, Comebac
 const STREAK_COUNT_COPY: Partial<Record<SupportedLanguage, { title: string; body: string; freezeBody: string }>> = {
   en: {
     title: "🔥 Your {count}-day streak is sweating",
-    body: "One short lesson tonight keeps all {count} days safe. You've got this!",
-    freezeBody: "A streak freeze is standing by, but who needs it? One quick lesson tonight!"
+    body: "One short lesson today keeps all {count} days safe. You've got this!",
+    freezeBody: "A streak freeze is standing by, but who needs it? One quick lesson today!"
   },
   ar: {
     title: "🔥 سلسلتك وصلت إلى {count} وهي قلقة الآن",
-    body: "درس قصير الليلة يحفظ كل أيامك. أنت قادر!",
-    freezeBody: "تجميد السلسلة جاهز، لكن من يحتاجه؟ درس سريع الليلة!"
+    body: "درس قصير اليوم يحفظ كل أيامك. أنت قادر!",
+    freezeBody: "تجميد السلسلة جاهز، لكن من يحتاجه؟ درس سريع اليوم!"
   },
   bn: {
     title: "🔥 তোমার {count} দিনের স্ট্রিক ঘামছে",
-    body: "আজ রাতে একটা ছোট পাঠে সব {count} দিন নিরাপদ। তুমি পারবে!",
-    freezeBody: "স্ট্রিক ফ্রিজ তৈরি আছে, কিন্তু দরকার কী? আজ রাতে একটা ছোট পাঠ!"
+    body: "আজ একটা ছোট পাঠে সব {count} দিন নিরাপদ। তুমি পারবে!",
+    freezeBody: "স্ট্রিক ফ্রিজ তৈরি আছে, কিন্তু দরকার কী? আজ একটা ছোট পাঠ!"
   },
   ur: {
     title: "🔥 آپ کی {count} دن کی اسٹریک کو پسینہ آ رہا ہے",
-    body: "آج رات ایک چھوٹا سبق تمام {count} دن محفوظ رکھے گا۔ آپ کر سکتے ہیں!",
-    freezeBody: "اسٹریک فریز تیار ہے، مگر اس کی ضرورت کیا؟ آج رات ایک جلدی سبق!"
+    body: "آج ایک چھوٹا سبق تمام {count} دن محفوظ رکھے گا۔ آپ کر سکتے ہیں!",
+    freezeBody: "اسٹریک فریز تیار ہے، مگر اس کی ضرورت کیا؟ آج ایک جلدی سبق!"
   }
 };
 
@@ -351,7 +351,7 @@ export function comebackMessage(language: SupportedLanguage, step: ComebackStep,
   return (table[language] ?? table.en!)[step];
 }
 
-/** The step for an evening reminder `daysAway` calendar days after the last lesson, if one goes out that day. */
+/** The step for a daily reminder `daysAway` calendar days after the last lesson, if one goes out that day. */
 export function stepForDay(daysAway: number): ComebackStep | undefined {
   return STEP_FOR_DAY[daysAway as (typeof COMEBACK_DAYS)[number]];
 }

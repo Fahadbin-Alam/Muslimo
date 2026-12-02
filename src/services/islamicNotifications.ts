@@ -8,6 +8,7 @@ import {
   loadReminderHistory,
   saveReminderHistory
 } from "./reminderContent";
+import { currentReminderMinute, getReminderTimeChoice, hasLearnedReminderTime, lastLessonTime } from "./reminderTime";
 
 // Web reminders use the browser Notification API while the tab is open.
 // Android and iOS use islamicNotifications.native.ts instead.
@@ -54,7 +55,7 @@ export async function maybeSendIslamicReminder(user: UserProfile, language: Supp
     if (reminders?.islamicReminders !== false && Date.now() - lastLearningAt >= RESUME_REMINDER_AFTER_MS && history.lastResumeReminderDate !== today) {
       step = "resume";
     }
-  } else {
+  } else if (!waitingForReminderTime(user)) {
     const latest = latestStepForDays(daysAway);
     const wanted = latest === "streak" ? reminders?.streakReminders !== false : reminders?.islamicReminders !== false;
     const sentToday = latest === "streak" ? history.lastStreakReminderDate === today : history.lastResumeReminderDate === today;
@@ -145,6 +146,17 @@ export async function sendAccountabilityNotification(title: string, body: string
   } catch {
     // Keep accountability available even if browser notifications are not supported.
   }
+}
+
+// On a day away, wait for the learner's usual learning time (or the time they picked). Until there is
+// one, the reminder shows whenever the tab is open but hidden, as before.
+function waitingForReminderTime(user: UserProfile) {
+  const minute = currentReminderMinute(lastLessonTime(user));
+  if (getReminderTimeChoice() === "auto" && !hasLearnedReminderTime()) {
+    return false;
+  }
+  const now = new Date();
+  return now.getHours() * 60 + now.getMinutes() < minute;
 }
 
 function ensurePermission(alreadyAsked: boolean) {
