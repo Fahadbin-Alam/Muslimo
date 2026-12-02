@@ -2,11 +2,12 @@ import { getStoredItem, setStoredItem } from "./appStorage";
 import { openStoreReview } from "./storeReview";
 
 // Asks a learner who is enjoying the app to rate it, with Google's and Apple's own rating box (never our own screen).
-// It asks only at a good moment: back from a lesson done well, a few days into a streak, with no ad or plans offer on
-// that lesson. Never in kids mode. At most three times ever, and at least 60 days apart. The stores add their own
+// It asks only at a good moment: back on the path from a lesson done well, on a streak of 2+ days, with no ad or plans
+// offer on that lesson (a good lesson followed by CONTINUE waits for the next return to the path, so the box never
+// opens over a lesson). Never in kids mode. At most three times ever, and at least 60 days apart. The stores add their own
 // limits on top and may show nothing at all, so the app never says a box is coming.
 
-export const RATING_MIN_STREAK = 3;
+export const RATING_MIN_STREAK = 2;
 export const RATING_MIN_LESSONS = 5;
 export const RATING_MIN_ACCURACY = 80;
 export const RATING_MAX_ASKS = 3;

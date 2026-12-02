@@ -294,7 +294,7 @@ import { recordStoryRead } from "./services/stories";
 import { addFamilyKid, buildFamilySnapshot, encodeFamilyCode, removeFamilyKid, snapshotFromLinkedKid, type FamilyKid, type LearningLabel } from "./services/familyCode";
 import { getFamilyId, loadFamilyKids, peekFamilyId, saveFamilyKids } from "./services/familyStorage";
 import { buildFamilyWeek, ownXpByDay } from "./services/familyWeek";
-import { shareApp } from "./services/shareApp";
+import { IOS_APP_LIVE, shareApp } from "./services/shareApp";
 import { shareCertificateCard, shareRamadanCard } from "./services/shareCard";
 import { biggestFirst, buildCertificates, certificateProgress, earnedCertificateIds, recordCertificates, type CertificateProgress } from "./services/certificates";
 import { CertificatePop, CertificatesSheet } from "./ui/screens/Certificates";
@@ -304,7 +304,7 @@ import { SprintSheet, type SprintFinish } from "./ui/screens/SprintSheet";
 import { canSprint, sprintCards, useSprintRecord } from "./services/swipeSprint";
 import { addToAlbum, albumPictureIds, useAlbum } from "./services/pictureAlbum";
 import { setsFinishedBy, type AlbumSet } from "./data/albumSets";
-import { isUpdateAvailable, openStore } from "./services/appUpdate";
+import { isUpdateAvailable, openRatingPage, openStore } from "./services/appUpdate";
 import { maybeAskForRating } from "./services/ratingPrompt";
 import { ensureLanguage, isLanguageReady } from "./translations";
 import { attemptOrder, ExerciseView, LearnCard, LessonComplete, LessonScreen, OrderGame, HarderSheet, QuitSheet, QuizComplete, ReviewChoiceSheet, isPlayablePractice, lessonStars } from "./ui/lesson";
@@ -1103,6 +1103,9 @@ export default function TopicApp() {
   const lastFullScreenAdAtRef = useRef(0);
   // A lesson with no ad and no plans offer after it may ask for a rating on the way out (services/ratingPrompt).
   const ratingMomentRef = useRef(false);
+  // A good moment met by CONTINUE: the box never opens over the next lesson, so it waits for the learner's next
+  // return to the path from a finished lesson.
+  const ratingOwedRef = useRef(false);
   // Everyone picks an age once, at the start. The answer stays on this device: it sets how hard lessons are for young
   // learners (lessonForAge) and, on phones, which ads may show.
   const needsAgeCheck = Platform.OS !== "web" && monetizationMode !== "disabled";
@@ -3311,8 +3314,9 @@ export default function TopicApp() {
   function leaveLessonComplete(next?: LearningNodeView) {
     const finished = lessonCompleteSummary;
     setLessonCompleteSummary(undefined);
-    const ratingMoment = ratingMomentRef.current;
+    const ratingMoment = ratingMomentRef.current || ratingOwedRef.current;
     ratingMomentRef.current = false;
+    ratingOwedRef.current = false;
 
     if (planOfferDueRef.current) {
       planOfferDueRef.current = false;
@@ -3321,14 +3325,16 @@ export default function TopicApp() {
       return;
     }
 
-    if (ratingMoment && state.user && finished && !finished.memorize) {
+    // CONTINUE into the next lesson: never open the box over it. Keep the moment for the way back to the path.
+    if (ratingMoment && next) ratingOwedRef.current = true;
+    if (ratingMoment && !next && state.user && finished && !finished.memorize) {
       const moment = {
         streakDays: state.user.streakDays,
         lessonsDone: state.user.completedLessonIds.length,
         accuracy: finished.accuracy,
         kidsMode
       };
-      // After the screen has changed, so the box opens over the path or the next lesson, not over the card.
+      // After the screen has changed, so the box opens over the path, not over the card.
       setTimeout(() => void maybeAskForRating(moment), 800);
     }
 
@@ -5083,6 +5089,7 @@ export default function TopicApp() {
             onOpenSettings={openSettingsModal}
             onOpenFamily={openFamily}
             onShareApp={() => void shareApp(invite?.code, invite?.rewardDates)}
+            onRateApp={Platform.OS === "android" || (Platform.OS === "ios" && IOS_APP_LIVE) ? () => void openRatingPage() : undefined}
             certificateCount={earnedCertificates.length}
             onOpenCertificates={() => setCertificatesSheetVisible(true)}
             onOpenAlbum={() => setAlbumVisible(true)}
