@@ -71,3 +71,10 @@ export function openStore(os: string = Platform.OS) {
   const url = os === "ios" ? "itms-apps://apps.apple.com/app/id6828072104" : "market://details?id=com.islamiclearning.muslimo";
   return Linking.openURL(url).catch(() => Linking.openURL(storeUrl(os)).catch(() => undefined));
 }
+
+/** The Me tab's Rate Muslimo row: the store page, opened on the write-a-review box where the store has one. */
+export function openRatingPage(os: string = Platform.OS) {
+  const url = os === "ios" ? "itms-apps://apps.apple.com/app/id6828072104?action=write-review" : "market://details?id=com.islamiclearning.muslimo";
+  const web = os === "ios" ? `${APP_STORE_URL}?action=write-review` : PLAY_STORE_URL;
+  return Linking.openURL(url).catch(() => Linking.openURL(web).catch(() => undefined));
+}

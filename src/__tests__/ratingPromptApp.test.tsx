@@ -96,6 +96,25 @@ describe("the rating box in the app", () => {
     expect(JSON.parse(getStoredItem("sira-path-rating-asks") ?? "[]")).toHaveLength(1);
   });
 
+  it("never opens over the next lesson: after CONTINUE it waits for the way back to the path", async () => {
+    seed({});
+    await render(<TopicApp />);
+    await screen.findByTestId("learn-path-foundation");
+    await playNextLessonRight();
+    const next = learningApi.getPathNodes(savedUser()).find((item) => item.topicId === "foundation" && item.status !== "locked" && item.status !== "completed") as LearningNodeView;
+    const session = await learningApi.getLessonSession(next.firstLessonId, savedUser());
+    await leaveComplete("complete-continue");
+    await act(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 1200));
+    });
+    expect(mockOpenStoreReview).not.toHaveBeenCalled();
+    await finishLessonRight(session.lesson.challenges);
+    expect(await screen.findByTestId("lesson-complete")).toBeTruthy();
+    expect(mockOpenStoreReview).not.toHaveBeenCalled();
+    await leaveComplete("complete-back");
+    await waitFor(() => expect(mockOpenStoreReview).toHaveBeenCalledTimes(1), { timeout: 3000 });
+  });
+
   it("does not open for a learner just starting out", async () => {
     seed({ streakDays: 0, lastStreakDate: undefined, completedLessonIds: [] });
     await render(<TopicApp />);
