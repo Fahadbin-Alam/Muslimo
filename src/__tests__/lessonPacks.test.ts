@@ -1,8 +1,9 @@
 import fs from "fs";
 import os from "os";
 import path from "path";
-import { BATTLE_LESSONS, COURSE, LESSONS_BY_ID } from "../data/courseBuild";
-import { battleLessons, lessonsFromPacks, packCourse, type LessonIndex, type LessonPack } from "../data/lessonPacks";
+import { COURSE, LESSONS_BY_ID } from "../data/courseBuild";
+import { battleLessons, lessonsFromPacks, packCourse, packKeyOf, type LessonIndex, type LessonPack } from "../data/lessonPacks";
+import type { BundledContent, ContentManifest } from "../data/contentManifest";
 import { battleCandidatesFrom } from "../services/battleQuestions";
 import { withTiers, writeLessonPacks } from "../../scripts/lesson-packs/write";
 import { storyPlans } from "../data/storyBuild";
@@ -27,20 +28,51 @@ describe("lesson packs", () => {
 
   beforeAll(() => {
     dir = fs.mkdtempSync(path.join(os.tmpdir(), "lesson-packs-"));
-    writeLessonPacks(path.join(dir, "generated"));
+    writeLessonPacks(path.join(dir, "generated"), { content: path.join(dir, "content") });
   });
   afterAll(() => fs.rmSync(dir, { recursive: true, force: true }));
 
-  test("the written files hold the same index and packs", () => {
+  test("the written files hold the same index, and every unit inside the app or on the website", () => {
     const written = require(path.join(dir, "generated", "lessonIndex.js")) as LessonIndex;
-    expect(written).toEqual(plain(index));
-    const files = require(path.join(dir, "generated", "packs.js")) as Array<() => () => LessonPack>;
-    expect(files).toHaveLength(packs.length);
-    packs.forEach((pack, number) => expect(files[number]()()).toEqual(plain(pack)));
+    expect(written).toEqual(plain({ ...index, battle: [] }));
+    const bundled = require(path.join(dir, "generated", "bundled.js")) as BundledContent;
+    const manifest = require(path.join(dir, "generated", "manifest.js")) as ContentManifest;
+    for (const [key, pack] of Object.entries(packs)) {
+      const inApp = bundled.packs[key];
+      const file = manifest.units[key]?.en;
+      expect(Boolean(inApp) !== Boolean(file)).toBe(true);
+      const read = inApp ? inApp() : JSON.parse(fs.readFileSync(path.join(dir, "content", "c", `${file![0]}.json`), "utf8"));
+      expect(read).toEqual(plain(pack));
+      if (file) expect(fs.statSync(path.join(dir, "content", "c", `${file[0]}.json`)).size).toBe(file[1]);
+    }
+    // Each topic's first unit ships inside the app.
+    for (const section of COURSE.sections) expect(bundled.packs[packKeyOf(section.nodes[0].branchId)]).toBeDefined();
+    expect(Object.keys(bundled.packs).length).toBeLessThan(Object.keys(packs).length / 5);
+  });
+
+  test("every translated line is in the language file or in each unit that has it", () => {
+    const manifest = require(path.join(dir, "generated", "manifest.js")) as ContentManifest;
+    const bundled = require(path.join(dir, "generated", "bundled.js")) as BundledContent;
+    for (const language of ["bn", "ur", "ar"]) {
+      const full = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "translations", "content", `${language}.json`), "utf8")) as Record<string, string>;
+      const core = JSON.parse(fs.readFileSync(path.join(dir, "generated", "languages", `${language}.json`), "utf8")) as Record<string, string>;
+      expect(Object.keys(core).length).toBeLessThan(Object.keys(full).length * 0.7);
+      for (const [key, pack] of Object.entries(packs)) {
+        const inApp = bundled.slices[language]?.[key];
+        const file = manifest.units[key]?.[language];
+        const slice: Record<string, string> = inApp ? inApp() : file ? JSON.parse(fs.readFileSync(path.join(dir, "content", "c", `${file[0]}.json`), "utf8")) : {};
+        const strings = new Set<string>();
+        JSON.stringify(pack, (_key, value) => {
+          if (typeof value === "string") strings.add(value.trim());
+          return value;
+        });
+        for (const text of strings) if (full[text] !== undefined) expect(core[text] ?? slice[text]).toBe(full[text]);
+      }
+    }
   });
 
   test("every lesson and question comes back the same, in the same order", () => {
-    const loaded = lessonsFromPacks(plain(index), (number) => plain(packs[number]));
+    const loaded = lessonsFromPacks(plain(index), (key) => plain(packs[key]));
     expect(Object.keys(loaded.lessons)).toEqual(Object.keys(LESSONS_BY_ID));
     for (const id of Object.keys(LESSONS_BY_ID)) {
       expect(withoutTiers(loaded.lessons[id])).toEqual(plain(LESSONS_BY_ID[id]));
@@ -49,10 +81,10 @@ describe("lesson packs", () => {
   });
 
   test("packs are opened only when a lesson's questions are asked for, and a few are kept", () => {
-    const opened: number[] = [];
-    const loaded = lessonsFromPacks(plain(index), (number) => {
-      opened.push(number);
-      return plain(packs[number]);
+    const opened: string[] = [];
+    const loaded = lessonsFromPacks(plain(index), (key) => {
+      opened.push(key);
+      return plain(packs[key]);
     }, 2);
     const ids = Object.keys(LESSONS_BY_ID);
     // Reading the course and the lesson pages opens nothing.
@@ -71,20 +103,29 @@ describe("lesson packs", () => {
     expect(opened.length).toBeLessThanOrEqual(4);
   });
 
-  test("a unit's lessons share a pack", () => {
+  test("a unit's lessons share its pack", () => {
     for (const section of COURSE.sections) {
       for (const node of section.nodes) {
         const used = new Set(node.lessonIds.filter((id) => LESSONS_BY_ID[id]).map((id) => index.packOf[id]));
-        expect(used.size).toBeLessThanOrEqual(2);
+        expect(used.size).toBeLessThanOrEqual(1);
       }
     }
-    expect(packs.length).toBeGreaterThan(10);
+    expect(Object.keys(packs).length).toBeGreaterThan(100);
+  });
+
+  test("a unit not on the phone reads as a lesson with no questions, and is looked for again", () => {
+    let there = false;
+    const id = Object.keys(LESSONS_BY_ID).find((key) => LESSONS_BY_ID[key].challenges.length)!;
+    const loaded = lessonsFromPacks(plain(index), (key) => (there ? plain(packs[key]) : undefined));
+    expect(loaded.lessons[id].challenges).toEqual([]);
+    there = true;
+    expect(withoutTiers(loaded.lessons[id].challenges)).toEqual(plain(LESSONS_BY_ID[id].challenges));
   });
 
   test("a packed question is asked at every tier exactly as the table asks it", () => {
     const { atTier } = require("../data/questionTiers") as typeof import("../data/questionTiers");
     let tiered = 0;
-    for (const pack of packs) {
+    for (const pack of Object.values(packs)) {
       for (const lesson of Object.values(pack)) {
         for (const packed of lesson.challenges ?? []) {
           const { tierEntry, ...fromFiles } = packed;
@@ -100,7 +141,7 @@ describe("lesson packs", () => {
 
   test("every question with harder versions carries them in its pack, so the app needs no table", () => {
     const carried = new Set<string>();
-    for (const pack of packs)
+    for (const pack of Object.values(packs))
       for (const lesson of Object.values(pack))
         for (const challenge of [...(lesson.challenges ?? []), ...(lesson.levelQuestions ?? [])])
           if (challenge.tierEntry) carried.add(challenge.prompt);
@@ -118,7 +159,6 @@ describe("lesson packs", () => {
   });
 
   test("the ready-made battle list names the same questions in the same order", () => {
-    expect(BATTLE_LESSONS).toBeUndefined();
     const fromList = battle.flatMap(([lessonId, places]) => places.map((place) => ({ lessonId, challengeId: LESSONS_BY_ID[lessonId].challenges[place].id })));
     expect(fromList).toEqual(found.map(({ lessonId, challengeId }) => ({ lessonId, challengeId })));
     expect(found.length).toBeGreaterThan(1000);

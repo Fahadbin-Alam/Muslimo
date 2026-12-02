@@ -196,5 +196,5 @@ describe("saving the next lessons ahead", () => {
 
 test("the path says lessons still work offline", async () => {
   await render(<OfflineBanner />);
-  expect(screen.getByTestId("offline-banner-line")).toHaveTextContent("No internet. Lessons still work, and your progress is saved on this phone.");
+  expect(screen.getByTestId("offline-banner-line")).toHaveTextContent("No internet. Lessons on your phone still work, and your progress is saved here.");
 });

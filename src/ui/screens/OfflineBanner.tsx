@@ -5,15 +5,15 @@ import { colors, fonts, radii, space } from "../theme";
 import { t } from "../../i18n";
 
 /**
- * A slim strip on the path while the phone has no internet. It tells the learner nothing is lost: lessons work
- * as usual, and progress waits on the phone until it can be sent.
+ * A slim strip on the path while the phone has no internet. It tells the learner nothing is lost: the lessons on the
+ * phone (each topic's first unit, and every unit opened before) work as usual, and progress waits on the phone.
  */
 export function OfflineBanner() {
   return (
     <View style={styles.strip} testID="offline-banner" accessibilityRole="alert">
       <Icon name="book" size={22} />
       <Text style={styles.line} numberOfLines={3} testID="offline-banner-line">
-        {t("No internet. Lessons still work, and your progress is saved on this phone.")}
+        {t("No internet. Lessons on your phone still work, and your progress is saved here.")}
       </Text>
     </View>
   );

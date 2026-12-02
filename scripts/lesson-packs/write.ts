@@ -110,6 +110,32 @@ function appStrings() {
   return strings;
 }
 
+/** At most this many battle questions ship: plenty for battles, and a small download (a few MB in all). */
+export const BATTLE_PACK_SIZE = 3000;
+
+/**
+ * The battle pack: the questions battles can ask (from circles of difficulty 3 and up, which is all a battle picks
+ * from), a fixed spread of BATTLE_PACK_SIZE of them across the course, without the harder versions a battle never
+ * asks. Fixed when the app is made, so two friends' phones pick from the same list.
+ */
+export function battleQuestionsToShip(battle: ReadonlyArray<readonly [string, readonly number[]]>) {
+  const nodeOf = new Map<string, number>();
+  for (const section of COURSE.sections) for (const node of section.nodes) for (const id of node.lessonIds) if (!nodeOf.has(id)) nodeOf.set(id, node.difficulty ?? 1);
+  const all: Array<[string, number]> = [];
+  for (const [lessonId, places] of battle) if ((nodeOf.get(lessonId) ?? 1) >= 3) for (const place of places) all.push([lessonId, place]);
+  const step = Math.max(1, all.length / BATTLE_PACK_SIZE);
+  const picked = new Set<number>();
+  for (let at = 0; at < all.length && picked.size < BATTLE_PACK_SIZE; at += step) picked.add(Math.floor(at));
+  const pack: Array<[string, Challenge[]]> = [];
+  for (const at of [...picked].sort((a, b) => a - b)) {
+    const [lessonId, place] = all[at];
+    const challenge = LESSONS_BY_ID[lessonId].challenges[place];
+    if (pack.length && pack[pack.length - 1][0] === lessonId) pack[pack.length - 1][1].push(challenge);
+    else pack.push([lessonId, [challenge]]);
+  }
+  return pack;
+}
+
 const hashOf = (text: string) => crypto.createHash("sha1").update(text).digest("hex").slice(0, 20);
 const head = "// Made from the lesson files by scripts/lesson-packs when the app is bundled. Do not edit.\n";
 
@@ -141,7 +167,7 @@ export function writeLessonPacks(out: string, options: WriteOptions = {}) {
   // The search's list of every hadith and ayah the lessons teach: a file of its own, read when search is opened.
   const search = buildContentEntries(COURSE.sections, LESSONS_BY_ID);
   // The battle questions themselves, so two friends' phones always ask the same ones, whatever units each has saved.
-  const battlePack = battle.map(([lessonId, places]) => [lessonId, places.map((place) => withTiers(LESSONS_BY_ID[lessonId].challenges[place]))]);
+  const battlePack = battleQuestionsToShip(battle);
   const allPacks: Record<string, unknown> = { ...packs, [SEARCH_PACK]: search, [BATTLE_PACK]: battlePack };
   // The app finds battle questions in their pack, so the course need not carry the list.
   index.battle = [];

@@ -5198,6 +5198,13 @@ export default function TopicApp() {
             prepareSearch={prepareSearch}
             startSearching={topicPickerSearching}
             onOpenSource={(source) => void openSource(source)}
+            offline={{
+              premium: Boolean(state.user && hasPremiumLessons(state.user)),
+              onGetPremium: () => {
+                setTopicPickerVisible(false);
+                dispatch({ type: "open_shop", focus: "premium" });
+              }
+            }}
             activeUnitId={pathUnitId}
             onSelect={(topicId, unitId, nodeId) => {
               // A search hit opens the whole topic at its circle; a sub-topic row opens that sub-topic on its own.

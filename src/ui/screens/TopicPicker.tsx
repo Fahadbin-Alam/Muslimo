@@ -533,6 +533,7 @@ export function TopicPicker({
           </View>
         ) : openTopic ? (
           <UnitList
+            offline={offline}
             topic={openTopic}
             activeUnitId={openTopic.topicId === activeTopicId ? activeUnitId : undefined}
             onPick={(unitId) => {
