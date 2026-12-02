@@ -8,7 +8,7 @@ import { maybeAskForRating, RATING_GAP_MS, shouldAskForRating, type RatingMoment
 const mockOpen = jest.fn(async () => true);
 jest.mock("../services/storeReview", () => ({ openStoreReview: () => mockOpen() }));
 
-const good: RatingMoment = { streakDays: 3, lessonsDone: 5, accuracy: 90, kidsMode: false, now: 1_000_000_000_000, asks: [] };
+const good: RatingMoment = { streakDays: 2, lessonsDone: 5, accuracy: 90, kidsMode: false, now: 1_000_000_000_000, asks: [] };
 
 describe("asking for a rating", () => {
   beforeEach(() => {
@@ -16,13 +16,13 @@ describe("asking for a rating", () => {
     setStoredItem("sira-path-rating-asks", "[]");
   });
 
-  it("asks a learner a few days into a streak, back from a lesson done well", () => {
+  it("asks a learner on a streak of two days or more, back from a lesson done well", () => {
     expect(shouldAskForRating(good)).toBe(true);
   });
 
   it("never asks in kids mode, too early, or after a hard lesson", () => {
     expect(shouldAskForRating({ ...good, kidsMode: true })).toBe(false);
-    expect(shouldAskForRating({ ...good, streakDays: 2 })).toBe(false);
+    expect(shouldAskForRating({ ...good, streakDays: 1 })).toBe(false);
     expect(shouldAskForRating({ ...good, lessonsDone: 4 })).toBe(false);
     expect(shouldAskForRating({ ...good, accuracy: 70 })).toBe(false);
     expect(shouldAskForRating({ ...good, accuracy: undefined })).toBe(false);
