@@ -10991,4 +10991,308 @@ const ABU_BARZAH: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH];
+const ABU_MASUD: DeepUnit = {
+  key: "abu-masud",
+  topicId: "sahabah",
+  branchId: "sahabi-abu-masud-al-badri",
+  branch: { title: "Abu Mas'ud al-Badri", description: "A young man of al-Aqabah who heard: Allah has more power over you, and freed his slave." },
+  name: "Abu Mas'ud al-Badri",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "uqbah-ibn-amr",
+      title: "Uqbah ibn Amr of the Khazraj",
+      line: "Known as Abu Mas'ud al-Badri, his name was Uqbah ibn Amr.",
+      facts: ["His name was Uqbah ibn Amr", "His kunya was Abu Mas'ud", "He was of the Khazraj"],
+      source: siyar(2, 493, "Abu Mas'ud al-Badri", "Abu Mas'ud al-Badri, Uqbah ibn Amr ibn Tha'labah.", "أبو مسعود البدري عقبة بن عمرو بن ثعلبة"),
+      difficulty: 2,
+      questions: [
+        { q: "What was the real name of Abu Mas'ud al-Badri?", a: "Uqbah ibn Amr", wrong: ["Uqbah ibn Amir", "Abdullah ibn Mas'ud", "Amr ibn al-As"], why: "Adh-Dhahabi names him: Abu Mas'ud al-Badri, Uqbah ibn Amr ibn Tha'labah." },
+        { q: "What was the kunya of Uqbah ibn Amr?", a: "Abu Mas'ud", wrong: ["Abu Musa", "Abu Sa'id", "Abu Hurairah"], why: "He is best known by his kunya, Abu Mas'ud al-Badri." },
+        { q: "Which tribe of the Ansar was Abu Mas'ud from?", a: "The Khazraj", wrong: ["The Aws", "Quraysh", "Ghifar"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "بن عطية بن خدارة (2) بن عوف بن الحارث بن الخزرج"), why: "His line goes back to Awf ibn al-Harith ibn al-Khazraj." },
+        { q: "Abu Mas'ud al-Badri and Abdullah ibn Mas'ud are the same man.", tf: false, why: "No. Abu Mas'ud al-Badri is Uqbah ibn Amr of the Ansar. Abdullah ibn Mas'ud is a different Companion." }
+      ]
+    },
+    {
+      slug: "a-young-man-at-aqabah",
+      title: "A young man at al-Aqabah",
+      line: "He gave the pledge at al-Aqabah as a young man, Jabir's age.",
+      facts: ["He was at the pledge of al-Aqabah", "He was a young man then", "He was the same age as Jabir"],
+      source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "وكان ممن شهد بيعة العقبة، وكان شابا من أقران جابر في السن."),
+      difficulty: 2,
+      questions: [
+        { q: "Which famous pledge was Abu Mas'ud present at?", a: "The pledge of al-Aqabah", wrong: ["The pledge of Ridwan only", "The pledge to Abu Bakr only", "No pledge at all"], why: "He was one of those present at the pledge of al-Aqabah." },
+        { q: "How old was Abu Mas'ud at the time of al-Aqabah?", a: "A young man", wrong: ["An old man", "A small child", "A grandfather"], why: "Adh-Dhahabi says he was a young man then." },
+        { q: "Abu Mas'ud was the same age as which Companion?", a: "Jabir", wrong: ["Abu Bakr", "Al-Abbas", "Anas"], why: "He was one of Jabir's peers in age." },
+        { q: "Al-Waqidi said Abu Mas'ud was present at al-Aqabah.", tf: true, source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "قال الواقدي: شهد العقبة، ولم يشهد بدرا."), why: "Al-Waqidi said: He was at al-Aqabah, and he was not at Badr." }
+      ]
+    },
+    {
+      slug: "why-al-badri",
+      title: "Why he was called al-Badri",
+      line: "He stayed at a water at Badr, and the name stuck.",
+      facts: ["He stayed at a water at Badr", "So he became known as al-Badri", "Scholars differ on whether he fought there"],
+      source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "ولم يشهد بدرا على الصحيح (1) ، وإنما نزل ماء ببدر، فشهر بذلك."),
+      difficulty: 3,
+      questions: [
+        { q: "By adh-Dhahabi's view, why was Abu Mas'ud called al-Badri?", a: "He stayed at a water at Badr", wrong: ["He was born in Badr", "He led the army at Badr", "He sold water at Badr"], why: "He stayed at a water at Badr, and became known by it." },
+        { q: "What did Musa ibn Uqbah say about Abu Mas'ud and Badr?", a: "He only stayed at a place called Badr", wrong: ["He killed many at Badr", "He was captured at Badr", "He was the guide at Badr"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "وقال موسى بن عقبة: إنما نزل بموضع، يقال له: بدر."), why: "Musa ibn Uqbah said: he only stayed at a place called Badr." },
+        { q: "All the scholars agree that Abu Mas'ud fought at Badr.", tf: false, source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "وروى: شعبة، عن سعد بن إبراهيم، قال: لم يكن بدريا."), why: "No. Sa'd ibn Ibrahim said he was not of Badr, while al-Hakam said he was." },
+        { q: "Which scholar said Abu Mas'ud was a man of Badr?", a: "Al-Hakam", wrong: ["Al-Waqidi", "Musa ibn Uqbah", "Sa'd ibn Ibrahim"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "وقال الحكم: كان بدريا"), why: "Al-Hakam said: He was a man of Badr. Others said he was not." }
+      ]
+    },
+    {
+      slug: "a-scholar-in-kufah",
+      title: "A scholar in al-Kufah",
+      line: "He narrated many hadith and made his home in al-Kufah.",
+      facts: ["He narrated many hadith", "He is counted among the scholars of the Companions", "He settled in al-Kufah"],
+      source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "وهو معدود في علماء الصحابة."),
+      difficulty: 3,
+      questions: [
+        { q: "Among which Companions is Abu Mas'ud counted?", a: "Their scholars", wrong: ["Their poets", "Their traders", "Their callers to prayer"], why: "He is counted among the scholars of the Companions." },
+        { q: "In which city did Abu Mas'ud settle?", a: "Al-Kufah", wrong: ["Al-Basrah", "Damascus", "Egypt"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "نزل الكوفة."), why: "Adh-Dhahabi says he settled in al-Kufah." },
+        { q: "How much hadith did Abu Mas'ud narrate?", a: "Many hadith", wrong: ["Only one", "None", "Only poems"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "روى أحاديث كثيرة."), why: "He narrated many hadith." },
+        { q: "Which son of Abu Mas'ud narrated from him?", a: "Bashir", wrong: ["Ya'la", "Al-Mughirah", "Hamzah"], source: siyar(2, 494, "Abu Mas'ud al-Badri", "By the correct view he did not fight at Badr. He stayed at a water at Badr, and became known by it. He was one of those present at the pledge of al-Aqabah, and he was a young man, of the same age as Jabir. He narrated many hadith, and he is counted among the scholars of the Companions. He settled in al-Kufah. His name is Uqbah ibn Amr ibn Tha'labah ibn Usayrah ibn Usayrah al-Ansari, of Awf ibn al-Harith ibn al-Khazraj. Those who narrated from him include his son Bashir, Alqamah, Abu Wa'il, Qays ibn Abi Hazim, Rib'i ibn Hirash, Abd ar-Rahman ibn Yazid, Amr ibn Maymun, ash-Sha'bi and others. Al-Waqidi said: He was at al-Aqabah, and he was not at Badr. Musa ibn Uqbah said: He only stayed at a place called Badr. Sa'd ibn Ibrahim said: He was not a man of Badr. Al-Hakam said: He was a man of Badr.", "حدث عنه: ولده؛ بشير، وأوس بن ضمعج، وعلقمة"), why: "Those who narrated from him include his son Bashir, and Alqamah." }
+      ]
+    },
+    {
+      slug: "a-voice-behind-him",
+      title: "A voice behind him",
+      line: "Angry with his slave, he heard: Bear in mind, Abu Mas'ud!",
+      facts: ["He was beating his slave", "A voice called from behind him", "It was the Prophet ﷺ"],
+      source: hadith("muslim", "1659a", "Abu Mas'ud al-Badri", "Sahih", "Abu Mas'ud said: I was beating my slave with a whip when I heard a voice behind me: Bear in mind, Abu Mas'ud. I did not know the voice because of my anger. When he came near, it was the Messenger of Allah ﷺ, saying: Bear in mind, Abu Mas'ud. The whip fell from my hand. He said: Allah has more power over you than you have over this slave. I said: I will never beat a servant after this.", "I was beating my slave with a whip when I heard a voice behind me"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu Mas'ud doing when he heard the voice?", a: "Beating his slave", wrong: ["Praying", "Buying a horse", "Reciting Quran"], why: "He said: I was beating my slave with a whip when I heard a voice behind me." },
+        { q: "Why did Abu Mas'ud not know the voice at first?", a: "He was very angry", wrong: ["It was too far", "He was asleep", "It was a stranger"], source: hadith("muslim", "1659a", "Abu Mas'ud al-Badri", "Sahih", "Abu Mas'ud said: I was beating my slave with a whip when I heard a voice behind me: Bear in mind, Abu Mas'ud. I did not know the voice because of my anger.", "but I did not recognise the voice due to intense anger"), why: "He did not recognise the voice because of his great anger." },
+        { q: "Whose voice was it?", a: "The Messenger of Allah ﷺ", wrong: ["Umar", "His father", "His slave"], why: "When he came near, it was the Messenger of Allah ﷺ." },
+        { q: "What fell from Abu Mas'ud's hand?", a: "The whip", wrong: ["His sword", "A cup", "His staff"], why: "He said the whip fell from his hand, out of awe of the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "more-power-over-you",
+      title: "Allah has more power over you",
+      line: "He freed the slave for Allah, and never beat a servant again.",
+      facts: ["Allah has more power over us than we over others", "Abu Mas'ud freed the slave", "Freeing him saved him from the Fire"],
+      source: hadith("muslim", "1659c", "Abu Mas'ud al-Ansari", "Sahih", "The Prophet ﷺ said: Abu Mas'ud, bear in mind, Allah has more power over you than you have over him. I turned, and it was the Messenger of Allah ﷺ. I said: Messenger of Allah, he is free for the sake of Allah. He said: Had you not done that, the Fire would have burnt you.", "bear in mind Allah has more dominance over you than you have upon him"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ remind Abu Mas'ud of?", a: "Allah has more power over him", wrong: ["The slave was rich", "The whip was broken", "It was time to pray"], why: "Allah has more power over you than you have over him." },
+        { q: "What did Abu Mas'ud do with the slave?", a: "Freed him for Allah", wrong: ["Sold him", "Sent him away", "Beat him more"], source: hadith("muslim", "1659c", "Abu Mas'ud al-Ansari", "Sahih", "I said: Messenger of Allah, he is free for the sake of Allah. He said: Had you not done that, the Fire would have burnt you.", "I set him free for the sake of Allah"), why: "He said: Messenger of Allah, he is free for the sake of Allah." },
+        { q: "What did the Prophet ﷺ say would have happened if he had not freed him?", a: "The Fire would have burnt him", wrong: ["He would lose his wealth", "He would lose his house", "Nothing at all"], source: hadith("muslim", "1659c", "Abu Mas'ud al-Ansari", "Sahih", "He said: Had you not done that, the Fire would have burnt you.", "would have opened for you, or the fire would have burnt you"), why: "Had you not done that, the Fire would have burnt you." },
+        { q: "Abu Mas'ud promised never to beat a servant again.", tf: true, source: hadith("muslim", "1659a", "Abu Mas'ud al-Badri", "Sahih", "He said: Allah has more power over you than you have over this slave. I said: I will never beat a servant after this.", "I would never beat my servant in future"), why: "He said: I will never beat my servant after this." }
+      ]
+    },
+    {
+      slug: "who-should-lead",
+      title: "Who should lead the prayer",
+      line: "He narrated who should stand in front as imam.",
+      facts: ["The best in the Quran leads first", "Then the most knowing of the Sunnah", "Then the earliest to make hijrah"],
+      source: hadith("muslim", "673a", "Abu Mas'ud al-Ansari", "Sahih", "The Messenger of Allah ﷺ said: The one most versed in the Book of Allah should lead the people. If they are equal in it, then the one who knows the Sunnah best. If they are equal in the Sunnah, then the earliest to make hijrah. If they are equal in that, then the earliest in Islam. No man should lead another where he has authority, or sit in his place of honour in his house, without his permission.", "should act as Imam for the people, but If they are equally versed in reciting it"),
+      difficulty: 3,
+      questions: [
+        { q: "Who should lead the people in prayer first of all?", a: "The one most versed in the Quran", wrong: ["The richest", "The tallest", "The one with the best voice only"], why: "The one most versed in the Book of Allah should lead the people." },
+        { q: "If they are equal in the Quran, who leads next?", a: "The one who knows the Sunnah best", wrong: ["The youngest", "The strongest", "The one who came last"], source: hadith("muslim", "673a", "Abu Mas'ud al-Ansari", "Sahih", "If they are equal in it, then the one who knows the Sunnah best.", "then the one who has most knowledge regarding Sunnah"), why: "If they are equal in reciting it, then the one who knows the Sunnah best." },
+        { q: "If they are equal in the Sunnah, who leads next?", a: "The earliest to make hijrah", wrong: ["The one who lives nearest", "The best rider", "The guest"], source: hadith("muslim", "673a", "Abu Mas'ud al-Ansari", "Sahih", "If they are equal in the Sunnah, then the earliest to make hijrah.", "if they are equal regarding the Sunnah, then the earliest one to emigrate"), why: "If they are equal in the Sunnah, then the earliest one to emigrate." },
+        { q: "A guest may lead the prayer in another man's house without his permission.", tf: false, source: hadith("muslim", "673a", "Abu Mas'ud al-Ansari", "Sahih", "No man should lead another where he has authority, or sit in his place of honour in his house, without his permission.", "No man must lead another in prayer where"), why: "No. No man should lead another where he has authority without his permission." }
+      ]
+    },
+    {
+      slug: "keep-the-rows-straight",
+      title: "Keep the rows straight",
+      line: "He ﷺ touched their shoulders and said: keep straight.",
+      facts: ["He ﷺ touched their shoulders in prayer", "Uneven rows bring division to hearts", "The wise and mature stand nearest him ﷺ"],
+      source: hadith("muslim", "432a", "Abu Mas'ud", "Sahih", "Abu Mas'ud said: The Messenger of Allah ﷺ used to touch our shoulders in prayer and say: Keep straight, do not be uneven, or your hearts will differ. Let those of you who are mature and wise be near me, then those after them, then those after them.", "used to touch our shoulders in prayer and say: Keep straight"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ touch to set the rows straight?", a: "Their shoulders", wrong: ["Their heads", "Their feet", "Their hands"], why: "He ﷺ used to touch our shoulders in prayer and say: keep straight." },
+        { q: "What did he ﷺ warn uneven rows would bring?", a: "Differences in the hearts", wrong: ["Rain", "Hunger", "Sickness"], source: hadith("muslim", "432a", "Abu Mas'ud", "Sahih", "Keep straight, do not be uneven, or your hearts will differ.", "for there would be dissension in your hearts"), why: "Do not be uneven, for there would be dissension in your hearts." },
+        { q: "Who did he ﷺ want to stand nearest to him?", a: "The mature and wise", wrong: ["The youngest", "The richest", "The newest Muslims"], source: hadith("muslim", "432a", "Abu Mas'ud", "Sahih", "Let those of you who are mature and wise be near me, then those after them, then those after them.", "Let those of you who are sedate and prudent be near me"), why: "Let those of you who are sedate and prudent be near me." },
+        { q: "Straight rows in prayer help keep hearts together.", tf: true, why: "He ﷺ warned that uneven rows bring dissension to the hearts." }
+      ]
+    },
+    {
+      slug: "the-one-who-guides",
+      title: "The one who guides to good",
+      line: "Pointing someone to good earns the reward of the doer.",
+      facts: ["A man's riding animal had died", "Another man pointed him to a helper", "The guide gets the doer's reward"],
+      source: hadith("muslim", "1893a", "Abu Mas'ud al-Ansari", "Sahih", "A man came to the Prophet ﷺ and said: My riding animal is lost, so give me one to ride. He said: I have none. A man said: Messenger of Allah, I can guide him to someone who will give him a ride. The Messenger of Allah ﷺ said: Whoever guides to something good has a reward like the one who does it.", "One who guides to something good has a reward similar to that of its doer"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the man who came to the Prophet ﷺ need?", a: "An animal to ride", wrong: ["Food", "A house", "Money for a debt"], source: hadith("muslim", "1893a", "Abu Mas'ud al-Ansari", "Sahih", "A man came to the Prophet ﷺ and said: My riding animal is lost, so give me one to ride.", "My riding beast has been killed, so give me some animal to ride upon"), why: "He said: My riding animal is gone, so give me one to ride." },
+        { q: "What did another man offer to do?", a: "Guide him to someone who would help", wrong: ["Sell him a camel", "Walk with him", "Carry him"], why: "He said: I can guide him to one who will give him a ride." },
+        { q: "What reward does the one who guides to good get?", a: "Like the reward of the doer", wrong: ["No reward", "Half a reward", "Only praise"], why: "One who guides to something good has a reward like that of its doer." },
+        { q: "Showing someone the way to a good deed earns reward.", tf: true, why: "He ﷺ said the one who guides to good has a reward like the one who does it." }
+      ]
+    },
+    {
+      slug: "hold-to-the-jamaah",
+      title: "Hold to the jama'ah",
+      line: "Asked for advice, he said: stay with the jama'ah.",
+      facts: ["His son Bashir asked for advice", "He said: hold to the jama'ah", "Allah will not gather the ummah on misguidance"],
+      source: siyar(2, 496, "Abu Mas'ud al-Badri", "the jama'ah, for Allah will never gather this ummah upon misguidance; until the righteous man finds rest, or people find rest from the wicked one. Khalifah said: Abu Mas'ud died before the year forty. Ibn Qani' said: in the year thirty-nine. Al-Mada'ini and others said: in the year forty.", "بالجماعة، فإن الله لن يجمع الأمة على ضلالة"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Mas'ud tell people to hold on to?", a: "The jama'ah", wrong: ["Their wealth", "Their tribe", "Their own opinion"], why: "He said: Hold to the jama'ah." },
+        { q: "Why did Abu Mas'ud say to hold to the jama'ah?", a: "Allah will not gather the ummah on misguidance", wrong: ["The jama'ah is always rich", "The jama'ah never prays", "So no one is alone in the market"], why: "He said: Allah will never gather this ummah upon misguidance." },
+        { q: "Who asked Abu Mas'ud for this advice?", a: "Bashir ibn Amr and others", wrong: ["Umar ibn al-Khattab", "Abu Bakr", "Ibn Abbas"], source: siyar(2, 495, "Abu Mas'ud al-Badri", "Bashir ibn Amr said: We said to Abu Mas'ud: Give us advice. He said: Hold to", "وقال بشير بن عمرو: قلنا لأبي مسعود: أوصنا."), why: "Bashir ibn Amr said: We said to Abu Mas'ud: Give us advice." },
+        { q: "Abu Mas'ud said to wait until the righteous find rest, or people find rest from the wicked.", tf: true, why: "He said: until the righteous man finds rest, or people find rest from the wicked one." }
+      ]
+    },
+    {
+      slug: "about-the-year-forty",
+      title: "About the year forty",
+      line: "He died around the year forty after the Hijrah.",
+      facts: ["Khalifah said he died before forty", "Ibn Qani' said the year thirty-nine", "Al-Mada'ini said the year forty"],
+      source: siyar(2, 496, "Abu Mas'ud al-Badri", "the jama'ah, for Allah will never gather this ummah upon misguidance; until the righteous man finds rest, or people find rest from the wicked one. Khalifah said: Abu Mas'ud died before the year forty. Ibn Qani' said: in the year thirty-nine. Al-Mada'ini and others said: in the year forty.", "قال خليفة: مات أبو مسعود قبل الأربعين"),
+      difficulty: 4,
+      questions: [
+        { q: "Khalifah said Abu Mas'ud died when?", a: "Before the year forty", wrong: ["After the year eighty", "In the year ten", "In the year one hundred"], why: "Khalifah said: Abu Mas'ud died before the year forty." },
+        { q: "Which year did Ibn Qani' give for his death?", a: "Thirty-nine", wrong: ["Twenty", "Fifty-nine", "Seventy"], source: siyar(2, 496, "Abu Mas'ud al-Badri", "the jama'ah, for Allah will never gather this ummah upon misguidance; until the righteous man finds rest, or people find rest from the wicked one. Khalifah said: Abu Mas'ud died before the year forty. Ibn Qani' said: in the year thirty-nine. Al-Mada'ini and others said: in the year forty.", "وقال ابن قانع: سنة تسع وثلاثين."), why: "Ibn Qani' said: in the year thirty-nine." },
+        { q: "Which year did al-Mada'ini give for his death?", a: "Forty", wrong: ["Thirty", "Sixty", "Ninety"], source: siyar(2, 496, "Abu Mas'ud al-Badri", "the jama'ah, for Allah will never gather this ummah upon misguidance; until the righteous man finds rest, or people find rest from the wicked one. Khalifah said: Abu Mas'ud died before the year forty. Ibn Qani' said: in the year thirty-nine. Al-Mada'ini and others said: in the year forty.", "وقال المدائني، وغيره: سنة أربعين."), why: "Al-Mada'ini and others said: in the year forty." },
+        { q: "All the reports put his death around the year forty.", tf: true, why: "Before forty, thirty-nine and forty all fall around the year forty." }
+      ]
+    }
+  ]
+};
+
+const IBN_JAFAR: DeepUnit = {
+  key: "ibn-jafar",
+  topicId: "sahabah",
+  branchId: "sahabi-abdullah-ibn-jafar",
+  branch: { title: "Abdullah ibn Ja'far", description: "Ja'far's son, raised by the Prophet ﷺ, who kept his secret and gave freely." },
+  name: "Abdullah ibn Ja'far",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "born-in-abyssinia",
+      title: "Born in Abyssinia",
+      line: "Ja'far's son was born in Abyssinia and lived in al-Madinah.",
+      facts: ["He was born in Abyssinia", "His mother was Asma bint Umays", "His brothers were Awn and Muhammad"],
+      source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "أبو جعفر القرشي، الهاشمي، الحبشي المولد، المدني الدار"),
+      difficulty: 2,
+      questions: [
+        { q: "Where was Abdullah ibn Ja'far born?", a: "Abyssinia", wrong: ["Makkah", "Al-Madinah", "At-Ta'if"], why: "Adh-Dhahabi calls him al-Habashi al-mawlid, born in Abyssinia." },
+        { q: "Which city did Abdullah ibn Ja'far make his home?", a: "Al-Madinah", wrong: ["Al-Kufah", "Damascus", "Abyssinia"], why: "He was born in Abyssinia and his home was al-Madinah." },
+        { q: "Who was the mother of Abdullah ibn Ja'far?", a: "Asma bint Umays", wrong: ["Asma bint Abi Bakr", "Umm Salamah", "Fatimah"], source: siyar(3, 457, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far said: The Messenger of Allah ﷺ seated me behind him one day, and told me a secret that I tell no one. He went into a garden, and there was a camel. When it saw the Prophet ﷺ, it moaned with longing and its eyes shed tears. Mus'ab az-Zubayri said: Ja'far made hijrah to Abyssinia, and there Asma bore him Abdullah, Awn and Muhammad.", "هاجر جعفر إلى الحبشة؛ فولدت له أسماء: عبد الله، وعونا"), why: "Ja'far made hijrah to Abyssinia, and there Asma bore him Abdullah, Awn and Muhammad." },
+        { q: "Abdullah's brothers Awn and Muhammad were also born in Abyssinia.", tf: true, source: siyar(3, 457, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far said: The Messenger of Allah ﷺ seated me behind him one day, and told me a secret that I tell no one. He went into a garden, and there was a camel. When it saw the Prophet ﷺ, it moaned with longing and its eyes shed tears. Mus'ab az-Zubayri said: Ja'far made hijrah to Abyssinia, and there Asma bore him Abdullah, Awn and Muhammad.", "هاجر جعفر إلى الحبشة؛ فولدت له أسماء: عبد الله، وعونا"), why: "Mus'ab az-Zubayri said Asma bore Ja'far Abdullah, Awn and Muhammad in Abyssinia." }
+      ]
+    },
+    {
+      slug: "raised-in-his-care",
+      title: "Raised in his care",
+      line: "After Ja'far fell at Mu'tah, the Prophet ﷺ raised his son.",
+      facts: ["His father was martyred at Mu'tah", "The Prophet ﷺ took care of him", "He is counted among the young Companions"],
+      source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "استشهد أبوه يوم مؤتة، فكفله النبي -صلى الله عليه وسلم - ونشأ في حجره."),
+      difficulty: 2,
+      questions: [
+        { q: "On which day was Abdullah's father Ja'far martyred?", a: "The day of Mu'tah", wrong: ["The day of Uhud", "The day of Badr", "The day of Hunayn"], why: "His father was martyred on the day of Mu'tah." },
+        { q: "Who took care of Abdullah after his father died?", a: "The Prophet ﷺ", wrong: ["Abu Sufyan", "The Negus", "Umar"], why: "The Prophet ﷺ took care of him, and he grew up in his care." },
+        { q: "Among which Companions is Abdullah ibn Ja'far counted?", a: "The young Companions", wrong: ["The people of Badr", "The first ten Muslims", "The oldest Companions"], source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "له: صحبة، ورواية، عداده في صغار الصحابة."), why: "He is counted among the young Companions, sighar as-sahabah." },
+        { q: "Abdullah also narrated from his uncle Ali and his mother Asma.", tf: true, source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "وروى أيضا عن: عمه؛ علي، وعن أمه؛ أسماء بنت عميس."), why: "He narrated from his uncle Ali, and from his mother Asma bint Umays." }
+      ]
+    },
+    {
+      slug: "the-last-of-banu-hashim",
+      title: "The last of Banu Hashim",
+      line: "The last of Banu Hashim to have seen the Prophet ﷺ.",
+      facts: ["He was the last of Banu Hashim to see the Prophet ﷺ", "He was noble and generous", "He was called the generous son of the generous"],
+      source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "وهو آخر من رأى النبي -صلى الله عليه وسلم - وصحبه من بني هاشم."),
+      difficulty: 3,
+      questions: [
+        { q: "Of Banu Hashim, Abdullah ibn Ja'far was the last to do what?", a: "See the Prophet ﷺ and be with him", wrong: ["Make hijrah", "Pray in Makkah", "Fight at Badr"], why: "He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company." },
+        { q: "Adh-Dhahabi calls him the generous son of the generous one. Who is that father?", a: "Ja'far of the two wings", wrong: ["Abu Talib", "Al-Abbas", "Ali"], source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "الجواد ابن الجواد ذي الجناحين"), why: "He calls him al-jawad ibn al-jawad dhi al-janahayn, son of Ja'far of the two wings." },
+        { q: "Which of these does adh-Dhahabi use for Abdullah ibn Ja'far?", a: "Noble and generous", wrong: ["Harsh and stingy", "Quiet and poor", "Proud and cruel"], source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "وكان كبير الشأن، كريما، جوادا"), why: "He says: he was of great standing, noble and generous." },
+        { q: "Abu Ja'far al-Baqir narrated from Abdullah ibn Ja'far.", tf: true, source: siyar(3, 456, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far ibn Abi Talib al-Hashimi. The chief, the scholar, Abu Ja'far al-Qurashi al-Hashimi, born in Abyssinia, living in al-Madinah, the generous son of the generous one, the man of the two wings. He was a Companion and narrated hadith, and he is counted among the young Companions. His father was martyred on the day of Mu'tah, so the Prophet ﷺ took care of him, and he grew up in his care. He also narrated from his uncle Ali, and from his mother Asma bint Umays. Those who narrated from him include his sons Isma'il, Ishaq and Mu'awiyah, Abu Ja'far al-Baqir, al-Qasim ibn Muhammad, Ibn Abi Mulaykah, ash-Sha'bi, Urwah and others. He is the last of Banu Hashim to have seen the Prophet ﷺ and kept his company. He was of great standing, noble and generous.", "ومعاوية، وأبو جعفر الباقر"), why: "Those who narrated from him include Abu Ja'far al-Baqir." }
+      ]
+    },
+    {
+      slug: "three-on-one-mount",
+      title: "Three on one mount",
+      line: "Coming home from a journey, he ﷺ carried the children with him.",
+      facts: ["The children went out to meet him ﷺ", "Abdullah reached him first", "Three rode into al-Madinah on one animal"],
+      source: hadith("muslim", "2428a", "Abdullah ibn Ja'far", "Sahih", "Abdullah ibn Ja'far said: When the Messenger of Allah ﷺ came back from a journey, the children of his family would go out to meet him. Once he came back from a journey and I was brought to him first. He seated me in front of him. Then one of the two sons of Fatimah was brought, and he seated him behind him. So the three of us entered al-Madinah on one animal.", "the children of his family used to accord him welcome"),
+      difficulty: 2,
+      questions: [
+        { q: "When the Prophet ﷺ came back from a journey, who went out to meet him?", a: "The children of his family", wrong: ["Only the soldiers", "The traders", "No one"], why: "The children of his family used to welcome him." },
+        { q: "Where did he ﷺ seat Abdullah on the animal?", a: "In front of him", wrong: ["Behind him", "On the ground", "On another camel"], source: hadith("muslim", "2428a", "Abdullah ibn Ja'far", "Sahih", "Once he came back from a journey and I was brought to him first. He seated me in front of him.", "I went to him first of all. He mounted me before him"), why: "I went to him first of all. He mounted me before him." },
+        { q: "Who was seated behind the Prophet ﷺ?", a: "One of the two sons of Fatimah", wrong: ["Abdullah's brother Awn", "Anas", "Usamah"], source: hadith("muslim", "2428a", "Abdullah ibn Ja'far", "Sahih", "Then one of the two sons of Fatimah was brought, and he seated him behind him.", "Then there came one of the two sons of Fatima and he mounted him behind him"), why: "One of the two sons of Fatimah came, and he mounted him behind him." },
+        { q: "How many rode into al-Madinah on that one animal?", a: "Three", wrong: ["Two", "Four", "Five"], source: hadith("muslim", "2428a", "Abdullah ibn Ja'far", "Sahih", "So the three of us entered al-Madinah on one animal.", "this is how we three entered Medina riding on a beast"), why: "This is how we three entered al-Madinah riding on one animal." }
+      ]
+    },
+    {
+      slug: "a-secret-he-kept",
+      title: "A secret he kept",
+      line: "He ﷺ told the boy a secret, and he kept it.",
+      facts: ["He ﷺ seated Abdullah behind him", "He ﷺ told him a secret", "Abdullah never told anyone"],
+      source: hadith("muslim", "2429", "Abdullah ibn Ja'far", "Sahih", "Abdullah ibn Ja'far said: One day the Messenger of Allah ﷺ seated me behind him and told me something in secret, which I will not tell anyone.", "mounted me behind him and narrated to me something in secret which I would narrate to none amongst people"),
+      difficulty: 2,
+      questions: [
+        { q: "Where did the Prophet ﷺ seat Abdullah that day?", a: "Behind him on his mount", wrong: ["On his lap in the masjid", "On a chair", "In front of the people"], why: "He said: one day the Messenger of Allah ﷺ seated me behind him." },
+        { q: "What did the Prophet ﷺ tell Abdullah?", a: "A secret", wrong: ["A poem", "A joke", "A riddle"], why: "He told me something in secret." },
+        { q: "Did Abdullah tell anyone the secret?", a: "No, he kept it", wrong: ["Yes, to his mother", "Yes, to everyone", "Yes, to Ali"], why: "He said: which I will not tell anyone." },
+        { q: "Keeping a secret you were trusted with is a good trait.", tf: true, why: "Abdullah kept the Prophet's ﷺ secret and told no one." }
+      ]
+    },
+    {
+      slug: "the-camel-that-wept",
+      title: "The camel that wept",
+      line: "In a garden, a camel saw the Prophet ﷺ and shed tears.",
+      facts: ["The Prophet ﷺ went into a garden", "A camel saw him and moaned", "Its eyes shed tears"],
+      source: siyar(3, 457, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far said: The Messenger of Allah ﷺ seated me behind him one day, and told me a secret that I tell no one. He went into a garden, and there was a camel. When it saw the Prophet ﷺ, it moaned with longing and its eyes shed tears. Mus'ab az-Zubayri said: Ja'far made hijrah to Abyssinia, and there Asma bore him Abdullah, Awn and Muhammad.", "فدخل حائطا، فإذا جمل، فلما رأى النبي -صلى الله عليه وسلم - حن، وذرفت عيناه"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the Prophet ﷺ go with Abdullah riding behind him?", a: "Into a garden", wrong: ["Into a market", "Into a cave", "Onto a ship"], why: "He went into a garden, and there was a camel." },
+        { q: "What animal was in the garden?", a: "A camel", wrong: ["A horse", "A sheep", "A donkey"], why: "There was a camel in the garden." },
+        { q: "What did the camel do when it saw the Prophet ﷺ?", a: "It moaned and shed tears", wrong: ["It ran away", "It slept", "It bit someone"], why: "When it saw the Prophet ﷺ, it moaned with longing and its eyes shed tears." },
+        { q: "Abdullah was riding behind the Prophet ﷺ on the day of the camel.", tf: true, source: siyar(3, 457, "Abdullah ibn Ja'far", "Abdullah ibn Ja'far said: The Messenger of Allah ﷺ seated me behind him one day, and told me a secret that I tell no one. He went into a garden, and there was a camel. When it saw the Prophet ﷺ, it moaned with longing and its eyes shed tears. Mus'ab az-Zubayri said: Ja'far made hijrah to Abyssinia, and there Asma bore him Abdullah, Awn and Muhammad.", "أردفني رسول الله -صلى الله عليه وسلم - ذات يوم خلفه"), why: "He said: The Messenger of Allah ﷺ seated me behind him one day." }
+      ]
+    },
+    {
+      slug: "bless-his-trade",
+      title: "Bless him in his trade",
+      line: "He ﷺ saw the boy at play and prayed for his trade.",
+      facts: ["Abdullah was playing in the dust", "The Prophet ﷺ passed by", "He ﷺ prayed for blessing in his trade"],
+      source: siyar(3, 458, "Abdullah ibn Ja'far", "Amr ibn Hurayth said: The Prophet ﷺ passed by Abdullah ibn Ja'far while he was playing in the dust, and said: O Allah, bless him in his trade.", "مر النبي -صلى الله عليه وسلم - بعبد الله بن جعفر وهو يلعب بالتراب"),
+      difficulty: 3,
+      questions: [
+        { q: "What was young Abdullah doing when the Prophet ﷺ passed by?", a: "Playing in the dust", wrong: ["Reading", "Riding a horse", "Sleeping"], why: "The Prophet ﷺ passed by Abdullah while he was playing in the dust." },
+        { q: "What did the Prophet ﷺ pray to be blessed for him?", a: "His trade", wrong: ["His voice", "His strength", "His poetry"], source: siyar(3, 458, "Abdullah ibn Ja'far", "Amr ibn Hurayth said: The Prophet ﷺ passed by Abdullah ibn Ja'far while he was playing in the dust, and said: O Allah, bless him in his trade.", "اللهم بارك له في تجارته"), why: "He ﷺ said: O Allah, bless him in his trade." },
+        { q: "Who narrated this prayer for Abdullah?", a: "Amr ibn Hurayth", wrong: ["Abu Hurairah", "Anas", "Aishah"], source: siyar(3, 458, "Abdullah ibn Ja'far", "Amr ibn Hurayth said: The Prophet ﷺ passed by Abdullah ibn Ja'far while he was playing in the dust, and said: O Allah, bless him in his trade.", "فطر بن خليفة: عن أبيه، عن عمرو بن حريث"), why: "It comes from Amr ibn Hurayth." },
+        { q: "The Prophet ﷺ prayed for children even while they played.", tf: true, why: "He passed Abdullah playing in the dust and made du'a for him." }
+      ]
+    },
+    {
+      slug: "sugar-for-the-people",
+      title: "Sugar for the people",
+      line: "He bought unsold sugar and let people take it.",
+      facts: ["A man brought sugar that did not sell", "Abdullah's steward bought it", "He let people take it freely"],
+      source: siyar(3, 461, "Abdullah ibn Ja'far", "Ibn Sirin said: A man brought sugar to al-Madinah, and it did not sell. Abdullah ibn Ja'far heard of it, so he told his steward to buy it, and to let the people take it freely. Abdullah ibn Ja'far has many stories of generosity and giving.", "أن رجلا جلب سكرا إلى المدينة، فكسد"),
+      difficulty: 3,
+      questions: [
+        { q: "What did a man bring to al-Madinah that would not sell?", a: "Sugar", wrong: ["Salt", "Cloth", "Horses"], why: "Ibn Sirin said: a man brought sugar to al-Madinah and it did not sell." },
+        { q: "What did Abdullah tell his steward to do?", a: "Buy it all", wrong: ["Ignore it", "Buy only a little", "Send the man away"], source: siyar(3, 461, "Abdullah ibn Ja'far", "Ibn Sirin said: A man brought sugar to al-Madinah, and it did not sell. Abdullah ibn Ja'far heard of it, so he told his steward to buy it, and to let the people take it freely. Abdullah ibn Ja'far has many stories of generosity and giving.", "فأمر قهرمانه أن يشتريه، وأن ينهبه الناس"), why: "He told his steward to buy it." },
+        { q: "What happened to the sugar after Abdullah bought it?", a: "People took it freely", wrong: ["He sold it for more", "He kept it at home", "He threw it away"], source: siyar(3, 461, "Abdullah ibn Ja'far", "Ibn Sirin said: A man brought sugar to al-Madinah, and it did not sell. Abdullah ibn Ja'far heard of it, so he told his steward to buy it, and to let the people take it freely. Abdullah ibn Ja'far has many stories of generosity and giving.", "فأمر قهرمانه أن يشتريه، وأن ينهبه الناس"), why: "He told him to buy it, and to let the people take it freely." },
+        { q: "Adh-Dhahabi says Abdullah has many stories of generosity.", tf: true, source: siyar(3, 461, "Abdullah ibn Ja'far", "Ibn Sirin said: A man brought sugar to al-Madinah, and it did not sell. Abdullah ibn Ja'far heard of it, so he told his steward to buy it, and to let the people take it freely. Abdullah ibn Ja'far has many stories of generosity and giving.", "ولعبد الله بن جعفر أخبار في الجود والبذل"), why: "Abdullah ibn Ja'far has many stories of generosity and giving." }
+      ]
+    },
+    {
+      slug: "died-around-eighty",
+      title: "Died around the year eighty",
+      line: "Al-Waqidi said he died in the year eighty.",
+      facts: ["Al-Waqidi said the year eighty", "Al-Mada'ini said eighty-four or five", "Some said ninety"],
+      source: siyar(3, 462, "Abdullah ibn Ja'far", "Al-Waqidi and Mus'ab az-Zubayri said: He died in the year eighty. Al-Mada'ini said: He died in the year eighty-four or eighty-five. Abu Ubayd said: in the year eighty-four. It is also said: in the year ninety.", "قال الواقدي، ومصعب الزبيري: مات في سنة ثمانين."),
+      difficulty: 4,
+      questions: [
+        { q: "In which year did al-Waqidi say Abdullah ibn Ja'far died?", a: "Eighty", wrong: ["Forty", "Sixty", "One hundred"], why: "Al-Waqidi and Mus'ab az-Zubayri said: he died in the year eighty." },
+        { q: "Which years did al-Mada'ini give?", a: "Eighty-four or eighty-five", wrong: ["Thirty or thirty-one", "Fifty or fifty-one", "Seventy or seventy-one"], source: siyar(3, 462, "Abdullah ibn Ja'far", "Al-Waqidi and Mus'ab az-Zubayri said: He died in the year eighty. Al-Mada'ini said: He died in the year eighty-four or eighty-five. Abu Ubayd said: in the year eighty-four. It is also said: in the year ninety.", "وقال المدائني: توفي سنة أربع، أو خمس وثمانين."), why: "Al-Mada'ini said: in the year eighty-four or eighty-five." },
+        { q: "Abu Ubayd said he died in which year?", a: "Eighty-four", wrong: ["Sixty-four", "Forty-four", "Ninety-four"], source: siyar(3, 462, "Abdullah ibn Ja'far", "Al-Waqidi and Mus'ab az-Zubayri said: He died in the year eighty. Al-Mada'ini said: He died in the year eighty-four or eighty-five. Abu Ubayd said: in the year eighty-four. It is also said: in the year ninety.", "وقال أبو عبيد: سنة أربع وثمانين."), why: "Abu Ubayd said: in the year eighty-four." },
+        { q: "Every report agrees on the year he died.", tf: false, source: siyar(3, 462, "Abdullah ibn Ja'far", "Al-Waqidi and Mus'ab az-Zubayri said: He died in the year eighty. Al-Mada'ini said: He died in the year eighty-four or eighty-five. Abu Ubayd said: in the year eighty-four. It is also said: in the year ninety.", "ويقال: سنة تسعين."), why: "No. Eighty, eighty-four, eighty-five and ninety are all reported." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR];

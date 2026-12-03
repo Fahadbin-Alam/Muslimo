@@ -99,6 +99,7 @@ const REVIEWED_ANIMALS: Record<string, CardKind> = {
   "What was Muadh riding, per Bukhari 2856?": "donkey",
   "What are people compared to, in 54:7?": "locust",
   "What animal is used in the example of 62:5?": "donkey",
+  "What animal was in the garden?": "camel",
   "What comes after the camel?": "cow",
   "What animal is a hypocrite compared to?": "sheep",
   "What were they compared to in 74:50?": "donkey",
@@ -370,7 +371,8 @@ describe("which questions are asked on picture cards", () => {
     // unit's final quiz too. 202 since the deeper Great Women unit: Sawdah's waterskin asks what they soaked in it.
     // 203 since Abu Musa's life story: what he said his late-learned handwriting looked like (scorpions).
     // 205 since Ibn Umar's life story: what he longed for when he was ill (grapes), in his lesson and in the unit's final quiz.
-    expect(places).toEqual({ animals: 41, things: 205 });
+    // 42 animals since Abdullah ibn Ja'far's life story: the camel that wept in the garden.
+    expect(places).toEqual({ animals: 42, things: 205 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);
