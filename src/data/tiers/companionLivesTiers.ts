@@ -17635,5 +17635,541 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Ibn Mandah lists Umar, Aishah and Abu Hurayrah among Hassan's narrators.",
     superHard: "Three great Companions narrated from Hassan, Ibn Mandah said.",
     extreme: "Umar ibn al-Khattab narrated from Hassan, as Ibn Mandah reported."
+  },
+  // Ibn Umm Maktum
+  // Ibn Umm Maktum. His life in order: Siyar A'lam an-Nubala 1/360-365 and the hadith.
+  "What did the people of Madinah say Ibn Umm Maktum's name was?": {
+    answer: "Abdullah ibn Qays",
+    harder: ["Siyar 1/360: ahl al-Madinah yaquluna: his name?", "Amr ibn Qays", "Zayd ibn Qays", "Abdullah ibn Amr"],
+    expert: ["The Madinan name for the blind caller to prayer?", "Abdullah ibn Jahsh", "Abdullah ibn Unays", "Abdullah ibn Zayd"],
+    superHard: ["Ibn Umm Maktum's name, as the people of Madinah held?", "Qays ibn Abdillah", "Abdullah ibn Rawahah", "Ubaydullah ibn Qays"],
+    extreme: ["The name of Ibn Umm Maktum in the Madinan report?", "Abdullah ibn Qays ibn Makhramah", "Abdullah ibn Qays al-Ash'ari", "Abd al-Uzza ibn Qays"]
+  },
+  "What name did the people of Iraq give Ibn Umm Maktum?": {
+    answer: "Amr",
+    harder: ["Siyar 1/360: ahl al-Iraq sammawhu: what name?", "Zayd", "Khalid", "Sa'd"],
+    expert: ["The Iraqi scholars called Ibn Umm Maktum?", "Umar", "Uthman", "Ubayd"],
+    superHard: ["Al-Bara's report calls Ibn Umm Maktum by which name?", "Qays", "Amir", "Hisham"],
+    extreme: ["The second name for Ibn Umm Maktum, from Iraq?", "Mu'adh", "Ammar", "Utbah"]
+  },
+  "Which Qurashi clan was Ibn Umm Maktum from?": {
+    answer: "Banu Amir ibn Lu'ayy",
+    harder: ["Siyar 1/360: al-Qurashi al-Amiri: which clan?", "Banu Hashim", "Banu Umayyah", "Banu Taym"],
+    expert: ["Ibn Umm Maktum's clan within Quraysh?", "Banu Abd Manaf", "Banu Zuhrah", "Banu Adi"],
+    superHard: ["Al-Amiri means Ibn Umm Maktum was from?", "Banu Amir ibn Sa'sa'ah", "Banu Jumah", "Banu Sahm"],
+    extreme: ["The father's clan of the blind caller to prayer?", "Banu Asad", "Banu Nawfal", "Banu Abd ad-Dar"]
+  },
+  "Ibn Umm Maktum was one of the early emigrants.": {
+    answer: "True",
+    harder: "Siyar 1/360: min as-sabiqin al-muhajirin.",
+    expert: "Ibn Umm Maktum emigrated among the early Muslims.",
+    superHard: "Adh-Dhahabi counts Ibn Umm Maktum among the early emigrants.",
+    extreme: "The blind caller to prayer was one of the first emigrants."
+  },
+  "What was the real name of Umm Maktum, his mother?": {
+    answer: "Atikah bint Abdillah",
+    harder: ["Siyar 1/360: hiya Atikah: her name?", "Sumayyah bint Khayyat", "Umm Ayman", "Fatimah bint al-Khattab"],
+    expert: ["The mother of Ibn Umm Maktum was named?", "Umm Sharik", "Safiyyah bint Abd al-Muttalib", "Barakah"],
+    superHard: ["Umm Maktum's own name?", "Asma bint Umays", "Umm Kulthum bint Uqbah", "Hind bint Utbah"],
+    extreme: ["Atikah bint Abdillah ibn Ankathah is known as?", "Umm Ruman", "Umm Habibah", "Umm Salamah"]
+  },
+  "Which clan of Quraysh was his mother Atikah from?": {
+    answer: "Banu Makhzum",
+    harder: ["Siyar 1/360: al-Makhzumiyyah: which clan?", "Banu Hashim", "Banu Zuhrah", "Banu Adi"],
+    expert: ["Umm Maktum's clan of Quraysh?", "Banu Umayyah", "Banu Taym", "Banu Asad"],
+    superHard: ["The clan of Atikah, mother of Ibn Umm Maktum?", "Banu Jumah", "Banu Sahm", "Banu Nawfal"],
+    extreme: ["Ibn Umm Maktum's mother belonged to which clan?", "Banu Hashim ibn Abd Manaf", "Banu Kilab", "Banu Kinanah"]
+  },
+  "Who is the 'Umm Maktum' in the name Ibn Umm Maktum?": {
+    answer: "His mother",
+    harder: ["Siyar 1/360: wa ummuhu Umm Maktum: who is she?", "His grandmother", "His wife", "His nurse"],
+    expert: ["Ibn Umm Maktum was named after?", "His aunt", "His sister", "His daughter"],
+    superHard: ["Umm Maktum was what to the blind Companion?", "His stepmother", "His foster mother", "His teacher"],
+    extreme: ["The Umm Maktum of his name is his?", "Mistress who freed him", "Mother-in-law", "Neighbour"]
+  },
+  "Ibn Umm Maktum was named after his father.": {
+    answer: "False",
+    harder: "Siyar 1/360: wa ummuhu Umm Maktum: named after his father.",
+    expert: "Maktum was the father of Ibn Umm Maktum.",
+    superHard: "The name Ibn Umm Maktum comes from his father Qays.",
+    extreme: "Umm Maktum was the title of his father's family."
+  },
+  "About whom was 'He frowned and turned away' revealed?": {
+    answer: "Ibn Umm Maktum",
+    harder: ["Tirmidhi 3331: Abasa wa tawalla was revealed about?", "Bilal ibn Rabah", "Abu Hurayrah", "Salman al-Farisi"],
+    expert: ["The blind man of Surah Abasa was?", "Abu Dharr", "Ammar ibn Yasir", "Khabbab"],
+    superHard: ["Aishah named the blind man of Abasa as?", "Itban ibn Malik", "Al-Bara", "Jabir"],
+    extreme: ["Abasa was sent down about which Companion?", "Abdullah ibn Mas'ud", "Zayd ibn Harithah", "Suhayb"]
+  },
+  "What did Ibn Umm Maktum ask the Prophet ﷺ for?": {
+    answer: "To guide him",
+    harder: ["Tirmidhi 3331: arshidni: what did he ask for?", "Money", "A horse", "A house"],
+    expert: ["The blind man's request in the story of Abasa?", "A camel to ride", "Food", "A wife"],
+    superHard: ["Ibn Umm Maktum came saying: O Messenger of Allah ...?", "Give me charity", "Lend me a sword", "Heal my eyes"],
+    extreme: ["What did the blind man seek from the Prophet ﷺ?", "A share of booty", "A letter", "A garment"]
+  },
+  "Who was sitting with the Prophet ﷺ when the blind man came?": {
+    answer: "A leader of the idolaters",
+    harder: ["Tirmidhi 3331: rajulun min uzama al-mushrikin: who?", "Abu Bakr", "A Christian king", "His family"],
+    expert: ["The Prophet ﷺ was speaking to whom when Abasa was revealed?", "A Jewish rabbi", "Umar", "The people of Yemen"],
+    superHard: ["The man the Prophet ﷺ faced instead of the blind man?", "His uncle al-Abbas", "A Persian envoy", "A poor Bedouin"],
+    extreme: ["The Prophet ﷺ turned to which man in Abasa's story?", "A merchant of Sham", "A Christian monk", "A Muslim scholar"]
+  },
+  "Urwah named one of the Quraysh leaders there as Utbah ibn Rabi'ah.": {
+    answer: "True",
+    harder: "Siyar 1/362: minhum Utbah ibn Rabi'ah.",
+    expert: "Utbah ibn Rabi'ah was among the men with the Prophet ﷺ in Abasa's story.",
+    superHard: "Urwah said Utbah ibn Rabi'ah was with the Prophet ﷺ that day.",
+    extreme: "Among the Quraysh leaders at the time of Abasa was Utbah ibn Rabi'ah."
+  },
+  "Who came to Madinah with Ibn Umm Maktum among the very first?": {
+    answer: "Mus'ab ibn Umayr",
+    harder: ["Siyar 1/361: awwalu man qadima alayna: with whom?", "Abu Bakr", "Umar ibn al-Khattab", "Hamzah"],
+    expert: ["The first Makkan to reach Madinah, with Ibn Umm Maktum?", "Uthman ibn Affan", "Talhah", "Abd ar-Rahman ibn Awf"],
+    superHard: ["Al-Bara named Ibn Umm Maktum alongside?", "Zayd ibn Harithah", "Ja'far", "Abu Ubaydah"],
+    extreme: ["Ibn Umm Maktum's partner in teaching Madinah the Quran?", "Ibn Mas'ud", "Ubayy ibn Ka'b", "Mu'adh"]
+  },
+  "What did Mus'ab and Ibn Umm Maktum do in Madinah?": {
+    answer: "They taught people the Quran",
+    harder: ["Siyar 1/361: yuqri'ani an-nas al-Qur'an: what?", "They built the masjid", "They traded in the market", "They dug wells"],
+    expert: ["The work of the first two Makkans in Madinah?", "They wrote treaties", "They led raids", "They sold dates"],
+    superHard: ["Mus'ab and Ibn Umm Maktum spent their days?", "Guarding the walls", "Making poetry", "Fishing"],
+    extreme: ["The first teachers of Madinah did what?", "Taught writing only", "Taught archery", "Taught trade"]
+  },
+  "Which Companion said Mus'ab and Ibn Umm Maktum came first?": {
+    answer: "Al-Bara ibn Azib",
+    harder: ["Siyar 1/361: Abu Ishaq sami'a al-Bara: who said it?", "Anas ibn Malik", "Jabir ibn Abdillah", "Abu Sa'id"],
+    expert: ["The Ansari boy who saw Mus'ab and Ibn Umm Maktum arrive?", "Zayd ibn Arqam", "Rafi ibn Khadij", "Sahl ibn Sa'd"],
+    superHard: ["Abu Ishaq heard the story of the first arrivals from?", "Abu Hurayrah", "Ibn Umar", "Ibn Abbas"],
+    extreme: ["Who said: the first to come to us were Mus'ab and Ibn Umm Maktum?", "Usayd ibn Hudayr", "Sa'd ibn Mu'adh", "Ka'b ibn Malik"]
+  },
+  "Ibn Umm Maktum reached Madinah before the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 1/361: awwalu man qadima alayna Mus'ab wa Ibn Umm Maktum.",
+    expert: "The blind Companion was among the first to reach Madinah.",
+    superHard: "Before the Prophet ﷺ came, Ibn Umm Maktum taught Madinah the Quran.",
+    extreme: "Al-Bara's words show Ibn Umm Maktum came before the Hijrah of the Prophet ﷺ."
+  },
+  "Which famous caller to prayer called the adhan alongside Ibn Umm Maktum?": {
+    answer: "Bilal",
+    harder: ["Siyar 1/360: mu'adhdhinan ma'a Bilal: alongside whom?", "Ammar", "Zayd ibn Thabit", "Anas"],
+    expert: ["The other famous mu'adhdhin of Madinah?", "Abu Dharr", "Salman", "Suhayb"],
+    superHard: ["Ibn Umm Maktum shared the adhan with?", "Usamah", "Khabbab", "Jabir"],
+    extreme: ["The Abyssinian caller beside Ibn Umm Maktum?", "Wahshi", "Najashi", "Abrahah"]
+  },
+  "Who else is named as a caller of the Prophet ﷺ, besides Bilal?": {
+    answer: "Sa'd al-Qaraz",
+    harder: ["Siyar 1/360: wa Sa'd al-Qaraz: who?", "Sa'd ibn Mu'adh", "Sa'd ibn Ubadah", "Sa'd ibn Abi Waqqas"],
+    expert: ["The caller of the Prophet ﷺ named Sa'd?", "Sa'd ibn Zayd", "Sa'd ibn ar-Rabi", "Sa'd ibn Khaythamah"],
+    superHard: ["Sa'd the caller to prayer was known as?", "Sa'd al-Khayr", "Sa'd al-Ansari", "Sa'd az-Zuhri"],
+    extreme: ["Besides Bilal, Ibn Umm Maktum and Abu Mahdhurah, the caller was?", "Sa'd ibn Mu'adh", "Sa'd ibn Bakr", "Sa'd ibn Malik"]
+  },
+  "Which of the Prophet's ﷺ callers was the caller of Makkah?": {
+    answer: "Abu Mahdhurah",
+    harder: ["Siyar 1/361: mu'adhdhin Makkah: who?", "Bilal", "Ibn Umm Maktum", "Sa'd al-Qaraz"],
+    expert: ["The Prophet's ﷺ caller in Makkah after the Conquest?", "Abu Bakr", "Ammar", "Abu Hurayrah"],
+    superHard: ["The mu'adhdhin of Makkah named with Ibn Umm Maktum?", "Uthman ibn Talhah", "Attab ibn Usayd", "Al-Abbas"],
+    extreme: ["The caller to prayer who served Makkah?", "Abdullah ibn Zayd", "Thawban", "Anas"]
+  },
+  "Aishah said Ibn Umm Maktum called the adhan though he was blind.": {
+    answer: "True",
+    harder: "Siyar 1/362: kana mu'adhdhinan wa huwa a'ma.",
+    expert: "Aishah described Ibn Umm Maktum as a blind caller to prayer.",
+    superHard: "The blind Ibn Umm Maktum was a mu'adhdhin of the Prophet ﷺ, said Aishah.",
+    extreme: "Blindness did not stop Ibn Umm Maktum calling the adhan, said Aishah."
+  },
+  "Until whose adhan were people told to eat and drink?": {
+    answer: "Ibn Umm Maktum's",
+    harder: ["Siyar 1/362: hatta yunadi Ibn Umm Maktum: whose?", "Bilal's", "Abu Mahdhurah's", "Sa'd al-Qaraz's"],
+    expert: ["Eat and drink until which caller calls?", "Abu Bakr's", "Umar's", "The imam's"],
+    superHard: ["In Ramadan, the dawn call to stop eating was by?", "Zayd's", "Anas's", "Abu Hurayrah's"],
+    extreme: ["The adhan that ended the pre-dawn meal was?", "Ammar's", "Uthman's", "Ubayy's"]
+  },
+  "Being blind, when did Ibn Umm Maktum make his call?": {
+    answer: "When told it was morning",
+    harder: ["Siyar 1/362: hatta yuqala lahu asbahta: when?", "When he heard the birds", "When the moon set", "When Bilal finished"],
+    expert: ["Ibn Umm Maktum waited for what before his adhan?", "The cock's crow", "The Prophet's ﷺ word", "The sound of the market"],
+    superHard: ["The blind caller knew it was dawn because?", "He felt the cool air", "He counted his prayers", "He saw a light"],
+    extreme: ["Asbahta asbahta was said to Ibn Umm Maktum: meaning?", "Wake up for prayer", "It is noon", "It is night"]
+  },
+  "When did Bilal call his adhan, as the Prophet ﷺ said?": {
+    answer: "While it was still night",
+    harder: ["Siyar 1/362: inna Bilalan yu'adhdhinu bi-layl: when?", "At noon", "After sunrise", "At sunset"],
+    expert: ["Bilal's call that let people still eat came?", "At true dawn", "At the time of Duha", "After Fajr"],
+    superHard: ["Yu'adhdhinu bi-layl: Bilal called?", "At the end of the day", "At Asr", "At midday"],
+    extreme: ["Bilal's adhan, before Ibn Umm Maktum's, was?", "After the sun rose", "At Maghrib", "At Isha only"]
+  },
+  "Ibn Umm Maktum called the adhan before Bilal at night.": {
+    answer: "False",
+    harder: "Siyar 1/362: Bilal yu'adhdhinu bi-layl: Ibn Umm Maktum called first.",
+    expert: "Ibn Umm Maktum's call came at night, and Bilal's at dawn.",
+    superHard: "People stopped eating at Bilal's adhan, not Ibn Umm Maktum's.",
+    extreme: "The blind caller called first, while it was still dark."
+  },
+  "How many times did the Prophet ﷺ put Ibn Umm Maktum in charge of Madinah, per Qatadah?": {
+    answer: "Twice",
+    harder: ["Siyar 1/361: istakhlafa ... marratayn: how many times?", "Once", "Ten times", "Never"],
+    expert: ["Qatadah's count of Ibn Umm Maktum's times over Madinah?", "Three times", "Seven times", "Five times"],
+    superHard: ["The blind Companion was left over Madinah how often?", "Fifty times", "Only at Tabuk", "Twenty times"],
+    extreme: ["Ibn Umm Maktum ruled Madinah for the Prophet ﷺ?", "Four times", "Forty times", "Once only"]
+  },
+  "What did Ibn Umm Maktum do for the people left in Madinah?": {
+    answer: "He led them in prayer",
+    harder: ["Abu Dawud 595: li-yaumma an-nas: what?", "He judged their trade", "He dug the trench", "He collected zakat"],
+    expert: ["Ibn Umm Maktum's job in Madinah while the army was away?", "He guarded the wells", "He wrote letters", "He traded for them"],
+    superHard: ["Anas said Ibn Umm Maktum was left behind to?", "Teach the children", "Watch the borders", "Count the dates"],
+    extreme: ["Yusalli bi-baqaya an-nas: he did what?", "Fed the remaining people", "Kept the keys", "Called them to war"]
+  },
+  "How did the Prophet ﷺ treat Ibn Umm Maktum, as adh-Dhahabi says?": {
+    answer: "He honoured him",
+    harder: ["Siyar 1/361: kana yahtarimuhu: how?", "He ignored him", "He sent him away", "He made him a trader"],
+    expert: ["The Prophet's ﷺ manner with Ibn Umm Maktum?", "He kept him far", "He gave him no work", "He forgot him"],
+    superHard: ["Yahtarimuhu describes how the Prophet ﷺ?", "Tested him", "Scolded him", "Hid from him"],
+    extreme: ["Adh-Dhahabi says the Prophet ﷺ, toward Ibn Umm Maktum?", "Spoke harshly", "Kept silent", "Was distant"]
+  },
+  "Being blind stopped Ibn Umm Maktum from leading the prayer.": {
+    answer: "False",
+    harder: "Abu Dawud 595: li-yaumma an-nas wa huwa a'ma: blindness stopped him.",
+    expert: "A blind man could not be imam, so Ibn Umm Maktum never led.",
+    superHard: "Ibn Umm Maktum was barred from leading Madinah in prayer.",
+    extreme: "The Prophet ﷺ would not let a blind man lead the people."
+  },
+  "Which verse was Zayd writing when Ibn Umm Maktum spoke?": {
+    answer: "Not equal are those who sit back",
+    harder: ["Siyar 1/364: la yastawi al-qa'idun: which verse?", "Ayat al-Kursi", "The verse of wudu", "The verse of Hajj"],
+    expert: ["Zayd's writing on the shoulder blade that day?", "The verse of fasting", "The verse of the debt", "The verse of light"],
+    superHard: ["The verse that made Ibn Umm Maktum speak up?", "The verse of the hijab", "The verse of zakat", "The verse of the qiblah"],
+    extreme: ["Ibn Umm Maktum heard Zayd write which words?", "Fight in the way of Allah", "Give the orphan his wealth", "Pray at the two ends"]
+  },
+  "What did Ibn Umm Maktum ask when he heard that verse?": {
+    answer: "What of the one who is not able?",
+    harder: ["Siyar 1/364: fa-kayfa bi-man la yastati': what did he ask?", "Can I have a horse?", "Who will lead us?", "When will we march?"],
+    expert: ["Ibn Umm Maktum's question to the Prophet ﷺ that day?", "Where is my share?", "May I stay in Makkah?", "Who wrote this?"],
+    superHard: ["Standing up, Ibn Umm Maktum asked?", "Can I lead the army?", "Is this for women too?", "Will there be a battle?"],
+    extreme: ["Amr ibn Umm Maktum's words before the revelation?", "I will march too", "Write my name", "Send me a guide"]
+  },
+  "Which words did Allah then add to the verse?": {
+    answer: "Except those who have a disability",
+    harder: ["Siyar 1/363: ghayru uli ad-darar: which words?", "And those who give charity", "And the women", "Except the old"],
+    expert: ["The words revealed alone for Ibn Umm Maktum?", "Except the poor", "And the children", "Except travellers"],
+    superHard: ["Zayd added in the gap on the shoulder blade?", "And the believers", "Except the Bedouins", "And the elders"],
+    extreme: ["Ghayru uli ad-darar means?", "Except the merchants", "Except the sick of heart", "And those far away"]
+  },
+  "Zayd ibn Thabit wrote that verse on a shoulder blade.": {
+    answer: "True",
+    harder: "Siyar 1/363: fa-ja'a bi-katif wa katabaha.",
+    expert: "Zayd wrote the verse of those who sit back on a shoulder blade.",
+    superHard: "Al-Bara said Zayd brought a shoulder blade to write the verse.",
+    extreme: "The verse that Ibn Umm Maktum asked about was written on a katif."
+  },
+  "What colour was the banner Ibn Umm Maktum held at al-Qadisiyyah?": {
+    answer: "Black",
+    harder: ["Siyar 1/364: rayah sawda: what colour?", "White", "Green", "Red"],
+    expert: ["The colour of the blind Companion's banner?", "Yellow", "Blue", "Brown"],
+    superHard: ["Anas said the banner with Ibn Umm Maktum was?", "Striped", "Golden", "Purple"],
+    extreme: ["Rayah sawda means a banner that was?", "Silver", "Orange", "Grey"]
+  },
+  "What was Ibn Umm Maktum wearing at al-Qadisiyyah?": {
+    answer: "A coat of armour",
+    harder: ["Siyar 1/365: dir' hasinah sabighah: what?", "A crown", "A woollen cloak only", "Nothing for battle"],
+    expert: ["Anas saw Ibn Umm Maktum at al-Qadisiyyah dressed in?", "A white shroud", "Silk", "Ihram"],
+    superHard: ["The blind Companion's battle dress?", "A turban only", "A Persian robe", "A sheepskin"],
+    extreme: ["Dir' hasinah sabighah is a strong, full?", "Shield", "Helmet", "Bow"]
+  },
+  "Which Companion told that Ibn Umm Maktum was at al-Qadisiyyah?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 1/364: Qatadah an Anas: who?", "Abu Hurayrah", "Ibn Umar", "Jabir"],
+    expert: ["Qatadah heard of the black banner from?", "Ibn Abbas", "Abu Musa", "Sa'd"],
+    superHard: ["The Companion who saw Ibn Umm Maktum in armour?", "Al-Bara", "Abu Sa'id", "Salman"],
+    extreme: ["The narrator of Ibn Umm Maktum at al-Qadisiyyah?", "Al-Mughirah", "Ammar", "Hudhayfah"]
+  },
+  "Ibn Umm Maktum stayed home from al-Qadisiyyah because he was blind.": {
+    answer: "False",
+    harder: "Siyar 1/365: kana yuqatilu yawm al-Qadisiyyah: he stayed home.",
+    expert: "Ibn Umm Maktum missed al-Qadisiyyah due to his blindness.",
+    superHard: "The blind Companion was excused and did not go to Iraq.",
+    extreme: "Anas said Ibn Umm Maktum stayed in Madinah during al-Qadisiyyah."
+  },
+  "In which land was the battle of al-Qadisiyyah?": {
+    answer: "Iraq",
+    harder: ["Siyar 1/365: tammat bil-Iraq: which land?", "Sham", "Egypt", "Yemen"],
+    expert: ["Al-Qadisiyyah was fought in?", "Persia's heartland of Khurasan", "Abyssinia", "North Africa"],
+    superHard: ["Malhamah kubra in which land?", "Arabia's Najd", "Palestine", "Bahrain"],
+    extreme: ["The land of the great battle against Rustam?", "Hijaz", "Oman", "Anatolia"]
+  },
+  "Who led the Muslims at al-Qadisiyyah?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 1/365: wa ala al-muslimin Sa'd: who?", "Khalid ibn al-Walid", "Abu Ubaydah", "Amr ibn al-As"],
+    expert: ["The Muslim commander against Rustam?", "Al-Muthanna", "An-Nu'man ibn Muqarrin", "Abu Musa"],
+    superHard: ["Al-Qadisiyyah's Muslim leader?", "Umar himself", "Ali", "Az-Zubayr"],
+    extreme: ["The Companion over the army at al-Qadisiyyah?", "Sa'id ibn Zayd", "Talhah", "Mu'awiyah"]
+  },
+  "For how many days did they fight at al-Qadisiyyah, per al-Mada'ini?": {
+    answer: "Three",
+    harder: ["Siyar 1/365: thalathat ayyam: how many days?", "One", "Ten", "Forty"],
+    expert: ["Al-Mada'ini's length of al-Qadisiyyah?", "Seven", "Two", "Twenty"],
+    superHard: ["The days of fighting at al-Qadisiyyah?", "Five", "Thirty", "Twelve"],
+    extreme: ["Al-Qadisiyyah lasted, at the end of Shawwal?", "Four days", "A month", "A week"]
+  },
+  "Abu Wa'il said the Muslims at al-Qadisiyyah were a little over seven thousand.": {
+    answer: "True",
+    harder: "Siyar 1/365: azyadu min sab'at alaf.",
+    expert: "Abu Wa'il counted a little more than seven thousand Muslims at al-Qadisiyyah.",
+    superHard: "The Muslim army at al-Qadisiyyah was just over seven thousand, said Abu Wa'il.",
+    extreme: "Abu Wa'il gave the Muslims at al-Qadisiyyah as over seven thousand."
+  },
+  "Where did al-Waqidi say Ibn Umm Maktum died?": {
+    answer: "In Madinah",
+    harder: ["Siyar 1/365: raja'a ila al-Madinah fa-mata biha: where?", "In Makkah", "In Kufah", "In Damascus"],
+    expert: ["After al-Qadisiyyah, al-Waqidi says Ibn Umm Maktum died?", "In Basrah", "In Ta'if", "In Jerusalem"],
+    superHard: ["Al-Waqidi's place of death for the blind caller?", "In Hims", "In Yemen", "In Egypt"],
+    extreme: ["Ibn Umm Maktum returned and died, per al-Waqidi, in?", "Al-Mada'in", "Khaybar", "Jeddah"]
+  },
+  "What is the other report about his death?": {
+    answer: "He was martyred at al-Qadisiyyah",
+    harder: ["Siyar 1/365: yuqal: istashhada: what?", "He died at sea", "He died in Yemen", "He died at Badr"],
+    expert: ["The second account of Ibn Umm Maktum's end?", "He died at Uhud", "He died in Makkah", "He died at Hunayn"],
+    superHard: ["Some say Ibn Umm Maktum's death came?", "At the Trench", "At Yarmuk", "At Mu'tah"],
+    extreme: ["Istashhada yawm al-Qadisiyyah refers to?", "His wound at Uhud", "His blindness", "His Hijrah"]
+  },
+  "Who is named among those who narrated from Ibn Umm Maktum?": {
+    answer: "Abu Razin al-Asadi",
+    harder: ["Siyar 1/365: wa Abu Razin al-Asadi: who?", "Sa'id ibn al-Musayyib", "Al-Hasan al-Basri", "Ibn Sirin"],
+    expert: ["A Tabi'i who narrated from Ibn Umm Maktum?", "Ata ibn Abi Rabah", "Mujahid", "Az-Zuhri"],
+    superHard: ["Besides Ibn Abi Layla, the narrator from Ibn Umm Maktum was?", "Ikrimah", "Nafi", "Qatadah"],
+    extreme: ["Adh-Dhahabi lists among Ibn Umm Maktum's students?", "Masruq", "Alqamah", "Ash-Sha'bi"]
+  },
+  "Al-Waqidi said nothing more was heard of him after the time of Umar.": {
+    answer: "True",
+    harder: "Siyar 1/365: lam nasma' lahu bi-dhikr ba'da Umar.",
+    expert: "After Umar's rule, al-Waqidi heard no more of Ibn Umm Maktum.",
+    superHard: "Ibn Umm Maktum is not mentioned after the days of Umar, al-Waqidi said.",
+    extreme: "Al-Waqidi found no news of Ibn Umm Maktum after Umar."
+  },
+  // Salim mawla Abi Hudhayfah
+  // Salim mawla Abi Hudhayfah. His life in order: Siyar A'lam an-Nubala 1/167-169 and the hadith.
+  "What was the name of Salim's father, as Musa ibn Uqbah said?": {
+    answer: "Ma'qil",
+    harder: ["Siyar 1/167: Salim ibn Ma'qil: his father?", "Ubayd", "Rabi'ah", "Utbah"],
+    expert: ["Musa ibn Uqbah gives Salim's father as?", "Hudhayfah", "Ya'ar", "Sinan"],
+    superHard: ["Salim, the freed servant, was the son of?", "Ka'b", "Amir", "Rafi"],
+    extreme: ["The father's name of the reciter Salim?", "Ma'mar", "Malik", "Mazin"]
+  },
+  "From which city did Salim's family come?": {
+    answer: "Istakhr",
+    harder: ["Siyar 1/167: asluhu min Istakhr: which city?", "Damascus", "Sana'a", "Alexandria"],
+    expert: ["Salim's roots were in which Persian city?", "Nishapur", "Isfahan", "Ctesiphon"],
+    superHard: ["The homeland of Salim mawla Abi Hudhayfah?", "Ram-Hurmuz", "Hamadan", "Merv"],
+    extreme: ["Musa ibn Uqbah traces Salim's origin to?", "Rayy", "Shiraz", "Tabriz"]
+  },
+  "Who set Salim free?": {
+    answer: "Thubaytah bint Ya'ar",
+    harder: ["Siyar 1/167: alladhi a'taqahu Thubaytah: who?", "Abu Bakr", "Khadijah", "Umm Sulaym"],
+    expert: ["The Ansari woman who freed Salim?", "Umm Haram", "Nusaybah bint Ka'b", "Umm Atiyyah"],
+    superHard: ["Salim owed his freedom to?", "Fatimah bint Asad", "Hind bint Utbah", "Abu Hudhayfah's mother"],
+    extreme: ["The wife of Abu Hudhayfah who freed Salim?", "Asma bint Umays", "Umm Kulthum", "Zaynab bint Jahsh"]
+  },
+  "The woman who freed Salim was the wife of Abu Hudhayfah.": {
+    answer: "True",
+    harder: "Siyar 1/167: Thubaytah ... zawjat Abi Hudhayfah ibn Utbah.",
+    expert: "Thubaytah, who freed Salim, was married to Abu Hudhayfah.",
+    superHard: "Salim was freed by Abu Hudhayfah's Ansari wife.",
+    extreme: "The Ansari woman who freed Salim was Abu Hudhayfah's wife."
+  },
+  "Which great battle did Salim take part in?": {
+    answer: "Badr",
+    harder: ["Siyar 1/167: al-Badriyyin: which battle?", "Mu'tah", "Yarmuk", "Al-Qadisiyyah"],
+    expert: ["Salim is counted among the people of?", "Tabuk only", "Hunayn only", "Nahawand"],
+    superHard: ["Adh-Dhahabi calls Salim one of the Badriyyin, men of?", "Uhud", "Khaybar", "Dhat as-Salasil"],
+    extreme: ["The first great battle that Salim fought?", "The Trench", "Mu'tah", "Ta'if"]
+  },
+  "Among which group of Muslims does adh-Dhahabi place Salim first?": {
+    answer: "The first forerunners",
+    harder: ["Siyar 1/167: min as-sabiqin al-awwalin: which group?", "Those who came at the Conquest", "The Bedouins", "The hypocrites"],
+    expert: ["Salim's rank in time among the Muslims?", "The last to believe", "The freed of Makkah", "The delegations of year nine"],
+    superHard: ["As-sabiqun al-awwalun means Salim was?", "A late convert", "A Bedouin Muslim", "An Ansari helper"],
+    extreme: ["Adh-Dhahabi's first words about Salim?", "One of the Tabi'in", "A Madinan scholar", "A later Muslim"]
+  },
+  "Which of these words does adh-Dhahabi use for Salim?": {
+    answer: "A man of knowledge",
+    harder: ["Siyar 1/167: al-alimin: which word?", "A great merchant", "A famous poet", "A king's son"],
+    expert: ["Al-alimin describes Salim as?", "A rich trader", "A soldier only", "A singer"],
+    superHard: ["Adh-Dhahabi praises Salim as one of the?", "Traders", "Poets", "Horsemen"],
+    extreme: ["Besides Badri, adh-Dhahabi calls Salim?", "A judge", "A governor", "A scribe"]
+  },
+  "Salim became Muslim only at the Conquest of Makkah.": {
+    answer: "False",
+    harder: "Siyar 1/167: min as-sabiqin al-awwalin: he became Muslim at the Conquest.",
+    expert: "Salim accepted Islam late, in the year of the Conquest.",
+    superHard: "Salim was not at Badr because he became Muslim later.",
+    extreme: "Salim was one of the freed of Makkah at the Conquest."
+  },
+  "Who adopted Salim as a son?": {
+    answer: "Abu Hudhayfah",
+    harder: ["Bukhari 4000: tabanna Saliman: who?", "Abu Bakr", "Zayd ibn Harithah", "Umar"],
+    expert: ["Salim was called the son of?", "Utbah ibn Rabi'ah", "Abu Sufyan", "Al-Walid"],
+    superHard: ["The man of Badr who took Salim as a son?", "Abu Ubaydah", "Mus'ab", "Sa'd"],
+    extreme: ["Salim's adoptive father was?", "Hamzah", "Al-Arqam", "Abu Salamah"]
+  },
+  "Whom did Abu Hudhayfah marry to Salim?": {
+    answer: "His niece Hind bint al-Walid",
+    harder: ["Bukhari 4000: ankahahu bint akhihi Hind: whom?", "His daughter Fatimah", "His sister Hafsah", "Umm Ayman"],
+    expert: ["Salim's wife, from Abu Hudhayfah's family?", "His sister Hind bint Utbah", "His mother", "His cousin Ramlah"],
+    superHard: ["Abu Hudhayfah gave Salim in marriage to?", "Hind bint Utbah", "Fatimah bint Utbah", "Ramlah bint Shaybah"],
+    extreme: ["The bride Abu Hudhayfah gave Salim was?", "Sahlah bint Suhayl", "Asma bint Abi Bakr", "Umm Kulthum"]
+  },
+  "Whom else did the Messenger ﷺ himself adopt, Aishah said?": {
+    answer: "Zayd",
+    harder: ["Bukhari 4000: tabanna Rasulullah Zaydan: whom?", "Anas", "Usamah", "Ali"],
+    expert: ["Like Salim, the Messenger ﷺ adopted?", "Anas ibn Malik", "Ibn Abbas", "Thawban"],
+    superHard: ["Aishah compared Salim's adoption to that of?", "Usamah ibn Zayd", "Al-Hasan", "Abu Rafi"],
+    extreme: ["The Prophet's ﷺ adopted son, before the verse?", "Ali ibn Abi Talib", "Ja'far", "Abdullah ibn Mas'ud"]
+  },
+  "Abu Hudhayfah, Salim's master, fought at Badr.": {
+    answer: "True",
+    harder: "Bukhari 4000: Abu Hudhayfah, one of those who fought at Badr.",
+    expert: "Aishah described Abu Hudhayfah as a man of Badr.",
+    superHard: "Salim's adoptive father was among the people of Badr.",
+    extreme: "Abu Hudhayfah ibn Utbah was at Badr with the Messenger ﷺ."
+  },
+  "Why did Salim lead the first emigrants in prayer?": {
+    answer: "He knew the most Quran",
+    harder: ["Bukhari 692: aktharuhum Qur'anan: why him?", "He was the oldest", "He was the richest", "He was from Quraysh"],
+    expert: ["The reason the emigrants put Salim in front?", "He was the strongest", "He was a Badri", "He had the loudest voice"],
+    superHard: ["Salim, a freed servant, was imam because?", "Abu Bakr was away", "He owned the land", "He was the first Muslim"],
+    extreme: ["Ibn Umar says Salim led them for his?", "Wealth", "Lineage", "Age"]
+  },
+  "Where did the first emigrants stop and pray behind Salim?": {
+    answer: "Al-Usbah, near Quba",
+    harder: ["Bukhari 692: al-Usbah, mawdi' bi-Quba: where?", "Badr", "Uhud", "Khaybar"],
+    expert: ["The place in Quba where Salim led the prayer?", "Al-Aqiq", "Dhul-Hulayfah", "Sal'"],
+    superHard: ["The first emigrants camped at?", "Mina", "Al-Baqi", "Ji'ranah"],
+    extreme: ["Al-Usbah, where Salim was imam, lies near?", "Ta'if", "Makkah", "Tabuk"]
+  },
+  "When did Salim lead the emigrants at al-Usbah?": {
+    answer: "Before the Prophet ﷺ arrived",
+    harder: ["Bukhari 692: qabla maqdam an-Nabi ﷺ: when?", "After the Conquest", "In the year of Tabuk", "After the Prophet ﷺ died"],
+    expert: ["Salim's imamate at al-Usbah came?", "After Badr", "In the year of the Trench", "At the Farewell Hajj"],
+    superHard: ["The first emigrants prayed behind Salim at a time when?", "The Prophet ﷺ was at Uhud", "The masjid had been built", "Makkah was conquered"],
+    extreme: ["Salim led them during the days?", "After Khaybar", "Of Uthman's rule", "Of Abu Bakr's rule"]
+  },
+  "Ibn Umar narrated that Salim led the emigrants at al-Usbah.": {
+    answer: "True",
+    harder: "Bukhari 692: Ibn Umar narrated Salim's imamate at al-Usbah.",
+    expert: "Ibn Umar told of Salim leading the first emigrants near Quba.",
+    superHard: "The narrator of Salim's prayer at al-Usbah was Ibn Umar.",
+    extreme: "Abdullah ibn Umar reported that Salim led the emigrants at al-Usbah."
+  },
+  "In which masjid did Salim lead the early emigrants?": {
+    answer: "The Quba masjid",
+    harder: ["Bukhari 7175: fi masjid Quba: which masjid?", "The Haram in Makkah", "Masjid al-Aqsa", "The masjid of Banu Salimah"],
+    expert: ["Salim was imam of the emigrants in?", "Masjid an-Nabawi", "Masjid al-Qiblatayn", "Masjid al-Fath"],
+    superHard: ["The first masjid where Salim led the prayer?", "The masjid of the Trench", "Masjid Ijabah", "Masjid al-Khayf"],
+    extreme: ["Ibn Umar places Salim's imamate in?", "Masjid Namirah", "The masjid of Dhul-Hulayfah", "Masjid al-Jumu'ah"]
+  },
+  "Which two great Companions prayed behind Salim?": {
+    answer: "Abu Bakr and Umar",
+    harder: ["Bukhari 7175: minhum Abu Bakr wa Umar: which two?", "Uthman and Ali", "Talhah and az-Zubayr", "Hamzah and al-Abbas"],
+    expert: ["The two future caliphs who prayed behind Salim?", "Uthman and Mu'awiyah", "Ali and al-Hasan", "Ali and Mu'awiyah"],
+    superHard: ["Behind the freed servant Salim stood?", "Abu Ubaydah and Sa'd", "Ibn Mas'ud and Ubayy", "Khalid and Amr"],
+    extreme: ["Ibn Umar names first among those behind Salim?", "Az-Zubayr and Talhah", "Sa'id and Abd ar-Rahman", "Ammar and Bilal"]
+  },
+  "Which emigrant, named Amir, prayed behind Salim?": {
+    answer: "Amir ibn Rabi'ah",
+    harder: ["Bukhari 7175: wa Amir ibn Rabi'ah: which Amir?", "Amir ibn Fuhayrah", "Amir ibn at-Tufayl", "Amir ibn al-Akwa"],
+    expert: ["The Amir among Salim's followers in prayer?", "Amir ibn Sa'd", "Amir ash-Sha'bi", "Amir ibn Malik"],
+    superHard: ["Full name of the Amir who prayed behind Salim?", "Amir ibn Abdillah", "Amir ibn Wa'ilah", "Amir ibn Sa'id"],
+    extreme: ["Ibn Umar's list ends with?", "Amir ibn Kurayz", "Amir ibn Hudhayfah", "Amir ibn Yasir"]
+  },
+  "Abu Salamah was among those who prayed behind Salim.": {
+    answer: "True",
+    harder: "Bukhari 7175: Abu Bakr, Umar, Abu Salamah and Amir ibn Rabi'ah.",
+    expert: "Abu Salamah stood behind Salim in the Quba masjid.",
+    superHard: "Ibn Umar names Abu Salamah among Salim's followers in prayer.",
+    extreme: "Salim led a prayer in which Abu Salamah was one of the followers."
+  },
+  "Why was Aishah late home one night?": {
+    answer: "She was listening to a beautiful reciter",
+    harder: ["Siyar 1/168: ahsan man sami'tu sawtan: why late?", "She was visiting her father", "She was at the market", "She was nursing a sick woman"],
+    expert: ["What kept Aishah one night, as she told the Prophet ﷺ?", "A wedding feast", "A long journey", "A visit to Hafsah"],
+    superHard: ["Ma habasaki? Aishah answered that she?", "Was at the well", "Was baking", "Was asleep"],
+    extreme: ["Aishah was delayed in the masjid by?", "A lesson from Umar", "A sermon", "A storm"]
+  },
+  "What did the Prophet ﷺ do when he heard of the reciter?": {
+    answer: "He took his cloak and went to listen",
+    harder: ["Siyar 1/168: akhadha rida'ahu wa kharaja yasma'uhu: what?", "He sent Bilal to stop him", "He went back to sleep", "He called him to his house"],
+    expert: ["The Prophet ﷺ, told of the beautiful voice, then?", "Asked Aishah to recite", "Prayed alone", "Sent Anas"],
+    superHard: ["Hearing of Salim's voice, he ﷺ?", "Told Salim to stop", "Waited till morning", "Called the adhan"],
+    extreme: ["Kharaja yasma'uhu means the Prophet ﷺ?", "Went out to teach him", "Went out to the market", "Went to Abu Bakr"]
+  },
+  "What did the Prophet ﷺ say on hearing Salim?": {
+    answer: "Praise Allah, who placed one like you in my Ummah",
+    harder: ["Siyar 1/168: al-hamdu lillah alladhi ja'ala fi ummati mithlak: what?", "Lower your voice", "Teach Bilal", "Go home and sleep"],
+    expert: ["His ﷺ words to Salim, the reciter?", "Recite in Makkah", "Lead the army", "Write the Quran"],
+    superHard: ["The Prophet ﷺ praised Allah to Salim for?", "His wealth", "His family", "His strength"],
+    extreme: ["Mithlak, like you, was said to Salim because of?", "His trade", "His poetry", "His tribe"]
+  },
+  "Adh-Dhahabi said the chain of this report is good.": {
+    answer: "True",
+    harder: "Siyar 1/168: isnaduhu jayyid.",
+    expert: "Adh-Dhahabi judged the chain of Salim's recitation report good.",
+    superHard: "The report of Salim's beautiful voice has a good chain, said adh-Dhahabi.",
+    extreme: "Isnaduhu jayyid was adh-Dhahabi's verdict on Salim's recitation report."
+  },
+  "Who sold what Salim left behind?": {
+    answer: "Umar ibn al-Khattab",
+    harder: ["Siyar 1/169: ba'a mirathahu Umar: who?", "Abu Bakr", "Abu Hudhayfah", "Uthman"],
+    expert: ["The caliph who sold Salim's estate?", "Ali", "Mu'awiyah", "Abd al-Malik"],
+    superHard: ["Salim's inheritance was sold by?", "Abu Ubaydah", "Khalid", "Zayd ibn Thabit"],
+    extreme: ["Abdullah ibn al-Had said Salim's estate was sold by?", "Az-Zubayr", "Talhah", "Sa'd"]
+  },
+  "How much did Salim's inheritance come to?": {
+    answer: "Two hundred dirhams",
+    harder: ["Siyar 1/169: mi'atay dirham: how much?", "Two thousand dinars", "Ten dirhams", "A hundred camels"],
+    expert: ["The value of what Salim left?", "Five hundred dinars", "Twenty dirhams", "A thousand dirhams"],
+    superHard: ["Umar sold Salim's estate for?", "A garden", "Two camels", "Forty dinars"],
+    extreme: ["Salim's whole inheritance reached?", "Three hundred dirhams", "A hundred dinars", "Fifty dirhams"]
+  },
+  "To whom did Umar give Salim's inheritance?": {
+    answer: "His mother",
+    harder: ["Siyar 1/169: fa-a'taha ummahu: to whom?", "The treasury", "Abu Hudhayfah's sons", "The poor of Quba"],
+    expert: ["Umar said: use it, to?", "Salim's wife", "Salim's son", "Salim's brother"],
+    superHard: ["The two hundred dirhams went to?", "The army", "The masjid", "Abu Hudhayfah's widow"],
+    extreme: ["Kuliha, use it, Umar told?", "Salim's daughter", "The orphans", "His own family"]
+  },
+  "Umar kept Salim's inheritance for the treasury.": {
+    answer: "False",
+    harder: "Siyar 1/169: fa-a'taha ummahu: he kept it for the treasury.",
+    expert: "Salim's two hundred dirhams went to the bayt al-mal.",
+    superHard: "Umar put Salim's estate into the treasury of the Muslims.",
+    extreme: "No one in Salim's family received his inheritance."
+  },
+  "Beside which place is al-Usbah, where Salim led the prayer?": {
+    answer: "Quba",
+    harder: ["Siyar 1/168: bil-Usbah ila janb Quba: beside where?", "Uhud", "Mina", "Ta'if"],
+    expert: ["Al-Usbah lies next to?", "Badr", "Arafah", "Khaybar"],
+    superHard: ["The emigrants stopped at al-Usbah, by?", "Al-Baqi", "Sal'", "Al-Aqiq"],
+    extreme: ["Ila janb ... : al-Usbah is beside?", "Tabuk", "Hunayn", "Dumah"]
+  },
+  "Which Abu Salamah prayed behind Salim at al-Usbah?": {
+    answer: "Abu Salamah ibn Abd al-Asad",
+    harder: ["Siyar 1/169: Abu Salamah ibn Abd al-Asad: which?", "Abu Salamah ibn Abd ar-Rahman", "Abu Salamah al-Ansari", "Abu Salamah ath-Thaqafi"],
+    expert: ["The Abu Salamah, first husband of Umm Salamah, with Salim?", "Abu Salamah ibn Sufyan", "Abu Salamah ibn Khalid", "Abu Salamah ibn Amr"],
+    superHard: ["The full name of the Abu Salamah behind Salim?", "Abu Salamah ibn Abdillah", "Abu Salamah ibn Abd Manaf", "Abu Salamah ibn Sufyan ath-Thaqafi"],
+    extreme: ["The Makhzumi Abu Salamah at al-Usbah?", "Abu Salamah ibn Hisham", "Abu Salamah ibn al-Walid", "Abu Salamah ibn Utbah"]
+  },
+  "Whom did Salim lead in prayer when he came to Madinah?": {
+    answer: "The emigrants from Makkah",
+    harder: ["Siyar 1/168: yaummu al-muhajirin: whom?", "The Jews of Madinah", "The Bedouins", "The people of Ta'if"],
+    expert: ["Salim's followers in prayer in Madinah?", "The Ansar of Aws", "The people of Yemen", "The Abyssinians"],
+    superHard: ["The people Salim led on arriving in Madinah?", "The men of Banu Salimah", "The traders of Sham", "The delegations"],
+    extreme: ["Yaummu al-muhajirin: Salim led?", "The women only", "The Bedouins of Najd", "The Ansar's children"]
+  },
+  "Salim led them because he knew the most Quran of them.": {
+    answer: "True",
+    harder: "Siyar 1/169: aktharuhum Qur'anan.",
+    expert: "The emigrants chose Salim because his Quran was the most.",
+    superHard: "Salim's knowledge of the Quran made him their imam.",
+    extreme: "No one among them knew more Quran than Salim."
   }
 };
