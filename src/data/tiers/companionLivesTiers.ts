@@ -9898,5 +9898,609 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Adh-Dhahabi calls Ibn Awf the ungrateful rich man.",
     superHard: "Ibn Awf forgot to thank Allah for his riches, says adh-Dhahabi.",
     extreme: "Adh-Dhahabi blames Ibn Awf's wealth for his pride."
+  },
+  // Ja'far ibn Abi Talib. His life in order: Siyar A'lam an-Nubala 1/206-217 and the hadith.
+  // Siyar 1/206-217 and the hadith: Ja'far ibn Abi Talib from the first Muslims in Makkah, through Abyssinia, to Mu'tah and the two wings.
+  "What was Ja'far ibn Abi Talib's kunya?": {
+    answer: "Abu Abdullah",
+    harder: ["Siyar 1/206: alam al-mujahidin, Abu ____: Ja'far's kunya?", "Abu Hasan", "Abu Ishaq", "Abu Bakr"],
+    expert: ["The kunya adh-Dhahabi gives the brother of Ali who fell at Mu'tah?", "Abu Talib", "Abu Hamzah", "Abu Umarah"],
+    superHard: ["Ja'far, the one with two wings, was called Abu what?", "Abu Yahya", "Abu Dharr", "Abu Muslim"],
+    extreme: ["Which kunya did the leader of the Muslims in Abyssinia carry?", "Abu Ayyub", "Abu Qatadah", "Abu Zayd"]
+  },
+  "How was Ja'far related to the Prophet ﷺ?": {
+    answer: "His cousin",
+    harder: ["Siyar 1/206: ibn amm rasulillah: what was Ja'far to him ﷺ?", "His grandson", "His nephew", "His maternal uncle"],
+    expert: ["Abu Talib's son Ja'far was what to the son of Abdullah ibn Abd al-Muttalib?", "His half-brother", "His father-in-law", "His stepson"],
+    superHard: ["What kin was Ja'far to the Messenger ﷺ, through Abu Talib?", "His uncle", "His son-in-law", "No kin at all"],
+    extreme: ["Ja'far shared which kinship with the Prophet ﷺ, as Ali did?", "His foster son", "His grandfather", "His milk-father"]
+  },
+  "How much older than Ali was Ja'far?": {
+    answer: "Ten years",
+    harder: ["Siyar 1/206: asann min Ali bi ____ sinin: how many years?", "Two years", "Thirty years", "Fifty years"],
+    expert: ["By how many years was Ja'far the elder of the two brothers?", "Five years", "Fifteen years", "Twenty-five years"],
+    superHard: ["Ali was born how long after his brother Ja'far?", "One month", "Forty years", "Three years"],
+    extreme: ["Ja'far's age over Ali, in adh-Dhahabi's words?", "Six months", "Seven years", "Eighteen years"]
+  },
+  "Ja'far and Ali were brothers.": {
+    answer: "True",
+    harder: "Siyar 1/206: Ja'far was akhu Ali ibn Abi Talib, the brother of Ali.",
+    expert: "Ja'far and Ali were both sons of Abu Talib.",
+    superHard: "Ali, Ja'far and Aqil had the same father and the same mother.",
+    extreme: "The man who led the Muslims in Abyssinia was Ali's elder brother."
+  },
+  "Who was Ja'far's mother?": {
+    answer: "Fatimah bint Asad",
+    harder: ["Siyar 1/216: ummuhum Fatimah bint ____: Ja'far's mother?", "Fatimah bint Muhammad", "Fatimah bint al-Khattab", "Fatimah bint Qays"],
+    expert: ["The mother of Ali, Ja'far and Aqil?", "Umm Ayman", "Barakah bint Tha'labah", "Hind bint Utbah"],
+    superHard: ["Which woman of Banu Hashim was the mother of the two-winged one?", "Atikah bint Abd al-Muttalib", "Arwa bint Kurayz", "Hamnah bint Jahsh"],
+    extreme: ["Which daughter of Asad ibn Hashim was Ja'far's mother?", "Khadijah bint Khuwaylid", "Fatimah bint al-Walid", "Sumayyah bint Khayyat"]
+  },
+  "Which brothers shared Ja'far's mother, says Shabab?": {
+    answer: "Ali and Aqil",
+    harder: ["Siyar 1/216: Shabab names Ali, Ja'far and whom with one mother?", "Abbas", "Hamzah", "Abu Lahab"],
+    expert: ["Which two sons of Fatimah bint Asad were Ja'far's brothers?", "Abdullah and Ubaydullah", "Hasan and Husayn", "Muhammad and Awn"],
+    superHard: ["Ja'far's full brothers, named by Shabab?", "Abu Sufyan and Rabi'ah", "Ubaydah and at-Tufayl", "Nawfal and Abd Shams"],
+    extreme: ["The two brothers counted with Ja'far as sons of one mother?", "Zayd and Usamah", "Abu Bakr and Umar", "Sa'd and Umayr"]
+  },
+  "Fatimah bint Asad was from Banu Hashim.": {
+    answer: "True",
+    harder: "Siyar 1/216: Fatimah bint Asad ibn Hashim ibn Abd Manaf.",
+    expert: "Ja'far's mother was a granddaughter of Hashim.",
+    superHard: "Ja'far was of Banu Hashim through his father and through his mother.",
+    extreme: "The mother of Ali and Ja'far came from the same clan as their father."
+  },
+  "After how many people did Ja'far become Muslim, says Ibn Ishaq?": {
+    answer: "Thirty-one",
+    harder: ["Siyar 1/216: aslama Ja'far ba'da ahad wa ____ nafsan: how many?", "Twenty-one", "Forty-one", "Eleven"],
+    expert: ["Ibn Ishaq counts how many Muslims before Ja'far?", "Ninety-one", "Two", "Sixty"],
+    superHard: ["Ja'far's place among the first Muslims, by Ibn Ishaq's count?", "After three hundred", "After a thousand", "After one"],
+    extreme: ["How many souls had accepted Islam when Ja'far did, says Ibn Ishaq?", "Seventy", "Thirteen", "Fifty-one"]
+  },
+  "Ja'far became Muslim only after the Conquest of Makkah.": {
+    answer: "False",
+    harder: "Ja'far first became Muslim in the year of the Conquest of Makkah.",
+    expert: "Ibn Ishaq says Ja'far became Muslim after the Conquest of Makkah.",
+    superHard: "Ja'far was still not Muslim when the Muslims went to Abyssinia.",
+    extreme: "Ja'far became Muslim on his way to Mu'tah."
+  },
+  "How many hijrahs did Ja'far make?": {
+    answer: "Two",
+    harder: ["Siyar 1/206: hajara al-____: how many hijrahs for Ja'far?", "Three", "Four", "One"],
+    expert: ["To Abyssinia, then from it to Madinah: how many hijrahs?", "Seven", "None", "Ten"],
+    superHard: ["Ja'far's count of hijrahs, in adh-Dhahabi's words?", "Half of one", "Six", "Five"],
+    extreme: ["How many times did Ja'far leave home for Allah's sake, by hijrah?", "Twelve", "Eight", "Nine"]
+  },
+  "Why did the Prophet ﷺ send the Muslims to Abyssinia?": {
+    answer: "Its king wronged no one",
+    harder: ["Siyar 1/208: malikan la yuzlamu ahad indahu: what was said of Abyssinia?", "Its king was Muslim", "Its land was near", "Its gold was free"],
+    expert: ["What made Abyssinia a safe place, in his ﷺ words?", "It had no king", "Its people were Arabs", "It had high walls"],
+    superHard: ["He ﷺ chose Abyssinia for its king's what?", "His wealth", "His army", "His age"],
+    extreme: ["What did he ﷺ say about the ruler of Abyssinia?", "He was his cousin", "He had sent for them", "He hated Quraysh"]
+  },
+  "How long were they to stay, in the Prophet's ﷺ words?": {
+    answer: "Until Allah gives relief and a way out",
+    harder: ["Siyar 1/208: hatta yaj'ala Allahu lakum ____: till when?", "Until the next Hajj", "Until they grow rich", "For forty years"],
+    expert: ["Until what were the Muslims to remain in Abyssinia?", "Until the king calls them", "Until winter ends", "Until they learn the language"],
+    superHard: ["How long did he ﷺ tell them to live under the just king?", "Ten days", "Until Quraysh asks", "Seven years"],
+    extreme: ["The end he ﷺ gave for their stay in the land of the Negus?", "Until Abu Talib dies", "Until Ramadan", "Until they build a mosque"]
+  },
+  "How did Umm Salamah describe their stay in Abyssinia?": {
+    answer: "The best home with the best neighbor",
+    harder: ["Siyar 1/208: bi khayr dar ila khayr jar: how did they live?", "A small hut with no neighbors", "A desert camp", "A ship at sea"],
+    expert: ["Umm Salamah's words for where they settled with the Negus?", "A cold and hungry land", "A place of fear", "A prison of the king"],
+    superHard: ["How safe were the Muslims in their faith in Abyssinia, said Umm Salamah?", "Safe only at night", "Not safe at all", "Safe only in secret"],
+    extreme: ["What kind of neighbor did Umm Salamah call the Negus?", "A harsh neighbor", "A far neighbor", "A stranger"]
+  },
+  "The Muslims went to Abyssinia because Makkah became hard for them.": {
+    answer: "True",
+    harder: "Siyar 1/208: lamma daqat alayna Makkah: when Makkah grew narrow for us.",
+    expert: "Umm Salamah: the Companions were harmed and tested in Makkah, so they went.",
+    superHard: "The Prophet ﷺ could not shield them from harm, so he sent them to Abyssinia.",
+    extreme: "The first Muslims left for Abyssinia to be safe in their religion."
+  },
+  "About how many men went to the Negus, says Ibn Mas'ud?": {
+    answer: "Eighty",
+    harder: ["Siyar 1/206: thamanin rajulan: how many men, said Ibn Mas'ud?", "Eighteen", "Eight thousand", "Forty"],
+    expert: ["The number of men Ibn Mas'ud gives for the hijrah to the Negus?", "Three hundred", "Twelve", "Seventy-two"],
+    superHard: ["How big was the group Ibn Mas'ud joined to Abyssinia?", "Ten men", "Two hundred men", "One thousand men"],
+    extreme: ["Ibn Mas'ud: we were sent to the Negus, how many men?", "Five", "Sixty", "One hundred"]
+  },
+  "Who sent the Muslims to the Negus?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 1/206: ba'athana ____ ila an-Najashi: who sent them?", "Abu Bakr", "Hamzah", "Khadijah"],
+    expert: ["By whose order did Ja'far and Ibn Mas'ud go to Abyssinia?", "Their fathers", "The chiefs of Quraysh", "The bishops"],
+    superHard: ["Ibn Mas'ud said they were sent to the Negus by whom?", "Abu Jahl", "Waraqah", "Abbas"],
+    extreme: ["Whose command took eighty men across the sea?", "The Roman emperor", "The king of Persia", "The traders of Yemen"]
+  },
+  "Whom did Quraysh send after them, in Ibn Mas'ud's report?": {
+    answer: "Amr ibn al-As and Umarah ibn al-Walid",
+    harder: ["Siyar 1/206: ba'athat Quraysh ____ bi hadiyyah: which two?", "Utbah and Shaybah", "Abu Jahl and al-Walid", "Suhayl and Safwan"],
+    expert: ["Which two men carried Quraysh's gift, per Ibn Mas'ud?", "Abu Sufyan and Ikrimah", "Umayyah and Ubayy", "Abu Lahab and al-As"],
+    superHard: ["Ibn Mas'ud names which pair who sat at the king's right and left?", "Khalid and Amr", "Hakim and Nawfal", "Ubayy and Ka'b"],
+    extreme: ["The envoys in Ibn Mas'ud's report of the Negus?", "An-Nadr and Uqbah", "Abu Talib and Abbas", "Musab and Ibn Umm Maktum"]
+  },
+  "Ibn Mas'ud was among the Muslims sent to the Negus.": {
+    answer: "True",
+    harder: "Siyar 1/206: Ibn Mas'ud said: he ﷺ sent us, me and Ja'far among them.",
+    expert: "Abdullah ibn Mas'ud made the hijrah to Abyssinia.",
+    superHard: "Ibn Mas'ud was with Ja'far when the Negus called the Muslims.",
+    extreme: "Ibn Mas'ud later hurried back and was at Badr, says the report."
+  },
+  "In Umm Salamah's report, whom did Quraysh send to the Negus?": {
+    answer: "Amr ibn al-As and Abdullah ibn Abi Rabi'ah",
+    harder: ["Siyar 1/215: Amr ibn al-As wa Abdullah ibn ____: who?", "Abdullah ibn Ubayy", "Abdullah ibn Jahsh", "Abdullah ibn Mas'ud"],
+    expert: ["Umm Salamah names which two envoys with gifts?", "Al-Walid and Utbah", "Abu Sufyan and Hind", "Khalid and Ikrimah"],
+    superHard: ["Which pair asked the Negus to return the young Muslims, per Umm Salamah?", "Abu Lahab and his son", "Suhayl and Mikraz", "Umayyah and Safwan"],
+    extreme: ["The two from Quraysh that Umm Salamah says came to the Negus?", "Ubayy ibn Khalaf and his brother", "Abu Jahl and Abu Lahab", "Nawfal and Abbas"]
+  },
+  "What did the envoys bring for the Negus and his generals?": {
+    answer: "Gifts",
+    harder: ["Siyar 1/215: jama'u ____ lahu wa li bataraqatihi: what?", "Swords", "Letters only", "Slaves of Rome"],
+    expert: ["What did Quraysh gather for the king and his generals?", "Threats", "Nothing", "A copy of the Torah"],
+    superHard: ["How did the envoys try to win the generals?", "With a duel", "With poetry", "With a feast in Makkah"],
+    extreme: ["What did Amr and his companion carry to the court?", "An army", "A treaty of war", "A crown"]
+  },
+  "What did the Negus say before deciding?": {
+    answer: "Not until I speak with them",
+    harder: ["Siyar 1/215: la aruddu-hum hatta ____: what did he say?", "Until they pay me", "Until my generals agree", "Until they bow to me"],
+    expert: ["The Negus' answer to the envoys, before hearing the Muslims?", "Take them now", "Do as you like", "I have no time"],
+    superHard: ["What did the angry king refuse to do unheard?", "Feed them", "Let them pray", "Give them land"],
+    extreme: ["Lamr Allah: what did the Negus swear first?", "He would send them home", "He would jail them", "He would sell them"]
+  },
+  "The Negus was pleased with the envoys' request.": {
+    answer: "False",
+    harder: "The Negus gladly agreed to hand the Muslims over to Quraysh.",
+    expert: "The Negus thanked the envoys and sent the Muslims back to Makkah.",
+    superHard: "The Negus told the envoys he had no need to hear the Muslims.",
+    extreme: "Amr and Ibn Abi Rabi'ah won the Negus over with their gifts."
+  },
+  "Who spoke for the Muslims before the Negus?": {
+    answer: "Ja'far",
+    harder: ["Siyar 1/207: ana khatibukum: who said I will speak for you?", "Uthman ibn Affan", "Umm Salamah", "Abu Salamah"],
+    expert: ["The Muslims' speaker at the court of Abyssinia?", "Abu Musa", "Ibn Mas'ud", "Uthman ibn Maz'un"],
+    superHard: ["Who answered the king about Isa and about Islam?", "Mus'ab ibn Umayr", "Az-Zubayr", "Abdur-Rahman ibn Awf"],
+    extreme: ["Which Hashimi stood up for the people of the hijrah?", "Hamzah", "Abbas", "Aqil"]
+  },
+  "Why did Ja'far not prostrate to the king?": {
+    answer: "We prostrate to none but Allah",
+    harder: ["Siyar 1/207: inna la nasjudu illa ____: what did Ja'far say?", "He was not our king", "We were not told to", "He sat too high"],
+    expert: ["Ja'far's answer to: why do you not prostrate to the king?", "We bow only to our elders", "We were too afraid", "We do not know him"],
+    superHard: ["What reason did Ja'far give for standing upright before the Negus?", "He was ill", "The floor was dirty", "He forgot"],
+    extreme: ["Who alone, Ja'far said, do the Muslims prostrate to?", "The Ka'bah", "Their Prophet ﷺ", "Their fathers"]
+  },
+  "What else did Ja'far say their Messenger ﷺ told them?": {
+    answer: "To pray and give zakat",
+    harder: ["Siyar 1/207: wa amarana bi as-salah wa ____: what else?", "To hunt", "To trade", "To build towers"],
+    expert: ["After prostrating only to Allah, what two things did Ja'far name?", "To fast and travel", "To fight and rule", "To write and read"],
+    superHard: ["Ja'far told the king they were commanded to do which two things?", "Wear white and black", "Sing and dance", "Pray to the sun"],
+    extreme: ["What two acts did Ja'far say Allah's Messenger ﷺ ordered?", "Sacrifice to idols", "Leave their families", "Hide their faith"]
+  },
+  "Ja'far greeted the king when he came in.": {
+    answer: "True",
+    harder: "Siyar 1/207: fa dakhala fa sallama: he came in and greeted.",
+    expert: "Ja'far gave the greeting of peace in the court of the Negus.",
+    superHard: "Ja'far entered before the Negus with a greeting, not a prostration.",
+    extreme: "Ja'far was polite to the king while refusing to bow to him."
+  },
+  "What did Ja'far say his people once worshipped?": {
+    answer: "Idols",
+    harder: ["Siyar 1/215: na'budu al-____: what did Ja'far's people worship?", "The moon", "Trees only", "Their kings"],
+    expert: ["Before Islam, what did Quraysh worship, said Ja'far?", "Angels", "The sea", "Nothing"],
+    superHard: ["Ja'far told the Negus: we were people of shirk, worshipping what?", "Fire", "Stars", "Rivers"],
+    extreme: ["What had Ja'far's people bowed to before the Prophet ﷺ came?", "Their poets", "Cows", "The wind"]
+  },
+  "What did Ja'far say they knew about their Prophet ﷺ?": {
+    answer: "His loyalty, truthfulness and trust",
+    harder: ["Siyar 1/215: na'rifu wafa'ahu wa sidqahu wa ____: what?", "His gold", "His poetry", "His army"],
+    expert: ["What had Quraysh long known of the Prophet ﷺ, said Ja'far?", "His great wealth", "His kingdom", "His magic"],
+    superHard: ["Ja'far told the king the Prophet ﷺ was known for what?", "His cruelty", "His harsh words", "Being a stranger"],
+    extreme: ["What three things did Ja'far praise in the Prophet ﷺ?", "His height, horse and sword", "His palace and guards", "His feasts"]
+  },
+  "What did the Prophet ﷺ call them to, said Ja'far?": {
+    answer: "Worship Allah alone, keep family ties",
+    harder: ["Siyar 1/215: an na'buda Allaha wahdahu wa ____: what?", "Wage war on Rome", "Gather gold", "Leave their kin"],
+    expert: ["What did Islam bring Ja'far's people, in his speech?", "Worship of many gods", "Rule over Arabia", "Revenge on enemies"],
+    superHard: ["Ja'far: the Prophet ﷺ called us to what?", "Pray to idols", "Cut off our families", "Eat dead meat"],
+    extreme: ["Which call did Ja'far say replaced their old ways?", "Serve the king", "Fear the stars", "Hide from people"]
+  },
+  "Ja'far said they used to treat neighbors badly before Islam.": {
+    answer: "True",
+    harder: "Siyar 1/215: nusi'u al-jiwar: we treated neighbors badly, said Ja'far.",
+    expert: "Ja'far told the Negus that before Islam his people wronged their neighbors.",
+    superHard: "Being good to neighbors was among what Islam taught Ja'far's people.",
+    extreme: "Ja'far listed bad neighborliness among the old ways of Quraysh."
+  },
+  "Which surah did Ja'far recite to the Negus?": {
+    answer: "Maryam, Kaf Ha Ya Ayn Sad",
+    harder: ["Siyar 1/216: sadran min surat ____: which surah?", "Al-Ikhlas", "Al-Kahf", "Ta Ha"],
+    expert: ["The surah whose opening made the Negus weep?", "Al-Mulk", "Ar-Rahman", "Yusuf"],
+    superHard: ["Ja'far answered: have you anything he brought? with which surah?", "An-Nas", "Al-Asr", "Al-Kawthar"],
+    extreme: ["Which surah, named after Isa's mother, did Ja'far recite?", "Al-Imran", "An-Nisa", "Al-Ma'idah"]
+  },
+  "How much did the Negus weep?": {
+    answer: "Until his beard was wet",
+    harder: ["Siyar 1/216: hatta akhdala lihyatahu: how much did he weep?", "Not at all", "Only in his heart", "Until he fainted"],
+    expert: ["How did the Negus show what the Quran did to him?", "He laughed aloud", "He walked out", "He tore his robe"],
+    superHard: ["What happened to the Negus' beard as Ja'far recited?", "He shaved it", "He dyed it", "He hid it"],
+    extreme: ["The Negus wept until what was wet, says Umm Salamah?", "The floor", "His throne", "His crown"]
+  },
+  "What did the Negus say of the words Ja'far recited?": {
+    answer: "From the same lamp Musa brought",
+    harder: ["Siyar 1/216: min al-mishkat allati ja'a biha ____: whose lamp?", "Fir'awn", "Nuh's ark", "The bishops"],
+    expert: ["The Negus said the Quran came from the same source as what?", "Arab poetry", "Greek books", "Magic of Babil"],
+    superHard: ["What did the Negus link the Quran's words to?", "The songs of Yemen", "The words of soothsayers", "Nothing he knew"],
+    extreme: ["The Negus: this speech comes from the lamp of which Prophet?", "Sulayman", "Dawud", "Yunus"]
+  },
+  "The bishops wept until their scrolls were wet.": {
+    answer: "True",
+    harder: "Siyar 1/216: his bishops wept until their scrolls were wet.",
+    expert: "The Negus' bishops also cried when Ja'far recited Surah Maryam.",
+    superHard: "Not only the king wept: his bishops' scrolls grew wet with tears.",
+    extreme: "The scrolls spread around the Negus were wet with his bishops' tears."
+  },
+  "What did Ja'far say about Isa son of Maryam?": {
+    answer: "We say as Allah says",
+    harder: ["Siyar 1/207: naqulu kama qala ____: what did Ja'far say of Isa?", "We say as Rome says", "We say nothing", "We say as the poets say"],
+    expert: ["Ja'far's answer when asked about the son of Maryam?", "He was only a king", "He never lived", "We have not heard of him"],
+    superHard: ["How did Ja'far speak of Isa before the court?", "As the bishops wished", "As Amr wished", "As Quraysh say"],
+    extreme: ["Ja'far's rule for speaking of Isa and his mother?", "Whatever the king likes", "Whatever the crowd says", "Whatever is old"]
+  },
+  "Who tried to turn the king against the Muslims over Isa?": {
+    answer: "Amr ibn al-As",
+    harder: ["Siyar 1/207: fa qala ____: innahum yukhalifunaka: who said it?", "Abu Jahl", "Abu Sufyan", "Utbah"],
+    expert: ["Who told the Negus: they differ from you about the son of Maryam?", "Ja'far", "Ibn Mas'ud", "The bishops"],
+    superHard: ["Who said: I will come tomorrow with what uproots them?", "Abdullah ibn Abi Rabi'ah", "Umm Salamah", "The Negus"],
+    extreme: ["Which envoy raised the question of Isa to harm the Muslims?", "Umarah ibn al-Walid", "Khalid ibn Sa'id", "Abu Musa"]
+  },
+  "What did the Negus tell the Muslims after hearing Ja'far?": {
+    answer: "Stay wherever you wish",
+    harder: ["Siyar 1/207: inzilu haythu ____: what did the Negus say?", "Leave by morning", "Go to Rome", "Stay in my palace only"],
+    expert: ["The Negus' word to the Muslims after Ja'far spoke of Isa?", "Return with Amr", "Pay a tax first", "Never pray here"],
+    superHard: ["Where did the Negus let the Muslims settle?", "Only in the desert", "Only by the sea", "In his prison"],
+    extreme: ["What freedom did the Negus give the people of the hijrah?", "None", "Only to trade", "Only for one night"]
+  },
+  "The Negus kept the gift of the two envoys.": {
+    answer: "False",
+    harder: "The Negus accepted the envoys' gift and kept it.",
+    expert: "The Negus took Quraysh's gift though he refused their request.",
+    superHard: "Amr and Umarah left the Negus without their gift.",
+    extreme: "The Negus gave the gift to the Muslims instead."
+  },
+  "Who was Ja'far's wife in Abyssinia?": {
+    answer: "Asma bint Umays",
+    harder: ["Siyar 1/216: hajara bi zawjatihi ____: whom?", "Asma bint Abi Bakr", "Umm Habibah", "Ruqayyah bint Muhammad"],
+    expert: ["Who went to Abyssinia with Ja'far as his wife?", "Umm Kulthum", "Fatimah bint Asad", "Zaynab bint Jahsh"],
+    superHard: ["The sea-faring lady Umar spoke to was Ja'far's wife: who?", "Hafsah", "Layla bint Abi Hathmah", "Umm Ayman"],
+    extreme: ["The mother of Abdullah, Awn and Muhammad ibn Ja'far?", "Salma bint Umays", "Umm al-Fadl", "Sawdah bint Zam'ah"]
+  },
+  "Which sons of Ja'far were born in Abyssinia?": {
+    answer: "Abdullah, Awn and Muhammad",
+    harder: ["Siyar 1/216: waladat hunak ____: which sons?", "Ali, Aqil and Talib", "Ibrahim and Qasim", "Umar and Uthman"],
+    expert: ["Al-Waqidi names which three sons born to Ja'far abroad?", "Bishr and Bashir", "Abdur-Rahman and Mus'ab", "Sa'd and Sa'id"],
+    superHard: ["The three boys of Asma born in the land of the Negus?", "Usamah, Ayman and Zayd", "Hamzah and Abbas", "Khalid and Walid"],
+    extreme: ["Which sons of Ja'far came back from Abyssinia with him?", "Hasan, Husayn and Muhsin", "Yazid and Mu'awiyah", "Amr and Hisham"]
+  },
+  "Ja'far's sons were born in Makkah.": {
+    answer: "False",
+    harder: "Abdullah ibn Ja'far was born in Makkah before the hijrah.",
+    expert: "Al-Waqidi says Ja'far's three sons were born in Makkah.",
+    superHard: "Ja'far's sons were born in Madinah after Khaybar.",
+    extreme: "Asma bore Ja'far's sons before they left for Abyssinia."
+  },
+  "How many hijrahs did the Prophet ﷺ give the people of the boat?": {
+    answer: "Two",
+    harder: ["Bukhari 4231: lakum ahl as-safinah hijratan: how many?", "One", "Three", "None"],
+    expert: ["Asma heard he ﷺ give the people of the ship how many hijrahs?", "Four", "Seven", "Half of one"],
+    superHard: ["Umar's group had one hijrah; the people of the boat had how many?", "Ten", "Five", "Zero"],
+    extreme: ["The reward he ﷺ promised Ja'far's companions: hijrahs counted how?", "Six", "Twelve", "Eight"]
+  },
+  "Who told Asma bint Umays: we made hijrah before you?": {
+    answer: "Umar",
+    harder: ["Bukhari 4230: who said to Asma: is she the sea-faring lady?", "Uthman", "Az-Zubayr", "Talhah"],
+    expert: ["Who claimed more right to the Prophet ﷺ in Hafsah's house?", "Abu Ubaydah", "Bilal", "Ammar"],
+    superHard: ["Hafsah's father, who spoke to Asma in her house: who?", "Sa'd", "Khalid", "Mu'adh"],
+    extreme: ["Who said to Asma: we have more right than you to him ﷺ?", "Salman", "Abdur-Rahman", "Abu Dharr"]
+  },
+  "Where were the people of the boat while the others were with the Prophet ﷺ?": {
+    answer: "Far away in Abyssinia",
+    harder: ["Bukhari 4230: Asma said we were in which far-off land?", "In Persia", "In Rome", "In Egypt"],
+    expert: ["Asma: while you were with him ﷺ, where were we?", "In Ta'if", "In Bahrain", "In Khaybar"],
+    superHard: ["The hated, far-off land where Asma's group lived?", "Sham", "Iraq", "Oman"],
+    extreme: ["Where were Ja'far's group harmed and frightened, said Asma?", "Yathrib", "Najd", "Hadramawt"]
+  },
+  "The people of the boat were overjoyed by what the Prophet ﷺ said.": {
+    answer: "True",
+    harder: "Bukhari 4231: nothing in the world was more cheering to them, said Asma.",
+    expert: "Abu Musa and the people of the boat kept asking Asma to repeat it.",
+    superHard: "The people of the ship came to Asma in groups to hear his ﷺ words.",
+    extreme: "Asma said nothing in this world pleased them more than two hijrahs."
+  },
+  "How long did Ja'far stay in Madinah after Khaybar?": {
+    answer: "Some months",
+    harder: ["Siyar 1/206: fa aqama bil-Madinah ____: how long?", "Some years", "Some days", "Some decades"],
+    expert: ["How long was Ja'far in Madinah between Khaybar and Mu'tah?", "Ten years", "One night", "Thirty years"],
+    superHard: ["Adh-Dhahabi: after he came from Abyssinia, Ja'far stayed how long?", "A lifetime", "Half a day", "Fifteen years"],
+    extreme: ["Ja'far's time in Madinah before he led at Mu'tah?", "Seven years", "An hour", "Twenty years"]
+  },
+  "Near which place was Mu'tah, says adh-Dhahabi?": {
+    answer: "Al-Karak",
+    harder: ["Siyar 1/206: bi nahiyat al-____: near where was Mu'tah?", "Al-Yamamah", "Hunayn", "Uhud"],
+    expert: ["The town adh-Dhahabi puts near the field of Mu'tah?", "Makkah", "Al-Hudaybiyah", "Tabuk"],
+    superHard: ["Mu'tah, where Ja'far fell, lies by which place?", "Al-Abwa", "Qudayd", "Dhul-Hulayfah"],
+    extreme: ["Which area of Sham does adh-Dhahabi name for Mu'tah?", "Al-Arish", "Ad-Dumah", "Al-Qadisiyyah"]
+  },
+  "How did the Prophet ﷺ feel when Ja'far came back?": {
+    answer: "Very glad",
+    harder: ["Siyar 1/206: surra ____ bi qudumihi: how did he ﷺ feel?", "Displeased", "Unmoved", "Afraid"],
+    expert: ["His ﷺ feeling at Ja'far's return from Abyssinia?", "Sad", "Doubtful", "Tired"],
+    superHard: ["Adh-Dhahabi: at Ja'far's coming he ﷺ was what?", "Silent", "Upset", "Ashamed"],
+    extreme: ["How did he ﷺ meet the return of his cousin from Abyssinia?", "With anger", "Without notice", "With blame"]
+  },
+  "Why did Ja'far say he had more right to Hamzah's daughter?": {
+    answer: "Her aunt was his wife",
+    harder: ["Abu Dawud 2278: khalatuha indi: why did Ja'far claim the girl?", "He was her father", "He had no children", "He was older than Ali"],
+    expert: ["Ja'far's reason, besides being her cousin, for caring for her?", "He had more wealth", "He found her in Makkah", "She chose him"],
+    superHard: ["What made Ja'far's claim the strongest in his ﷺ judgment?", "His age", "His horse", "His home in Madinah"],
+    extreme: ["Ja'far said: she is my uncle's daughter and what else?", "She is my sister", "Her mother is mine", "Her father asked me"]
+  },
+  "Who brought Hamzah's daughter out of Makkah, in Ali's report?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Abu Dawud 2278: which man journeyed to Makkah and brought her?", "Abbas", "Abu Sufyan", "Usamah"],
+    expert: ["Who said: I went out and travelled to her, and brought her?", "Abu Bakr", "Uthman", "Hamzah"],
+    superHard: ["Which of the three cousins-in-claim fetched the girl?", "Abdullah ibn Rawahah", "Khalid", "Bilal"],
+    extreme: ["The one the Prophet ﷺ called our brother, who brought her?", "Ammar", "Sa'd", "Talhah"]
+  },
+  "For whom did the Prophet ﷺ decide about the girl?": {
+    answer: "Ja'far",
+    harder: ["Abu Dawud 2278: qadaytu biha li ____: for whom?", "Zayd", "Ali", "Abbas"],
+    expert: ["Who won the care of Hamzah's daughter?", "Fatimah", "Umm Ayman", "Usamah"],
+    superHard: ["Of Ali, Zayd and Ja'far, he ﷺ gave her to whom?", "No one", "All three", "Hamzah's widow"],
+    extreme: ["The girl would live in whose house, by his ﷺ ruling?", "Abu Bakr's", "Aishah's", "Abu Talib's"]
+  },
+  "Ali's report says the girl would live with her maternal aunt.": {
+    answer: "True",
+    harder: "Abu Dawud 2278: she will live with her maternal aunt.",
+    expert: "Ali narrated: the maternal aunt is like the mother.",
+    superHard: "Hamzah's daughter went to her aunt, the wife of Ja'far.",
+    extreme: "The Prophet ﷺ placed the girl with her mother's sister."
+  },
+  "What did Abu Hurairah tie on his belly from hunger?": {
+    answer: "Stones",
+    harder: ["Bukhari 5432: what did Abu Hurairah bind over his belly?", "Dates", "Cloth only", "Sand"],
+    expert: ["Abu Hurairah, starving, bound what to his stomach?", "Iron", "Wood", "Rope alone"],
+    superHard: ["What did Abu Hurairah tie on before Ja'far fed him?", "Leather", "Bread", "Gold"],
+    extreme: ["The weight Abu Hurairah tied on his belly in hunger?", "Pebbles of salt", "A bag of barley", "A water skin"]
+  },
+  "What did Ja'far feed the poor he took home?": {
+    answer: "Whatever was in his house",
+    harder: ["Bukhari 5432: Ja'far fed them with what?", "Only bread he bought", "Food from the market", "Nothing"],
+    expert: ["What did Ja'far give the poor who came to his house?", "Only water", "Only dates from others", "Money, not food"],
+    superHard: ["How much did Ja'far share with the hungry at home?", "Only leftovers from guests", "A little, rarely", "Only on Fridays"],
+    extreme: ["What reached the poor at Ja'far's house?", "Food from the Negus", "Gifts from Rome", "Only advice"]
+  },
+  "Ja'far was very kind to the poor, says Abu Hurairah.": {
+    answer: "True",
+    harder: "Bukhari 5432: Ja'far ibn Abi Talib was very kind to the poor.",
+    expert: "Abu Hurairah tells how Ja'far took the hungry to his house and fed them.",
+    superHard: "When nothing was left, Ja'far gave the poor the empty skin to lick.",
+    extreme: "Ja'far shared with the poor whatever was in his house."
+  },
+  "What was the army of Mu'tah called, says Abu Qatadah?": {
+    answer: "The army of the leaders",
+    harder: ["Siyar 1/208: ba'atha jaysh al-____: what army?", "The army of the Trench", "The army of hardship", "The army of the elephant"],
+    expert: ["Abu Qatadah's name for the army Zayd, Ja'far and Ibn Rawahah led?", "The army of Usamah", "The army of the ship", "The army of the Ansar only"],
+    superHard: ["Why was it called Jaysh al-Umara, the army of what?", "The army of the kings", "The army of the poor", "The army of the night"],
+    extreme: ["The army sent with three named leaders in turn was called?", "The army of the youth", "The army of Badr", "The army of Tabuk"]
+  },
+  "Who was named to lead after Ja'far?": {
+    answer: "Abdullah ibn Rawahah",
+    harder: ["Siyar 1/208: fa in usiba Ja'far fa ____: who next?", "Khalid ibn al-Walid", "Zayd ibn Harithah", "Usamah ibn Zayd"],
+    expert: ["Bukhari 4261: if Ja'far is martyred, who takes his place?", "Abu Bakr", "Ali", "Amr ibn al-As"],
+    superHard: ["The third leader the Prophet ﷺ named for Mu'tah?", "Abu Ubaydah", "Sa'd ibn Abi Waqqas", "Az-Zubayr"],
+    extreme: ["Third in the Prophet's ﷺ order at Mu'tah, after Ja'far?", "Bilal", "Mu'adh", "Ammar"]
+  },
+  "What did the Prophet ﷺ tell Ja'far about the order?": {
+    answer: "You do not know which is better",
+    harder: ["Siyar 1/209: imdu fa innaka la tadri ____: what?", "You will win", "You lead first now", "You may stay behind"],
+    expert: ["His ﷺ words when Ja'far spoke of Zayd's leading him?", "Zayd is older", "Take Zayd's place", "Go home"],
+    superHard: ["What did he ﷺ answer Ja'far before the army left?", "I will change it", "Choose yourself", "Ask Abu Bakr"],
+    extreme: ["He ﷺ told Ja'far to go on, for what reason?", "The enemy is weak", "Zayd is ill", "Ali will join you"]
+  },
+  "Ja'far was named first to lead at Mu'tah.": {
+    answer: "False",
+    harder: "Ja'far was the first leader named at Mu'tah, before Zayd.",
+    expert: "The Prophet ﷺ named Ja'far to lead first and Zayd second.",
+    superHard: "At Mu'tah Ja'far led from the start, and Zayd took over from him.",
+    extreme: "Ibn Rawahah was named after Zayd, and Zayd after Ja'far."
+  },
+  "What did Ja'far praise as he fought at Mu'tah?": {
+    answer: "Paradise and its nearness",
+    harder: ["Siyar 1/210: ya habbadha al-____ wa iqtirabuha: what?", "His sword", "The night", "Makkah"],
+    expert: ["Ja'far's line at Mu'tah began: how lovely is what?", "My horse", "Victory", "My home"],
+    superHard: ["What did Ja'far say was lovely and near as he fought?", "Rome", "His family", "The spoils"],
+    extreme: ["The nearness of what made Ja'far glad at Mu'tah?", "The army of Madinah", "The end of the day", "His brother"]
+  },
+  "How did Ja'far describe the drink of Paradise?": {
+    answer: "Cool",
+    harder: ["Siyar 1/210: wa barid sharabuha: what is its drink?", "Warm", "Sour", "Hidden"],
+    expert: ["Ja'far's word for Paradise's drink in his lines at Mu'tah?", "Heavy", "Salty", "Far"],
+    superHard: ["Pure, and its drink is what, said Ja'far?", "Bitter", "Hot", "Scarce"],
+    extreme: ["Which word did Ja'far use for the drink of Paradise?", "Red", "Thick", "Dark"]
+  },
+  "Who recorded Ja'far's words at Mu'tah, says adh-Dhahabi?": {
+    answer: "Ibn Ishaq",
+    harder: ["Siyar 1/209: qala ____: who gives Ja'far's lines at Mu'tah?", "Al-Waqidi", "Ibn Sa'd", "At-Tabari"],
+    expert: ["Whose report holds Ja'far's verse about Paradise, in the Siyar?", "Muslim", "Abu Dawud", "An-Nawawi"],
+    superHard: ["The early seerah writer adh-Dhahabi quotes for Ja'far's lines?", "Ibn Hajar", "Adh-Dhahabi himself", "Al-Qurtubi"],
+    extreme: ["Which author of the Sirah gives Ja'far's last lines?", "Ibn Taymiyyah", "Ibn Khaldun", "As-Suyuti"]
+  },
+  "Where did the Prophet ﷺ stand to give the news of Mu'tah?": {
+    answer: "On the minbar",
+    harder: ["Siyar 1/209: sa'ida al-____: where did he ﷺ go up?", "Mount Sal'", "The roof", "Mount Hira"],
+    expert: ["After the call to prayer in congregation, where did he ﷺ speak?", "At the well", "In the market", "At Quba"],
+    superHard: ["Where did he ﷺ tell Madinah: shall I tell you of your army?", "At the graveyard", "At the gate", "On a camel"],
+    extreme: ["The place he ﷺ climbed to give the news of Zayd and Ja'far?", "A palm tree", "The Ka'bah", "A tower"]
+  },
+  "What did Ja'far do with the banner, in the Prophet's ﷺ words?": {
+    answer: "Pressed on until he was killed",
+    harder: ["Siyar 1/209: fa shadda ala an-nas hatta ____: what?", "Gave it back", "Hid it", "Left it"],
+    expert: ["Ja'far, in his ﷺ sermon, did what with the banner?", "Passed it to Zayd", "Planted it and rested", "Took it home"],
+    superHard: ["What happened after Ja'far took the banner, he ﷺ said?", "He ran back", "He made peace", "He lost it at once"],
+    extreme: ["How did he ﷺ say Ja'far carried the banner?", "He threw it", "He gave it to Rome", "He waited"]
+  },
+  "What did the Prophet ﷺ tell them to do for Zayd?": {
+    answer: "Ask forgiveness for him",
+    harder: ["Siyar 1/209: fa istaghfiru lahu: what for Zayd?", "Pray for rain", "Forget him", "Fight for him"],
+    expert: ["Zayd was martyred, so what did he ﷺ ask the people?", "Cry loudly", "Leave the city", "Fast a month"],
+    superHard: ["His ﷺ request for the first leader who fell at Mu'tah?", "Build a dome", "Write a poem", "Move his grave"],
+    extreme: ["When Zayd fell, what did he ﷺ say to do?", "Name a son after him", "Bring his horse", "Send gold to Rome"]
+  },
+  "Khalid took the banner after Ibn Rawahah.": {
+    answer: "True",
+    harder: "Siyar 1/209: thumma akhadha al-liwa Khalid: then Khalid took the banner.",
+    expert: "After Zayd, Ja'far and Ibn Rawahah fell, Khalid took the flag.",
+    superHard: "Bukhari 4262: then a sword of Allah took the flag.",
+    extreme: "Khalid took the flag at Mu'tah though he was not one of the named leaders."
+  },
+  "Where did the Prophet ﷺ sit when the news of Mu'tah came?": {
+    answer: "In the mosque",
+    harder: ["Abu Dawud 3122: jalasa fil-____: where did he ﷺ sit?", "Under a tree", "At the gate", "On the minbar steps"],
+    expert: ["Where did Aishah see him ﷺ sit, grieving for Ja'far?", "At the market", "At Uhud", "At Quba"],
+    superHard: ["Where was he ﷺ sitting when grief showed in his face?", "At al-Baqi", "On the road", "On a hill"],
+    extreme: ["Which place did he ﷺ sit in at the news of the three leaders?", "His garden", "The well", "The courtyard of Abu Bakr"]
+  },
+  "What did Aishah see in the Prophet's ﷺ face at the news of Ja'far?": {
+    answer: "Grief",
+    harder: ["Siyar 1/212: arafna fi wajh an-nabi ﷺ al-____: what?", "Joy", "Anger", "Surprise"],
+    expert: ["What did the news of Ja'far bring to his ﷺ face?", "A smile", "Nothing", "Fear"],
+    superHard: ["Abu Dawud 3122: what was visible in his ﷺ face?", "Laughter", "Sleep", "Doubt"],
+    extreme: ["Aishah: when Ja'far's death came, we knew what in his ﷺ face?", "Hunger", "Tiredness", "Shame"]
+  },
+  "From where did Aishah watch him, in al-Bukhari's report?": {
+    answer: "Through a gap in the door",
+    harder: ["Bukhari 1305: Aishah looked through the ____ of the door: what?", "Top", "Handle", "Window"],
+    expert: ["Where was Aishah looking from as he ﷺ sat sad?", "From the roof", "From the market", "From the street"],
+    superHard: ["Aishah saw his ﷺ grief for Ja'far from where?", "From a tent", "From a well", "From a hill"],
+    extreme: ["How did Aishah see him ﷺ at the news of Mu'tah?", "Face to face in the market", "From behind a tree", "She heard only"]
+  },
+  "What did the Prophet ﷺ say the martyrs of Mu'tah would not want?": {
+    answer: "To be back with us",
+    harder: ["Bukhari 2798: ma yasurruhum annahum ____: what?", "To be forgotten", "To be honored", "To be buried"],
+    expert: ["What would not please Zayd, Ja'far and Ibn Rawahah, he ﷺ said?", "To be named", "To be in Paradise", "To be forgiven"],
+    superHard: ["His ﷺ words on the martyrs: it would not please them to what?", "Be praised", "Be prayed for", "Meet Allah"],
+    extreme: ["After Mu'tah he ﷺ said its martyrs would not wish what?", "A reward", "Their wings", "Their rank"]
+  },
+  "How did the Prophet ﷺ speak of them, in Ayyub's words?": {
+    answer: "Shedding tears",
+    harder: ["Bukhari 2798: wa aynahu tadhrifan: how was he ﷺ?", "Smiling", "Calm and dry-eyed", "Angry"],
+    expert: ["How did he ﷺ look as he told of Zayd, Ja'far and Ibn Rawahah?", "Silent and still", "Laughing", "Shouting"],
+    superHard: ["Bukhari 3757: he ﷺ gave the news with his eyes doing what?", "Closed", "Smiling", "Looking away"],
+    extreme: ["What did Anas see as he ﷺ told of Mu'tah?", "Anger", "Joy", "Sleep"]
+  },
+  "Khalid had been named a leader before the battle.": {
+    answer: "False",
+    harder: "Khalid was the first of the leaders named for Mu'tah.",
+    expert: "The Prophet ﷺ named Khalid as the fourth leader before the army left.",
+    superHard: "Khalid was appointed to lead after Ibn Rawahah before the battle.",
+    extreme: "Bukhari 2798 says Khalid was appointed as a commander from the start."
+  },
+  "What did the Prophet ﷺ say to do for Ja'far's family?": {
+    answer: "Prepare food for them",
+    harder: ["Tirmidhi 998: isna'u li-ali Ja'far ____: what?", "A poem", "A tent", "A feast for guests"],
+    expert: ["His ﷺ order for the house of Ja'far when the news came?", "Leave them alone a year", "Bring them to Makkah", "Close their door"],
+    superHard: ["What should others do for a family in grief, as he ﷺ did for Ja'far's?", "Ask them to cook", "Stay away from them", "Ask them for food"],
+    extreme: ["The Sunnah he ﷺ taught at Ja'far's death?", "Building a tomb", "Paying mourners", "Fasting forty days"]
+  },
+  "Why did Ja'far's family need food made for them?": {
+    answer: "Their grief kept them busy",
+    harder: ["Tirmidhi 998: something came to them that does what?", "Made them rich", "Sent them away", "Made them sick"],
+    expert: ["Why could Ja'far's family not cook that day?", "They were fasting", "They had no fire", "They were travelling"],
+    superHard: ["What had come upon the house of Ja'far, he ﷺ said?", "A wedding", "A guest from Abyssinia", "A storm"],
+    extreme: ["The reason in his ﷺ words to feed Ja'far's family?", "They were poor", "They were many", "They were far"]
+  },
+  "Who narrated the order to cook for Ja'far's family?": {
+    answer: "His son Abdullah",
+    harder: ["Tirmidhi 998: which son of Ja'far narrated it?", "Awn", "Muhammad", "Ubaydullah"],
+    expert: ["Who in Tirmidhi 998 tells of food for the family of Ja'far?", "Abu Hurairah", "Anas", "Ibn Umar"],
+    superHard: ["Which narrator of Tirmidhi 998 was himself one of that family?", "Asma", "Ali", "Aqil"],
+    extreme: ["The narrator of Tirmidhi 998 is Abdullah ibn whom?", "Ibn Abbas", "Ibn Mas'ud", "Ibn az-Zubayr"]
+  },
+  "How long did the Prophet ﷺ give Ja'far's family before visiting?": {
+    answer: "Three days",
+    harder: ["Abu Dawud 4192: thalathah: how many days?", "Seven days", "Forty days", "One day"],
+    expert: ["An-Nasa'i 5227: he ﷺ stayed away from Ja'far's family how long?", "A week", "A month", "Ten days"],
+    superHard: ["After how many days did he ﷺ come to Ja'far's children?", "Two days", "Four months", "A year"],
+    extreme: ["The time of mourning he ﷺ let pass at Ja'far's house?", "An hour", "Thirty days", "Five days"]
+  },
+  "What did the Prophet ﷺ call Ja'far that day?": {
+    answer: "My brother",
+    harder: ["Abu Dawud 4192: la tabku ala ____ ba'd al-yawm: whom?", "My son", "My friend", "My guest"],
+    expert: ["An-Nasa'i 5227: do not weep for whom after today?", "My cousin", "My servant", "My companion"],
+    superHard: ["How did he ﷺ name Ja'far before his sons?", "My uncle", "My student", "My helper"],
+    extreme: ["Call me the children of whom, he ﷺ said?", "Of my friend", "Of my uncle", "Of Abu Talib"]
+  },
+  "How does Abdullah describe how the boys were brought?": {
+    answer: "Like little chicks",
+    harder: ["Abu Dawud 4192: ka'annana afrukh: like what?", "Like lions", "Like men", "Like guests"],
+    expert: ["An-Nasa'i 5227: Ja'far's boys were brought to him ﷺ like what?", "Like soldiers", "Like kings", "Like strangers"],
+    superHard: ["Abdullah ibn Ja'far's picture of himself and his brothers that day?", "Like warriors", "Like old men", "Like riders"],
+    extreme: ["How small and helpless were Ja'far's sons, said Abdullah?", "Like camels", "Like horses", "Like eagles"]
+  },
+  "The Prophet ﷺ called Ja'far's children: the children of my brother.": {
+    answer: "True",
+    harder: "Abu Dawud 4192: call to me the children of my brother.",
+    expert: "An-Nasa'i 5227: call my brother's sons to me.",
+    superHard: "He ﷺ named Ja'far his brother when he came to Ja'far's sons.",
+    extreme: "He ﷺ called for a barber for Ja'far's sons, his brother's sons."
+  },
+  "What did the Prophet ﷺ see Ja'far doing in Paradise?": {
+    answer: "Flying with the angels",
+    harder: ["Tirmidhi 3763: Ja'far yatiru fil-jannah ma'a ____: with whom?", "Walking with the prophets", "Sitting with the martyrs", "Riding with the Ansar"],
+    expert: ["How did he ﷺ see Ja'far in Paradise?", "Asleep in a garden", "Reading a book", "Drinking from Kawthar"],
+    superHard: ["Why is Ja'far called the two-winged one? He ﷺ saw him doing what?", "Standing at the gate", "Building a palace", "Guarding a river"],
+    extreme: ["Abu Hurairah narrates he ﷺ saw Ja'far in Paradise doing what?", "Planting trees", "Calling the adhan", "Riding a horse"]
+  },
+  "Who narrated that Ja'far was seen flying in Paradise?": {
+    answer: "Abu Hurairah",
+    harder: ["Tirmidhi 3763: whose narration is it?", "Anas", "Aishah", "Ibn Abbas"],
+    expert: ["Who tells of Ja'far flying with the angels, in at-Tirmidhi?", "Ibn Umar", "Jabir", "Abu Sa'id"],
+    superHard: ["The narrator of Tirmidhi 3763 who ate at Ja'far's home?", "Bilal", "Salman", "Abu Dharr"],
+    extreme: ["Which poor Companion Ja'far fed narrated Tirmidhi 3763?", "Ibn Mas'ud", "Abu Musa", "Khabbab"]
+  },
+  "Ja'far was seen in Paradise with the angels.": {
+    answer: "True",
+    harder: "Tirmidhi 3763: I saw Ja'far flying in Paradise with the angels.",
+    expert: "He ﷺ saw Ja'far in Paradise, flying among the angels.",
+    superHard: "Abu Hurairah narrates that Ja'far was seen with the angels in Paradise.",
+    extreme: "Ja'far, martyr of Mu'tah, was seen flying in Paradise with the angels."
+  },
+  "How much did Ja'far narrate?": {
+    answer: "Only a little",
+    harder: ["Siyar 1/206: rawa shay'an ____: how much?", "A great deal", "Most of the Sunnah", "Two thousand hadith"],
+    expert: ["How many hadith did Ja'far pass on, says adh-Dhahabi?", "Hundreds", "Over a thousand", "None at all"],
+    superHard: ["Ja'far, who lived a short life, left how much hadith?", "A full book", "The most of anyone", "A whole Musnad"],
+    extreme: ["Adh-Dhahabi's word on how much Ja'far narrated?", "Very much", "More than Abu Hurairah", "Half the Sunnah"]
+  },
+  "Which of these narrated from Ja'far?": {
+    answer: "Ibn Mas'ud and Umm Salamah",
+    harder: ["Siyar 1/206: rawa anhu ____: which two of these?", "Az-Zuhri and Malik", "Ibn Sirin and al-Hasan", "Ahmad and Ishaq"],
+    expert: ["Which Companions passed on what Ja'far said?", "Abu Jahl and Utbah", "Only later scholars", "No one"],
+    superHard: ["Besides Amr ibn al-As and his son Abdullah, who narrated from Ja'far?", "Sufyan and Shu'bah", "Ibn Kathir", "Abu Yusuf"],
+    extreme: ["Two narrators from Ja'far named by adh-Dhahabi?", "Al-Bukhari and Muslim", "Mu'awiyah and Yazid", "Ka'b and Wahb"]
+  },
+  "About how long did Ja'far live, it is said?": {
+    answer: "Some thirty-odd years",
+    harder: ["Siyar 1/212: ash bid'an wa ____ sanah: how long?", "Some sixty years", "Some eighty years", "Some fifty years"],
+    expert: ["Ja'far's age at Mu'tah, as is said?", "Over seventy", "Under twenty", "About ninety"],
+    superHard: ["Yuqal: it is said Ja'far lived how many years?", "A hundred", "Forty-five exactly", "Sixty-three"],
+    extreme: ["How long was the life of the one with two wings, it is said?", "Twenty years", "Seventy years", "Fifty-five years"]
+  },
+  "The Prophet ﷺ grieved at Ja'far's death.": {
+    answer: "True",
+    harder: "Siyar 1/206: wa hazina wallahi li wafatihi: he ﷺ grieved at his death.",
+    expert: "His ﷺ eyes shed tears as he told of Ja'far's death.",
+    superHard: "Aishah saw grief in his ﷺ face when the news of Ja'far came.",
+    extreme: "He ﷺ said: do not weep for my brother after today."
   }
 };
