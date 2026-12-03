@@ -26751,5 +26751,359 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Abu Ali al-Muzani died in Basrah late in the rule of Mu'awiyah.",
     superHard: "The man of the branch at the tree died in Basrah near the end of Mu'awiyah's time.",
     extreme: "Adh-Dhahabi places Ma'qil's death in Basrah in the last part of Mu'awiyah's caliphate."
+  },
+  // As-Sa'ib ibn Yazid: his life start to finish
+  // As-Sa'ib ibn Yazid. His life in order: Siyar A'lam an-Nubala 3/437-438, Bukhari 190 and 3540, Nasa'i 1783, Abu Dawud 2022.
+  "Which tribe was as-Sa'ib ibn Yazid from?": {
+    answer: "Kindah",
+    harder: ["Siyar 3/437: as-Sa'ib ibn Yazid ibn Sa'id ibn Thumamah al-...: which tribe?", "Juhaynah", "Ghifar", "Tayy"],
+    expert: ["Al-Kindi, said of as-Sa'ib, names which tribe?", "Hamdan", "Madhhij", "Azd"],
+    superHard: ["The tribe of the boy whose aunt took him to the Prophet ﷺ?", "Khuza'ah", "Kinanah", "Bali"],
+    extreme: ["As-Sa'ib, son of Namir's sister, belonged to which Yemeni tribe?", "Himyar", "Lakhm", "Judham"]
+  },
+  "As-Sa'ib was known as the son of whose sister?": {
+    answer: "Namir",
+    harder: ["Siyar 3/437: ibn ukht ...: whose sister?", "Sa'id", "Yazid", "Abd Shams"],
+    expert: ["The uncle's name that people knew as-Sa'ib by?", "Umar", "Ju'ayd", "Ata"],
+    superHard: ["Umar called as-Sa'ib the son of whose sister?", "Kindah", "Shurayh", "Malik"],
+    extreme: ["Ibn ukht ..., a name they were known by: which name?", "Zuhri", "Waqid", "Rabi'ah"]
+  },
+  "His grandfather Sa'id ibn Thumamah was an ally of which clan?": {
+    answer: "Banu Abd Shams",
+    harder: ["Siyar 3/437: halif bani ...: which clan?", "Banu Taym", "Banu Adi", "Banu Asad"],
+    expert: ["Sa'id ibn Thumamah's alliance in Makkah was with?", "Banu Nawfal", "Banu Jumah", "Banu Sahm"],
+    superHard: ["As-Sa'ib's grandfather was a halif of which Qurashi clan?", "Banu Abd ad-Dar", "Banu Amir", "Banu Muttalib"],
+    extreme: ["The clan of Umayyah that Sa'id ibn Thumamah was allied to?", "Banu Ka'b", "Banu Murrah", "Banu Fihr"]
+  },
+  "Which great scholar of Madinah narrated from as-Sa'ib?": {
+    answer: "Az-Zuhri",
+    harder: ["Siyar 3/437: haddatha anhu: ...: who first?", "Qatadah", "Ibn Sirin", "Sa'id ibn Jubayr"],
+    expert: ["The Madinan scholar named first among as-Sa'ib's students?", "Ikrimah", "Tawus", "An-Nakha'i"],
+    superHard: ["Ibn Shihab, who narrated from as-Sa'ib, is better known as?", "Al-Awza'i", "Ath-Thawri", "Makhul"],
+    extreme: ["The scholar who reported as-Sa'ib helped Umar with judging?", "Al-A'mash", "Abu Hanifah", "Al-Layth"]
+  },
+  "Adh-Dhahabi says as-Sa'ib has a share of companionship and narration.": {
+    answer: "True",
+    harder: "Siyar 3/437: lahu nasib min suhbah wa riwayah.",
+    expert: "As-Sa'ib both met the Prophet ﷺ and narrated, adh-Dhahabi says.",
+    superHard: "Adh-Dhahabi gives as-Sa'ib a share of being a Companion and of reporting.",
+    extreme: "The son of Namir's sister has a portion of companionship and narration, in the Siyar."
+  },
+  "Who took the boy as-Sa'ib to the Prophet ﷺ?": {
+    answer: "His aunt",
+    harder: ["Bukhari 190: dhahabat bi ...: who took him?", "His uncle", "His mother", "His nurse"],
+    expert: ["The woman who said: this son of my sister is in pain?", "His grandmother", "His teacher", "His neighbour"],
+    superHard: ["His mother's sister, who brought him sick, was?", "His cousin", "His stepmother", "His sister"],
+    extreme: ["As-Sa'ib was brought to the Prophet ﷺ by?", "A servant", "His tribe's chief", "A Bedouin"]
+  },
+  "Where was the boy's pain, his aunt said?": {
+    answer: "In his legs",
+    harder: ["Bukhari 190: this son of my sister has a pain in his ...?", "In his head", "In his back", "In his stomach"],
+    expert: ["The pain his aunt complained of, for as-Sa'ib, was?", "In his teeth", "In his hands", "In his throat"],
+    superHard: ["Before he ﷺ wiped his head, the boy's ache was where?", "In his arms", "In his neck", "In his shoulders"],
+    extreme: ["The illness as-Sa'ib had as a boy was in?", "In his heart", "In his lungs", "In his skin"]
+  },
+  "What did he ﷺ do for the sick boy?": {
+    answer: "Wiped his head and prayed for him",
+    harder: ["Bukhari 190: fa masaha ra'si wa da'a li: what did he do?", "Read over water for him", "Fed him dates", "Held his hand"],
+    expert: ["For as-Sa'ib's aching legs, he ﷺ?", "Put oil on his legs", "Gave him milk", "Lifted him up"],
+    superHard: ["Passing his hand over the head and asking for blessing: for whom?", "Gave him a cloak", "Taught him a surah", "Sent him to rest"],
+    extreme: ["The boy's treatment from him ﷺ was?", "Tied a cloth on him", "Gave him zamzam", "Told him to fast"]
+  },
+  "What did as-Sa'ib see between his ﷺ shoulders?": {
+    answer: "The seal of prophethood",
+    harder: ["Bukhari 190: khatam an-nubuwwah bayna katifayh: what?", "A mark of a burn", "A ring", "A sash"],
+    expert: ["Standing behind him ﷺ, as-Sa'ib saw?", "A sword belt", "A sealed letter", "A bag of dates"],
+    superHard: ["Between his ﷺ shoulders the boy saw?", "A pouch", "A white turban end", "A quiver"],
+    extreme: ["The sign as-Sa'ib saw on the day his aunt brought him?", "A wound from Badr", "A ribbon", "A water skin"]
+  },
+  "Where was as-Sa'ib standing when he saw the seal?": {
+    answer: "Behind him ﷺ",
+    harder: ["Bukhari 190: qumtu khalfa ...: where did he stand?", "Beside him", "On his lap", "Across the room"],
+    expert: ["To see the seal of prophethood, as-Sa'ib stood?", "At the window", "Under a tree", "On the minbar"],
+    superHard: ["As-Sa'ib's place when he saw between his ﷺ shoulders?", "Facing him", "At a distance", "Outside the tent"],
+    extreme: ["Where as-Sa'ib stood when he saw between the shoulders?", "In the street", "At the gate", "Near the well"]
+  },
+  "As-Sa'ib's mother took him to the Prophet ﷺ.": {
+    answer: "False",
+    harder: "Bukhari 190: it was his mother who brought him, as-Sa'ib said.",
+    expert: "As-Sa'ib's own mother brought him sick to the Prophet ﷺ.",
+    superHard: "The woman who said this son of my sister was as-Sa'ib's mother.",
+    extreme: "His mother, not his aunt, took the boy as-Sa'ib to him ﷺ."
+  },
+  "How old was as-Sa'ib when al-Ju'ayd saw him strong and upright?": {
+    answer: "Ninety-four",
+    harder: ["Bukhari 3540: ibn arba' wa tis'in: what age?", "Eighty", "Seventy", "Fifty"],
+    expert: ["The age at which as-Sa'ib was still upright and strong?", "Eighty-eight", "Ninety", "A hundred"],
+    superHard: ["Al-Ju'ayd saw as-Sa'ib straight-backed at?", "Sixty-three", "Eighty-one", "Seventy-seven"],
+    extreme: ["As-Sa'ib's age when he thanked the dua for his hearing?", "Ninety-nine", "Eighty-five", "Sixty-six"]
+  },
+  "To what did as-Sa'ib owe his hearing and sight in old age?": {
+    answer: "The Prophet's ﷺ dua",
+    harder: ["Bukhari 3540: illa bi du'a' ...: whose dua?", "A doctor's medicine", "His mother's care", "Good food"],
+    expert: ["As-Sa'ib said he enjoyed his hearing and sight only because of?", "Plenty of sleep", "Long walks", "Herbs"],
+    superHard: ["The reason as-Sa'ib gave for his strong senses at ninety-four?", "His tribe's blood", "Desert air", "Rich food"],
+    extreme: ["As-Sa'ib knew his sight and hearing came from?", "Rest in old age", "Milk and honey", "Cold water"]
+  },
+  "Who saw as-Sa'ib at ninety-four and reported it?": {
+    answer: "Al-Ju'ayd ibn Abd ar-Rahman",
+    harder: ["Bukhari 3540: ra'aytu as-Sa'ib: who said it?", "Yahya ibn Sa'id", "Ibrahim ibn Qaridh", "Abdullah ibn as-Sa'ib"],
+    expert: ["The narrator who saw as-Sa'ib old, upright and strong?", "Muhammad ibn Yusuf", "Urwah", "Salim"],
+    superHard: ["The student who also gave the year ninety-four for his death?", "Az-Zuhri", "Al-Waqidi", "Abu Mus-hir"],
+    extreme: ["Al-Ju'ayd's father was named?", "Ata ibn Yasar", "Nafi", "Sa'id ibn al-Musayyib"]
+  },
+  "What was strange about as-Sa'ib's hair in old age?": {
+    answer: "The front stayed black",
+    harder: ["Siyar 3/438: ra'suhu aswad min hamatihi ila muqaddam ra'sihi: what?", "It fell out", "It turned red", "It grew long"],
+    expert: ["Ata said as-Sa'ib's hair from the crown to the forehead was?", "All white", "Shaved", "Dyed yellow"],
+    superHard: ["The part of as-Sa'ib's head that never went grey?", "His beard", "The back", "The sides"],
+    extreme: ["Where his ﷺ palm had touched, as-Sa'ib's hair?", "Curled", "Thinned", "Turned golden"]
+  },
+  "What did he ﷺ say as he wiped the playing boy's head?": {
+    answer: "May Allah bless you",
+    harder: ["Siyar 3/438: barak Allahu fik: what did he say?", "Peace be on you", "Go in peace", "Allah is great"],
+    expert: ["The words over as-Sa'ib's head while the boy played?", "Be good to your mother", "Pray on time", "Stay strong"],
+    superHard: ["The dua he ﷺ made, after which the hair never greyed?", "May Allah guide you", "May Allah forgive you", "May Allah protect you"],
+    extreme: ["As-Sa'ib told Ata the Prophet ﷺ said to him?", "Well done", "Come with me", "Sit here"]
+  },
+  "As-Sa'ib said the place of his ﷺ palm never turned white.": {
+    answer: "True",
+    harder: "Siyar 3/438: fa huwa la yashibu abadan.",
+    expert: "Where his ﷺ hand touched, as-Sa'ib's hair never went grey.",
+    superHard: "As-Sa'ib told Ata the touched part of his head never turned white.",
+    extreme: "The place of the palm on as-Sa'ib's head stayed black, he said."
+  },
+  "What did Umar ask as-Sa'ib to do for him?": {
+    answer: "Take some matters off him",
+    harder: ["Siyar 3/438: law rawwahta anni ba'd al-amr: what?", "Write his letters", "Guard his door", "Teach his children"],
+    expert: ["Umar's request to the son of Namir's sister was?", "Lead an army", "Build a masjid", "Count the camels"],
+    superHard: ["The help Umar wanted from as-Sa'ib, in az-Zuhri's report?", "Carry his water", "Read to him", "Travel to Sham"],
+    extreme: ["Az-Zuhri says Umar asked as-Sa'ib to?", "Call the adhan", "Keep the treasury", "Go to Yemen"]
+  },
+  "Before Umar's request, az-Zuhri says, who had appointed a judge?": {
+    answer: "No one",
+    harder: ["Siyar 3/438: lam yattakhidh qadiyan: who had one?", "Uthman", "Ali", "Abu Ubaydah"],
+    expert: ["Az-Zuhri: had the Prophet ﷺ or Abu Bakr taken a judge?", "Both had", "Only the Prophet ﷺ", "Only Abu Bakr"],
+    superHard: ["Until Umar asked as-Sa'ib, a judge had been taken by?", "Mu'awiyah", "Ibn Mas'ud", "Mu'adh"],
+    extreme: ["Before as-Sa'ib helped Umar, which earlier ruler had a judge?", "Az-Zubayr", "Talhah", "Sa'd"]
+  },
+  "Whom did he ﷺ praise for not sleeping on the Quran, as-Sa'ib narrated?": {
+    answer: "Shurayh al-Hadrami",
+    harder: ["Nasa'i 1783: la yatawassad al-Qur'an: who?", "Mu'adh ibn Jabal", "Zayd ibn Thabit", "Abu Musa"],
+    expert: ["The man of whom he ﷺ said: he does not sleep on the Quran?", "Tamim ad-Dari", "Abu Darda", "Uthman"],
+    superHard: ["As-Sa'ib's report names who was praised for the night Quran?", "Abu Hurayrah", "Ibn Abbas", "Usayd"],
+    extreme: ["The Hadrami man mentioned before the Prophet ﷺ was?", "Wa'il ibn Hujr", "Abu Talhah", "Ziyad"]
+  },
+  "Which caliph asked as-Sa'ib about staying in Makkah after Hajj?": {
+    answer: "Umar ibn Abd al-Aziz",
+    harder: ["Abu Dawud 2022: sa'ala as-Sa'ib: who asked?", "Abd al-Malik", "Mu'awiyah", "Al-Walid"],
+    expert: ["The later Umar who asked as-Sa'ib about Makkah?", "Sulayman", "Yazid", "Marwan"],
+    superHard: ["Did you hear anything about staying in Makkah? asked by?", "Hisham", "Ali", "Hasan"],
+    extreme: ["The ruler who questioned as-Sa'ib on the Muhajirun's stay?", "Al-Mahdi", "Al-Mansur", "Harun"]
+  },
+  "How long could the Muhajirun stay in Makkah after Hajj, in his answer?": {
+    answer: "Three days",
+    harder: ["Abu Dawud 2022: thalathan ba'd as-sadr: how long?", "Two days", "Seven days", "A week"],
+    expert: ["After the final tawaf, the Muhajirun could stay?", "Forty days", "Five days", "Two weeks"],
+    superHard: ["As-Sa'ib's answer to Umar ibn Abd al-Aziz gave?", "A year", "Four days", "Twenty days"],
+    extreme: ["Ibn al-Hadrami's report, told by as-Sa'ib, allowed?", "Nine days", "Six days", "Half a day"]
+  },
+  "In which year did as-Sa'ib die, al-Waqidi and Abu Mus-hir said?": {
+    answer: "Ninety-one",
+    harder: ["Siyar 3/438: sanat ihda wa tis'in: which year?", "Eighty", "Fifty", "Seventy"],
+    expert: ["The death year a group gives for as-Sa'ib?", "Ninety-eight", "Eighty-six", "Sixty-four"],
+    superHard: ["Not al-Ju'ayd's ninety-four but al-Waqidi's year?", "Ninety-five", "Eighty-two", "Ninety-nine"],
+    extreme: ["Abu Mus-hir's year for as-Sa'ib's death in Madinah?", "Ninety-seven", "Ninety-three", "Eighty-nine"]
+  },
+  "Al-Ju'ayd gave the year ninety-four for as-Sa'ib's death.": {
+    answer: "True",
+    harder: "Siyar 3/438: wafat as-Sa'ib ibn Yazid fi sanat arba' wa tis'in.",
+    expert: "It is reported from al-Ju'ayd that as-Sa'ib died in ninety-four.",
+    superHard: "Al-Ju'ayd's date for the death of as-Sa'ib is the year ninety-four.",
+    extreme: "The year ninety-four is the date al-Ju'ayd gives for as-Sa'ib dying."
+  },
+  // Amir ibn Rabi'ah: his life start to finish
+  // Amir ibn Rabi'ah. His life in order: Siyar A'lam an-Nubala 2/333-334, Bukhari 1097 and 1104, Muslim 701, Ibn Majah 3509.
+  "Which tribe did Amir ibn Rabi'ah come from?": {
+    answer: "Anz ibn Wa'il",
+    harder: ["Siyar 2/333: Abu Abdillah al-Anzi, of ...: which tribe?", "Bakr ibn Wa'il", "Taghlib", "Rabi'ah ibn Nizar"],
+    expert: ["Al-Anzi, said of Amir, points to which tribe?", "Hudhayl", "Ghatafan", "Kalb"],
+    superHard: ["The tribe of the man al-Khattab adopted?", "Tamim", "Asad", "Khath'am"],
+    extreme: ["The second emigrant to Madinah, in Ibn Ishaq's order, was from?", "Juhaynah", "Sulaym", "Bajilah"]
+  },
+  "Amir ibn Rabi'ah was an ally of whose family?": {
+    answer: "The family of Umar",
+    harder: ["Siyar 2/333: min hulafa' al ... al-Adawi: whose?", "The family of Abu Jahl", "The family of Abbas", "The family of Abd ad-Dar"],
+    expert: ["The Adawi family Amir was allied to?", "The family of Khalid", "The family of Talhah", "The family of Sa'd"],
+    superHard: ["The family whose father adopted Amir?", "The family of Abu Sufyan", "The family of Hamzah", "The family of Az-Zubayr"],
+    extreme: ["Amir carried the banner of the head of which family he was allied to?", "The family of Mus'ab", "The family of Ja'far", "The family of Abu Lahab"]
+  },
+  "What was Amir ibn Rabi'ah's kunyah?": {
+    answer: "Abu Abdillah",
+    harder: ["Siyar 2/333: Amir ibn Rabi'ah ibn Ka'b ibn Malik, Abu ...?", "Abu Muhammad", "Abu Bakr", "Abu Umar"],
+    expert: ["The father of his son Abdullah was called?", "Abu Ubaydah", "Abu Talhah", "Abu Hurayrah"],
+    superHard: ["Al-Anzi's kunyah, from his son who narrated from him?", "Abu Musa", "Abu Salamah", "Abu Sa'id"],
+    extreme: ["Amir ibn Rabi'ah ibn Ka'b's kunyah in the Siyar?", "Abu Dharr", "Abu Ayyub", "Abu Qatadah"]
+  },
+  "Who had adopted Amir ibn Rabi'ah as a son?": {
+    answer: "Al-Khattab",
+    harder: ["Siyar 2/334: wa kana ... qad tabannahu: who?", "Abu Bakr", "Abd al-Muttalib", "Al-Walid"],
+    expert: ["Umar's father took Amir as a son. His name?", "Nufayl", "Hisham", "Umayyah"],
+    superHard: ["The man whose banner son Amir later carried at al-Jabiyah: his father adopted Amir. Who?", "Abu Sufyan", "Utbah", "Shaybah"],
+    extreme: ["Amir's adoptive father, of Banu Adi, was?", "Zayd ibn Amr", "Abu Lahab", "Hakim"]
+  },
+  "Adh-Dhahabi counts Amir ibn Rabi'ah among which group?": {
+    answer: "The first forerunners",
+    harder: ["Siyar 2/334: min as-sabiqin al-...: which group?", "The freed men of Makkah", "The latecomers", "The hypocrites"],
+    expert: ["One who accepted Islam before Umar belongs to?", "Those of the Conquest", "The delegations", "The tabi'in"],
+    superHard: ["As-sabiqun al-awwalun, where adh-Dhahabi puts Amir, means?", "The people of Ta'if", "The Yemeni tribes", "The Bedouin"],
+    extreme: ["A man of both hijrahs and Badr is from?", "The year of the delegations", "The last Companions", "The Muslims of Hunayn"]
+  },
+  "Amir ibn Rabi'ah accepted Islam before Umar did.": {
+    answer: "True",
+    harder: "Siyar 2/334: aslama qabla Umar.",
+    expert: "Amir was already Muslim when Umar ibn al-Khattab accepted Islam.",
+    superHard: "Al-Khattab's adopted son became Muslim before Umar himself.",
+    extreme: "Adh-Dhahabi says Amir's Islam came before Umar's."
+  },
+  "How many emigrations did Amir ibn Rabi'ah make?": {
+    answer: "Two",
+    harder: ["Siyar 2/334: wa hajara al-hijratayn: how many?", "Four", "Five", "Six"],
+    expert: ["Abyssinia and Madinah: Amir's emigrations in all?", "Seven", "Ten", "Eight"],
+    superHard: ["The number of hijrahs adh-Dhahabi gives Amir?", "Twelve", "Nine", "Twenty"],
+    extreme: ["Amir's hijrahs, counted like those of the first forerunners?", "Eleven", "Fifteen", "Thirty"]
+  },
+  "Which battle does adh-Dhahabi say Amir ibn Rabi'ah attended?": {
+    answer: "Badr",
+    harder: ["Siyar 2/334: wa shahida ...: which battle?", "Yarmuk", "Hunayn", "Tabuk"],
+    expert: ["The first great battle, which Amir witnessed?", "Khaybar", "Mu'tah", "Ajnadayn"],
+    superHard: ["Adh-Dhahabi names which battle after his two hijrahs?", "Nahawand", "Al-Jisr", "Fihl"],
+    extreme: ["The battle of the people of Badr, where Amir was?", "Dumat al-Jandal", "Al-Yamamah", "Buwayb"]
+  },
+  "Ibn Ishaq names whom as the first emigrant to reach Madinah?": {
+    answer: "Abu Salamah ibn Abd al-Asad",
+    harder: ["Siyar 2/334: awwal man qadima al-Madinah muhajiran: who?", "Abdullah ibn Jahsh", "Uthman ibn Maz'un", "Talhah"],
+    expert: ["The man who came just before Amir, per Ibn Ishaq?", "Abu Ubaydah", "Ja'far", "Abd ar-Rahman ibn Awf"],
+    superHard: ["Umm Salamah's first husband, the first emigrant per Ibn Ishaq?", "Hamzah", "Ali", "Sa'd ibn Abi Waqqas"],
+    extreme: ["Ibn Ishaq's first emigrant, followed by Amir, was?", "Khalid ibn Sa'id", "Ammar", "Al-Arqam"]
+  },
+  "In Ibn Ishaq's order, where did Amir come among emigrants to Madinah?": {
+    answer: "Second",
+    harder: ["Siyar 2/334: wa ba'dahu: Amir: where did he come?", "Third", "Fifth", "Seventh"],
+    expert: ["Right after Abu Salamah, Amir came?", "Fourth", "Sixth", "Twentieth"],
+    superHard: ["Amir's place among the emigrants, per Ibn Ishaq?", "Ninth", "Eleventh", "Hundredth"],
+    extreme: ["The rank of Amir's arrival in Madinah?", "Eighth", "Twelfth", "Fiftieth"]
+  },
+  "Whose banner did Amir carry when Umar came to al-Jabiyah?": {
+    answer: "Umar's",
+    harder: ["Siyar 2/334: liwa' ... lamma qadima al-Jabiyah: whose?", "Yazid's", "Shurahbil's", "Sa'd's"],
+    expert: ["At al-Jabiyah in Sham, Amir carried the banner of?", "Mu'adh's", "Bilal's", "Abu Musa's"],
+    superHard: ["The banner of the son of his adoptive father, at al-Jabiyah?", "Usamah's", "Zayd's", "Ali's"],
+    extreme: ["The caliph whose banner Amir held at al-Jabiyah?", "Uthman's", "Abu Bakr's", "Al-Hasan's"]
+  },
+  "Which son of Amir ibn Rabi'ah narrated from him?": {
+    answer: "Abdullah",
+    harder: ["Siyar 2/334: haddatha anhu waladuhu ...: which son?", "Muhammad", "Rabi'ah", "Umar"],
+    expert: ["The son who told the mount prayer report from Amir?", "Ka'b", "Malik", "Ubaydullah"],
+    superHard: ["Amir's son, whose name also gives his kunyah?", "Uthman", "Abd ar-Rahman", "Al-Harith"],
+    extreme: ["Abdullah ibn ... narrated from his father Amir. Which son?", "Isma'il", "Ibrahim", "Zayd"]
+  },
+  "Amir ibn Rabi'ah also has hadiths from Abu Bakr and Umar.": {
+    answer: "True",
+    harder: "Siyar 2/334: lahu ahadith an an-Nabi, wa an Abi Bakr wa Umar.",
+    expert: "Amir narrated from the Prophet ﷺ and also from the first two caliphs.",
+    superHard: "Adh-Dhahabi says Amir has reports from Abu Bakr and from Umar.",
+    extreme: "Besides the Prophet ﷺ, Amir narrated from Abu Bakr and Umar."
+  },
+  "Which prayers did Amir see him ﷺ pray on his mount?": {
+    answer: "Voluntary prayers",
+    harder: ["Bukhari 1097: yusabbih ... an-nawafil: which prayers?", "The Friday prayer", "The rain prayer", "The eclipse prayer"],
+    expert: ["The nawafil prayed on the mount were?", "The Maghrib prayer", "The Fajr prayer", "The Isha prayer"],
+    superHard: ["Muslim 701: prayed what at night on his ride?", "The Asr prayer", "The Dhuhr prayer", "The fear prayer"],
+    extreme: ["Prayers he ﷺ prayed riding, but not the compulsory ones?", "The Jumu'ah", "The Janazah", "The Istisqa"]
+  },
+  "How did he ﷺ bow while praying on his mount?": {
+    answer: "By nodding his head",
+    harder: ["Bukhari 1097: yuwmi' bi ra'sihi: how?", "By stepping down", "By lowering the camel", "By stopping the march"],
+    expert: ["Riding, he ﷺ made the movements of prayer?", "By turning the mount", "By kneeling", "By leaning on a staff"],
+    superHard: ["The sign for bowing and prostrating on the mount was?", "By raising his hands", "By touching the saddle", "By halting"],
+    extreme: ["Amir saw that his ﷺ bowing on the ride was?", "By sitting on the ground", "By bending fully", "By resting"]
+  },
+  "Which way did he ﷺ face in the prayer on his mount?": {
+    answer: "Whichever way it turned",
+    harder: ["Bukhari 1104: haythu tawajjahat bihi: which way?", "Always toward the sea", "Toward the north", "Toward Jerusalem only"],
+    expert: ["Riding at night, he ﷺ faced?", "Toward the moon", "Toward the army", "Toward the sunset"],
+    superHard: ["The direction of the mount prayer, Amir said, was?", "Toward the next well", "Toward Uhud", "Toward the hills"],
+    extreme: ["Muslim 701: facing where on the journey?", "Toward the caravan", "Toward Ta'if", "Toward the valley"]
+  },
+  "When did Amir see him ﷺ pray on his ride, in Muslim's report?": {
+    answer: "At night on a journey",
+    harder: ["Muslim 701: bi al-layl fi as-safar: when?", "In the afternoon at home", "At midday on a march", "At sunrise in Quba"],
+    expert: ["The time Abdullah ibn Amir's father saw the ride prayer?", "On a Friday in Madinah", "At dusk in Makkah", "At noon on Eid"],
+    superHard: ["Nafl on the back of his ride: at what time?", "In Ramadan in the masjid", "On Arafah day", "In the morning at home"],
+    extreme: ["Amir saw the night prayer on the mount when?", "During a battle", "At home in winter", "At the Ka'bah"]
+  },
+  "Who passed this report of the mount prayer on to Abdullah ibn Amir?": {
+    answer: "His father Amir",
+    harder: ["Bukhari 1104: anna abahu akhbarahu: who?", "Ibn Umar", "Abu Umamah", "Az-Zuhri"],
+    expert: ["Abdullah ibn Amir heard the mount report from?", "His mother", "His brother", "Al-Khattab"],
+    superHard: ["The Companion who saw the ride prayer and told his son?", "Abu Salamah", "Sahl ibn Hunayf", "Salim"],
+    extreme: ["Abdullah ibn Amir ibn Rabi'ah narrates the mount prayer from?", "His grandfather", "His cousin", "A Bedouin"]
+  },
+  "He ﷺ prayed the obligatory prayers on his mount as well.": {
+    answer: "False",
+    harder: "Bukhari 1097: he did the same in the compulsory prayers.",
+    expert: "Amir saw him ﷺ pray the obligatory prayers riding too.",
+    superHard: "The nodding on the mount was for all the prayers, even the fard.",
+    extreme: "On journeys he ﷺ prayed the compulsory prayers on his mount, Amir said."
+  },
+  "Whom did Amir ibn Rabi'ah pass by while he was bathing?": {
+    answer: "Sahl ibn Hunayf",
+    harder: ["Ibn Majah 3509: marra bi ... wa huwa yaghtasil: who?", "Abu Talhah", "Zayd ibn Harithah", "Usamah"],
+    expert: ["The Companion whose skin Amir praised?", "Abu Ayyub", "Mu'adh", "Hudhayfah"],
+    superHard: ["The father of Abu Umamah, whom Amir saw bathing?", "Abu Dujanah", "Anas", "Ammar"],
+    extreme: ["The man who fell to the ground after Amir's words?", "Khubayb", "Abu Lubabah", "Jabir"]
+  },
+  "What did Amir admire about Sahl ibn Hunayf?": {
+    answer: "His skin",
+    harder: ["Ibn Majah 3509: I have never seen such beautiful ...?", "His eyes", "His hair", "His hands"],
+    expert: ["The thing Amir praised as Sahl bathed?", "His strength", "His clothes", "His house"],
+    superHard: ["Amir looked at Sahl and praised?", "His camel", "His garden", "His speech"],
+    extreme: ["What Amir said he had never seen so beautiful?", "His beard", "His face", "His walk"]
+  },
+  "What happened to Sahl right after Amir's words?": {
+    answer: "He fell to the ground",
+    harder: ["Ibn Majah 3509: fa lubita bihi: what happened to Sahl?", "He shouted", "He wept", "He left the water"],
+    expert: ["Sahl's state when he was brought to the Prophet ﷺ?", "He was angry", "He was hungry", "He was cold"],
+    superHard: ["The reason they said: Sahl has had a fit?", "He grew pale only", "He lost his clothes", "He sang"],
+    extreme: ["Just after Amir's praise, Sahl?", "He went home", "He finished his bath", "He thanked Amir"]
+  },
+  "What should you do when you see something you like in your brother?": {
+    answer: "Pray for blessing for him",
+    harder: ["Ibn Majah 3509: fal-yad'u lahu bil-barakah: what?", "Stay quiet", "Look away fast", "Praise him loudly"],
+    expert: ["The lesson he ﷺ gave Amir about what pleases you?", "Cover your eyes", "Keep it secret", "Ask for the same"],
+    superHard: ["When something of your brother amazes you, you should?", "Envy it", "Copy it", "Measure it"],
+    extreme: ["The word that keeps an admiring look from harm?", "Count it", "Hide it", "Buy it"]
+  },
+  "What did he ﷺ tell Amir to do with the water?": {
+    answer: "Perform ablution",
+    harder: ["Ibn Majah 3509: amara Amiran an yatawadda'a: what?", "Make tea", "Wash a cloth", "Water a camel"],
+    expert: ["Amir washed his face and arms to the elbows when told to?", "Cook with it", "Throw it away", "Keep it"],
+    superHard: ["The water called for after Sahl fell was for Amir to?", "Fill a skin", "Bathe a horse", "Cool the house"],
+    extreme: ["He ﷺ called for water and told Amir to?", "Carry it home", "Pour it on a fire", "Sell it"]
+  },
+  "Which son of Sahl ibn Hunayf told the story of Amir and Sahl?": {
+    answer: "Abu Umamah ibn Sahl",
+    harder: ["Ibn Majah 3509: an ... ibn Sahl ibn Hunayf: who?", "Uthman ibn Sahl", "Sahl ibn Sa'd", "Abu Usayd"],
+    expert: ["The narrator who also narrated from Amir, in the Siyar?", "Az-Zuhri", "Sa'id ibn al-Musayyib", "Urwah"],
+    superHard: ["Sahl's son, named among Amir's students by adh-Dhahabi?", "Abu Qatadah", "Abu Sa'id", "Abu Hurayrah"],
+    extreme: ["The son who reported his father's bath day?", "Ibn Mas'ud", "Ibn Abbas", "Ibn Amr"]
+  },
+  "He ﷺ asked whom they blamed for what happened to Sahl.": {
+    answer: "True",
+    harder: "Ibn Majah 3509: man tattahimuna bihi?",
+    expert: "When Sahl was brought to him, he ﷺ asked whom they suspected.",
+    superHard: "He ﷺ asked who was behind Sahl's fall, and they named Amir.",
+    extreme: "They told him Sahl had a fit, and he ﷺ asked whom they accused."
   }
 };
