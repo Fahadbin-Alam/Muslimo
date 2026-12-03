@@ -29,6 +29,8 @@ export type ProfileViewProps = {
   onOpenFamily?: () => void;
   /** Share row: the phone's share menu with an invite and the store link. No grown-up check: the person picks who gets it in the share menu. */
   onShareApp?: () => void;
+  /** Rate row: opens Muslimo's page in the Play Store (App Store once it is live) to leave a rating. Opens after the grown-up gate. */
+  onRateApp?: () => void;
   /** Certificates row: opens the list of certificates earned for finishing big units. */
   onOpenCertificates?: () => void;
   /** How many certificates are earned, shown on the Certificates row. */
@@ -185,6 +187,7 @@ export function ProfileView({
   onOpenSettings,
   onOpenFamily,
   onShareApp,
+  onRateApp,
   onOpenCertificates,
   certificateCount = 0,
   onOpenAlbum,
@@ -330,6 +333,7 @@ export function ProfileView({
         ) : null}
         {onOpenFamily ? <MenuRow icon="family" label={t("Family")} onPress={() => ask(onOpenFamily)} testID="profile-family" /> : null}
         {onShareApp ? <MenuRow icon="share" label={t("Invite friends")} onPress={onShareApp} testID="profile-share" /> : null}
+        {onRateApp ? <MenuRow icon="star" label={t("Rate Muslimo")} onPress={() => ask(onRateApp)} testID="profile-rate" /> : null}
         {charity ? <MenuRow icon="handHeart" label={t("Give charity")} onPress={() => ask(() => setDonateOpen(true))} testID="profile-charity" /> : null}
         <MenuRow icon="settings" label={strings.settings} onPress={onOpenSettings} testID="profile-settings" last={!onToggleSound} />
         {onToggleSound ? (

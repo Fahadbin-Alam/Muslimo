@@ -174,7 +174,9 @@ describe("which questions are asked on a scene", () => {
     // now tells his life from start to finish too, so its final quiz asks from across his whole life, and one place
     // less asks one of his scene questions again; every one of them is still asked in its own lesson. Abu Musa's unit
     // now tells his life from start to finish, so its review cards ask one of his scene questions in one more place.
-    expect(places).toBe(5701);
+    // Sa'd ibn Abi Waqqas's unit now tells his life from start to finish, so its review cards and final quiz ask from
+    // across his whole life, and one place less asks one of his scene questions again; each is still asked in its lesson.
+    expect(places).toBe(5700);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
