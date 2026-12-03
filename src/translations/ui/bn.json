@@ -1106,5 +1106,9 @@
   "Reviewing keeps them fresh. Skipping costs nothing.": "রিভিউ করলে মনে থাকে। বাদ দিলে কিছুই হারাবে না।",
   "Review now": "এখন রিভিউ করো",
   "Keep going with this lesson": "এই পাঠই চালিয়ে যাও",
-  "Skip and finish the lesson": "বাদ দিয়ে পাঠ শেষ করো"
+  "Skip and finish the lesson": "বাদ দিয়ে পাঠ শেষ করো",
+  "Share what you learned": "যা শিখলে শেয়ার করো",
+  "Today I learned": "আজ আমি শিখলাম",
+  "Scan to learn with me": "আমার সাথে শিখতে স্ক্যান করো",
+  "📖 Today I learned: {title}, on Muslimo!": "📖 আজ আমি Muslimo-তে শিখলাম: {title}!"
 }

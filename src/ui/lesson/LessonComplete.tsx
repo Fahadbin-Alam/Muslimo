@@ -19,6 +19,9 @@ import { useScrollMore } from "./ScrollHint";
 import { StreakMoment } from "./StreakMoment";
 import { SurahCompleteBadge, type SurahComplete } from "./SurahCompleteBadge";
 import { t } from "../../i18n";
+import type { LessonShareCard } from "../../services/lessonShare";
+import { Tappable } from "../Tappable";
+import { LessonSharePop } from "./LessonSharePop";
 
 export type LessonCompleteProps = {
   /** Default "Lesson complete!". A passed unit test-out says "You jumped ahead!". */
@@ -59,6 +62,13 @@ export type LessonCompleteProps = {
   surahComplete?: SurahComplete;
   /** Memorize surahs: in how many days the surah (or part) comes back to review, said in a blue pill. */
   nextReview?: number;
+  /**
+   * What the lesson's share card shows (src/services/lessonShare.ts): a SHARE WHAT YOU LEARNED button opens it.
+   * Unset (kids, quizzes, memorize practice): no button.
+   */
+  share?: LessonShareCard;
+  /** Sends the share card's face as a picture through the phone's share menu (shareCard.native.ts). */
+  onShare?: (face: View | null) => unknown;
   mascotVariant: string;
   accent: string;
   /** When set, the main button reads NEXT LESSON. */
@@ -204,6 +214,8 @@ function LessonCompleteCard({
   finishedSets,
   surahComplete,
   nextReview,
+  share,
+  onShare,
   mascotVariant,
   accent,
   nextTitle,
@@ -311,6 +323,7 @@ function LessonCompleteCard({
     }, SURAH_BADGE_DELAY);
     return () => clearTimeout(timer);
   }, [reduceMotion, scrollToShow, surahComplete]);
+  const [sharing, setSharing] = useState(false);
   const recapItems = recap ?? [];
   const showStats = accuracy !== undefined;
 
@@ -369,6 +382,20 @@ function LessonCompleteCard({
             <StatCard label={t("STREAK")} icon="flame" value={streakDays} color={colors.flame} ink={STREAK_INK} index={2} testID="stat-streak" />
           )}
         </View>
+
+        {share && onShare ? (
+          <PopIn delay={CARD_DELAY + 3 * CARD_STAGGER}>
+            <Tappable
+              onPress={() => setSharing(true)}
+              style={[styles.shareButton, { borderColor: lighten(accent, 0.5), backgroundColor: lighten(accent, 0.9) }]}
+              accessibilityRole="button"
+              testID="complete-share"
+            >
+              <Icon name="share" size={18} color={darken(accent, 0.3)} />
+              <Text style={[styles.shareText, { color: darken(accent, 0.3) }]}>{t("Share what you learned")}</Text>
+            </Tappable>
+          </PopIn>
+        ) : null}
 
         {unlockedTitle || harderNow || gemsReward || nextReview ? (
           <View style={styles.pills}>
@@ -517,12 +544,39 @@ function LessonCompleteCard({
       </LessonBottomBar>
 
       <Confetti active />
+      {share && onShare ? (
+        <LessonSharePop
+          visible={sharing}
+          card={share}
+          accent={accent}
+          // The picture is taken while the card is still on screen; it closes once the share menu is done.
+          onShare={(face) => void Promise.resolve(onShare(face)).finally(() => setSharing(false))}
+          onClose={() => setSharing(false)}
+        />
+      ) : null}
       {surahComplete ? <Confetti active={surahBurst} count={44} colors={SURAH_CONFETTI} /> : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
+  shareButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    alignSelf: "center",
+    gap: space.xs,
+    marginTop: space.sm,
+    paddingHorizontal: space.lg,
+    paddingVertical: space.sm,
+    borderRadius: radii.pill,
+    borderWidth: 2
+  },
+  shareText: {
+    fontFamily: fonts.displayHeavy,
+    fontSize: 15,
+    lineHeight: 20
+  },
   root: {
     flex: 1,
     position: "relative",

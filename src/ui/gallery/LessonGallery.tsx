@@ -40,6 +40,8 @@ import { playAyah, stopAyah } from "../../services/ayahPlayer";
 import type { Challenge, Lesson, SupportedLanguage } from "../../types";
 import { ExerciseView, LearnCard, LessonComplete, LessonScreen, OrderGame, QuitSheet, getLessonLine, shortWhy, type LessonHearts } from "../lesson";
 import { colors, fonts, space } from "../theme";
+import { LessonSharePop } from "../lesson/LessonSharePop";
+import { lessonShareCard } from "../../services/lessonShare";
 
 // Dev gallery for the lesson screens. #gallery-lesson shows every state stacked in phone frames;
 // #gallery-lesson-STATE shows one state full screen.
@@ -50,6 +52,10 @@ const FOUNDATION_ACCENT = FOUNDATION?.accentColor ?? colors.green;
 const PRAYER_ACCENT = PRAYER?.accentColor ?? colors.gem;
 
 const salam = LESSONS_BY_ID["lesson-foundation-niyyah"] as Lesson;
+// Share card samples: an English narration, an ayah, and a lesson with only its learn line and source.
+const SHARE_HADITH = (Object.values(LESSONS_BY_ID).find((lesson) => lesson.quote?.reference === "Sahih Muslim 2626") ?? salam) as Lesson;
+const SHARE_AYAH = (Object.values(LESSONS_BY_ID).find((lesson) => lesson.quote?.reference === "Quran 2:183") ?? salam) as Lesson;
+const SHARE_LEARNED = (Object.values(LESSONS_BY_ID).find((lesson) => lesson.id === "lesson-deep-hadith-qudsi-the-mother") ?? salam) as Lesson;
 const wudu = LESSONS_BY_ID["lesson-prayer-wudu-steps"] as Lesson;
 const allLessons = Object.values(LESSONS_BY_ID) as Lesson[];
 const plainLesson =
@@ -857,10 +863,25 @@ const STATES: State[] = [
         mascotVariant="girl"
         accent={FOUNDATION_ACCENT}
         playSounds={false}
+        share={lessonShareCard(salam, salam.title, 12)}
+        onShare={noop}
         onContinue={noop}
         onBackToPath={noop}
       />
     )
+  },
+  // The share card after a lesson: a narration quoted word for word, an ayah, and a learned line with its source.
+  {
+    id: "share-hadith",
+    render: () => <LessonSharePop visible card={lessonShareCard(SHARE_HADITH, SHARE_HADITH.title, 12)} accent={FOUNDATION_ACCENT} onShare={noop} onClose={noop} />
+  },
+  {
+    id: "share-ayah",
+    render: () => <LessonSharePop visible card={lessonShareCard(SHARE_AYAH, SHARE_AYAH.title, 3)} accent={colors.gem} onShare={noop} onClose={noop} />
+  },
+  {
+    id: "share-learned",
+    render: () => <LessonSharePop visible card={lessonShareCard(SHARE_LEARNED, SHARE_LEARNED.title, 0)} accent={colors.flame} onShare={noop} onClose={noop} />
   },
   {
     id: "complete-album",
