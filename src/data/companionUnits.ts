@@ -755,6 +755,157 @@ const JAFAR: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Abdullah of Banu Hashim",
+      line: "Ja'far was the Prophet's ﷺ cousin and Ali's brother.",
+      facts: ["His kunya was Abu Abdullah", "He was ten years older than Ali", "Adh-Dhahabi calls him a banner of those who strive"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "ابن عم رسول الله -صلى الله عليه وسلم-"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Ja'far ibn Abi Talib's kunya?", a: "Abu Abdullah", wrong: ["Abu Muhammad", "Abu Hafs", "Abu Sulayman"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "علم المجاهدين، أبو عبد الله"), why: "Adh-Dhahabi calls him Abu Abdullah." },
+        { q: "How was Ja'far related to the Prophet ﷺ?", a: "His cousin", wrong: ["His uncle", "His brother-in-law only", "His foster brother"], why: "Ja'far's father Abu Talib was the Prophet's ﷺ uncle." },
+        { q: "How much older than Ali was Ja'far?", a: "Ten years", wrong: ["One year", "Twenty years", "Forty years"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وهو أسن من علي بعشر سنين"), why: "Adh-Dhahabi: he was ten years older than Ali." },
+        { q: "Ja'far and Ali were brothers.", tf: true, why: "Adh-Dhahabi: Ja'far, the brother of Ali ibn Abi Talib." }
+      ]
+    },
+    {
+      slug: "his-mother",
+      title: "Son of Fatimah bint Asad",
+      line: "Ja'far's mother was Fatimah bint Asad of Banu Hashim.",
+      facts: ["Ali and Aqil had the same mother", "She was from Banu Hashim too", "So Ja'far was Hashimi on both sides"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "أمهم: فاطمة بنت أسد بن هاشم بن عبد مناف"),
+      difficulty: 1,
+      questions: [
+        { q: "Who was Ja'far's mother?", a: "Fatimah bint Asad", wrong: ["Aminah bint Wahb", "Safiyyah bint Abd al-Muttalib", "Halimah as-Sa'diyyah"], why: "Shabab: their mother was Fatimah bint Asad." },
+        { q: "Which brothers shared Ja'far's mother, says Shabab?", a: "Ali and Aqil", wrong: ["Hamzah and Abbas", "Zayd and Usamah", "Abu Lahab and Abu Jahl"], why: "Ali, Ja'far and Aqil: their mother was Fatimah bint Asad." },
+        { q: "Fatimah bint Asad was from Banu Hashim.", tf: true, why: "She was Fatimah bint Asad ibn Hashim ibn Abd Manaf." }
+      ]
+    },
+    {
+      slug: "an-early-muslim",
+      title: "Muslim after thirty-one people",
+      line: "Ibn Ishaq says Ja'far became Muslim after thirty-one people.",
+      facts: ["He was one of the first Muslims in Makkah", "He believed while Islam was still secret", "Later he made both hijrahs"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "أسلم جعفر بعد أحد وثلاثين نفسا"),
+      difficulty: 2,
+      questions: [
+        { q: "After how many people did Ja'far become Muslim, says Ibn Ishaq?", a: "Thirty-one", wrong: ["Three", "Three hundred", "One thousand"], why: "Ibn Ishaq: Ja'far became Muslim after thirty-one people." },
+        { q: "Ja'far became Muslim only after the Conquest of Makkah.", tf: false, why: "He was among the first Muslims; he was in Abyssinia long before the Conquest." },
+        { q: "How many hijrahs did Ja'far make?", a: "Two", wrong: ["One", "None", "Five"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "هاجر الهجرتين، وهاجر من الحبشة إلى المدينة"), why: "Adh-Dhahabi: he made both hijrahs, to Abyssinia and from it to Madinah." }
+      ]
+    },
+    {
+      slug: "a-king-who-wrongs-no-one",
+      title: "A king who wrongs no one",
+      line: "He ﷺ said: in Abyssinia is a king who wrongs no one.",
+      facts: ["Makkah had become hard for the Muslims", "He ﷺ told them to go there until Allah gave relief", "Umm Salamah: we found the best home and best neighbor"],
+      source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "إن بأرض الحبشة ملكا لا يظلم أحد عنده"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did the Prophet ﷺ send the Muslims to Abyssinia?", a: "Its king wronged no one", wrong: ["It was close to Makkah", "Its people were Muslim", "It had much gold"], why: "In the land of Abyssinia is a king under whom no one is wronged." },
+        { q: "How long were they to stay, in the Prophet's ﷺ words?", a: "Until Allah gives relief and a way out", wrong: ["Forty days", "One year", "Until the king dies"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "حتى يجعل الله لكم فرجا ومخرجا"), why: "Go to his land until Allah gives you relief and a way out." },
+        { q: "How did Umm Salamah describe their stay in Abyssinia?", a: "The best home with the best neighbor", wrong: ["A hard and hungry life", "A prison", "A short visit"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "فنزلنا بخير دار إلى خير جار أمنا على ديننا"), why: "We stayed in the best home with the best neighbor, safe in our religion." },
+        { q: "The Muslims went to Abyssinia because Makkah became hard for them.", tf: true, why: "Umm Salamah: when Makkah became hard for us and the Companions were harmed." }
+      ]
+    },
+    {
+      slug: "eighty-men",
+      title: "About eighty men",
+      line: "Ibn Mas'ud said: about eighty of us were sent to the Negus.",
+      facts: ["Ja'far and Ibn Mas'ud were among them", "So was Uthman ibn Maz'un", "Quraysh sent two men with a gift after them"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "إلى النجاشي ثمانين رجلا"),
+      difficulty: 2,
+      questions: [
+        { q: "About how many men went to the Negus, says Ibn Mas'ud?", a: "Eighty", wrong: ["Eight", "Eight hundred", "Three"], why: "Ibn Mas'ud: he ﷺ sent us to the Negus, eighty men." },
+        { q: "Who sent the Muslims to the Negus?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Talib", "Quraysh", "The Negus himself"], why: "Ibn Mas'ud: the Messenger of Allah ﷺ sent us to the Negus." },
+        { q: "Whom did Quraysh send after them, in Ibn Mas'ud's report?", a: "Amr ibn al-As and Umarah ibn al-Walid", wrong: ["Abu Jahl and Abu Lahab", "Abu Sufyan and Hind", "Khalid and Ikrimah"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وبعثت قريش عمرو بن العاص، وعمارة بن الوليد بهدية"), why: "Quraysh sent the two with a gift." },
+        { q: "Ibn Mas'ud was among the Muslims sent to the Negus.", tf: true, why: "He said: me, Ja'far and others." }
+      ]
+    },
+    {
+      slug: "send-them-back",
+      title: "Send them back!",
+      line: "Quraysh asked the Negus to send the Muslims back to Makkah.",
+      facts: ["They brought gifts for him and his generals", "The generals said: they speak the truth", "The Negus said: not before I speak with them"],
+      source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "لا أردهم إليهم حتى أكلمهم"),
+      difficulty: 2,
+      questions: [
+        { q: "In Umm Salamah's report, whom did Quraysh send to the Negus?", a: "Amr ibn al-As and Abdullah ibn Abi Rabi'ah", wrong: ["Abu Jahl and Utbah", "Abu Sufyan and Suhayl", "Umayyah and Ubayy"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فبعثوا عمرو بن العاص، وعبد الله بن أبي ربيعة"), why: "Umm Salamah: they sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah." },
+        { q: "What did the envoys bring for the Negus and his generals?", a: "Gifts", wrong: ["An army", "A letter from Rome", "Nothing at all"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فجمعوا هدايا له، ولبطارقته"), why: "They gathered gifts for him and his generals." },
+        { q: "What did the Negus say before deciding?", a: "Not until I speak with them", wrong: ["Take them at once", "I do not care", "Pay me more"], why: "No, by Allah, I will not send them back until I speak with them." },
+        { q: "The Negus was pleased with the envoys' request.", tf: false, why: "He grew angry and refused to hand them over unheard." }
+      ]
+    },
+    {
+      slug: "i-will-speak-for-you",
+      title: "\"I will speak for you\"",
+      line: "Ja'far told the Muslims: I will speak for you before the king.",
+      facts: ["He came in and gave greetings of peace", "He would not prostrate to the king", "He said: we prostrate to none but Allah"],
+      source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "فقال جعفر: أنا خطيبكم"),
+      difficulty: 2,
+      questions: [
+        { q: "Who spoke for the Muslims before the Negus?", a: "Ja'far", wrong: ["Uthman ibn Maz'un", "Ibn Mas'ud", "Abu Musa"], why: "Ja'far said: I am your speaker." },
+        { q: "Why did Ja'far not prostrate to the king?", a: "We prostrate to none but Allah", wrong: ["He was too tired", "He did not see him", "The king forbade it"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "إنا لا نسجد إلا لله"), why: "He said: we prostrate to none but Allah." },
+        { q: "What else did Ja'far say their Messenger ﷺ told them?", a: "To pray and give zakat", wrong: ["To fight the king", "To leave Abyssinia", "To bring gifts"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "وأمرنا بالصلاة، والزكاة"), why: "And he told us to pray and give zakat." },
+        { q: "Ja'far greeted the king when he came in.", tf: true, why: "Ibn Mas'ud: he came in and gave the greeting." }
+      ]
+    },
+    {
+      slug: "what-we-were",
+      title: "\"We were a people of shirk\"",
+      line: "Before the Negus, Ja'far set out how Islam changed his people.",
+      facts: ["We worshipped idols and ate dead meat", "Allah sent a Prophet whose truthfulness we knew", "He called us to worship Allah alone"],
+      source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "أيها الملك! كنا قوما على الشرك، نعبد الأوثان"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far say his people once worshipped?", a: "Idols", wrong: ["The sun", "Fire", "Kings"], why: "We were a people of shirk; we worshipped idols." },
+        { q: "What did Ja'far say they knew about their Prophet ﷺ?", a: "His loyalty, truthfulness and trust", wrong: ["Only his wealth", "Only his strength", "Nothing before"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "نعرف وفاءه وصدقه وأمانته"), why: "A Prophet from among us whose loyalty, truthfulness and trust we knew." },
+        { q: "What did the Prophet ﷺ call them to, said Ja'far?", a: "Worship Allah alone, keep family ties", wrong: ["Gather wealth", "Fight their neighbors", "Obey the idols"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فدعانا إلى أن نعبد الله وحده، ونصل الرحم"), why: "Worship Allah alone, keep ties of kinship, be good to neighbors, pray and fast." },
+        { q: "Ja'far said they used to treat neighbors badly before Islam.", tf: true, why: "We treated neighbors badly; Islam taught us to be good to them." }
+      ]
+    },
+    {
+      slug: "kaf-ha-ya-ayn-sad",
+      title: "Kaf Ha Ya Ayn Sad",
+      line: "Ja'far recited the start of Surah Maryam, and the Negus wept.",
+      facts: ["The king asked: have you anything he brought?", "The Negus wept until his beard was wet", "His bishops wept too"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فقرأ عليهم صدرا من سورة"),
+      difficulty: 3,
+      questions: [
+        { q: "Which surah did Ja'far recite to the Negus?", a: "Maryam, Kaf Ha Ya Ayn Sad", wrong: ["Al-Fatihah", "Al-Baqarah", "Yasin"], why: "He recited the opening of Kaf Ha Ya Ayn Sad, Surah Maryam." },
+        { q: "How much did the Negus weep?", a: "Until his beard was wet", wrong: ["He did not weep", "One tear", "He laughed"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فبكى - والله - النجاشي، حتى أخضل لحيته"), why: "The Negus wept until his beard was wet." },
+        { q: "What did the Negus say of the words Ja'far recited?", a: "From the same lamp Musa brought", wrong: ["Old stories", "Poetry", "Magic"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "ليخرج من المشكاة التي جاء بها موسى"), why: "This speech comes from the same lamp Musa brought." },
+        { q: "The bishops wept until their scrolls were wet.", tf: true, why: "His bishops wept until their scrolls were wet." }
+      ]
+    },
+    {
+      slug: "the-word-of-allah",
+      title: "The word of Allah",
+      line: "Ja'far said of Isa: we say what Allah says.",
+      facts: ["Amr said: they differ from you on Isa", "Ja'far: the word Allah cast to the virgin Maryam", "The Negus let the Muslims stay where they wished"],
+      source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "نقول كما قال الله: روح الله، وكلمته"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far say about Isa son of Maryam?", a: "We say as Allah says", wrong: ["We do not know him", "He was a king", "We do not speak of him"], why: "We say as Allah says: the spirit of Allah and His word." },
+        { q: "Who tried to turn the king against the Muslims over Isa?", a: "Amr ibn al-As", wrong: ["Ja'far", "The bishops", "Ibn Mas'ud"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "فقال عمرو: إنهم يخالفونك"), why: "Amr said: they differ from you about the son of Maryam and his mother." },
+        { q: "What did the Negus tell the Muslims after hearing Ja'far?", a: "Stay wherever you wish", wrong: ["Leave my land", "Go back to Makkah", "Stay in prison"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "وقال: انزلوا حيث شئتم"), why: "He said: settle wherever you wish." },
+        { q: "The Negus kept the gift of the two envoys.", tf: false, why: "He ordered their gift sent back to them." }
+      ]
+    },
+    {
+      slug: "sons-in-abyssinia",
+      title: "Three sons born in Abyssinia",
+      line: "Ja'far went with his wife Asma bint Umays; three sons were born.",
+      facts: ["Their names: Abdullah, Awn and Muhammad", "All three were born in Abyssinia", "Asma made the hijrah with Ja'far"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "هاجر جعفر إلى الحبشة بزوجته أسماء بنت عميس"),
+      difficulty: 2,
+      questions: [
+        { q: "Who was Ja'far's wife in Abyssinia?", a: "Asma bint Umays", wrong: ["Umm Salamah", "Ruqayyah", "Sawdah"], why: "Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays." },
+        { q: "Which sons of Ja'far were born in Abyssinia?", a: "Abdullah, Awn and Muhammad", wrong: ["Hasan and Husayn", "Zayd and Usamah", "Ali and Aqil"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فولدت هناك: عبد الله، وعونا، ومحمدا"), why: "There she bore Abdullah, Awn and Muhammad." },
+        { q: "Ja'far's sons were born in Makkah.", tf: false, why: "They were born in Abyssinia." }
+      ]
+    },
+    {
       slug: "abyssinia",
       title: "Far away in Abyssinia",
       line: "Ja'far led the Muslims who lived with the Negus in Abyssinia.",
@@ -781,6 +932,33 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "two-hijrahs",
+      title: "You have two hijrahs",
+      line: "He ﷺ told the people of the boat: you have two hijrahs.",
+      facts: ["Umar told Asma: we made hijrah before you", "Asma told the Prophet ﷺ what he said", "Abu Musa's people asked her to repeat it again and again"],
+      source: hadith("bukhari", "4231", "Abu Musa al-Ash'ari", "Sahih", "When Asma told the Prophet ﷺ what Umar had said, he said: he has no more right to me than you; he and his companions have one hijrah, and you, the people of the boat, have two hijrahs.", "you, the people of the boat, have"),
+      difficulty: 3,
+      questions: [
+        { q: "How many hijrahs did the Prophet ﷺ give the people of the boat?", a: "Two", wrong: ["One", "None", "Three"], why: "You, the people of the boat, have two hijrahs." },
+        { q: "Who told Asma bint Umays: we made hijrah before you?", a: "Umar", wrong: ["Abu Bakr", "Ali", "Abu Hurairah"], source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Umar came to Hafsah while Asma bint Umays was with her and said: we made hijrah before you, so we have more right to the Messenger of Allah ﷺ than you.", "so we have got more right than you over Allah"), why: "Umar said it in Hafsah's house." },
+        { q: "Where were the people of the boat while the others were with the Prophet ﷺ?", a: "Far away in Abyssinia", wrong: ["In Madinah", "In Yemen", "In Sham"], source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Asma said: you were with the Messenger of Allah ﷺ, who fed your hungry and taught your ignorant, while we were in the far-off hated land of Abyssinia, all for the sake of the Messenger of Allah ﷺ.", "we were in the far-off hated land of Ethiopia"), why: "Asma: we were in the far land of Abyssinia, for the sake of the Messenger of Allah ﷺ." },
+        { q: "The people of the boat were overjoyed by what the Prophet ﷺ said.", tf: true, why: "Nothing in the world made them happier, said Asma." }
+      ]
+    },
+    {
+      slug: "a-few-months-in-madinah",
+      title: "A few months in Madinah",
+      line: "After Khaybar, Ja'far stayed in Madinah only a few months.",
+      facts: ["He reached the Muslims at Khaybar after it was taken", "Then he was sent with the army to Mu'tah", "Mu'tah was near al-Karak"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "فأقام بالمدينة أشهرا"),
+      difficulty: 3,
+      questions: [
+        { q: "How long did Ja'far stay in Madinah after Khaybar?", a: "Some months", wrong: ["Ten years", "One day", "Twenty years"], why: "Adh-Dhahabi: he stayed in Madinah some months." },
+        { q: "Near which place was Mu'tah, says adh-Dhahabi?", a: "Al-Karak", wrong: ["Ta'if", "Badr", "Khaybar"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "على جيش غزوة مؤتة بناحية الكرك"), why: "The army of Mu'tah, in the area of al-Karak." },
+        { q: "How did the Prophet ﷺ feel when Ja'far came back?", a: "Very glad", wrong: ["Angry", "He did not notice", "Worried"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وقد سر رسول الله -صلى الله عليه وسلم- كثيرا بقدومه"), why: "The Prophet ﷺ was very glad at his coming." }
+      ]
+    },
+    {
       slug: "like-me",
       title: "\"You look like me\"",
       line: "The Prophet ﷺ told Ja'far: you resemble me in looks and manners.",
@@ -791,6 +969,20 @@ const JAFAR: DeepUnit = {
         { q: "What did the Prophet ﷺ tell Ja'far?", a: "You resemble me in looks and manners", wrong: ["You are the bravest", "You are the richest", "You are the oldest"], why: "In appearance and character." },
         { q: "Who got to care for Hamzah's daughter?", a: "Her aunt, Ja'far's wife", wrong: ["Ali", "Zayd", "Abu Bakr"], why: "The aunt is like the mother." },
         { q: "The Prophet ﷺ spoke kindly to all three cousins.", tf: true, why: "Each one heard a sweet word from him." }
+      ]
+    },
+    {
+      slug: "the-aunt-is-like-the-mother",
+      title: "Three cousins and one girl",
+      line: "Ja'far said: she is my cousin, and her aunt is my wife.",
+      facts: ["Zayd had brought Hamzah's daughter from Makkah", "Ali and Zayd wanted her too", "The Prophet ﷺ decided for Ja'far"],
+      source: hadith("abudawud", "2278", "Ali ibn Abi Talib", "Sahih", "Ali said: Zayd brought Hamzah's daughter from Makkah. Ja'far said: I have more right to her; she is my uncle's daughter and her aunt is my wife. The Prophet ﷺ said: I decide for Ja'far; she will live with her aunt, and the aunt is like the mother.", "She will live with her maternal aunt. The maternal aunt is like mother"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Ja'far say he had more right to Hamzah's daughter?", a: "Her aunt was his wife", wrong: ["He was the oldest", "He was the richest", "He found her first"], why: "She is my uncle's daughter and her maternal aunt is my wife." },
+        { q: "Who brought Hamzah's daughter out of Makkah, in Ali's report?", a: "Zayd ibn Harithah", wrong: ["Ja'far", "Abu Bakr", "Khalid"], why: "Ali: Zayd ibn Harithah went out to Makkah and brought her." },
+        { q: "For whom did the Prophet ﷺ decide about the girl?", a: "Ja'far", wrong: ["Ali", "Zayd", "Abbas"], why: "As for the girl, I decide in favour of Ja'far." },
+        { q: "Ali's report says the girl would live with her maternal aunt.", tf: true, why: "She will live with her maternal aunt; the aunt is like the mother." }
       ]
     },
     {
@@ -807,6 +999,33 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "he-fed-abu-hurairah",
+      title: "He fed Abu Hurairah",
+      line: "Ja'far took hungry Abu Hurairah home and fed him what he had.",
+      facts: ["Abu Hurairah tied stones on his belly from hunger", "Ja'far was very kind to the poor", "If nothing was left, he gave them the empty skin"],
+      source: hadith("bukhari", "5432", "Abu Hurairah", "Sahih", "Abu Hurairah said: I used to tie stones on my belly from hunger. Ja'far ibn Abi Talib was very kind to the poor; he took us and fed us whatever was in his house.", "was very kind to the poor, and he used to take us and feed us"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Hurairah tie on his belly from hunger?", a: "Stones", wrong: ["A belt of gold", "Leaves", "A rope of dates"], why: "I used to bind stones over my belly." },
+        { q: "What did Ja'far feed the poor he took home?", a: "Whatever was in his house", wrong: ["Only meat", "Nothing", "Food he bought from Rome"], why: "He fed us with whatever was available in his house." },
+        { q: "Ja'far was very kind to the poor, says Abu Hurairah.", tf: true, why: "Ja'far ibn Abi Talib was very kind to the poor." }
+      ]
+    },
+    {
+      slug: "the-army-of-the-leaders",
+      title: "The army of the leaders",
+      line: "He ﷺ said: Zayd leads; if he falls, Ja'far, then Ibn Rawahah.",
+      facts: ["This army was called the army of the leaders", "Ja'far was named second", "He ﷺ said: you do not know which is better"],
+      source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "عليكم زيد، فإن أصيب، فجعفر"),
+      difficulty: 3,
+      questions: [
+        { q: "What was the army of Mu'tah called, says Abu Qatadah?", a: "The army of the leaders", wrong: ["The army of hardship", "The army of the poor", "The army of the ship"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "بعث رسول الله -صلى الله عليه وسلم- جيش الأمراء"), why: "Jaysh al-Umara: the army of the leaders." },
+        { q: "Who was named to lead after Ja'far?", a: "Abdullah ibn Rawahah", wrong: ["Khalid ibn al-Walid", "Umar", "Usamah"], why: "If Ja'far falls, then Ibn Rawahah." },
+        { q: "What did the Prophet ﷺ tell Ja'far about the order?", a: "You do not know which is better", wrong: ["You will lead first", "Stay in Madinah", "Take my sword"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "امضوا، فإنك لا تدري أي ذلك خير"), why: "Go on, for you do not know which of that is better." },
+        { q: "Ja'far was named first to lead at Mu'tah.", tf: false, why: "Zayd first, then Ja'far, then Ibn Rawahah." }
+      ]
+    },
+    {
       slug: "mutah",
       title: "Second to carry the flag",
       line: "At Mu'tah, the Prophet ﷺ named Ja'far to lead after Zayd.",
@@ -817,6 +1036,33 @@ const JAFAR: DeepUnit = {
         { q: "Who led the army at Mu'tah first?", a: "Zayd ibn Harithah", wrong: ["Ja'far", "Khalid", "Umar"], why: "Then Ja'far, then Ibn Rawahah." },
         { q: "How did the people of Madinah first hear the news?", a: "The Prophet ﷺ told them", wrong: ["A letter came", "A traveler", "They saw it"], why: "He told them before the news arrived." },
         { q: "The Prophet ﷺ cried when he told of their deaths.", tf: true, why: "His eyes were shedding tears." }
+      ]
+    },
+    {
+      slug: "how-lovely-is-paradise",
+      title: "How lovely is Paradise",
+      line: "At Mu'tah Ja'far said: how lovely is Paradise and its nearness!",
+      facts: ["He said it as he went into battle", "Pure, and cool is its drink", "Ibn Ishaq recorded his words"],
+      source: siyar(1, 210, "Ja'far ibn Abi Talib", "Ibn Ishaq records the words Ja'far said at Mu'tah: how lovely is Paradise and its nearness, pure, and cool is its drink.", "يا حبذا الجنة واقترابها"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far praise as he fought at Mu'tah?", a: "Paradise and its nearness", wrong: ["His horse", "His tribe", "Gold and silver"], why: "How lovely is Paradise and its nearness." },
+        { q: "How did Ja'far describe the drink of Paradise?", a: "Cool", wrong: ["Hot", "Bitter", "Salty"], source: siyar(1, 210, "Ja'far ibn Abi Talib", "Ibn Ishaq records the words Ja'far said at Mu'tah: how lovely is Paradise and its nearness, pure, and cool is its drink.", "طيبة وبارد شرابها"), why: "Pure, and cool is its drink." },
+        { q: "Who recorded Ja'far's words at Mu'tah, says adh-Dhahabi?", a: "Ibn Ishaq", wrong: ["Al-Bukhari", "Malik", "Ibn Kathir"], why: "Adh-Dhahabi quotes Ibn Ishaq for these words." }
+      ]
+    },
+    {
+      slug: "he-pressed-on",
+      title: "He pressed on",
+      line: "He ﷺ said: Ja'far took the banner and pressed on until killed.",
+      facts: ["He ﷺ told them from the minbar", "He said: ask forgiveness for Zayd", "Then Ibn Rawahah stood firm, then Khalid took it"],
+      source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "ثم أخذ اللواء جعفر، فشد على الناس حتى قتل"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the Prophet ﷺ stand to give the news of Mu'tah?", a: "On the minbar", wrong: ["On Mount Uhud", "At the Ka'bah", "At the market"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "ثم إن رسول الله -صلى الله عليه وسلم- صعد المنبر"), why: "He climbed the minbar and had it called: prayer in congregation." },
+        { q: "What did Ja'far do with the banner, in the Prophet's ﷺ words?", a: "Pressed on until he was killed", wrong: ["Gave it to Khalid", "Ran with it", "Dropped it"], why: "Ja'far took the banner and pressed on until he was killed." },
+        { q: "What did the Prophet ﷺ tell them to do for Zayd?", a: "Ask forgiveness for him", wrong: ["Avenge him", "Forget him", "Bring him home"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "فأصيب زيد شهيدا، فاستغفروا له"), why: "Zayd was martyred, so ask forgiveness for him." },
+        { q: "Khalid took the banner after Ibn Rawahah.", tf: true, why: "Then Khalid took the banner." }
       ]
     },
     {
@@ -833,6 +1079,72 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "grief-in-his-face",
+      title: "Grief in his face",
+      line: "When news of Ja'far came, grief showed on the Prophet's ﷺ face.",
+      facts: ["He sat down in the mosque", "Aishah watched through a gap in the door", "Zayd and Ibn Rawahah fell the same day"],
+      source: hadith("abudawud", "3122", "Aishah", "Sahih", "When Zayd ibn Harithah, Ja'far and Abdullah ibn Rawahah were killed, the Messenger of Allah ﷺ sat down in the mosque and grief was visible in his face.", "sat down in the mosque and grief was visible in his face"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the Prophet ﷺ sit when the news of Mu'tah came?", a: "In the mosque", wrong: ["In the market", "On a mountain", "On his camel"], why: "He sat down in the mosque and grief was visible in his face." },
+        { q: "What did Aishah see in the Prophet's ﷺ face at the news of Ja'far?", a: "Grief", wrong: ["Anger", "Laughter", "Nothing"], source: siyar(1, 212, "Ja'far ibn Abi Talib", "Aishah said: when the news of Ja'far's death came, we saw grief in the face of the Prophet ﷺ. It is said that Ja'far lived some thirty-odd years.", "عرفنا في وجه النبي -صلى الله عليه وسلم- الحزن"), why: "Aishah: we saw grief in the face of the Prophet ﷺ." },
+        { q: "From where did Aishah watch him, in al-Bukhari's report?", a: "Through a gap in the door", wrong: ["From the roof", "From the market", "She was not there"], source: hadith("bukhari", "1305", "Aishah", "Sahih", "When the news of Zayd, Ja'far and Abdullah ibn Rawahah came, the Prophet ﷺ sat down looking sad, and Aishah was looking through a gap in the door.", "the Prophet sat down looking sad, and I was looking through the chink of the door"), why: "I was looking through the chink of the door." }
+      ]
+    },
+    {
+      slug: "they-would-not-wish-to-be-back",
+      title: "They would not wish to be back",
+      line: "He ﷺ said the martyrs would not wish to be back.",
+      facts: ["He ﷺ told it in a sermon with tears", "Zayd, Ja'far and Ibn Rawahah were martyred", "What they found with Allah is better"],
+      source: hadith("bukhari", "2798", "Anas ibn Malik", "Sahih", "The Prophet ﷺ gave a sermon: Zayd took the flag and was martyred, then Ja'far took it and was martyred, then Abdullah ibn Rawahah. Then he said, with tears: it would not please them to be with us.", "It would not please them to be with us"),
+      difficulty: 4,
+      questions: [
+        { q: "What did the Prophet ﷺ say the martyrs of Mu'tah would not want?", a: "To be back with us", wrong: ["To be remembered", "To be buried", "To be named"], why: "It would not please them to be with us." },
+        { q: "How did the Prophet ﷺ speak of them, in Ayyub's words?", a: "Shedding tears", wrong: ["Laughing", "Shouting", "In silence"], why: "Ayyub: or he said, shedding tears: it would not please them to be with us." },
+        { q: "Khalid had been named a leader before the battle.", tf: false, why: "He took the flag though he was not appointed." }
+      ]
+    },
+    {
+      slug: "food-for-his-family",
+      title: "Make food for Ja'far's family",
+      line: "He ﷺ said: prepare food for Ja'far's family; they are kept busy.",
+      facts: ["His son Abdullah narrated it", "Grief had come upon the family", "Feeding a grieving family is a Sunnah"],
+      source: hadith("tirmidhi", "998", "Abdullah ibn Ja'far", "Hasan", "When the news of Ja'far's death came, the Prophet ﷺ said: prepare some food for the family of Ja'far, for something has come to them that keeps them busy.", "for indeed something has happened to them that will keep them busy"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ say to do for Ja'far's family?", a: "Prepare food for them", wrong: ["Leave them alone", "Ask them for food", "Move them to Makkah"], why: "Prepare some food for the family of Ja'far." },
+        { q: "Why did Ja'far's family need food made for them?", a: "Their grief kept them busy", wrong: ["They were travelling", "They were fasting", "They had guests"], why: "Something has come to them that keeps them busy." },
+        { q: "Who narrated the order to cook for Ja'far's family?", a: "His son Abdullah", wrong: ["Abu Hurairah", "Umar", "Anas"], why: "Abdullah ibn Ja'far narrated it." }
+      ]
+    },
+    {
+      slug: "do-not-weep-for-my-brother",
+      title: "\"Do not weep for my brother after today\"",
+      line: "He ﷺ said: do not weep for my brother after today.",
+      facts: ["He ﷺ gave the family three days", "He called Ja'far's boys: my brother's sons", "Abdullah: we were brought like little chicks"],
+      source: hadith("abudawud", "4192", "Abdullah ibn Ja'far", "Sahih", "The Prophet ﷺ gave the family of Ja'far three days, then came to them and said: do not weep over my brother after this day. Call me the children of my brother. We were brought to him like little chicks.", "Do not weep over my brother after this day"),
+      difficulty: 4,
+      questions: [
+        { q: "How long did the Prophet ﷺ give Ja'far's family before visiting?", a: "Three days", wrong: ["One hour", "Forty days", "A year"], why: "He gave the children of Ja'far three days' time." },
+        { q: "What did the Prophet ﷺ call Ja'far that day?", a: "My brother", wrong: ["My son", "My servant", "My guest"], why: "Do not weep over my brother after this day." },
+        { q: "How does Abdullah describe how the boys were brought?", a: "Like little chicks", wrong: ["Like soldiers", "Like kings", "Like lions"], why: "We were brought to him as if we were chicks." },
+        { q: "The Prophet ﷺ called Ja'far's children: the children of my brother.", tf: true, why: "Call to me the children of my brother." }
+      ]
+    },
+    {
+      slug: "flying-in-paradise",
+      title: "Flying in Paradise",
+      line: "He ﷺ said: I saw Ja'far flying in Paradise with the angels.",
+      facts: ["Abu Hurairah narrated it", "This is why he is called the one with two wings", "At-Tirmidhi recorded it"],
+      source: hadith("tirmidhi", "3763", "Abu Hurairah", "Sahih", "The Messenger of Allah ﷺ said: I saw Ja'far flying in Paradise with the angels."),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ see Ja'far doing in Paradise?", a: "Flying with the angels", wrong: ["Sitting on a throne", "Sleeping", "Drinking from a river"], why: "I saw Ja'far flying in Paradise with the angels." },
+        { q: "Who narrated that Ja'far was seen flying in Paradise?", a: "Abu Hurairah", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Abu Sufyan"], why: "Abu Hurairah narrated it, in at-Tirmidhi." },
+        { q: "Ja'far was seen in Paradise with the angels.", tf: true, why: "Flying in Paradise with the angels." }
+      ]
+    },
+    {
       slug: "two-wings",
       title: "The one with two wings",
       line: "Ibn Umar called Ja'far's son: son of the two-winged one.",
@@ -843,6 +1155,20 @@ const JAFAR: DeepUnit = {
         { q: "What was Ja'far called?", a: "The one with two wings", wrong: ["The sword of Allah", "The truthful one", "The lion of Allah"], why: "Dhul-Janahayn, the one with two wings." },
         { q: "Whom did Ibn Umar greet this way?", a: "Ja'far's son", wrong: ["Ja'far himself", "Khalid", "The Negus"], why: "Peace on you, son of the two-winged one." },
         { q: "Ibn Umar greeted him this way only once.", tf: false, why: "He said it whenever he greeted him." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "Little hadith, great love",
+      line: "Ja'far narrated only a little; his life was short.",
+      facts: ["Ibn Mas'ud and Amr ibn al-As narrated from him", "So did Umm Salamah and his son Abdullah", "It is said he lived some thirty-odd years"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "روى شيئا يسيرا"),
+      difficulty: 4,
+      questions: [
+        { q: "How much did Ja'far narrate?", a: "Only a little", wrong: ["Thousands of hadith", "A whole book", "Nothing"], why: "Adh-Dhahabi: he narrated only a little." },
+        { q: "Which of these narrated from Ja'far?", a: "Ibn Mas'ud and Umm Salamah", wrong: ["Malik and ash-Shafi'i", "Al-Bukhari and Muslim", "Abu Hanifah"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وروى عنه: ابن مسعود، وعمرو بن العاص، وأم سلمة، وابنه عبد الله"), why: "Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him." },
+        { q: "About how long did Ja'far live, it is said?", a: "Some thirty-odd years", wrong: ["Seventy years", "Ninety years", "Twenty years"], source: siyar(1, 212, "Ja'far ibn Abi Talib", "Aishah said: when the news of Ja'far's death came, we saw grief in the face of the Prophet ﷺ. It is said that Ja'far lived some thirty-odd years.", "ويقال: عاش بضعا وثلاثين سنة"), why: "It is said he lived some thirty-odd years." },
+        { q: "The Prophet ﷺ grieved at Ja'far's death.", tf: true, source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وحزن -والله- لوفاته"), why: "Adh-Dhahabi: and he grieved, by Allah, at his death." }
       ]
     }
   ]
