@@ -12165,5 +12165,483 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Abu Ayyub's hadith reached Sa'id ibn al-Musayyib.",
     superHard: "Jabir ibn Samurah and Sa'id ibn al-Musayyib narrated from Abu Ayyub.",
     extreme: "Among Abu Ayyub's students was Sa'id ibn al-Musayyib."
+  },
+  // Hudhayfah ibn al-Yaman: his life in order (Siyar 2/361-369 and the hadith)
+  // Hudhayfah ibn al-Yaman. His life in order: Siyar A'lam an-Nubala 2/361-369 and the hadith.
+  "What title does adh-Dhahabi give Hudhayfah?": {
+    answer: "The keeper of the secret",
+    harder: ["Siyar 2/361: sahib as-sirr: Hudhayfah's title?", "The sword of Allah", "The scribe of the revelation", "The trustworthy one of this Ummah"],
+    expert: ["Which name fits the man told the hypocrites' names?", "The lion of Allah", "The master of the reciters", "The interpreter of the Quran"],
+    superHard: ["Adh-Dhahabi opens Hudhayfah's life calling him?", "The first to Islam", "The host of the Prophet ﷺ", "The caller to prayer"],
+    extreme: ["Hudhayfah ibn al-Yaman al-Absi is known as?", "The father of the poor", "The judge of Yemen", "The best of riders"]
+  },
+  "What was Hudhayfah's kunya?": {
+    answer: "Abu Abdullah",
+    harder: ["Siyar 2/361: abu Abdillah, halif al-Ansar: his kunya?", "Abu Hafs", "Abu Turab", "Abu Hurairah"],
+    expert: ["The ally of the Ansar from Abs was called?", "Abu Ayyub", "Abu Talhah", "Abu Dharr"],
+    superHard: ["The son of al-Yaman was known by which kunya?", "Abu Muhammad", "Abu Sa'id", "Abu Bakr"],
+    extreme: ["Which kunya belongs to the keeper of the secret?", "Abu Ubaydah", "Abu Musa", "Abu Qatadah"]
+  },
+  "What was al-Yaman's real name?": {
+    answer: "Husl ibn Jabir",
+    harder: ["Siyar 2/361: ism al-Yaman Husl, or Husayl: who?", "Khalid ibn Zayd", "Sa'd ibn Malik", "Uwaymir ibn Zayd"],
+    expert: ["Hudhayfah's father, before he was al-Yaman, was?", "Yasir ibn Amir", "Harithah ibn Sharahil", "Thabit ibn ad-Dahhak"],
+    superHard: ["Al-Absi who fled to Madinah and allied there was?", "Zayd ibn Kulayb", "Mu'adh ibn Amr", "Ka'b ibn Qays"],
+    extreme: ["The father martyred by mistake at Uhud was named?", "Malik ibn Sinan", "Amr ibn al-Jamuh", "Abdullah ibn Amr"]
+  },
+  "Adh-Dhahabi counts Hudhayfah among the leading Muhajirun.": {
+    answer: "True",
+    harder: "Siyar 2/361: min a'yan al-Muhajirin: Hudhayfah.",
+    expert: "Hudhayfah, an ally of the Ansar, was one of the leading Muhajirun.",
+    superHard: "Adh-Dhahabi lists Hudhayfah among the foremost who made hijrah.",
+    extreme: "Though allied to the Ansar, Hudhayfah ranks with the Muhajirun."
+  },
+  "Why did Hudhayfah's father flee to Madinah?": {
+    answer: "He had shed blood among his people",
+    harder: ["Siyar 2/362: asaba daman fi qawmihi: why did he flee?", "He was looking for trade", "He was sent by Quraysh", "A famine hit his land"],
+    expert: ["What made Husl leave his tribe of Abs?", "His tribe made him king", "He lost his camels", "He wanted to study"],
+    superHard: ["Al-Yaman came to Madinah as a refugee because?", "He married there", "He was a captive", "His brother called him"],
+    extreme: ["Before Islam, what drove Hudhayfah's father away?", "A flood", "A quarrel over a poem", "A debt to the Jews"]
+  },
+  "Which clan of Madinah did Hudhayfah's father ally with?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Siyar 2/362: halafa Bani Abd al-Ashhal: which clan?", "Banu an-Najjar", "Banu Salimah", "Banu Qaynuqa"],
+    expert: ["Al-Yaman allied with the clan of Sa'd ibn Mu'adh: which?", "Banu Sa'idah", "Banu Zurayq", "Banu Harithah"],
+    superHard: ["Husl al-Absi took an oath of alliance with?", "Banu Amr ibn Awf", "Banu Bayadah", "Banu Nadir"],
+    extreme: ["Al-Yaman's allies in Madinah were?", "Banu Qurayzah", "Banu Zafar", "Banu Hashim"]
+  },
+  "Why did his people call him al-Yaman?": {
+    answer: "He allied with the Yamaniyyah, the Ansar",
+    harder: ["Siyar 2/362: li-hilfihi lil-Yamaniyyah: why the name?", "He was born in Yemen", "He traded with Yemen", "He was a king of Yemen"],
+    expert: ["Husl got the name al-Yaman for what reason?", "He wore Yemeni cloaks", "He was right-handed", "His mother was from Yemen"],
+    superHard: ["The Ansar were called the Yamaniyyah; so Husl was?", "Named after a sword", "Named by the Prophet ﷺ", "Named after a city"],
+    extreme: ["What does the name al-Yaman point back to?", "A journey to Yemen", "A dream he had", "A well he dug"]
+  },
+  "Why did the Muslims not know al-Yaman at Uhud?": {
+    answer: "Fighters hid in armour and covered faces",
+    harder: ["Siyar 2/362: yasturuna wujuhahum: why unknown?", "It was too dark", "He came from behind", "He wore Quraysh's colors"],
+    expert: ["What made the mistake at Uhud possible?", "Dust from horses", "He spoke another tongue", "He had no sword"],
+    superHard: ["Adh-Dhahabi: with no clear sign, a brother may kill a brother because?", "The battle was at night", "Rain blinded them", "They were tired"],
+    extreme: ["The Companions did not recognize al-Yaman since?", "He had changed his name", "He was far away", "He was very old"]
+  },
+  "What did Hudhayfah keep shouting at Uhud?": {
+    answer: "My father! My father!",
+    harder: ["Siyar 2/362: yasih: abi! abi!: what did he shout?", "Allahu akbar!", "Run, O people!", "Help me, O Ansar!"],
+    expert: ["As they rushed at al-Yaman, his son cried?", "Stop, he is a Muslim!", "Leave him to me!", "Shame on you!"],
+    superHard: ["Hudhayfah's words while the Muslims struck al-Yaman?", "He is my brother!", "He is from Abs!", "Look at his face!"],
+    extreme: ["What did Hudhayfah cry out, O people?", "Allah is One!", "Victory is near!", "Retreat to the hill!"]
+  },
+  "What did Hudhayfah do with his father's blood money?": {
+    answer: "He gave it to them as charity",
+    harder: ["Siyar 2/362: fa-tasaddaqa alayhim bi-diyatihi: what did he do?", "He kept it for his family", "He spent it on horses", "He refused to talk about it"],
+    expert: ["The diyah owed for al-Yaman went where?", "To Bayt al-Mal", "To his mother", "To Abs"],
+    superHard: ["Hudhayfah turned his father's diyah into what?", "A house", "A mosque", "Weapons"],
+    extreme: ["After Uhud, how did Hudhayfah handle the blood money?", "He asked double", "He took it slowly", "He gave it to Ammar"]
+  },
+  "Hudhayfah and his father were both at Uhud.": {
+    answer: "True",
+    harder: "Siyar 2/362: shahida huwa wa-ibnuhu Hudhayfah Uhudan.",
+    expert: "Al-Yaman was martyred at Uhud with his son Hudhayfah there.",
+    superHard: "Father and son, al-Yaman and Hudhayfah, both fought at Uhud.",
+    extreme: "Hudhayfah saw his father fall at Uhud."
+  },
+  "Whom did the Prophet ﷺ make Hudhayfah's brother?": {
+    answer: "Ammar ibn Yasir",
+    harder: ["Siyar 2/362: akha bayna Hudhayfah wa Ammar: who?", "Salman al-Farisi", "Abu Ayyub", "Mus'ab ibn Umayr"],
+    expert: ["In the brotherhood, Hudhayfah was paired with?", "Abu ad-Darda", "Abdur-Rahman ibn Awf", "Sa'd ibn ar-Rabi"],
+    superHard: ["Al-Waqidi: the brother of the keeper of the secret was?", "Bilal ibn Rabah", "Zubayr ibn al-Awwam", "Abu Ubaydah"],
+    extreme: ["Which son of Sumayyah was Hudhayfah's brother in faith?", "Khabbab ibn al-Aratt", "Suhayb ar-Rumi", "Miqdad ibn Amr"]
+  },
+  "Which other scholar agreed with al-Waqidi on this brotherhood?": {
+    answer: "Ibn Ishaq",
+    harder: ["Siyar 2/362: wa kadha qala Ibn Ishaq: who?", "Ibn Sirin", "Ikrimah", "Al-Asma'i"],
+    expert: ["Besides al-Waqidi, who reports Hudhayfah and Ammar as brothers?", "Ibn Sa'd", "Az-Zuhri", "Al-Hasan"],
+    superHard: ["The author of the famous Sirah who said the same?", "Musa ibn Uqbah", "Abu Ishaq", "Ash-Sha'bi"],
+    extreme: ["Which historian matched al-Waqidi's report?", "At-Tabari", "Ibn Kathir", "Al-Bukhari"]
+  },
+  "Which brother of Hudhayfah was at Uhud?": {
+    answer: "Safwan ibn al-Yaman",
+    harder: ["Siyar 2/369: shahida akhuhu Safwan Uhudan: who?", "Sa'd ibn al-Yaman", "Zayd ibn al-Yaman", "Amr ibn al-Yaman"],
+    expert: ["Ibn Sa'd ends Hudhayfah's life naming which brother?", "Abdullah ibn al-Yaman", "Khalid ibn al-Yaman", "Malik ibn al-Yaman"],
+    superHard: ["Another son of al-Yaman who fought at Uhud?", "Harith ibn al-Yaman", "Ubayd ibn al-Yaman", "Qays ibn al-Yaman"],
+    extreme: ["Al-Yaman had two sons at Uhud: Hudhayfah and?", "Jabir ibn al-Yaman", "Hisham ibn al-Yaman", "Rafi ibn al-Yaman"]
+  },
+  "Who met Hudhayfah and his father on the road?": {
+    answer: "Abu Jahl",
+    harder: ["Siyar 2/363: fa-laqiyahum Abu Jahl: who?", "Abu Lahab", "Umayyah ibn Khalaf", "Utbah ibn Rabi'ah"],
+    expert: ["Which Quraysh leader asked them: where to?", "Abu Sufyan", "Al-Walid ibn al-Mughirah", "Suhayl ibn Amr"],
+    superHard: ["Before Badr, who stopped al-Yaman and his son?", "Ikrimah ibn Abi Jahl", "Safwan ibn Umayyah", "Amr ibn al-As"],
+    extreme: ["The man who said: you came only to help Muhammad?", "An-Nadr ibn al-Harith", "Ubayy ibn Khalaf", "Shaybah ibn Rabi'ah"]
+  },
+  "What did Abu Jahl accuse them of?": {
+    answer: "Coming to help Muhammad",
+    harder: ["Siyar 2/363: ma ji'tum illa li-tumiddu Muhammadan: what?", "Stealing camels", "Spying on Makkah", "Running from debts"],
+    expert: ["Abu Jahl said they had only come to do what?", "Trade in Makkah", "Visit the Ka'bah", "Fight Abu Sufyan"],
+    superHard: ["Why did Abu Jahl take a promise from them?", "They owed him money", "They insulted his gods", "They hid a slave"],
+    extreme: ["Abu Jahl suspected Hudhayfah and his father of?", "Going to Yemen", "Carrying letters to Rome", "Leaving Islam"]
+  },
+  "After the promise, whom did they go to and tell?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 2/363: fa-atayaa Rasul Allah fa-akhbarahu: whom?", "Abu Sufyan", "Their tribe in Yemen", "No one at all"],
+    expert: ["Released by Quraysh, Hudhayfah and his father reported to?", "Abu Bakr", "Sa'd ibn Mu'adh", "Hamzah"],
+    superHard: ["Who heard of the promise and said: we will keep it?", "Umar", "Ali", "Abu Ubaydah"],
+    extreme: ["They told the promise straight away to?", "The Ansar of Abd al-Ashhal", "The people of Abs", "The Jews of Madinah"]
+  },
+  "What did the Prophet ﷺ tell Hudhayfah in secret?": {
+    answer: "The names of the hypocrites",
+    harder: ["Siyar 2/364: asarra ilayhi asma' al-munafiqin: what?", "The day of the Hour", "Where treasure was buried", "The next caliph's name"],
+    expert: ["The secret that made Hudhayfah the keeper of the secret?", "The names of the angels", "The greatest name of Allah", "The date of Badr"],
+    superHard: ["What did only Hudhayfah know about some men?", "Their debts", "Their ages", "Their tribes"],
+    extreme: ["He ﷺ entrusted Hudhayfah alone with?", "The keys of the Ka'bah", "The war treasury", "The camels of charity"]
+  },
+  "Who pressed Hudhayfah: am I one of the hypocrites?": {
+    answer: "Umar",
+    harder: ["Siyar 2/364: nashadahu Umar: a-ana min al-munafiqin?: who?", "Uthman", "Abu Musa", "Mu'adh"],
+    expert: ["Which caliph feared for himself and asked Hudhayfah?", "Abu Bakr", "Ali", "Uthman"],
+    superHard: ["Who begged Hudhayfah by Allah to tell if he was one?", "Sa'd ibn Abi Waqqas", "Abdur-Rahman ibn Awf", "Talhah"],
+    extreme: ["The man promised Paradise who still feared hypocrisy?", "Az-Zubayr", "Abu Ubaydah", "Sa'id ibn Zayd"]
+  },
+  "How did Hudhayfah answer Umar?": {
+    answer: "No, and I vouch for no one after you",
+    harder: ["Siyar 2/364: la, wa la uzakki ahadan ba'dak: what?", "I cannot say", "Ask the Prophet ﷺ", "Yes, sadly"],
+    expert: ["Hudhayfah kept the secret but told Umar?", "Only Allah knows", "Pray more", "Wait until later"],
+    superHard: ["Hudhayfah's reply that cleared Umar but kept the rest?", "You are the best of men", "Leave me alone", "Ask Ali"],
+    extreme: ["How did Hudhayfah stop others asking the same?", "He left Madinah", "He wrote a list", "He told everyone"]
+  },
+  "Hudhayfah also learned from him ﷺ the trials to come in the Ummah.": {
+    answer: "True",
+    harder: "Siyar 2/364: wa dabata anhu al-fitan al-ka'inah fi al-ummah.",
+    expert: "Hudhayfah carefully kept what he ﷺ said about trials to come.",
+    superHard: "Beside the hypocrites' names, Hudhayfah learned of coming trials.",
+    extreme: "Adh-Dhahabi: Hudhayfah preserved the trials that would happen in the Ummah."
+  },
+  "How did Hudhayfah define hypocrisy?": {
+    answer: "Speaking of Islam and not acting on it",
+    harder: ["Siyar 2/363: an tatakallama bil-Islam wa la ta'mala bihi: what?", "Praying too long", "Living far from Madinah", "Asking many questions"],
+    expert: ["Asked: what is nifaq?, the keeper of the secret said?", "Missing one prayer", "Being poor", "Leaving one's tribe"],
+    superHard: ["What makes words of Islam into hypocrisy, said Hudhayfah?", "Saying them loudly", "Saying them in Arabic", "Saying them often"],
+    extreme: ["Hudhayfah's short answer about nifaq was?", "Hating poetry", "Loving the world", "Fearing battle"]
+  },
+  "Who said Hudhayfah knew the hypocrites?": {
+    answer: "Ali",
+    harder: ["Siyar 2/363: Ali was asked about Hudhayfah: who answered?", "Abu Bakr", "Khalid", "Anas"],
+    expert: ["Who said: ask Hudhayfah, you will find him knowing?", "Ibn Mas'ud", "Ubayy", "Salman"],
+    superHard: ["Which Companion praised Hudhayfah's knowledge of hard matters?", "Bilal", "Ammar", "Abu Dharr"],
+    extreme: ["Zadhan reports who described Hudhayfah?", "Abu Musa", "Ibn Abbas", "Zayd ibn Thabit"]
+  },
+  "What did Ali say Hudhayfah asked about?": {
+    answer: "The hardest matters",
+    harder: ["Siyar 2/363: sa'ala an al-mu'dilat: what?", "Prices in the market", "Old poems", "Family trees"],
+    expert: ["Ali: Hudhayfah knew the hypocrites and asked about?", "Easy matters", "Horses", "Weather"],
+    superHard: ["What would you find Hudhayfah knowing, said Ali?", "Lineages", "Travel routes", "Arabic grammar"],
+    extreme: ["Hudhayfah's questions, in Ali's words, were about?", "Trade deals", "Dreams", "Recipes"]
+  },
+  "Saying the right words is enough, even without acting on them.": {
+    answer: "False",
+    harder: "Siyar 2/363: Hudhayfah said nifaq is speaking of Islam while acting on it.",
+    expert: "For Hudhayfah, words of Islam without deeds are enough.",
+    superHard: "Hudhayfah taught that deeds do not matter if the words are right.",
+    extreme: "The keeper of the secret said speaking Islam alone is faith complete."
+  },
+  "In his talk, how far ahead did the Prophet ﷺ speak?": {
+    answer: "Until the Hour",
+    harder: ["Bukhari 6604: everything that would happen till when?", "Until the next Ramadan", "Until Khaybar", "Until the end of that year"],
+    expert: ["He ﷺ left nothing out, up to what point?", "Until his own death", "Until the conquest of Makkah", "Until Umar's death"],
+    superHard: ["Hudhayfah: the speech covered events until?", "Until the next Hajj", "Until Badr", "Until the fall of Persia"],
+    extreme: ["The talk Hudhayfah remembered reached as far as?", "Until the hijrah", "Until Uhud", "Until the caliphate ended"]
+  },
+  "What did the listeners do with that talk?": {
+    answer: "Some kept it and some forgot",
+    harder: ["Bukhari 6604: some of us stored it, and the rest?", "All wrote it down", "All forgot it", "No one heard it"],
+    expert: ["Siyar 2/365: hafizahu man hafizahu: what happened?", "All learned it by heart", "They argued over it", "They hid it"],
+    superHard: ["How was that long talk remembered?", "Hudhayfah wrote it all", "Umar kept a copy", "It was carved on stone"],
+    extreme: ["After he ﷺ spoke of the future, the people?", "Asked him to repeat", "Left the mosque", "Laughed"]
+  },
+  "How did Hudhayfah recognize events when they came?": {
+    answer: "Like a man seeing someone who was away",
+    harder: ["Bukhari 6604: as a man recognizes another who was absent: how?", "Like reading a book", "Like a dream", "He never did"],
+    expert: ["When forgotten events happened, Hudhayfah?", "Asked Umar", "Looked in a scroll", "Ignored them"],
+    superHard: ["Hudhayfah's picture for remembering the foretold events?", "Like rain after drought", "Like seeing a new moon", "Like hearing a poem"],
+    extreme: ["How did the forgotten parts come back to him?", "By studying", "In his sleep", "Through Ammar"]
+  },
+  "Hudhayfah said he was the most knowing of people about trials until the Hour.": {
+    answer: "True",
+    harder: "Siyar 2/365: inni la-a'lamu an-nas bi-kulli fitnah.",
+    expert: "By Allah, Hudhayfah said, he knew best every trial before the Hour.",
+    superHard: "Hudhayfah swore he knew the trials between him and the Hour best.",
+    extreme: "Abu Idris heard Hudhayfah claim the most knowledge of coming trials."
+  },
+  "How did adh-Dhahabi say the Prophet ﷺ spoke?": {
+    answer: "Slowly, explaining his words",
+    harder: ["Siyar 2/366: yurattilu kalamahu wa yufassiruhu: how?", "Very fast", "Only in poems", "In a whisper"],
+    expert: ["Why could much be said in one sitting, says adh-Dhahabi?", "He ﷺ spoke all night", "He ﷺ wrote it", "He ﷺ used signs"],
+    superHard: ["Adh-Dhahabi on the manner of his ﷺ speech?", "Short and quick", "Loud and fast", "Only with gestures"],
+    extreme: ["His ﷺ speaking style, in adh-Dhahabi's note?", "Hard to follow", "Always in rhyme", "Without pauses"]
+  },
+  "What did he ﷺ mention in that one sitting, says adh-Dhahabi?": {
+    answer: "The greatest events",
+    harder: ["Siyar 2/366: fa-dhakara akbar al-kawa'in: what?", "Every small event", "Only the prices", "Only names of kings"],
+    expert: ["Adh-Dhahabi explains the talk covered?", "Only Madinah", "Every person's name", "The weather"],
+    superHard: ["What fits in a booklet, per adh-Dhahabi?", "All of history", "Every battle", "All rulings"],
+    extreme: ["Adh-Dhahabi limits the sitting's content to?", "The small details", "Only good news", "The life of Musa"]
+  },
+  "Could all events be told in a year, says adh-Dhahabi?": {
+    answer: "No, not even in years",
+    harder: ["Siyar 2/366: lama tahayya'a ... fi sanah, bal wa la fi a'wam: could they?", "Yes, in a day", "Yes, in a month", "Yes, in a year"],
+    expert: ["Adh-Dhahabi: most of what will happen could be told?", "In one hour", "In one sitting", "In one week"],
+    superHard: ["How long would telling everything take, says adh-Dhahabi?", "A single night", "Ten days", "One Ramadan"],
+    extreme: ["Adh-Dhahabi says the full future could fit?", "In a booklet", "In a sermon", "In a letter"]
+  },
+  "What did the Prophet ﷺ hold to show Hudhayfah?": {
+    answer: "The muscle of his calf",
+    harder: ["Tirmidhi 1783: he took hold of the calf of my shin: what?", "His hand", "His shoulder", "His turban"],
+    expert: ["Siyar 2/365: bi-adalati saqi: what did he ﷺ grasp?", "His ankle", "His knee", "His belt"],
+    superHard: ["To teach the izar, he ﷺ took hold of Hudhayfah's?", "Wrist", "Elbow", "Collar"],
+    extreme: ["Where did he ﷺ point, saying: the izar goes here?", "The waist", "The thigh", "The foot"]
+  },
+  "Where does the izar have no right to be?": {
+    answer: "Below the ankles",
+    harder: ["Siyar 2/365: fima asfal min al-ka'bayn: where?", "Below the knees", "Above the calf", "On the shoulders"],
+    expert: ["Tirmidhi 1783: the izar has no right on what?", "The knees", "The waist", "The calves"],
+    superHard: ["If you refuse the calf, then lower, but never?", "Above the knees", "Over the head", "Around the neck"],
+    extreme: ["The limit he ﷺ set for the izar was?", "Above the waist", "At the thigh", "On the arms"]
+  },
+  "The izar could be a little lower than the calf.": {
+    answer: "True",
+    harder: "Siyar 2/365: fa-in abayta fa-asfal: lower than the calf is allowed.",
+    expert: "Tirmidhi 1783: if you must, lower it, but not on the ankles.",
+    superHard: "He ﷺ allowed the izar below the calf, above the ankles.",
+    extreme: "Hudhayfah learned the izar may come down from the calf."
+  },
+  "Which city did Hudhayfah govern for Umar?": {
+    answer: "Al-Mada'in",
+    harder: ["Siyar 2/364: wa wuliya imrat al-Mada'in: which city?", "Basra", "Damascus", "Makkah"],
+    expert: ["Hudhayfah stayed governor of which city until after Uthman?", "Kufa", "Hims", "Egypt"],
+    superHard: ["Umar's letter of appointment for Hudhayfah was for?", "Yemen", "Bahrain", "Ta'if"],
+    extreme: ["The old Persian capital Hudhayfah ruled?", "Isfahan", "Rayy", "Nahawand"]
+  },
+  "What did Umar's letter tell the people of al-Mada'in?": {
+    answer: "Listen to him, obey, give what he asks",
+    harder: ["Siyar 2/363: isma'u lahu wa ati'u: what?", "Pay him double tax", "Build him a palace", "Send him to war"],
+    expert: ["Ibn Sirin: in Hudhayfah's letter Umar wrote?", "Watch him closely", "Fear him", "Send me his reports"],
+    superHard: ["Umar's order to the people about Hudhayfah?", "Keep him away", "Ask him no questions", "Pay him a salary"],
+    extreme: ["The letter Hudhayfah read to al-Mada'in said?", "Choose your own ruler", "Obey the dihqans", "Leave the city"]
+  },
+  "What was in Hudhayfah's hand when he arrived?": {
+    answer: "A loaf and a bone of meat",
+    harder: ["Siyar 2/363: wa bi-yadihi raghif wa arq min lahm: what?", "A sword", "A bag of gold", "A scroll of poems"],
+    expert: ["Talhah: Hudhayfah came to al-Mada'in holding?", "A spear", "A Quran", "A whip"],
+    superHard: ["The chiefs met their new governor holding?", "A crown", "A banner", "A lamp"],
+    extreme: ["How did Hudhayfah arrive at al-Mada'in?", "On a horse with gold", "In a carriage", "With an army"]
+  },
+  "What did he ask from the people of al-Mada'in?": {
+    answer: "Food for him and straw for his donkey",
+    harder: ["Siyar 2/366: ta'aman akuluhu wa alafa himari: what?", "A palace", "Gold and silk", "A hundred servants"],
+    expert: ["Told: ask whatever you wish, Hudhayfah asked?", "Land", "A big salary", "Horses"],
+    superHard: ["As long as he stayed, Hudhayfah wanted only?", "Silver cups", "Guards", "A new house"],
+    extreme: ["The governor's only request from al-Mada'in?", "Their taxes doubled", "A wife", "Fine clothes"]
+  },
+  "Why did Umar hug Hudhayfah on the road?": {
+    answer: "He came back as he had left",
+    harder: ["Siyar 2/366: ala al-hal allati kharaja alayha: why?", "He brought back gold", "He won a battle", "He had been ill"],
+    expert: ["Umar waited in hiding to see Hudhayfah's?", "Army", "Gifts", "New house"],
+    superHard: ["What pleased Umar when Hudhayfah returned?", "He was rich", "He was fat", "He had servants"],
+    extreme: ["Umar embraced him on seeing he was?", "Dressed in silk", "Riding a horse", "Very tired"]
+  },
+  "What did Umar say as he hugged Hudhayfah?": {
+    answer: "You are my brother and I am yours",
+    harder: ["Siyar 2/366: anta akhi wa ana akhuk: what?", "You are dismissed", "Where is the money?", "Go back at once"],
+    expert: ["Umar's words to his returning governor?", "Well done, take a reward", "You took too long", "Show me your accounts"],
+    superHard: ["Umar, seeing Hudhayfah unchanged, said?", "You are my son", "You are my teacher", "You are free"],
+    extreme: ["What brotherly words did Umar give Hudhayfah?", "May Allah reward you", "Rest now", "Be my judge"]
+  },
+  "Ikrimah: riding with both legs on one side is how whom rode?": {
+    answer: "The prophets",
+    harder: ["Siyar 2/366: huwa rukub al-anbiya': whose way?", "The kings", "The merchants", "The poets"],
+    expert: ["Hudhayfah rode with his legs down one side like?", "The soldiers", "The Bedouins", "The Persians"],
+    superHard: ["Ikrimah called that way of riding the riding of?", "Women", "Children", "Shepherds"],
+    extreme: ["Sitting sideways on the donkey was the way of?", "The chiefs", "The Romans", "The old"]
+  },
+  "How often did Hudhayfah come from al-Mada'in to Kufa?": {
+    answer: "Every Friday",
+    harder: ["Siyar 2/366: kulla jumu'ah: how often?", "Once a year", "Every Ramadan", "Never"],
+    expert: ["Abu Ishaq: Hudhayfah travelled to Kufa?", "Every month", "Every Eid", "Every day"],
+    superHard: ["Abu Bakr ibn Ayyash asked: is it possible? About going?", "Every morning", "Twice a year", "Every Hajj"],
+    extreme: ["Hudhayfah's weekly trip was on which day?", "Every Monday", "Every Thursday", "Every Saturday"]
+  },
+  "How could he travel so far each week?": {
+    answer: "He had a fine mule",
+    harder: ["Siyar 2/366: kanat lahu baghlah farihah: how?", "He had a ship", "He ran on foot", "He rode an elephant"],
+    expert: ["Abu Ishaq explained the trips: Hudhayfah owned?", "A fast camel", "A chariot", "A boat"],
+    superHard: ["What animal made his weekly journey possible?", "A strong horse", "A donkey", "A pair of camels"],
+    extreme: ["How did Hudhayfah cover the road to Kufa each week?", "Others carried him", "He moved to Kufa", "By river"]
+  },
+  "Which city was conquered by force at Hudhayfah's hands?": {
+    answer: "Dinawar",
+    harder: ["Siyar 2/364: fath ad-Dinawar anwatan: which?", "Damascus", "Jerusalem", "Alexandria"],
+    expert: ["Adh-Dhahabi: by force, at Hudhayfah's hand, fell?", "Basra", "Hims", "Ctesiphon"],
+    superHard: ["Which Persian city did Hudhayfah take by force?", "Shiraz", "Tabriz", "Merv"],
+    extreme: ["Among his virtues, the conquest of?", "Kufa", "Mosul", "Antioch"]
+  },
+  "Whose names did the Prophet ﷺ ask to be written?": {
+    answer: "All who said they were Muslim",
+    harder: ["Siyar 2/367: man talaffaza bil-Islam: whose?", "Only the rich", "Only the Ansar", "Only the scholars"],
+    expert: ["Bukhari 3060: list the names of whom?", "Only the fighters", "Only the Muhajirun", "Only the people of Badr"],
+    superHard: ["What did the count include?", "Only the leaders", "Only the elders", "Only the young"],
+    extreme: ["He ﷺ said: write for me everyone who?", "Owns a horse", "Can read", "Lives in Madinah"]
+  },
+  "How many did they write down?": {
+    answer: "1,500",
+    harder: ["Siyar 2/367: alfan wa khamsa mi'ah: how many?", "300", "700", "10,000"],
+    expert: ["Bukhari 3060: we listed how many men?", "313", "1,000", "3,000"],
+    superHard: ["The Muslims counted were how many?", "500", "2,000", "12,000"],
+    extreme: ["The number that made them ask: should we fear?", "1,400", "600", "40"]
+  },
+  "What did they wonder after the count?": {
+    answer: "Should we fear when we are 1,500?",
+    harder: ["Bukhari 3060: a-nakhafu wa nahnu alf wa khams mi'ah: what?", "Who will lead us?", "Where shall we live?", "When is Ramadan?"],
+    expert: ["Counting 1,500, what did the Muslims ask?", "Shall we move to Makkah?", "Shall we split up?", "Shall we count again?"],
+    superHard: ["After hearing the number, the Muslims asked?", "Is it enough for Badr?", "Where are the rest?", "Can we stop counting?"],
+    extreme: ["Proud of their number, the Muslims asked?", "Who counts next?", "Can we go home?", "Where is the enemy?"]
+  },
+  "Who asked Hudhayfah to tell what he heard?": {
+    answer: "Uqbah ibn Amr",
+    harder: ["Bukhari 3450: Uqbah said to Hudhayfah: tell us: who?", "Umar", "Abu Hurairah", "Anas"],
+    expert: ["Rib'i: who asked Hudhayfah about the Dajjal hadith?", "Ibn Mas'ud", "Abu Musa", "Salman"],
+    superHard: ["Abu Mas'ud al-Badri's name, who asked Hudhayfah?", "Ammar ibn Yasir", "Sa'd ibn Mu'adh", "Jabir ibn Abdullah"],
+    extreme: ["Which Companion said: won't you tell us what you heard?", "Abu Ayyub", "Zayd ibn Thabit", "Ubayy ibn Ka'b"]
+  },
+  "What two things will the Dajjal bring?": {
+    answer: "Fire and water",
+    harder: ["Bukhari 3450: the Dajjal will have what with him?", "Gold and silver", "Bread and dates", "Swords and shields"],
+    expert: ["Hudhayfah warned the Dajjal comes with?", "Rain and wind", "Sun and moon", "Gardens and rivers of milk"],
+    superHard: ["What two things will confuse people with the Dajjal?", "Day and night", "Stars and clouds", "Snow and sand"],
+    extreme: ["The Dajjal's two signs in Hudhayfah's hadith?", "Horses and camels", "Books and pens", "Light and smoke"]
+  },
+  "Which one should a believer go into?": {
+    answer: "What looks like fire",
+    harder: ["Bukhari 3450: fall into which, for it is cold water?", "What looks like water", "Neither of them", "Both of them"],
+    expert: ["The safe choice before the Dajjal is?", "Run from both", "Drink his water", "Take his gifts"],
+    superHard: ["Hudhayfah: whoever meets the Dajjal should step into?", "His river", "His garden", "His shade"],
+    extreme: ["What will really be fresh cold water?", "The Dajjal's river", "The rain", "A well"]
+  },
+  "What looks like cold water with the Dajjal is really safe.": {
+    answer: "False",
+    harder: "Bukhari 3450: the Dajjal's water is cool and safe to drink.",
+    expert: "Hudhayfah said to drink the Dajjal's water, not his fire.",
+    superHard: "What people think is cold water with the Dajjal is really cold water.",
+    extreme: "The believer should go into the Dajjal's water to stay safe."
+  },
+  "Why did Hudhayfah's mother scold him?": {
+    answer: "He had not seen the Prophet ﷺ for a while",
+    harder: ["Tirmidhi 3781: she asked: when did you last see him?: why the scolding?", "He came home late", "He lost his money", "He missed a meal"],
+    expert: ["Hudhayfah's mother rebuked him for?", "Not praying", "Not visiting her", "Not working"],
+    superHard: ["What answer made his mother rebuke him?", "I forgot to eat", "I spent our money", "I lost a sheep"],
+    extreme: ["She grew angry because her son?", "Moved to Kufa", "Missed Jumu'ah", "Did not marry"]
+  },
+  "Which prayer did Hudhayfah go to pray with him ﷺ?": {
+    answer: "Maghrib",
+    harder: ["Tirmidhi 3781: so that I may pray what with him?", "Fajr", "Dhuhr", "Asr"],
+    expert: ["Before staying on till Isha, Hudhayfah prayed which with him ﷺ?", "Fajr", "Dhuhr", "Asr"],
+    superHard: ["The prayer at sunset Hudhayfah joined was?", "Isha", "Duha", "Witr"],
+    extreme: ["Hudhayfah came to pray which prayer, then stayed till Isha?", "Jumu'ah", "Tahajjud", "Eid"]
+  },
+  "What did he ﷺ pray for, for Hudhayfah?": {
+    answer: "Forgiveness for him and his mother",
+    harder: ["Tirmidhi 3781: may Allah forgive you and whom?", "Wealth for him", "A long life", "Victory in battle"],
+    expert: ["Hearing Hudhayfah's voice, he ﷺ asked for?", "Rain for Madinah", "Knowledge for him", "Children for him"],
+    superHard: ["His ﷺ dua when Hudhayfah came at night?", "Strength for battle", "A good wife", "Safety on travel"],
+    extreme: ["What did Hudhayfah's mother gain from his visit?", "A gift", "A house", "A servant"]
+  },
+  "Hudhayfah wanted the Prophet ﷺ to ask forgiveness for his mother too.": {
+    answer: "True",
+    harder: "Tirmidhi 3781: and ask him to seek forgiveness for you and me.",
+    expert: "Hudhayfah told his mother he would ask him ﷺ to pray for both of them.",
+    superHard: "Hudhayfah's plan: pray Maghrib with him ﷺ and ask forgiveness for her too.",
+    extreme: "Hudhayfah included his mother in the forgiveness he asked for."
+  },
+  "What did Hudhayfah say three times before his last dawn?": {
+    answer: "I seek refuge from a morning to the Fire",
+    harder: ["Siyar 2/368: a'udhu billah min sabah ila an-nar: what?", "Bring me my sword", "Call my sons", "Read me poetry"],
+    expert: ["Abu Mas'ud: at the last suhur, Hudhayfah repeated?", "Give my wealth away", "Bury me in Madinah", "Forgive my enemies"],
+    superHard: ["Hudhayfah's words before dawn on his last night?", "Open the door", "Light the lamp", "I am thirsty"],
+    extreme: ["Three times, near death, Hudhayfah said?", "The Hour is near", "Where is Umar?", "I have no debt"]
+  },
+  "What did Hudhayfah ask to be bought for his shroud?": {
+    answer: "Two white garments",
+    harder: ["Siyar 2/368: ishtaru li thawbayn abyadayn: what?", "A silk robe", "A green cloak", "A costly robe"],
+    expert: ["Silah: refusing the robe, Hudhayfah wanted?", "One black cloth", "Three yellow cloths", "His old armour"],
+    superHard: ["He said they would soon be swapped for better. What?", "His turban", "His sandals", "His ring"],
+    extreme: ["Hudhayfah's simple shroud was?", "Red cloth", "A Yemeni cloak", "Wool from Abs"]
+  },
+  "How much did the robe he refused cost?": {
+    answer: "Three hundred",
+    harder: ["Siyar 2/369: hullah thamanuha thalath mi'ah: how much?", "Thirty", "Three thousand", "Ten"],
+    expert: ["The fine robe brought for his shroud cost?", "One hundred", "Five hundred", "Forty"],
+    superHard: ["They brought a hullah worth?", "Two hundred", "One thousand", "Fifty"],
+    extreme: ["Hudhayfah said no to a shroud priced at?", "Six hundred", "Seventy", "Twenty"]
+  },
+  "Who told what Hudhayfah said at his death?": {
+    answer: "Abu Mas'ud al-Ansari",
+    harder: ["Siyar 2/368: an-Nazzal asked Abu Mas'ud: who told?", "Ibn Abbas", "Abu Hurairah", "Ibn Umar"],
+    expert: ["Which Badri Companion reported Hudhayfah's last words?", "Ammar ibn Yasir", "Abu Musa", "Salman"],
+    superHard: ["An-Nazzal ibn Sabrah heard Hudhayfah's last words from?", "Ali", "Sa'd", "Jabir"],
+    extreme: ["Uqbah ibn Amr, who told Hudhayfah's last words, is known as?", "Abu Talhah", "Abu Ayyub", "Abu Sa'id"]
+  },
+  "In which city did Hudhayfah die?": {
+    answer: "Al-Mada'in",
+    harder: ["Siyar 2/366: mata Hudhayfah bil-Mada'in: where?", "Madinah", "Kufa", "Makkah"],
+    expert: ["Ibn Sa'd: Hudhayfah died after Uthman in?", "Basra", "Damascus", "Jerusalem"],
+    superHard: ["The governor died in the city he ruled. Which?", "Hims", "Egypt", "Yemen"],
+    extreme: ["Where did the keeper of the secret die, an old man?", "Ta'if", "Khaybar", "Dinawar"]
+  },
+  "How long after Uthman did Hudhayfah die?": {
+    answer: "Forty nights",
+    harder: ["Siyar 2/364: ba'da Uthman bi-arba'in laylah: how long?", "Forty years", "Four days", "Ten years"],
+    expert: ["Hudhayfah outlived Uthman by only?", "Forty months", "Seven years", "One year"],
+    superHard: ["Between Uthman's death and Hudhayfah's passed?", "Four nights", "Four hundred days", "Fourteen years"],
+    extreme: ["Hudhayfah stayed in al-Mada'in until his death, after Uthman by?", "Two years", "Three days", "Twenty years"]
+  },
+  "In which year after the Hijrah did Hudhayfah die?": {
+    answer: "36",
+    harder: ["Siyar 2/366: sanat sitt wa thalathin: which year?", "11", "23", "60"],
+    expert: ["Hudhayfah died an old man in the year?", "30", "40", "50"],
+    superHard: ["The year Hudhayfah died in al-Mada'in?", "35", "38", "24"],
+    extreme: ["Forty nights after Uthman puts Hudhayfah's death in?", "33", "45", "20"]
+  },
+  "Hudhayfah left children after him.": {
+    answer: "True",
+    harder: "Siyar 2/369: Ibn Sa'd: wa lahu aqib: he left children.",
+    expert: "Ibn Sa'd says Hudhayfah had descendants after him.",
+    superHard: "Hudhayfah's line went on after his death in al-Mada'in.",
+    extreme: "Ibn Sa'd notes Hudhayfah died leaving offspring."
+  },
+  "How many of Hudhayfah's hadith are in both al-Bukhari and Muslim?": {
+    answer: "12",
+    harder: ["Siyar 2/361: ithna ashar hadithan in both: how many?", "2", "40", "100"],
+    expert: ["Hudhayfah's hadith agreed on by both Sahihs number?", "10", "20", "25"],
+    superHard: ["In the two Sahihs together, Hudhayfah has?", "7", "15", "30"],
+    extreme: ["Adh-Dhahabi: shared by al-Bukhari and Muslim, Hudhayfah's count?", "5", "8", "17"]
+  },
+  "How many of Hudhayfah's hadith are in Muslim alone?": {
+    answer: "17",
+    harder: ["Siyar 2/361: wa fi Muslim sab'ata ashar: how many?", "7", "8", "70"],
+    expert: ["Hudhayfah's hadith only Muslim has number?", "12", "27", "10"],
+    superHard: ["In Muslim alone Hudhayfah has?", "15", "19", "5"],
+    extreme: ["The Muslim-only count for Hudhayfah is?", "11", "9", "21"]
+  },
+  "How many of Hudhayfah's hadith are in al-Bukhari alone?": {
+    answer: "8",
+    harder: ["Siyar 2/361: wa fi al-Bukhari thamaniyah: how many?", "17", "3", "30"],
+    expert: ["Hudhayfah's hadith only al-Bukhari has number?", "12", "6", "20"],
+    superHard: ["In al-Bukhari alone Hudhayfah has?", "5", "10", "15"],
+    extreme: ["The Bukhari-only count for Hudhayfah?", "9", "4", "18"]
+  },
+  "Which of these narrated from Hudhayfah?": {
+    answer: "Abu Wa'il",
+    harder: ["Siyar 2/361: haddatha anhu Abu Wa'il: who?", "Al-Asma'i", "Al-Waqidi", "Ibn Ishaq"],
+    expert: ["Shaqiq ibn Salamah, a student of Hudhayfah, is known as?", "Abu Hanifah", "Abu Yusuf", "Abu Nu'aym"],
+    superHard: ["A Kufan student who took Hudhayfah's hadith?", "Malik ibn Anas", "Ash-Shafi'i", "Ahmad ibn Hanbal"],
+    extreme: ["First in adh-Dhahabi's list of Hudhayfah's students?", "Al-Bukhari", "Ibn Sa'd", "Al-Hakim"]
   }
 };
