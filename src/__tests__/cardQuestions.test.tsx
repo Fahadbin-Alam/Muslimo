@@ -99,6 +99,7 @@ const REVIEWED_ANIMALS: Record<string, CardKind> = {
   "What was Muadh riding, per Bukhari 2856?": "donkey",
   "What are people compared to, in 54:7?": "locust",
   "What animal is used in the example of 62:5?": "donkey",
+  "What animal was in the garden?": "camel",
   "What comes after the camel?": "cow",
   "What animal is a hypocrite compared to?": "sheep",
   "What were they compared to in 74:50?": "donkey",
@@ -184,6 +185,7 @@ const REVIEWED_THINGS: Record<string, CardKind> = {
   "What did he ﷺ carry when the Ka'bah was rebuilt?": "stone",
   "What did he ﷺ liken his Ummah to?": "rain",
   "What did Iblis say Adam was made from?": "clay",
+  "What did Ibn Umar long for when he was ill?": "grapes",
   "What did Ibrahim see first that night?": "star",
   "What did Isa shape from clay, in 3:49?": "bird",
   "What did Jabir cool in his hand to prostrate on?": "stone",
@@ -368,7 +370,9 @@ describe("which questions are asked on picture cards", () => {
     // batch 85: the seventh lesson of "The manners of giving" brings "What did Umar give in Allah's cause?" into that
     // unit's final quiz too. 202 since the deeper Great Women unit: Sawdah's waterskin asks what they soaked in it.
     // 203 since Abu Musa's life story: what he said his late-learned handwriting looked like (scorpions).
-    expect(places).toEqual({ animals: 41, things: 203 });
+    // 205 since Ibn Umar's life story: what he longed for when he was ill (grapes), in his lesson and in the unit's final quiz.
+    // 42 animals since Abdullah ibn Ja'far's life story: the camel that wept in the garden.
+    expect(places).toEqual({ animals: 42, things: 205 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);

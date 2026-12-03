@@ -43,8 +43,9 @@ describe("topic search", () => {
   });
 });
 
-test("tells Al-Hasan and Al-Husayn apart", () => {
-  expect(first("Hassan")).toMatchObject({ title: "Al-Hasan ibn Ali" });
+test("tells Al-Hasan, Al-Husayn and Hassan ibn Thabit apart", () => {
+  expect(first("Hasan")).toMatchObject({ title: "Al-Hasan ibn Ali" });
+  expect(first("Hassan")).toMatchObject({ title: "Hassan ibn Thabit" });
   expect(first("Zainab")?.title).toMatch(/Zaynab/);
 });
 

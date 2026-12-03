@@ -4,7 +4,7 @@ French is written by hand, in batches, with no paid translation API. It stays hi
 (`PREVIEW_LANGUAGE_OPTIONS` in `src/i18n.ts`) until a native French speaker has checked it. To try it, build with
 `EXPO_PUBLIC_PREVIEW_LANGUAGES=1` or open the web app with `?preview-languages=1`, then pick Français.
 
-- Screens: `src/translations/ui/fr.json`. Lessons, topics and placement questions: `src/translations/content/fr.json`.
+- Screens: `src/translations/ui/fr.json`. Lessons, topics and placement questions: `src/translations/content/fr/` (split by the English line's first letter: `A.json`, `B-H.json`, ... `other.json`; see `src/translations/contentCatalog.js`).
   A line that is not there shows in English.
 - Style: warm, simple French for children and families, the learner is "tu". Arabic words a learner says keep their
   sound (Bismillah, Alhamdulillah, salam, wudu, adhan). Common French Muslim spellings: Omar, Othman, Aïcha, Abu Hurayra,

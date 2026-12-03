@@ -4,7 +4,7 @@ import type { TranslationCatalog } from "./index";
 
 // Each language's lesson text (over 140,000 lines) is a file of its own next to the app, not part of the app's code:
 // in the code all four came to about 53 MB that every phone carried, most of it in languages the learner never reads.
-// metro.config.js copies src/translations/content/<language>.json to assets/languages/<language>.lang at every
+// metro.config.js joins src/translations/content/<language>/*.json into assets/languages/<language>.lang at every
 // bundle, so the .json files stay the ones to edit. Tests read the .json files straight away (contentFiles.jest.ts).
 
 const FILES: Partial<Record<SupportedLanguage, number>> = {

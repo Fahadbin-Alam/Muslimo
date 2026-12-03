@@ -10,9 +10,11 @@ import { QUESTION_TIERS } from "../../src/data/questionTierTable";
 import { MEMORIZE_DUA_LESSONS } from "../../src/data/memorizeDuas";
 import { buildContentEntries } from "../../src/utils/contentSearch";
 import type { Challenge } from "../../src/types";
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { readCatalog } = require("../../src/translations/contentCatalog") as { readCatalog: (language: string) => Record<string, string> };
 
 const ROOT = path.join(__dirname, "..", "..");
-/** The languages whose lesson text is split into units with the lessons (src/translations/content/<language>.json). */
+/** The languages whose lesson text is split into units with the lessons (src/translations/content/<language>/, read through contentCatalog.js). */
 export const CONTENT_LANGUAGES = ["ar", "bn", "ur", "id", "fr"] as const;
 
 /** A packed question carries its harder versions (null: it has none), so the app never loads the whole table. */
@@ -63,6 +65,8 @@ function appSourceFiles() {
   };
   const visit = (file: string) => {
     if (seen.has(file) || file.includes(`${path.sep}generated${path.sep}`)) return;
+    // Only code and .json: not the app's asset files (pictures, sounds, the .lang files made from these very lines).
+    if (!/\.(tsx?|js|json)$/.test(file)) return;
     seen.add(file);
     if (file.endsWith(".json")) return;
     const text = fs.readFileSync(file, "utf8");
@@ -82,7 +86,10 @@ function appSourceFiles() {
   return [...seen];
 }
 
-/** The quoted strings in the app's own files (roughly: enough to keep a line the app shows in the language file). */
+/**
+ * The quoted strings in the app's own files (roughly: enough to keep a line the app shows in the language file).
+ * The patterns are written without a group per character, which overflows the stack on a very long string.
+ */
 function appStrings() {
   const strings = new Set<string>();
   for (const file of appSourceFiles()) {
@@ -97,15 +104,15 @@ function appStrings() {
       }
       continue;
     }
-    for (const match of text.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)) {
+    for (const match of text.matchAll(/"([^"\\\n]*(?:\\.[^"\\\n]*)*)"/g)) {
       try {
         strings.add(JSON.parse(`"${match[1]}"`) as string);
       } catch {
         strings.add(match[1]);
       }
     }
-    for (const match of text.matchAll(/'((?:[^'\\\n]|\\.)*)'/g)) strings.add(match[1].replace(/\\'/g, "'").replace(/\\\\/g, "\\"));
-    for (const match of text.matchAll(/`((?:[^`\\$]|\\.|\$(?!\{))*)`/g)) strings.add(match[1].replace(/\\`/g, "`").replace(/\\n/g, "\n"));
+    for (const match of text.matchAll(/'([^'\\\n]*(?:\\.[^'\\\n]*)*)'/g)) strings.add(match[1].replace(/\\'/g, "'").replace(/\\\\/g, "\\"));
+    for (const match of text.matchAll(/`([^`\\$]*(?:(?:\\.|\$(?!\{))[^`\\$]*)*)`/g)) strings.add(match[1].replace(/\\`/g, "`").replace(/\\n/g, "\n"));
   }
   return strings;
 }
@@ -142,8 +149,6 @@ const head = "// Made from the lesson files by scripts/lesson-packs when the app
 export type WriteOptions = {
   /** Where the files to put on the website go (one file per unit and language, named by its content). */
   content?: string;
-  /** Where the full language files are read from. */
-  languages?: string;
 };
 
 /**
@@ -156,7 +161,6 @@ export type WriteOptions = {
  */
 export function writeLessonPacks(out: string, options: WriteOptions = {}) {
   const contentDir = options.content ?? path.join(ROOT, "public", "content");
-  const languagesDir = options.languages ?? path.join(ROOT, "src", "translations", "content");
 
   const battle = battleLessons(LESSONS_BY_ID, battleCandidatesFrom(Object.values(LESSONS_BY_ID)));
   const { index, packs } = packCourse(COURSE, LESSONS_BY_ID, battle, withTiers);
@@ -207,7 +211,7 @@ export function writeLessonPacks(out: string, options: WriteOptions = {}) {
   };
 
   const catalogs = Object.fromEntries(
-    CONTENT_LANGUAGES.map((language) => [language, JSON.parse(fs.readFileSync(path.join(languagesDir, `${language}.json`), "utf8")) as Record<string, string>])
+    CONTENT_LANGUAGES.map((language) => [language, readCatalog(language)])
   );
   for (const language of CONTENT_LANGUAGES) {
     const core: Record<string, string> = {};

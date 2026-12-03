@@ -54,7 +54,7 @@ describe("lesson packs", () => {
     const manifest = require(path.join(dir, "generated", "manifest.js")) as ContentManifest;
     const bundled = require(path.join(dir, "generated", "bundled.js")) as BundledContent;
     for (const language of ["bn", "ur", "ar"]) {
-      const full = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "translations", "content", `${language}.json`), "utf8")) as Record<string, string>;
+      const full = (require("../translations/contentCatalog") as { readCatalog: (language: string) => Record<string, string> }).readCatalog(language);
       const core = JSON.parse(fs.readFileSync(path.join(dir, "generated", "languages", `${language}.json`), "utf8")) as Record<string, string>;
       expect(Object.keys(core).length).toBeLessThan(Object.keys(full).length * 0.7);
       for (const [key, pack] of Object.entries(packs)) {

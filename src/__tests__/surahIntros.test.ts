@@ -12,8 +12,9 @@ import type { Lesson } from "../types";
 
 const LANGUAGES = ["bn", "ur", "ar"] as const;
 type Language = (typeof LANGUAGES)[number];
-const catalog = (language: Language): Record<string, string> =>
-  JSON.parse(fs.readFileSync(path.join(__dirname, `../translations/content/${language}.json`), "utf8"));
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { readCatalog } = require("../translations/contentCatalog") as { readCatalog: (language: string) => Record<string, string> };
+const catalog = (language: Language): Record<string, string> => readCatalog(language);
 const catalogs = Object.fromEntries(LANGUAGES.map((language) => [language, catalog(language)])) as Record<Language, Record<string, string>>;
 
 // Openings a catalog does not have yet.

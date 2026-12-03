@@ -21,7 +21,8 @@ import { getStoredItem, setStoredItem } from "../services/appStorage";
 import { likelyStartLanguages } from "../services/startLanguage";
 import { ensureLanguage, isLanguageReady, loadedLanguages, translationOf } from "../translations";
 
-const bnContent = JSON.parse(fs.readFileSync(path.join(__dirname, "../translations/content/bn.json"), "utf8")) as Record<string, string>;
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const bnContent = require("../translations/contentCatalog").readCatalog("bn") as Record<string, string>;
 const bnUi = JSON.parse(fs.readFileSync(path.join(__dirname, "../translations/ui/bn.json"), "utf8")) as Record<string, string>;
 const lessonLine = Object.keys(bnContent).find((line) => !(line in bnUi))!;
 const screenLine = Object.keys(bnUi)[0];
@@ -64,7 +65,11 @@ describe("each language's lesson text in a file of its own", () => {
     const ignore = fs.readFileSync(path.join(__dirname, "../../.gitignore"), "utf8");
     expect(ignore).toMatch(/^assets\/languages\/$/m);
     const metro = fs.readFileSync(path.join(__dirname, "../../metro.config.js"), "utf8");
-    expect(metro).toMatch(/src\/translations\/content/);
+    // The lesson packs are made from the .json files (scripts/lesson-packs/write.ts reads them through contentCatalog.js)
+    // and the language files copied from what they leave over.
+    expect(metro).toMatch(/scripts\/lesson-packs\/jest\.config\.js/);
+    expect(metro).toMatch(/src\/data\/generated\/languages/);
+    expect(fs.readFileSync(path.join(__dirname, "../../scripts/lesson-packs/write.ts"), "utf8")).toMatch(/readCatalog\(language\)/);
     expect(metro).toMatch(/assetExts\.push\("lang"\)/);
   });
 });

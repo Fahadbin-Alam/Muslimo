@@ -1,7 +1,8 @@
 // Each language's text ships as a file next to the app instead of inside its code (src/translations/contentFiles.ts).
-// The .json files under src/translations/content stay the ones to edit: every bundle makes the lesson packs from them
-// (the lines found only in one unit go with that unit, src/services/lessonContent.ts) and copies the rest to
-// assets/languages/<language>.lang, so a build can never carry an old copy.
+// The .json files under src/translations/content/<language>/ stay the ones to edit (split by first letter,
+// src/translations/contentCatalog.js): every bundle makes the lesson packs from them (the lines found only in one unit
+// go with that unit, src/services/lessonContent.ts) and copies the rest to assets/languages/<language>.lang, so a
+// build can never carry an old copy.
 const fs = require("fs");
 const path = require("path");
 const { getDefaultConfig } = require("expo/metro-config");
