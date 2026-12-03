@@ -1110,5 +1110,13 @@
   "Share what you learned": "جو سیکھا وہ شیئر کریں",
   "Today I learned": "آج میں نے سیکھا",
   "Scan to learn with me": "میرے ساتھ سیکھنے کے لیے اسکین کریں",
-  "📖 Today I learned: {title}, on Muslimo!": "📖 آج میں نے Muslimo پر سیکھا: {title}!"
+  "📖 Today I learned: {title}, on Muslimo!": "📖 آج میں نے Muslimo پر سیکھا: {title}!",
+  "Reminder time": "یاد دہانی کا وقت",
+  "Morning": "صبح",
+  "Afternoon": "سہ پہر",
+  "Evening": "شام",
+  "Night": "رات",
+  "Your daily reminder comes at {time}.": "آپ کی روزانہ یاد دہانی {time} پر آئے گی۔",
+  "Around {time}, when you usually learn.": "تقریباً {time}، جب آپ عموماً سیکھتے ہیں۔",
+  "{time} for now. After a few days it moves to when you usually learn.": "فی الحال {time}۔ چند دن بعد یہ اس وقت پر آ جائے گی جب آپ عموماً سیکھتے ہیں۔"
 }

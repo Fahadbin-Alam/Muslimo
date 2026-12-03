@@ -1127,5 +1127,13 @@
   "Share what you learned": "Bagikan yang kamu pelajari",
   "Today I learned": "Hari ini aku belajar",
   "Scan to learn with me": "Pindai untuk belajar bersamaku",
-  "📖 Today I learned: {title}, on Muslimo!": "📖 Hari ini aku belajar: {title}, di Muslimo!"
+  "📖 Today I learned: {title}, on Muslimo!": "📖 Hari ini aku belajar: {title}, di Muslimo!",
+  "Reminder time": "Waktu pengingat",
+  "Morning": "Pagi",
+  "Afternoon": "Sore",
+  "Evening": "Petang",
+  "Night": "Malam",
+  "Your daily reminder comes at {time}.": "Pengingat harianmu datang pukul {time}.",
+  "Around {time}, when you usually learn.": "Sekitar pukul {time}, saat kamu biasa belajar.",
+  "{time} for now. After a few days it moves to when you usually learn.": "Pukul {time} untuk sekarang. Setelah beberapa hari, pindah ke waktu kamu biasa belajar."
 }

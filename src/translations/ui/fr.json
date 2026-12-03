@@ -1119,5 +1119,13 @@
   "Share what you learned": "Partage ce que tu as appris",
   "Today I learned": "Aujourd'hui j'ai appris",
   "Scan to learn with me": "Scanne pour apprendre avec moi",
-  "📖 Today I learned: {title}, on Muslimo!": "📖 Aujourd'hui j'ai appris : {title}, sur Muslimo !"
+  "📖 Today I learned: {title}, on Muslimo!": "📖 Aujourd'hui j'ai appris : {title}, sur Muslimo !",
+  "Reminder time": "Heure du rappel",
+  "Morning": "Matin",
+  "Afternoon": "Après-midi",
+  "Evening": "Soir",
+  "Night": "Nuit",
+  "Your daily reminder comes at {time}.": "Ton rappel du jour arrive à {time}.",
+  "Around {time}, when you usually learn.": "Vers {time}, quand tu apprends d'habitude.",
+  "{time} for now. After a few days it moves to when you usually learn.": "{time} pour l'instant. Après quelques jours, il passe à l'heure où tu apprends d'habitude."
 }

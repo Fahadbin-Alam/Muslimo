@@ -11,6 +11,7 @@ import {
   loadReminderHistory,
   saveReminderHistory
 } from "./reminderContent";
+import { DEFAULT_REMINDER_MINUTE, atReminderMinute, currentReminderMinute, lastLessonTime } from "./reminderTime";
 
 // Android and iOS reminders are scheduled ahead of time with the system so they
 // arrive while the app is closed. Every change to the learner's activity or
@@ -19,7 +20,6 @@ import {
 type NotificationPermissionState = "granted" | "denied" | "default" | "unsupported";
 
 const CHANNEL_ID = "reminders";
-const EVENING_REMINDER_HOUR = 19;
 const QUIET_HOURS_START = 22;
 const QUIET_HOURS_END = 8;
 const COMEBACK_IDS = COMEBACK_DAYS.map((day) => `sira-comeback-${day}`);
@@ -99,7 +99,8 @@ async function rescheduleReminders(user: UserProfile, language: SupportedLanguag
   }
 
   const now = Date.now();
-  const slots = getComebackSlots(lastLearningAt, now, user.reminderPreferences);
+  // The daily ones ring at the time this learner usually learns (or the time they picked).
+  const slots = getComebackSlots(lastLearningAt, now, user.reminderPreferences, currentReminderMinute(lastLessonTime(user)));
   const leagueSlots = planLeagueReminders(user, language, now);
 
   if (slots.length === 0 && leagueSlots.length === 0) {
@@ -144,9 +145,15 @@ export interface ComebackSlot {
 }
 
 // Everything still ahead for a learner who stops now: a nudge a few hours after an unfinished
-// day, then one evening reminder on days 1, 2, 3, 5, 7, 14 and 30 after the last lesson's day,
-// each sillier than the last. Day 1 is the streak reminder; the rest are come-back nudges.
-export function getComebackSlots(lastLearningAt: number, now: number, preferences?: UserProfile["reminderPreferences"]) {
+// day, then one reminder on days 1, 2, 3, 5, 7, 14 and 30 after the last lesson's day, each sillier
+// than the last, at `minute` past midnight (their usual learning time; 7 PM until it is known).
+// Day 1 is the streak reminder; the rest are come-back nudges. Never more than one a day.
+export function getComebackSlots(
+  lastLearningAt: number,
+  now: number,
+  preferences?: UserProfile["reminderPreferences"],
+  minute: number = DEFAULT_REMINDER_MINUTE
+) {
   const wantsStreak = preferences?.streakReminders !== false;
   const wantsComeback = preferences?.islamicReminders !== false;
   const slots: ComebackSlot[] = [];
@@ -163,9 +170,10 @@ export function getComebackSlots(lastLearningAt: number, now: number, preference
       return;
     }
 
-    const at = new Date(lastLearningAt);
-    at.setHours(EVENING_REMINDER_HOUR, 0, 0, 0);
-    at.setDate(at.getDate() + day);
+    const onDay = new Date(lastLearningAt);
+    onDay.setHours(12, 0, 0, 0);
+    onDay.setDate(onDay.getDate() + day);
+    const at = atReminderMinute(onDay, minute);
 
     if (at.getTime() > now) {
       slots.push({ id: COMEBACK_IDS[index], step, at });

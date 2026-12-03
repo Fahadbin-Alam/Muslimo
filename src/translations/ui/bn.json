@@ -1110,5 +1110,13 @@
   "Share what you learned": "যা শিখলে শেয়ার করো",
   "Today I learned": "আজ আমি শিখলাম",
   "Scan to learn with me": "আমার সাথে শিখতে স্ক্যান করো",
-  "📖 Today I learned: {title}, on Muslimo!": "📖 আজ আমি Muslimo-তে শিখলাম: {title}!"
+  "📖 Today I learned: {title}, on Muslimo!": "📖 আজ আমি Muslimo-তে শিখলাম: {title}!",
+  "Reminder time": "রিমাইন্ডারের সময়",
+  "Morning": "সকাল",
+  "Afternoon": "বিকেল",
+  "Evening": "সন্ধ্যা",
+  "Night": "রাত",
+  "Your daily reminder comes at {time}.": "তোমার দৈনিক রিমাইন্ডার আসবে {time}-এ।",
+  "Around {time}, when you usually learn.": "{time}-এর দিকে, যখন তুমি সাধারণত শেখো।",
+  "{time} for now. After a few days it moves to when you usually learn.": "আপাতত {time}। কয়েক দিন পর এটা সরে যাবে সেই সময়ে, যখন তুমি সাধারণত শেখো।"
 }
