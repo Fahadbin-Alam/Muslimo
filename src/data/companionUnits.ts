@@ -952,6 +952,88 @@ const ABDUR_RAHMAN: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Muhammad of Banu Zuhrah",
+      line: "Abdur-Rahman ibn Awf was of Banu Zuhrah, a clan of Quraysh.",
+      facts: ["His kunya was Abu Muhammad", "One of the ten promised Paradise", "One of the six of the shura"],
+      source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "أحد العشرة، وأحد الستة أهل الشورى"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Abdur-Rahman ibn Awf's kunya?", a: "Abu Muhammad", wrong: ["Abu Abdullah", "Abu Hafs", "Abu Ishaq"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "بن مرة بن كعب بن لؤي، أبو محمد"), why: "Adh-Dhahabi calls him Abu Muhammad." },
+        { q: "Which clan of Quraysh was Abdur-Rahman from?", a: "Banu Zuhrah", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Makhzum"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وأحد السابقين البدريين، القرشي، الزهري"), why: "Adh-Dhahabi calls him al-Qurashi az-Zuhri." },
+        { q: "Abdur-Rahman was one of the ten promised Paradise.", tf: true, why: "Adh-Dhahabi: one of the ten." },
+        { q: "Abdur-Rahman was one of the six of the shura.", tf: true, why: "Adh-Dhahabi: one of the six people of the shura." }
+      ]
+    },
+    {
+      slug: "born-after-the-elephant",
+      title: "Born ten years after the Elephant",
+      line: "Abdur-Rahman was born ten years after the Year of the Elephant.",
+      facts: ["The Prophet ﷺ was born in the Year of the Elephant", "So Abdur-Rahman was about ten years younger", "His mother was ash-Shifa bint Awf"],
+      source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "ولد عبد الرحمن بعد عام الفيل بعشر سنين"),
+      difficulty: 1,
+      questions: [
+        { q: "When was Abdur-Rahman born, says al-Mada'ini?", a: "Ten years after the Year of the Elephant", wrong: ["In the Year of the Elephant", "Ten years before the Elephant", "In the year of the hijrah"], why: "Al-Mada'ini: ten years after the Year of the Elephant." },
+        { q: "Who was Abdur-Rahman's mother, as a group said?", a: "Ash-Shifa bint Awf", wrong: ["Safiyyah bint Abd al-Muttalib", "Sumayyah bint Khayyat", "Umm Ayman"], source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "وأم عبد الرحمن: هي الشفاء بنت عوف"), why: "His mother was ash-Shifa bint Awf of Banu Zuhrah." },
+        { q: "Abdur-Rahman was older than the Prophet ﷺ.", tf: false, why: "He was born ten years after the Year of the Elephant, the year of the Prophet's ﷺ birth." }
+      ]
+    },
+    {
+      slug: "a-new-name",
+      title: "From Abd Amr to Abdur-Rahman",
+      line: "His old name was Abd Amr; he ﷺ renamed him Abdur-Rahman.",
+      facts: ["Some said his old name was Abd al-Ka'bah", "He was renamed when he became Muslim", "Abdur-Rahman means servant of the Most Merciful"],
+      source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "فلما أسلمت سماني رسول الله -صلى الله عليه وسلم- عبد الرحمن"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Abdur-Rahman's name before Islam?", a: "Abd Amr", wrong: ["Abd Shams", "Abd al-Uzza", "Abd Manat"], why: "He said: my name was Abd Amr." },
+        { q: "Who gave him the name Abdur-Rahman?", a: "The Messenger of Allah ﷺ", wrong: ["His father Awf", "Abu Bakr", "Umar"], why: "When I became Muslim, the Messenger of Allah ﷺ named me Abdur-Rahman." },
+        { q: "What other old name do some give Abdur-Rahman?", a: "Abd al-Ka'bah", wrong: ["Abd al-Lat", "Abd Yaghuth", "Abd Wadd"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "وقيل: عبد الكعبة"), why: "Adh-Dhahabi: and it is said, Abd al-Ka'bah." },
+        { q: "Abdur-Rahman was given his new name when he became Muslim.", tf: true, why: "When I became Muslim, he ﷺ named me Abdur-Rahman." }
+      ]
+    },
+    {
+      slug: "one-of-eight",
+      title: "One of the first eight",
+      line: "Abdur-Rahman was one of the eight who hurried first to Islam.",
+      facts: ["Abu Bakr called him to Islam", "With him came Uthman, az-Zubayr, Talhah and Sa'd", "He was later at Badr"],
+      source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وهو أحد الثمانية الذين بادروا إلى الإسلام"),
+      difficulty: 2,
+      questions: [
+        { q: "Abdur-Rahman was one of how many who hurried first to Islam?", a: "Eight", wrong: ["Three", "Forty", "Seventy"], why: "Adh-Dhahabi: one of the eight who hurried to Islam." },
+        { q: "At whose hands did Abdur-Rahman become Muslim, says Ibn Ishaq?", a: "Abu Bakr", wrong: ["Umar", "Hamzah", "Ali"], source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "على يد أبي بكر"), why: "Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd, at the hands of Abu Bakr." },
+        { q: "Who became Muslim with Abdur-Rahman through Abu Bakr?", a: "Uthman, az-Zubayr, Talhah and Sa'd", wrong: ["Abu Jahl and Abu Lahab", "Khalid and Amr", "Hamzah and Abbas"], source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "على يد أبي بكر"), why: "Ibn Ishaq names these five together." },
+        { q: "Abdur-Rahman became Muslim only after the Conquest of Makkah.", tf: false, why: "He was one of the first eight to Islam." }
+      ]
+    },
+    {
+      slug: "how-he-looked",
+      title: "Tall, fair and broad-shouldered",
+      line: "Abdur-Rahman was tall and fair, with broad shoulders.",
+      facts: ["His hair fell below his ears", "He had a long neck", "He did not dye his white hair"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "كان عبد الرحمن بن عوف أبيض، أعين، أهدب الأشفار"),
+      difficulty: 2,
+      questions: [
+        { q: "How does Sahlah bint Asim describe his skin?", a: "Fair", wrong: ["Very dark", "Red from the sun", "Yellow"], why: "Sahlah: Abdur-Rahman was fair." },
+        { q: "What does Sahlah say about his shoulders?", a: "They were broad", wrong: ["They were narrow", "One was higher", "They were bent"], source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "له جمة أسفل من أذنيه، أعنق، ضخم الكتفين"), why: "Long neck, broad shoulders." },
+        { q: "What did Abdur-Rahman not do with his white hair?", a: "He did not dye it", wrong: ["He did not comb it", "He did not cut it", "He did not cover it"], source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "لا يغير شيبه"), why: "Ya'qub ibn Utbah: he did not change his white hair." },
+        { q: "Ya'qub ibn Utbah says Abdur-Rahman was short.", tf: false, why: "He says he was a tall man with a handsome face." }
+      ]
+    },
+    {
+      slug: "both-hijrahs",
+      title: "Both hijrahs",
+      line: "No one was ahead of him in both hijrahs, said Uthman.",
+      facts: ["He went to Abyssinia", "Then he went to Madinah", "Uthman said it on the road to Makkah"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "ما يستطيع أحد أن يعتد على هذا الشيخ فضلا في الهجرتين جميعا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who said no one was ahead of Abdur-Rahman in the two hijrahs?", a: "Uthman", wrong: ["Abu Jahl", "Mu'awiyah", "Abu Sufyan"], why: "Uthman said it when he saw him on the road to Makkah." },
+        { q: "Which are the two hijrahs Abdur-Rahman made?", a: "To Abyssinia and to Madinah", wrong: ["To Ta'if and to Yemen", "To Sham and to Iraq", "To Egypt and to Persia"], why: "The first Muslims went to Abyssinia, then to Madinah." },
+        { q: "Where was Uthman when he praised Abdur-Rahman's two hijrahs?", a: "On the road to Makkah", wrong: ["In the mosque of Madinah", "At Badr", "In Sham"], why: "Ibrahim: we were travelling with Uthman on the road to Makkah." }
+      ]
+    },
+    {
       slug: "brother",
       title: "A brother in Madinah",
       line: "In Madinah, the Prophet ﷺ made Sa'd ibn ar-Rabi his brother.",
@@ -1004,6 +1086,213 @@ const ABDUR_RAHMAN: DeepUnit = {
       ]
     },
     {
+      slug: "twenty-wounds",
+      title: "Twenty wounds at Uhud",
+      line: "At Uhud Abdur-Rahman was wounded twenty times and limped after.",
+      facts: ["He lost his front teeth", "Some wounds were in his leg", "He stood firm on that hard day"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "وجرح عشرين جراحة، بعضها في رجله فعرج"),
+      difficulty: 2,
+      questions: [
+        { q: "How many wounds did Abdur-Rahman get at Uhud, says Ibn Ishaq?", a: "Twenty", wrong: ["Two", "Seventy", "Five"], why: "He was wounded twenty times." },
+        { q: "Why did Abdur-Rahman limp?", a: "He was wounded in his leg at Uhud", wrong: ["He fell from a camel", "He was born that way", "He was old"], why: "Some of his wounds were in his leg, so he limped." },
+        { q: "What did Abdur-Rahman lose at Uhud?", a: "His front teeth", wrong: ["His eye", "His hand", "His horse"], why: "Ibn Ishaq: he lost his front teeth at Uhud." }
+      ]
+    },
+    {
+      slug: "badr-and-the-tree",
+      title: "Badr and the tree",
+      line: "He was of Badr and of those who pledged under the tree.",
+      facts: ["The people of Badr were told: do what you wish", "Allah was pleased with those under the tree", "The Prophet ﷺ said he is in Paradise"],
+      source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "وأنه من أهل بدر الذين قيل لهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Which pledge was Abdur-Rahman part of?", a: "The pledge under the tree", wrong: ["The first pledge of al-Aqabah only", "The pledge to Abu Jahl", "No pledge at all"], source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "ومن أهل هذه الآية"), why: "He is of the people of 48:18, those who pledged under the tree." },
+        { q: "What were the people of Badr told?", a: "Do what you wish", wrong: ["Go back home", "Never fight again", "Leave Madinah"], why: "Adh-Dhahabi: of the people of Badr to whom it was said, do what you wish." },
+        { q: "The Prophet ﷺ bore witness that Abdur-Rahman is in Paradise.", tf: true, source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "أن النبي -صلى الله عليه وسلم- شهد له بالجنة"), why: "Adh-Dhahabi: he ﷺ bore witness that he is in Paradise." }
+      ]
+    },
+    {
+      slug: "in-paradise",
+      title: "He narrated the ten",
+      line: "Abdur-Rahman himself narrated the names of the ten in Paradise.",
+      facts: ["Abu Bakr, Umar, Uthman and Ali are among them", "Talhah, az-Zubayr and Sa'd too", "His own name is in the list"],
+      source: hadith("tirmidhi", "3747", "Abdur-Rahman ibn Awf", "Sahih (Al-Albani)", "The Messenger of Allah ﷺ said: Abu Bakr is in Paradise, Umar is in Paradise, Uthman, Ali, Talhah, az-Zubayr, Abdur-Rahman ibn Awf, Sa'd ibn Abi Waqqas, Sa'id ibn Zayd and Abu Ubaydah ibn al-Jarrah are in Paradise.", "Talhah is in Paradise, Az-Zubair is in Paradise"),
+      difficulty: 2,
+      questions: [
+        { q: "Who narrated the hadith of the ten in Paradise in at-Tirmidhi 3747?", a: "Abdur-Rahman ibn Awf", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Aishah"], why: "It begins: narrated Abdur-Rahman ibn Awf." },
+        { q: "How many are named in Paradise in at-Tirmidhi 3747?", a: "Ten", wrong: ["Three", "Seven", "Forty"], why: "Ten names, each with: is in Paradise." },
+        { q: "Abdur-Rahman's own name is among the ten.", tf: true, why: "Abdur-Rahman ibn Awf is in Paradise." }
+      ]
+    },
+    {
+      slug: "the-prophet-prayed-behind-him",
+      title: "He ﷺ prayed behind him",
+      line: "At Tabuk the Prophet ﷺ joined a prayer led by Abdur-Rahman.",
+      facts: ["The Prophet ﷺ was late after wudu", "The people began on time behind Abdur-Rahman", "He ﷺ prayed the last rak'ah with them"],
+      source: hadith("muslim", "274l", "Al-Mughirah ibn Shu'bah", "Sahih", "On the way to Tabuk the Prophet ﷺ went out before Fajr and made wudu. When he came back, the people were praying behind Abdur-Rahman ibn Awf. He ﷺ caught one rak'ah with them and made up the other, then said: you did well; you prayed at its time.", "You did the right thing that you said prayer at the appointed hour"),
+      difficulty: 3,
+      questions: [
+        { q: "On which journey did the Prophet ﷺ pray behind Abdur-Rahman?", a: "Tabuk", wrong: ["Badr", "The Hijrah", "Hunayn"], why: "Al-Mughirah: I was with him ﷺ on the expedition of Tabuk." },
+        { q: "Which prayer did Abdur-Rahman lead at Tabuk?", a: "Fajr", wrong: ["Maghrib", "Isha", "Jumu'ah"], why: "He ﷺ went out before the morning prayer." },
+        { q: "How many rak'ahs did he ﷺ catch behind Abdur-Rahman?", a: "One", wrong: ["Two", "Three", "None"], why: "He ﷺ caught one of the two and made up the other." },
+        { q: "What did he ﷺ say to those who prayed behind Abdur-Rahman?", a: "You did well; you prayed on time", wrong: ["You should have waited", "Pray it again", "Never do that again"], why: "You did the right thing, you prayed at the appointed hour." },
+        { q: "Who wanted to hold Abdur-Rahman back, and what was he told?", a: "Al-Mughirah; leave him", wrong: ["Bilal; stop him", "Umar; call him", "Ali; move him"], source: hadith("muslim", "274m", "Al-Mughirah ibn Shu'bah", "Sahih", "Al-Mughirah said: I wanted to hold Abdur-Rahman ibn Awf back, but the Messenger of Allah ﷺ said: leave him.", "I made up my mind to hold Abd al-Rahman b."), why: "I wanted to hold him back, but he ﷺ said: leave him." }
+      ]
+    },
+    {
+      slug: "do-not-revile-my-companions",
+      title: "Gold like Uhud",
+      line: "When Khalid was harsh to him, the Prophet ﷺ defended him.",
+      facts: ["Something came between Khalid and Abdur-Rahman", "Abdur-Rahman was of the first Muslims", "Their early deeds cannot be matched"],
+      source: hadith("muslim", "2541a", "Abu Sa'id al-Khudri", "Sahih", "There was a quarrel between Khalid ibn al-Walid and Abdur-Rahman ibn Awf, and Khalid spoke ill of him. The Messenger of Allah ﷺ said: none should revile my Companions, for if one of you spent gold like Uhud, it would not reach a mudd of one of them, nor half of it.", "None should revile my Companions. for if one amongst you were to spend as much gold as Uhud"),
+      difficulty: 3,
+      questions: [
+        { q: "With whom did Abdur-Rahman have a quarrel?", a: "Khalid ibn al-Walid", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "There was a quarrel between Khalid and Abdur-Rahman." },
+        { q: "Gold the size of which mountain would not match their deeds?", a: "Uhud", wrong: ["Hira", "Thawr", "Sinai"], why: "Gold like Uhud would not reach a mudd of theirs." },
+        { q: "Gold like Uhud would not match what of theirs?", a: "A mudd they gave, or half of it", wrong: ["A house they built", "A city they took", "A camel they rode"], why: "It would not reach a mudd of one of them, nor half of it." },
+        { q: "The Prophet ﷺ said the early Companions should not be reviled.", tf: true, why: "None should revile my Companions." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "Sixty-five hadith",
+      line: "Abdur-Rahman has sixty-five hadith in the Musnad of Baqi.",
+      facts: ["Two are in both Bukhari and Muslim", "Bukhari has five more alone", "Ibn Abbas, Ibn Umar and Anas narrated from him"],
+      source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "خمسة وستون حديثا"),
+      difficulty: 3,
+      questions: [
+        { q: "How many of his hadith are in the Musnad of Baqi?", a: "Sixty-five", wrong: ["Five thousand", "Twelve", "Three hundred"], why: "Adh-Dhahabi: sixty-five hadith." },
+        { q: "How many more of his hadith does Bukhari have alone?", a: "Five", wrong: ["Fifty", "One", "Twenty"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وانفرد له البخاري بخمسة"), why: "Two are in both books, and Bukhari has five more alone." },
+        { q: "Which Companions narrated from Abdur-Rahman?", a: "Ibn Abbas, Ibn Umar and Anas", wrong: ["Abu Jahl and Utbah", "None at all", "Only his slaves"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "روى عنه: ابن عباس، وابن عمر، وأنس بن مالك"), why: "Adh-Dhahabi names Ibn Abbas, Ibn Umar and Anas ibn Malik." },
+        { q: "Which son of his, a great scholar, narrated from him?", a: "Abu Salamah", wrong: ["Abdullah ibn az-Zubayr", "Urwah", "Ikrimah"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وأبو سلمة، وعمرو، ومصعب"), why: "His sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him." }
+      ]
+    },
+    {
+      slug: "unsure-in-prayer",
+      title: "One or two?",
+      line: "Abdur-Rahman told Umar what to do when unsure in prayer.",
+      facts: ["Umar and Ibn Abbas did not know it", "Umar said: you are trusted with us", "Count the smaller number, then prostrate twice"],
+      source: hadith("tirmidhi", "398", "Abdur-Rahman ibn Awf", "Sahih (Al-Albani)", "I heard the Prophet ﷺ say: when one of you forgets in his prayer and does not know if he prayed one or two, let him count it one. If he does not know if he prayed three or four, let him count it three, and prostrate twice before the salam.", "When one of you becomes forgetful in his Salat so that he does not know if he prayed one or two"),
+      difficulty: 3,
+      questions: [
+        { q: "Unsure if you prayed one rak'ah or two: what do you count?", a: "One", wrong: ["Two", "Three", "Start again from zero"], why: "Let him count it one." },
+        { q: "Unsure if you prayed three or four: what do you count?", a: "Three", wrong: ["Four", "Five", "Two"], why: "Let him count it three." },
+        { q: "When unsure in prayer, what comes before the salam?", a: "Two prostrations", wrong: ["A new takbir", "A long dua", "Nothing"], why: "He prostrates twice before the salam." },
+        { q: "What did Umar say to Abdur-Rahman before he spoke?", a: "You are trusted with us", wrong: ["Bring a witness", "Swear by Allah", "Write it down"], source: siyar(1, 72, "Abdur-Rahman ibn Awf", "Umar asked Ibn Abbas: did you hear from the Messenger of Allah ﷺ what a Muslim should do if he forgets in his prayer? He said: no, by Allah; did you? Umar said: no, by Allah. Then Abdur-Rahman ibn Awf came and said: I heard the Messenger of Allah ﷺ command about it. Umar said: you are trustworthy and pleasing to us, so what did you hear? He said: if one of you is unsure in his prayer whether he prayed one or two, let him count it one. Adh-Dhahabi: a hasan hadith, which at-Tirmidhi graded sahih.", "فأنت عندنا عدل، فماذا سمعت؟"), why: "Umar: you are trustworthy to us, so what did you hear?" }
+      ]
+    },
+    {
+      slug: "the-majus",
+      title: "The Majus of Hajar",
+      line: "Umar took jizyah from the Majus once Abdur-Rahman testified.",
+      facts: ["The Majus were fire-worshippers", "The Prophet ﷺ took jizyah from those of Hajar", "Umar waited until he heard it"],
+      source: hadith("bukhari", "3156", "Amr ibn Dinar", "Sahih", "Bajalah said: a letter came from Umar a year before his death. Umar did not take the jizyah from the Majus until Abdur-Rahman ibn Awf testified that the Messenger of Allah ﷺ took the jizyah from the Majus of Hajar.", "had taken the Jizya from the Magians of Hajar"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Umar wait for before taking jizyah from the Majus?", a: "Abdur-Rahman's testimony", wrong: ["A dream", "A vote of the army", "A letter from Persia"], why: "Umar did not take it until Abdur-Rahman testified." },
+        { q: "From the Majus of which place did the Prophet ﷺ take jizyah?", a: "Hajar", wrong: ["Makkah", "Khaybar", "Ta'if"], why: "He ﷺ took jizyah from the Majus of Hajar." },
+        { q: "Umar acted on a sunnah as soon as a trusted Companion reported it.", tf: true, why: "Once Abdur-Rahman testified, Umar took the jizyah." }
+      ]
+    },
+    {
+      slug: "the-plague-at-sargh",
+      title: "The plague at Sargh",
+      line: "At Sargh, Abdur-Rahman told Umar the sunnah about the plague.",
+      facts: ["Plague broke out in Sham", "The Muhajirun and Ansar did not agree", "Then Abdur-Rahman came with the hadith"],
+      source: hadith("bukhari", "5729", "Abdullah ibn Abbas", "Sahih", "Umar set out for Sham and reached Sargh, where he heard of plague there. He consulted the people, and they differed. Then Abdur-Rahman ibn Awf, who had been away, came and said: I heard the Messenger of Allah ﷺ say: if you hear of it in a land, do not go to it; if it breaks out where you are, do not run away from it. Umar praised Allah and went back.", "but if plague breaks out in a country where you are staying, do not run away from it"),
+      difficulty: 3,
+      questions: [
+        { q: "If you hear of plague in a land, what does the sunnah say?", a: "Do not go to it", wrong: ["Hurry there to help", "Go and see it", "Send a letter"], why: "If you hear of it in a land, do not go to it." },
+        { q: "If plague breaks out where you are, what does the sunnah say?", a: "Do not run away from it", wrong: ["Leave at once", "Move to another city", "Go to the desert"], why: "Do not run away from it." },
+        { q: "Why was Abdur-Rahman not at the first meeting?", a: "He was away for some work", wrong: ["He was sick", "He disagreed with Umar", "He was asleep"], why: "He had been absent because of some job." },
+        { q: "Which wing did Abdur-Rahman lead on the turn back from Sargh?", a: "The left wing", wrong: ["The right wing", "The front", "The baggage"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "وكان في نوبة سرغ على الميسرة"), why: "At Sargh he was over the left wing." },
+        { q: "Which wing did he lead when he came with Umar to al-Jabiyah?", a: "The right wing", wrong: ["The left wing", "The rear", "The scouts"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "فكان على الميمنة"), why: "At al-Jabiyah he was over the right wing." },
+        { q: "After hearing him, Umar went on into Sham.", tf: false, why: "Umar praised Allah and returned to Madinah." }
+      ]
+    },
+    {
+      slug: "wait-till-madinah",
+      title: "Wait till Madinah",
+      line: "At Mina, Abdur-Rahman advised Umar to wait and speak in Madinah.",
+      facts: ["It was Umar's last Hajj", "Crowds at Hajj may twist words", "Madinah had the people of knowledge"],
+      source: hadith("bukhari", "6830", "Abdullah ibn Abbas", "Sahih", "Ibn Abbas taught Quran to some of the Muhajirun, among them Abdur-Rahman ibn Awf. At Mina in Umar's last Hajj, Umar wanted to speak to the people that night. Abdur-Rahman said: do not, for the Hajj gathers all kinds of people, and they may twist your words. Wait till you reach Madinah, the place of hijrah and sunnah, and speak to the people of knowledge. Umar said: I will do it in my first speech in Madinah.", "so you should wait till you reach Medina, as it is the place of emigration"),
+      difficulty: 4,
+      questions: [
+        { q: "Where was Umar when Abdur-Rahman advised him?", a: "Mina, in his last Hajj", wrong: ["Badr", "Jerusalem", "Khaybar"], why: "At Mina, during Umar's last Hajj." },
+        { q: "Why did Abdur-Rahman tell Umar to wait?", a: "Crowds might twist his words", wrong: ["Umar was ill", "It was raining", "The people were asleep"], why: "Some may spread your words without understanding them." },
+        { q: "Where did Abdur-Rahman advise Umar to speak instead?", a: "In Madinah", wrong: ["In Makkah", "In Sham", "At Arafah"], why: "Wait till you reach Madinah, the place of hijrah." },
+        { q: "Who taught Abdur-Rahman Quran in those days?", a: "Ibn Abbas", wrong: ["Umar", "Ubayy ibn Ka'b", "Zayd ibn Thabit"], why: "Ibn Abbas: I used to teach some of the Muhajirun, among them Abdur-Rahman." },
+        { q: "Umar took Abdur-Rahman's advice.", tf: true, why: "Umar said: I will do it in my first speech in Madinah." }
+      ]
+    },
+    {
+      slug: "he-led-the-prayer",
+      title: "He led the prayer",
+      line: "When Umar was struck, he put Abdur-Rahman forward to lead.",
+      facts: ["It was the dawn prayer", "Abdur-Rahman led a short prayer", "Umar trusted him to stand in his place"],
+      source: hadith("bukhari", "3700", "Amr ibn Maimun", "Sahih", "Umar was stabbed just after the opening takbir of the prayer; he took Abd ar-Rahman ibn Awf's hand to lead the people, who prayed a short prayer."),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar put forward to lead the prayer?", a: "Abdur-Rahman ibn Awf", wrong: ["Uthman", "Ali", "Ibn Abbas"], why: "Umar took Abdur-Rahman's hand and let him lead." },
+        { q: "What kind of prayer did Abdur-Rahman lead?", a: "A short prayer", wrong: ["A very long prayer", "No prayer", "A prayer with four sermons"], why: "Abdur-Rahman led the people in a short prayer." },
+        { q: "Umar chose Abdur-Rahman to stand in his place.", tf: true, why: "He held his hand and let him lead the prayer." }
+      ]
+    },
+    {
+      slug: "shura",
+      title: "Choosing the next caliph",
+      line: "Abdur-Rahman stepped aside so he could help choose the caliph.",
+      facts: ["Umar named a small group to choose among themselves.", "Abdur-Rahman barely slept for three nights, asking people.", "Then the people pledged to Uthman."],
+      source: hadith("bukhari", "7207", "Al-Miswar ibn Makhramah", "Sahih", "Abdur-Rahman told the group Umar had named: I will not compete with you for this, but if you wish I will choose for you one of you. He consulted the people for three nights, and then they gave the pledge to Uthman.", "I am not going to compete with you in this matter"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abdur-Rahman do for the caliphate?", a: "Stepped aside to help choose", wrong: ["Took it by force", "Left Madinah", "Refused to help"], why: "I am not going to compete with you in this matter." },
+        { q: "How long did he consult the people?", a: "Three nights", wrong: ["One hour", "A month", "A year"], why: "He hardly slept for three nights." },
+        { q: "Who became caliph after Umar?", a: "Uthman", wrong: ["Ali", "Abdur-Rahman", "Talhah"], why: "The people gave the pledge to Uthman." }
+      ]
+    },
+    {
+      slug: "his-best-deed",
+      title: "He did not take it",
+      line: "Abdur-Rahman stepped out of the shura and united the Ummah.",
+      facts: ["He could have taken it himself", "He could have chosen his cousin Sa'd", "He chose the one the people of counsel wanted"],
+      source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ومن أفضل أعمال عبد الرحمن عزله نفسه من الأمر وقت الشورى"),
+      difficulty: 4,
+      questions: [
+        { q: "What does adh-Dhahabi call one of his best deeds?", a: "Stepping out of the shura himself", wrong: ["Winning a battle", "Building a fort", "Writing a book"], why: "One of his best deeds was taking himself out of the matter at the shura." },
+        { q: "On whom did Abdur-Rahman unite the Ummah?", a: "Uthman", wrong: ["Sa'd", "Himself", "Talhah"], why: "He worked fully to unite the Ummah on Uthman." },
+        { q: "Which cousin could Abdur-Rahman have favoured?", a: "Sa'd ibn Abi Waqqas", wrong: ["Az-Zubayr", "Abu Ubaydah", "Ali"], source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ولو كان محابيا فيها لأخذها لنفسه"), why: "Had he favoured anyone, he would have taken it, or given it to his cousin Sa'd." },
+        { q: "Abdur-Rahman wanted the caliphate for himself.", tf: false, why: "He took himself out of it." }
+      ]
+    },
+    {
+      slug: "the-people-will-blame",
+      title: "They will blame him",
+      line: "Abdur-Rahman said: whoever rules after Umar, people will blame.",
+      facts: ["Sa'd urged him to call to himself", "He was giving a sermon at the time", "He knew how heavy ruling is"],
+      source: siyar(1, 87, "Abdur-Rahman ibn Awf", "Sa'id ibn al-Musayyib: Sa'd ibn Abi Waqqas sent a man to Abdur-Rahman while he stood giving a sermon: raise your head to the affair of the people, that is, call to yourself. Abdur-Rahman said: no one will hold this affair after Umar without the people blaming him.", "إنه لن يلي هذا الأمر أحد بعد عمر إلا لامه الناس"),
+      difficulty: 4,
+      questions: [
+        { q: "Who urged Abdur-Rahman to call the people to himself?", a: "Sa'd ibn Abi Waqqas", wrong: ["Uthman", "Ali", "Abu Sufyan"], source: siyar(1, 87, "Abdur-Rahman ibn Awf", "Sa'id ibn al-Musayyib: Sa'd ibn Abi Waqqas sent a man to Abdur-Rahman while he stood giving a sermon: raise your head to the affair of the people, that is, call to yourself. Abdur-Rahman said: no one will hold this affair after Umar without the people blaming him.", "أن ارفع رأسك إلى أمر الناس"), why: "Sa'd sent a man: raise your head to the affair of the people." },
+        { q: "What was Abdur-Rahman doing when the message came?", a: "Standing and giving a sermon", wrong: ["Sleeping", "Trading in the market", "Riding to Makkah"], why: "Sa'd sent to him while he stood giving a sermon." },
+        { q: "What did he say would happen to whoever ruled after Umar?", a: "The people would blame him", wrong: ["He would grow rich", "He would rule forever", "Everyone would love him"], why: "No one will hold this after Umar without the people blaming him." }
+      ]
+    },
+    {
+      slug: "spend-my-son",
+      title: "\"Spend, my son\"",
+      line: "Afraid of his wealth, he asked Umm Salamah; she said: spend.",
+      facts: ["He was one of the richest of Quraysh", "He sold a land for forty thousand dinars", "He feared his wealth would ruin him"],
+      source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "قالت: يا بني! أنفق"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Abdur-Rahman ask about his fear?", a: "Umm Salamah", wrong: ["Aishah", "Hafsah", "Fatimah"], why: "He came to Umm Salamah, the Mother of the Believers." },
+        { q: "What did Abdur-Rahman fear, he told Umm Salamah?", a: "That his wealth had ruined him", wrong: ["Losing his trade", "Going hungry", "Thieves"], source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "إني أخشى أن أكون قد هلكت، إني من أكثر قريش مالا"), why: "I fear I am ruined; I am one of the richest of Quraysh." },
+        { q: "For how much had he sold a land?", a: "Forty thousand dinars", wrong: ["Forty dirhams", "Four hundred dinars", "A thousand camels"], source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "بعت أرضا لي بأربعين ألف دينار"), why: "I sold a land of mine for forty thousand dinars." },
+        { q: "Umm Salamah told him to keep his money safe.", tf: false, why: "She said: my son, spend." }
+      ]
+    },
+    {
       slug: "tears",
       title: "Tears at iftar",
       line: "Rich and fasting, he wept remembering Mus'ab and Hamzah.",
@@ -1018,16 +1307,110 @@ const ABDUR_RAHMAN: DeepUnit = {
       ]
     },
     {
-      slug: "shura",
-      title: "Choosing the next caliph",
-      line: "Abdur-Rahman stepped aside so he could help choose the caliph.",
-      facts: ["Umar named a small group to choose among themselves.", "Abdur-Rahman barely slept for three nights, asking people.", "Then the people pledged to Uthman."],
-      source: hadith("bukhari", "7207", "Al-Miswar ibn Makhramah", "Sahih", "Abdur-Rahman told the group Umar had named: I will not compete with you for this, but if you wish I will choose for you one of you. He consulted the people for three nights, and then they gave the pledge to Uthman.", "I am not going to compete with you in this matter"),
+      slug: "salsabil",
+      title: "A drink from Salsabil",
+      line: "Aishah: may Allah give Ibn Awf drink from Salsabil.",
+      facts: ["He kept caring for the Prophet's ﷺ wives", "He gave them money from a sale of forty thousand", "Only the patient would care for them, he ﷺ had said"],
+      source: hadith("tirmidhi", "3749", "Aishah", "Hasan (Al-Albani)", "The Messenger of Allah ﷺ used to say to his wives: your affair worries me after I am gone, and only the patient will be patient with you. Aishah said: may Allah give your father drink from Salsabil of Paradise, meaning Abdur-Rahman ibn Awf, who had kept ties with the wives of the Prophet ﷺ with property sold for forty thousand.", "none shall be able to be patient concerning you except the patient ones"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Abdur-Rahman keep caring for after the Prophet ﷺ?", a: "His wives, the Mothers of the Believers", wrong: ["The people of Ta'if", "The Romans", "Only his own family"], why: "He kept ties with the wives of the Prophet ﷺ." },
+        { q: "Who will care for his ﷺ wives after him, he said?", a: "The patient ones", wrong: ["The rich ones", "The strong ones", "No one"], why: "None will be patient with you except the patient ones." },
+        { q: "From which spring of Paradise did Aishah ask that he drink?", a: "Salsabil", wrong: ["Zamzam", "Kawthar", "Tasnim"], why: "May Allah give your father drink from Salsabil." },
+        { q: "Who carried Aishah's share to her?", a: "Al-Miswar ibn Makhramah", wrong: ["Bilal", "Anas", "Abu Hurayrah"], source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "قال المسور: فأتيت عائشة بنصيبها"), why: "Al-Miswar: I took Aishah her share." }
+      ]
+    },
+    {
+      slug: "like-his-slaves",
+      title: "Like one of his servants",
+      line: "No one could tell Abdur-Rahman apart from his slaves.",
+      facts: ["He was one of the richest men of Madinah", "He dressed like the people who served him", "He did not set himself above them"],
+      source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "كان عبد الرحمن بن عوف لا يعرف من بين عبيده"),
+      difficulty: 2,
+      questions: [
+        { q: "Who could not be told apart from Abdur-Rahman?", a: "His slaves", wrong: ["His brothers", "The kings", "The soldiers of Rome"], why: "He could not be told apart from his slaves." },
+        { q: "What does being like his slaves show about Abdur-Rahman?", a: "He was humble, though rich", wrong: ["He was poor", "He hid from people", "He had no money"], why: "A rich man who did not set himself above his servants." },
+        { q: "Abdur-Rahman dressed far above those who served him.", tf: false, why: "He could not be told apart from them." }
+      ]
+    },
+    {
+      slug: "the-fainting",
+      title: "He woke saying Allahu akbar",
+      line: "He fainted in his last illness, then woke saying Allahu akbar.",
+      facts: ["They thought he had died", "He saw he was of those written for happiness", "He lived one more month"],
+      source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فأفاق يكبر، فكبر أهل البيت"),
       difficulty: 4,
       questions: [
-        { q: "What did Abdur-Rahman do for the caliphate?", a: "Stepped aside to help choose", wrong: ["Took it by force", "Left Madinah", "Refused to help"], why: "I am not going to compete with you in this matter." },
-        { q: "How long did he consult the people?", a: "Three nights", wrong: ["One hour", "A month", "A year"], why: "He hardly slept for three nights." },
-        { q: "Who became caliph after Umar?", a: "Uthman", wrong: ["Ali", "Abdur-Rahman", "Talhah"], why: "The people gave the pledge to Uthman." }
+        { q: "What did Abdur-Rahman say when he woke up?", a: "Allahu akbar", wrong: ["Subhan Allah", "Bring water", "Where am I"], why: "He woke up saying Allahu akbar." },
+        { q: "When he woke saying Allahu akbar, what did his household do?", a: "They said Allahu akbar too", wrong: ["They ran away", "They cried out", "They stayed silent"], why: "And the household said Allahu akbar." },
+        { q: "Abdur-Rahman was of those for whom Allah wrote what?", a: "Happiness and forgiveness", wrong: ["Wealth and power", "A long life", "Many wars"], source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فإنه من الذين كتب الله لهم السعادة والمغفرة"), why: "Written for happiness and forgiveness while still in their mothers' wombs." },
+        { q: "How long did Abdur-Rahman live after he fainted?", a: "One month", wrong: ["Ten years", "One day", "One year"], source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فعاش بعد ذلك شهرا"), why: "He lived a month after that." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Seventy-five years",
+      line: "Abdur-Rahman died in the year 32 and was buried in al-Baqi.",
+      facts: ["He lived seventy-five years", "Uthman was caliph then", "He was buried in Madinah"],
+      source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "وفاته في سنة اثنتين وثلاثين"),
+      difficulty: 2,
+      questions: [
+        { q: "In which year did Abdur-Rahman die?", a: "The year 32", wrong: ["The year 11", "The year 60", "The year 3"], why: "Al-Mada'ini and others: the year thirty-two." },
+        { q: "Where was Abdur-Rahman buried?", a: "Al-Baqi", wrong: ["Uhud", "Makkah", "Damascus"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "ودفن بالبقيع"), why: "Al-Mada'ini: he was buried in al-Baqi." },
+        { q: "How long did he live, says Ya'qub ibn al-Mughirah?", a: "Seventy-five years", wrong: ["Forty years", "Ninety-five years", "Sixty-three years"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "عاش خمسا وسبعين سنة"), why: "He lived seventy-five years." }
+      ]
+    },
+    {
+      slug: "its-pure-part",
+      title: "\"You caught its pure part\"",
+      line: "Ali said: go, Ibn Awf; you caught its pure part.",
+      facts: ["Ali said it the day he died", "He meant the best days of Islam", "He left before the muddy times came"],
+      source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "اذهب يا ابن عوف، فقد أدركت صفوها، وسبقت رنقها"),
+      difficulty: 4,
+      questions: [
+        { q: "Who said: go, Ibn Awf, you caught its pure part?", a: "Ali", wrong: ["Mu'awiyah", "Abu Hurayrah", "Khalid"], why: "Ibrahim's grandfather heard Ali say it the day he died." },
+        { q: "What did Abdur-Rahman go ahead of, said Ali?", a: "Its muddy part", wrong: ["Its first part", "Its prayer", "Its wealth"], why: "You went ahead before its muddy part." },
+        { q: "What does ar-ranq mean?", a: "Mud", wrong: ["Gold", "Rain", "Light"], why: "Adh-Dhahabi: ar-ranq means mud." }
+      ]
+    },
+    {
+      slug: "o-mountain",
+      title: "\"O mountain!\"",
+      line: "At his funeral Sa'd walked before the bier, crying: O mountain!",
+      facts: ["Sa'd ibn Abi Waqqas was his cousin", "They were both of Banu Zuhrah", "Both were of the ten in Paradise"],
+      source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "وهو بين يدي السرير، وهو يقول: واجبلاه"),
+      difficulty: 3,
+      questions: [
+        { q: "Who walked before his bier crying out?", a: "Sa'd ibn Abi Waqqas", wrong: ["Umar", "Bilal", "Abu Dharr"], why: "I saw Sa'd at the funeral, in front of the bier." },
+        { q: "What did Sa'd call him at the funeral?", a: "O mountain", wrong: ["O lion", "O sea", "O star"], why: "He was saying: O mountain!" },
+        { q: "Sa'd ibn Abi Waqqas was Abdur-Rahman's cousin.", tf: true, source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ابن عمه، وأقرب الجماعة إليه، سعد بن أبي وقاص"), why: "Adh-Dhahabi calls Sa'd his cousin, the closest of them to him." }
+      ]
+    },
+    {
+      slug: "a-garden-for-the-mothers",
+      title: "A garden for the Mothers",
+      line: "He left a garden for the Mothers of the Believers.",
+      facts: ["It was sold for four hundred thousand", "He did it to honour the Prophet's ﷺ wives", "His son Abu Salamah reported it"],
+      source: hadith("tirmidhi", "3750", "Abu Salamah", "Hasan (Al-Albani)", "Abu Salamah said: Abdur-Rahman ibn Awf left a garden for the Mothers of the Believers that was sold for four hundred thousand.", "left a garden for the Mothers of the Believers that was sold for four-hundred thousand"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abdur-Rahman leave for the Mothers of the Believers?", a: "A garden", wrong: ["A house", "A ship", "A herd of horses"], why: "He left a garden for the Mothers of the Believers." },
+        { q: "For how much was Abdur-Rahman's garden for the Mothers sold?", a: "Four hundred thousand", wrong: ["Four hundred", "Forty", "Four million"], why: "It was sold for four hundred thousand." },
+        { q: "Who reported the garden gift?", a: "His son Abu Salamah", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Umar"], why: "Narrated Abu Salamah, the son of Abdur-Rahman." }
+      ]
+    },
+    {
+      slug: "the-grateful-rich-man",
+      title: "The grateful rich man",
+      line: "Adh-Dhahabi called Abdur-Rahman the grateful rich man.",
+      facts: ["He left a thousand camels", "And three thousand sheep, and a hundred horses", "He farmed at al-Jurf"],
+      source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "قلت: هذا هو الغني الشاكر"),
+      difficulty: 3,
+      questions: [
+        { q: "How many camels did Abdur-Rahman leave?", a: "A thousand", wrong: ["Ten", "A hundred", "Ten thousand"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "خلف: ألف بعير، وثلاثة آلاف شاة، ومائة فرس"), why: "A thousand camels, three thousand sheep, a hundred horses." },
+        { q: "Where did Abdur-Rahman farm?", a: "Al-Jurf", wrong: ["Khaybar", "Ta'if", "Fadak"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "وكان يزرع بالجرف"), why: "Ibn Abd al-Barr: he farmed at al-Jurf." },
+        { q: "What did each of his wives receive after his death, says Anas?", a: "A hundred thousand", wrong: ["A hundred", "Nothing", "A thousand camels"], source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "قسم لكل امرأة من نسائه بعد موته مائة ألف"), why: "Anas: each of his wives was given a hundred thousand." },
+        { q: "Adh-Dhahabi says his wealth made him ungrateful.", tf: false, why: "He calls him the grateful rich man." }
       ]
     }
   ]
