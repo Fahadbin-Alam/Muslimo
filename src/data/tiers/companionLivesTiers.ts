@@ -36378,7 +36378,7 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     superHard: "Amr ibn Akhtab heard him ﷺ tell what had been and would be.",
     extreme: "The sermon from Fajr to sunset covered past and future events."
   },
-  // Batch 46: Utbah ibn Abd, Abdullah ibn Suhayl, Qudamah ibn Abdullah, al-Hirmas ibn Ziyad
+  // Batch 46: Utbah ibn Abd, Qudamah ibn Abdullah, al-Hirmas ibn Ziyad
   // Utbah ibn Abd as-Sulami. His life: Siyar A'lam an-Nubala 3/416-417, Abu Dawud 2542 and Ibn Majah 1604.
   "What was the kunya of Utbah ibn Abd as-Sulami?": {
     answer: "Abu al-Walid",
@@ -36484,56 +36484,6 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "The parent of three lost children may choose any gate of Paradise.",
     superHard: "In Utbah ibn Abd's hadith, the parent enters by the gate he wants.",
     extreme: "Any of the eight gates is open to that parent, as he wishes."
-  },
-  // Abdullah ibn Suhayl. His life: Siyar A'lam an-Nubala 1/193.
-  "Who was the father of Abdullah ibn Suhayl?": {
-    answer: "Suhayl ibn Amr",
-    harder: ["Siyar 1/193: Abdullah ibn Suhayl ibn Amr: who?", "Utbah ibn Rabi'ah", "Al-Walid ibn al-Mughirah", "Al-As ibn Wa'il"],
-    expert: ["Abu Jandal's brother Abdullah was the son of?", "Al-Harith ibn Hisham", "Hakim ibn Hizam", "Safwan ibn Umayyah"],
-    superHard: ["The orator of Quraysh was the father of?", "Ikrimah", "Khalid ibn al-Walid", "Amr ibn al-As"],
-    extreme: ["Abdullah ibn Suhayl's father, who made the truce?", "Abu Lahab", "Abu Talib", "Abu al-Bakhtari"]
-  },
-  "With whom did Abdullah ibn Suhayl go out to Badr?": {
-    answer: "His father",
-    harder: ["Siyar 1/193: kharaja ma'a abihi ila Badr: with whom?", "His brother", "His grandfather", "His master"],
-    expert: ["Abdullah ibn Suhayl marched to Badr in whose company?", "His mother", "His wife", "His son"],
-    superHard: ["Who rode with Abdullah ibn Suhayl toward Badr?", "Abu Jandal", "His cousin", "His teacher"],
-    extreme: ["Abdullah ibn Suhayl left Makkah for Badr beside?", "His neighbor", "His servant", "A stranger"]
-  },
-  "What was Abdullah ibn Suhayl hiding on the way to Badr?": {
-    answer: "His faith",
-    harder: ["Siyar 1/193: yaktumu imanahu: what?", "His fear", "His wound", "His age"],
-    expert: ["Abdullah ibn Suhayl marched with Quraysh while hiding?", "His bow", "His name", "His tent"],
-    superHard: ["What secret did Abdullah ibn Suhayl carry to Badr?", "A map", "Gold", "A poem"],
-    extreme: ["What did Abdullah keep from his father on the road to Badr?", "His horse", "His shield", "His food"]
-  },
-  "What did he do when the two armies met?": {
-    answer: "He moved over to the Muslims",
-    harder: ["Siyar 1/193: tahawwala ila al-Muslimin: what?", "He fell asleep", "He lost his horse", "He went to Abyssinia"],
-    expert: ["At Badr, once the armies faced each other, Abdullah?", "Stayed in the rear", "Turned to trade", "Hid behind a dune"],
-    superHard: ["When the battle began, which side did Abdullah join?", "Neither side", "Quraysh", "The scouts"],
-    extreme: ["Abdullah's choice at the meeting of the two armies?", "He guarded the baggage", "He fled", "He watched from afar"]
-  },
-  "Abdullah ibn Suhayl is counted among the people of Badr.": {
-    answer: "True",
-    harder: "Siyar 1/193: wa uddah badriyyan: true?",
-    expert: "Abdullah ibn Suhayl is counted a Badri.",
-    superHard: "Having fought with the Muslims, Abdullah ibn Suhayl is listed among Badr's men.",
-    extreme: "The son of Suhayl ibn Amr is one of the people of Badr."
-  },
-  "Where was Abdullah ibn Suhayl martyred?": {
-    answer: "Al-Yamamah",
-    harder: ["Siyar 1/193: ustushhida yawm al-Yamamah: where?", "Badr", "Hunayn", "Khaybar"],
-    expert: ["The battle where Abdullah ibn Suhayl fell?", "Al-Qadisiyyah", "Ajnadayn", "Nahawand"],
-    superHard: ["Abdullah ibn Suhayl died a martyr in which battle?", "Al-Khandaq", "Tabuk", "Dumat al-Jandal"],
-    extreme: ["Where did Abu Jandal's brother Abdullah fall as a martyr?", "Bi'r Ma'unah", "Ar-Raji", "Dhat as-Salasil"]
-  },
-  "How old was Abdullah ibn Suhayl when he was martyred?": {
-    answer: "Thirty-eight",
-    harder: ["Siyar 1/193: wa lahu thaman wa thalathun sanah: how old?", "Twenty-five", "Forty-five", "Seventy"],
-    expert: ["Abdullah ibn Suhayl's age at al-Yamamah?", "Eighteen", "Thirty", "Sixty"],
-    superHard: ["At al-Yamamah, Abdullah ibn Suhayl was how old?", "Twenty-two", "Forty", "Fifty-five"],
-    extreme: ["Abdullah ibn Suhayl's years when he fell?", "Nineteen", "Thirty-three", "Eighty"]
   },
   // Qudamah ibn Abdullah. His life: Siyar A'lam an-Nubala 3/451-452.
   "Which tribe was Qudamah ibn Abdullah from?": {
