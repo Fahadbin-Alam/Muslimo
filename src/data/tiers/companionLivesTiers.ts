@@ -22144,5 +22144,737 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "The first narrator adh-Dhahabi names for Uthman is Sa'id ibn al-Musayyib.",
     superHard: "Uthman ath-Thaqafi's narrators include Ibn al-Musayyib.",
     extreme: "Sa'id ibn al-Musayyib is among those who reported from Uthman ibn Abi al-As."
+  },
+  // Qays ibn Sa'd: his life start to finish
+  // Qays ibn Sa'd. His life in order: Siyar A'lam an-Nubala 3/102-112, Sahih al-Bukhari 1312, 2974, 7155 and Jami at-Tirmidhi 3581.
+  "Who was the father of Qays ibn Sa'd?": {
+    answer: "Sa'd ibn Ubadah",
+    harder: ["Siyar 3/102: Qays ibn Sa'd ibn ... ibn Dulaym: who?", "Sa'd ibn Mu'adh", "Sa'd ibn Abi Waqqas", "Sa'd ibn ar-Rabi'"],
+    expert: ["The chief of al-Khazraj whose son was Qays?", "Sa'd ibn Khaythamah", "Sa'd ibn Zurarah", "Sa'd ibn Malik"],
+    superHard: ["Abu Thabit, the father of Qays, is?", "Sa'd ibn Hunayf", "Sa'd ibn Ubayd", "Sa'd ibn Jubayr"],
+    extreme: ["Qays's father, who called people to eat from his fort?", "Ubadah ibn as-Samit", "Usayd ibn Hudayr", "Abu Talhah"]
+  },
+  "Which tribe of the Ansar did Qays lead?": {
+    answer: "Al-Khazraj",
+    harder: ["Siyar 3/102: sayyid ... wa ibn sayyidihim: which?", "Al-Aws", "Banu Thaqif", "Banu Hudhayl"],
+    expert: ["Qays and his father Sa'd were chiefs of?", "Banu Abd al-Ashhal", "Banu Zafar", "Banu Harithah"],
+    superHard: ["Banu Sa'idah, Qays's clan, belong to which tribe?", "Quraysh", "Ghatafan", "Juhaynah"],
+    extreme: ["Sayyid al-Khazraj: Qays led?", "Banu Aslam", "Banu Ghifar", "Banu Tamim"]
+  },
+  "What was the kunya adh-Dhahabi gives Qays first?": {
+    answer: "Abu Abdullah",
+    harder: ["Siyar 3/102: al-amir, al-mujahid, ...: kunya?", "Abu Hafs", "Abu Thabit", "Abu Muhammad"],
+    expert: ["Not Abu Thabit, which was his father's: Qays was?", "Abu Sa'd", "Abu Ubadah", "Abu Yahya"],
+    superHard: ["Before al-Waqidi's Abu Abd al-Malik, Qays was called?", "Abu Hamzah", "Abu Ishaq", "Abu Bakr"],
+    extreme: ["The first kunya named for the banner carrier Qays?", "Abu Ayyub", "Abu Usayd", "Abu Khalid"]
+  },
+  "Qays was a Companion, and his father was a Companion too.": {
+    answer: "True",
+    harder: "Siyar 3/102: sahib Rasul Allah ﷺ wa ibn sahibihi.",
+    expert: "Adh-Dhahabi calls Qays a Companion of the Messenger ﷺ and son of his Companion.",
+    superHard: "Both Qays and his father Sa'd ibn Ubadah were Companions.",
+    extreme: "Qays was the son of a man who also accompanied the Prophet ﷺ."
+  },
+  "What did Qays carry in some of the Prophet's ﷺ campaigns?": {
+    answer: "His banner",
+    harder: ["Siyar 3/103: kana sahib liwa' an-Nabi: what?", "His sword", "His water skin", "His shield"],
+    expert: ["Ibn al-Barqi says Qays held, in some campaigns?", "His bow", "His tent", "His saddle"],
+    superHard: ["Liwa' means Qays carried the Prophet's ﷺ?", "Spear", "Helmet", "Food bag"],
+    extreme: ["Sahib al-liwa': what was in Qays's hands?", "The Prophet's ﷺ armour", "The Prophet's ﷺ letters", "The Prophet's ﷺ ring"]
+  },
+  "Which land's conquest did Qays see, marking out a house there?": {
+    answer: "Egypt",
+    harder: ["Siyar 3/103: shahida fath ..., wakhtatta biha dara: which?", "Yemen", "Persia", "Armenia"],
+    expert: ["Ibn Yunus says Qays saw the opening of?", "Sham", "Al-Iraq", "Khurasan"],
+    superHard: ["Where did Qays mark out a house, says Ibn Yunus?", "Al-Basrah", "Makkah", "At-Ta'if"],
+    extreme: ["The land Qays helped open, beside his narrating there?", "Al-Andalus", "Sind", "Bahrain"]
+  },
+  "Bukhari calls Qays the one who used to carry what?": {
+    answer: "The flag of the Prophet ﷺ",
+    harder: ["Bukhari 2974: Qays, who used to carry ...: what?", "The Prophet's ﷺ sandals", "The Prophet's ﷺ ring", "The Prophet's ﷺ letters"],
+    expert: ["Tha'labah describes Qays as the carrier of?", "The Prophet's ﷺ water", "The Prophet's ﷺ bed", "The Prophet's ﷺ staff"],
+    superHard: ["Before his Hajj story, Qays is called the bearer of?", "The Prophet's ﷺ sword", "The Prophet's ﷺ shield", "The Prophet's ﷺ mount"],
+    extreme: ["What Qays carried, in Bukhari's chapter on banners?", "The Prophet's ﷺ zakat", "The Prophet's ﷺ seal", "The Prophet's ﷺ cloak"]
+  },
+  "Qays narrated hadith in al-Kufah, in Sham and in Egypt.": {
+    answer: "True",
+    harder: "Siyar 3/102: wa qad haddatha bil-Kufah, wash-Sham, wa Misr.",
+    expert: "Adh-Dhahabi names three lands where Qays narrated: al-Kufah, Sham and Egypt.",
+    superHard: "Qays taught hadith in al-Kufah, and also in Sham and Egypt.",
+    extreme: "Egypt was one of the places where Qays ibn Sa'd narrated."
+  },
+  "How does Amr ibn Dinar describe Qays's body?": {
+    answer: "Huge and heavy",
+    harder: ["Siyar 3/103: rajulan dakhman, jasiman: how?", "Short and thin", "Small and quick", "Of middle height"],
+    expert: ["Dakhm and jasim mean Qays was?", "Weak and pale", "Slim and short", "Bent and old"],
+    superHard: ["The man whose feet touched the ground on a donkey was?", "Light and small", "Thin and tall", "Lean and quick"],
+    extreme: ["Amr ibn Dinar's words for Qays's frame?", "Narrow and short", "Small and bony", "Slender and light"]
+  },
+  "What happened when Qays rode a donkey?": {
+    answer: "His feet drew lines on the ground",
+    harder: ["Siyar 3/103: idha rakiba himaran, khattat rijlahu al-ard: what?", "The donkey would not move", "He rode it sideways", "He held his feet up high"],
+    expert: ["Khattat rijlahu: on a donkey, Qays's feet?", "Hung in the air", "Rested on the saddle", "Were tied up"],
+    superHard: ["Riding a donkey showed how big Qays was, because?", "The donkey sat down", "He needed two donkeys", "He had to walk beside it"],
+    extreme: ["Amr ibn Dinar says that on a donkey, Qays?", "Rode only at night", "Always fell off", "Was carried by others"]
+  },
+  "What did Qays not have, says Amr ibn Dinar?": {
+    answer: "A beard",
+    harder: ["Siyar 3/103: laysat lahu ...: what?", "Sons", "A horse", "A house"],
+    expert: ["With his small head, Qays also had no?", "Turban", "Cloak", "Sandals"],
+    superHard: ["Laysat lahu lihyah: Qays lacked?", "Hair on his head", "A moustache only", "Eyebrows"],
+    extreme: ["Amr ibn Dinar's note on Qays's face?", "No eyes to see", "No teeth left", "No scar at all"]
+  },
+  "Qays had a large head and a thick beard.": {
+    answer: "False",
+    harder: "Siyar 3/103: Qays was kabir ar-ra's, with a long lihyah.",
+    expert: "Amr ibn Dinar says Qays's head was big and his beard was full.",
+    superHard: "Qays was known for a full beard and a large head.",
+    extreme: "On a donkey, Qays's thick beard reached the ground."
+  },
+  "How many years did Qays say he accompanied the Prophet ﷺ?": {
+    answer: "Ten years",
+    harder: ["Siyar 3/103: sahibtu an-Nabi ﷺ ... sinin: how many?", "Three years", "Six years", "Twenty years"],
+    expert: ["Ashr sinin: Qays's time with the Prophet ﷺ was?", "Five years", "Eight years", "Twelve years"],
+    superHard: ["From the Hijrah to the end, Qays was with him ﷺ?", "Two years", "Four years", "Fifteen years"],
+    extreme: ["Yarim Abu al-Ala reports Qays served him ﷺ for?", "Seven years", "Nine years", "Eleven years"]
+  },
+  "Anas says Qays was to the Prophet ﷺ like what?": {
+    answer: "A chief of police to an amir",
+    harder: ["Bukhari 7155: like a chief police officer to ...: what?", "A scribe to a king", "A judge to a city", "A guide to a caravan"],
+    expert: ["Sahib ash-shurtah min al-amir: Qays was?", "A cook to a host", "A poet to a tribe", "A teacher to a child"],
+    superHard: ["Anas compares Qays's place with the Prophet ﷺ to?", "A doorkeeper to a house", "A herdsman to a flock", "A tax man to a market"],
+    extreme: ["Qays's role beside the Prophet ﷺ, in Anas's words?", "A merchant to a caravan", "A trumpeter to an army", "A guest to a host"]
+  },
+  "Who spoke to the Prophet ﷺ to have Qays moved from his post?": {
+    answer: "His father",
+    harder: ["Siyar 3/103: fa-kallama ... an-Nabi ﷺ fi Qays: who?", "Abu Bakr", "Umar", "His mother"],
+    expert: ["Sa'd ibn Ubadah spoke about Qays, as his?", "Uncle", "Brother", "Neighbour"],
+    superHard: ["The man who asked that Qays be moved was his?", "Teacher", "Chief", "Cousin"],
+    extreme: ["Who feared Qays would rush ahead, and spoke for him?", "Anas", "His wife", "Ali"]
+  },
+  "Why was Qays moved from that post?": {
+    answer: "For fear he would rush ahead",
+    harder: ["Siyar 3/103: makhafata an yataqaddama ala shay': why?", "He was too young to serve", "He asked to go home", "He was sent to Yemen"],
+    expert: ["Yataqaddam ala shay': the worry was Qays would?", "Lose his wealth", "Fall ill", "Forget his prayers"],
+    superHard: ["Sa'd asked that Qays be moved, fearing he might?", "Leave al-Madinah", "Grow proud", "Spend too much"],
+    extreme: ["The reason the Prophet ﷺ moved Qays from his place?", "He made a mistake", "He was too tall", "Anas asked for it"]
+  },
+  "What was Qays doing when he wanted to make Hajj?": {
+    answer: "Combing his hair",
+    harder: ["Bukhari 2974: intended to perform Hajj, he ...: what?", "Shaving his head", "Washing his feet", "Cutting his nails"],
+    expert: ["Rajjala means Qays was?", "Dyeing his beard", "Putting on perfume", "Washing his clothes"],
+    superHard: ["Before ihram, the banner carrier was busy?", "Packing his bags", "Feeding his camels", "Writing his will"],
+    extreme: ["Tha'labah says that before Hajj, Qays was?", "Trimming his moustache", "Bathing in the river", "Sewing his ihram"]
+  },
+  "What did his servant do to the sacrificial animal?": {
+    answer: "Garlanded it",
+    harder: ["Siyar 3/104: fa-qama ghulam lahu, fa-...: what?", "Sold it", "Fed it", "Let it go"],
+    expert: ["Qallada hadyahu: the servant?", "Washed it", "Branded it", "Tied it up"],
+    superHard: ["Once the hady was garlanded, Qays's servant had?", "Brought it water", "Sheared it", "Counted it"],
+    extreme: ["The servant's act that made Qays enter ihram?", "He sacrificed it", "He rode it", "He hid it"]
+  },
+  "How much of his head had Qays combed when he entered ihram?": {
+    answer: "One side",
+    harder: ["Siyar 3/104: rajjala ahada shiqqay ra'sihi: how much?", "All of it", "None of it", "The back only"],
+    expert: ["Wa ma rajjala shiqqahu al-akhar: Qays had combed?", "Both sides", "The front only", "His beard only"],
+    superHard: ["Qays entered ihram with his hair combed on?", "The whole head", "No part at all", "The top only"],
+    extreme: ["What part of Qays's hair was left uncombed?", "None of it", "The front half", "Only his beard"]
+  },
+  "Qays finished combing his hair before he entered ihram.": {
+    answer: "False",
+    harder: "Siyar 3/104: Qays combed both sides, then the servant garlanded the hady.",
+    expert: "Qays waited until all his hair was combed before saying the talbiyah.",
+    superHard: "Bukhari 2974: Qays finished his combing, then intended Hajj.",
+    extreme: "Only after combing the other side did Qays enter ihram."
+  },
+  "What did the Prophet ﷺ put Qays in charge of?": {
+    answer: "The sadaqah",
+    harder: ["Siyar 3/104: ista'mala Qays ibn Sa'd ala ...: what?", "The masjid", "The army's horses", "The wells of al-Madinah"],
+    expert: ["Asim ibn Umar says Qays was made collector of?", "The war booty", "The jizyah of Najran", "The tax on markets"],
+    superHard: ["As-sadaqah: Qays was put over?", "The prisoners", "The guests", "The prayer call"],
+    extreme: ["Besides being like chief of police, Qays was put over?", "The treasury of Khaybar", "The dates of Fadak", "The camels of Hajj"]
+  },
+  "Who reported that Qays was put over the sadaqah?": {
+    answer: "Asim ibn Umar",
+    harder: ["Siyar 3/104: wa dhakara ... anna an-Nabi ﷺ ista'mala Qays: who?", "Amr ibn Dinar", "Ibn Sirin", "Hisham ibn Urwah"],
+    expert: ["Asim, son of Umar ibn Qatadah, is?", "Abu Salih", "Ma'bad ibn Khalid", "Tha'labah ibn Abi Malik"],
+    superHard: ["The report of Qays over the sadaqah comes from?", "Az-Zuhri", "Yahya ibn Sa'id", "Anas ibn Malik"],
+    extreme: ["Who mentioned Qays's work on the sadaqah?", "Ibn Uyaynah", "Mis'ar", "Al-Waqidi"]
+  },
+  "Abu Ammar al-Hamdani, Urwah and ash-Sha'bi narrated from whom?": {
+    answer: "Qays ibn Sa'd",
+    harder: ["Siyar 3/102: rawa anhu ... Urwah, wash-Sha'bi: from whom?", "Sa'd ibn Ubadah", "Fadalah ibn Ubayd", "Sahl ibn Sa'd"],
+    expert: ["Abdullah ibn Malik al-Jayshani narrated from?", "Sahl ibn Hunayf", "Sa'd ibn Mu'adh", "Usayd ibn Hudayr"],
+    superHard: ["Ash-Sha'bi narrated from the chief of al-Khazraj, who is?", "Abu Ayyub al-Ansari", "Ubayy ibn Ka'b", "Zayd ibn Thabit"],
+    extreme: ["Ibn Abi Layla and ash-Sha'bi heard hadith from the son of Sa'd ibn Ubadah?", "Sa'id ibn Sa'd", "Ishaq ibn Sa'd", "Sharahil ibn Sa'd"]
+  },
+  "Adh-Dhahabi says Qays has a number of hadith.": {
+    answer: "True",
+    harder: "Siyar 3/102: lahu iddat ahadith.",
+    expert: "Qays ibn Sa'd narrated several hadith, says adh-Dhahabi.",
+    superHard: "Iddat ahadith: Qays has a number of hadith.",
+    extreme: "Adh-Dhahabi notes that hadith are reported from Qays."
+  },
+  "What did Qays do when his food ran out on a journey?": {
+    answer: "He borrowed to feed them",
+    harder: ["Siyar 3/106: idha nafida ma ma'ahu ...: what?", "He went home", "He fasted with them", "He sold his horse"],
+    expert: ["Tadayyana means that when food ran out, Qays?", "Asked his father to come", "Stopped feeding them", "Hunted for food"],
+    superHard: ["Malik says that on journeys with him ﷺ, when Qays had no more, he?", "Sent them to others", "Ate alone", "Waited for Madinah"],
+    extreme: ["How did Qays keep feeding people when his own food was gone?", "He took from the booty", "He begged in the market", "He sold his sword"]
+  },
+  "What did Qays call out every day on his journeys?": {
+    answer: "Come to the meat and the tharid",
+    harder: ["Siyar 3/106: halummu ila al-lahm wath-tharid: what?", "Come to the water", "Come and pray", "Come and trade"],
+    expert: ["Every day on the road, Qays's call was?", "Come to the dates", "Come to the milk", "Come to the fire"],
+    superHard: ["Al-lahm wath-tharid: Qays invited people to?", "Bread and salt", "Barley and water", "Honey and cheese"],
+    extreme: ["Yahya ibn Sa'id reports Qays's daily call: come to?", "The fresh fruit", "The new well", "The shade"]
+  },
+  "From where did his father Sa'd call people to eat?": {
+    answer: "From his fort",
+    harder: ["Siyar 3/106: kana Sa'd yunadi ala ...: where?", "From the masjid", "From the market", "From a hill"],
+    expert: ["Atamihi means Sa'd called from his?", "Roof", "Garden", "Door"],
+    superHard: ["Ibn Sirin says Sa'd called people to fat and meat from?", "His tent", "A tree", "The well"],
+    extreme: ["Sa'd ibn Ubadah's call to eat was made from?", "His camel", "The road", "The valley"]
+  },
+  "Ibn Sirin saw Qays call people to eat just as his father did.": {
+    answer: "True",
+    harder: "Siyar 3/106: thumma adraktu ibnahu mithla dhalik.",
+    expert: "Ibn Sirin says Qays did the same as Sa'd in calling people to food.",
+    superHard: "Like his father before him, Qays called people to come and eat, says Ibn Sirin.",
+    extreme: "Ibn Sirin lived to see Sa'd's son keep his father's custom of calling people to eat."
+  },
+  "How much did Qays lend after selling his land?": {
+    answer: "Forty thousand",
+    harder: ["Siyar 3/107: fa-aqrada ... alfan: how much?", "Ten thousand", "Ninety thousand", "A hundred thousand"],
+    expert: ["Of the ninety thousand, Qays lent?", "Fifty thousand", "Thirty thousand", "Twenty thousand"],
+    superHard: ["Arba'in alfan: the loans came to?", "Four thousand", "Fourteen thousand", "Four hundred"],
+    extreme: ["The part Qays lent, before giving the rest as gifts?", "Eighty thousand", "Sixty thousand", "Seventy thousand"]
+  },
+  "Why did so few people visit Qays in his illness?": {
+    answer: "Because they owed him",
+    harder: ["Siyar 3/107: qalat: lid-dayn: why?", "He lived far away", "It was Ramadan", "He forbade visits"],
+    expert: ["Lid-dayn: few came because?", "He was angry", "They were at war", "It was too hot"],
+    superHard: ["His wife explained the few visitors by?", "His illness was catching", "The road was closed", "His enemies"],
+    extreme: ["The debtors stayed away from Qays because?", "He had insulted them", "They had travelled", "He was asleep"]
+  },
+  "Whose sister was Qaribah, the wife of Qays?": {
+    answer: "Abu Bakr as-Siddiq",
+    harder: ["Siyar 3/107: Qaribah, ukht ...: whose?", "Umar", "Ali", "Uthman"],
+    expert: ["Qaribah, who explained the debt to Qays, was sister of?", "Talhah", "Az-Zubayr", "Abu Ubaydah"],
+    superHard: ["Ukht as-Siddiq: Qays's wife was the sister of?", "Bilal", "Abu Hurayrah", "Mu'adh"],
+    extreme: ["Qays married into the family of?", "Umar ibn al-Khattab", "Sa'd ibn Abi Waqqas", "Abd ar-Rahman ibn Awf"]
+  },
+  "What did Qays ask Allah for after freeing the debtors?": {
+    answer: "Wealth and good deeds",
+    harder: ["Siyar 3/107: Allahumma urzuqni malan wa fa'alan: what?", "A long life", "Many sons", "A big house"],
+    expert: ["Mal and fa'al: Qays asked for?", "Health and rest", "Knowledge and fame", "Land and horses"],
+    superHard: ["Since good deeds need wealth, Qays prayed for?", "Patience and silence", "A good wife", "Victory in war"],
+    extreme: ["The dua Qays made when he sent back the notes?", "Forgiveness for the debtors", "Return of his money", "Fewer visitors"]
+  },
+  "Where did Sa'd ibn Ubadah go and die after dividing his wealth?": {
+    answer: "Sham",
+    harder: ["Siyar 3/107: wa kharaja ila ..., fa-mat: where?", "Egypt", "Yemen", "Al-Iraq"],
+    expert: ["Sa'd left his children and went to die in?", "Makkah", "At-Ta'if", "Bahrain"],
+    superHard: ["Abu Salih says Sa'd divided his wealth, then went out to?", "Khaybar", "Najd", "Al-Basrah"],
+    extreme: ["The land where Qays's father died?", "Persia", "Abyssinia", "Oman"]
+  },
+  "Who asked Qays to give something back to the new child?": {
+    answer: "Abu Bakr and Umar",
+    harder: ["Siyar 3/107: fa-ja'a ... ila ibnihi Qays: who?", "Uthman and Ali", "Talhah and az-Zubayr", "His mother and aunt"],
+    expert: ["The two who said: we think you should give back to this one?", "Sa'd and Sa'id", "Abu Ubaydah and Mu'adh", "Anas and Jabir"],
+    superHard: ["Who came to Qays about the child born after Sa'd?", "The judges of al-Madinah", "His brothers", "The Ansar elders"],
+    extreme: ["The first two khalifahs came to Qays: who?", "Ali and al-Hasan", "Uthman and Mu'awiyah", "Umar and Uthman"]
+  },
+  "What did Qays do with his own share?": {
+    answer: "Gave it to the child",
+    harder: ["Siyar 3/107: wa lakin nasibi lahu: what?", "Gave it to the poor", "Kept it all", "Split it with Abu Bakr"],
+    expert: ["Nasibi lahu: Qays's share went to?", "His mother", "His wife", "The bayt al-mal"],
+    superHard: ["Without changing Sa'd's division, Qays?", "Sold the land", "Made it a waqf", "Gave it to Abu Bakr"],
+    extreme: ["Qays's answer to Abu Bakr and Umar about the new brother?", "Took a share from each brother", "Asked a judge", "Refused to give anything"]
+  },
+  "Qays undid his father's division of the wealth.": {
+    answer: "False",
+    harder: "Siyar 3/107: Qays agreed to change what Sa'd had done.",
+    expert: "Abu Bakr and Umar made Qays redivide all of Sa'd's wealth.",
+    superHard: "Qays split Sa'd's wealth again so the new child had a share.",
+    extreme: "Qays said: I will change what Sa'd did for this child."
+  },
+  "Which finger did Qays keep raising?": {
+    answer: "His index finger",
+    harder: ["Siyar 3/107: rafi'an isba'ahu al-musabbihah: which?", "His thumb", "His little finger", "His ring finger"],
+    expert: ["Al-musabbihah is?", "The middle finger", "The thumb", "The little finger"],
+    superHard: ["Ma'bad says Qays kept lifting?", "Both his hands", "His right palm", "His fist"],
+    extreme: ["The finger of tasbih Qays raised is?", "The ring finger", "The middle finger", "The thumb"]
+  },
+  "Why did Qays keep raising his finger?": {
+    answer: "He was making dua",
+    harder: ["Siyar 3/107: rafi'an isba'ahu ... ya'ni: why?", "He was counting money", "He was giving orders", "He was pointing the way"],
+    expert: ["Ya'ni yad'u: Qays's raised finger meant?", "He was warning", "He was voting", "He was teaching numbers"],
+    superHard: ["Ma'bad ibn Khalid explains Qays's raised finger as?", "Asking for silence", "Calling his servant", "Counting the guests"],
+    extreme: ["What was Qays doing whenever his finger was up?", "Reading a letter", "Giving a ruling", "Saying farewell"]
+  },
+  "Who described Qays raising his finger?": {
+    answer: "Ma'bad ibn Khalid",
+    harder: ["Siyar 3/107: Mis'ar an ...: who?", "Amr ibn Dinar", "Ibn Sirin", "Abu Salih"],
+    expert: ["The Kufan who saw Qays raise his finger in dua?", "Hisham ibn Urwah", "Yahya ibn Sa'id", "Asim ibn Umar"],
+    superHard: ["Mis'ar reports Qays's finger from?", "Tha'labah ibn Abi Malik", "Az-Zuhri", "Anas"],
+    extreme: ["Who is the source for Qays's raised finger?", "Ibn Uyaynah", "Abu Ammar", "Ash-Sha'bi"]
+  },
+  "Qays rarely made dua with his finger.": {
+    answer: "False",
+    harder: "Siyar 3/107: Qays raised his finger in dua only once a year.",
+    expert: "Ma'bad says Qays hardly ever raised his finger.",
+    superHard: "Qays never raised his index finger in dua.",
+    extreme: "Raising his finger in dua was rare for Qays."
+  },
+  "What held Qays back from plotting a great plot?": {
+    answer: "Islam",
+    harder: ["Siyar 3/108: lawla ..., la-makartu makran: what?", "His father", "His age", "His poverty"],
+    expert: ["Qays said: were it not for this, the Arabs could not bear my plot. What?", "His wife", "His sickness", "His tribe"],
+    superHard: ["Ibn Uyaynah reports from Amr that Qays was held back by?", "Fear of Mu'awiyah", "His friends", "Lack of money"],
+    extreme: ["What stopped the shrewd Qays from cunning?", "The law of the tribe", "His old age", "The Romans"]
+  },
+  "Among whom did people count Qays, says az-Zuhri?": {
+    answer: "The shrewdest of the Arabs",
+    harder: ["Siyar 3/108: kanu ya'udduna Qaysan min ...: whom?", "The poets of the Arabs", "The fastest riders", "The best archers"],
+    expert: ["Duhat al-Arab: Qays was among the Arabs'?", "Strongest wrestlers", "Best singers", "Richest men"],
+    superHard: ["Az-Zuhri placed Qays among the Arabs'?", "Bravest swimmers", "Oldest men", "Finest scribes"],
+    extreme: ["For his cleverness, Qays was counted among?", "The judges of Egypt", "The kings of Yemen", "The chiefs of Thaqif"]
+  },
+  "What else does az-Zuhri say Qays was a man of?": {
+    answer: "Sound opinion",
+    harder: ["Siyar 3/108: wa kana min dhawi ...: what?", "Few words", "Great wealth", "Many travels"],
+    expert: ["Dhawi ar-ra'y: Qays had?", "A quick temper", "A soft voice", "A long beard"],
+    superHard: ["Besides shrewdness, az-Zuhri gives Qays?", "A love of poetry", "A big family", "A fine horse"],
+    extreme: ["Qays was known for?", "Fine handwriting", "Archery", "Singing"]
+  },
+  "Qays said that without Islam, he could have outwitted the Arabs.": {
+    answer: "True",
+    harder: "Siyar 3/108: lawla al-Islam, la-makartu makran la tutiquhu al-Arab.",
+    expert: "Ibn Uyaynah reports from Amr that Qays said Islam alone kept him from such cunning.",
+    superHard: "Qays said that, were it not for Islam, his plot would be too much for the Arabs.",
+    extreme: "Only his Islam held Qays back from a plot the Arabs could not bear."
+  },
+  "Where were Qays and Sahl ibn Hunayf sitting?": {
+    answer: "Al-Qadisiyyah",
+    harder: ["Bukhari 1312: were sitting in the city of ...: where?", "Al-Madinah", "Damascus", "Al-Basrah"],
+    expert: ["The Iraqi town where the funeral passed Qays and Sahl?", "Al-Kufah", "Al-Hirah", "Al-Mada'in"],
+    superHard: ["Sahl and Qays stood for a funeral in?", "Makkah", "Egypt", "Hims"],
+    extreme: ["Ibn Abi Layla places Qays and Sahl, sitting, in?", "At-Ta'if", "Wasit", "Al-Anbar"]
+  },
+  "Who sat with Qays when the funeral passed?": {
+    answer: "Sahl ibn Hunayf",
+    harder: ["Bukhari 1312: ... and Qays ibn Sa'd were sitting: who?", "Sahl ibn Sa'd", "Abu Ayyub", "Anas ibn Malik"],
+    expert: ["The Awsi Companion who stood with Qays for the bier?", "Usayd ibn Hudayr", "Abbad ibn Bishr", "Fadalah ibn Ubayd"],
+    superHard: ["Qays's companion at al-Qadisiyyah?", "Sa'd ibn Abi Waqqas", "Jarir ibn Abdullah", "Salman"],
+    extreme: ["In Bukhari 1312, who stood up together with Qays?", "Abu Musa", "Al-Bara", "Ibn Umar"]
+  },
+  "Whose bier passed the Prophet ﷺ when he stood up?": {
+    answer: "A Jew's",
+    harder: ["Bukhari 1312: it was the coffin of ...: whose?", "A Companion's", "A child's", "A king's"],
+    expert: ["He ﷺ asked: is it not a soul? The bier was?", "A Muslim woman's", "A martyr's", "A slave's"],
+    superHard: ["The dead man in the story the two told was?", "A Persian's", "A Christian monk's", "A Bedouin's"],
+    extreme: ["For whose funeral did he ﷺ stand, teaching Qays to stand?", "An Ansari's", "A Qurashi's", "A Roman's"]
+  },
+  "Qays and Sahl stayed seated because the dead man was not Muslim.": {
+    answer: "False",
+    harder: "Bukhari 1312: Qays and Sahl did not stand for the funeral of a non-Muslim.",
+    expert: "At al-Qadisiyyah, Qays and Sahl remained sitting when the bier passed.",
+    superHard: "Told the dead man was of the land, Qays and Sahl kept their seats.",
+    extreme: "Qays and Sahl refused to stand for a bier of the people of the land."
+  },
+  "Who offered Qays to serve the Prophet ﷺ?": {
+    answer: "His father",
+    harder: ["Tirmidhi 3581: Qays said: my ... offered me to serve him: who?", "His mother", "Abu Bakr", "Anas"],
+    expert: ["Sa'd ibn Ubadah offered Qays, his?", "Brother", "Nephew", "Servant"],
+    superHard: ["Who brought Qays to serve, as Anas's mother brought Anas?", "His uncle", "His tribe", "His teacher"],
+    extreme: ["Qays came to serve him ﷺ through?", "Umar", "Abu Talhah", "Usayd"]
+  },
+  "What had Qays just done when he ﷺ passed by?": {
+    answer: "Prayed",
+    harder: ["Tirmidhi 3581: and I had just performed ...: what?", "Eaten", "Slept", "Ridden"],
+    expert: ["Qays had just finished his?", "Meal", "Wudu only", "Journey"],
+    superHard: ["The Prophet ﷺ found Qays after his?", "Fast", "Trade", "Bath"],
+    extreme: ["When he ﷺ nudged him, Qays had just?", "Woken up", "Come from the market", "Fed the camels"]
+  },
+  "What did he ﷺ call la hawla wa la quwwata illa billah?": {
+    answer: "A gate of Paradise",
+    harder: ["Tirmidhi 3581: shall I not direct you to ... ?: what?", "A key of wealth", "A cure for fever", "A shield in battle"],
+    expert: ["La hawla wa la quwwata illa billah, says he ﷺ to Qays, is?", "A light in the grave", "A tree in Paradise", "A river of Paradise"],
+    superHard: ["Babun min abwab al-jannah: the words are?", "A cloud of mercy", "A rope to Allah", "A treasure on earth"],
+    extreme: ["What did he ﷺ show Qays after nudging him?", "A way to the Kawthar", "A door of wealth", "A road to Makkah"]
+  },
+  "The Prophet ﷺ nudged Qays with his foot to teach him.": {
+    answer: "True",
+    harder: "Tirmidhi 3581: he ﷺ poked me with his foot and said: shall I not direct you?",
+    expert: "After Qays prayed, he ﷺ nudged him with his foot and taught him a gate of Paradise.",
+    superHard: "Qays says the Prophet ﷺ touched him with his foot before teaching him.",
+    extreme: "With a nudge of his foot, he ﷺ got Qays's attention to teach him."
+  },
+  "When did Qays ibn Sa'd die?": {
+    answer: "At the end of Mu'awiyah's caliphate",
+    harder: ["Siyar 3/112: tuwuffiya Qays fi akhir khilafat ...: when?", "In the days of Abu Bakr", "In the days of Umar", "After Yazid"],
+    expert: ["Fi akhir khilafat Mu'awiyah: Qays died?", "In the first year of Uthman", "At the start of Mu'awiyah's rule", "In Ali's first year"],
+    superHard: ["Al-Waqidi places Qays's death?", "With his father in Sham", "In the year of the Conquest", "After Abd al-Malik"],
+    extreme: ["Qays's death came?", "In the days of Umar ibn Abd al-Aziz", "Before the Prophet ﷺ", "In the plague of Amwas"]
+  },
+  "Who said Qays died at the end of Mu'awiyah's caliphate?": {
+    answer: "Al-Waqidi and others",
+    harder: ["Siyar 3/112: qala ..., wa ghayruhu: who?", "Ibn Sirin alone", "Amr ibn Dinar", "Abu Salih"],
+    expert: ["The historian named first for Qays's death?", "Az-Zuhri alone", "Yahya ibn Sa'id", "Mis'ar"],
+    superHard: ["Wa ghayruhu: the date comes from?", "Ibn Uyaynah only", "Hisham ibn Urwah only", "Anas only"],
+    extreme: ["Who gives the end of Mu'awiyah's rule for Qays?", "Asim ibn Umar only", "Ma'bad only", "Tha'labah only"]
+  },
+  "What other kunya did al-Waqidi give Qays?": {
+    answer: "Abu Abd al-Malik",
+    harder: ["Siyar 3/102: qala al-Waqidi: kunyatuhu ...: what?", "Abu Thabit", "Abu Sa'd", "Abu Ubadah"],
+    expert: ["Besides Abu Abdullah, Qays was called?", "Abu Khalid", "Abu Hamzah", "Abu Umar"],
+    superHard: ["Al-Waqidi's kunya for the son of Sa'd ibn Ubadah?", "Abu Dulaym", "Abu al-Hasan", "Abu Zayd"],
+    extreme: ["Which kunya does al-Waqidi alone give Qays?", "Abu Muhammad", "Abu Yahya", "Abu Ishaq"]
+  },
+  "Qays died early, in the caliphate of Abu Bakr.": {
+    answer: "False",
+    harder: "Siyar 3/112: Qays died in the days of Abu Bakr as-Siddiq.",
+    expert: "Al-Waqidi says Qays died before Umar became khalifah.",
+    superHard: "Qays ibn Sa'd was among the first Companions to die, under Abu Bakr.",
+    extreme: "Qays died in the first caliphate, soon after the Prophet ﷺ."
+  },
+  // Fadalah ibn Ubayd: his life start to finish
+  // Fadalah ibn Ubayd. His life in order: Siyar A'lam an-Nubala 3/113-117, Sahih Muslim 968 and 1591, Jami at-Tirmidhi 2349 and Sunan Abi Dawud 428.
+  "Which tribe of the Ansar was Fadalah ibn Ubayd from?": {
+    answer: "Al-Aws",
+    harder: ["Siyar 3/114: Abu Muhammad al-Ansari, al-...: which?", "Al-Khazraj", "Banu Najjar", "Banu Sa'idah"],
+    expert: ["Al-Awsi means Fadalah was of?", "Banu Salimah", "Banu Zurayq", "Banu Mazin"],
+    superHard: ["Fadalah, unlike Qays ibn Sa'd of al-Khazraj, was of?", "Banu Thaqif", "Banu Kinanah", "Banu Juhaynah"],
+    extreme: ["The Ansari tribe of Sa'd ibn Mu'adh, also Fadalah's?", "Banu Tamim", "Banu Asad", "Banu Hilal"]
+  },
+  "What was Fadalah's kunya?": {
+    answer: "Abu Muhammad",
+    harder: ["Siyar 3/114: al-faqih, ... al-Ansari: kunya?", "Abu Abdullah", "Abu Sa'id", "Abu Hamzah"],
+    expert: ["The judge of Damascus was called?", "Abu Ubayd", "Abu Nafidh", "Abu Qays"],
+    superHard: ["Fadalah's kunya, like Jubayr ibn Mut'im's?", "Abu Bakr", "Abu Hafs", "Abu Yahya"],
+    extreme: ["Adh-Dhahabi calls Fadalah the judge, the jurist?", "Abu al-Hasan", "Abu Thabit", "Abu Ishaq"]
+  },
+  "Which pledge was Fadalah one of the people of?": {
+    answer: "The Pledge of Ridwan",
+    harder: ["Siyar 3/114: min ahl bay'at ...: which?", "The first Aqabah", "The second Aqabah", "The pledge of women"],
+    expert: ["The pledge under the Tree at al-Hudaybiyah, Fadalah's?", "The Pledge of the Ansar", "The pledge of Mina", "The pledge at Badr"],
+    superHard: ["Bay'at ar-Ridwan: Fadalah pledged at?", "Makkah's Conquest", "Hunayn", "Tabuk"],
+    extreme: ["Which pledge makes Fadalah a man of the Tree?", "The Hilf al-Fudul", "The Treaty of Madinah", "The pledge at Uhud"]
+  },
+  "Fadalah narrated from Umar and from Abu ad-Darda.": {
+    answer: "True",
+    harder: "Siyar 3/114: wa lahu an Umar, wa an Abi ad-Darda.",
+    expert: "Adh-Dhahabi lists Umar and Abu ad-Darda among those Fadalah narrated from.",
+    superHard: "Besides the Prophet ﷺ, Fadalah reported from Umar and Abu ad-Darda.",
+    extreme: "Abu ad-Darda, the judge before him, is one Fadalah narrated from."
+  },
+  "Which two battles does al-Waqidi name first for Fadalah?": {
+    answer: "Uhud and al-Khandaq",
+    harder: ["Siyar 3/114: shahida Fadalah ... wal-mashahid kullaha: which?", "Badr and Uhud", "Khaybar and Hunayn", "Mu'tah and Tabuk"],
+    expert: ["Before every other battle, al-Waqidi names for Fadalah?", "Badr and al-Khandaq", "Tabuk and Hunayn", "Mu'tah and Khaybar"],
+    superHard: ["The battle of the mountain and the battle of the trench?", "Hunayn and at-Ta'if", "Badr and Khaybar", "Tabuk and Mu'tah"],
+    extreme: ["Al-Waqidi's first two for Fadalah, before the rest?", "Al-Ahzab and Badr", "Dhat ar-Riqa' and Tabuk", "Banu Qurayzah and Badr"]
+  },
+  "Where did Fadalah settle after the Prophet ﷺ?": {
+    answer: "Sham",
+    harder: ["Siyar 3/114: thumma kharaja ila ..., fa-sakanaha: where?", "Egypt", "Al-Kufah", "Yemen"],
+    expert: ["Fadalah went out and lived, and judged, in?", "Al-Basrah", "Makkah", "Bahrain"],
+    superHard: ["The land where Fadalah was a qadi, says al-Waqidi?", "Al-Yamamah", "Khurasan", "Oman"],
+    extreme: ["Damascus, where Fadalah judged, is in?", "Al-Iraq", "Persia", "Al-Hijaz"]
+  },
+  "Which conquest does Ibn Yunus say Fadalah saw?": {
+    answer: "Egypt",
+    harder: ["Siyar 3/114: shahida fath ...: which?", "Persia", "Al-Andalus", "Sind"],
+    expert: ["Ibn Yunus, historian of Egypt, puts Fadalah at the opening of?", "Sind", "Sicily", "Nubia"],
+    superHard: ["Fadalah judged and ran the sea of the land he saw opened?", "Armenia", "Jurjan", "Barqah"],
+    extreme: ["Abu Khirash and al-Haytham narrated from Fadalah in?", "Al-Mada'in", "Tustar", "Isfahan"]
+  },
+  "Besides judging in Egypt, Fadalah was put in charge of the sea.": {
+    answer: "True",
+    harder: "Siyar 3/114: wa waliya biha al-qada' wal-bahr li-Mu'awiyah.",
+    expert: "Ibn Yunus says Fadalah was over judging and the sea in Egypt.",
+    superHard: "Al-bahr: Fadalah was put in charge of the sea, says Ibn Yunus.",
+    extreme: "Fadalah had charge of both the courts and the sea in Egypt."
+  },
+  "Who said Fadalah was the youngest at the Pledge of Ridwan?": {
+    answer: "Sa'id ibn Abd al-Aziz",
+    harder: ["Siyar 3/114: qala ...: kana Fadalah asghar man shahida bay'at ar-Ridwan: who?", "Al-Waqidi", "Ibn Yunus", "Ibn Ma'in"],
+    expert: ["The Damascene scholar behind the youngest at Ridwan report?", "Al-Walid ibn Muslim", "Khalifah", "Al-Mada'ini"],
+    superHard: ["Adh-Dhahabi answers whose claim about Fadalah's age?", "Ibn Sa'd", "Az-Zuhri", "Ibn Ishaq"],
+    extreme: ["Who said asghar man shahida for Fadalah?", "Khalid ibn Yazid", "Ibrahim ibn Hisham", "Ibn Muhayriz"]
+  },
+  "Why does adh-Dhahabi doubt Fadalah was young at the Tree?": {
+    answer: "He may have fought at Uhud",
+    harder: ["Siyar 3/114: in thabata shuhuduhu ...: what?", "He had grown sons", "He was a judge then", "He came from Yemen"],
+    expert: ["Adh-Dhahabi's test for Fadalah's age is whether he was at?", "Badr", "The Conquest", "Tabuk"],
+    superHard: ["If he saw a battle years before Ridwan, Fadalah was not young. Which?", "Hunayn", "Khaybar", "Mu'tah"],
+    extreme: ["Adh-Dhahabi's reason: a man at an earlier battle, at?", "Al-Hudaybiyah", "At-Ta'if", "Dhat as-Salasil"]
+  },
+  "Which day does adh-Dhahabi call the day of the Tree?": {
+    answer: "The Pledge of Ridwan",
+    harder: ["Siyar 3/114: fa-ma kana yawm ash-shajarah saghiran: which day?", "The day of Badr", "The Conquest of Makkah", "The Farewell Hajj"],
+    expert: ["Yawm ash-shajarah is the day of?", "The battle of Uhud", "The Night Journey", "The Hijrah"],
+    superHard: ["The day of the Tree, at al-Hudaybiyah, is?", "The day of Hunayn", "The day of Arafah", "The day of al-Khandaq"],
+    extreme: ["Sa'id and adh-Dhahabi both speak of Fadalah at?", "The day of Khaybar", "The day of Tabuk", "The second Aqabah"]
+  },
+  "Adh-Dhahabi fully agrees that Fadalah was the youngest at Ridwan.": {
+    answer: "False",
+    harder: "Siyar 3/114: qultu: Fadalah was surely the youngest under the Tree.",
+    expert: "Adh-Dhahabi confirms Sa'id ibn Abd al-Aziz without any doubt.",
+    superHard: "Adh-Dhahabi says Uhud proves Fadalah was young at the Tree.",
+    extreme: "Adh-Dhahabi accepts that Fadalah was the youngest at the Pledge."
+  },
+  "Whom did Abu ad-Darda name to judge Damascus after him?": {
+    answer: "Fadalah ibn Ubayd",
+    harder: ["Siyar 3/115: man tara lil-amr ba'dak? qala: ...: who?", "Abdullah ibn Muhayriz", "Mu'adh ibn Jabal", "Ubadah ibn as-Samit"],
+    expert: ["The man Abu ad-Darda chose for the court, on his deathbed?", "Shaddad ibn Aws", "Abu Umamah", "Wathilah"],
+    superHard: ["Who followed Abu ad-Darda as judge of Damascus?", "Abu Muslim al-Khawlani", "Ka'b al-Ahbar", "Jubayr ibn Nufayr"],
+    extreme: ["Asked: whom do you see after you?, Abu ad-Darda named?", "Amr ibn al-As", "Habib ibn Maslamah", "Mu'awiyah ibn Hudayj"]
+  },
+  "What did Fadalah do when made judge?": {
+    answer: "He asked to be excused",
+    harder: ["Siyar 3/115: fasta'fa minhu: what?", "He thanked and began", "He gave it to his son", "He left for Egypt"],
+    expert: ["Ista'fa means Fadalah?", "Accepted gladly", "Asked for pay", "Asked for a helper"],
+    superHard: ["Offered the court of Damascus, Fadalah?", "Took it at once", "Asked for a year", "Named another"],
+    extreme: ["Fadalah's first answer to the post of qadi?", "He wept and agreed", "He set terms", "He went to Hajj"]
+  },
+  "Mu'awiyah said he made Fadalah judge to shield himself from?": {
+    answer: "The Fire",
+    harder: ["Siyar 3/115: istatartu bika min ...: what?", "The people's blame", "The Romans", "Hunger"],
+    expert: ["Mu'awiyah told Fadalah: shield yourself, as I do, from?", "Your enemies", "Bad judges", "Poverty"],
+    superHard: ["An-nar: Mu'awiyah meant Fadalah's fairness would save him from?", "Rebels", "The plague", "Debt"],
+    extreme: ["What did Mu'awiyah tell Fadalah to shield himself from, as he could?", "His family", "The crowds", "The sun"]
+  },
+  "Mu'awiyah said he gave Fadalah the post as a favour.": {
+    answer: "False",
+    harder: "Siyar 3/115: Mu'awiyah said: I gave it to you out of favour.",
+    expert: "Mu'awiyah told Fadalah the judgeship was a gift to please him.",
+    superHard: "Mu'awiyah said he chose Fadalah to favour his old friend.",
+    extreme: "Mu'awiyah gave the court to Fadalah as a reward for him."
+  },
+  "What reward did the owner promise for his lost money?": {
+    answer: "Twenty dinars",
+    harder: ["Siyar 3/116: man wajadaha fa-lahu ... dinaran: how much?", "Ten dinars", "Half of it", "A camel"],
+    expert: ["Ishrun dinaran: the finder was promised?", "Five dinars", "Thirty dinars", "Fifty dinars"],
+    superHard: ["The man who dropped a hundred offered the finder?", "Forty dinars", "Twelve dinars", "Fifteen dinars"],
+    extreme: ["The prize the owner called out for his dinars?", "A hundred dirhams", "A horse", "A slave"]
+  },
+  "How much did the owner then claim he had lost?": {
+    answer: "A hundred and twenty dinars",
+    harder: ["Siyar 3/116: kana mali ishrin wa mi'at dinar: how much?", "Eighty dinars", "Two hundred dinars", "A hundred dirhams"],
+    expert: ["To avoid paying, the owner said his money was?", "A hundred and fifty", "Ninety dinars", "Two hundred and twenty"],
+    superHard: ["The owner's new figure, twenty more than was found?", "A hundred and ten", "A hundred and thirty", "Eighty"],
+    extreme: ["Ishrin wa mi'ah: the owner now claimed?", "A hundred and two", "Twelve hundred", "Two hundred and ten"]
+  },
+  "What did Fadalah tell the finder to do?": {
+    answer: "Keep it until its owner comes",
+    harder: ["Siyar 3/116: fahbisha wa la tu'tihi: what?", "Give it all back", "Split it in two", "Give it to the poor"],
+    expert: ["Hatta yaji' sahibuhu: the finder should?", "Spend it", "Give it to the judge", "Bury it"],
+    superHard: ["Since the hundred was not the claimant's, Fadalah said?", "Give him eighty", "Take your twenty", "Give it to Mu'awiyah"],
+    extreme: ["Fadalah's ruling for the man who found the hundred?", "Hand it to the masjid", "Throw it away", "Send it to Madinah"]
+  },
+  "Fadalah took the owner's own words to judge against his claim.": {
+    answer: "True",
+    harder: "Siyar 3/116: the owner agreed his money was a hundred and twenty, so Fadalah said the hundred was not his.",
+    expert: "Fadalah asked the owner to confirm his own figure, then judged by it.",
+    superHard: "By the owner's own claim of a hundred and twenty, the hundred found could not be his.",
+    extreme: "Fadalah turned the owner's words about his loss into the ruling."
+  },
+  "What was dearer to Fadalah than the world?": {
+    answer: "Knowing a seed of his was accepted",
+    harder: ["Siyar 3/116: an a'lama anna Allah taqabbala minni mithqal habbah: what?", "A long life in Sham", "Judging with justice", "A son who knew Qur'an"],
+    expert: ["Mithqal habbah: Fadalah longed for?", "A mustard seed of gold", "Victory over Rome", "A house in Damascus"],
+    superHard: ["More than the world and all in it, Fadalah wanted?", "To see the Prophet ﷺ in a dream", "To die at sea", "To be a great reciter"],
+    extreme: ["What Fadalah weighed against the whole world?", "Being known by all", "Ruling Egypt", "Leading the army"]
+  },
+  "Which ayah did Fadalah recite for it?": {
+    answer: "Allah only accepts from those who fear Him",
+    harder: ["Siyar 3/116: innama yataqabbalu Allah min ...: which?", "Allah loves those who do good", "Allah is with the patient", "Allah forgives all sins"],
+    expert: ["Al-muttaqin: Fadalah's ayah says Allah accepts from?", "Allah loves the just", "Allah sees all you do", "Allah is near"],
+    superHard: ["Fadalah explained his fear with the ayah?", "Allah does not burden a soul", "Allah guides whom He wills", "Allah is Most Merciful"],
+    extreme: ["The words of Adam's son, recited by Fadalah?", "Allah is enough for us", "Allah is the Best Judge", "Allah knows and you do not"]
+  },
+  "In which surah is the ayah Fadalah recited?": {
+    answer: "Al-Ma'idah",
+    harder: ["Siyar 3/116: innama yataqabbalu Allah min al-muttaqin: which surah?", "Al-Baqarah", "Al-Anfal", "At-Tawbah"],
+    expert: ["The surah of the two sons of Adam, Fadalah's ayah?", "Al-A'raf", "Ta Ha", "Al-Isra"],
+    superHard: ["Surah 5, where Fadalah's ayah is?", "An-Nisa", "Al-An'am", "Ali Imran"],
+    extreme: ["The ayah 5:27 Fadalah recited is from?", "Al-Hujurat", "Al-Hadid", "Al-Hashr"]
+  },
+  "Fadalah was sure all his deeds were accepted.": {
+    answer: "False",
+    harder: "Siyar 3/116: Fadalah said he knew Allah had accepted all his deeds.",
+    expert: "Fadalah was certain every deed of his was accepted.",
+    superHard: "Fadalah did not worry about acceptance, sure of all he had done.",
+    extreme: "Fadalah said all his deeds outweighed the world, accepted."
+  },
+  "Who asked Fadalah: Advise me?": {
+    answer: "Ibn Muhayriz",
+    harder: ["Siyar 3/116: ... sami'a Fadalah: wa qultu lahu: awsini: who?", "Hanash as-San'ani", "Ali ibn Rabah", "Maysarah"],
+    expert: ["Abdullah ibn Muhayriz asked Fadalah for?", "His wealth", "A post", "A letter"],
+    superHard: ["Dawud ibn Muhajir reports Fadalah's advice from?", "Amr ibn Malik", "Abd ar-Rahman ibn Jubayr", "Al-Qasim"],
+    extreme: ["The Tabi'i who got Fadalah's advice on being unknown?", "Abu Idris", "Raja' ibn Haywah", "Makhul"]
+  },
+  "Fadalah's first advice: if you can, know and?": {
+    answer: "Not be known",
+    harder: ["Siyar 3/116: in istata'ta an ta'rifa wa la ...: what?", "Teach others", "Write it down", "Travel for it"],
+    expert: ["Wa la tu'raf: Fadalah meant stay?", "Silent always", "Poor always", "At home always"],
+    superHard: ["Know, but keep yourself?", "Rich", "Loud", "Feared"],
+    extreme: ["Fadalah's first quality: to know and?", "Be praised", "Be followed", "Be first"]
+  },
+  "If you can listen, what should you not do?": {
+    answer: "Speak",
+    harder: ["Siyar 3/116: an tasma'a wa la ...: what?", "Sleep", "Write", "Leave"],
+    expert: ["Tasma' wa la takallam: listen and do not?", "Laugh", "Ask", "Argue"],
+    superHard: ["Fadalah's second quality: hear, and?", "Weep", "Nod", "Repeat"],
+    extreme: ["What Fadalah said to hold back, after listening?", "Your hand", "Your gaze", "Your feet"]
+  },
+  "Fadalah was counted among the great reciters of the Qur'an.": {
+    answer: "True",
+    harder: "Siyar 3/116: qad udda Fadalah fi kibar al-qurra'.",
+    expert: "Adh-Dhahabi places Fadalah among the great Qur'an reciters.",
+    superHard: "Fadalah is counted with the senior readers of the Qur'an.",
+    extreme: "Among the kibar al-qurra' adh-Dhahabi names Fadalah."
+  },
+  "How much did Fadalah pay for the necklace at Khaybar?": {
+    answer: "Twelve dinars",
+    harder: ["Muslim 1591b: a necklace for ... dinars: how many?", "Five dinars", "Twenty dinars", "A hundred dirhams"],
+    expert: ["Ithna ashar dinaran: the price was?", "Ten dinars", "Fifteen dinars", "Eight dinars"],
+    superHard: ["The gold inside was worth more than?", "Twenty dinars", "Six dinars", "Thirty dinars"],
+    extreme: ["Fadalah's price for the gold and gem necklace?", "Two dinars", "Forty dinars", "Nine dinars"]
+  },
+  "What was the necklace made of?": {
+    answer: "Gold with gems",
+    harder: ["Muslim 1591b: it was made of ... studded with ...: what?", "Silver only", "Pearls only", "Copper and glass"],
+    expert: ["Kharaz and dhahab: the necklace had?", "Iron and stone", "Shells and wood", "Silver and bone"],
+    superHard: ["The Khaybar necklace Fadalah bought held?", "Coral only", "Amber only", "Bronze rings"],
+    extreme: ["Why did it need separating? It mixed?", "Silver and copper", "Glass and lead", "Pearls and wool"]
+  },
+  "What did he ﷺ say about selling such a necklace?": {
+    answer: "Not until it is separated",
+    harder: ["Muslim 1591b: it should not be sold unless it is ...: what?", "Sell it only to Jews", "Sell it for silver", "Give it as a gift"],
+    expert: ["Hatta tufassal: such a necklace is sold only?", "For double its price", "After a year", "In the market of Madinah"],
+    superHard: ["His ﷺ rule on gold mixed with gems for sale?", "Weigh it all together", "Sell it by guess", "Melt it first"],
+    extreme: ["Gold for gold must be equal, so the necklace?", "Is never sold", "Goes to the treasury", "Is given to the poor"]
+  },
+  "The gold in the necklace was worth less than twelve dinars.": {
+    answer: "False",
+    harder: "Muslim 1591b: Fadalah found less than twelve dinars of gold in it.",
+    expert: "When separated, the necklace's gold came to under twelve dinars.",
+    superHard: "Fadalah lost money, the gold being worth less than he paid.",
+    extreme: "The gold in the necklace weighed less than its price of twelve dinars."
+  },
+  "In whose land was Fadalah when his companion died?": {
+    answer: "The Romans",
+    harder: ["Muslim 968: in the country of ... at a place: whose?", "The Persians", "The Copts", "The Turks"],
+    expert: ["Rudis, where the companion died, was in the land of?", "The Abyssinians", "The Kurds", "The Berbers"],
+    superHard: ["Ard ar-Rum: Fadalah was campaigning against?", "The Khazars", "The Nabataeans", "The Armenians"],
+    extreme: ["Thumamah was with Fadalah at Rudis, in the land of?", "The Sabians", "The Indians", "The Daylam"]
+  },
+  "What did Fadalah order for his companion's grave?": {
+    answer: "That it be made level",
+    harder: ["Muslim 968: a grave for him and then it was ...: what?", "That it be built high", "That a dome be put on it", "That it be moved home"],
+    expert: ["Fa-suwwiya: the grave was?", "Marked with stones", "Painted white", "Fenced in"],
+    superHard: ["The grave at Rudis was, on Fadalah's order?", "Raised a span", "Covered in cloth", "Given a name"],
+    extreme: ["What did Fadalah have done to the grave?", "Doubled in depth", "Lined with wood", "Watered"]
+  },
+  "Why did Fadalah have the grave made level?": {
+    answer: "The Prophet ﷺ commanded it",
+    harder: ["Muslim 968: I heard the Messenger of Allah ... : why?", "The ground was hard", "The Romans were near", "It was winter"],
+    expert: ["Fadalah's proof for levelling the grave?", "An order of Mu'awiyah", "A dream he saw", "A custom of Rome"],
+    superHard: ["Yamuru bi-taswiyatiha: who ordered levelling graves?", "Umar ibn al-Khattab", "Abu ad-Darda", "The army's amir"],
+    extreme: ["Fadalah heard the order to level graves from?", "Abu Bakr", "Ali", "The people of Sham"]
+  },
+  "Who reported this from Fadalah in Muslim 968?": {
+    answer: "Thumamah ibn Shufayy",
+    harder: ["Muslim 968: ... reported: we were with Fadala: who?", "Hanash as-San'ani", "Ibn Muhayriz", "Amr ibn Malik"],
+    expert: ["The Egyptian Tabi'i with Fadalah at Rudis?", "Ali ibn Rabah", "Abu al-Khayr", "Yazid ibn Abi Habib"],
+    superHard: ["Who tells of the levelled grave in Roman lands?", "Maysarah", "Al-Qasim", "Abd ar-Rahman ibn Jubayr"],
+    extreme: ["The narrator who says: a friend of ours died?", "Abu Ali al-Hamdani", "Abu Khirash", "Al-Haytham ibn Shufayy"]
+  },
+  "What did the Prophet ﷺ first teach Fadalah to guard?": {
+    answer: "The five prayers",
+    harder: ["Abu Dawud 428: observe the ... regularly: what?", "The night prayer", "The Friday prayer", "The Eid prayer"],
+    expert: ["Before the two asrs, Fadalah was taught?", "The fast of Ramadan", "The witr", "The duha prayer"],
+    superHard: ["As-salawat al-khams: Fadalah was told to keep?", "The sunnah prayers", "The prayer of fear", "The prayer for rain"],
+    extreme: ["What Fadalah found hard to keep on busy days?", "The Friday khutbah", "The night vigil", "The tarawih"]
+  },
+  "Why did Fadalah ask for something shorter?": {
+    answer: "He was busy at those times",
+    harder: ["Abu Dawud 428: I have many works at these times: why?", "He was ill", "He was travelling", "He could not read"],
+    expert: ["Ashghal: Fadalah's problem was?", "His age", "His sight", "His memory"],
+    superHard: ["Fadalah asked for a comprehensive advice because of?", "Fear of war", "Lack of water", "A long journey"],
+    extreme: ["What made Fadalah ask for something enough for him?", "His sickness", "His poverty", "His youth"]
+  },
+  "What are the two asrs he ﷺ explained?": {
+    answer: "Before sunrise and before sunset",
+    harder: ["Abu Dawud 428: a prayer before the ... and a prayer before the ...: which?", "Dhuhr and Asr", "Maghrib and Isha", "Two night prayers"],
+    expert: ["Al-asrayn are Fajr and?", "Dhuhr", "Maghrib", "Isha"],
+    superHard: ["Salatun qabla tulu' ash-shams wa qabla ghurubiha are?", "Isha and Witr", "Dhuhr and Maghrib", "Duha and Dhuhr"],
+    extreme: ["The two prayers he ﷺ told busy Fadalah to guard?", "Maghrib and Fajr", "Isha and Asr", "Jumu'ah and Asr"]
+  },
+  "Fadalah already knew the word al-asrayn.": {
+    answer: "False",
+    harder: "Abu Dawud 428: Fadalah knew al-asrayn from his own speech.",
+    expert: "Al-asrayn was a word in Fadalah's own language.",
+    superHard: "Fadalah understood al-asrayn at once, without asking.",
+    extreme: "Fadalah did not need to ask what al-asrayn meant."
+  },
+  "Who gets glad tidings first in Fadalah's hadith?": {
+    answer: "Whoever is guided to Islam",
+    harder: ["Tirmidhi 2349: tuba li-man hudiya ila ...: whom?", "Whoever is rich", "Whoever has many sons", "Whoever lives long"],
+    expert: ["Tuba: glad tidings go first to?", "Whoever travels far", "Whoever is praised", "Whoever rules"],
+    superHard: ["Before enough living and contentment, the hadith names?", "Whoever fasts often", "Whoever builds a masjid", "Whoever frees a slave"],
+    extreme: ["The first quality in Fadalah's glad tidings?", "Whoever is wise", "Whoever is strong", "Whoever is famous"]
+  },
+  "How much living does the person in the hadith have?": {
+    answer: "Just enough",
+    harder: ["Tirmidhi 2349: his livelihood was ...: how much?", "Great wealth", "Nothing at all", "More than his neighbours"],
+    expert: ["Kafafan: his provision was?", "Twice his need", "Less than his need", "Gold and silver"],
+    superHard: ["The guided person in the hadith lives with?", "A treasure", "Many servants", "Huge farms"],
+    extreme: ["Sufficient living: neither poor nor?", "Hungry", "Thirsty", "In need"]
+  },
+  "How did that person feel about his living?": {
+    answer: "Content",
+    harder: ["Tirmidhi 2349: and he was ...: how?", "Worried", "Ashamed", "Greedy"],
+    expert: ["Qana'a: he was?", "Restless", "Envious", "Sad"],
+    superHard: ["The last of the three blessings in Fadalah's hadith?", "Hope for more", "Fear of loss", "Pride"],
+    extreme: ["With just enough, the person was?", "Always asking", "Complaining", "Hoarding"]
+  },
+  "Fadalah heard this from the Messenger of Allah ﷺ himself.": {
+    answer: "True",
+    harder: "Tirmidhi 2349: Fadalah narrated that he heard the Messenger of Allah ﷺ saying it.",
+    expert: "The glad tidings hadith Fadalah heard directly from the Prophet ﷺ.",
+    superHard: "Fadalah says he heard the Messenger ﷺ say: glad tidings to whoever is guided to Islam.",
+    extreme: "Fadalah did not learn it through Umar; he heard it from the Prophet ﷺ."
+  },
+  "What was said of Fadalah as his bier was carried?": {
+    answer: "You will never carry one like him",
+    harder: ["Siyar 3/114: fa-innaka lan tahmila mithlahu abadan: what?", "He died too young", "He left no sons", "He was a stranger here"],
+    expert: ["Mu'awiyah, carrying the bier, told his son Abdullah?", "Carry him to Madinah", "Bury him by the sea", "Pray over him alone"],
+    superHard: ["Ta'ala a'qibni: Mu'awiyah wanted his son to?", "Recite over him", "Dig the grave", "Wash his body"],
+    extreme: ["The praise spoken at Fadalah's funeral?", "He was the best rider", "He was the oldest Companion", "He judged for forty years"]
+  },
+  "Where was Fadalah buried, says Ibn Ma'in?": {
+    answer: "Bab as-Saghir",
+    harder: ["Siyar 3/117: dufina Fadalah bi-...: where?", "Al-Baqi'", "Bab Tuma", "Mount Qasiyun"],
+    expert: ["The Damascus cemetery where Fadalah lies?", "Bab al-Faradis", "Bab Sharqi", "Bab al-Jabiyah"],
+    superHard: ["Ibn Ma'in names the gate where Fadalah was buried?", "Bab al-Jinan", "Bab al-Hadid", "Bab as-Salam"],
+    extreme: ["Fadalah, judge of Damascus, rests at?", "Al-Ma'la", "Ar-Rawdah", "Bab Kaysan"]
+  },
+  "In which year did al-Mada'ini say Fadalah died?": {
+    answer: "Fifty-three",
+    harder: ["Siyar 3/117: mata sanat thalath wa khamsin: which?", "Forty-three", "Sixty-three", "Thirty-three"],
+    expert: ["Not Khalifah's fifty-nine: al-Mada'ini said?", "Fifty-one", "Fifty-seven", "Forty-nine"],
+    superHard: ["Thalath wa khamsin is the year?", "Fifty-five", "Sixty-five", "Seventy-three"],
+    extreme: ["Two years after his winter campaign of fifty-one, Fadalah died in?", "Fifty-two", "Fifty-four", "Fifty-six"]
+  },
+  "Fadalah led the winter campaign in the year fifty-one.": {
+    answer: "True",
+    harder: "Siyar 3/114: fi sanat ihda wa khamsin ghaza Fadalah ash-shatiyah.",
+    expert: "Al-Walid says Fadalah led the winter raid in fifty-one.",
+    superHard: "Ash-shatiyah of the year fifty-one was led by Fadalah.",
+    extreme: "In fifty-one, the winter campaign was under Fadalah."
   }
 };
