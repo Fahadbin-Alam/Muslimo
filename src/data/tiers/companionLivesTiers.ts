@@ -13247,5 +13247,448 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["A senior Companion who took hadith from Abu ad-Darda?", "Abu Ubaydah", "Uthman", "Hamzah"],
     superHard: ["Besides Fadalah and Ibn Abbas, who narrated from him?", "Khalid", "Sa'd ibn Mu'adh", "Mus'ab"],
     extreme: ["First in adh-Dhahabi's list of those narrating from him?", "Ali", "Talhah", "Zubayr"]
+  },
+  // Sa'd ibn Mu'adh. His life in order: Siyar A'lam an-Nubala 1/279-297 and the hadith.
+  // Sa'd ibn Mu'adh. His life in order: Siyar A'lam an-Nubala 1/279-297 and the hadith.
+  "What was Sa'd ibn Mu'adh's kunya?": {
+    answer: "Abu Amr",
+    harder: ["Siyar 1/279: Abu Amr al-Ansari al-Awsi: whose kunya?", "Abu Abdullah", "Abu Ishaq", "Abu Talhah"],
+    expert: ["The chief of Banu Abd al-Ashhal was called?", "Abu Sufyan", "Abu Ayyub", "Abu Dharr"],
+    superHard: ["The kunya of the man whose death shook the Throne?", "Abu Hurayrah", "Abu Ubaydah", "Abu Musa"],
+    extreme: ["Sa'd of the Aws, the man of Badr, was known as?", "Abu Bakr", "Abu Hafs", "Abu al-Hasan"]
+  },
+  "Which tribe of the Ansar was Sa'd ibn Mu'adh from?": {
+    answer: "The Aws",
+    harder: ["Siyar 1/279: al-Ansari al-Awsi: which tribe?", "The Khazraj", "Quraysh", "Thaqif"],
+    expert: ["The great chief Abu Amr belonged to?", "Hawazin", "Ghatafan", "Tamim"],
+    superHard: ["Banu Abd al-Ashhal were a clan of?", "Kinanah", "Hudhayl", "Kalb"],
+    extreme: ["Of the two tribes of Madinah, Sa'd ibn Mu'adh led men of?", "Banu Qaynuqa", "Banu Nadir", "Banu Sa'd"]
+  },
+  "Which clan of the Aws was Sa'd ibn Mu'adh from?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Siyar 1/279: ibn Zayd ibn Abd al-Ashhal: which clan?", "Banu an-Najjar", "Banu Salimah", "Banu Sa'idah"],
+    expert: ["Al-Ashhali, Sa'd's other name, points to?", "Banu Zafar", "Banu Harithah", "Banu Amr ibn Awf"],
+    superHard: ["The clan that all accepted Islam after its chief did?", "Banu Sulaym", "Banu Asad", "Banu Hanifah"],
+    extreme: ["Sa'd's people whose homes received his bier?", "Banu Hashim", "Banu Makhzum", "Banu Zuhrah"]
+  },
+  "Sa'd ibn Mu'adh fought at Badr.": {
+    answer: "True",
+    harder: "Siyar 1/279: al-Badri: Sa'd ibn Mu'adh.",
+    expert: "Adh-Dhahabi names Sa'd among the people of Badr.",
+    superHard: "The great chief of the Aws was a man of Badr.",
+    extreme: "Abu Amr Sa'd ibn Mu'adh was present at Badr."
+  },
+  "At whose hands did Sa'd ibn Mu'adh become Muslim?": {
+    answer: "Mus'ab ibn Umayr",
+    harder: ["Siyar 1/280: aslama ala yad Mus'ab: whose hands?", "Abu Bakr", "Bilal", "Ali"],
+    expert: ["The teacher sent to Madinah who brought Sa'd to Islam?", "Ammar", "Salman", "Abdullah ibn Mas'ud"],
+    superHard: ["Sa'd's guide to Islam was?", "Khalid ibn al-Walid", "Zayd ibn Harithah", "Uthman"],
+    extreme: ["Through whom did the chief of the Aws accept Islam?", "Ja'far", "Abu Ubaydah", "Talhah"]
+  },
+  "What was Sa'd ibn Mu'adh to his clan when he became Muslim?": {
+    answer: "Their chief",
+    harder: ["Siyar 1/280: sayyiduna fadlan: what was he?", "Their poet", "Their guest", "Their youngest"],
+    expert: ["Banu Abd al-Ashhal's answer: you are our?", "Servant", "Stranger", "Shepherd"],
+    superHard: ["How his people saw Sa'd's place among them?", "Their scribe", "Their doctor", "Their caller"],
+    extreme: ["Sa'd stood before his clan as?", "Their prisoner", "Their newest member", "Their trader"]
+  },
+  "Mus'ab ibn Umayr is the one through whom Sa'd became Muslim.": {
+    answer: "True",
+    harder: "Siyar 1/280: Sa'd became Muslim ala yad Mus'ab.",
+    expert: "Sa'd ibn Mu'adh's Islam came through Mus'ab ibn Umayr.",
+    superHard: "Mus'ab ibn Umayr brought the chief of the Aws to Islam.",
+    extreme: "Adh-Dhahabi says Mus'ab was the one who brought Sa'd to Islam."
+  },
+  "What did Sa'd ask his clan before he spoke to them?": {
+    answer: "How they saw his place among them",
+    harder: ["Siyar 1/280: kayfa ta'lamuna amri fikum: what?", "How much money they had", "Who their poet was", "Where their wells were"],
+    expert: ["Sa'd's first question to Banu Abd al-Ashhal?", "Who would fight with him", "What they would trade", "When they would travel"],
+    superHard: ["Before his ruling, Sa'd asked his clan about?", "Their crops", "Their horses", "Their debts"],
+    extreme: ["What did the new Muslim chief ask his people?", "Their numbers", "Their enemies", "Their weapons"]
+  },
+  "Until when would Sa'd not speak to his clan?": {
+    answer: "Until they believed",
+    harder: ["Siyar 1/280: hatta tu'minu billahi wa rasulih: until?", "Until Ramadan", "Until they paid him", "Until the war ended"],
+    expert: ["Speaking to me is forbidden to you, said Sa'd, until?", "Until the harvest", "Until they moved", "Until he travelled"],
+    superHard: ["Sa'd's silence toward his people would last until?", "Until they made peace", "Until they chose a new chief", "Until the new moon"],
+    extreme: ["What would end Sa'd's ban on talking to his clan?", "A gift to him", "A new well", "A feast"]
+  },
+  "How many of Banu Abd al-Ashhal stayed away from Islam?": {
+    answer: "None of them",
+    harder: ["Siyar 1/280: ma baqiya rajul wa la imra'ah: how many?", "Half of them", "Ten of the men", "Only the women"],
+    expert: ["After Sa'd's words, who of his clan was left unbelieving?", "The old men", "The children", "The traders"],
+    superHard: ["Men and women of Sa'd's clan who refused Islam numbered?", "A hundred", "Most of them", "Three families"],
+    extreme: ["How many homes of Banu Abd al-Ashhal held out?", "Two homes", "Half the homes", "Every home"]
+  },
+  "Sa'd's rule held for his clan's men and its women.": {
+    answer: "True",
+    harder: "Siyar 1/280: rijalukum wa nisa'ukum: both were meant.",
+    expert: "Sa'd's ban on speaking covered the men and the women.",
+    superHard: "Both the men and the women of his clan were in Sa'd's rule.",
+    extreme: "Sa'd said his rule was for your men and your women."
+  },
+  "Which battle did Sa'd ibn Mu'adh fight before the Trench?": {
+    answer: "Badr",
+    harder: ["Siyar 1/281: shahida Badran: which battle?", "Tabuk", "Hunayn", "Khaybar"],
+    expert: ["Before he was shot at the Trench, Sa'd had fought at?", "Mu'tah", "Yarmuk", "Qadisiyyah"],
+    superHard: ["Ibn Shihab names which battle of Sa'd's?", "Ta'if", "Tabuk", "Nahawand"],
+    extreme: ["Which battle made Sa'd one of the people of Badr?", "Hunayn", "Mu'tah", "Khaybar"]
+  },
+  "How long did Sa'd live after his arrow wound?": {
+    answer: "About a month",
+    harder: ["Siyar 1/281: fa-asha shahran: how long?", "One day", "A full year", "Ten years"],
+    expert: ["Shot at the Trench, Sa'd lived on for?", "Three years", "A single hour", "Seven years"],
+    superHard: ["Ibn Shihab: the time between Sa'd's wound and death?", "Two years", "One week only", "Five years"],
+    extreme: ["After the arrow, Sa'd remained alive?", "Twenty years", "One night", "Six years"]
+  },
+  "What happened to Sa'd's wound after that month?": {
+    answer: "It opened again",
+    harder: ["Siyar 1/281: thumma intaqada jurhuh: what?", "It healed fully", "It was never there", "It moved to his leg"],
+    expert: ["At the end of the month, Sa'd's wound?", "Closed for good", "Turned to a scar only", "Was forgotten"],
+    superHard: ["Ibn Shihab: then Sa'd's wound?", "Healed in a day", "Never troubled him", "Was cured by a doctor"],
+    extreme: ["Why did Sa'd die a month after the Trench?", "He fell from a horse", "He caught a fever only", "He was very old"]
+  },
+  "Who reported that Sa'd lived a month after the Trench?": {
+    answer: "Ibn Shihab",
+    harder: ["Siyar 1/281: qala Ibn Shihab: who?", "Ibn Sirin", "Makhul", "Mujahid"],
+    expert: ["The scholar az-Zuhri, also called?", "Ibn Jurayj", "Ibn Abbas", "Ibn Umar"],
+    superHard: ["Who said: Sa'd fought at Badr and was shot at the Trench?", "Al-Hasan", "Ata", "Ikrimah"],
+    extreme: ["Sa'd's month after the Trench is told by?", "Qatadah", "Sha'bi", "Nafi"]
+  },
+  "Where was Aishah on the day of the Trench?": {
+    answer: "In the fort of Banu Harithah",
+    harder: ["Siyar 1/281: fi hisn Bani Harithah: where?", "In the mosque", "In Makkah", "On Mount Uhud"],
+    expert: ["With Sa'd's mother, Aishah waited where?", "In Quba", "At al-Baqi", "In Khaybar"],
+    superHard: ["Aishah watched Sa'd pass from?", "The market", "Her father's house", "The trench itself"],
+    extreme: ["Where were the women kept during the Trench, in Aishah's report?", "In a cave", "In Ta'if", "At the well of Rumah"]
+  },
+  "Who was with Aishah in the fort?": {
+    answer: "Sa'd's mother",
+    harder: ["Siyar 1/281: wa Umm Sa'd ma'aha: who?", "Sa'd's wife", "Sa'd's sister", "Sa'd's daughter"],
+    expert: ["The woman who told Sa'd: my son, you are late?", "Sa'd's aunt", "Sa'd's niece", "Sa'd's cousin"],
+    superHard: ["Aishah spoke about Sa'd's armor to?", "Sa'd's grandmother", "Sa'd's neighbor", "Sa'd's servant"],
+    extreme: ["Who did Aishah call Umm Sa'd in the fort?", "Sa'd's sister-in-law", "Sa'd's nurse", "Sa'd's teacher"]
+  },
+  "What did Aishah wish about Sa'd's armor?": {
+    answer: "That it were fuller",
+    harder: ["Siyar 1/281: law anna dir'a Sa'd kanat asbagh: what?", "That it were lighter", "That it were gold", "That it were shinier"],
+    expert: ["Aishah told Umm Sa'd she wished the armor were?", "Thinner", "Older", "Newer"],
+    superHard: ["Seeing his arm uncovered, Aishah wished the armor?", "Were black", "Were smaller", "Were sold"],
+    extreme: ["Aishah's wish as Sa'd passed the fort?", "That he would rest", "That he would ride", "That he would sing"]
+  },
+  "What did Sa'd's mother tell him?": {
+    answer: "My son, you are late",
+    harder: ["Siyar 1/281: ay bunayya qad akhkharta: what?", "Go back home", "Take my shield", "Stay with us"],
+    expert: ["Umm Sa'd's words to her son at the Trench?", "You are too young", "Do not go", "Eat first"],
+    superHard: ["As Sa'd passed with his spear, his mother said?", "Put on more armor", "Wait for night", "Call your nephew"],
+    extreme: ["What did Sa'd hear from his mother in the fort?", "You are early", "You are tired", "You are wounded"]
+  },
+  "Sa'd's short armor left his whole forearm out.": {
+    answer: "True",
+    harder: "Siyar 1/281: kharajat minhu dhira'uhu kulluha.",
+    expert: "Sa'd's whole forearm showed outside his armor.",
+    superHard: "The armor of Sa'd was too short to cover his arm.",
+    extreme: "Aishah saw that Sa'd's armor did not cover his forearm."
+  },
+  "Who carried Sa'd's shield on the day of the Trench?": {
+    answer: "His nephew al-Harith",
+    harder: ["Siyar 1/284: ibn akhihi al-Harith ibn Aws: who?", "His son Amr", "Usayd ibn Hudayr", "Mus'ab ibn Umayr"],
+    expert: ["Who was the relative who carried Sa'd's shield?", "His father Mu'adh", "His friend Abu Ayyub", "His servant Rafi"],
+    superHard: ["Who walked with Sa'd holding his mijann?", "His brother Amr", "His cousin As'ad", "His son Abdullah"],
+    extreme: ["Aishah saw Sa'd with whom at his side?", "Umar ibn al-Khattab", "Talhah", "His mother"]
+  },
+  "How did Aishah describe Sa'd's size?": {
+    answer: "One of the tallest and biggest",
+    harder: ["Siyar 1/284: min atwal an-nas wa a'zamihim: how?", "Short and thin", "Of middle height", "Small but strong"],
+    expert: ["Sa'd's body, in Aishah's words, was?", "Slight and short", "Thin as a reed", "Like a boy's"],
+    superHard: ["Why did Sa'd's armor leave his limbs out?", "He wore a child's armor", "He had no armor", "He wore it backwards"],
+    extreme: ["Aishah on Sa'd's build?", "Shorter than most", "Average in all", "Small and quick"]
+  },
+  "What did Aishah hear behind her before Sa'd passed?": {
+    answer: "Heavy steps on the ground",
+    harder: ["Siyar 1/284: sami'tu wa'id al-ard: what?", "A horse's neigh", "A drum", "The call to prayer"],
+    expert: ["Following the people at the Trench, Aishah heard?", "A camel's cry", "A trumpet", "Rain falling"],
+    superHard: ["What made Aishah sit down at the Trench?", "A storm", "A poem", "A shout of war"],
+    extreme: ["The sound behind Aishah was?", "Wind in the palms", "A falling wall", "Children playing"]
+  },
+  "Sa'd's armor covered all of his body.": {
+    answer: "False",
+    harder: "Siyar 1/284: kharajat minhu atrafuh: covered all?",
+    expert: "Sa'd's arms and legs were fully covered by his armor.",
+    superHard: "Aishah saw no part of Sa'd outside his armor.",
+    extreme: "Sa'd's armor reached over his arms and legs."
+  },
+  "Who cared for Sa'd when his wound grew heavy?": {
+    answer: "Rufaydah",
+    harder: ["Siyar 1/287: imra'ah yuqalu laha Rufaydah: who?", "Umm Ayman", "Zaynab", "Sawdah"],
+    expert: ["The woman who treated the wounded, where Sa'd was moved?", "Umm Kulthum", "Juwayriyah", "Safiyyah"],
+    superHard: ["Mahmud ibn Labid names Sa'd's nurse as?", "Maymunah", "Umm Habibah", "Ruqayyah"],
+    extreme: ["Sa'd was moved to whose care?", "Halimah", "Barakah", "Hind"]
+  },
+  "What was Rufaydah known for?": {
+    answer: "Treating the wounded",
+    harder: ["Siyar 1/287: tudawi al-jarha: what?", "Teaching the Quran", "Selling cloth", "Writing letters"],
+    expert: ["Why was Sa'd moved to Rufaydah?", "She was his aunt", "She was a poet", "She owned the mosque"],
+    superHard: ["Rufaydah's work, in Mahmud ibn Labid's report?", "Weaving tents", "Baking bread", "Selling dates"],
+    extreme: ["What did Rufaydah do for the injured?", "Sang to them", "Wrote their wills", "Fed their camels"]
+  },
+  "What did the Prophet ﷺ ask whenever he passed Sa'd?": {
+    answer: "How are you this evening?",
+    harder: ["Siyar 1/287: kayfa amsayta: what did he ask?", "Where is your sword?", "Who shot you?", "When will you travel?"],
+    expert: ["Passing Rufaydah's care, the Prophet ﷺ asked Sa'd?", "Did you eat?", "Where is your son?", "Who is with you?"],
+    superHard: ["His evening question to the wounded Sa'd?", "Is your mother here?", "Did you pray?", "Are you cold?"],
+    extreme: ["Each evening the Prophet ﷺ greeted Sa'd with?", "What did you dream?", "Who visited you?", "Do you want water?"]
+  },
+  "The Prophet ﷺ asked after Sa'd both morning and evening.": {
+    answer: "True",
+    harder: "Siyar 1/287: kayfa amsayta wa kayfa asbahta.",
+    expert: "Morning and evening the Prophet ﷺ asked how Sa'd was.",
+    superHard: "Sa'd was asked about by the Prophet ﷺ each evening and each morning.",
+    extreme: "The Prophet ﷺ checked on wounded Sa'd in the mornings and evenings."
+  },
+  "Which two came with the Prophet ﷺ to Sa'd as he was dying?": {
+    answer: "Abu Bakr and Umar",
+    harder: ["Siyar 1/285: wa Abu Bakr wa Umar: who came?", "Uthman and Ali", "Talhah and az-Zubayr", "Bilal and Ammar"],
+    expert: ["Aishah heard whose weeping at Sa'd's tent?", "Usayd and Mus'ab", "Hamzah and Ja'far", "Salman and Suhayb"],
+    superHard: ["The two Aishah called merciful among themselves?", "Abu Ubaydah and Mu'adh", "Khalid and Amr", "Zayd and Usamah"],
+    extreme: ["Who stood with the Prophet ﷺ by dying Sa'd?", "Abu Dharr and Ubayy", "Anas and Jabir", "Ali and Abbas"]
+  },
+  "Where was Aishah when she heard them weep?": {
+    answer: "In her room",
+    harder: ["Siyar 1/286: wa inni la-fi hujrati: where?", "In the tent", "At the well", "In the market"],
+    expert: ["From where did Aishah tell the two weepings apart?", "From the roof", "From the gate", "From Quba"],
+    superHard: ["Aishah was not in the tent; she was?", "In the fort", "At al-Baqi", "In Makkah"],
+    extreme: ["Aishah's place when Sa'd lay dying?", "At her father's house", "On a journey", "In the garden"]
+  },
+  "Which words of Allah did Aishah say fit Abu Bakr and Umar?": {
+    answer: "Merciful among themselves",
+    harder: ["Siyar 1/286: ruhama'u baynahum: which words?", "Patient in hardship", "Firm against the sea", "Swift to the market"],
+    expert: ["Aishah: the two were as Allah said?", "Hard on each other", "Silent in grief", "Far from the people"],
+    superHard: ["Weeping for Sa'd, Abu Bakr and Umar showed?", "Fear of the enemy", "Love of wealth", "Pride in war"],
+    extreme: ["Which ayah words came to Aishah's mind?", "Those who believe and do good", "Eat and drink", "Do not despair"]
+  },
+  "Aishah could not tell Abu Bakr's weeping from Umar's.": {
+    answer: "False",
+    harder: "Siyar 1/286: inni la-a'rifu buka' Abi Bakr min buka' Umar.",
+    expert: "Abu Bakr's and Umar's weeping sounded the same to Aishah.",
+    superHard: "Aishah mixed up the weeping of her father and of Umar.",
+    extreme: "From her room, Aishah could not know who was weeping."
+  },
+  "Why did the Prophet ﷺ hurry to Sa'd's home?": {
+    answer: "He feared the angels would reach him first",
+    harder: ["Siyar 1/287: an tasbiqana ilayhi al-mala'ikah: why?", "He was late for prayer", "A storm was coming", "Sa'd had called him"],
+    expert: ["The Prophet ﷺ told his tired Companions he hurried because?", "The night was long", "The road was dark", "Enemies were near"],
+    superHard: ["Why did sandal straps break that night?", "They ran from a fire", "They raced for fun", "They chased a thief"],
+    extreme: ["What reason did he ﷺ give for going so fast?", "To pray Fajr there", "To bring a doctor", "To meet a guest"]
+  },
+  "Which Companion had the angels washed before Sa'd?": {
+    answer: "Hanzalah",
+    harder: ["Siyar 1/287: kama ghasalat Hanzalah: who?", "Hamzah", "Mus'ab", "Ja'far"],
+    expert: ["The Prophet ﷺ compared Sa'd's washing with whose?", "Abdullah ibn Jahsh", "Sa'd ibn ar-Rabi", "Uthman ibn Maz'un"],
+    superHard: ["The angels had washed whom, as he feared for Sa'd?", "Zayd ibn Harithah", "Abdullah ibn Rawahah", "Amr ibn al-Jamuh"],
+    extreme: ["Whose washing by angels did he ﷺ recall?", "Khubayb", "Asim", "Hamzah"]
+  },
+  "What broke as the Companions hurried behind him?": {
+    answer: "Their sandal straps",
+    harder: ["Siyar 1/287: taqatta'at shusu' ni'alina: what?", "Their swords", "Their bows", "Their water skins"],
+    expert: ["Mahmud ibn Labid: we hurried until?", "Our horses tired", "Our lamps went out", "Our bags tore"],
+    superHard: ["Rushing to Sa'd, the Companions' sandals lost?", "Their soles", "Their color", "Their buckles of gold"],
+    extreme: ["What gave way on their feet as they ran?", "Their socks", "Their anklets", "Their spurs"]
+  },
+  "The Companions' cloaks fell as they hurried.": {
+    answer: "True",
+    harder: "Siyar 1/287: wa saqatat ardiyatuna.",
+    expert: "Hurrying to Sa'd, the Companions lost their cloaks from their shoulders.",
+    superHard: "Mahmud ibn Labid said their cloaks fell as they ran.",
+    extreme: "On the way to Sa'd, the Companions' cloaks dropped off."
+  },
+  "What did the people notice when they carried Sa'd's bier?": {
+    answer: "It was very light",
+    harder: ["Siyar 1/287: ma hamalna mayyitan akhaff: what?", "It was very heavy", "It broke", "It grew warm"],
+    expert: ["Sa'd was big, yet his bier felt?", "Heavier than stone", "Hard to lift", "Too long"],
+    superHard: ["The bearers told the Prophet ﷺ that Sa'd was?", "Hard to carry", "Too wide", "Too far"],
+    extreme: ["What surprised those who carried tall Sa'd?", "His weight", "His length", "His bier's color"]
+  },
+  "Why was Sa'd's bier so light?": {
+    answer: "Angels carried him with them",
+    harder: ["Siyar 1/287: qad hamaluhu ma'akum: why?", "He had grown thin", "The bier was small", "Many men carried it"],
+    expert: ["The Prophet ﷺ explained the lightness by?", "The cool weather", "A strong wind", "A short road"],
+    superHard: ["Who shared the weight of Sa'd's bier?", "His sons", "His clan's horses", "The Muhajirun only"],
+    extreme: ["What made the big man light to carry?", "Fasting before death", "An empty bier", "Fewer clothes"]
+  },
+  "When had these angels come down before?": {
+    answer: "Never before that day",
+    harder: ["Siyar 1/287: lam yahbitu qattu qabla yawmihim: when?", "At every funeral", "Every Friday", "Only in Makkah"],
+    expert: ["The angels at Sa'd's funeral had come down?", "Each Ramadan", "Each Hajj", "Every night"],
+    superHard: ["Had those angels visited the earth before Sa'd died?", "Yes, often", "Yes, each winter", "Yes, every year"],
+    extreme: ["When had the angels who carried Sa'd last descended?", "The week before", "At Mu'tah", "At Hamzah's burial"]
+  },
+  "Sa'd's bier was the heaviest the people ever carried.": {
+    answer: "False",
+    harder: "Siyar 1/287: ma hamalna mayyitan akhaffa minhu: heaviest?",
+    expert: "The bearers said Sa'd was the heaviest dead man they carried.",
+    superHard: "Carrying Sa'd was harder than any bier before.",
+    extreme: "The people complained of Sa'd's great weight."
+  },
+  "Why did the Throne shake at Sa'd's death?": {
+    answer: "Out of joy for him",
+    harder: ["Siyar 1/292: farahan bihi: why?", "Out of anger", "From an earthquake", "From a storm"],
+    expert: ["Adh-Dhahabi: the Throne shook for Sa'd because of?", "Grief for him", "Fear of him", "A wind"],
+    superHard: ["The Throne shook for Sa'd from?", "Punishment", "Sorrow", "A battle"],
+    extreme: ["What moved the Throne at Sa'd's death?", "Thunder", "Sadness", "The angels' fear"]
+  },
+  "What does an-Nadr ibn Shumayl say the word for shook means?": {
+    answer: "It rejoiced",
+    harder: ["Siyar 1/293: ihtazza: fariha: what?", "It fell", "It cried", "It froze"],
+    expert: ["In the language, ihtazza for Sa'd means?", "It broke", "It turned", "It slept"],
+    superHard: ["An-Nadr explains the Throne's shaking as?", "Anger", "Weakness", "Sorrow"],
+    extreme: ["The imam of language: ihtazza is?", "Collapsed", "Grew dark", "Went silent"]
+  },
+  "Who was an-Nadr ibn Shumayl?": {
+    answer: "An imam of the Arabic language",
+    harder: ["Siyar 1/293: imam ahl al-lughah: who?", "A governor of Sham", "A man of Badr", "A judge of Kufa"],
+    expert: ["An-Nadr explained ihtazza because he was?", "A caliph", "A merchant", "A soldier"],
+    superHard: ["Adh-Dhahabi trusts an-Nadr on the word since he was?", "A Companion", "A poet of Quraysh", "A doctor"],
+    extreme: ["An-Nadr ibn Shumayl was known in?", "Medicine", "Trade", "Horse breeding"]
+  },
+  "Adh-Dhahabi says the Throne report came through just one chain.": {
+    answer: "False",
+    harder: "Siyar 1/292: wa qad tawatara: just one chain?",
+    expert: "Only one narrator reported that the Throne shook for Sa'd.",
+    superHard: "Adh-Dhahabi calls the Throne report a single, rare narration.",
+    extreme: "The shaking of the Throne for Sa'd has only one chain."
+  },
+  "What news made Usayd ibn Hudayr cover his face and weep?": {
+    answer: "His wife had died",
+    harder: ["Siyar 1/284: fa-na'aw lahu imra'atahu: what news?", "His son had died", "A battle was lost", "His house had burned"],
+    expert: ["Boys of Banu Abd al-Ashhal told Usayd that?", "His camel was lost", "His brother was ill", "His crops failed"],
+    superHard: ["At Dhul-Hulayfah, Usayd wept because?", "He missed Makkah", "He was ill", "He lost his sword"],
+    extreme: ["Why did Aishah find Usayd in tears?", "His father died", "His friend left", "His debt grew"]
+  },
+  "Where was the group coming back from when Usayd wept?": {
+    answer: "Makkah",
+    harder: ["Siyar 1/284: qafilina min Makkah: from where?", "Khaybar", "Tabuk", "Ta'if"],
+    expert: ["Aishah, Usayd and the Prophet ﷺ were returning from?", "Badr", "Hunayn", "Yemen"],
+    superHard: ["Before reaching Dhul-Hulayfah, they had come from?", "Sham", "Iraq", "Uhud"],
+    extreme: ["The journey home when Usayd heard the news began in?", "Jerusalem", "Abyssinia", "Bahrain"]
+  },
+  "After whom did Usayd say he should weep for no one?": {
+    answer: "Sa'd ibn Mu'adh",
+    harder: ["Siyar 1/285: la abki ala ahad ba'd Sa'd: whom?", "Hamzah", "Mus'ab", "His father"],
+    expert: ["Usayd held back tears for all, since he lost?", "Ja'far", "Abdullah ibn Rawahah", "Hanzalah"],
+    superHard: ["Whose death made Usayd's other griefs small?", "Sa'd ibn ar-Rabi", "Uthman ibn Maz'un", "Zayd ibn Harithah"],
+    extreme: ["The man for whom the Throne shook, Usayd's measure for grief?", "Abu Salamah", "Khubayb", "Amr ibn al-Jamuh"]
+  },
+  "Usayd recalled that the Throne shook at Sa'd's death.": {
+    answer: "True",
+    harder: "Siyar 1/285: laqad ihtazza al-arsh li-wafat Sa'd.",
+    expert: "Usayd heard the Prophet ﷺ say the Throne shook for Sa'd.",
+    superHard: "The Throne shaking for Sa'd was what Usayd remembered.",
+    extreme: "Usayd's answer to Aishah was the Throne shaking at Sa'd's death."
+  },
+  "Who said no loss was harder on the Muslims than Sa'd's?": {
+    answer: "Aishah",
+    harder: ["Siyar 1/296: an Aishah qalat: who said it?", "Umm Salamah", "Hafsah", "Fatimah"],
+    expert: ["The Mother of the Believers who judged Sa'd's loss?", "Sawdah", "Zaynab", "Maymunah"],
+    superHard: ["Who weighed Sa'd's loss against all but three?", "Asma", "Umm Ayman", "Safiyyah"],
+    extreme: ["The words about the hardest loss came from?", "Juwayriyah", "Umm Habibah", "Ramlah"]
+  },
+  "Whose loss did Aishah call the hardest after the Prophet ﷺ and his two companions?": {
+    answer: "Sa'd ibn Mu'adh's",
+    harder: ["Siyar 1/296: ashadd faqdan: whose?", "Hamzah's", "Ja'far's", "Mus'ab's"],
+    expert: ["After three men, the Muslims missed most?", "Zayd's", "Usamah's", "Khalid's"],
+    superHard: ["Aishah's hardest loss after the three?", "Ubayy's", "Mu'adh ibn Jabal's", "Bilal's"],
+    extreme: ["No one was missed more by the Muslims than?", "Abu Ubaydah", "Talhah", "Az-Zubayr"]
+  },
+  "Aishah put Sa'd's loss right after the Prophet ﷺ and his two companions.": {
+    answer: "True",
+    harder: "Siyar 1/296: ba'd an-Nabi ﷺ wa sahibayh: Sa'd next.",
+    expert: "Only the Prophet ﷺ and his two companions came before Sa'd in Aishah's words.",
+    superHard: "In Aishah's words, Sa'd's loss ranked after just three men.",
+    extreme: "Aishah said Sa'd was the hardest loss after the Prophet ﷺ and his two companions."
+  },
+  "How old was Sa'd ibn Mu'adh when he died?": {
+    answer: "Thirty-seven",
+    harder: ["Siyar 1/290: ibn sab' wa thalathin: how old?", "Twenty-five", "Fifty", "Sixty-three"],
+    expert: ["Shot at the Trench, Sa'd died aged?", "Forty", "Thirty", "Forty-five"],
+    superHard: ["The chief of the Aws lived how many years?", "Fifty-five", "Twenty", "Sixty"],
+    extreme: ["Al-Husayn of Sa'd's family: he lived?", "Forty-seven", "Twenty-seven", "Thirty-three"]
+  },
+  "Who led the funeral prayer for Sa'd ibn Mu'adh?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 1/290: fa-salla alayhi Rasul Allah ﷺ: who?", "Abu Bakr", "Umar", "Usayd ibn Hudayr"],
+    expert: ["Sa'd's funeral prayer was led by?", "His son Amr", "Mus'ab", "Ubayy ibn Ka'b"],
+    superHard: ["At al-Baqi, who prayed over Sa'd?", "Uthman", "Ali", "Abbas"],
+    extreme: ["The one who prayed over the man the Throne shook for?", "Bilal", "Abu Ubaydah", "Ibn Mas'ud"]
+  },
+  "Where was Sa'd ibn Mu'adh buried?": {
+    answer: "Al-Baqi",
+    harder: ["Siyar 1/290: wa dufina bil-Baqi: where?", "Uhud", "Quba", "Makkah"],
+    expert: ["Sa'd's grave is in which graveyard of Madinah?", "Badr", "Khaybar", "Dhul-Hulayfah"],
+    superHard: ["Where was the chief of the Aws laid to rest?", "His clan's fort", "The Trench", "Ta'if"],
+    extreme: ["After his funeral prayer, Sa'd was buried in?", "Jerusalem", "Sham", "Mount Sal'"]
+  },
+  "Sa'd ibn Mu'adh was white, tall and handsome.": {
+    answer: "True",
+    harder: "Siyar 1/296: abyad, tiwalan, jamilan: Sa'd.",
+    expert: "Sa'd was described as tall, fair and good-looking.",
+    superHard: "A fine face and a fine beard: that was Sa'd ibn Mu'adh.",
+    extreme: "Sa'd's family described him as white, tall and handsome."
+  },
+  "Who was Waqid ibn Amr to Sa'd ibn Mu'adh?": {
+    answer: "His grandson",
+    harder: ["Tirmidhi 1723: Waqid ibn Amr ibn Sa'd: who was he?", "His brother", "His nephew", "His teacher"],
+    expert: ["Amr ibn Sa'd's son Waqid was Sa'd's?", "His son", "His uncle", "His cousin"],
+    superHard: ["The man Anas said resembled Sa'd was Sa'd's?", "His servant", "His neighbor", "His student"],
+    extreme: ["Waqid traced his line to Sa'd as?", "His father", "His brother-in-law", "His friend"]
+  },
+  "What did Anas tell Waqid?": {
+    answer: "You resemble Sa'd",
+    harder: ["Tirmidhi 1723: innaka bi-Sa'd la-shabih: what?", "You are late", "You are a poet", "You are from Makkah"],
+    expert: ["Seeing Waqid, Anas said?", "You look like Umar", "You are a stranger", "You are very young"],
+    superHard: ["Anas's first words about Waqid's looks?", "You resemble your mother", "You are short", "You look tired"],
+    extreme: ["What did Anas see in Sa'd's grandson?", "Nothing of Sa'd", "A trader's face", "A poet's eyes"]
+  },
+  "What did Anas do when he learned who Waqid was?": {
+    answer: "He wept",
+    harder: ["Tirmidhi 1723: fa-baka: what did Anas do?", "He laughed", "He left", "He stood silent"],
+    expert: ["Hearing the name Sa'd ibn Mu'adh, Anas?", "Smiled and left", "Shouted", "Fell asleep"],
+    superHard: ["Anas's reaction to meeting Sa'd's grandson?", "He was angry", "He was quiet", "He turned away"],
+    extreme: ["Remembering Sa'd, Anas ibn Malik?", "Recited poetry", "Gave a gift", "Asked for food"]
+  },
+  "Anas said Sa'd was one of the tallest of people.": {
+    answer: "True",
+    harder: "Tirmidhi 1723: Sa'd was of the greatest and tallest of people.",
+    expert: "Anas remembered Sa'd as one of the tallest of people.",
+    superHard: "To Anas, Sa'd ibn Mu'adh was among the tallest of men.",
+    extreme: "Anas said Sa'd was one of the greatest and tallest of people."
+  },
+  "How many sons did Sa'd ibn Mu'adh have?": {
+    answer: "Two",
+    harder: ["Siyar 1/297: Abdullah wa Amr: how many sons?", "One", "Five", "Nine"],
+    expert: ["Sa'd's sons, Abdullah and Amr, numbered?", "Three", "Four", "Seven"],
+    superHard: ["The chief of the Aws left how many sons?", "Six", "Ten", "Eight"],
+    extreme: ["How many sons are named for Sa'd in the Siyar?", "Twelve", "Eleven", "None"]
+  },
+  "Which son of Sa'd ibn Mu'adh had nine children?": {
+    answer: "Amr",
+    harder: ["Siyar 1/297: fa-kana li-Amr tis'ah: which son?", "Abdullah", "Waqid", "Al-Harith"],
+    expert: ["Waqid's father, with nine children, was?", "Mu'adh", "Aws", "Usayd"],
+    superHard: ["The son of Sa'd with the larger family?", "Zayd", "Harithah", "An-Nu'man"],
+    extreme: ["Which son carried on Sa'd's line with nine?", "Rafi", "Malik", "Qays"]
+  },
+  "How many children did Amr ibn Sa'd have?": {
+    answer: "Nine",
+    harder: ["Siyar 1/297: tis'at awlad: how many?", "Two", "Four", "Twelve"],
+    expert: ["Sa'd's son Amr had how many children?", "Three", "Six", "Twenty"],
+    superHard: ["Adh-Dhahabi gives Amr ibn Sa'd's children as?", "One", "Seven", "Ten"],
+    extreme: ["The number of Waqid's father's children?", "Five", "Eight", "Fifteen"]
+  },
+  "One of Sa'd ibn Mu'adh's sons was named Abdullah.": {
+    answer: "True",
+    harder: "Siyar 1/297: min al-walad Abd Allah: a son of Sa'd.",
+    expert: "Sa'd's sons were Abdullah and Amr.",
+    superHard: "Abdullah ibn Sa'd ibn Mu'adh was one of his two sons.",
+    extreme: "Adh-Dhahabi names Abdullah among Sa'd's children."
   }
 };

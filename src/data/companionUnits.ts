@@ -1185,6 +1185,47 @@ const SAD_MUADH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The great chief Abu Amr",
+      line: "Sa'd ibn Mu'adh was the great chief of the Aws.",
+      facts: ["His kunya was Abu Amr", "He was of Banu Abd al-Ashhal of the Aws", "He fought at Badr"],
+      source: siyar(1, 279, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh ibn an-Nu'man ibn Imri' al-Qays al-Ansari, of Banu Abd al-Ashhal: the great chief, the martyr, Abu Amr al-Ansari al-Awsi al-Ashhali, who fought at Badr, and for whose death the Throne shook. His virtues are well known in the Sahih books and in the Sirah, and adh-Dhahabi gathered many of them in his Tarikh al-Islam, in the year of his death.", "السيد الكبير، الشهيد، أبو عمرو الأنصاري، الأوسي، الأشهلي، البدري"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Sa'd ibn Mu'adh's kunya?", a: "Abu Amr", wrong: ["Abu Abdullah", "Abu Ishaq", "Abu Talhah"], why: "Adh-Dhahabi calls him Abu Amr al-Ansari." },
+        { q: "Which tribe of the Ansar was Sa'd ibn Mu'adh from?", a: "The Aws", wrong: ["The Khazraj", "Quraysh", "Thaqif"], why: "Adh-Dhahabi calls him al-Awsi al-Ashhali." },
+        { q: "Which clan of the Aws was Sa'd ibn Mu'adh from?", a: "Banu Abd al-Ashhal", wrong: ["Banu an-Najjar", "Banu Salimah", "Banu Sa'idah"], source: siyar(1, 279, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh ibn an-Nu'man ibn Imri' al-Qays al-Ansari, of Banu Abd al-Ashhal: the great chief, the martyr, Abu Amr al-Ansari al-Awsi al-Ashhali, who fought at Badr, and for whose death the Throne shook. His virtues are well known in the Sahih books and in the Sirah, and adh-Dhahabi gathered many of them in his Tarikh al-Islam, in the year of his death.", "ابن زيد بن عبد الأشهل"), why: "His line goes back to Zayd ibn Abd al-Ashhal." },
+        { q: "Sa'd ibn Mu'adh fought at Badr.", tf: true, why: "Adh-Dhahabi calls him al-Badri, one of the people of Badr." }
+      ]
+    },
+    {
+      slug: "through-musab",
+      title: "Islam through Mus'ab",
+      line: "Sa'd became Muslim at the hands of Mus'ab ibn Umayr.",
+      facts: ["Mus'ab ibn Umayr brought him to Islam", "Sa'd was then chief of his clan", "His whole clan soon followed him"],
+      source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "أسلم سعد بن معاذ على يد مصعب بن عمير"),
+      difficulty: 2,
+      questions: [
+        { q: "At whose hands did Sa'd ibn Mu'adh become Muslim?", a: "Mus'ab ibn Umayr", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr." },
+        { q: "What was Sa'd ibn Mu'adh to his clan when he became Muslim?", a: "Their chief", wrong: ["Their poet", "Their guest", "Their youngest"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "قالوا: سيدنا فضلا، وأيمننا نقيبة"), why: "They said: our chief, and the best of us." },
+        { q: "Mus'ab ibn Umayr is the one through whom Sa'd became Muslim.", tf: true, why: "Sa'd accepted Islam at the hands of Mus'ab ibn Umayr." }
+      ]
+    },
+    {
+      slug: "his-clan",
+      title: "A whole clan follows",
+      line: "When Sa'd became Muslim, his whole clan followed him.",
+      facts: ["His clan called him their chief", "He would not speak to them until they believed", "Every man and woman of the clan became Muslim"],
+      source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "فإن كلامكم علي حرام، رجالكم ونساؤكم، حتى تؤمنوا بالله ورسوله"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Sa'd ask his clan before he spoke to them?", a: "How they saw his place among them", wrong: ["How much money they had", "Who their poet was", "Where their wells were"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "يا بني عبد الأشهل! كيف تعلمون أمري فيكم؟"), why: "He asked: how do you see my place among you?" },
+        { q: "Until when would Sa'd not speak to his clan?", a: "Until they believed", wrong: ["Until Ramadan", "Until they paid him", "Until the war ended"], why: "Speaking to me is forbidden until you believe in Allah and His Messenger." },
+        { q: "How many of Banu Abd al-Ashhal stayed away from Islam?", a: "None of them", wrong: ["Half of them", "Ten of the men", "Only the women"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "فوالله ما بقي في دار بني عبد الأشهل رجل ولا امرأة إلا وأسلموا"), why: "Not a man or woman was left who did not become Muslim." },
+        { q: "Sa'd's rule held for his clan's men and its women.", tf: true, why: "He said: your men and your women." }
+      ]
+    },
+    {
       slug: "umrah",
       title: "Brave at the Kaaba",
       line: "In Makkah, Sa'd stood up to Abu Jahl at the Kaaba.",
@@ -1199,6 +1240,49 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "badr",
+      title: "From Badr to the Trench",
+      line: "Sa'd fought at Badr and was struck at the Trench.",
+      facts: ["Sa'd fought at Badr", "He was hit by an arrow at the Trench", "He lived a month, then the wound opened"],
+      source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "وشهد بدرا سعد بن معاذ، ورمي يوم الخندق، فعاش شهرا"),
+      difficulty: 2,
+      questions: [
+        { q: "Which battle did Sa'd ibn Mu'adh fight before the Trench?", a: "Badr", wrong: ["Tabuk", "Hunayn", "Khaybar"], why: "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr." },
+        { q: "How long did Sa'd live after his arrow wound?", a: "About a month", wrong: ["One day", "A full year", "Ten years"], why: "He was shot at the Trench and lived a month." },
+        { q: "What happened to Sa'd's wound after that month?", a: "It opened again", wrong: ["It healed fully", "It was never there", "It moved to his leg"], why: "Then his wound opened, and he died." },
+        { q: "Who reported that Sa'd lived a month after the Trench?", a: "Ibn Shihab", wrong: ["Ibn Sirin", "Makhul", "Mujahid"], why: "Ibn Shihab said it." }
+      ]
+    },
+    {
+      slug: "short-armor",
+      title: "Armor too short",
+      line: "At the Trench, Sa'd's armor left his arm uncovered.",
+      facts: ["Aishah watched from the fort of Banu Harithah", "Sa'd's mother was with her", "Aishah wished his armor were fuller"],
+      source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "يا أم سعد! لوددت أن درع سعد كانت أسبغ مما هي"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was Aishah on the day of the Trench?", a: "In the fort of Banu Harithah", wrong: ["In the mosque", "In Makkah", "On Mount Uhud"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "أن عائشة كانت في حصن بني حارثة يوم الخندق"), why: "Aishah was in the fort of Banu Harithah on the day of the Trench." },
+        { q: "Who was with Aishah in the fort?", a: "Sa'd's mother", wrong: ["Sa'd's wife", "Sa'd's sister", "Sa'd's daughter"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "يوم الخندق، وأم سعد معها"), why: "The mother of Sa'd was with her." },
+        { q: "What did Aishah wish about Sa'd's armor?", a: "That it were fuller", wrong: ["That it were lighter", "That it were gold", "That it were shinier"], why: "I wish Sa'd's armor were fuller than it is." },
+        { q: "What did Sa'd's mother tell him?", a: "My son, you are late", wrong: ["Go back home", "Take my shield", "Stay with us"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "فقالت له أمه: أي بني! قد أخرت"), why: "She said: my son, you are late." },
+        { q: "Sa'd's short armor left his whole forearm out.", tf: true, source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "قد خرجت منه ذراعه كلها"), why: "His whole forearm came out of it." }
+      ]
+    },
+    {
+      slug: "tallest",
+      title: "Among the tallest",
+      line: "Sa'd was one of the tallest and biggest of people.",
+      facts: ["Aishah heard his steps behind her", "His nephew al-Harith ibn Aws carried his shield", "His armor left his arms and legs out"],
+      source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "وكان من أطول الناس وأعظمهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Who carried Sa'd's shield on the day of the Trench?", a: "His nephew al-Harith", wrong: ["His son Amr", "Usayd ibn Hudayr", "Mus'ab ibn Umayr"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "ابن أخيه الحارث بن أوس يحمل مجنه"), why: "His nephew al-Harith ibn Aws carried his shield." },
+        { q: "How did Aishah describe Sa'd's size?", a: "One of the tallest and biggest", wrong: ["Short and thin", "Of middle height", "Small but strong"], why: "He was one of the tallest and biggest of people." },
+        { q: "What did Aishah hear behind her before Sa'd passed?", a: "Heavy steps on the ground", wrong: ["A horse's neigh", "A drum", "The call to prayer"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "فسمعت وئيد الأرض ورائي"), why: "I heard the ground behind me." },
+        { q: "Sa'd's armor covered all of his body.", tf: false, source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "وعليه درع قد خرجت منه أطرافه"), why: "His armor left his arms and legs out." }
+      ]
+    },
+    {
       slug: "wound",
       title: "A tent in the mosque",
       line: "At the Trench, an arrow struck Sa'd's arm.",
@@ -1209,6 +1293,20 @@ const SAD_MUADH: DeepUnit = {
         { q: "In which battle was Sa'd wounded?", a: "The Trench", wrong: ["Badr", "Hunayn", "Tabuk"], why: "On the day of Al-Khandaq, the Trench." },
         { q: "Where did the Prophet ﷺ put a tent for Sa'd?", a: "In the mosque", wrong: ["In the desert", "On a mountain", "In Makkah"], why: "So he could be near and visit him." },
         { q: "What hit Sa'd's arm?", a: "An arrow", wrong: ["A sword", "A stone", "A spear"], why: "An arrow cut the vein of his arm." }
+      ]
+    },
+    {
+      slug: "rufaydah",
+      title: "Rufaydah's care",
+      line: "Wounded Sa'd was cared for by Rufaydah, who treated the wounded.",
+      facts: ["Rufaydah was a woman who treated the wounded", "Sa'd was moved to her care", "The Prophet ﷺ asked after him morning and evening"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حولوه عند امرأة يقال لها: رفيدة، تداوي الجرحى"),
+      difficulty: 3,
+      questions: [
+        { q: "Who cared for Sa'd when his wound grew heavy?", a: "Rufaydah", wrong: ["Umm Ayman", "Zaynab", "Sawdah"], why: "They moved him to a woman called Rufaydah." },
+        { q: "What was Rufaydah known for?", a: "Treating the wounded", wrong: ["Teaching the Quran", "Selling cloth", "Writing letters"], why: "She treated the wounded." },
+        { q: "What did the Prophet ﷺ ask whenever he passed Sa'd?", a: "How are you this evening?", wrong: ["Where is your sword?", "Who shot you?", "When will you travel?"], source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "كيف أمسيت؟ وكيف أصبحت؟"), why: "He would ask: how are you this evening? How are you this morning?" },
+        { q: "The Prophet ﷺ asked after Sa'd both morning and evening.", tf: true, source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "كيف أمسيت؟ وكيف أصبحت؟"), why: "He asked how he was each evening and each morning." }
       ]
     },
     {
@@ -1238,6 +1336,48 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "two-who-wept",
+      title: "Abu Bakr and Umar wept",
+      line: "Aishah could tell Abu Bakr's weeping from Umar's for Sa'd.",
+      facts: ["Abu Bakr and Umar came with the Prophet ﷺ", "Sa'd lay dying in the tent in the mosque", "Aishah: they were merciful among themselves"],
+      source: siyar(1, 286, "Sa'd ibn Mu'adh", "in the mosque. Aishah said: by the One in whose hand is the soul of Muhammad, I could tell the weeping of Abu Bakr from the weeping of Umar while I was in my room. They were as Allah said: merciful among themselves.", "إني لأعرف بكاء أبي بكر من بكاء عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two came with the Prophet ﷺ to Sa'd as he was dying?", a: "Abu Bakr and Umar", wrong: ["Uthman and Ali", "Talhah and az-Zubayr", "Bilal and Ammar"], source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "وأبو بكر وعمر سعد بن معاذ، وهو يموت"), why: "The Prophet ﷺ, Abu Bakr and Umar came to Sa'd as he was dying." },
+        { q: "Where was Aishah when she heard them weep?", a: "In her room", wrong: ["In the tent", "At the well", "In the market"], why: "I could tell their weeping apart while I was in my room." },
+        { q: "Which words of Allah did Aishah say fit Abu Bakr and Umar?", a: "Merciful among themselves", wrong: ["Patient in hardship", "Firm against the sea", "Swift to the market"], source: siyar(1, 286, "Sa'd ibn Mu'adh", "in the mosque. Aishah said: by the One in whose hand is the soul of Muhammad, I could tell the weeping of Abu Bakr from the weeping of Umar while I was in my room. They were as Allah said: merciful among themselves.", "رحماء بينهم"), why: "They were as Allah said: merciful among themselves." },
+        { q: "Aishah could not tell Abu Bakr's weeping from Umar's.", tf: false, why: "She said: I could tell the weeping of Abu Bakr from the weeping of Umar." }
+      ]
+    },
+    {
+      slug: "hurrying",
+      title: "He hurried to Sa'd",
+      line: "The Prophet ﷺ hurried so fast that sandal straps broke.",
+      facts: ["Sa'd's people carried him to their homes", "The Companions' sandal straps broke", "He feared the angels would wash Sa'd first"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "إني أخاف أن تسبقنا إليه الملائكة، فتغسله كما غسلت حنظلة"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did the Prophet ﷺ hurry to Sa'd's home?", a: "He feared the angels would reach him first", wrong: ["He was late for prayer", "A storm was coming", "Sa'd had called him"], why: "I fear the angels will reach him before us." },
+        { q: "Which Companion had the angels washed before Sa'd?", a: "Hanzalah", wrong: ["Hamzah", "Mus'ab", "Ja'far"], why: "He said: as they washed Hanzalah." },
+        { q: "What broke as the Companions hurried behind him?", a: "Their sandal straps", wrong: ["Their swords", "Their bows", "Their water skins"], source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حتى تقطعت شسوع نعالنا، وسقطت أرديتنا"), why: "The straps of our sandals broke and our cloaks fell." },
+        { q: "The Companions' cloaks fell as they hurried.", tf: true, source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حتى تقطعت شسوع نعالنا، وسقطت أرديتنا"), why: "Our cloaks fell from us." }
+      ]
+    },
+    {
+      slug: "light-to-carry",
+      title: "Lighter than anyone",
+      line: "Sa'd's bier was light, for angels carried him too.",
+      facts: ["The people said: we never carried anyone lighter", "Angels came down who had never come before", "They carried him with the people"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "لم يهبطوا قط قبل يومهم، قد حملوه معكم"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the people notice when they carried Sa'd's bier?", a: "It was very light", wrong: ["It was very heavy", "It broke", "It grew warm"], why: "They said: we have never carried a dead man lighter than him." },
+        { q: "Why was Sa'd's bier so light?", a: "Angels carried him with them", wrong: ["He had grown thin", "The bier was small", "Many men carried it"], why: "Angels came down and carried him with you." },
+        { q: "When had these angels come down before?", a: "Never before that day", wrong: ["At every funeral", "Every Friday", "Only in Makkah"], why: "They had never come down before that day." },
+        { q: "Sa'd's bier was the heaviest the people ever carried.", tf: false, why: "They said they never carried a dead man lighter." }
+      ]
+    },
+    {
       slug: "throne",
       title: "The Throne shook",
       line: "When Sa'd died, the Throne of the Most Merciful shook.",
@@ -1251,6 +1391,61 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "throne-rejoiced",
+      title: "The Throne rejoiced",
+      line: "The Throne shook out of joy for Sa'd, through many chains.",
+      facts: ["Adh-Dhahabi: it came through very many chains", "An-Nadr ibn Shumayl: shook means rejoiced", "Jabir, Abu Sa'id and others narrated it"],
+      source: siyar(1, 292, "Sa'd ibn Mu'adh", "The handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than what you see. The words of the Prophet ﷺ, the Throne shook at the death of Sa'd out of joy for him, have come to us through very many chains, and it is firmly established that the Prophet ﷺ said of a cloak they admired: the handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than this. Abu Sa'id narrated: the Throne shook at the death of Sa'd ibn Mu'adh.", "إن العرش اهتز لموت سعد فرحا به"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did the Throne shake at Sa'd's death?", a: "Out of joy for him", wrong: ["Out of anger", "From an earthquake", "From a storm"], why: "The Throne shook at the death of Sa'd out of joy for him." },
+        { q: "What does an-Nadr ibn Shumayl say the word for shook means?", a: "It rejoiced", wrong: ["It fell", "It cried", "It froze"], source: siyar(1, 293, "Sa'd ibn Mu'adh", "An-Nadr ibn Shumayl, an imam of the Arabic language, said: ihtazza, it shook, means it rejoiced. Jabir, Rumaythah and others narrated from the Prophet ﷺ: the Throne of the Most Merciful shook for him, meaning for Sa'd ibn Mu'adh.", "اهتز: فرح"), why: "An-Nadr said: ihtazza means rejoiced." },
+        { q: "Who was an-Nadr ibn Shumayl?", a: "An imam of the Arabic language", wrong: ["A governor of Sham", "A man of Badr", "A judge of Kufa"], source: siyar(1, 293, "Sa'd ibn Mu'adh", "An-Nadr ibn Shumayl, an imam of the Arabic language, said: ihtazza, it shook, means it rejoiced. Jabir, Rumaythah and others narrated from the Prophet ﷺ: the Throne of the Most Merciful shook for him, meaning for Sa'd ibn Mu'adh.", "وهو إمام أهل اللغة"), why: "Adh-Dhahabi calls him the imam of the people of language." },
+        { q: "Adh-Dhahabi says the Throne report came through just one chain.", tf: false, source: siyar(1, 292, "Sa'd ibn Mu'adh", "The handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than what you see. The words of the Prophet ﷺ, the Throne shook at the death of Sa'd out of joy for him, have come to us through very many chains, and it is firmly established that the Prophet ﷺ said of a cloak they admired: the handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than this. Abu Sa'id narrated: the Throne shook at the death of Sa'd ibn Mu'adh.", "وقد تواتر"), why: "He says it came through very many chains." }
+      ]
+    },
+    {
+      slug: "usayd-wept",
+      title: "No tears after Sa'd",
+      line: "Usayd said he should weep for no one after Sa'd.",
+      facts: ["Usayd ibn Hudayr wept when his wife died", "Aishah asked why he wept", "He recalled the Throne shaking for Sa'd"],
+      source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "ليحق لي أن لا أبكي على أحد بعد سعد بن معاذ"),
+      difficulty: 4,
+      questions: [
+        { q: "What news made Usayd ibn Hudayr cover his face and weep?", a: "His wife had died", wrong: ["His son had died", "A battle was lost", "His house had burned"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "فنعوا له امرأته، فتقنع يبكي"), why: "They told him his wife had died, so he covered his face and wept." },
+        { q: "Where was the group coming back from when Usayd wept?", a: "Makkah", wrong: ["Khaybar", "Tabuk", "Ta'if"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "قافلين من مكة"), why: "We were coming back from Makkah." },
+        { q: "After whom did Usayd say he should weep for no one?", a: "Sa'd ibn Mu'adh", wrong: ["Hamzah", "Mus'ab", "His father"], why: "It is right for me not to weep for anyone after Sa'd ibn Mu'adh." },
+        { q: "Usayd recalled that the Throne shook at Sa'd's death.", tf: true, source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "لقد اهتز العرش لوفاة سعد بن معاذ"), why: "He heard the Prophet ﷺ say the Throne shook at Sa'd's death." }
+      ]
+    },
+    {
+      slug: "hardest-loss",
+      title: "The hardest loss",
+      line: "After the Prophet ﷺ and his two companions, no loss was harder.",
+      facts: ["Aishah said it of Sa'd ibn Mu'adh", "No loss was harder on the Muslims", "Only the Prophet ﷺ and his two companions came first"],
+      source: siyar(1, 296, "Sa'd ibn Mu'adh", "Aishah said: no one's loss was harder on the Muslims, after the Prophet ﷺ and his two companions, than the loss of Sa'd ibn Mu'adh. Al-Husayn, of the family of Sa'd: Sa'd was white, tall, handsome, with a fine face, large eyes and a fine beard, and he lived thirty-seven years.", "أحد أشد فقدا على المسلمين بعد النبي -صلى الله عليه وسلم- وصاحبيه"),
+      difficulty: 3,
+      questions: [
+        { q: "Who said no loss was harder on the Muslims than Sa'd's?", a: "Aishah", wrong: ["Umm Salamah", "Hafsah", "Fatimah"], why: "Aishah said it." },
+        { q: "Whose loss did Aishah call the hardest after the Prophet ﷺ and his two companions?", a: "Sa'd ibn Mu'adh's", wrong: ["Hamzah's", "Ja'far's", "Mus'ab's"], why: "No one's loss was harder on the Muslims than Sa'd ibn Mu'adh's." },
+        { q: "Aishah put Sa'd's loss right after the Prophet ﷺ and his two companions.", tf: true, why: "After the Prophet ﷺ and his two companions, no loss was harder." }
+      ]
+    },
+    {
+      slug: "died-at-37",
+      title: "Gone at thirty-seven",
+      line: "Sa'd died young, at thirty-seven, and was buried at al-Baqi.",
+      facts: ["He was thirty-seven years old", "The Prophet ﷺ prayed over him", "He was buried at al-Baqi"],
+      source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "وهو يومئذ ابن سبع وثلاثين سنة"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Sa'd ibn Mu'adh when he died?", a: "Thirty-seven", wrong: ["Twenty-five", "Fifty", "Sixty-three"], why: "He was then thirty-seven years old." },
+        { q: "Who led the funeral prayer for Sa'd ibn Mu'adh?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Bakr", "Umar", "Usayd ibn Hudayr"], source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "فصلى عليه رسول الله -صلى الله عليه وسلم- ودفن بالبقيع"), why: "The Messenger of Allah ﷺ prayed over him." },
+        { q: "Where was Sa'd ibn Mu'adh buried?", a: "Al-Baqi", wrong: ["Uhud", "Quba", "Makkah"], source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "فصلى عليه رسول الله -صلى الله عليه وسلم- ودفن بالبقيع"), why: "He was buried at al-Baqi." },
+        { q: "Sa'd ibn Mu'adh was white, tall and handsome.", tf: true, source: siyar(1, 296, "Sa'd ibn Mu'adh", "Aishah said: no one's loss was harder on the Muslims, after the Prophet ﷺ and his two companions, than the loss of Sa'd ibn Mu'adh. Al-Husayn, of the family of Sa'd: Sa'd was white, tall, handsome, with a fine face, large eyes and a fine beard, and he lived thirty-seven years.", "كان سعد أبيض، طوالا، جميلا، حسن الوجه"), why: "Sa'd was white, tall and handsome, with a fine face." }
+      ]
+    },
+    {
       slug: "handkerchiefs",
       title: "Softer than silk",
       line: "Sa'd's handkerchiefs in Paradise are softer than silk.",
@@ -1261,6 +1456,34 @@ const SAD_MUADH: DeepUnit = {
         { q: "What did the companions admire?", a: "A soft silk cloth", wrong: ["A golden sword", "A fast horse", "A big house"], why: "They touched it and loved its softness." },
         { q: "What of Sa'd's is better in Paradise?", a: "His handkerchiefs", wrong: ["His sword", "His house", "His camel"], why: "Even his handkerchiefs there are better and softer." },
         { q: "The best things of this world are small next to Paradise.", tf: true, why: "Even a handkerchief there beats fine silk here." }
+      ]
+    },
+    {
+      slug: "his-grandson",
+      title: "You look like Sa'd",
+      line: "Anas wept when he met Sa'd's grandson Waqid.",
+      facts: ["Waqid ibn Amr was Sa'd's grandson", "Anas told him: you resemble Sa'd", "Anas wept as he remembered Sa'd"],
+      source: hadith("tirmidhi", "1723", "Waqid ibn Amr ibn Sa'd ibn Mu'adh", "Sahih", "Waqid ibn Amr ibn Sa'd ibn Mu'adh went to Anas ibn Malik, who asked who he was. When Waqid told him, Anas wept and said: you resemble Sa'd. Sa'd was one of the greatest and tallest of people.", "was one of the greatest people, and of the tallest"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Waqid ibn Amr to Sa'd ibn Mu'adh?", a: "His grandson", wrong: ["His brother", "His nephew", "His teacher"], why: "Waqid was the son of Amr, the son of Sa'd ibn Mu'adh." },
+        { q: "What did Anas tell Waqid?", a: "You resemble Sa'd", wrong: ["You are late", "You are a poet", "You are from Makkah"], why: "He said: you resemble Sa'd." },
+        { q: "What did Anas do when he learned who Waqid was?", a: "He wept", wrong: ["He laughed", "He left", "He stood silent"], why: "So he began to cry." },
+        { q: "Anas said Sa'd was one of the tallest of people.", tf: true, why: "Sa'd was one of the greatest people, and of the tallest." }
+      ]
+    },
+    {
+      slug: "his-children",
+      title: "His children",
+      line: "Sa'd left two sons, Abdullah and Amr.",
+      facts: ["Sa'd had two sons", "Their names were Abdullah and Amr", "Amr had nine children"],
+      source: siyar(1, 297, "Sa'd ibn Mu'adh", "Sa'd had two sons, Abdullah and Amr, and Amr had nine children.", "كان لسعد من الولد: عبد الله، وعمرو، فكان لعمرو تسعة أولاد"),
+      difficulty: 2,
+      questions: [
+        { q: "How many sons did Sa'd ibn Mu'adh have?", a: "Two", wrong: ["One", "Five", "Nine"], why: "Sa'd had two sons, Abdullah and Amr." },
+        { q: "Which son of Sa'd ibn Mu'adh had nine children?", a: "Amr", wrong: ["Abdullah", "Waqid", "Al-Harith"], why: "Amr had nine children." },
+        { q: "How many children did Amr ibn Sa'd have?", a: "Nine", wrong: ["Two", "Four", "Twelve"], why: "Amr had nine children." },
+        { q: "One of Sa'd ibn Mu'adh's sons was named Abdullah.", tf: true, why: "His sons were Abdullah and Amr." }
       ]
     }
   ]
