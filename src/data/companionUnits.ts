@@ -8818,7 +8818,7 @@ const IBN_ABBAS: DeepUnit = {
     },
     {
       slug: "surah-an-nur-at-hajj",
-      title: "Surah an-Nur on the Hajj season",
+      title: "Explaining an-Nur at the Hajj",
       line: "Abu Wa'il: had Persia and Rome heard him, they would believe.",
       facts: ["Ibn Abbas led the Hajj season", "He recited and explained Surah an-Nur", "Abu Wa'il had never heard a man speak like it"],
       source: siyar(3, 351, "Abdullah ibn Abbas", "... Abbas, unless someone says: the Messenger of Allah ﷺ said. Tawus said: I met about five hundred of the Companions; when they discussed with Ibn Abbas and differed from him, he kept explaining until they came to his view. Yazid ibn al-Asamm: Mu'awiyah went out on Hajj with Ibn Abbas. Mu'awiyah had a procession, and Ibn Abbas had a procession of people seeking knowledge. Abu Wa'il: Ibn Abbas gave us a talk while he led the Hajj season. He opened Surah an-Nur, reciting and explaining, and I began to say: I have never seen or heard the words of a man like this; if Persia, Rome and the Turks heard him, they would accept Islam. Masruq said: when I saw Ibn Abbas I said: the most handsome of people; when he spoke I said: the most eloquent of people; when he told hadith I said: the most learned of people. Al-Qasim ibn Muhammad said: I never saw anything false in the gathering of Ibn Abbas.", "لو سمعته فارس، والروم، والترك، لأسلمت"),
