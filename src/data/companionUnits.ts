@@ -3419,6 +3419,48 @@ const JABIR: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The great imam of Banu Salimah",
+      line: "Jabir ibn Abdullah was a great imam and faqih of the Ansar.",
+      facts: ["His kunya was Abu Abdullah", "He was of Banu Salimah of the Khazraj", "Adh-Dhahabi calls him the imam, the hafiz, the faqih"],
+      source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "الإمام الكبير، المجتهد، الحافظ، صاحب رسول الله"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Jabir ibn Abdullah's kunya?", a: "Abu Abdullah", wrong: ["Abu Hurayrah", "Abu Talhah", "Abu Umamah"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "أبو عبد الله، وأبو عبد الرحمن الأنصاري"), why: "Adh-Dhahabi calls him Abu Abdullah, and also Abu Abd ar-Rahman." },
+        { q: "Which tribe of the Ansar was Jabir ibn Abdullah from?", a: "The Khazraj", wrong: ["The Aws", "Quraysh", "Thaqif"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "الأنصاري، الخزرجي، السلمي، المدني، الفقيه"), why: "He was al-Ansari al-Khazraji as-Salami." },
+        { q: "What was Jabir's grandfather's name?", a: "Amr ibn Haram", wrong: ["Zayd ibn Qays", "Mu'adh ibn an-Nu'man", "Kulayb ibn Tha'labah"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "جابر بن عبد الله بن عمرو بن حرام السلمي"), why: "Jabir ibn Abdullah ibn Amr ibn Haram." },
+        { q: "Adh-Dhahabi calls Jabir a faqih, a scholar of the law.", tf: true, source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "الأنصاري، الخزرجي، السلمي، المدني، الفقيه"), why: "He ends his name with al-faqih." }
+      ]
+    },
+    {
+      slug: "youngest-at-aqabah",
+      title: "Youngest at Aqabah",
+      line: "Jabir was the youngest of the seventy at Aqabah.",
+      facts: ["He came to Aqabah with his father", "He was the youngest of the seventy", "He was the last of them to die"],
+      source: siyar(3, 192, "Jabir ibn Abdullah", "Kharijah ibn al-Harith said: Jabir ibn Abdullah died in the year 78, aged ninety-four. He had lost his sight. I saw a cloak on his bier, and Aban ibn Uthman, the governor of Madinah, prayed over him. Ibn Sa'd said: Jabir was at Aqabah with the seventy, and he was the youngest of them. Jabir said: the Messenger of Allah ﷺ said to us on the day of al-Hudaybiyah: today you are the best of the people of the earth. And we were one thousand four hundred.", "شهد جابر العقبة مع السبعين، وكان أصغرهم"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Jabir compare in age with the seventy at Aqabah?", a: "He was the youngest", wrong: ["He was the oldest", "He was their leader", "He was in the middle"], why: "Ibn Sa'd: Jabir was at Aqabah with the seventy, and he was the youngest of them." },
+        { q: "Who came with Jabir to the night of Aqabah?", a: "His father", wrong: ["His brother", "His uncle", "His son"], source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "شهد ليلة العقبة مع والده"), why: "He was at the night of Aqabah with his father." },
+        { q: "Of all the people at the second Aqabah, who died last?", a: "Jabir ibn Abdullah", wrong: ["Ka'b ibn Malik", "Al-Bara ibn Ma'rur", "As'ad ibn Zurarah"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "وكان آخر من شهد ليلة العقبة الثانية موتا"), why: "He was the last to die of those at the second Aqabah." },
+        { q: "Jabir's father was one of the leaders chosen at Aqabah.", tf: true, source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "وكان والده من النقباء البدريين"), why: "His father was one of the chosen leaders, and a man of Badr." }
+      ]
+    },
+    {
+      slug: "obeyed-father",
+      title: "He stayed for his sisters",
+      line: "Jabir stayed home for his sisters, as his father told him.",
+      facts: ["His father went out to Uhud", "Jabir stayed behind for his sisters", "Later he was at the Trench and under the Tree"],
+      source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "وكان جابر قد أطاع أباه يوم أحد، وقعد لأجل أخواته"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did Jabir stay home on the day of Uhud?", a: "To look after his sisters", wrong: ["He was ill", "He was in Makkah", "He was too old"], why: "He obeyed his father and stayed behind for his sisters." },
+        { q: "Whose word did Jabir follow on the day of Uhud?", a: "His father's", wrong: ["His mother's", "His uncle's", "His teacher's"], why: "Jabir obeyed his father on the day of Uhud." },
+        { q: "Which pledge was Jabir at after the Trench?", a: "The Pledge under the Tree", wrong: ["The first Aqabah", "The pledge of the women", "The Pledge at Mina"], source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "ثم شهد الخندق وبيعة الشجرة"), why: "Then he was at the Trench and the Pledge under the Tree." },
+        { q: "Jabir was at the battle of the Trench.", tf: true, source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "ثم شهد الخندق وبيعة الشجرة"), why: "Then he was at the Trench and the Pledge under the Tree." }
+      ]
+    },
+    {
       slug: "father-at-uhud",
       title: "His father at Uhud",
       line: "Jabir's father was martyred at Uhud.",
@@ -3429,6 +3471,20 @@ const JABIR: DeepUnit = {
         { q: "Where was Jabir's father martyred?", a: "At Uhud", wrong: ["At Badr", "At Tabuk", "At Khaybar"], why: "His father fell at the battle of Uhud." },
         { q: "What were the angels doing for his father?", a: "Shading him with their wings", wrong: ["Carrying swords", "Building a house", "Calling the adhan"], why: "The angels kept shading him with their wings." },
         { q: "The Prophet ﷺ forbade Jabir from crying.", tf: false, why: "The Prophet ﷺ did not forbid him." }
+      ]
+    },
+    {
+      slug: "your-father-spoke",
+      title: "Allah spoke to his father",
+      line: "The Prophet ﷺ told Jabir: Allah spoke to your father.",
+      facts: ["Jabir was sad after Uhud", "His father left family and debt", "Allah spoke to his father without a veil"],
+      source: hadith("tirmidhi", "3010", "Jabir ibn Abdullah", "Hasan", "The Prophet ﷺ saw Jabir sad after his father was martyred at Uhud, leaving family and debt. He said: Allah speaks to no one except from behind a veil, but He spoke to your father directly. His father asked to live again to be killed for Allah a second time.", "Allah does not speak to anyone except from behind a veil, but He brought your father to speak to Him directly"),
+      difficulty: 3,
+      questions: [
+        { q: "Why was Jabir upset when the Prophet ﷺ met him?", a: "His father was martyred, leaving family and debt", wrong: ["He lost his camel", "He was ill", "He missed a battle"], why: "My father was martyred, leaving my family and debt behind." },
+        { q: "How did Allah speak to Jabir's father?", a: "Directly, without a veil", wrong: ["Through a dream", "Through an angel", "In a letter"], why: "Allah brought your father to speak to Him directly." },
+        { q: "What did Jabir's father ask Allah for?", a: "Life again, to fight for Him a second time", wrong: ["Wealth for his family", "A palace in Paradise", "To see Jabir once"], why: "Give me life so that I may fight for You a second time." },
+        { q: "The Prophet ﷺ gave Jabir good news about his father.", tf: true, why: "Shall I give you news of what your father met Allah with?" }
       ]
     },
     {
@@ -3471,6 +3527,20 @@ const JABIR: DeepUnit = {
       ]
     },
     {
+      slug: "under-the-tree",
+      title: "Under the Tree",
+      line: "At al-Hudaybiyah, Jabir and 1,400 others pledged not to flee.",
+      facts: ["They were 1,400 that day", "Umar held the Prophet's ﷺ hand", "They pledged not to flee"],
+      source: hadith("muslim", "1856a", "Jabir ibn Abdullah", "Sahih", "We were one thousand four hundred on the day of al-Hudaybiyah. We pledged to him while Umar held his hand under the tree, a samurah. We pledged that we would not flee, and we did not pledge to death.", "We took oath to the effect that we would not flee"),
+      difficulty: 3,
+      questions: [
+        { q: "How many were at al-Hudaybiyah, in this report of Jabir?", a: "1,400", wrong: ["300", "700", "10,000"], why: "We were one thousand four hundred on the day of al-Hudaybiyah." },
+        { q: "Who held the Prophet's ﷺ hand during the pledge?", a: "Umar", wrong: ["Abu Bakr", "Ali", "Uthman"], why: "Umar was holding his hand under the tree." },
+        { q: "What did they pledge under the tree?", a: "That they would not flee", wrong: ["That they would enter Makkah", "That they would build a mosque", "That they would fast"], why: "We took oath that we would not flee." },
+        { q: "Jabir said they pledged to fight to death.", tf: false, why: "We did not take oath to fight to death." }
+      ]
+    },
+    {
       slug: "the-camel",
       title: "Jabir's tired camel",
       line: "The Prophet ﷺ bought Jabir's camel, then gave it back.",
@@ -3495,6 +3565,142 @@ const JABIR: DeepUnit = {
         { q: "What did Jabir ask about?", a: "His inheritance", wrong: ["The weather", "A battle", "A camel race"], why: "To whom will my inheritance go?" },
         { q: "Visiting the sick is part of the sunnah.", tf: true, why: "The Prophet ﷺ himself visited Jabir." }
       ]
+    },
+    {
+      slug: "bahrain-promise",
+      title: "The promise of Bahrain",
+      line: "Abu Bakr kept the Prophet's ﷺ promise to Jabir.",
+      facts: ["The Prophet ﷺ promised Jabir a gift from Bahrain", "The money came after he ﷺ died", "Abu Bakr paid every promise of the Prophet ﷺ"],
+      source: hadith("bukhari", "4383", "Jabir ibn Abdullah", "Sahih", "The Prophet ﷺ told Jabir: if the money of Bahrain comes, I will give you this much and this much. It came only after he died. Abu Bakr announced: whoever had a promise from the Prophet ﷺ, come to me. Jabir came, and Abu Bakr gave him.", "If the revenue of Al-Bahrain should come, I will give you so much and so much"),
+      difficulty: 3,
+      questions: [
+        { q: "From where did the Prophet ﷺ promise Jabir a gift?", a: "From the money of Bahrain", wrong: ["From Khaybar", "From Yemen", "From the spoils of Badr"], why: "If the revenue of al-Bahrain should come, I will give you so much." },
+        { q: "When did the money of Bahrain arrive?", a: "After the Prophet ﷺ died", wrong: ["The next day", "Before the Hijrah", "During Uhud"], why: "It did not come till the Prophet ﷺ had died." },
+        { q: "Who kept the Prophet's ﷺ promise to Jabir?", a: "Abu Bakr", wrong: ["Umar", "Uthman", "Ali"], why: "Abu Bakr ordered: whoever had a promise from the Prophet ﷺ, come to me." },
+        { q: "Abu Bakr called on anyone owed by the Prophet ﷺ to come to him.", tf: true, why: "Whoever had any debt or promise due upon the Prophet ﷺ should present himself." }
+      ]
+    },
+    {
+      slug: "his-teachers",
+      title: "Whom he learned from",
+      line: "Besides the Prophet ﷺ, Jabir learned from the great Companions.",
+      facts: ["He narrated much from the Prophet ﷺ", "He also narrated from Umar, Ali and Abu Bakr", "And from Abu Ubaydah, Mu'adh and az-Zubayr"],
+      source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "وعن: عمر، وعلي، وأبي بكر، وأبي عبيدة، ومعاذ بن جبل، والزبير"),
+      difficulty: 3,
+      questions: [
+        { q: "From whom did Jabir narrate much knowledge?", a: "The Prophet ﷺ", wrong: ["Ka'b al-Ahbar", "The People of the Book", "The poets"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "روى: علما كثيرا عن النبي"), why: "He narrated much knowledge from the Prophet ﷺ." },
+        { q: "Which of these did Jabir also narrate from?", a: "Mu'adh ibn Jabal", wrong: ["Al-Hasan al-Basri", "Ata ibn Abi Rabah", "Mujahid"], why: "He narrated from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal and az-Zubayr." },
+        { q: "Jabir narrated from Abu Ubaydah.", tf: true, why: "Abu Ubaydah is in the list of those he narrated from." }
+      ]
+    },
+    {
+      slug: "mufti-of-madinah",
+      title: "Mufti of Madinah",
+      line: "In his time, Jabir was the mufti of Madinah.",
+      facts: ["People came to him for fatwas", "He lived some years after Ibn Umar", "He was left alone in knowledge"],
+      source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "وكان مفتي المدينة في زمانه"),
+      difficulty: 2,
+      questions: [
+        { q: "What role did Jabir hold in Madinah in his time?", a: "Its mufti", wrong: ["Its governor", "Its judge of war", "Its tax collector"], why: "He was the mufti of Madinah in his time." },
+        { q: "After which Companion did Jabir live on for some years?", a: "Ibn Umar", wrong: ["Ibn Abbas", "Anas", "Abu Hurayrah"], source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "عاش بعد ابن عمر أعواما، وتفرد"), why: "He lived some years after Ibn Umar." },
+        { q: "Jabir was a mufti in Kufa.", tf: false, why: "He was the mufti of Madinah." }
+      ]
+    },
+    {
+      slug: "his-students",
+      title: "Those who learned from him",
+      line: "Great scholars of the next generation learned from Jabir.",
+      facts: ["Sa'id ibn al-Musayyib learned from him", "So did Ata, al-Hasan al-Basri and Mujahid", "Many others besides them"],
+      source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "حدث عنه: ابن المسيب، وعطاء بن أبي رباح"),
+      difficulty: 3,
+      questions: [
+        { q: "Which scholar of Makkah narrated from Jabir?", a: "Ata ibn Abi Rabah", wrong: ["Malik ibn Anas", "Ash-Shafi'i", "Ahmad ibn Hanbal"], why: "Ibn al-Musayyib and Ata ibn Abi Rabah narrated from him." },
+        { q: "Which scholar of Basra narrated from Jabir?", a: "Al-Hasan al-Basri", wrong: ["Al-Bukhari", "Abu Hanifah", "Ibn Kathir"], source: siyar(3, 189, "Jabir ibn Abdullah", "Jabir ibn Abdullah ibn Amr ibn Haram as-Salami, of Banu Salimah: the great imam, the mujtahid, the hafiz, the companion of the Messenger of Allah ﷺ, Abu Abdullah, also called Abu Abd ar-Rahman, al-Ansari al-Khazraji as-Salami of Madinah, the faqih. He was among the people of the Pledge of Ridwan, and he was the last to die of those who were present on the night of the second Aqabah. He narrated much knowledge from the Prophet ﷺ, and from Umar, Ali, Abu Bakr, Abu Ubaydah, Mu'adh ibn Jabal, az-Zubayr and others. Ibn al-Musayyib, Ata ibn Abi Rabah, al-Hasan al-Basri, Abu Ja'far al-Baqir, Muhammad ibn al-Munkadir and many others narrated from him.", "وسالم بن أبي الجعد، والحسن البصري"), why: "Al-Hasan al-Basri is among those who narrated from him." },
+        { q: "Who met Jabir the year he stayed in Makkah?", a: "Ata and Amr", wrong: ["Malik and Sufyan", "Ahmad and Yahya", "Al-Bukhari and Muslim"], source: siyar(3, 191, "Jabir ibn Abdullah", "Ibn Uyaynah said: Ata and Amr met Jabir ibn Abdullah in the year he stayed near the Kaaba in Makkah. It is said he lived ninety-four years. Ubaydullah ibn Miqsam said: Jabir ibn Abdullah travelled at the end of his life to Makkah for hadith he had heard, then went back to Madinah.", "لقي عطاء، وعمرو جابر بن عبد الله سنة جاور بمكة"), why: "Ata and Amr met Jabir in the year he stayed near the Kaaba." },
+        { q: "Mujahid and ash-Sha'bi narrated from Jabir.", tf: true, source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "ومجاهد، والشعبي"), why: "Mujahid and ash-Sha'bi are in the list." }
+      ]
+    },
+    {
+      slug: "the-arif",
+      title: "Umar's choice",
+      line: "Umar made Jabir an arif, a leader over a group.",
+      facts: ["An arif looked after a group of people", "Umar chose Jabir for it", "Abu Nadrah reported it"],
+      source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "كان جابر بن عبد الله عريفا، عرفه عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "Who made Jabir an arif over his people?", a: "Umar", wrong: ["Abu Bakr", "Mu'awiyah", "Uthman"], why: "Jabir was an arif; Umar made him one." },
+        { q: "What was an arif?", a: "A leader over a group of people", wrong: ["A Quran reciter", "A night guard", "A poet"], why: "An arif looked after a group and spoke for them." },
+        { q: "Who reported that Umar made Jabir an arif?", a: "Abu Nadrah", wrong: ["Abu Hurayrah", "Ibn Shihab", "Makhul"], why: "Abu Nadrah said it." }
+      ]
+    },
+    {
+      slug: "travelled-for-hadith",
+      title: "A journey for hadith",
+      line: "Late in life, Jabir travelled to Makkah for hadith.",
+      facts: ["He was old when he made the journey", "He went to Makkah for hadith he had heard", "Then he returned to Madinah"],
+      source: siyar(3, 191, "Jabir ibn Abdullah", "Ibn Uyaynah said: Ata and Amr met Jabir ibn Abdullah in the year he stayed near the Kaaba in Makkah. It is said he lived ninety-four years. Ubaydullah ibn Miqsam said: Jabir ibn Abdullah travelled at the end of his life to Makkah for hadith he had heard, then went back to Madinah.", "رحل جابر بن عبد الله في آخر عمره إلى مكة في أحاديث سمعها"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Jabir travel late in life for hadith?", a: "Makkah", wrong: ["Kufa", "Damascus", "Basra"], why: "He travelled at the end of his life to Makkah for hadith he had heard." },
+        { q: "Where did Jabir go after that journey?", a: "Back to Madinah", wrong: ["To Sham", "To Egypt", "To Yemen"], source: siyar(3, 191, "Jabir ibn Abdullah", "Ibn Uyaynah said: Ata and Amr met Jabir ibn Abdullah in the year he stayed near the Kaaba in Makkah. It is said he lived ninety-four years. Ubaydullah ibn Miqsam said: Jabir ibn Abdullah travelled at the end of his life to Makkah for hadith he had heard, then went back to Madinah.", "ثم انصرف إلى المدينة"), why: "Then he went back to Madinah." },
+        { q: "Jabir stopped seeking knowledge when he grew old.", tf: false, why: "He travelled for hadith at the end of his life." }
+      ]
+    },
+    {
+      slug: "his-look",
+      title: "A white turban",
+      line: "Jabir wore a white turban and kept his garment above his ankles.",
+      facts: ["His lower garment did not reach his ankles", "He wore a white turban hanging behind", "In old age his hair and beard were white"],
+      source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "كان جابر لا يبلغ إزاره كعبه، وعليه عمامة بيضاء"),
+      difficulty: 3,
+      questions: [
+        { q: "How far down did Jabir's lower garment reach?", a: "Above his ankles", wrong: ["To the ground", "Below his heels", "To his knees only"], why: "His lower garment did not reach his ankles." },
+        { q: "What color was Jabir's turban?", a: "White", wrong: ["Black", "Green", "Red"], why: "He wore a white turban." },
+        { q: "With what did Jabir dye his hair and beard?", a: "Wars, a yellow dye", wrong: ["Henna, red", "Black dye", "Saffron oil"], source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "مصفرا لحيته ورأسه بالورس"), why: "His beard and head were dyed yellow with wars." },
+        { q: "Jabir let the end of his turban hang behind him.", tf: true, why: "I saw that he had let it hang behind him." }
+      ]
+    },
+    {
+      slug: "lost-his-sight",
+      title: "Blind in old age",
+      line: "Jabir lived to old age and lost his sight.",
+      facts: ["He grew old and lost his sight", "He came near ninety", "Zayd ibn Aslam also said his sight went"],
+      source: siyar(3, 190, "Jabir ibn Abdullah", "Also Mujahid, ash-Sha'bi, Tawus, Amr ibn Dinar and a great many others narrated from him. He was the mufti of Madinah in his time. He lived some years after Ibn Umar, and was left alone in it. He was at the night of Aqabah with his father, and his father was one of the leaders chosen that night and a man of Badr, martyred on the day of Uhud. Jabir obeyed his father on the day of Uhud and stayed behind for the sake of his sisters. Then he was at the Trench and the Pledge under the Tree. He grew old, lost his sight and came near ninety.", "وشاخ، وذهب بصره، وقارب التسعين"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Jabir lose in old age?", a: "His sight", wrong: ["His hearing", "His memory", "His voice"], why: "He grew old and lost his sight." },
+        { q: "Near what age did Jabir come?", a: "Ninety", wrong: ["Sixty", "Seventy", "One hundred and twenty"], why: "He came near ninety." },
+        { q: "Who said that Jabir's sight went?", a: "Zayd ibn Aslam", wrong: ["Ata", "Mujahid", "Tawus"], source: siyar(3, 193, "Jabir ibn Abdullah", "Jabir said: the Messenger of Allah ﷺ visited me when I was unconscious; he made wudu and poured some of its water on me, and I came to. Zayd ibn Aslam said: Jabir's sight went.", "وقال زيد بن أسلم: كف بصر جابر"), why: "Zayd ibn Aslam said: Jabir's sight went." },
+        { q: "Jabir kept his eyesight until he died.", tf: false, why: "He lost his sight in old age." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "His death",
+      line: "Jabir died in 78, the last of the people of Aqabah.",
+      facts: ["He died in the year 78", "He was ninety-four", "Aban ibn Uthman led his funeral prayer"],
+      source: siyar(3, 192, "Jabir ibn Abdullah", "Kharijah ibn al-Harith said: Jabir ibn Abdullah died in the year 78, aged ninety-four. He had lost his sight. I saw a cloak on his bier, and Aban ibn Uthman, the governor of Madinah, prayed over him. Ibn Sa'd said: Jabir was at Aqabah with the seventy, and he was the youngest of them. Jabir said: the Messenger of Allah ﷺ said to us on the day of al-Hudaybiyah: today you are the best of the people of the earth. And we were one thousand four hundred.", "مات جابر بن عبد الله: سنة ثمان وسبعين، وهو ابن أربع وتسعين سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year after the Hijrah did Jabir die?", a: "78", wrong: ["32", "57", "93"], why: "Jabir ibn Abdullah died in the year 78." },
+        { q: "How old was Jabir when he died, by Kharijah's report?", a: "Ninety-four", wrong: ["Sixty-three", "Seventy", "One hundred"], why: "He was ninety-four." },
+        { q: "Who led the funeral prayer for Jabir?", a: "Aban ibn Uthman", wrong: ["Ibn Umar", "Anas ibn Malik", "Sa'id ibn al-Musayyib"], source: siyar(3, 192, "Jabir ibn Abdullah", "Kharijah ibn al-Harith said: Jabir ibn Abdullah died in the year 78, aged ninety-four. He had lost his sight. I saw a cloak on his bier, and Aban ibn Uthman, the governor of Madinah, prayed over him. Ibn Sa'd said: Jabir was at Aqabah with the seventy, and he was the youngest of them. Jabir said: the Messenger of Allah ﷺ said to us on the day of al-Hudaybiyah: today you are the best of the people of the earth. And we were one thousand four hundred.", "وصلى عليه: أبان بن عثمان، وهو والي المدينة"), why: "Aban ibn Uthman, the governor of Madinah, prayed over him." },
+        { q: "Jabir was the last to die of those at Aqabah.", tf: true, source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "وكان آخر من شهد العقبة موتا"), why: "He was the last to die of those at Aqabah." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "1,540 hadith",
+      line: "Jabir's Musnad holds 1,540 hadith.",
+      facts: ["His Musnad reached 1,540 hadith", "Bukhari and Muslim agree on 58", "Muslim alone has 126"],
+      source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "بلغ ألفا وخمس مائة وأربعين حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith does Jabir's Musnad hold?", a: "1,540", wrong: ["179", "800", "5,374"], why: "His Musnad reached one thousand five hundred and forty hadith." },
+        { q: "On how many of Jabir's hadith do al-Bukhari and Muslim agree?", a: "58", wrong: ["2", "26", "126"], source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "اتفق له الشيخان: على ثمانية وخمسين حديثا"), why: "The two shaykhs agree on fifty-eight." },
+        { q: "How many of Jabir's hadith are in Muslim alone?", a: "126", wrong: ["8", "26", "58"], source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "ومسلم: بمائة وستة وعشرين حديثا"), why: "Muslim alone has one hundred and twenty-six." },
+        { q: "Al-Bukhari alone has twenty-six of Jabir's hadith.", tf: true, source: siyar(3, 194, "Jabir ibn Abdullah", "He was the last to die of those who were at Aqabah. Al-Waqidi, Yahya ibn Bukayr and a group said: he died in the year 78; Abu Nu'aym said 77. His Musnad reached one thousand five hundred and forty hadith. Al-Bukhari and Muslim agree on fifty-eight of them, al-Bukhari alone has twenty-six, and Muslim alone one hundred and twenty-six. Abu Nadrah said: Jabir ibn Abdullah was an arif, a leader over a group of people; Umar made him one. Abu Bakr al-Madani said: Jabir's lower garment did not reach his ankles, and he wore a white turban whose end he let hang behind him. Asim ibn Umar said: Jabir came to us, blind, in two sheets, his beard and head dyed yellow with wars, and a cup in his hand. Salamah ibn Wardan said: I saw Jabir with white hair and beard.", "وانفرد له البخاري: بستة وعشرين حديثا"), why: "Al-Bukhari alone has twenty-six." }
+      ]
     }
   ]
 };
@@ -3509,6 +3715,34 @@ const ABU_TALHAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Zayd ibn Sahl of Banu an-Najjar",
+      line: "Abu Talhah's name was Zayd ibn Sahl, of Banu an-Najjar.",
+      facts: ["His name was Zayd ibn Sahl", "He was of Banu an-Najjar of the Khazraj", "He was of the Prophet's ﷺ mother's kin"],
+      source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "واسمه: زيد بن سهل بن الأسود بن حرام"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abu Talhah's real name?", a: "Zayd ibn Sahl", wrong: ["Zayd ibn Thabit", "Sahl ibn Hunayf", "Zayd ibn Arqam"], why: "His name was Zayd ibn Sahl ibn al-Aswad." },
+        { q: "Which clan of the Khazraj was Abu Talhah from?", a: "Banu an-Najjar", wrong: ["Banu Salimah", "Banu Sa'idah", "Banu Abd al-Ashhal"], source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "الخزرجي، النجاري"), why: "He was al-Khazraji an-Najjari." },
+        { q: "How was Abu Talhah's clan linked to the Prophet ﷺ?", a: "They were his mother's kin", wrong: ["They were his father's clan", "They were Quraysh", "They were his wet-nurse's tribe"], source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "صاحب رسول الله -صلى الله عليه وسلم- ومن بني أخواله"), why: "He was of the Prophet's ﷺ maternal relatives." },
+        { q: "Abu Talhah was one of the Muhajirun of Makkah.", tf: false, source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "أبو طلحة الأنصاري زيد بن سهل"), why: "He was Abu Talhah al-Ansari, of the Ansar." }
+      ]
+    },
+    {
+      slug: "aqabah-and-badr",
+      title: "A chosen leader at Aqabah",
+      line: "Abu Talhah was a chosen leader at Aqabah, then fought at Badr.",
+      facts: ["He pledged on the night of Aqabah", "He was one of the twelve chosen leaders", "He was a leading man of Badr"],
+      source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "وأحد النقباء الاثني عشر ليلة العقبة"),
+      difficulty: 2,
+      questions: [
+        { q: "How many chosen leaders were there on the night of Aqabah?", a: "Twelve", wrong: ["Seven", "Forty", "Three"], why: "He was one of the twelve chosen leaders on the night of Aqabah." },
+        { q: "Which battle was Abu Talhah a leading man of?", a: "Badr", wrong: ["Mu'tah", "Yarmuk", "Qadisiyyah"], source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "وأحد أعيان البدريين"), why: "He was one of the leading men of Badr." },
+        { q: "Which early historians said Abu Talhah was at Aqabah and Badr?", a: "Urwah, Musa ibn Uqbah and Ibn Ishaq", wrong: ["Al-Bukhari and Muslim", "At-Tabari and Ibn Kathir", "Malik and ash-Shafi'i"], source: siyar(2, 28, "Abu Talhah", "He is the one about whom the Messenger of Allah ﷺ said: the voice of Abu Talhah in the army is better than a whole group. His virtues are many. The best-known view is that he died in Madinah, and Uthman prayed over him, in the year thirty-four. Urwah, Musa ibn Uqbah and Ibn Ishaq mentioned that Abu Talhah was among those present at Aqabah and at Badr.", "أن أبا طلحة ممن شهد العقبة وبدرا"), why: "Urwah, Musa ibn Uqbah and Ibn Ishaq mentioned it." },
+        { q: "Abu Talhah was at both Aqabah and Badr.", tf: true, source: siyar(2, 28, "Abu Talhah", "He is the one about whom the Messenger of Allah ﷺ said: the voice of Abu Talhah in the army is better than a whole group. His virtues are many. The best-known view is that he died in Madinah, and Uthman prayed over him, in the year thirty-four. Urwah, Musa ibn Uqbah and Ibn Ishaq mentioned that Abu Talhah was among those present at Aqabah and at Badr.", "أن أبا طلحة ممن شهد العقبة وبدرا"), why: "He was among those present at Aqabah and at Badr." }
+      ]
+    },
+    {
       slug: "anas-serves",
       title: "A servant for the Prophet ﷺ",
       line: "Abu Talhah brought young Anas to serve the Prophet ﷺ.",
@@ -3522,6 +3756,20 @@ const ABU_TALHAH: DeepUnit = {
       ]
     },
     {
+      slug: "one-shield",
+      title: "Under one shield",
+      line: "Abu Talhah and the Prophet ﷺ shared one shield.",
+      facts: ["They shielded themselves with one shield", "Abu Talhah was a good archer", "The Prophet ﷺ watched where his arrows fell"],
+      source: hadith("bukhari", "2902", "Anas ibn Malik", "Sahih", "Abu Talhah and the Prophet ﷺ used to shield themselves with one shield. Abu Talhah was a good archer, and when he shot, the Prophet ﷺ would look at where his arrows fell.", "used to shield themselves with one shield. Abu Talha was a good archer"),
+      difficulty: 2,
+      questions: [
+        { q: "How many shields did Abu Talhah and the Prophet ﷺ share?", a: "One", wrong: ["Two", "Three", "None"], why: "They used to shield themselves with one shield." },
+        { q: "What did the Prophet ﷺ do when Abu Talhah shot?", a: "Looked where his arrows fell", wrong: ["Shot beside him", "Turned back to camp", "Called the cavalry"], source: hadith("bukhari", "2902", "Anas ibn Malik", "Sahih", "Abu Talhah and the Prophet ﷺ used to shield themselves with one shield. Abu Talhah was a good archer, and when he shot, the Prophet ﷺ would look at where his arrows fell.", "would look at the target of his arrows"), why: "The Prophet ﷺ would look at the target of his arrows." },
+        { q: "What did Abu Talhah do with his hand at Uhud?", a: "Pushed the Prophet's ﷺ chest back", wrong: ["Raised a flag", "Held the reins", "Covered his own face"], source: siyar(2, 31, "Abu Talhah", "Anas said: Abu Talhah said: I will never take command over two men, nor blame them. Thabit, from Anas: Abu Talhah used to shoot in front of the Messenger of Allah ﷺ on the day of Uhud, and he was an archer. When Abu Talhah shot, the Messenger of Allah ﷺ would raise his eyes to look where his arrow fell. He would push the Prophet's chest back with his hand and say: O Messenger of Allah, like this, so that no arrow hits you.", "وكان يدفع صدر رسول الله بيده"), why: "He would push his chest back with his hand, so no arrow would hit him." },
+        { q: "Abu Talhah was a good archer.", tf: true, source: siyar(2, 31, "Abu Talhah", "Anas said: Abu Talhah said: I will never take command over two men, nor blame them. Thabit, from Anas: Abu Talhah used to shoot in front of the Messenger of Allah ﷺ on the day of Uhud, and he was an archer. When Abu Talhah shot, the Messenger of Allah ﷺ would raise his eyes to look where his arrow fell. He would push the Prophet's chest back with his hand and say: O Messenger of Allah, like this, so that no arrow hits you.", "وكان رجلا راميا"), why: "He was an archer." }
+      ]
+    },
+    {
       slug: "shield-at-uhud",
       title: "A shield at Uhud",
       line: "At Uhud, Abu Talhah stood as a shield for the Prophet ﷺ.",
@@ -3532,6 +3780,47 @@ const ABU_TALHAH: DeepUnit = {
         { q: "What did Abu Talhah do at Uhud?", a: "Shielded the Prophet ﷺ", wrong: ["Ran away", "Stayed home", "Joined Quraysh"], why: "He was shielding the Prophet ﷺ with his shield." },
         { q: "What was Abu Talhah known for in battle?", a: "Archery", wrong: ["Cooking", "Poetry", "Trading"], why: "He was a strong, experienced archer." },
         { q: "What did he ask the Prophet ﷺ not to do?", a: "Raise his head", wrong: ["Speak", "Eat", "Pray"], why: "Do not raise your head, lest an arrow hit you." }
+      ]
+    },
+    {
+      slug: "my-face-for-yours",
+      title: "My face for your face",
+      line: "Abu Talhah knelt before the Prophet ﷺ and offered himself.",
+      facts: ["He knelt before the Prophet ﷺ", "He said: my soul is a ransom for yours", "He said: my face is a shield for your face"],
+      source: siyar(2, 32, "Abu Talhah", "Anas: the Messenger of Allah ﷺ used to say: the voice of Abu Talhah in the army is better than a whole group. When he was left alone with the Prophet ﷺ, he would kneel before him and say: my soul is a ransom for your soul, and my face a shield for your face. Hammad ibn Salamah, from Thabit, from Anas: the Messenger of Allah ﷺ said: the voice of Abu Talhah is harder on the idolaters than a whole group. On the day of Hunayn the Messenger of Allah ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "نفسي لنفسك الفداء، ووجهي لوجهك الوقاء"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Talhah do when left alone with the Prophet ﷺ?", a: "He knelt before him", wrong: ["He sat behind him", "He walked away", "He slept"], source: siyar(2, 32, "Abu Talhah", "Anas: the Messenger of Allah ﷺ used to say: the voice of Abu Talhah in the army is better than a whole group. When he was left alone with the Prophet ﷺ, he would kneel before him and say: my soul is a ransom for your soul, and my face a shield for your face. Hammad ibn Salamah, from Thabit, from Anas: the Messenger of Allah ﷺ said: the voice of Abu Talhah is harder on the idolaters than a whole group. On the day of Hunayn the Messenger of Allah ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "وكان إذا بقي مع النبي -صلى الله عليه وسلم- جثا بين يديه"), why: "When he was left with the Prophet ﷺ, he would kneel before him." },
+        { q: "What did Abu Talhah offer as a ransom for the Prophet's ﷺ soul?", a: "His own soul", wrong: ["His garden", "His horse", "His sword"], why: "My soul is a ransom for your soul." },
+        { q: "Abu Talhah said his face was a shield for the Prophet's ﷺ?", a: "Face", wrong: ["Back", "Camel", "House"], why: "My face is a shield for your face." },
+        { q: "At Uhud, Abu Talhah told the Prophet ﷺ to keep low so no arrow hit him.", tf: true, source: siyar(2, 31, "Abu Talhah", "Anas said: Abu Talhah said: I will never take command over two men, nor blame them. Thabit, from Anas: Abu Talhah used to shoot in front of the Messenger of Allah ﷺ on the day of Uhud, and he was an archer. When Abu Talhah shot, the Messenger of Allah ﷺ would raise his eyes to look where his arrow fell. He would push the Prophet's chest back with his hand and say: O Messenger of Allah, like this, so that no arrow hits you.", "يا رسول الله، هكذا، لا يصيبك سهم"), why: "O Messenger of Allah, like this, so that no arrow hits you." }
+      ]
+    },
+    {
+      slug: "his-voice",
+      title: "Better than a whole group",
+      line: "His voice in the army was better than a whole group.",
+      facts: ["He had a loud, strong voice", "His voice was better than a whole group", "It was hard on the idolaters"],
+      source: siyar(2, 32, "Abu Talhah", "Anas: the Messenger of Allah ﷺ used to say: the voice of Abu Talhah in the army is better than a whole group. When he was left alone with the Prophet ﷺ, he would kneel before him and say: my soul is a ransom for your soul, and my face a shield for your face. Hammad ibn Salamah, from Thabit, from Anas: the Messenger of Allah ﷺ said: the voice of Abu Talhah is harder on the idolaters than a whole group. On the day of Hunayn the Messenger of Allah ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "صوت أبي طلحة في الجيش خير من فئة"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ say about Abu Talhah's voice in the army?", a: "It is better than a whole group", wrong: ["It is too loud", "It should be quiet", "It scares the camels"], why: "The voice of Abu Talhah in the army is better than a whole group." },
+        { q: "Whom was Abu Talhah's voice hard on?", a: "The idolaters", wrong: ["The Muslims", "The camels", "The children"], source: siyar(2, 32, "Abu Talhah", "Anas: the Messenger of Allah ﷺ used to say: the voice of Abu Talhah in the army is better than a whole group. When he was left alone with the Prophet ﷺ, he would kneel before him and say: my soul is a ransom for your soul, and my face a shield for your face. Hammad ibn Salamah, from Thabit, from Anas: the Messenger of Allah ﷺ said: the voice of Abu Talhah is harder on the idolaters than a whole group. On the day of Hunayn the Messenger of Allah ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "لصوت أبي طلحة أشد على المشركين من فئة"), why: "His voice is harder on the idolaters than a whole group." },
+        { q: "Who narrated the saying about Abu Talhah's voice?", a: "Anas ibn Malik", wrong: ["Abu Hurayrah", "Aishah", "Ibn Mas'ud"], source: siyar(2, 32, "Abu Talhah", "Anas: the Messenger of Allah ﷺ used to say: the voice of Abu Talhah in the army is better than a whole group. When he was left alone with the Prophet ﷺ, he would kneel before him and say: my soul is a ransom for your soul, and my face a shield for your face. Hammad ibn Salamah, from Thabit, from Anas: the Messenger of Allah ﷺ said: the voice of Abu Talhah is harder on the idolaters than a whole group. On the day of Hunayn the Messenger of Allah ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "حماد بن سلمة: عن ثابت، عن أنس، قال"), why: "Hammad ibn Salamah, from Thabit, from Anas." },
+        { q: "Abu Talhah had a quiet, weak voice.", tf: false, source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "وكان جلدا، صيتا، آدم، مربوعا"), why: "He was strong, with a loud voice." }
+      ]
+    },
+    {
+      slug: "the-guest",
+      title: "The guest and the lamp",
+      line: "Abu Talhah fed a guest and his family slept hungry.",
+      facts: ["A hungry man came, and the Prophet's ﷺ homes had only water.", "Abu Talhah put out the lamp so the guest ate alone.", "Allah was pleased with what they did."],
+      source: hadith("muslim", "2054c", "Abu Hurairah", "Sahih", "A hungry man came and the Prophet's ﷺ homes had only water. Abu Talhah took him home, put out the lamp and let the guest eat while his family went without. Allah was pleased, and the verse about preferring others came down.", "A person from the Ansar who was called Abu Talha stood up"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did they put out the lamp?", a: "So the guest would eat alone", wrong: ["To sleep early", "To save oil", "To hide from enemies"], why: "So he thought they were eating too." },
+        { q: "What did the Prophet's ﷺ homes have that night?", a: "Only water", wrong: ["Meat", "Bread", "Honey"], why: "There is nothing with me but water." },
+        { q: "Allah was pleased with Abu Talhah and his wife.", tf: true, why: "Allah was well pleased with what you both did." }
       ]
     },
     {
@@ -3549,16 +3838,16 @@ const ABU_TALHAH: DeepUnit = {
       ]
     },
     {
-      slug: "the-guest",
-      title: "The guest and the lamp",
-      line: "Abu Talhah fed a guest and his family slept hungry.",
-      facts: ["A hungry man came, and the Prophet's ﷺ homes had only water.", "Abu Talhah put out the lamp so the guest ate alone.", "Allah was pleased with what they did."],
-      source: hadith("muslim", "2054c", "Abu Hurairah", "Sahih", "A hungry man came and the Prophet's ﷺ homes had only water. Abu Talhah took him home, put out the lamp and let the guest eat while his family went without. Allah was pleased, and the verse about preferring others came down.", "A person from the Ansar who was called Abu Talha stood up"),
-      difficulty: 3,
+      slug: "patient-night",
+      title: "A patient night",
+      line: "Abu Talhah's son died, and his wife broke it gently.",
+      facts: ["His son died while he was away.", "His wife Umm Sulaym told him only in the morning.", "The Prophet ﷺ prayed for blessing on their night."],
+      source: hadith("bukhari", "1301", "Anas ibn Malik", "Sahih", "A son of Abu Talhah died while he was away. His wife prepared him and told Abu Talhah only in the morning. The Prophet ﷺ said: may Allah bless you in your night. They later had nine sons who all knew the Quran.", "May Allah bless you concerning your night"),
+      difficulty: 4,
       questions: [
-        { q: "Why did they put out the lamp?", a: "So the guest would eat alone", wrong: ["To sleep early", "To save oil", "To hide from enemies"], why: "So he thought they were eating too." },
-        { q: "What did the Prophet's ﷺ homes have that night?", a: "Only water", wrong: ["Meat", "Bread", "Honey"], why: "There is nothing with me but water." },
-        { q: "Allah was pleased with Abu Talhah and his wife.", tf: true, why: "Allah was well pleased with what you both did." }
+        { q: "Who was Abu Talhah's wife?", a: "Umm Sulaym", wrong: ["Umm Salamah", "Hafsah", "Asma"], why: "Umm Sulaym was Abu Talhah's wife and Anas's mother." },
+        { q: "What did the Prophet ﷺ pray for them?", a: "Blessing in their night", wrong: ["Wealth", "A long journey", "A big house"], why: "May Allah bless you concerning your night." },
+        { q: "Their later sons all became reciters of the Quran.", tf: true, why: "They had nine sons, all reciters of the Quran." }
       ]
     },
     {
@@ -3575,16 +3864,100 @@ const ABU_TALHAH: DeepUnit = {
       ]
     },
     {
-      slug: "patient-night",
-      title: "A patient night",
-      line: "Abu Talhah's son died, and his wife broke it gently.",
-      facts: ["His son died while he was away.", "His wife Umm Sulaym told him only in the morning.", "The Prophet ﷺ prayed for blessing on their night."],
-      source: hadith("bukhari", "1301", "Anas ibn Malik", "Sahih", "A son of Abu Talhah died while he was away. His wife prepared him and told Abu Talhah only in the morning. The Prophet ﷺ said: may Allah bless you in your night. They later had nine sons who all knew the Quran.", "May Allah bless you concerning your night"),
+      slug: "covered-safiyyah",
+      title: "He covered his face",
+      line: "Abu Talhah covered his face, then helped Safiyyah.",
+      facts: ["The Prophet's ﷺ camel slipped near Madinah", "Abu Talhah covered his own face first", "He covered Safiyyah and set the camel right"],
+      source: hadith("bukhari", "3085", "Anas ibn Malik", "Sahih", "Coming back from Usfan, the Prophet's ﷺ she-camel slipped with Safiyyah behind him. Abu Talhah jumped down, and the Prophet ﷺ said: take care of the lady. He covered his face, went to Safiyyah and covered her, and set the camel right.", "Abu Talha covered his face with a garment and went to Safiya and covered her with it"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was riding behind the Prophet ﷺ when the camel slipped?", a: "Safiyyah", wrong: ["Aishah", "Fatimah", "Umm Salamah"], why: "Safiyyah bint Huyay was riding behind him." },
+        { q: "What did the Prophet ﷺ tell Abu Talhah to do first?", a: "Take care of the lady", wrong: ["Catch the camel", "Call the army", "Bring water"], why: "The Prophet ﷺ said: take care of the lady." },
+        { q: "What did Abu Talhah cover before going to Safiyyah?", a: "His own face", wrong: ["The camel's eyes", "The saddle", "His sword"], why: "He covered his face with a garment and went to Safiyyah." },
+        { q: "They were coming back from Usfan.", tf: true, why: "We were returning from Usfan." }
+      ]
+    },
+    {
+      slug: "hunayn",
+      title: "The gear of twenty at Hunayn",
+      line: "At Hunayn, Abu Talhah won the gear of twenty fighters.",
+      facts: ["The Prophet ﷺ said: whoever kills a fighter, his gear is his", "Abu Talhah defeated twenty men that day", "He took the gear of all twenty"],
+      source: hadith("abudawud", "2718", "Anas ibn Malik", "Sahih", "On the day of Hunayn the Prophet ﷺ said: whoever kills a fighter, his gear is his. Abu Talhah took the gear of twenty men that day.", "Abu Talhah killed twenty men that day meaning the day of Hunain and got their spoils"),
+      difficulty: 3,
+      questions: [
+        { q: "At which battle did Abu Talhah win the gear of twenty men?", a: "Hunayn", wrong: ["Badr", "Uhud", "Khaybar"], why: "Abu Talhah killed twenty men that day, the day of Hunayn, and got their spoils." },
+        { q: "How many men's gear did Abu Talhah take at Hunayn?", a: "Twenty", wrong: ["Two", "Seven", "Fifty"], why: "He took the gear of twenty men that day." },
+        { q: "At Hunayn, who got a fallen fighter's gear?", a: "The one who defeated him", wrong: ["The army's leader", "The oldest man", "Nobody"], why: "He who kills a fighter gets his spoil." },
+        { q: "Abu Talhah took the gear of twenty men at Hunayn.", tf: true, why: "Abu Talhah killed twenty men that day and got their spoils." }
+      ]
+    },
+    {
+      slug: "fasted-after",
+      title: "Fasting after the Prophet ﷺ",
+      line: "After the Prophet ﷺ died, Abu Talhah fasted nearly every day.",
+      facts: ["In the Prophet's ﷺ life he fasted less, for jihad", "After the Prophet ﷺ he kept fasting", "He broke it only on the two Eids"],
+      source: hadith("bukhari", "2828", "Anas ibn Malik", "Sahih", "In the lifetime of the Prophet ﷺ, Abu Talhah did not fast much because of jihad. After the Prophet ﷺ died, I never saw him without fasting except on Eid al-Fitr and Eid al-Adha.", "I never saw him without fasting except on"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Abu Talhah not fast much in the Prophet's ﷺ lifetime?", a: "Because of jihad", wrong: ["He was ill", "He was travelling to trade", "He was too old"], source: hadith("bukhari", "2828", "Anas ibn Malik", "Sahih", "In the lifetime of the Prophet ﷺ, Abu Talhah did not fast much because of jihad. After the Prophet ﷺ died, I never saw him without fasting except on Eid al-Fitr and Eid al-Adha.", "Abu Talha did not fast because of the Jihad"), why: "In the Prophet's ﷺ lifetime, Abu Talhah did not fast because of jihad." },
+        { q: "On which days did Anas see Abu Talhah not fasting, after the Prophet ﷺ?", a: "The two Eids", wrong: ["Fridays", "Mondays", "The days of Ramadan"], why: "Except on Eid al-Fitr and Eid al-Adha." },
+        { q: "What else did Humayd report kept Abu Talhah from fasting?", a: "Travel or illness", wrong: ["Guests or trade", "Rain or cold", "Battle or Hajj"], source: siyar(2, 33, "Abu Talhah", "Anas said: Abu Talhah had more date-palm wealth than any other of the Ansar in Madinah. Humayd, from Anas: after the Prophet ﷺ, Abu Talhah would not leave fasting except when travelling or ill.", "كان أبو طلحة بعد النبي -صلى الله عليه وسلم- لا يفطر إلا في سفر أو مرض"), why: "After the Prophet ﷺ he would not leave fasting except when travelling or ill." },
+        { q: "Anas saw Abu Talhah fasting on the day of Eid.", tf: false, why: "He saw him without fasting on the two Eids." }
+      ]
+    },
+    {
+      slug: "never-to-lead",
+      title: "Not over two men",
+      line: "Abu Talhah said: I will never take command over two men.",
+      facts: ["He did not seek to be a leader", "He would not command even two men", "Nor would he blame them"],
+      source: siyar(2, 31, "Abu Talhah", "Anas said: Abu Talhah said: I will never take command over two men, nor blame them. Thabit, from Anas: Abu Talhah used to shoot in front of the Messenger of Allah ﷺ on the day of Uhud, and he was an archer. When Abu Talhah shot, the Messenger of Allah ﷺ would raise his eyes to look where his arrow fell. He would push the Prophet's chest back with his hand and say: O Messenger of Allah, like this, so that no arrow hits you.", "لا أتأمرن على اثنين، ولا أذمهما"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Talhah say he would never take command over?", a: "Two men", wrong: ["A whole army", "A city", "His family"], why: "I will never take command over two men." },
+        { q: "Abu Talhah said he would not command two men, nor?", a: "Blame them", wrong: ["Feed them", "Teach them", "Leave them"], why: "I will never take command over two men, nor blame them." },
+        { q: "Abu Talhah wanted to rule over others.", tf: false, why: "He said he would never take command over two men." }
+      ]
+    },
+    {
+      slug: "his-look",
+      title: "Strong and loud-voiced",
+      line: "Abu Talhah was strong, loud-voiced and of middle height.",
+      facts: ["He was strong", "He had a loud voice and brown skin", "He did not dye his white hair"],
+      source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "وكان جلدا، صيتا، آدم، مربوعا، لا يغير شيبه"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu Talhah's height?", a: "Middle height", wrong: ["Very tall", "Very short", "Taller than all"], why: "He was of middle height." },
+        { q: "What was Abu Talhah's skin colour?", a: "Brown", wrong: ["Very white", "Red", "Black"], why: "He was brown-skinned." },
+        { q: "What did Abu Talhah do with his white hair?", a: "Left it undyed", wrong: ["Dyed it red", "Dyed it black", "Shaved it"], why: "He did not dye his white hair." },
+        { q: "Abu Talhah was a strong man.", tf: true, why: "He was strong, with a loud voice." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "Twenty-some hadith",
+      line: "Abu Talhah narrated twenty-some hadith from the Prophet ﷺ.",
+      facts: ["He narrated twenty-some hadith", "Two are in both Sahihs", "His stepson Anas narrated from him"],
+      source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "روى عن النبي -صلى الله عليه وسلم-: نيفا وعشرين حديثا"),
       difficulty: 4,
       questions: [
-        { q: "Who was Abu Talhah's wife?", a: "Umm Sulaym", wrong: ["Umm Salamah", "Hafsah", "Asma"], why: "Umm Sulaym was Abu Talhah's wife and Anas's mother." },
-        { q: "What did the Prophet ﷺ pray for them?", a: "Blessing in their night", wrong: ["Wealth", "A long journey", "A big house"], why: "May Allah bless you concerning your night." },
-        { q: "Their later sons all became reciters of the Quran.", tf: true, why: "They had nine sons, all reciters of the Quran." }
+        { q: "About how many hadith did Abu Talhah narrate?", a: "Twenty-some", wrong: ["Five", "Two hundred", "A thousand"], why: "He narrated twenty-some hadith from the Prophet ﷺ." },
+        { q: "How many of Abu Talhah's hadith are in both Sahihs?", a: "Two", wrong: ["Ten", "Twenty", "None"], source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "منها في (الصحيحين) حديثان"), why: "Two of them are in the two Sahihs." },
+        { q: "Which stepson of Abu Talhah narrated from him?", a: "Anas ibn Malik", wrong: ["Usamah ibn Zayd", "Abdullah ibn Umar", "Jabir ibn Abdullah"], source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "روى عنه: ربيبه؛ أنس بن مالك"), why: "His stepson Anas ibn Malik narrated from him." },
+        { q: "Ibn Abbas narrated from Abu Talhah.", tf: true, source: siyar(2, 27, "Abu Talhah", "Abu Talhah al-Ansari, Zayd ibn Sahl ibn al-Aswad: companion of the Messenger of Allah ﷺ and one of his maternal relatives, one of the leading men of Badr, and one of the twelve chosen leaders on the night of Aqabah. His name is Zayd ibn Sahl ibn al-Aswad ibn Haram ... ibn Malik ibn an-Najjar, al-Khazraji an-Najjari. He has hadith. His stepson Anas ibn Malik, Zayd ibn Khalid al-Juhani, Ibn Abbas and his son Abu Ishaq Abdullah ibn Abi Talhah narrated from him. He fasted on and on after the Prophet ﷺ.", "وزيد بن خالد الجهني، وابن عباس"), why: "Zayd ibn Khalid al-Juhani and Ibn Abbas narrated from him." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "His death in 34 AH",
+      line: "Abu Talhah died in 34 AH, and Uthman prayed over him.",
+      facts: ["Adh-Dhahabi gives 34 AH", "Khalifah alone said 32", "Uthman prayed over him"],
+      source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "مات: سنة أربع وثلاثين"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year did Abu Talhah die, as the Siyar gives it?", a: "34 AH", wrong: ["11 AH", "60 AH", "3 AH"], why: "He died in the year thirty-four." },
+        { q: "Who led the funeral prayer for Abu Talhah?", a: "Uthman", wrong: ["Abu Bakr", "Mu'awiyah", "Ibn Umar"], source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "صلى عليه عثمان"), why: "Uthman prayed over him." },
+        { q: "Which historian alone said Abu Talhah died in 32 AH?", a: "Khalifah", wrong: ["Al-Waqidi", "Ibn Sa'd", "Ibn Ishaq"], source: siyar(2, 34, "Abu Talhah", "He died in the year thirty-four; Khalifah alone said thirty-two. He was strong, with a loud voice, brown-skinned and of middle height, and he did not dye his white hair. Uthman prayed over him. He narrated twenty-some hadith from the Prophet ﷺ; two of them are in the two Sahihs, al-Bukhari alone has one, and Muslim alone one.", "وقال خليفة وحده: سنة اثنتين وثلاثين"), why: "Khalifah alone said thirty-two." },
+        { q: "The best-known view is that Abu Talhah died in Madinah.", tf: true, source: siyar(2, 28, "Abu Talhah", "He is the one about whom the Messenger of Allah ﷺ said: the voice of Abu Talhah in the army is better than a whole group. His virtues are many. The best-known view is that he died in Madinah, and Uthman prayed over him, in the year thirty-four. Urwah, Musa ibn Uqbah and Ibn Ishaq mentioned that Abu Talhah was among those present at Aqabah and at Badr.", "والأشهر: أنه مات بالمدينة"), why: "The best-known view is that he died in Madinah." }
       ]
     }
   ]
@@ -5471,6 +5844,34 @@ const KHABBAB: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Khabbab of Tamim",
+      line: "Khabbab ibn al-Aratt was of Tamim, called Abu Yahya.",
+      facts: ["His full name was Khabbab ibn al-Aratt", "He was of the tribe of Tamim", "His kunya was Abu Yahya"],
+      source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "من تميم، أبو يحيى التميمي"),
+      difficulty: 2,
+      questions: [
+        { q: "Which tribe was Khabbab ibn al-Aratt from?", a: "Tamim", wrong: ["Quraysh", "Aws", "Thaqif"], why: "He was of Tamim, Abu Yahya at-Tamimi." },
+        { q: "What was Khabbab's kunya?", a: "Abu Yahya", wrong: ["Abu Hurayrah", "Abu Dharr", "Abu Talhah"], why: "Abu Yahya at-Tamimi." },
+        { q: "What other kunya is said for Khabbab?", a: "Abu Abdullah", wrong: ["Abu Bakr", "Abu Hafs", "Abu Sufyan"], source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "وقيل: كنيته أبو عبد الله"), why: "It is also said his kunya was Abu Abdullah." },
+        { q: "Adh-Dhahabi calls Khabbab one of the noblest early Muslims.", tf: true, source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "من نجباء السابقين"), why: "One of the noblest of the early Muslims." }
+      ]
+    },
+    {
+      slug: "among-the-first",
+      title: "Among the first to show Islam",
+      line: "Khabbab was among the first to show his Islam openly.",
+      facts: ["Mujahid named the first to show Islam openly", "Khabbab was among them, with Bilal and Ammar", "Ibn Ishaq made him the twentieth Muslim"],
+      source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "أول من أظهر إسلامه: رسول الله -صلى الله عليه وسلم- وأبو بكر، وخباب، وبلال، وصهيب، وعمار"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Khabbab among the first to do, said Mujahid?", a: "Show his Islam openly", wrong: ["Make Hijrah to Abyssinia", "Build a masjid", "Write the Quran"], why: "The first to show their Islam openly included Khabbab." },
+        { q: "Who was NOT named by Mujahid with Khabbab among the first to show Islam?", a: "Umar", wrong: ["Bilal", "Suhayb", "Ammar"], why: "Abu Bakr, Khabbab, Bilal, Suhayb and Ammar." },
+        { q: "What number Muslim was Khabbab, by Ibn Ishaq's count?", a: "The twentieth", wrong: ["The second", "The fortieth", "The hundredth"], source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "فذكر إسلام خباب بعد تسعة عشر إنسانا، وأنه كمل العشرين"), why: "Ibn Ishaq put his Islam after nineteen people, making him the twentieth." },
+        { q: "Mujahid named the Prophet ﷺ and Abu Bakr first in that list.", tf: true, why: "The Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar." }
+      ]
+    },
+    {
       slug: "the-blacksmith",
       title: "The blacksmith's debt",
       line: "Khabbab the blacksmith refused to leave Islam for his money.",
@@ -5498,16 +5899,16 @@ const KHABBAB: DeepUnit = {
       ]
     },
     {
-      slug: "beard-moving",
-      title: "Watching the Prophet ﷺ pray",
-      line: "Khabbab knew the Prophet ﷺ recited in Dhuhr by his beard moving.",
-      facts: ["Dhuhr and Asr are recited silently.", "Khabbab was asked how he knew the Prophet ﷺ recited in them.", "He said: by the movement of his beard."],
-      source: hadith("bukhari", "746", "Abu Ma'mar", "Sahih", "We asked Khabbab whether the Prophet ﷺ recited in Dhuhr and Asr. He said yes. We asked how he knew, and he said: by the movement of his beard.", "By the movement of his beard"),
-      difficulty: 3,
+      slug: "at-badr",
+      title: "Badr and every battle",
+      line: "Khabbab was at Badr and the battles after it.",
+      facts: ["He was at Badr", "He was at the battles after it", "He has a number of hadith"],
+      source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "شهد بدرا، والمشاهد"),
+      difficulty: 2,
       questions: [
-        { q: "How did Khabbab know the Prophet ﷺ recited in Dhuhr?", a: "His beard moved", wrong: ["He heard it loudly", "Someone told him", "He guessed"], why: "By the movement of his beard." },
-        { q: "Which prayers are recited silently?", a: "Dhuhr and Asr", wrong: ["Fajr and Maghrib", "Isha only", "Eid"], why: "He was asked about Dhuhr and Asr." },
-        { q: "The Prophet ﷺ recited in Dhuhr and Asr.", tf: true, why: "Khabbab replied in the affirmative." }
+        { q: "Which great battle was Khabbab at?", a: "Badr", wrong: ["Yarmuk", "Qadisiyyah", "Nahawand"], why: "He was at Badr and the battles after it." },
+        { q: "Was Khabbab at the battles after Badr?", a: "Yes, at the battles after it", wrong: ["No, only Badr", "No, he was in Abyssinia", "No, he was too old"], why: "He was at Badr, and the battles." },
+        { q: "Khabbab missed the battle of Badr.", tf: false, why: "He was at Badr and the battles after it." }
       ]
     },
     {
@@ -5524,6 +5925,33 @@ const KHABBAB: DeepUnit = {
       ]
     },
     {
+      slug: "beard-moving",
+      title: "Watching the Prophet ﷺ pray",
+      line: "Khabbab knew the Prophet ﷺ recited in Dhuhr by his beard moving.",
+      facts: ["Dhuhr and Asr are recited silently.", "Khabbab was asked how he knew the Prophet ﷺ recited in them.", "He said: by the movement of his beard."],
+      source: hadith("bukhari", "746", "Abu Ma'mar", "Sahih", "We asked Khabbab whether the Prophet ﷺ recited in Dhuhr and Asr. He said yes. We asked how he knew, and he said: by the movement of his beard.", "By the movement of his beard"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Khabbab know the Prophet ﷺ recited in Dhuhr?", a: "His beard moved", wrong: ["He heard it loudly", "Someone told him", "He guessed"], why: "By the movement of his beard." },
+        { q: "Which prayers are recited silently?", a: "Dhuhr and Asr", wrong: ["Fajr and Maghrib", "Isha only", "Eid"], why: "He was asked about Dhuhr and Asr." },
+        { q: "The Prophet ﷺ recited in Dhuhr and Asr.", tf: true, why: "Khabbab replied in the affirmative." }
+      ]
+    },
+    {
+      slug: "his-students",
+      title: "Masruq and Abu Wa'il",
+      line: "Great Tabi'in of Kufa learned from Khabbab.",
+      facts: ["Masruq narrated from him", "So did Abu Wa'il and Abu Ma'mar", "And Qays ibn Abi Hazim and Alqamah"],
+      source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "حدث عنه: مسروق، وأبو وائل، وأبو معمر، وقيس بن أبي حازم، وعلقمة بن قيس"),
+      difficulty: 4,
+      questions: [
+        { q: "Which Tabi'i is first in the list of Khabbab's students?", a: "Masruq", wrong: ["Ibn Sirin", "Az-Zuhri", "Mujahid"], why: "Masruq, Abu Wa'il, Abu Ma'mar and others narrated from him." },
+        { q: "Which of these narrated from Khabbab?", a: "Qays ibn Abi Hazim", wrong: ["Imam Malik", "Al-Awza'i", "Ibn Jurayj"], why: "Qays ibn Abi Hazim narrated from him." },
+        { q: "Which Alqamah narrated from Khabbab?", a: "Alqamah ibn Qays", wrong: ["Alqamah ibn Ulathah", "Alqamah ibn Mujazziz", "Alqamah ibn Wa'il"], why: "Alqamah ibn Qays narrated from him." },
+        { q: "Abu Wa'il narrated from Khabbab.", tf: true, why: "Masruq, Abu Wa'il and Abu Ma'mar narrated from him." }
+      ]
+    },
+    {
       slug: "fearing-riches",
       title: "Afraid of riches",
       line: "When rich and sick, Khabbab feared the world's wealth.",
@@ -5534,6 +5962,48 @@ const KHABBAB: DeepUnit = {
         { q: "What did the Prophet ﷺ forbid?", a: "Wishing for death", wrong: ["Visiting the sick", "Building houses", "Eating dates"], why: "The Prophet ﷺ forbade us to wish for death." },
         { q: "Why was Khabbab worried?", a: "He had much wealth", wrong: ["He was poor", "He was lost", "He had no friends"], why: "We have got so much wealth." },
         { q: "A Muslim should not wish for death.", tf: true, why: "The Prophet ﷺ forbade wishing for death." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "Thirty-two hadith",
+      line: "Khabbab has thirty-two hadith, three in both Sahihs.",
+      facts: ["He has thirty-two hadith", "Three are in both Sahihs", "Al-Bukhari alone has two"],
+      source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "لخباب - بالمكرر -: اثنان وثلاثون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith does Khabbab have, with repeats?", a: "32", wrong: ["3", "320", "12"], why: "Khabbab has thirty-two hadith, with repeats." },
+        { q: "How many of Khabbab's hadith are in both Sahihs?", a: "3", wrong: ["13", "30", "1"], source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "ومنها: ثلاثة في"), why: "Three of them are in the two Sahihs." },
+        { q: "How many of Khabbab's hadith are in al-Bukhari alone?", a: "2", wrong: ["12", "20", "5"], source: siyar(2, 325, "Khabbab ibn al-Aratt", "the two Sahihs. Al-Bukhari alone has two of his hadith, and Muslim one.", "وانفرد له البخاري بحديثين، ومسلم بحديث"), why: "Al-Bukhari alone has two of his hadith." },
+        { q: "Muslim alone has one of Khabbab's hadith.", tf: true, source: siyar(2, 325, "Khabbab ibn al-Aratt", "the two Sahihs. Al-Bukhari alone has two of his hadith, and Muslim one.", "وانفرد له البخاري بحديثين، ومسلم بحديث"), why: "And Muslim one." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "His death in Kufa",
+      line: "Khabbab died in Kufa in 37 AH, and Ali prayed over him.",
+      facts: ["He died in Kufa", "It was the year 37 AH", "Ali prayed over him"],
+      source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "بل مات بالكوفة، سنة سبع وثلاثين، وصلى عليه علي"),
+      difficulty: 3,
+      questions: [
+        { q: "In which city did Khabbab die?", a: "Kufa", wrong: ["Makkah", "Damascus", "Basrah"], why: "He died in Kufa." },
+        { q: "Who prayed over Khabbab ibn al-Aratt?", a: "Ali", wrong: ["Umar", "Abu Bakr", "Uthman"], why: "Ali prayed over him." },
+        { q: "How long is Khabbab said to have lived?", a: "Seventy-three years", wrong: ["Forty years", "Ninety years", "Sixty years"], source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "وقيل: عاش ثلاثا وسبعين سنة"), why: "It is said he lived seventy-three years." },
+        { q: "Khabbab ibn al-Aratt died in 37 AH.", tf: true, why: "He died in Kufa in the year thirty-seven." }
+      ]
+    },
+    {
+      slug: "the-other-khabbab",
+      title: "Not the other Khabbab",
+      line: "Another Khabbab, freed man of Utbah, died in 19 AH.",
+      facts: ["Some said Umar prayed over Khabbab", "Adh-Dhahabi says that was another Khabbab", "He was the freed man of Utbah ibn Ghazwan"],
+      source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "هو خباب مولى عتبة بن غزوان، صحابي مهاجري أيضا"),
+      difficulty: 4,
+      questions: [
+        { q: "Whose freed man was the other Khabbab?", a: "Utbah ibn Ghazwan", wrong: ["Abu Bakr", "Abu Sufyan", "Abu Hudhayfah"], why: "He is Khabbab the freed man of Utbah ibn Ghazwan." },
+        { q: "In which year did the other Khabbab die?", a: "19 AH", wrong: ["37 AH", "3 AH", "60 AH"], source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "نعم، الذي مات سنة تسع عشرة، وصلى عليه عمر"), why: "The one who died in the year nineteen, and Umar prayed over him." },
+        { q: "Who prayed over the other Khabbab?", a: "Umar", wrong: ["Ali", "Abu Bakr", "Uthman"], source: siyar(2, 324, "Khabbab ibn al-Aratt", "Yes, the one who died in the year nineteen and Umar prayed over him is Khabbab the freed man of Utbah ibn Ghazwan, also a Companion of the Muhajirun. Mansur, from Mujahid: the first to show their Islam openly were the Messenger of Allah ﷺ, Abu Bakr, Khabbab, Bilal, Suhayb and Ammar. Ibn Ishaq mentioned Khabbab's Islam after nineteen people, so he made up the twentieth. Abu Layla al-Kindi said: Umar said to Khabbab: come close; no one has more right to this seat than you, except Ammar. Then Khabbab showed him something on his back, meaning the marks of what Quraysh did to him. Khabbab has thirty-two hadith with repeats. Three of them are in", "نعم، الذي مات سنة تسع عشرة، وصلى عليه عمر"), why: "Umar prayed over him." },
+        { q: "Adh-Dhahabi says Khabbab ibn al-Aratt died in Umar's caliphate.", tf: false, source: siyar(2, 323, "Khabbab ibn al-Aratt", "Khabbab ibn al-Aratt ibn Jandalah ibn Sa'd at-Tamimi, ibn Khuzaymah ibn Ka'b ibn Sa'd ibn Zayd Manat, of Tamim, Abu Yahya at-Tamimi. One of the noblest of the early Muslims. He has a number of hadith. It is also said his kunya was Abu Abdullah. He was at Badr and the battles after it. Masruq, Abu Wa'il, Abu Ma'mar, Qays ibn Abi Hazim, Alqamah ibn Qays and others narrated from him. It is said he died in the caliphate of Umar and Umar prayed over him; that is nothing. Rather he died in Kufa in the year thirty-seven, and Ali prayed over him. It is said he lived seventy-three years.", "قيل: مات في خلافة عمر، وصلى عليه عمر"), why: "He says that view is nothing; he died in Kufa in 37." }
       ]
     }
   ]
@@ -5549,16 +6019,87 @@ const ABU_SAID: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
-      slug: "a-day-for-women",
-      title: "A day for the women",
-      line: "Abu Sa'id told how women asked for their own lesson day.",
-      facts: ["The men took most of the Prophet's ﷺ time.", "The women asked for a day of their own.", "He gave them a day to teach them."],
-      source: hadith("bukhari", "101", "Abu Sa'id al-Khudri", "Sahih", "Some women asked the Prophet ﷺ to fix a day for them, as the men took all his time. He promised them a day for lessons and commands.", "Some women requested the Prophet"),
+      slug: "his-name",
+      title: "Sa'd ibn Malik, the mufti",
+      line: "Abu Sa'id's name was Sa'd ibn Malik ibn Sinan.",
+      facts: ["His name was Sa'd ibn Malik", "He was of the Khazraj", "Adh-Dhahabi calls him the mufti of Madinah"],
+      source: siyar(3, 168, "Abu Sa'id al-Khudri", "Abu Sa'id al-Khudri, Sa'd ibn Malik ibn Sinan: the imam, the mujahid, the mufti of Madinah, Sa'd ibn Malik ibn Sinan ibn Tha'labah ibn", "الإمام، المجاهد، مفتي المدينة، سعد بن مالك بن سنان"),
       difficulty: 2,
       questions: [
-        { q: "What did the women ask for?", a: "A day of lessons for them", wrong: ["A new masjid", "Gold", "A journey"], why: "They asked him to fix a day for them." },
-        { q: "Did the Prophet ﷺ agree?", a: "Yes, he gave them a day", wrong: ["No", "Only once a year", "He sent them away"], why: "He promised them one day for religious lessons." },
-        { q: "Women in the Prophet's ﷺ time learned the religion.", tf: true, why: "He gave them a day for lessons." }
+        { q: "What was Abu Sa'id al-Khudri's real name?", a: "Sa'd ibn Malik", wrong: ["Sa'd ibn Mu'adh", "Malik ibn Sinan", "Sa'id ibn Zayd"], why: "His name was Sa'd ibn Malik ibn Sinan." },
+        { q: "Adh-Dhahabi calls Abu Sa'id the mufti of which city?", a: "Madinah", wrong: ["Kufa", "Damascus", "Makkah"], why: "The imam, the mujahid, the mufti of Madinah." },
+        { q: "Which tribe of the Ansar was Abu Sa'id from?", a: "The Khazraj", wrong: ["The Aws", "Quraysh", "Thaqif"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "عبيد بن الأبجر بن عوف بن الحارث بن الخزرج"), why: "His line goes back to al-Harith ibn al-Khazraj." },
+        { q: "Abu Sa'id is called a mujahid in the Siyar.", tf: true, why: "Adh-Dhahabi calls him the imam, the mujahid." }
+      ]
+    },
+    {
+      slug: "khudrah",
+      title: "Why al-Khudri",
+      line: "The name al-Khudri comes from Khudrah, in his family line.",
+      facts: ["His forefather al-Abjar was named Khudrah", "Some say Khudrah was al-Abjar's mother", "So he is called al-Khudri"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "واسم الأبجر: خدرة"),
+      difficulty: 3,
+      questions: [
+        { q: "Where does the name al-Khudri come from?", a: "Khudrah, in his family line", wrong: ["A green valley", "His trade", "A town in Yemen"], why: "Al-Abjar's name was Khudrah." },
+        { q: "Which forefather of Abu Sa'id was named Khudrah?", a: "Al-Abjar", wrong: ["Sinan", "Tha'labah", "Awf"], why: "Al-Abjar's name was Khudrah." },
+        { q: "What is the other view about Khudrah?", a: "She was al-Abjar's mother", wrong: ["She was his wife", "It was a camel", "It was a well"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وقيل: بل خدرة هي أم الأبجر"), why: "It is also said Khudrah was al-Abjar's mother." },
+        { q: "Abu Sa'id's real name was Khudrah.", tf: false, source: siyar(3, 168, "Abu Sa'id al-Khudri", "Abu Sa'id al-Khudri, Sa'd ibn Malik ibn Sinan: the imam, the mujahid, the mufti of Madinah, Sa'd ibn Malik ibn Sinan ibn Tha'labah ibn", "مفتي المدينة، سعد بن مالك بن سنان"), why: "His name was Sa'd ibn Malik; Khudrah was in his family line." }
+      ]
+    },
+    {
+      slug: "his-brother",
+      title: "His brother Qatadah",
+      line: "His brother through his mother was Qatadah ibn an-Nu'man.",
+      facts: ["They had the same mother", "His brother was Qatadah ibn an-Nu'man", "Qatadah was a man of Badr"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وأخو أبي سعيد لأمه هو: قتادة بن النعمان الظفري، أحد البدريين"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Abu Sa'id's brother through his mother?", a: "Qatadah ibn an-Nu'man", wrong: ["Qatadah ibn Di'amah", "An-Nu'man ibn Bashir", "Abu Qatadah"], why: "His brother through his mother is Qatadah ibn an-Nu'man." },
+        { q: "Which battle was Abu Sa'id's brother Qatadah at?", a: "Badr", wrong: ["Mu'tah", "Yarmuk", "Siffin"], why: "Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr." },
+        { q: "How were Abu Sa'id and Qatadah brothers?", a: "Through their mother", wrong: ["Through their father", "By the brotherhood pact", "By nursing"], why: "His brother through his mother." },
+        { q: "Abu Sa'id's half-brother Qatadah was of Banu Zafar.", tf: true, why: "Qatadah ibn an-Nu'man az-Zafari." }
+      ]
+    },
+    {
+      slug: "sent-back",
+      title: "Too young at thirteen",
+      line: "At thirteen, Abu Sa'id was sent back from Uhud.",
+      facts: ["He was shown to the Prophet ﷺ at thirteen", "His father said: his bones are big", "The Prophet ﷺ said: send him back"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "عرضت يوم أحد على النبي -صلى الله عليه وسلم - وأنا ابن ثلاث عشرة"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Abu Sa'id when he was shown to the Prophet ﷺ at Uhud?", a: "Thirteen", wrong: ["Ten", "Sixteen", "Twenty"], why: "I was shown on the day of Uhud when I was thirteen." },
+        { q: "What did Abu Sa'id's father say to win him a place?", a: "His bones are big", wrong: ["He can ride well", "He knows the Quran", "He is my only son"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "يا رسول الله! إنه عبل العظام"), why: "O Messenger of Allah, his bones are big." },
+        { q: "What did the Prophet ﷺ decide about the young Abu Sa'id at Uhud?", a: "Send him back", wrong: ["Make him an archer", "Give him the flag", "Keep him as a guard"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "ثم قال: (رده) . فردني"), why: "Then he said: send him back. So he sent me back." },
+        { q: "The Prophet ﷺ looked Abu Sa'id up and down before deciding.", tf: true, source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وجعل نبي الله يصعد في النظر، ويصوبه"), why: "The Prophet of Allah looked me up and down." }
+      ]
+    },
+    {
+      slug: "his-father",
+      title: "His father at Uhud",
+      line: "His father fell at Uhud; Abu Sa'id went on to the Trench.",
+      facts: ["His father Malik was martyred at Uhud", "Abu Sa'id was at the Trench", "He was at the Pledge of Ridwan"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "استشهد أبوه مالك يوم أحد، وشهد أبو سعيد الخندق، وبيعة الرضوان"),
+      difficulty: 2,
+      questions: [
+        { q: "Where was Abu Sa'id's father Malik martyred?", a: "Uhud", wrong: ["Badr", "Mu'tah", "Khaybar"], why: "His father Malik was martyred on the day of Uhud." },
+        { q: "Which battle was Abu Sa'id at, after Uhud?", a: "The Trench", wrong: ["Badr", "Al-Yamamah", "Nahawand"], why: "Abu Sa'id was at the Trench." },
+        { q: "Which pledge did Abu Sa'id give?", a: "The Pledge of Ridwan", wrong: ["The first Aqabah", "The second Aqabah", "The pledge at Mina"], why: "He was at the Trench and the Pledge of Ridwan." },
+        { q: "Abu Sa'id's father's name was Malik.", tf: true, why: "His father Malik was martyred on the day of Uhud." }
+      ]
+    },
+    {
+      slug: "the-sixteenth",
+      title: "Out on the 16th of Ramadan",
+      line: "They set out with the Prophet ﷺ on the 16th of Ramadan.",
+      facts: ["They set out on the 16th of Ramadan", "Some fasted and some did not", "No one found fault with the other"],
+      source: hadith("muslim", "1116a", "Abu Sa'id al-Khudri", "Sahih", "We went out on an expedition with the Messenger of Allah ﷺ on the 16th of Ramadan. Some of us fasted and some broke the fast, and neither found fault with the other.", "neither the observer of the fast found fault with one who broke it"),
+      difficulty: 3,
+      questions: [
+        { q: "On which day of Ramadan did they set out, in Abu Sa'id's report?", a: "The 16th", wrong: ["The 1st", "The 27th", "The 30th"], source: hadith("muslim", "1116a", "Abu Sa'id al-Khudri", "Sahih", "We went out on an expedition with the Messenger of Allah ﷺ on the 16th of Ramadan. Some of us fasted and some broke the fast, and neither found fault with the other.", "on the 16th of Ramadan. Some of us fasted and some of us broke the fast"), why: "We went out on an expedition on the 16th of Ramadan." },
+        { q: "What did the travellers do about fasting?", a: "Some fasted, some did not", wrong: ["All fasted", "None fasted", "They fasted at night"], why: "Some of us fasted and some of us broke the fast." },
+        { q: "How did those who fasted treat those who did not?", a: "They found no fault with them", wrong: ["They scolded them", "They left them behind", "They made them pay"], why: "Neither the one fasting found fault with the one who broke it." },
+        { q: "Those who broke the fast blamed those who fasted.", tf: false, why: "Nor the breaker of the fast found fault with the one fasting." }
       ]
     },
     {
@@ -5573,6 +6114,19 @@ const ABU_SAID: DeepUnit = {
         { q: "Which surah did the companion recite?", a: "Al-Fatihah", wrong: ["Al-Baqarah", "Yasin", "Al-Kahf"], why: "One of them recited Surat-ul-Fatiha." },
         { q: "What happened to the chief?", a: "He got up healed", wrong: ["He got worse", "He ran away", "Nothing"], why: "He got up as if released from a chain." },
         { q: "The Prophet ﷺ said they did right.", tf: true, why: "You have done the right thing." }
+      ]
+    },
+    {
+      slug: "a-day-for-women",
+      title: "A day for the women",
+      line: "Abu Sa'id told how women asked for their own lesson day.",
+      facts: ["The men took most of the Prophet's ﷺ time.", "The women asked for a day of their own.", "He gave them a day to teach them."],
+      source: hadith("bukhari", "101", "Abu Sa'id al-Khudri", "Sahih", "Some women asked the Prophet ﷺ to fix a day for them, as the men took all his time. He promised them a day for lessons and commands.", "Some women requested the Prophet"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the women ask for?", a: "A day of lessons for them", wrong: ["A new masjid", "Gold", "A journey"], why: "They asked him to fix a day for them." },
+        { q: "Did the Prophet ﷺ agree?", a: "Yes, he gave them a day", wrong: ["No", "Only once a year", "He sent them away"], why: "He promised them one day for religious lessons." },
+        { q: "Women in the Prophet's ﷺ time learned the religion.", tf: true, why: "He gave them a day for lessons." }
       ]
     },
     {
@@ -5616,6 +6170,48 @@ const ABU_SAID: DeepUnit = {
       ]
     },
     {
+      slug: "faqih",
+      title: "A jurist who narrated much",
+      line: "Abu Sa'id narrated much from the Prophet ﷺ, and was a jurist.",
+      facts: ["He narrated much and well from the Prophet ﷺ", "He narrated from Abu Bakr and Umar", "He was one of the mujtahid jurists"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وكان أحد الفقهاء المجتهدين"),
+      difficulty: 3,
+      questions: [
+        { q: "What kind of scholar was Abu Sa'id?", a: "A mujtahid jurist", wrong: ["A poet", "A judge of Kufa", "A Quran reciter only"], why: "He was one of the mujtahid jurists." },
+        { q: "Which two caliphs did Abu Sa'id narrate from?", a: "Abu Bakr and Umar", wrong: ["Al-Walid and Sulayman", "Harun and al-Ma'mun", "Al-Mansur and al-Mahdi"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وعن: أبي بكر، وعمر، وطائفة"), why: "He narrated from Abu Bakr, Umar and others." },
+        { q: "How does adh-Dhahabi describe Abu Sa'id's hadith from the Prophet ﷺ?", a: "Many, and good", wrong: ["Few and weak", "Only about war", "Only in Arabic poems"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وحدث عن النبي -صلى الله عليه وسلم - فأكثر، وأطاب"), why: "He narrated much and well from the Prophet ﷺ." },
+        { q: "Abu Sa'id gave his own rulings from the sources.", tf: true, why: "He was one of the mujtahid jurists." }
+      ]
+    },
+    {
+      slug: "most-learned-young",
+      title: "The most learned of the young",
+      line: "None of the young Companions knew more than Abu Sa'id.",
+      facts: ["He was among the young Companions", "None of them knew more than he did", "Hanzalah reported this from his elders"],
+      source: siyar(3, 170, "Abu Sa'id al-Khudri", "Hanzalah ibn Abi Sufyan reported from his elders that none of the young Companions of the Messenger of Allah ﷺ was more knowledgeable than Abu Sa'id al-Khudri. Wahb ibn Kaysan said: I saw Abu Sa'id al-Khudri wearing khazz, a silk and wool cloth.", "أنه لم يكن أحد من أحداث أصحاب رسول الله -صلى الله عليه وسلم - أعلم من أبي سعيد الخدري"),
+      difficulty: 3,
+      questions: [
+        { q: "Among which Companions was none more learned than Abu Sa'id?", a: "The young Companions", wrong: ["The people of Badr", "The Muhajirun", "The caliphs"], why: "None of the young Companions was more knowledgeable than Abu Sa'id." },
+        { q: "Who reported, from his elders, that Abu Sa'id was the most learned young Companion?", a: "Hanzalah ibn Abi Sufyan", wrong: ["Hanzalah ibn Abi Amir", "Abu Sufyan ibn Harb", "Sufyan ath-Thawri"], why: "Hanzalah ibn Abi Sufyan, from his elders." },
+        { q: "Which young Companions narrated from Abu Sa'id, as his peers?", a: "Ibn Umar, Jabir and Anas", wrong: ["Abu Bakr, Umar and Uthman", "Bilal, Ammar and Suhayb", "Hamzah, Ja'far and Zayd"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "حدث عنه: ابن عمر، وجابر، وأنس، وجماعة من أقرانه"), why: "Ibn Umar, Jabir, Anas and others of his peers narrated from him." },
+        { q: "The young Companions knew less than Abu Sa'id.", tf: true, why: "None of the young Companions was more knowledgeable than him." }
+      ]
+    },
+    {
+      slug: "his-students",
+      title: "Those who learned from him",
+      line: "Great Tabi'in learned from Abu Sa'id, and so did his son.",
+      facts: ["Sa'id ibn al-Musayyib narrated from him", "So did al-Hasan al-Basri", "And his son Abd ar-Rahman"],
+      source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وأبو صالح السمان، وسعيد بن المسيب"),
+      difficulty: 4,
+      questions: [
+        { q: "Which great scholar of Madinah narrated from Abu Sa'id?", a: "Sa'id ibn al-Musayyib", wrong: ["Imam Malik", "Ash-Shafi'i", "Abu Hanifah"], why: "Sa'id ibn al-Musayyib narrated from him." },
+        { q: "Which son of Abu Sa'id narrated from him?", a: "Abd ar-Rahman", wrong: ["Muhammad", "Ubaydullah", "Bilal"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وعبد الرحمن بن أبي سعيد الخدري"), why: "Abd ar-Rahman ibn Abi Sa'id al-Khudri narrated from him." },
+        { q: "Which scholar of Basrah narrated from Abu Sa'id?", a: "Al-Hasan al-Basri", wrong: ["Al-Khalil ibn Ahmad", "Al-Bukhari", "Ahmad ibn Hanbal"], source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وسعيد بن جبير، والحسن البصري"), why: "Sa'id ibn Jubayr and al-Hasan al-Basri narrated from him." },
+        { q: "Only a few people narrated from Abu Sa'id.", tf: false, source: siyar(3, 169, "Abu Sa'id al-Khudri", "... ibn Ubayd ibn al-Abjar ibn Awf ibn al-Harith ibn al-Khazraj. Al-Abjar's name was Khudrah; it is also said Khudrah was al-Abjar's mother. Abu Sa'id's brother through his mother is Qatadah ibn an-Nu'man az-Zafari, one of the men of Badr. His father Malik was martyred on the day of Uhud, and Abu Sa'id was at the Trench and the Pledge of Ridwan. He narrated much and well from the Prophet ﷺ, and from Abu Bakr, Umar and others. He was one of the mujtahid jurists. Ibn Umar, Jabir, Anas and others of his peers narrated from him, and Sa'id ibn al-Musayyib, Ata ibn Yasar, al-Hasan al-Basri, his son Abd ar-Rahman and a great many others. Abd ar-Rahman ibn Abi Sa'id, from his father: I was shown to the Prophet ﷺ on the day of Uhud when I was thirteen. My father took my hand and said: O Messenger of Allah, his bones are big. The Prophet of Allah looked me up and down, then said: send him back. So he sent me back.", "وأبو سلمة بن عبد الرحمن، وخلق كثير"), why: "Adh-Dhahabi ends the list: and a great many others." }
+      ]
+    },
+    {
       slug: "changing-evil",
       title: "Change it with your hand",
       line: "Abu Sa'id taught: change wrong with hand, tongue or heart.",
@@ -5626,6 +6222,47 @@ const ABU_SAID: DeepUnit = {
         { q: "What is the first way to change a wrong?", a: "With your hand", wrong: ["With your heart", "By ignoring it", "By shouting"], why: "Modify it with the help of his hand." },
         { q: "What is the weakest level of faith?", a: "Hating it in your heart", wrong: ["Changing it by hand", "Speaking up", "Doing nothing"], why: "That is the least of faith." },
         { q: "Who said the man had done his duty?", a: "Abu Sa'id", wrong: ["Marwan", "Abu Jahl", "Wahshi"], why: "Abu Sa'id remarked: he has performed his duty." }
+      ]
+    },
+    {
+      slug: "his-look",
+      title: "Khazz and a close-trimmed moustache",
+      line: "Abu Sa'id wore khazz and trimmed his moustache very closely.",
+      facts: ["He wore khazz, a silk and wool cloth", "He trimmed his moustache very closely", "It was almost like shaving"],
+      source: siyar(3, 171, "Abu Sa'id al-Khudri", "Uthman ibn Ubaydullah ibn Abi Rafi said: I saw Abu Sa'id trim his moustache very closely, almost like shaving. Baqi ibn Makhlad in his great Musnad has one thousand one hundred and seventy hadith for Abu Sa'id al-Khudri, with repeats. Al-Waqidi and a group said: he died in the year seventy-four.", "رأيت أبا سعيد يحفي شاربه كأخي الحلق"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Abu Sa'id keep his moustache?", a: "Trimmed very closely", wrong: ["Long and curled", "Dyed red", "Never cut"], why: "I saw Abu Sa'id trim his moustache very closely, almost like shaving." },
+        { q: "What cloth did Wahb ibn Kaysan see Abu Sa'id wearing?", a: "Khazz", wrong: ["Pure silk", "Leather", "Sackcloth"], source: siyar(3, 170, "Abu Sa'id al-Khudri", "Hanzalah ibn Abi Sufyan reported from his elders that none of the young Companions of the Messenger of Allah ﷺ was more knowledgeable than Abu Sa'id al-Khudri. Wahb ibn Kaysan said: I saw Abu Sa'id al-Khudri wearing khazz, a silk and wool cloth.", "رأيت أبا سعيد الخدري يلبس الخز"), why: "I saw Abu Sa'id al-Khudri wearing khazz." },
+        { q: "Who saw Abu Sa'id trimming his moustache?", a: "Uthman ibn Ubaydullah", wrong: ["Wahb ibn Kaysan", "Abu Nadrah", "Ata ibn Yasar"], source: siyar(3, 171, "Abu Sa'id al-Khudri", "Uthman ibn Ubaydullah ibn Abi Rafi said: I saw Abu Sa'id trim his moustache very closely, almost like shaving. Baqi ibn Makhlad in his great Musnad has one thousand one hundred and seventy hadith for Abu Sa'id al-Khudri, with repeats. Al-Waqidi and a group said: he died in the year seventy-four.", "ابن عجلان: عن عثمان بن عبيد الله بن أبي رافع، قال"), why: "Uthman ibn Ubaydullah ibn Abi Rafi said: I saw Abu Sa'id." },
+        { q: "Abu Sa'id let his moustache grow long.", tf: false, why: "He trimmed it very closely, almost like shaving." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "1,170 hadith",
+      line: "The Musnad of Abu Sa'id holds 1,170 hadith.",
+      facts: ["His Musnad has 1,170 hadith", "Both Sahihs share forty-three", "Muslim alone has fifty-two"],
+      source: siyar(3, 172, "Abu Sa'id al-Khudri", "The Musnad of Abu Sa'id: one thousand one hundred and seventy hadith. Al-Bukhari and Muslim have forty-three of them together. Al-Bukhari alone has sixteen, and Muslim fifty-two.", "مسند أبي سعيد: ألف ومائة وسبعون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are in the Musnad of Abu Sa'id?", a: "1,170", wrong: ["117", "170", "11,700"], why: "The Musnad of Abu Sa'id: one thousand one hundred and seventy hadith." },
+        { q: "How many of Abu Sa'id's hadith are in both Sahihs?", a: "43", wrong: ["4", "34", "143"], source: siyar(3, 172, "Abu Sa'id al-Khudri", "The Musnad of Abu Sa'id: one thousand one hundred and seventy hadith. Al-Bukhari and Muslim have forty-three of them together. Al-Bukhari alone has sixteen, and Muslim fifty-two.", "ففي (البخاري) و (مسلم) : ثلاثة وأربعون"), why: "Al-Bukhari and Muslim have forty-three of them together." },
+        { q: "How many of Abu Sa'id's hadith are in Muslim alone?", a: "52", wrong: ["16", "25", "502"], source: siyar(3, 172, "Abu Sa'id al-Khudri", "The Musnad of Abu Sa'id: one thousand one hundred and seventy hadith. Al-Bukhari and Muslim have forty-three of them together. Al-Bukhari alone has sixteen, and Muslim fifty-two.", "وانفرد البخاري: بستة عشر حديثا، ومسلم: باثنين وخمسين"), why: "Al-Bukhari alone has sixteen, and Muslim fifty-two." },
+        { q: "Al-Bukhari alone has sixteen of Abu Sa'id's hadith.", tf: true, source: siyar(3, 172, "Abu Sa'id al-Khudri", "The Musnad of Abu Sa'id: one thousand one hundred and seventy hadith. Al-Bukhari and Muslim have forty-three of them together. Al-Bukhari alone has sixteen, and Muslim fifty-two.", "وانفرد البخاري: بستة عشر حديثا، ومسلم: باثنين وخمسين"), why: "Al-Bukhari alone has sixteen." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "His death in 74 AH",
+      line: "Abu Sa'id died in 74 AH, said al-Waqidi and others.",
+      facts: ["Al-Waqidi and a group gave 74 AH", "Ibn al-Madini had two odd views", "Adh-Dhahabi calls those a mistake"],
+      source: siyar(3, 171, "Abu Sa'id al-Khudri", "Uthman ibn Ubaydullah ibn Abi Rafi said: I saw Abu Sa'id trim his moustache very closely, almost like shaving. Baqi ibn Makhlad in his great Musnad has one thousand one hundred and seventy hadith for Abu Sa'id al-Khudri, with repeats. Al-Waqidi and a group said: he died in the year seventy-four.", "قال الواقدي، وجماعة: مات سنة أربع وسبعين"),
+      difficulty: 4,
+      questions: [
+        { q: "In which year did Abu Sa'id die, said al-Waqidi?", a: "74 AH", wrong: ["40 AH", "11 AH", "100 AH"], why: "Al-Waqidi and a group said: he died in the year seventy-four." },
+        { q: "Whose two views on Abu Sa'id's death does adh-Dhahabi call a slip?", a: "Ibn al-Madini's", wrong: ["Al-Waqidi's", "Ahmad ibn Hanbal's", "Ibn Sa'd's"], source: siyar(3, 171, "Abu Sa'id al-Khudri", "Uthman ibn Ubaydullah ibn Abi Rafi said: I saw Abu Sa'id trim his moustache very closely, almost like shaving. Baqi ibn Makhlad in his great Musnad has one thousand one hundred and seventy hadith for Abu Sa'id al-Khudri, with repeats. Al-Waqidi and a group said: he died in the year seventy-four.", "مع جلالته - في وفاة أبي سعيد قولان، شذ بهما ووهم"), why: "Ibn al-Madini, for all his greatness, had two odd views on it and slipped." },
+        { q: "Al-Waqidi was alone in giving 74 AH.", tf: false, why: "Al-Waqidi and a group said seventy-four." }
       ]
     }
   ]
