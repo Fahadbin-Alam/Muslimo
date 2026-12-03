@@ -15,6 +15,7 @@
 // (apt-get install fonts-noto-core), or the letters draw as boxes.
 import { chromium } from "playwright";
 import { mkdirSync, readFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -29,7 +30,8 @@ const OUT = SHOT_LANG === "en" ? join(ROOT, "store", "graphics") : join(ROOT, "s
 // The app's own catalogs (English text -> translation), to find the buttons and answer tiles by what they say.
 const catalog = (kind) => (SHOT_LANG === "en" ? {} : JSON.parse(readFileSync(join(ROOT, "src", "translations", kind, `${SHOT_LANG}.json`), "utf8")));
 const UI = catalog("ui");
-const CONTENT = catalog("content");
+// Lesson text is kept split by first letter (src/translations/contentCatalog.js).
+const CONTENT = SHOT_LANG === "en" ? {} : createRequire(import.meta.url)(join(ROOT, "src", "translations", "contentCatalog.js")).readCatalog(SHOT_LANG);
 // Every way the app may show an English label in this language: as screen text or as lesson text.
 const said = (label) => [...new Set([UI[label], CONTENT[label], label].filter(Boolean))];
 const RAW = join(tmpdir(), "muslimo-raw-screens");

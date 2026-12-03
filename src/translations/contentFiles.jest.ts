@@ -1,22 +1,17 @@
 import type { SupportedLanguage } from "../types";
 import type { TranslationCatalog } from "./index";
 
-// Tests read each language's lesson text straight from the .json files (the app loads them from files: contentFiles.ts).
+// Tests read each language's lesson text straight from its .json files (the app loads it from one file per language:
+// contentFiles.ts). The files are kept split by first letter (contentCatalog.js).
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { readCatalog } = require("./contentCatalog") as { readCatalog: (language: string) => TranslationCatalog };
+
+const LANGUAGES: readonly SupportedLanguage[] = ["ar", "bn", "ur", "id", "fr"];
+const read: Partial<Record<SupportedLanguage, TranslationCatalog>> = {};
+
 export function contentNow(language: SupportedLanguage): TranslationCatalog | undefined {
-  switch (language) {
-    case "ar":
-      return require("./content/ar.json");
-    case "bn":
-      return require("./content/bn.json");
-    case "ur":
-      return require("./content/ur.json");
-    case "id":
-      return require("./content/id.json");
-    case "fr":
-      return require("./content/fr.json");
-    default:
-      return undefined;
-  }
+  if (!LANGUAGES.includes(language)) return undefined;
+  return (read[language] ??= readCatalog(language));
 }
 
 export async function loadContent(language: SupportedLanguage): Promise<TranslationCatalog> {

@@ -9,9 +9,12 @@
 // using is taken out of the catalogs again.
 import fs from "node:fs";
 import path from "node:path";
+import { createRequire } from "node:module";
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), "../..");
 const LANGUAGES = ["bn", "ur", "ar"];
+// The catalogs are kept split by first letter (src/translations/contentCatalog.js).
+const { readCatalog, writeCatalog } = createRequire(import.meta.url)(path.join(root, "src/translations/contentCatalog.js"));
 const dir = path.join(root, "scripts/surah-meanings/translations");
 const known = {};
 for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".json")).sort()) {
@@ -21,7 +24,7 @@ for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".json")).
     known[english] = texts;
   }
 }
-const catalogs = Object.fromEntries(LANGUAGES.map((language) => [language, JSON.parse(fs.readFileSync(path.join(root, `src/translations/content/${language}.json`), "utf8"))]));
+const catalogs = Object.fromEntries(LANGUAGES.map((language) => [language, readCatalog(language)]));
 // The app looks words up in the screens' catalog too (src/translations/index.ts), so a word there is translated.
 const screens = Object.fromEntries(LANGUAGES.map((language) => [language, JSON.parse(fs.readFileSync(path.join(root, `src/translations/ui/${language}.json`), "utf8"))]));
 
@@ -88,7 +91,7 @@ LANGUAGES.forEach((language, index) => {
     }
   }
   const sorted = Object.fromEntries(Object.keys(catalog).sort().map((key) => [key, catalog[key]]));
-  fs.writeFileSync(path.join(root, `src/translations/content/${language}.json`), `${JSON.stringify(sorted, null, 2)}\n`);
+  writeCatalog(language, sorted);
 });
 fs.writeFileSync(manifestPath, `${JSON.stringify([...ours].filter((text) => used.has(text)).sort(), null, 1)}\n`);
 console.log(`added ${added}, removed ${removed}`);
