@@ -1214,6 +1214,129 @@ const ZUBAYR: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Abdullah, son of Safiyyah",
+      line: "Az-Zubayr was the son of the Prophet's ﷺ aunt Safiyyah.",
+      facts: ["His kunya was Abu Abdullah", "His clan was Banu Asad of Quraysh", "One of the ten promised Paradise"],
+      source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "وابن عمته صفية بنت عبد المطلب"),
+      difficulty: 1,
+      questions: [
+        { q: "Who was Az-Zubayr's mother?", a: "Safiyyah bint Abd al-Muttalib", wrong: ["Asma bint Abi Bakr", "Fatimah bint Asad", "Umm Ayman"], why: "Adh-Dhahabi: the son of his ﷺ aunt, Safiyyah bint Abd al-Muttalib." },
+        { q: "What was Az-Zubayr's kunya?", a: "Abu Abdullah", wrong: ["Abu Muhammad", "Abu Ishaq", "Abu Hafs"], source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "أبو عبد الله -رضي الله عنه-"), why: "Adh-Dhahabi calls him Abu Abdullah." },
+        { q: "How was Az-Zubayr related to the Prophet ﷺ?", a: "He was the son of his aunt", wrong: ["He was his uncle", "He was his foster brother", "He was his grandson"], why: "His mother Safiyyah was the Prophet's ﷺ aunt." },
+        { q: "Az-Zubayr was one of the six of the shura.", tf: true, source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "وأحد (1) الستة أهل الشورى"), why: "Adh-Dhahabi: one of the six people of the shura." }
+      ]
+    },
+    {
+      slug: "a-young-muslim",
+      title: "Muslim as a boy",
+      line: "Az-Zubayr was sixteen, or even eight, when he became Muslim.",
+      facts: ["Adh-Dhahabi: he was sixteen", "Urwah said he was eight", "Ali, Talhah and Sa'd were his age"],
+      source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "أسلم وهو حدث، له ست (2) عشرة سنة"),
+      difficulty: 1,
+      questions: [
+        { q: "How old was Az-Zubayr when he became Muslim, says adh-Dhahabi?", a: "Sixteen", wrong: ["Thirty", "Forty", "Twenty-five"], why: "He became Muslim young, aged sixteen." },
+        { q: "What age does Urwah give for Az-Zubayr's Islam?", a: "Eight", wrong: ["Twenty", "Thirty", "Fifty"], source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "أسلم الزبير ابن ثمان سنين"), why: "Urwah: Az-Zubayr became Muslim at eight." },
+        { q: "Who were born in the same year as Az-Zubayr, says Musa ibn Talhah?", a: "Ali, Talhah and Sa'd", wrong: ["Abu Bakr, Umar and Uthman", "Bilal, Ammar and Suhayb", "Hamzah, Abbas and Ja'far"], source: siyar(1, 44, "Az-Zubayr ibn al-Awwam", "Amir ibn Abdullah from his father: I said to my father: why do you not narrate from the Messenger of Allah ﷺ as Ibn Mas'ud does? He said: I never left him since I became Muslim, but I heard him say: whoever lies about me on purpose, let him take his seat in the Fire. Bukhari, Abu Dawud, an-Nasa'i and Ibn Majah recorded it. Musa ibn Talhah: Ali, az-Zubayr, Talhah and Sa'd were born in the same year. Al-Mada'ini: Talhah, az-Zubayr and Ali were of one age. Urwah: az-Zubayr made hijrah at eighteen. His uncle would hang him up and smoke him, and he would say: I will never go back to disbelief.", "كان علي، والزبير، وطلحة، وسعد، عذار عام واحد"), why: "Ali, az-Zubayr, Talhah and Sa'd were born in one year." },
+        { q: "At whose hands did Az-Zubayr become Muslim, says Ibn Ishaq?", a: "Abu Bakr", wrong: ["Umar", "Abbas", "Hamzah"], source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "على يد أبي بكر: الزبير"), why: "Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd, at the hands of Abu Bakr." }
+      ]
+    },
+    {
+      slug: "never-back",
+      title: "Never back to disbelief",
+      line: "His uncle smoked him, but he said: I will never go back.",
+      facts: ["His uncle tried to turn him from Islam", "He hung him up and smoked him", "Az-Zubayr held firm to Islam"],
+      source: siyar(1, 44, "Az-Zubayr ibn al-Awwam", "Amir ibn Abdullah from his father: I said to my father: why do you not narrate from the Messenger of Allah ﷺ as Ibn Mas'ud does? He said: I never left him since I became Muslim, but I heard him say: whoever lies about me on purpose, let him take his seat in the Fire. Bukhari, Abu Dawud, an-Nasa'i and Ibn Majah recorded it. Musa ibn Talhah: Ali, az-Zubayr, Talhah and Sa'd were born in the same year. Al-Mada'ini: Talhah, az-Zubayr and Ali were of one age. Urwah: az-Zubayr made hijrah at eighteen. His uncle would hang him up and smoke him, and he would say: I will never go back to disbelief.", "لا أرجع إلى الكفر أبدا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who tried to turn Az-Zubayr away from Islam with smoke?", a: "His uncle", wrong: ["His mother", "His son", "His wife"], source: siyar(1, 44, "Az-Zubayr ibn al-Awwam", "Amir ibn Abdullah from his father: I said to my father: why do you not narrate from the Messenger of Allah ﷺ as Ibn Mas'ud does? He said: I never left him since I became Muslim, but I heard him say: whoever lies about me on purpose, let him take his seat in the Fire. Bukhari, Abu Dawud, an-Nasa'i and Ibn Majah recorded it. Musa ibn Talhah: Ali, az-Zubayr, Talhah and Sa'd were born in the same year. Al-Mada'ini: Talhah, az-Zubayr and Ali were of one age. Urwah: az-Zubayr made hijrah at eighteen. His uncle would hang him up and smoke him, and he would say: I will never go back to disbelief.", "وكان عمه يعلقه، ويدخن عليه"), why: "His uncle would hang him up and smoke him." },
+        { q: "What did Az-Zubayr say under the smoke?", a: "I will never go back to disbelief", wrong: ["Let me go and I will leave Islam", "I will think about it", "Ask my mother first"], why: "He would say: I will never go back to disbelief." },
+        { q: "How old was Az-Zubayr at his hijrah, says Urwah?", a: "Eighteen", wrong: ["Forty", "Ten", "Thirty"], source: siyar(1, 44, "Az-Zubayr ibn al-Awwam", "Amir ibn Abdullah from his father: I said to my father: why do you not narrate from the Messenger of Allah ﷺ as Ibn Mas'ud does? He said: I never left him since I became Muslim, but I heard him say: whoever lies about me on purpose, let him take his seat in the Fire. Bukhari, Abu Dawud, an-Nasa'i and Ibn Majah recorded it. Musa ibn Talhah: Ali, az-Zubayr, Talhah and Sa'd were born in the same year. Al-Mada'ini: Talhah, az-Zubayr and Ali were of one age. Urwah: az-Zubayr made hijrah at eighteen. His uncle would hang him up and smoke him, and he would say: I will never go back to disbelief.", "هاجر الزبير، وهو ابن ثمان عشرة سنة"), why: "Az-Zubayr made hijrah at eighteen." },
+        { q: "Az-Zubayr gave up Islam when his uncle smoked him.", tf: false, why: "He said: I will never go back to disbelief." }
+      ]
+    },
+    {
+      slug: "first-sword",
+      title: "The first sword for Allah",
+      line: "At twelve, he ran out with his sword to defend him ﷺ.",
+      facts: ["A false rumour said he ﷺ had been seized", "Az-Zubayr came with his sword in his hand", "He ﷺ made dua for him and his sword"],
+      source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "فدعا له ولسيفه"),
+      difficulty: 2,
+      questions: [
+        { q: "What first does adh-Dhahabi give Az-Zubayr?", a: "First to draw a sword for Allah", wrong: ["First to give the adhan", "First to recite aloud in Makkah", "First to make hijrah"], source: siyar(1, 41, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi begins the life of Az-Zubayr ibn al-Awwam ibn Khuwaylid ibn Asad of Quraysh: the hawari of the Messenger of Allah ﷺ and the son of his aunt Safiyyah bint Abd al-Muttalib, one of the ten promised Paradise, one of the six of the shura, and the first to draw a sword for Allah. Abu Abdullah became Muslim young, aged sixteen. Urwah: he became Muslim at eight. A whisper of Shaytan spread that the Messenger of Allah ﷺ had been seized, and Az-Zubayr, a boy of twelve, came out with a sword in his hand.", "وأول من سل سيفه في سبيل الله"), why: "Adh-Dhahabi: the first to draw his sword in the path of Allah." },
+        { q: "What rumour made the boy Az-Zubayr run out with his sword?", a: "That he ﷺ had been seized", wrong: ["That Makkah was on fire", "That his uncle was ill", "That a caravan had come"], why: "A whisper of Shaytan spread that he ﷺ had been seized." },
+        { q: "What did Az-Zubayr say he came to do?", a: "Strike whoever seized him ﷺ", wrong: ["Run away from Makkah", "Call his uncle", "Hide in the Ka'bah"], why: "I would have struck with it whoever seized you." },
+        { q: "How did the Prophet ﷺ answer the boy?", a: "He made dua for him and his sword", wrong: ["He took his sword away", "He sent him home angry", "He gave him a horse"], why: "So he ﷺ made dua for him and for his sword." }
+      ]
+    },
+    {
+      slug: "tall-rider",
+      title: "Feet on the ground",
+      line: "Az-Zubayr was so tall his feet drew lines on the ground riding.",
+      facts: ["He was a tall man", "His beard was light", "His feet touched the ground when he rode"],
+      source: siyar(1, 42, "Az-Zubayr ibn al-Awwam", "Az-Zubayr came with his sword to the Prophet ﷺ, who said: what is wrong, Zubayr? He said: I came to strike with my sword whoever seized you. Az-Zubayr was a tall man; when he rode, his feet drew lines on the ground, and his beard was light. He narrated few hadith. His sons Abdullah, Mus'ab, Urwah and Ja'far, Malik ibn Aws, al-Ahnaf ibn Qays and others narrated from him. Bukhari and Muslim agreed on two of his hadith, Bukhari has four alone and Muslim one.", "إذا ركب خطت رجلاه الأرض"),
+      difficulty: 1,
+      questions: [
+        { q: "What happened to Az-Zubayr's feet when he rode?", a: "They drew lines on the ground", wrong: ["They hung far above the ground", "They were tied to the saddle", "They were wrapped in silk"], why: "When he rode, his feet drew lines on the ground." },
+        { q: "How was Az-Zubayr's beard described?", a: "Light", wrong: ["Very thick", "Long to his chest", "Dyed red"], source: siyar(1, 42, "Az-Zubayr ibn al-Awwam", "Az-Zubayr came with his sword to the Prophet ﷺ, who said: what is wrong, Zubayr? He said: I came to strike with my sword whoever seized you. Az-Zubayr was a tall man; when he rode, his feet drew lines on the ground, and his beard was light. He narrated few hadith. His sons Abdullah, Mus'ab, Urwah and Ja'far, Malik ibn Aws, al-Ahnaf ibn Qays and others narrated from him. Bukhari and Muslim agreed on two of his hadith, Bukhari has four alone and Muslim one.", "وكان خفيف اللحية والعارضين"), why: "His beard was light, on the chin and cheeks." },
+        { q: "Az-Zubayr was a short man.", tf: false, why: "He was a tall man; his feet touched the ground when he rode." }
+      ]
+    },
+    {
+      slug: "abyssinia",
+      title: "To Abyssinia",
+      line: "Az-Zubayr made the hijrah to Abyssinia, but did not stay long.",
+      facts: ["Musa ibn Uqbah and Ibn Ishaq report it", "He did not stay there long", "Later he made hijrah to Madinah"],
+      source: siyar(1, 47, "Az-Zubayr ibn al-Awwam", "Az-Zubayr was among those who made hijrah to Abyssinia, as Musa ibn Uqbah and Ibn Ishaq reported, and he did not stay there long. Aishah to Urwah: your fathers, az-Zubayr and Abu Bakr, were of those who answered Allah and the Messenger after being wounded. After Uhud the Prophet ﷺ feared the idolaters would return, and Abu Bakr and az-Zubayr went out among seventy on their tracks.", "وهو ممن هاجر إلى الحبشة"),
+      difficulty: 1,
+      questions: [
+        { q: "Where did Az-Zubayr make his first hijrah?", a: "Abyssinia", wrong: ["Yemen", "Ta'if", "Sham"], why: "He was among those who made hijrah to Abyssinia." },
+        { q: "How long did Az-Zubayr stay in Abyssinia?", a: "Not long", wrong: ["Twenty years", "All his life", "Until Khaybar"], source: siyar(1, 47, "Az-Zubayr ibn al-Awwam", "Az-Zubayr was among those who made hijrah to Abyssinia, as Musa ibn Uqbah and Ibn Ishaq reported, and he did not stay there long. Aishah to Urwah: your fathers, az-Zubayr and Abu Bakr, were of those who answered Allah and the Messenger after being wounded. After Uhud the Prophet ﷺ feared the idolaters would return, and Abu Bakr and az-Zubayr went out among seventy on their tracks.", "ولم يطول الإقامة بها"), why: "He did not stay there long." },
+        { q: "Az-Zubayr was one of those who went to Abyssinia.", tf: true, why: "Musa ibn Uqbah and Ibn Ishaq both report it." }
+      ]
+    },
+    {
+      slug: "with-asma",
+      title: "A camel and a horse",
+      line: "When he married Asma, he had only a camel and a horse.",
+      facts: ["Asma was Abu Bakr's daughter", "She fed his horse and carried date stones", "He had a strong sense of protective honour"],
+      source: hadith("bukhari", "5224", "Asma bint Abi Bakr", "Sahih", "Asma: when Az-Zubayr married me, he had no property, no slave and nothing else except a camel that drew water and his horse. I fed his horse, drew water and carried date stones on my head from the land the Messenger of Allah ﷺ had given Az-Zubayr, until Abu Bakr sent me a servant to look after the horse.", "he had no real property or any slave or anything else except a camel"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Az-Zubayr own when he married Asma?", a: "A camel and his horse", wrong: ["Many houses", "A garden of palms", "A herd of sheep"], why: "Asma: he had nothing except a camel that drew water and his horse." },
+        { q: "Whose daughter was Asma, Az-Zubayr's wife?", a: "Abu Bakr", wrong: ["Umar", "Uthman", "Abbas"], why: "Asma bint Abi Bakr told it herself." },
+        { q: "Who gave Az-Zubayr the land where Asma gathered date stones?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Sufyan", "The king of Abyssinia", "Her father"], why: "It was land the Messenger of Allah ﷺ had given him." },
+        { q: "Who sent Asma a servant to look after the horse?", a: "Abu Bakr", wrong: ["Az-Zubayr", "Umar", "Aishah"], why: "Until Abu Bakr sent me a servant, Asma said." }
+      ]
+    },
+    {
+      slug: "the-spear",
+      title: "The spear from Badr",
+      line: "The Prophet ﷺ asked Az-Zubayr for his spear from Badr.",
+      facts: ["He gave it, then took it back after he ﷺ died", "Abu Bakr, Umar and Uthman each asked for it", "Told by his son Urwah"],
+      source: hadith("bukhari", "3998", "Urwah", "Sahih", "Urwah: the Messenger of Allah ﷺ asked Az-Zubayr for the spear he used at Badr, and he gave it to him. When he ﷺ died, Az-Zubayr took it back. Then Abu Bakr asked for it and he gave it, then Umar, then Uthman.", "asked Az-Zubair for the spear and he gave it to him"),
+      difficulty: 3,
+      questions: [
+        { q: "Who first asked Az-Zubayr for his spear from Badr?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Sufyan", "Khalid", "Hamzah"], why: "The Messenger of Allah ﷺ asked him for it and he gave it." },
+        { q: "After Abu Bakr, who asked Az-Zubayr for the spear?", a: "Umar", wrong: ["Ali", "Mu'awiyah", "Talhah"], why: "Then Umar asked for it and he gave it to him." },
+        { q: "Which caliph asked for the spear after Umar?", a: "Uthman", wrong: ["Abu Bakr", "Ali", "Mu'awiyah"], why: "Then Uthman asked him for it and he gave it." },
+        { q: "Az-Zubayr fought at the Battle of Badr.", tf: true, why: "He took the spear on the day of Badr." }
+      ]
+    },
+    {
+      slug: "your-two-fathers",
+      title: "Your two fathers",
+      line: "Wounded, Abu Bakr and Az-Zubayr still answered Allah's call.",
+      facts: ["Told by Urwah, son of Az-Zubayr", "Aishah said it to him", "His two fathers: Az-Zubayr and Abu Bakr"],
+      source: hadith("ibnmajah", "124", "Aishah", "Sahih (Darussalam)", "Urwah said: Aishah said to me: O Urwah, your two fathers were of those who answered the call of Allah and the Messenger ﷺ after being wounded: Abu Bakr and Az-Zubayr.", "your two fathers were of those who answered"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Aishah call Urwah's two fathers?", a: "Abu Bakr and Az-Zubayr", wrong: ["Umar and Uthman", "Bilal and Ammar", "Anas and Abu Hurairah"], why: "Your two fathers were of those who answered, she told Urwah: Abu Bakr and Az-Zubayr." },
+        { q: "When did they answer the call of Allah and the Messenger ﷺ?", a: "After being wounded", wrong: ["After they had healed", "After a long rest", "After a year had passed"], why: "Even after being wounded they answered the call, Aishah told Urwah." },
+        { q: "Aishah told Urwah that his two fathers answered the call after being wounded.", tf: true, why: "O Urwah, your two fathers were of those who answered, Aishah said." }
+      ]
+    },
+    {
       slug: "disciple",
       title: "My disciple",
       line: "Every prophet has a disciple, and my disciple is Az-Zubayr.",
@@ -1240,16 +1363,111 @@ const ZUBAYR: DeepUnit = {
       ]
     },
     {
-      slug: "best-of-them",
-      title: "\"The best of them\"",
-      line: "Uthman said: Az-Zubayr is the best of them, as I know.",
-      facts: ["People named him to lead next.", "He was the dearest of them to the Prophet ﷺ."],
-      source: hadith("bukhari", "3717", "Marwan bin Al-Hakam", "Sahih", "Uthman said of Az-Zubayr: by Him in whose hand my soul is, he is the best of them as I know, and the most beloved to the Prophet ﷺ."),
-      difficulty: 4,
+      slug: "hawari-means",
+      title: "What hawari means",
+      line: "A hawari is a helper, pure and close, said the scholars.",
+      facts: ["Adh-Dhahabi: the helper", "Mus'ab: the purest of everything", "Al-Kalbi: the close friend"],
+      source: siyar(1, 49, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi on the word hawari: it means the helper. Mus'ab az-Zubayri: the hawari is the purest of everything. Al-Kalbi: the hawari is the close friend.", "والحواري: الناصر"),
+      difficulty: 2,
       questions: [
-        { q: "Who praised Az-Zubayr as 'the best of them'?", a: "Uthman", wrong: ["Umar", "Abu Bakr", "Ali"], why: "Uthman said it when people spoke of a leader." },
-        { q: "What else did Uthman say about him?", a: "He was most beloved to the Prophet ﷺ", wrong: ["He was the richest", "He was the oldest", "He was the tallest"], why: "He said he was most beloved to him." },
-        { q: "Where was Az-Zubayr when the mountain shook beneath them?", a: "On Mount Hira", wrong: ["On Mount Uhud", "On Mount Thawr", "On Mount Arafah"], why: "Muslim 2417 names him with the others." }
+        { q: "What does hawari mean, says adh-Dhahabi?", a: "The helper", wrong: ["The scribe", "The judge", "The trader"], why: "Adh-Dhahabi: the hawari is the helper." },
+        { q: "Al-Kalbi said the hawari is what?", a: "The close friend", wrong: ["The enemy", "The servant", "The stranger"], source: siyar(1, 49, "Az-Zubayr ibn al-Awwam", "Adh-Dhahabi on the word hawari: it means the helper. Mus'ab az-Zubayri: the hawari is the purest of everything. Al-Kalbi: the hawari is the close friend.", "وقال الكلبي: الحواري: الخليل"), why: "Al-Kalbi: the hawari is the close friend." },
+        { q: "Jabir: he ﷺ called Az-Zubayr the son of his aunt and his what?", a: "His hawari from his Ummah", wrong: ["His imam after him", "His scribe of the Quran", "His caller to prayer"], source: siyar(1, 48, "Az-Zubayr ibn al-Awwam", "Jabir: the Messenger of Allah ﷺ said: az-Zubayr is the son of my aunt, and my hawari from my Ummah. Az-Zubayr: the Messenger of Allah ﷺ took my hand and said: every prophet has a hawari, and my hawari is az-Zubayr, and the son of my aunt.", "الزبير ابن عمتي، وحواري من أمتي"), why: "Az-Zubayr is the son of my aunt, and my hawari from my Ummah." },
+        { q: "The Prophet ﷺ took Az-Zubayr's hand when he called him his hawari.", tf: true, source: siyar(1, 48, "Az-Zubayr ibn al-Awwam", "Jabir: the Messenger of Allah ﷺ said: az-Zubayr is the son of my aunt, and my hawari from my Ummah. Az-Zubayr: the Messenger of Allah ﷺ took my hand and said: every prophet has a hawari, and my hawari is az-Zubayr, and the son of my aunt.", "أخذ رسول الله -صلى الله عليه وسلم- بيدي"), why: "Az-Zubayr: he ﷺ took my hand and said it." }
+      ]
+    },
+    {
+      slug: "the-water",
+      title: "Water, then your neighbour",
+      line: "He ﷺ judged between Az-Zubayr and an Ansari over the water.",
+      facts: ["They disagreed over watering date palms", "He ﷺ told Az-Zubayr to water, then let it pass", "Az-Zubayr linked it to an ayah of an-Nisa"],
+      source: hadith("bukhari", "2359", "Abdullah bin Az-Zubair", "Sahih", "An Ansari man disputed with Az-Zubayr over the water channels of al-Harrah used for the palms. The Prophet ﷺ said: O Zubayr, water your land, then let the water pass to your neighbour. Az-Zubayr said: I think this ayah came down about it: but no, by your Lord, they will not believe until they make you judge in what they dispute.", "and then let the water pass to your neighbor"),
+      difficulty: 3,
+      questions: [
+        { q: "What were Az-Zubayr and the Ansari disputing over?", a: "Water for their date palms", wrong: ["A horse", "A house in Makkah", "A share of spoils"], why: "They disputed over the water channels used for the palms." },
+        { q: "What did he ﷺ first tell Az-Zubayr to do?", a: "Water his land, then let it pass on", wrong: ["Give all the water away", "Close the channel", "Sell the land"], why: "O Zubayr, water, then let the water pass to your neighbour." },
+        { q: "Which surah has the ayah Az-Zubayr linked to this case?", a: "An-Nisa", wrong: ["Al-Baqarah", "Al-Anfal", "At-Tawbah"], why: "But no, by your Lord, they will not believe: an-Nisa 4:65." },
+        { q: "The ayah says true faith means taking the Prophet ﷺ as judge.", tf: true, why: "They will not believe until they make you judge in their disputes." }
+      ]
+    },
+    {
+      slug: "rawdat-khakh",
+      title: "The ride to Rawdat Khakh",
+      line: "He ﷺ sent Ali, Az-Zubayr and al-Miqdad to stop a letter.",
+      facts: ["A woman carried a letter to Makkah", "They rode at full speed to Rawdat Khakh", "They brought the letter back to him ﷺ"],
+      source: hadith("bukhari", "3007", "Ali ibn Abi Talib", "Sahih", "Ali: the Messenger of Allah ﷺ sent me, Az-Zubayr and al-Miqdad and said: go until you reach Rawdat Khakh; there is a woman with a letter, take it from her. Our horses ran at full pace until we found her, and we brought the letter to the Messenger of Allah ﷺ.", "Proceed till you reach Rawdat Khakh. There you will find a lady with a letter"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did he ﷺ send with Ali and Az-Zubayr to Rawdat Khakh?", a: "Al-Miqdad", wrong: ["Abu Bakr", "Bilal", "Salman"], why: "Ali: he ﷺ sent me, Az-Zubayr and al-Miqdad." },
+        { q: "What were they sent to take?", a: "A letter carried by a woman", wrong: ["A stolen camel", "A bag of gold", "A sword"], why: "There is a woman with a letter; take it from her." },
+        { q: "Where did they find the woman?", a: "Rawdat Khakh", wrong: ["Badr", "Uhud", "Quba"], why: "Go until you reach Rawdat Khakh." },
+        { q: "They brought the letter back to the Messenger of Allah ﷺ.", tf: true, why: "We brought the letter to the Messenger of Allah ﷺ, Ali said." }
+      ]
+    },
+    {
+      slug: "the-flag",
+      title: "His flag at al-Hajun",
+      line: "When Makkah was opened, Az-Zubayr carried the Prophet's ﷺ flag.",
+      facts: ["He rode in the Prophet's ﷺ own group", "The flag was planted at al-Hajun", "Al-Abbas asked him about the spot"],
+      source: hadith("bukhari", "4280", "Urwah", "Sahih", "In the year of the conquest, the Prophet's ﷺ flag was carried by Az-Zubayr ibn al-Awwam, and he ﷺ ordered that his flag be fixed at al-Hajun. Al-Abbas asked Az-Zubayr: O Abu Abdullah, did he ﷺ order you to fix the flag here?", "was carried by Az-Zubair bin Al Awwam"),
+      difficulty: 2,
+      questions: [
+        { q: "Who carried the Prophet's ﷺ flag when Makkah was opened?", a: "Az-Zubayr", wrong: ["Sa'd ibn Ubadah", "Khalid", "Abu Sufyan"], why: "The flag of the Prophet ﷺ was carried by Az-Zubayr ibn al-Awwam." },
+        { q: "Where was his ﷺ flag fixed?", a: "Al-Hajun", wrong: ["Mount Uhud", "Quba", "Mina"], why: "He ﷺ ordered that his flag be fixed at al-Hajun." },
+        { q: "Who asked Az-Zubayr if he ﷺ chose that spot for the flag?", a: "Al-Abbas", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "Al-Abbas: O Abu Abdullah, did he ﷺ order you to fix the flag at this spot?" }
+      ]
+    },
+    {
+      slug: "silk-shirt",
+      title: "Leave for silk",
+      line: "He ﷺ let Az-Zubayr wear silk because of an itching skin.",
+      facts: ["Abdur-Rahman ibn Awf was allowed too", "It was for a skin disease that itched", "Silk is otherwise forbidden for men"],
+      source: hadith("bukhari", "2919", "Anas", "Sahih", "Anas: the Prophet ﷺ allowed Abdur-Rahman ibn Awf and Az-Zubayr to wear silk shirts because they had a skin disease that made them itch.", "to wear silken shirts because they had a skin disease causing itching"),
+      difficulty: 2,
+      questions: [
+        { q: "Why was Az-Zubayr allowed to wear silk?", a: "An itching skin disease", wrong: ["Because it was Eid", "Because he was rich", "Because he was a leader"], why: "They had a skin disease that made them itch." },
+        { q: "Who else was given the same leave for silk?", a: "Abdur-Rahman ibn Awf", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "He ﷺ allowed Abdur-Rahman ibn Awf and Az-Zubayr." },
+        { q: "Who narrated the leave for silk?", a: "Anas", wrong: ["Aishah", "Abu Hurairah", "Ibn Umar"], why: "Anas narrated it." }
+      ]
+    },
+    {
+      slug: "never-stayed-behind",
+      title: "Never stayed behind",
+      line: "Az-Zubayr: I never stayed behind from a battle of the Muslims.",
+      facts: ["Ath-Thawri named three bravest Companions", "Hamzah, Ali and Az-Zubayr", "He bore sword wounds from Badr and Yarmuk"],
+      source: siyar(1, 52, "Az-Zubayr ibn al-Awwam", "Az-Zubayr: I never stayed behind from a battle the Muslims went out to. Ath-Thawri: these three were the bravest of the Companions: Hamzah, Ali and az-Zubayr. Urwah: az-Zubayr carried three sword wounds, one on his shoulder I could put my fingers in: two from Badr and one from Yarmuk.", "ما تخلفت عن غزوة غزاها المسلمون"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Az-Zubayr say about the battles of the Muslims?", a: "He never stayed behind from one", wrong: ["He fought only at Badr", "He always stayed in Madinah", "He went only once"], why: "I never stayed behind from a battle the Muslims went out to." },
+        { q: "Ath-Thawri named which three as the bravest Companions?", a: "Hamzah, Ali and Az-Zubayr", wrong: ["Abu Bakr, Umar and Uthman", "Bilal, Salman and Suhayb", "Anas, Jabir and Abu Hurairah"], source: siyar(1, 52, "Az-Zubayr ibn al-Awwam", "Az-Zubayr: I never stayed behind from a battle the Muslims went out to. Ath-Thawri: these three were the bravest of the Companions: Hamzah, Ali and az-Zubayr. Urwah: az-Zubayr carried three sword wounds, one on his shoulder I could put my fingers in: two from Badr and one from Yarmuk.", "حمزة، وعلي، والزبير"), why: "Ath-Thawri: these three were the bravest: Hamzah, Ali and az-Zubayr." },
+        { q: "How many sword wounds did Az-Zubayr carry, says Urwah?", a: "Three", wrong: ["One", "Ten", "None"], source: siyar(1, 52, "Az-Zubayr ibn al-Awwam", "Az-Zubayr: I never stayed behind from a battle the Muslims went out to. Ath-Thawri: these three were the bravest of the Companions: Hamzah, Ali and az-Zubayr. Urwah: az-Zubayr carried three sword wounds, one on his shoulder I could put my fingers in: two from Badr and one from Yarmuk.", "كان في الزبير ثلاث ضربات بالسيف"), why: "Urwah: three sword wounds, two from Badr and one from Yarmuk." }
+      ]
+    },
+    {
+      slug: "few-hadith",
+      title: "Why so few hadith?",
+      line: "He narrated little, fearing to say what he ﷺ did not say.",
+      facts: ["His son Abdullah asked him why", "He never left him ﷺ since Islam", "Bukhari records it too"],
+      source: siyar(1, 44, "Az-Zubayr ibn al-Awwam", "Amir ibn Abdullah from his father: I said to my father: why do you not narrate from the Messenger of Allah ﷺ as Ibn Mas'ud does? He said: I never left him since I became Muslim, but I heard him say: whoever lies about me on purpose, let him take his seat in the Fire. Bukhari, Abu Dawud, an-Nasa'i and Ibn Majah recorded it. Musa ibn Talhah: Ali, az-Zubayr, Talhah and Sa'd were born in the same year. Al-Mada'ini: Talhah, az-Zubayr and Ali were of one age. Urwah: az-Zubayr made hijrah at eighteen. His uncle would hang him up and smoke him, and he would say: I will never go back to disbelief.", "أما إني لم أفارقه منذ أسلمت"),
+      difficulty: 2,
+      questions: [
+        { q: "Who asked Az-Zubayr why he narrated so little?", a: "His son Abdullah", wrong: ["Umar", "Aishah", "Abu Hurairah"], why: "His son Abdullah asked why he did not narrate as Ibn Mas'ud did." },
+        { q: "Did Az-Zubayr narrate little because he was rarely with him ﷺ?", a: "No, he was always with him", wrong: ["Yes, he was mostly away", "Yes, he met him only once", "Yes, he lived in Yemen"], why: "He said he never left him ﷺ since he became Muslim." },
+        { q: "What warning made Az-Zubayr careful?", a: "Whoever lies about me, his seat is the Fire", wrong: ["Whoever narrates little is sinful", "Whoever forgets a hadith is sinful", "Whoever asks questions is sinful"], why: "He heard him ﷺ say: whoever lies about me, let him take his seat in the Fire." },
+        { q: "How many hadith does Az-Zubayr have in Baqi's Musnad?", a: "Thirty-eight", wrong: ["Five thousand", "Two thousand", "Eight hundred"], source: siyar(1, 67, "Az-Zubayr ibn al-Awwam", "Az-Zubayr has thirty-eight hadith in the Musnad of Baqi ibn Makhlad: two of them in both Sahihs, and seven in Bukhari alone.", "ثمانية وثلاثون حديثا"), why: "Thirty-eight hadith in the Musnad of Baqi ibn Makhlad." }
+      ]
+    },
+    {
+      slug: "racing-waswas",
+      title: "Racing the whispers",
+      line: "Asked why their prayer was light, he said: we race the waswas.",
+      facts: ["A man noticed their short prayers", "Az-Zubayr explained it", "They finished before whispers came in"],
+      source: siyar(1, 55, "Az-Zubayr ibn al-Awwam", "Az-Zubayr is a pillar of the pillars of the religion. Urwah: seven Companions left their wills to az-Zubayr, among them Uthman, Ibn Mas'ud and Abdur-Rahman. He would spend on their heirs from his own wealth and guard their wealth for them. Abu Raja al-Utaridi: a man said to az-Zubayr: why are you, the Companions of the Messenger of Allah, the lightest of people in prayer? He said: we race ahead of the waswas.", "نبادر الوسواس"),
+      difficulty: 2,
+      questions: [
+        { q: "What did a man notice about the Companions' prayer?", a: "It was the lightest of all", wrong: ["It was the longest of all", "It was always at night", "It was always silent"], source: siyar(1, 55, "Az-Zubayr ibn al-Awwam", "Az-Zubayr is a pillar of the pillars of the religion. Urwah: seven Companions left their wills to az-Zubayr, among them Uthman, Ibn Mas'ud and Abdur-Rahman. He would spend on their heirs from his own wealth and guard their wealth for them. Abu Raja al-Utaridi: a man said to az-Zubayr: why are you, the Companions of the Messenger of Allah, the lightest of people in prayer? He said: we race ahead of the waswas.", "أراكم أخف الناس صلاة"), why: "He asked: why are you the lightest of people in prayer?" },
+        { q: "How did Az-Zubayr explain their light prayer?", a: "We race ahead of the waswas", wrong: ["We are always busy", "We are too tired", "We do not know it well"], why: "He said: we race ahead of the waswas." },
+        { q: "Who saw Az-Zubayr answer this, by his report?", a: "Abu Raja al-Utaridi", wrong: ["Urwah", "Anas", "Abu Hurairah"], why: "Abu Raja al-Utaridi: I saw az-Zubayr one day." }
       ]
     },
     {
@@ -1266,16 +1484,152 @@ const ZUBAYR: DeepUnit = {
       ]
     },
     {
-      slug: "your-two-fathers",
-      title: "Your two fathers",
-      line: "Wounded, Abu Bakr and Az-Zubayr still answered Allah's call.",
-      facts: ["Told by Urwah, son of Az-Zubayr", "Aishah said it to him", "His two fathers: Az-Zubayr and Abu Bakr"],
-      source: hadith("ibnmajah", "124", "Aishah", "Sahih (Darussalam)", "Urwah said: Aishah said to me: O Urwah, your two fathers were of those who answered the call of Allah and the Messenger ﷺ after being wounded: Abu Bakr and Az-Zubayr.", "your two fathers were of those who answered"),
+      slug: "the-sword-dent",
+      title: "The dent from Badr",
+      line: "Az-Zubayr's sword kept a dent from the day of Badr.",
+      facts: ["Told by his son Urwah", "Two of his wounds were from Badr", "One wound was from Yarmuk"],
+      source: hadith("bukhari", "3973", "Urwah", "Sahih", "Urwah: Az-Zubayr had three sword wounds, one on his shoulder I used to put my fingers in: two from Badr and one from Yarmuk. Abdul-Malik asked me: do you know the sword of Az-Zubayr? What is on it? I said: it has a dent in its edge from the day of Badr.", "It has a dent in its sharp edge which was caused in it on the day of Badr"),
       difficulty: 3,
       questions: [
-        { q: "Whom did Aishah call Urwah's two fathers?", a: "Abu Bakr and Az-Zubayr", wrong: ["Umar and Uthman", "Bilal and Ammar", "Anas and Abu Hurairah"], why: "Your two fathers were of those who answered, she told Urwah: Abu Bakr and Az-Zubayr." },
-        { q: "When did they answer the call of Allah and the Messenger ﷺ?", a: "After being wounded", wrong: ["After they had healed", "After a long rest", "After a year had passed"], why: "Even after being wounded they answered the call, Aishah told Urwah." },
-        { q: "Aishah told Urwah that his two fathers answered the call after being wounded.", tf: true, why: "O Urwah, your two fathers were of those who answered, Aishah said." }
+        { q: "What mark did Az-Zubayr's sword carry?", a: "A dent from Badr", wrong: ["His name in gold", "A ruby in the hilt", "A broken handle"], why: "It has a dent in its edge from the day of Badr, Urwah said." },
+        { q: "Where did Az-Zubayr get two of his three sword wounds?", a: "Badr", wrong: ["Uhud", "Hunayn", "Tabuk"], why: "He received two of them on the day of Badr." },
+        { q: "Where did Az-Zubayr get his third sword wound?", a: "Yarmuk", wrong: ["Khaybar", "Mu'tah", "Badr"], why: "And one on the day of Yarmuk." },
+        { q: "Urwah could put his fingers in one of his father's scars.", tf: true, why: "One was on his shoulder; I used to put my fingers in it." }
+      ]
+    },
+    {
+      slug: "off-the-register",
+      title: "Off the register",
+      line: "When Umar died, Az-Zubayr wiped his own name off the stipends.",
+      facts: ["The diwan listed who got a stipend", "He took himself off it", "His son Abdullah did the same after Uthman"],
+      source: siyar(1, 57, "Az-Zubayr ibn al-Awwam", "Juwayriyah ibn Asma: az-Zubayr sold a house of his for six hundred thousand. He was told: O Abu Abdullah, you were cheated. He said: never, it is for the sake of Allah. Hisham ibn Urwah: when Umar died, az-Zubayr wiped his own name off the stipend register.", "أن الزبير لما قتل عمر، محا نفسه من الديوان"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Az-Zubayr do after Umar died?", a: "Wiped his name off the stipends", wrong: ["Asked for a bigger stipend", "Became a governor", "Left for Abyssinia"], why: "He wiped his own name off the diwan." },
+        { q: "What was the diwan?", a: "The register of stipends", wrong: ["A book of poems", "A mosque", "A battlefield"], why: "It listed those who were paid from the treasury." },
+        { q: "Who did the same after Uthman was killed?", a: "His son Abdullah", wrong: ["His son Urwah", "Talhah", "Sa'd"], why: "His son Abdullah, when Uthman was killed, wiped himself off too." }
+      ]
+    },
+    {
+      slug: "the-trustee",
+      title: "Seven wills to him",
+      line: "Seven Companions left their wills to Az-Zubayr.",
+      facts: ["Among them Uthman, Ibn Mas'ud and Abdur-Rahman", "He spent on their heirs from his own wealth", "He guarded the orphans' money"],
+      source: siyar(1, 55, "Az-Zubayr ibn al-Awwam", "Az-Zubayr is a pillar of the pillars of the religion. Urwah: seven Companions left their wills to az-Zubayr, among them Uthman, Ibn Mas'ud and Abdur-Rahman. He would spend on their heirs from his own wealth and guard their wealth for them. Abu Raja al-Utaridi: a man said to az-Zubayr: why are you, the Companions of the Messenger of Allah, the lightest of people in prayer? He said: we race ahead of the waswas.", "أوصى إلى الزبير سبعة من الصحابة"),
+      difficulty: 3,
+      questions: [
+        { q: "How many Companions left their wills to Az-Zubayr?", a: "Seven", wrong: ["Two", "Forty", "One"], why: "Urwah: seven Companions left their wills to az-Zubayr." },
+        { q: "Which of these left his will to Az-Zubayr?", a: "Ibn Mas'ud", wrong: ["Abu Jahl", "Abu Lahab", "Umayyah ibn Khalaf"], source: siyar(1, 55, "Az-Zubayr ibn al-Awwam", "Az-Zubayr is a pillar of the pillars of the religion. Urwah: seven Companions left their wills to az-Zubayr, among them Uthman, Ibn Mas'ud and Abdur-Rahman. He would spend on their heirs from his own wealth and guard their wealth for them. Abu Raja al-Utaridi: a man said to az-Zubayr: why are you, the Companions of the Messenger of Allah, the lightest of people in prayer? He said: we race ahead of the waswas.", "منهم: عثمان، وابن مسعود، وعبد الرحمن"), why: "Among them: Uthman, Ibn Mas'ud and Abdur-Rahman." },
+        { q: "How did he look after the heirs?", a: "Spent on them from his own wealth", wrong: ["Took a share of their money", "Sent them away", "Sold their houses"], source: siyar(1, 55, "Az-Zubayr ibn al-Awwam", "Az-Zubayr is a pillar of the pillars of the religion. Urwah: seven Companions left their wills to az-Zubayr, among them Uthman, Ibn Mas'ud and Abdur-Rahman. He would spend on their heirs from his own wealth and guard their wealth for them. Abu Raja al-Utaridi: a man said to az-Zubayr: why are you, the Companions of the Messenger of Allah, the lightest of people in prayer? He said: we race ahead of the waswas.", "فكان ينفق على الورثة من ماله"), why: "He spent on the heirs from his own wealth and kept theirs safe." }
+      ]
+    },
+    {
+      slug: "it-is-for-allah",
+      title: "For the sake of Allah",
+      line: "A thousand slaves paid him, and he gave it all away.",
+      facts: ["None of it entered his house", "He sold a house for 600,000", "Told he was cheated: it is for Allah"],
+      source: siyar(1, 56, "Az-Zubayr ibn al-Awwam", "Mughith ibn Sumay: az-Zubayr ibn al-Awwam had a thousand slaves who paid him their earnings, and he never took any of it into his house. Sa'id ibn Abd al-Aziz added: rather, he gave all of it away in charity.", "بل يتصدق بها كلها"),
+      difficulty: 3,
+      questions: [
+        { q: "How many slaves paid Az-Zubayr their earnings?", a: "A thousand", wrong: ["Ten", "Fifty", "A hundred"], source: siyar(1, 56, "Az-Zubayr ibn al-Awwam", "Mughith ibn Sumay: az-Zubayr ibn al-Awwam had a thousand slaves who paid him their earnings, and he never took any of it into his house. Sa'id ibn Abd al-Aziz added: rather, he gave all of it away in charity.", "ألف مملوك يؤدون إليه الخراج"), why: "He had a thousand slaves who paid him their earnings." },
+        { q: "What did he do with their payments?", a: "Gave it all in charity", wrong: ["Built a palace", "Kept it in his house", "Bought more horses for show"], why: "Rather, he gave all of it away in charity." },
+        { q: "Told he was cheated selling a house, what did he say?", a: "It is for the sake of Allah", wrong: ["I will sell it again", "Bring the buyer back", "I need the money"], source: siyar(1, 57, "Az-Zubayr ibn al-Awwam", "Juwayriyah ibn Asma: az-Zubayr sold a house of his for six hundred thousand. He was told: O Abu Abdullah, you were cheated. He said: never, it is for the sake of Allah. Hisham ibn Urwah: when Umar died, az-Zubayr wiped his own name off the stipend register.", "كلا، هي في سبيل الله"), why: "He said: never, it is for the sake of Allah." },
+        { q: "For how much did Az-Zubayr sell that house?", a: "Six hundred thousand", wrong: ["Six thousand", "Sixty", "Six million"], source: siyar(1, 57, "Az-Zubayr ibn al-Awwam", "Juwayriyah ibn Asma: az-Zubayr sold a house of his for six hundred thousand. He was told: O Abu Abdullah, you were cheated. He said: never, it is for the sake of Allah. Hisham ibn Urwah: when Umar died, az-Zubayr wiped his own name off the stipend register.", "باع الزبير دارا له بست مائة ألف"), why: "He sold a house of his for six hundred thousand." }
+      ]
+    },
+    {
+      slug: "best-of-them",
+      title: "\"The best of them\"",
+      line: "Uthman said: Az-Zubayr is the best of them, as I know.",
+      facts: ["People named him to lead next.", "He was the dearest of them to the Prophet ﷺ."],
+      source: hadith("bukhari", "3717", "Marwan bin Al-Hakam", "Sahih", "Uthman said of Az-Zubayr: by Him in whose hand my soul is, he is the best of them as I know, and the most beloved to the Prophet ﷺ."),
+      difficulty: 4,
+      questions: [
+        { q: "Who praised Az-Zubayr as 'the best of them'?", a: "Uthman", wrong: ["Umar", "Abu Bakr", "Ali"], why: "Uthman said it when people spoke of a leader." },
+        { q: "What else did Uthman say about him?", a: "He was most beloved to the Prophet ﷺ", wrong: ["He was the richest", "He was the oldest", "He was the tallest"], why: "He said he was most beloved to him." },
+        { q: "Where was Az-Zubayr when the mountain shook beneath them?", a: "On Mount Hira", wrong: ["On Mount Uhud", "On Mount Thawr", "On Mount Arafah"], why: "Muslim 2417 names him with the others." }
+      ]
+    },
+    {
+      slug: "his-wives",
+      title: "His household",
+      line: "His wives included Asma bint Abi Bakr and Atikah bint Zayd.",
+      facts: ["Asma was the daughter of Abu Bakr", "Atikah was Sa'id ibn Zayd's sister", "He had four wives at his death"],
+      source: siyar(1, 64, "Az-Zubayr ibn al-Awwam", "Al-Bukhari and others: he was martyred in Rajab, in the year 36. Wadi as-Siba is seven farsakh from Basra. Al-Waqidi and Ibn Numayr: he was sixty-four; others said in his fifties, which adh-Dhahabi thought more likely. Al-Qahdhami: his wives were Asma bint Abi Bakr, Atikah the sister of Sa'id ibn Zayd, Umm Khalid bint Khalid ibn Sa'id and Umm Mus'ab al-Kalbiyyah.", "كانت تحته أسماء بنت أبي بكر"),
+      difficulty: 2,
+      questions: [
+        { q: "Which daughter of Abu Bakr was Az-Zubayr's wife?", a: "Asma", wrong: ["Aishah", "Umm Kulthum", "Hafsah"], why: "Al-Qahdhami: his wives included Asma bint Abi Bakr." },
+        { q: "Atikah, his wife, was the sister of which Companion?", a: "Sa'id ibn Zayd", wrong: ["Sa'd ibn Abi Waqqas", "Zayd ibn Thabit", "Abu Ubaydah"], source: siyar(1, 64, "Az-Zubayr ibn al-Awwam", "Al-Bukhari and others: he was martyred in Rajab, in the year 36. Wadi as-Siba is seven farsakh from Basra. Al-Waqidi and Ibn Numayr: he was sixty-four; others said in his fifties, which adh-Dhahabi thought more likely. Al-Qahdhami: his wives were Asma bint Abi Bakr, Atikah the sister of Sa'id ibn Zayd, Umm Khalid bint Khalid ibn Sa'id and Umm Mus'ab al-Kalbiyyah.", "وعاتكة أخت سعيد بن زيد"), why: "Atikah, the sister of Sa'id ibn Zayd." },
+        { q: "Whose daughter was his wife Umm Khalid?", a: "Khalid ibn Sa'id", wrong: ["Khalid ibn al-Walid", "Sa'id ibn Zayd", "Abu Bakr"], source: siyar(1, 64, "Az-Zubayr ibn al-Awwam", "Al-Bukhari and others: he was martyred in Rajab, in the year 36. Wadi as-Siba is seven farsakh from Basra. Al-Waqidi and Ibn Numayr: he was sixty-four; others said in his fifties, which adh-Dhahabi thought more likely. Al-Qahdhami: his wives were Asma bint Abi Bakr, Atikah the sister of Sa'id ibn Zayd, Umm Khalid bint Khalid ibn Sa'id and Umm Mus'ab al-Kalbiyyah.", "وأم خالد بنت خالد بن سعيد"), why: "Umm Khalid bint Khalid ibn Sa'id." }
+      ]
+    },
+    {
+      slug: "his-students",
+      title: "Who learned from him",
+      line: "His sons Abdullah, Urwah and Mus'ab narrated from him.",
+      facts: ["Ja'far, another son, did too", "Al-Ahnaf ibn Qays narrated from him", "Malik ibn Aws narrated from him"],
+      source: siyar(1, 42, "Az-Zubayr ibn al-Awwam", "Az-Zubayr came with his sword to the Prophet ﷺ, who said: what is wrong, Zubayr? He said: I came to strike with my sword whoever seized you. Az-Zubayr was a tall man; when he rode, his feet drew lines on the ground, and his beard was light. He narrated few hadith. His sons Abdullah, Mus'ab, Urwah and Ja'far, Malik ibn Aws, al-Ahnaf ibn Qays and others narrated from him. Bukhari and Muslim agreed on two of his hadith, Bukhari has four alone and Muslim one.", "حدث عنه بنوه: عبد الله، ومصعب، وعروة، وجعفر"),
+      difficulty: 2,
+      questions: [
+        { q: "Which of these sons narrated from Az-Zubayr?", a: "Urwah", wrong: ["Hasan", "Salim", "Nafi"], why: "His sons Abdullah, Mus'ab, Urwah and Ja'far narrated from him." },
+        { q: "Which famous Tabi'i also narrated from him?", a: "Al-Ahnaf ibn Qays", wrong: ["Abu Jahl", "Abu Lahab", "Musaylimah"], source: siyar(1, 42, "Az-Zubayr ibn al-Awwam", "Az-Zubayr came with his sword to the Prophet ﷺ, who said: what is wrong, Zubayr? He said: I came to strike with my sword whoever seized you. Az-Zubayr was a tall man; when he rode, his feet drew lines on the ground, and his beard was light. He narrated few hadith. His sons Abdullah, Mus'ab, Urwah and Ja'far, Malik ibn Aws, al-Ahnaf ibn Qays and others narrated from him. Bukhari and Muslim agreed on two of his hadith, Bukhari has four alone and Muslim one.", "والأحنف بن قيس"), why: "Al-Ahnaf ibn Qays narrated from him." },
+        { q: "How many of his hadith did Bukhari and Muslim both record?", a: "Two", wrong: ["Two hundred", "Fifty", "None"], source: siyar(1, 42, "Az-Zubayr ibn al-Awwam", "Az-Zubayr came with his sword to the Prophet ﷺ, who said: what is wrong, Zubayr? He said: I came to strike with my sword whoever seized you. Az-Zubayr was a tall man; when he rode, his feet drew lines on the ground, and his beard was light. He narrated few hadith. His sons Abdullah, Mus'ab, Urwah and Ja'far, Malik ibn Aws, al-Ahnaf ibn Qays and others narrated from him. Bukhari and Muslim agreed on two of his hadith, Bukhari has four alone and Muslim one.", "اتفقا له على حديثين"), why: "They agreed on two of his hadith." }
+      ]
+    },
+    {
+      slug: "my-master",
+      title: "O Master of Az-Zubayr",
+      line: "Cannot pay my debt? Then ask my Master, he told his son.",
+      facts: ["His biggest worry was his debt", "His Master was Allah", "Abdullah called on Him, and it was paid"],
+      source: hadith("bukhari", "3129", "Abdullah bin Az-Zubair", "Sahih", "Az-Zubayr said to his son Abdullah: my biggest worry is my debt. If you cannot pay any of it, ask my Master to help you. Abdullah: I did not know what he meant until I asked: father, who is your Master? He said: Allah. By Allah, whenever I was in difficulty over his debt I said: O Master of Az-Zubayr, pay his debt, and He paid it.", "appeal to my Master to help you"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Az-Zubayr's biggest worry at the end?", a: "His debt", wrong: ["His horses", "His houses", "His fame"], why: "He said: my biggest worry is my debts." },
+        { q: "Whom did Az-Zubayr mean by my Master?", a: "Allah", wrong: ["Abu Bakr", "Hakim ibn Hizam", "His eldest son"], why: "He replied: Allah is my Master." },
+        { q: "What did Abdullah say whenever the debt was hard?", a: "O Master of Az-Zubayr, pay his debt", wrong: ["O people, lend me money", "O Mu'awiyah, help me", "O Hakim, pay it"], why: "And Allah would help him pay it." },
+        { q: "Az-Zubayr asked his son to pay his debts before anything else.", tf: true, why: "Sell our property and pay my debts, he said." }
+      ]
+    },
+    {
+      slug: "a-loan-not-a-trust",
+      title: "A loan, not a trust",
+      line: "He took deposits as loans, so the owners could not lose them.",
+      facts: ["People brought money to keep with him", "He said: it is a loan, I fear it may be lost", "He was never a governor or tax collector"],
+      source: hadith("bukhari", "3129", "Abdullah bin Az-Zubair", "Sahih", "The source of his debt: when someone brought money to leave with him, Az-Zubayr would say: no, it is a loan, for I fear it may be lost. Az-Zubayr was never a governor or a collector of kharaj; his wealth came from the battles he fought with the Prophet ﷺ, Abu Bakr, Umar and Uthman.", "but I take it as a debt, for I am afraid it might be lost"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Az-Zubayr take deposits as loans?", a: "He feared they might be lost", wrong: ["He wanted interest", "He wanted to keep them", "He disliked the owners"], why: "I take it as a debt, for I am afraid it might be lost." },
+        { q: "Where did his wealth come from, says his son?", a: "Battles with him ﷺ and the caliphs", wrong: ["Being a governor", "Collecting taxes", "Selling slaves"], source: hadith("bukhari", "3129", "Abdullah bin Az-Zubair", "Sahih", "The source of his debt: when someone brought money to leave with him, Az-Zubayr would say: no, it is a loan, for I fear it may be lost. Az-Zubayr was never a governor or a collector of kharaj; his wealth came from the battles he fought with the Prophet ﷺ, Abu Bakr, Umar and Uthman.", "was never appointed governor or collector of the tax of Kharaj"), why: "He was never a governor or tax collector; it came from the battles." },
+        { q: "How much did his debt come to?", a: "Two million two hundred thousand", wrong: ["Two hundred", "Twenty thousand", "Fifty million"], why: "Abdullah counted it: two million two hundred thousand." },
+        { q: "Az-Zubayr was a governor who collected the kharaj tax.", tf: false, why: "He was never a governor or a collector of kharaj." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Rajab of the year 36",
+      line: "Az-Zubayr was martyred in Rajab of the year 36.",
+      facts: ["He was buried at Wadi as-Siba", "Wadi as-Siba is near Basra", "He was sixty-four, or in his fifties"],
+      source: siyar(1, 64, "Az-Zubayr ibn al-Awwam", "Al-Bukhari and others: he was martyred in Rajab, in the year 36. Wadi as-Siba is seven farsakh from Basra. Al-Waqidi and Ibn Numayr: he was sixty-four; others said in his fifties, which adh-Dhahabi thought more likely. Al-Qahdhami: his wives were Asma bint Abi Bakr, Atikah the sister of Sa'id ibn Zayd, Umm Khalid bint Khalid ibn Sa'id and Umm Mus'ab al-Kalbiyyah.", "قتل في رجب، سنة ست وثلاثين"),
+      difficulty: 2,
+      questions: [
+        { q: "In which year was Az-Zubayr martyred?", a: "The year 36", wrong: ["The year 3", "The year 60", "The year 100"], why: "Al-Bukhari and others: he was martyred in Rajab, in the year 36." },
+        { q: "In which month did Az-Zubayr die?", a: "Rajab", wrong: ["Ramadan", "Shawwal", "Muharram"], why: "He was killed in Rajab." },
+        { q: "Near which city is Wadi as-Siba?", a: "Basra", wrong: ["Makkah", "Damascus", "Sana'a"], source: siyar(1, 64, "Az-Zubayr ibn al-Awwam", "Al-Bukhari and others: he was martyred in Rajab, in the year 36. Wadi as-Siba is seven farsakh from Basra. Al-Waqidi and Ibn Numayr: he was sixty-four; others said in his fifties, which adh-Dhahabi thought more likely. Al-Qahdhami: his wives were Asma bint Abi Bakr, Atikah the sister of Sa'id ibn Zayd, Umm Khalid bint Khalid ibn Sa'id and Umm Mus'ab al-Kalbiyyah.", "وادي السباع: على سبعة فراسخ من البصرة"), why: "Wadi as-Siba is seven farsakh from Basra." },
+        { q: "Ash-Sha'bi met five hundred Companions who said Az-Zubayr is in Paradise.", tf: true, source: siyar(1, 62, "Az-Zubayr ibn al-Awwam", "Ash-Sha'bi: I met five hundred or more of the Companions, all saying: Ali, Uthman, Talhah and az-Zubayr are in Paradise. Adh-Dhahabi: because they are of the ten promised Paradise, of the people of Badr, of the pledge of Ridwan, and of the first forerunners with whom Allah is pleased.", "علي، وعثمان، وطلحة، والزبير في الجنة"), why: "They said: Ali, Uthman, Talhah and az-Zubayr are in Paradise." }
+      ]
+    },
+    {
+      slug: "four-hajj-seasons",
+      title: "Four Hajj seasons",
+      line: "His son called out at Hajj for four years for anyone owed.",
+      facts: ["Only then did he share the inheritance", "Al-Ghabah land paid most of the debt", "Each wife received 1.2 million"],
+      source: hadith("bukhari", "3129", "Abdullah bin Az-Zubair", "Sahih", "When the debt was paid, Az-Zubayr's sons said: share our inheritance. Abdullah said: no, by Allah, not until I announce for four Hajj seasons: whoever is owed by Az-Zubayr, let him come to us. After four years he shared it out; each of his four wives received one million two hundred thousand.", "till I announce in four successive Hajj seasons"),
+      difficulty: 4,
+      questions: [
+        { q: "For how many Hajj seasons did Abdullah call out?", a: "Four", wrong: ["One", "Ten", "Two"], why: "Not until I announce for four Hajj seasons." },
+        { q: "What did he call out at the Hajj?", a: "Whoever Az-Zubayr owes, come to us", wrong: ["Come buy our land", "Come to our feast", "Come join our army"], why: "Whoever has a claim on Az-Zubayr, let him come so we pay him." },
+        { q: "Which land did Abdullah sell to pay the debt?", a: "Al-Ghabah", wrong: ["Khaybar", "Fadak", "Ta'if"], source: hadith("bukhari", "3129", "Abdullah bin Az-Zubair", "Sahih", "Az-Zubayr had bought al-Ghabah for one hundred and seventy thousand, and his son Abdullah sold it for one million six hundred thousand to pay the debt.", "sold it for one million and six hundred thousand"), why: "Abdullah sold al-Ghabah for one million six hundred thousand." },
+        { q: "How much did each of his four wives receive?", a: "One million two hundred thousand", wrong: ["One hundred", "Ten thousand", "Fifty million"], why: "Each of his wives received one million two hundred thousand." }
       ]
     }
   ]
