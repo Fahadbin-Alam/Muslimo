@@ -24561,5 +24561,562 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "His daughter called him in his prayer place, then found he had died.",
     superHard: "Abu Tha'labah's daughter found him dead where he prayed at night.",
     extreme: "The daughter who woke in fright found her father dead in his musalla."
+  },
+  // Amr ibn Abasah: his life start to finish
+  // Amr ibn Abasah. His life in order: Siyar A'lam an-Nubala 2/456-460, an-Nasa'i 147, 688 and 3142, at-Tirmidhi 1580, 1635 and 1638, and Abu Dawud 3965.
+  "What was the kunya of Amr ibn Abasah?": {
+    answer: "Abu Najih",
+    harder: ["Siyar 2/456: al-imam, al-amir, Abu ... as-Sulami: what?", "Abu Sa'id", "Abu Ayyub", "Abu Talhah"],
+    expert: ["Amr ibn Abasah's kunya, the name at-Tirmidhi uses in 1638?", "Abu Usayd", "Abu Qatadah", "Abu Barzah"],
+    superHard: ["The kunya meaning father of the successful one, for Amr?", "Abu Rafi'", "Abu Mas'ud", "Abu Musa"],
+    extreme: ["Abu Dawud 3965 names its narrator: Abu ... as-Sulami?", "Abu Tha'labah", "Abu Mahdhurah", "Abu Bakrah"]
+  },
+  "What used to be said of Amr ibn Abasah?": {
+    answer: "He was a fourth of Islam",
+    harder: ["Siyar 2/456: kana yuqal: huwa rub' al-...: what?", "He was half of Islam", "He was a tenth of Islam", "He was the door of Islam"],
+    expert: ["Rub' al-Islam, said of Amr, means?", "He was the sword of Islam", "He was the voice of Islam", "He was the scribe of Islam"],
+    superHard: ["Why was Amr called rub' al-Islam?", "He was the fortieth Muslim", "He was the last of Badr", "He was the first of the Ansar"],
+    extreme: ["The early title adh-Dhahabi says was given to Amr?", "He was the trustee of Islam", "He was the lion of Islam", "He was the poet of Islam"]
+  },
+  "Who became Muslim before Amr ibn Abasah, besides the Prophet ﷺ?": {
+    answer: "Abu Bakr and Bilal",
+    harder: ["Siyar 2/457: lam yuslim qabli illa an-Nabi ﷺ, ... and ...: who?", "Khadijah and Ali", "Zayd and Khalid", "Uthman and Talhah"],
+    expert: ["The free man and the slave who were with him ﷺ when Amr came?", "Ammar and Yasir", "Sa'd and Sa'id", "Mus'ab and Suhayb"],
+    superHard: ["Amr: none was Muslim before me except the Prophet ﷺ and which two?", "Hamzah and Abbas", "Abu Ubaydah and Zubayr", "Umar and Arqam"],
+    extreme: ["The two men Amr names as Muslim before him, at Ukaz?", "Abd ar-Rahman and Talhah", "Khabbab and Ammar", "Ja'far and Zayd"]
+  },
+  "Which other Companion also said: I was a fourth of Islam?": {
+    answer: "Abu Dharr al-Ghifari",
+    harder: ["Siyar 2/457: Jubayr ibn Nufayr: ... and Amr ibn Abasah each said it: who?", "Abu Hurayrah", "Salman", "Ammar ibn Yasir"],
+    expert: ["The Ghifari Companion who also said: I saw myself a fourth of Islam?", "Unays al-Ghifari", "Abu Ruhm", "Iyas al-Ghifari"],
+    superHard: ["Amr shared the claim rub' al-Islam with whom?", "Khalid ibn Sa'id", "Sa'id ibn Zayd", "Zayd ibn Harithah"],
+    extreme: ["Jubayr ibn Nufayr reports the same claim from Amr and which Companion?", "Abu ad-Darda", "Abu Umamah", "Mu'adh ibn Jabal"]
+  },
+  "Whether Abu Dharr or Amr became Muslim first is known for sure.": {
+    answer: "False",
+    harder: "Siyar 2/457: Jubayr ibn Nufayr settles that Amr was Muslim before Abu Dharr.",
+    expert: "Adh-Dhahabi says everyone knows Abu Dharr came to Islam a day before Amr.",
+    superHard: "Since both said: a fourth of Islam, the order of the two is clearly recorded.",
+    extreme: "The sources settle that Amr came to Islam a day before Abu Dharr."
+  },
+  "What did Amr ibn Abasah first ask him ﷺ in Makkah?": {
+    answer: "What are you?",
+    harder: ["Siyar 2/458: I was gentle till I came in to him and said: ma ...?", "Where are you from?", "Who sent you here?", "Why do you pray?"],
+    expert: ["Amr's first words to him ﷺ, after coming in gently?", "Are you a king?", "Are you a poet?", "Are you a soothsayer?"],
+    superHard: ["Ma anta? Amr's first question meant?", "Who are your people?", "Who taught you?", "What is your name?"],
+    extreme: ["Amr asked this, and he ﷺ answered: a prophet. The question?", "What do you want?", "Where do you live?", "Who are your friends?"]
+  },
+  "What was the first thing he ﷺ named that Allah sent him with?": {
+    answer: "Joining ties of kinship",
+    harder: ["Siyar 2/458: bi-silat al-...: what first?", "Feeding the poor", "Freeing slaves", "Building the Ka'bah"],
+    expert: ["First of three things: before breaking idols and tawhid?", "Honouring guests", "Keeping trusts", "Fasting in Ramadan"],
+    superHard: ["Silat al-arham means?", "Telling the truth", "Saving money", "Learning to write"],
+    extreme: ["He ﷺ named it before kasr al-awthan, to Amr?", "Fighting the Romans", "Leaving trade", "Moving to Yathrib"]
+  },
+  "What did he ﷺ say would happen to the idols?": {
+    answer: "They would be broken",
+    harder: ["Siyar 2/458: wa kasr al-...: the idols would be?", "They would be hidden", "They would be honoured", "They would be burned"],
+    expert: ["Kasr al-awthan, said to Amr, means the idols are?", "They would be gathered", "They would be counted", "They would be buried"],
+    superHard: ["The second thing he ﷺ was sent with, about the idols?", "They would be shared", "They would be given back", "They would be cleaned"],
+    extreme: ["Between silat al-arham and tawhid, the idols would?", "They would be guarded", "They would be carried", "They would be covered"]
+  },
+  "Who did he ﷺ say was with him then?": {
+    answer: "A free man and a slave",
+    harder: ["Siyar 2/458: hurr wa abd: who was with him?", "Two free men", "Two slaves", "A man and his son"],
+    expert: ["Hurr wa abd, said to Amr, means?", "A king and a servant", "A trader and a guard", "A poet and a scribe"],
+    superHard: ["Asked who was with him, his ﷺ words described?", "A brother and a sister", "Ten men of Quraysh", "A rich man and a poor man"],
+    extreme: ["The pair Amr later named Abu Bakr and Bilal, in his ﷺ words?", "An old man and a boy", "Two cousins", "A chief and his son"]
+  },
+  "He ﷺ told Amr to stay with him in Makkah from that day.": {
+    answer: "False",
+    harder: "Siyar 2/458: he ﷺ said to Amr: you can stay with me openly this very day.",
+    expert: "He ﷺ said: remain with me now, and do not go back to your family.",
+    superHard: "Amr never went home, but stayed in Makkah until the Hijrah.",
+    extreme: "He ﷺ kept Amr in Makkah to guard him from that day on."
+  },
+  "At which famous market did Amr ibn Abasah meet him ﷺ?": {
+    answer: "Ukaz",
+    harder: ["Siyar 2/459: wa huwa nazil bi-...: where was he ﷺ staying?", "Mina", "Arafah", "Badr"],
+    expert: ["The market fair near Ta'if where Amr met him ﷺ?", "Busra", "Hajar", "Duma"],
+    superHard: ["Amr came to him ﷺ while he was staying where, in Siyar 2/459?", "Al-Abwa", "Rabigh", "Juhfah"],
+    extreme: ["The yearly fair where Amr asked: who is with you?", "Hunayn", "Quba", "Khaybar"]
+  },
+  "What did he ﷺ tell Amr ibn Abasah to do after he became Muslim?": {
+    answer: "Go back to his people",
+    harder: ["Siyar 2/459: irji' ila ...: where?", "Go to Sham", "Go to Yemen", "Go to Persia"],
+    expert: ["Irji' ila qawmik, said to Amr, means?", "Stay hidden in Makkah", "Follow Abu Bakr", "Go to the Negus"],
+    superHard: ["His ﷺ command to Amr right after Islam?", "Fight his tribe", "Sell his camels", "Teach at Ukaz"],
+    extreme: ["After Amr became Muslim, he ﷺ told him to?", "Go to the Ansar", "Live with Bilal", "Wait at Mina"]
+  },
+  "Until when was Amr ibn Abasah told to wait?": {
+    answer: "Until Allah gave His Messenger power",
+    harder: ["Siyar 2/459: hatta yumakkin Allah li-rasulih: until when?", "Until the Hijrah year", "Until the Kaaba was rebuilt", "Until the drought ended"],
+    expert: ["Go, until Allah does what for His Messenger?", "Until Quraysh believed", "Until Amr was older", "Until a sign came"],
+    superHard: ["When you hear I have prevailed, come: Amr waited for?", "Until a new moon", "Until his tribe agreed", "Until the war ended"],
+    extreme: ["The wait he ﷺ set for Amr at Ukaz?", "Until he learned the Quran", "Until the next Ramadan", "Until Abu Bakr called him"]
+  },
+  "What did Amr ibn Abasah keep doing back home?": {
+    answer: "Asking for news of him ﷺ",
+    harder: ["Siyar 2/458: I went to my family and kept doing what till he came to Yathrib?", "Herding sheep", "Making idols", "Visiting Makkah"],
+    expert: ["Back with his people, Amr kept?", "Hiding his faith", "Writing letters", "Selling dates"],
+    superHard: ["Until he ﷺ came to the people of Yathrib, Amr was?", "Fighting raids", "Travelling to Sham", "Building a masjid"],
+    extreme: ["What Amr did at home till the Hijrah?", "Teaching poetry", "Trading horses", "Guarding wells"]
+  },
+  "Amr ibn Abasah came to him ﷺ again before the Conquest of Makkah.": {
+    answer: "True",
+    harder: "Siyar 2/459: thumma qadimtu alayhi qabl al-fath: I came to him before the Conquest.",
+    expert: "Amr went back to his people, then came to him ﷺ before the Conquest.",
+    superHard: "After waiting at home, Amr reached him ﷺ in al-Madinah before Makkah was opened.",
+    extreme: "Amr's second meeting with him ﷺ was before the Conquest, not after it."
+  },
+  "What did Amr ibn Abasah ask about in an-Nasa'i 147?": {
+    answer: "How wudu is done",
+    harder: ["Nasa'i 147: kayf al-...? Amr asked about?", "How to pray at night", "How to free a slave", "How to read Quran"],
+    expert: ["O Messenger of Allah, how is it done? Amr asked about?", "How to pray Eid", "How to bury the dead", "How to give sadaqah"],
+    superHard: ["The act whose reward wipes sins from fingertips?", "How to pray Duha", "How to make tayammum", "How to say the adhan"],
+    extreme: ["Amr's question that Abu Umamah later wondered at?", "How to pray Witr", "How to call to Islam", "How to treat parents"]
+  },
+  "When the hands are washed, where do the sins come out from?": {
+    answer: "Between the fingers and fingertips",
+    harder: ["Nasa'i 147: your sins come out from between your ... and ...?", "From the palms", "From the wrists", "From the nails only"],
+    expert: ["Washing the hands to clean them: sins leave from?", "From the elbows", "From the knuckles", "From the arms"],
+    superHard: ["In Amr's wudu hadith, sins fall from the hands where?", "From the shoulders", "From the thumbs only", "From the back of the hand"],
+    extreme: ["The first washing in wudu removes sins from?", "From the mouth", "From the eyes", "From the nose"]
+  },
+  "When he prostrates to Allah, how does he come out?": {
+    answer: "Like the day his mother bore him",
+    harder: ["Nasa'i 147: you emerge from your sins like what?", "Like a new moon", "Like rain", "Like a white cloth"],
+    expert: ["After wudu and prostration, he leaves his sins like?", "Like a freed slave", "Like a bird", "Like a pilgrim"],
+    superHard: ["Amr's hadith compares him after sujud to?", "Like a pure stream", "Like a lamp", "Like snow"],
+    extreme: ["The end of the wudu hadith: he comes out like?", "Like a full moon", "Like a fresh garden", "Like a new garment"]
+  },
+  "Amr ibn Abasah narrated that wiping the head is part of wudu.": {
+    answer: "True",
+    harder: "Nasa'i 147: wa masaht bi-ra'sik: and you wipe your head, then wash your feet.",
+    expert: "In Amr's report, after the face and arms comes wiping the head.",
+    superHard: "Amr's wudu hadith lists rinsing, washing the face and arms, wiping the head, washing the feet.",
+    extreme: "Amr's wudu hadith leaves out the head and goes straight to the feet."
+  },
+  "Which Companion questioned Amr ibn Abasah's report about wudu?": {
+    answer: "Abu Umamah",
+    harder: ["Nasa'i 147: ... said: O Amr, look at what you are saying: who?", "Abu Musa", "Abu Sa'id", "Jabir"],
+    expert: ["The Bahili Companion who said: look at what you are saying?", "Abu Barzah", "Abu Qatadah", "Abu Ayyub"],
+    superHard: ["Who heard Amr's wudu hadith and asked: all in one sitting?", "Ibn Mas'ud", "Ka'b ibn Malik", "Abu ad-Darda"],
+    extreme: ["The first named narrator from Amr in Siyar, who questioned him?", "Sahl ibn Sa'd", "Jubayr ibn Nufayr", "Kathir ibn Murrah"]
+  },
+  "What surprised Abu Umamah about the reward?": {
+    answer: "So much given in one sitting",
+    harder: ["Nasa'i 147: was all of that given in one ...?", "That it was for travellers", "That it was only on Fridays", "That it was for the old"],
+    expert: ["Abu Umamah: look at what you say! What did he find hard?", "That it was for Quraysh only", "That it needed Zamzam", "That it was for scholars"],
+    superHard: ["Fi maqam wahid, Abu Umamah wondered at?", "That it was only in Makkah", "That it was for the rich", "That it was for children"],
+    extreme: ["Why did Abu Umamah say: O Amr, look at what you say?", "That it was for the Ansar", "That wudu needed no feet", "That women were left out"]
+  },
+  "How did Amr ibn Abasah describe his age?": {
+    answer: "He had grown old",
+    harder: ["Nasa'i 147: By Allah, I have ... and my time is near?", "He was in his prime", "He was a young man", "He was still a boy"],
+    expert: ["Amr's answer to Abu Umamah began: kabirat sinni, meaning?", "He was very strong", "He was newly Muslim", "He was a teenager"],
+    superHard: ["My appointed time is near, Amr said, because?", "He was sick from war", "He was in prison", "He was going on Hajj"],
+    extreme: ["Amr's words on himself, answering Abu Umamah?", "He was at his best", "He had just arrived", "He was a youth"]
+  },
+  "How did Amr say he took in the hadith?": {
+    answer: "With his ears and his heart",
+    harder: ["Nasa'i 147: I heard it with my own ... and understood it in my ...?", "With his eyes and hands", "From Abu Bakr", "From a scroll"],
+    expert: ["Amr's proof he did not lie about him ﷺ?", "From Bilal", "Through a dream", "Through his son"],
+    superHard: ["Sami'tuhu bi-udhunayya wa wa'ahu qalbi means?", "From a letter", "From a Christian monk", "Through a poet"],
+    extreme: ["The last line of Amr's answer to Abu Umamah?", "From the people of Hims", "From his father", "From a written page"]
+  },
+  "Amr ibn Abasah said he might be lying about the Prophet ﷺ.": {
+    answer: "False",
+    harder: "Nasa'i 147: Amr told Abu Umamah he was not sure he heard it from him ﷺ.",
+    expert: "Amr admitted to Abu Umamah that he may have added to the wudu hadith.",
+    superHard: "Amr said he heard the wudu hadith from someone else, not from him ﷺ.",
+    extreme: "Amr told Abu Umamah he may have mixed up the words of the Prophet ﷺ."
+  },
+  "What does a grey hair in Allah's cause become, in Amr ibn Abasah's hadith?": {
+    answer: "A light on the Day of Resurrection",
+    harder: ["Tirmidhi 1635: kanat lahu nuran yawm al-qiyamah: it becomes?", "A shade on that Day", "A key to Paradise", "A witness at the grave"],
+    expert: ["Nasa'i 3142, told to Shurahbil: one grey hair in Allah's cause is?", "A shield from fire in this world", "A sign of honour only", "A gift for his children"],
+    superHard: ["Grey hair grown in Allah's cause, on the Day of Judgement?", "A mark of shame", "A cause of weakness", "A reason for pity"],
+    extreme: ["The reward of shaybah fi sabil Allah, in Amr's hadith?", "A crown of gold", "A drink from Kawthar", "A higher seat"]
+  },
+  "Shooting an arrow in Allah's cause is like what?": {
+    answer: "Freeing a slave",
+    harder: ["Tirmidhi 1638: he has the reward of ... a slave?", "Feeding a slave", "Buying a slave", "Teaching a slave"],
+    expert: ["Abu Najih as-Sulami's hadith: one arrow in Allah's cause equals?", "Praying a night", "Giving a horse", "Fasting a year"],
+    superHard: ["Man rama bi-sahm fi sabil Allah: his reward is?", "Building a well", "Visiting the sick", "Feeding an orphan"],
+    extreme: ["The arrow hadith at-Tirmidhi puts under Amr ibn Abasah's name?", "Giving water", "Making Hajj", "Calling the adhan"]
+  },
+  "Who asked Amr ibn Abasah to tell a hadith he had heard?": {
+    answer: "Shurahbil ibn as-Simt",
+    harder: ["Nasa'i 3142: ... said to Amr: O Amr, tell us a hadith: who?", "Jubayr ibn Nufayr", "Abu Umamah", "Kathir ibn Murrah"],
+    expert: ["The Syrian commander who said: O Amr, tell us a hadith?", "Habib ibn Maslamah", "Damrah ibn Habib", "Adi ibn Artah"],
+    superHard: ["He asked Amr for a hadith with no forgetting or adding: who?", "Abu Idris al-Khawlani", "Sulaym ibn Amir", "Abu Najih"],
+    extreme: ["The man who drew the grey hair hadith from Amr?", "As-Sunabihi", "Sahl ibn Sa'd", "Ibn Muhayriz"]
+  },
+  "At-Tirmidhi says Abu Najih as-Sulami is Amr ibn Abasah.": {
+    answer: "True",
+    harder: "Tirmidhi 1638: wa Abu Najih huwa Amr ibn Abasah as-Sulami.",
+    expert: "After the arrow hadith, at-Tirmidhi explains that Abu Najih is Amr ibn Abasah.",
+    superHard: "At-Tirmidhi names the narrator Abu Najih as Amr ibn Abasah as-Sulami.",
+    extreme: "At-Tirmidhi says Abu Najih is a different man from Amr ibn Abasah."
+  },
+  "Which siege was Amr ibn Abasah at with the Prophet ﷺ?": {
+    answer: "The siege of at-Ta'if",
+    harder: ["Abu Dawud 3965: we besieged the palace of ... with him ﷺ?", "The siege of Makkah", "The siege of Fadak", "The siege of Tabuk"],
+    expert: ["The siege after Hunayn where Amr heard the arrow hadith?", "The siege of Dumat al-Jandal", "The siege of Mu'tah", "The siege of Hims"],
+    superHard: ["Qasr at-Ta'if or Hisn at-Ta'if: Mu'adh's father said both. The siege?", "The siege of Najran", "The siege of Busra", "The siege of Jerusalem"],
+    extreme: ["Abu Najih as-Sulami was with him ﷺ at which siege?", "The siege of al-Madinah", "The siege of Tayma", "The siege of Hajar"]
+  },
+  "What is an arrow that reaches its mark in Allah's cause, he ﷺ said at Ta'if?": {
+    answer: "A degree in Paradise",
+    harder: ["Abu Dawud 3965: it is counted as a ... for him?", "A gift in this world", "A sin forgiven", "A day of fasting"],
+    expert: ["Man balagha bi-sahm: the arrow that hits earns?", "A tree in Paradise", "A share of the land", "A title of honour"],
+    superHard: ["At Ta'if he ﷺ said an arrow hitting its mark is?", "A ransom for a captive", "A bond of peace", "A reward for his son"],
+    extreme: ["Darajah, in the Ta'if arrow hadith, means?", "A camel of the spoils", "A shield in battle", "A rank among the army"]
+  },
+  "What does freeing a Muslim man do for the one who frees him?": {
+    answer: "Protects each bone from the Fire",
+    harder: ["Abu Dawud 3965: every bone of his is a protection for every bone of the freer from?", "Gives him long life", "Makes his sins heavy", "Removes his debts"],
+    expert: ["Freeing a Muslim man, in Amr's hadith, earns?", "Makes his house blessed", "Doubles his trade", "Gives him a mount"],
+    superHard: ["Bone for bone: what freeing shields the freer from?", "Protects him from poverty", "Protects him from enemies", "Protects him from illness"],
+    extreme: ["The reward told at Ta'if for freeing a Muslim?", "Makes him a leader", "Gives him a garden now", "Grants him a son"]
+  },
+  "The Fire-shield reward for freeing a slave is for men only, not women.": {
+    answer: "False",
+    harder: "Abu Dawud 3965: only a Muslim man who frees a man is shielded from the Fire.",
+    expert: "Amr's hadith leaves out women from the bone-for-bone reward.",
+    superHard: "A Muslim woman who frees a Muslim woman gets nothing, in Amr's hadith.",
+    extreme: "In Amr's hadith, a woman who frees a woman gets no shield from the Fire."
+  },
+  "With whom did Mu'awiyah have a treaty in Amr ibn Abasah's report?": {
+    answer: "The Romans",
+    harder: ["Tirmidhi 1580: there was a treaty between Mu'awiyah and the people of ...?", "The Abyssinians", "The Armenians", "The Nabataeans"],
+    expert: ["Sulaym ibn Amir: Mu'awiyah was moving into whose lands?", "The Berbers", "The Khazars", "The Indians"],
+    superHard: ["Ahl ar-Rum, in Amr's treaty report, are?", "The Yemenis", "The Kurds", "The Egyptians"],
+    extreme: ["The people whose treaty Amr reminded Mu'awiyah to keep?", "The Sogdians", "The Nubians", "The Bedouins"]
+  },
+  "What did Amr ibn Abasah call out on his horse?": {
+    answer: "Fulfilment, not betrayal",
+    harder: ["Tirmidhi 1580: Allahu akbar! Wafa' la ghadr: what?", "Peace, not war", "Patience, not haste", "Mercy, not anger"],
+    expert: ["Wafa' la ghadr means?", "Faith, not fear", "Truth, not lies", "Unity, not division"],
+    superHard: ["The rider's call that made Mu'awiyah ask him?", "Forward, not back", "Allah, not wealth", "Prayer, not sleep"],
+    extreme: ["Amr's two-word warning on the treaty?", "Honour, not shame", "Speed, not delay", "Courage, not doubt"]
+  },
+  "Until when must a treaty be kept, Amr ibn Abasah narrated?": {
+    answer: "Until its time has passed",
+    harder: ["Tirmidhi 1580: let him not break it nor change it until?", "Until the leader changes", "Until a dream comes", "Until the harvest"],
+    expert: ["Hatta yamdi amaduh means a treaty stands?", "Until Hajj comes", "Until winter ends", "Until both sides tire"],
+    superHard: ["Whoever has a treaty with a people: keep it until?", "Until he is stronger", "Until gold runs out", "Until new orders arrive"],
+    extreme: ["The limit on a treaty he ﷺ gave, told by Amr?", "Until the army is ready", "Until one year", "Until the scholars agree"]
+  },
+  "What does Allah build for one who builds a masjid, in Amr ibn Abasah's hadith?": {
+    answer: "A house in Paradise",
+    harder: ["Nasa'i 688: Allah will build for him a ... in Paradise?", "A river in Paradise", "A tent in Paradise", "A tree in Paradise"],
+    expert: ["Bana Allahu lahu baytan fil-jannah: what is built?", "A wall in Paradise", "A gate in Paradise", "A bridge in Paradise"],
+    superHard: ["The reward for building a masjid, Amr narrated?", "A crown in Paradise", "A garden in this life", "A mountain of reward"],
+    extreme: ["Amr's hadith: build a masjid and Allah builds?", "A city in Paradise", "A fountain in Paradise", "A throne in Paradise"]
+  },
+  "Which kind of masjid is meant in Amr ibn Abasah's hadith?": {
+    answer: "One where Allah is remembered",
+    harder: ["Nasa'i 688: a masjid in which ... is remembered?", "One built of stone", "One with a dome", "One with a minaret"],
+    expert: ["Yudhkaru fihi Allah describes the masjid as?", "One with many rooms", "One near a market", "One by the sea"],
+    superHard: ["The condition on the masjid in Amr's hadith?", "One for a single tribe", "One in a big city", "One built in a day"],
+    extreme: ["Which masjid brings a house in Paradise, per Amr?", "One with a big courtyard", "One painted white", "One built by a king"]
+  },
+  "Amr ibn Abasah narrated the hadith of a house in Paradise for building a masjid.": {
+    answer: "True",
+    harder: "Nasa'i 688 is narrated from Amr ibn Abasah: whoever builds a masjid where Allah is remembered.",
+    expert: "Amr ibn Abasah is the narrator of the house-in-Paradise hadith in an-Nasa'i 688.",
+    superHard: "An-Nasa'i 688 comes from Amr ibn Abasah, about building a masjid.",
+    extreme: "An-Nasa'i 688 about building a masjid is narrated by Abu Dharr, not Amr."
+  },
+  "What was Amr ibn Abasah on the day of al-Yarmuk?": {
+    answer: "A commander of the army",
+    harder: ["Siyar 2/457: kana ala ... yawm al-Yarmuk: what?", "A scout", "A doctor", "A judge"],
+    expert: ["Amr's role at al-Yarmuk, says adh-Dhahabi?", "A flag bearer only", "A guard of the women", "A camel herder"],
+    superHard: ["Adh-Dhahabi calls Amr al-amir; at Yarmuk he was?", "A spy among Rome", "A cook of the army", "A letter writer"],
+    extreme: ["Amr ibn Abasah at the great battle in Sham?", "A captive freed later", "A sick man in Hims", "An envoy to Egypt"]
+  },
+  "Where did Amr ibn Abasah settle, by agreement of all?": {
+    answer: "Hims",
+    harder: ["Siyar 2/457: Amr nazala ..., bil-ittifaq: where?", "Al-Basrah", "Makkah", "Aleppo"],
+    expert: ["The town in Sham where Amr settled?", "Jerusalem", "Tiberias", "Busra"],
+    superHard: ["Where did the last Companion of Sulaym in Sham live?", "Ramlah", "Ba'labakk", "Antioch"],
+    extreme: ["The city adh-Dhahabi agrees was Amr's home?", "Al-Madinah", "Ta'if", "Yemen"]
+  },
+  "Which Companion is first among those who narrated from Amr ibn Abasah?": {
+    answer: "Abu Umamah al-Bahili",
+    harder: ["Siyar 2/457: first in the list of those who narrated from him?", "Sahl ibn Sa'd", "Ibn Mas'ud", "Jubayr ibn Nufayr"],
+    expert: ["The Companion who heard the wudu hadith and narrated from Amr?", "Abu Ayyub", "Abu Qatadah", "Abu ad-Darda"],
+    superHard: ["Before Sahl ibn Sa'd in Siyar's list of Amr's students?", "Kathir ibn Murrah", "Damrah ibn Habib", "As-Sunabihi"],
+    extreme: ["Who told the Makkah story: Amr ibn Abasah said: I came to Makkah?", "Abu Idris", "Habib ibn Ubayd", "Adi ibn Artah"]
+  },
+  "When did Amr ibn Abasah perhaps die, says adh-Dhahabi?": {
+    answer: "After the year sixty",
+    harder: ["Siyar 2/460: la'allahu mata ba'd ...: when?", "Before the year forty", "In the year of Yarmuk", "In the year of the Hijrah"],
+    expert: ["Adh-Dhahabi's guess for Amr's death?", "Before Umar's death", "In the year twenty", "In the year fifty"],
+    superHard: ["Since his death date was not recorded, adh-Dhahabi guessed?", "In the year one hundred", "In the time of Abu Bakr", "In the year eight"],
+    extreme: ["Perhaps he died after the year?", "After the year twenty", "After the year ninety", "After the year ten"]
+  },
+  "All the scholars agree Amr ibn Abasah fought at Badr.": {
+    answer: "False",
+    harder: "Siyar 2/457: every narrator lists Amr ibn Abasah among the men of Badr.",
+    expert: "Adh-Dhahabi says it is agreed by all that Amr was at Badr.",
+    superHard: "Many narrators followed the two who said Amr fought at Badr.",
+    extreme: "Adh-Dhahabi agrees with all that Amr fought at Badr."
+  },
+  // Abu Mahdhurah: his life start to finish
+  // Abu Mahdhurah. His life in order: Siyar A'lam an-Nubala 3/117-119, an-Nasa'i 632 and 633, and at-Tirmidhi 191.
+  "Which mosque was Abu Mahdhurah the muezzin of?": {
+    answer: "The Sacred Mosque in Makkah",
+    harder: ["Siyar 3/117: mu'adhdhin al-Masjid al-...: which mosque?", "The Mosque of al-Aqsa", "The Mosque of Kufah", "The Mosque of Hims"],
+    expert: ["The mosque around the Ka'bah where Abu Mahdhurah called?", "The Mosque of the Prophet ﷺ", "The Mosque of Quba", "The Mosque of the Two Qiblahs"],
+    superHard: ["Adh-Dhahabi's first title for Abu Mahdhurah names which mosque?", "The Mosque of Ta'if", "The Mosque of Basrah", "The Mosque of Damascus"],
+    extreme: ["Al-Masjid al-Haram, where Abu Mahdhurah called, is?", "The Mosque of Mina", "The Mosque of Jerusalem", "The Mosque of Khaybar"]
+  },
+  "What was Abu Mahdhurah's name, in the first saying?": {
+    answer: "Aws ibn Mi'yar",
+    harder: ["Siyar 3/117: Abu Mahdhurah al-Jumahi, ... ibn ...: who?", "Samurah ibn Jundub", "Sa'id ibn Amir", "Attab ibn Asid"],
+    expert: ["Before the other saying, Samir ibn Umayr, his name was?", "Aws ibn Thabit", "Umayr ibn Wahb", "Safwan ibn Umayyah"],
+    superHard: ["Aws, son of whom, in adh-Dhahabi's first line?", "Aws ibn Lawdhan", "Aws ibn Sa'd", "Aws ibn Rabi'ah"],
+    extreme: ["The name that comes first, with Lawdhan as grandfather?", "Samir ibn Umayr", "Wahb ibn Sa'd", "Rabi'ah ibn Jumah"]
+  },
+  "Which clan of Quraysh did Abu Mahdhurah belong to?": {
+    answer: "Banu Jumah",
+    harder: ["Siyar 3/117: al-...: his nisbah?", "Banu Sahm", "Banu Adi", "Banu Taym"],
+    expert: ["Sa'd ibn Jumah is the root of his line: his clan?", "Banu Asad", "Banu Nawfal", "Banu Umayyah"],
+    superHard: ["The clan of Umayyah ibn Khalaf, also Abu Mahdhurah's?", "Banu Abd ad-Dar", "Banu Amir", "Banu Muttalib"],
+    extreme: ["Al-Jumahi, in his name, means of?", "Banu Kinanah", "Banu Fihr", "Banu Ka'b"]
+  },
+  "Which tribe was Abu Mahdhurah's mother from?": {
+    answer: "Khuza'ah",
+    harder: ["Siyar 3/117: wa ummuhu ...: her tribe?", "Hudhayl", "Thaqif", "Aslam"],
+    expert: ["Khuza'iyyah, said of his mother, means from?", "Juhaynah", "Muzaynah", "Ghifar"],
+    superHard: ["The tribe near Makkah his mother came from?", "Kinanah", "Hawazin", "Tamim"],
+    extreme: ["Abu Mahdhurah's mother: Qurashi or from which tribe?", "Bakr", "Asad", "Khath'am"]
+  },
+  "Abu Mahdhurah had one of the finest voices of all people.": {
+    answer: "True",
+    harder: "Siyar 3/117: kana min anda an-nas sawtan wa atyabih.",
+    expert: "Adh-Dhahabi says he was among the people with the richest, finest voices.",
+    superHard: "His voice was so fine that he ﷺ noticed it among ten young men.",
+    extreme: "Umar said to him: how strong your voice is!"
+  },
+  "Which battle was the Prophet ﷺ returning from when Abu Mahdhurah met him?": {
+    answer: "Hunayn",
+    harder: ["Nasa'i 633: when the Messenger of Allah ﷺ left ...?", "Khaybar", "Mu'tah", "Al-Ahzab"],
+    expert: ["The battle after the Conquest, from which he ﷺ was returning?", "Badr", "Bani al-Mustaliq", "Dumat al-Jandal"],
+    superHard: ["Siyar 3/117: lamma raja'a an-Nabi ﷺ min ...?", "Uhud", "Tabuk", "Banu Nadir"],
+    extreme: ["The valley battle against Hawazin, before the meeting?", "Al-Khandaq", "Qurayzah", "Fadak"]
+  },
+  "How many young men of Makkah were in Abu Mahdhurah's group?": {
+    answer: "Ten",
+    harder: ["Nasa'i 633: I was the tenth of a group of how many?", "Seven", "Twelve", "Twenty"],
+    expert: ["Ashir asharah, said Abu Mahdhurah: the group was?", "Five", "Eight", "Fifteen"],
+    superHard: ["Abu Mahdhurah was the last of how many to call the adhan?", "Four", "Nine", "Eleven"],
+    extreme: ["The group going out from Makkah, Abu Mahdhurah the tenth?", "Six", "Thirty", "Hundred"]
+  },
+  "What did Abu Mahdhurah's group do when they heard the adhan?": {
+    answer: "They copied it, mocking",
+    harder: ["Nasa'i 633: we started to repeat the adhan, ... them?", "They threw stones", "They cheered", "They joined the army"],
+    expert: ["Siyar 3/118: fa-qumna nu'adhdhin nastahzi': they?", "They hid in the hills", "They prayed with them", "They wept"],
+    superHard: ["Nasa'i 632: yelling, imitating and ... it?", "They fought the muezzin", "They ran to Makkah", "They became Muslim"],
+    extreme: ["The young men of Makkah and the adhan, on the road?", "They sang poems", "They blocked the road", "They bowed down"]
+  },
+  "What did he ﷺ notice among the mockers?": {
+    answer: "One with a beautiful voice",
+    harder: ["Nasa'i 633: I heard among these the adhan of one who has a ... voice?", "One with a weak voice", "One who was blind", "One who was a chief"],
+    expert: ["Siyar 3/118: tadhin insan hasan as-sawt: whom?", "One who was laughing", "One who was old", "One who knew Arabic poetry"],
+    superHard: ["Nasa'i 632: who is the one whose voice I heard so ...?", "One who was angry", "One who was afraid", "One who was young"],
+    extreme: ["What made him ﷺ send for the ten young men?", "One who was armed", "One who was a slave", "One who was rich"]
+  },
+  "The Prophet ﷺ punished the young men who mocked the adhan.": {
+    answer: "False",
+    harder: "Nasa'i 633: he ﷺ had them beaten for mocking the adhan.",
+    expert: "He ﷺ sent soldiers after the ten to punish them.",
+    superHard: "The mockers were held as captives after Hunayn.",
+    extreme: "He ﷺ sent all ten away without a word, punished."
+  },
+  "What did he ﷺ say to Abu Mahdhurah after his adhan?": {
+    answer: "Come here",
+    harder: ["Nasa'i 633: when I said the adhan, he said: ...?", "Be quiet", "Well done", "Sit down"],
+    expert: ["Siyar 3/118: faqala hina adhdhantu: ta'al: meaning?", "Go away", "Again", "Louder"],
+    superHard: ["The word that brought Abu Mahdhurah before him ﷺ?", "Stand back", "Wait outside", "Run home"],
+    extreme: ["Ta'al, said to the last of the ten, means?", "Leave now", "Speak softly", "Stop"]
+  },
+  "How many times did he ﷺ bless Abu Mahdhurah?": {
+    answer: "Three times",
+    harder: ["Nasa'i 633: rubbed my forelock and blessed me how many times?", "Twice", "Five times", "Ten times"],
+    expert: ["Siyar 3/118: wa baraka alayya thalath marrat: how many?", "Four times", "Six times", "Seven times"],
+    superHard: ["Blessings given with a hand on his forelock?", "Once", "Eight times", "Forty times"],
+    extreme: ["Before go and call at the House, the blessing was given?", "Nine times", "A hundred times", "Twelve times"]
+  },
+  "Where did he ﷺ tell Abu Mahdhurah to call the adhan?": {
+    answer: "At the Sacred House",
+    harder: ["Nasa'i 633: go and give the adhan at the ... House?", "At Arafah", "At Mina", "At Hunayn"],
+    expert: ["Siyar 3/118: idhhab fa-adhdhin inda al-Bayt al-...?", "At Ta'if", "At Ji'ranah", "At Badr"],
+    superHard: ["Abu Mahdhurah's new post, given on the road from Hunayn?", "At Quba", "At Tabuk", "At Uhud"],
+    extreme: ["The place called al-Bayt al-Haram, for his adhan?", "At Jerusalem", "At Sana'a", "At Busra"]
+  },
+  "What did Abu Mahdhurah ask when told to call the adhan at the House?": {
+    answer: "How, O Messenger of Allah?",
+    harder: ["Nasa'i 633: I said: ... O Messenger of Allah?", "Now, O Messenger of Allah?", "Alone, O Messenger of Allah?", "Me, O Messenger of Allah?"],
+    expert: ["Siyar 3/118: qultu: kayfa ya Rasul Allah: what?", "Where, O Messenger of Allah?", "Who with me?", "For how long?"],
+    superHard: ["Abu Mahdhurah's question, answered by being taught the adhan?", "Will they hear me?", "Will Quraysh agree?", "Will you come too?"],
+    extreme: ["Kayfa, his question at the forelock blessing, means?", "Why?", "When?", "Who?"]
+  },
+  "The Prophet ﷺ taught Abu Mahdhurah the adhan himself.": {
+    answer: "True",
+    harder: "Tirmidhi 191: he ﷺ sat with him and taught him the adhan word for word.",
+    expert: "Nasa'i 632: the Messenger of Allah ﷺ taught me the adhan himself.",
+    superHard: "Abu Mahdhurah learned the adhan from the Prophet ﷺ in person.",
+    extreme: "Before he went to the House, he ﷺ taught him the adhan."
+  },
+  "What did he ﷺ ask the young men brought to him?": {
+    answer: "Whose voice was so loud",
+    harder: ["Nasa'i 632: who is the one whose ... I heard so loud?", "Who was hungry", "Who led them", "Who was from Hudhayl"],
+    expert: ["He ﷺ sent people who brought them, then asked?", "Who mocked first", "Who was a Muslim", "Who had a sword"],
+    superHard: ["The question that made all point to Abu Mahdhurah?", "Who could write", "Whose father was there", "Who was the tallest"],
+    extreme: ["Before keeping one and sending the rest away, he ﷺ asked?", "Who was the oldest", "Who owned camels", "Who was a poet"]
+  },
+  "What did he ﷺ give Abu Mahdhurah after he finished the adhan?": {
+    answer: "A bundle with some silver",
+    harder: ["Nasa'i 632: he gave me a bundle in which there was some ...?", "A bundle of dates", "A ring of gold", "A new turban"],
+    expert: ["The gift when Abu Mahdhurah finished calling?", "A camel", "A shield", "A copy of the Quran"],
+    superHard: ["Surrah fiha shay' min fiddah means?", "A bag of wheat", "A purse of gold", "A bowl of milk"],
+    extreme: ["After his first adhan, Abu Mahdhurah received?", "A plot of land", "A slave", "A spear"]
+  },
+  "What did Abu Mahdhurah ask for himself in Makkah?": {
+    answer: "To be the one calling the adhan",
+    harder: ["Nasa'i 632: let me be the one doing the ... in Makkah?", "To be its judge", "To collect the zakat", "To lead the prayer"],
+    expert: ["He ﷺ answered: I command you to do so. The request?", "To keep the Zamzam well", "To teach Quran", "To guard the gates"],
+    superHard: ["Abu Mahdhurah's request after the bundle of silver?", "To go to al-Madinah", "To join the army", "To keep his silver"],
+    extreme: ["What Abu Mahdhurah wanted, then did with Attab ibn Asid?", "To trade in the market", "To be a scribe", "To carry the flag"]
+  },
+  "Who governed Makkah for the Prophet ﷺ when Abu Mahdhurah began?": {
+    answer: "Attab ibn Asid",
+    harder: ["Nasa'i 632: I came to ... who was the governor in Makkah?", "Uthman ibn Talhah", "Suhayl ibn Amr", "Ikrimah"],
+    expert: ["The young governor of Makkah after the Conquest?", "Safwan ibn Umayyah", "Hakim ibn Hizam", "Mu'adh ibn Jabal"],
+    superHard: ["Abu Mahdhurah called the adhan with which governor?", "Khalid ibn Sa'id", "Al-Abbas", "Umar"],
+    extreme: ["Ibn Asid, of Banu Umayyah, governor of Makkah: his name?", "Al-Harith ibn Hisham", "Amr ibn al-As", "Abu Sufyan"]
+  },
+  "The other young men lied about whose voice was loudest.": {
+    answer: "False",
+    harder: "Nasa'i 632: the people pointed to another man, and they were lying.",
+    expert: "The young men hid that Abu Mahdhurah had the loud voice.",
+    superHard: "No one pointed to Abu Mahdhurah when he ﷺ asked.",
+    extreme: "They named someone else to save Abu Mahdhurah."
+  },
+  "Which orphan grew up in Abu Mahdhurah's care?": {
+    answer: "Abdullah ibn Muhayriz",
+    harder: ["Siyar 3/118: ... akhbarahu, wa kana yatiman fi hijr Abi Mahdhurah: who?", "Abd al-Malik", "Abd al-Aziz", "Uthman ibn as-Sa'ib"],
+    expert: ["Nasa'i 632: the orphan prepared for Sham?", "Ibn Jurayj", "Al-Aswad ibn Yazid", "Abdullah ibn Zayd"],
+    superHard: ["The orphan who asked: how do you say the adhan?", "Ibn Abbas", "Jubayr ibn Nufayr", "Shurahbil"],
+    extreme: ["Ibn Muhayriz's first name?", "Ubaydullah", "Abd ar-Rahman", "Muhammad"]
+  },
+  "Where was Ibn Muhayriz travelling when Abu Mahdhurah prepared him?": {
+    answer: "To Sham",
+    harder: ["Siyar 3/118: hina jahhazahu ila ...: where?", "To Kufah", "To Basrah", "To Yamamah"],
+    expert: ["Nasa'i 632: I am going to ... and fear I will be asked?", "To Abyssinia", "To Persia", "To Najd"],
+    superHard: ["Where did Abu Mahdhurah's orphan go, carrying the adhan?", "To al-Madinah", "To Oman", "To Bahrain"],
+    extreme: ["Ash-Sham, Ibn Muhayriz's road, is?", "To Khurasan", "To Yemen", "To Ta'if"]
+  },
+  "Why did Ibn Muhayriz ask about the adhan before travelling?": {
+    answer: "He feared being asked about it",
+    harder: ["Nasa'i 632: I am afraid that I will be ... about how you say the adhan?", "He wanted to lead prayer", "He wished to correct it", "He forgot Arabic"],
+    expert: ["The reason Ibn Muhayriz gave for asking?", "He was made a muezzin", "He wanted to write it", "He lost a bet"],
+    superHard: ["Ibn Muhayriz, going to Sham, was afraid of?", "Robbers on the road", "The Romans", "The cold"],
+    extreme: ["What made Ibn Muhayriz ask his guardian about the adhan?", "A dream", "An order from Mu'awiyah", "A letter from Sham"]
+  },
+  "What did Abu Mahdhurah teach Ibn Muhayriz before he left?": {
+    answer: "The adhan",
+    harder: ["Siyar 3/118: fa-allamahu al-...: what?", "The Quran", "Fiqh", "Archery"],
+    expert: ["Before Sham, his guardian taught Ibn Muhayriz?", "Swimming", "Writing", "Trading"],
+    superHard: ["Abu Mahdhurah's gift of knowledge to his orphan?", "Poetry of Quraysh", "Family lines", "Medicine"],
+    extreme: ["The call that went from Makkah to Sham with Ibn Muhayriz?", "The khutbah", "The talbiyah", "The takbir of Eid"]
+  },
+  "Who among these narrated from Abu Mahdhurah?": {
+    answer: "Al-Aswad ibn Yazid",
+    harder: ["Siyar 3/117: his son, his wife, ..., Ibn Muhayriz: who?", "Sa'id ibn al-Musayyib", "Urwah", "Ata"],
+    expert: ["The Kufan who narrated from Abu Mahdhurah?", "Alqamah", "Masruq", "Ash-Sha'bi"],
+    superHard: ["Named with Ibn Abi Mulaykah among his students?", "Nafi'", "Mujahid", "Tawus"],
+    extreme: ["Nasa'i 652: Muharib heard from ... from Abu Mahdhurah?", "Ikrimah", "Qatadah", "Ibn Sirin"]
+  },
+  "Abu Mahdhurah's own son narrated from him.": {
+    answer: "True",
+    harder: "Siyar 3/117: haddatha anhu: ibnuhu Abd al-Malik.",
+    expert: "Abd al-Malik ibn Abi Mahdhurah is first among those who narrated from him.",
+    superHard: "His son Abd al-Malik and his wife both narrated from him.",
+    extreme: "Adh-Dhahabi lists Abu Mahdhurah's son among his narrators."
+  },
+  "Where did Umar stay when he came to Makkah?": {
+    answer: "Dar an-Nadwah",
+    harder: ["Siyar 3/118: fa-nazala Dar an-...: where?", "Dar al-Arqam", "Dar Khadijah", "Dar al-Imarah"],
+    expert: ["The old meeting house of Quraysh, where Umar stayed?", "The house of Safwan", "The house of Attab", "The house of al-Abbas"],
+    superHard: ["Umar came, stayed at ..., then Abu Mahdhurah called?", "A tent at Arafah", "The Shi'b of Abu Talib", "Ji'ranah"],
+    extreme: ["Ibn Abi Mulaykah: Umar's lodging in Makkah?", "The house of Hakim", "Dar Abi Sufyan", "The house of Umm Hani"]
+  },
+  "What did Umar fear might happen from Abu Mahdhurah's loud voice?": {
+    answer: "His throat might split",
+    harder: ["Siyar 3/119: a ma takhsha an yanshaqq ...ka: what?", "His heart might stop", "His ears might ring", "His eyes might tire"],
+    expert: ["Umar: ma anda sawtak! What might burst?", "His chest might ache", "His voice might go", "His head might spin"],
+    superHard: ["Umar's worry over the force of the adhan?", "The lamps would go out", "The camels would run", "The walls would crack"],
+    extreme: ["Umar: do you not fear for yourself, from the force of your voice?", "He would faint", "He would cough", "He would fall"]
+  },
+  "Why did Abu Mahdhurah call so loudly when Umar came?": {
+    answer: "He loved to let Umar hear his voice",
+    harder: ["Siyar 3/119: qadimta, fa-ahbabtu an usmi'aka ...?", "He was angry at Umar", "He wanted a gift", "The wind was strong"],
+    expert: ["O Leader of the Believers, you had come, and I?", "Umar was far away", "It was a new rule", "People were asleep"],
+    superHard: ["His answer to: do you not fear for yourself?", "He always shouted", "He was told by Attab", "He was hard of hearing"],
+    extreme: ["The reason Abu Mahdhurah gave Umar?", "He wanted to lead", "He was practising", "He was calling Umar"]
+  },
+  "What did Umar tell Abu Mahdhurah to do in the great heat?": {
+    answer: "Wait for it to cool before praying",
+    harder: ["Siyar 3/119: innaka bi-ard shadidat al-harr, fa-...: what?", "Call the adhan early", "Pray in the shade only", "Shorten the prayer"],
+    expert: ["Abrid, then abrid, then adhan, then iqamah: Umar said?", "Pray at home", "Make it quick", "Pray at noon sharp"],
+    superHard: ["Umar's advice, after which you will find me with you?", "Call it more softly", "Skip Zuhr", "Join two prayers"],
+    extreme: ["In a land of great heat, Umar told him to?", "Pray before the heat", "Call from the roof", "Leave Makkah in summer"]
+  },
+  "Who gave Abu Mahdhurah the adhan of Makkah, Ibn Abi Mulaykah said?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 3/118: ... a'ta Aba Mahdhurah al-adhan: who?", "Abu Bakr", "Uthman", "Mu'awiyah"],
+    expert: ["Ibn Abi Mulaykah: the adhan was his, given by?", "Bilal", "Ali", "The people of Makkah"],
+    superHard: ["Before Umar came, the adhan was given him by?", "Attab ibn Asid", "Khalid ibn al-Walid", "Abu Sufyan"],
+    extreme: ["Whose gift was the adhan of Makkah, per Ibn Abi Mulaykah?", "Al-Abbas", "Amr ibn al-As", "Talhah"]
+  },
+  "In which year did Abu Mahdhurah die, al-Waqidi said?": {
+    answer: "59 AH",
+    harder: ["Siyar 3/118: tuwuffiya sanat tis' wa ...: which year?", "49 AH", "69 AH", "9 AH"],
+    expert: ["Al-Waqidi's date for Abu Mahdhurah's death?", "40 AH", "53 AH", "73 AH"],
+    superHard: ["The year he died, still calling the adhan in Makkah?", "24 AH", "63 AH", "80 AH"],
+    extreme: ["Tis' wa khamsin means?", "50 AH", "95 AH", "45 AH"]
+  },
+  "Who kept the adhan of Makkah after Abu Mahdhurah?": {
+    answer: "His children and grandchildren",
+    harder: ["Siyar 3/118: baqiya al-adhan fi waladihi wa walad ...?", "His students from Sham", "The family of Attab", "The sons of Umar"],
+    expert: ["Al-Waqidi: the adhan remained to this day in?", "Banu Hashim", "The muezzins of al-Madinah", "The people of Jumah"],
+    superHard: ["After 59 AH, Makkah's adhan stayed with?", "Ibn Muhayriz", "The Ansar", "The governors' slaves"],
+    extreme: ["Whose voices called in Makkah after him, to al-Waqidi's day?", "The family of Bilal", "The Thaqif", "The sons of Ibn Abi Mulaykah"]
+  },
+  "Abu Mahdhurah moved to al-Madinah and called the adhan there.": {
+    answer: "False",
+    harder: "Siyar 3/118: Abu Mahdhurah called the adhan in al-Madinah after Bilal.",
+    expert: "Al-Waqidi says Abu Mahdhurah left Makkah for al-Madinah.",
+    superHard: "Abu Mahdhurah died in al-Madinah, far from Makkah.",
+    extreme: "Abu Mahdhurah gave up Makkah's adhan to move north."
+  },
+  "How long did Abu Mahdhurah call the adhan in Makkah?": {
+    answer: "Until he died",
+    harder: ["Siyar 3/118: yu'adhdhin bi-Makkah ila an ...: until when?", "Until Uthman's caliphate", "Until he went blind", "Until the year forty"],
+    expert: ["Al-Waqidi: from Hunayn to when, in Makkah?", "Until Abu Bakr died", "Until he was fifty", "Until his son grew up"],
+    superHard: ["How long the forelock-blessed caller kept at it?", "Until Umar told him to stop", "Until a new governor", "Until he lost his voice"],
+    extreme: ["His years of adhan in Makkah ended?", "Until he moved to Sham", "Until Hajj ended", "Until Ibn Muhayriz left"]
+  },
+  "Abu Mahdhurah once mocked the adhan, then spent his life calling it.": {
+    answer: "True",
+    harder: "Nasa'i 633 and Siyar 3/118: a mocker on the Hunayn road, then caller till 59 AH.",
+    expert: "The young man who mocked the adhan became the muezzin of Makkah for life.",
+    superHard: "From mocking the adhan, Abu Mahdhurah came to call it until he died.",
+    extreme: "He mocked the adhan, was blessed by him ﷺ, and called it in Makkah till death."
   }
 };
