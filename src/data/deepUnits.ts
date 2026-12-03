@@ -1534,6 +1534,19 @@ const UTHMAN: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "two-hijrahs",
+      title: "Two hijrahs and a pledge",
+      line: "Uthman made both hijrahs and married the Prophet's ﷺ daughter.",
+      facts: ["He answered the call of Islam early", "He gave his pledge to the Prophet ﷺ", "He said: I never disobeyed him"],
+      source: hadith("bukhari", "3927", "Ubaydullah ibn Adi ibn al-Khiyar", "Sahih", "Uthman said: Allah sent Muhammad with the truth, and I was among those who answered Allah and His Messenger. I took part in the two migrations, became the son-in-law of the Messenger of Allah ﷺ and gave him my pledge. By Allah, I never disobeyed him nor deceived him until Allah took him.", "Then I took part in the two migrations"),
+      difficulty: 2,
+      questions: [
+        { q: "How many hijrahs did Uthman take part in?", a: "Two", wrong: ["One", "Three", "None"], why: "Then I took part in the two migrations." },
+        { q: "What did Uthman become to the Messenger of Allah ﷺ?", a: "His son-in-law", wrong: ["His uncle", "His scribe only", "His neighbor only"], why: "I became the son-in-law of the Messenger of Allah ﷺ." },
+        { q: "Uthman said he never disobeyed the Prophet ﷺ.", tf: true, why: "By Allah, I never disobeyed him nor deceived him until Allah took him." }
+      ]
+    },
+    {
       slug: "third",
       title: "Third in rank",
       line: "The companions ranked Abu Bakr first, then Umar, then Uthman.",
@@ -1651,6 +1664,19 @@ const UTHMAN: DeepUnit = {
       ]
     },
     {
+      slug: "escort-of-the-mothers",
+      title: "Guarding the Mothers of the Believers",
+      line: "Umar sent Uthman to escort the Prophet's ﷺ wives on Hajj.",
+      facts: ["It was Umar's last Hajj", "Abdur-Rahman ibn Awf went with him", "Umar let the wives go on Hajj"],
+      source: hadith("bukhari", "1860", "Ibrahim ibn Abdur-Rahman ibn Awf", "Sahih", "In his last Hajj, Umar let the wives of the Prophet ﷺ perform Hajj, and sent Uthman ibn Affan and Abdur-Rahman ibn Awf with them.", "in his last Hajj allowed the wives of the Prophet"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar send Uthman to escort on Hajj?", a: "The wives of the Prophet ﷺ", wrong: ["The army of Sham", "The people of Yemen", "Umar's own sons"], why: "He sent Uthman and Abdur-Rahman with the wives of the Prophet ﷺ." },
+        { q: "Who went with Uthman as the second escort?", a: "Abdur-Rahman ibn Awf", wrong: ["Abu Hurairah", "Khalid ibn al-Walid", "Bilal"], why: "Uthman ibn Affan and Abdur-Rahman ibn Awf went as escorts." },
+        { q: "In which Hajj of Umar was this?", a: "His last Hajj", wrong: ["His first Hajj", "The Hajj before Badr", "Abu Bakr's Hajj"], why: "Umar did it in his last Hajj." }
+      ]
+    },
+    {
       slug: "the-six",
       title: "One of the six",
       line: "Dying, Umar named six men, Uthman among them, to pick a caliph.",
@@ -1674,6 +1700,32 @@ const UTHMAN: DeepUnit = {
         { q: "Who asked the people whom they wanted as caliph?", a: "Abd ar-Rahman ibn Awf", wrong: ["Abu Sufyan", "Mu'awiyah", "Khalid"], why: "The six let him decide for them." },
         { q: "How long did he spend asking people?", a: "Three nights", wrong: ["One hour", "A whole year", "No time at all"], why: "He barely slept those three nights." },
         { q: "Whom did the people see as best for the job?", a: "Uthman", wrong: ["Abu Hurayrah", "Anas", "Bilal"], why: "They held no one equal to Uthman." }
+      ]
+    },
+    {
+      slug: "the-mosque-rebuilt",
+      title: "Stone and teak",
+      line: "Uthman rebuilt and greatly widened the Prophet's ﷺ mosque.",
+      facts: ["Before, it was mud brick and palm leaves", "Abu Bakr left it as it was", "Umar widened it the same way"],
+      source: hadith("bukhari", "446", "Abdullah ibn Umar", "Sahih", "In the time of the Messenger of Allah ﷺ the mosque was built of adobe with a roof of palm leaves. Abu Bakr did not change it, Umar widened it the same way, and Uthman widened it greatly, with walls of engraved stone and a roof of teak.", "built its walls with engraved stones and lime and made its pillars of engraved stones and its roof of teak wood"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Uthman use for the mosque's roof?", a: "Teak wood", wrong: ["Palm leaves", "Clay", "Iron"], why: "He made its roof of teak wood." },
+        { q: "What was the mosque built of in the Prophet's ﷺ time?", a: "Adobe and palm leaves", wrong: ["Marble and gold", "Stone and teak", "Tents of wool"], why: "Adobe walls, a roof of palm leaves, and palm trunks for pillars." },
+        { q: "Abu Bakr rebuilt the mosque in stone.", tf: false, why: "Abu Bakr did not change it; Uthman built it in stone." }
+      ]
+    },
+    {
+      slug: "a-house-in-paradise",
+      title: "A house like it in Paradise",
+      line: "When people objected, Uthman told them a mosque earns a house.",
+      facts: ["People wanted the mosque left as it was", "Uthman answered with a hadith", "Whoever builds a mosque for Allah gets a house"],
+      source: hadith("muslim", "533a", "Ubaydullah al-Khawlani", "Sahih", "When Uthman rebuilt the mosque of the Messenger of Allah ﷺ and people talked, he said: I heard the Messenger of Allah ﷺ say: whoever builds a mosque for Allah, Allah builds for him a house in Paradise.", "He who built a mosque for Allah, the Exalted, Allah would build for him a house in Paradise"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Uthman say awaits whoever builds a mosque for Allah?", a: "A house in Paradise", wrong: ["A garden on earth", "A higher rank in the army", "Nothing more"], why: "Allah builds for him a house in Paradise." },
+        { q: "What made Uthman tell of the house in Paradise?", a: "People objected to his rebuilding", wrong: ["He was asked about Hajj", "He was leading an army", "He was buying a well"], why: "People talked when he rebuilt the mosque." },
+        { q: "For whom must the mosque be built?", a: "For Allah", wrong: ["For the ruler", "For the tribe", "For fame"], why: "Whoever builds a mosque for Allah." }
       ]
     },
     {
@@ -1743,6 +1795,19 @@ const UTHMAN: DeepUnit = {
       ]
     },
     {
+      slug: "between-two-prayers",
+      title: "Forgiven till the next prayer",
+      line: "After wudu, Uthman shared a hadith, so as not to hide knowledge.",
+      facts: ["An ayah moved him to tell it", "It is about wudu and the prayer", "The sins between two prayers are forgiven"],
+      source: hadith("bukhari", "160", "Humran", "Sahih", "After wudu Uthman said: I would not tell you this but for an ayah. I heard the Prophet ﷺ say: if a man does wudu well and then prays the obligatory prayer, Allah forgives his sins between that prayer and the next.", "If a man performs ablution perfectly and then offers the compulsory congregational prayer"),
+      difficulty: 3,
+      questions: [
+        { q: "What is forgiven for one who does wudu well and prays?", a: "The sins until the next prayer", wrong: ["Nothing", "Only the sins of that day", "Only big sins"], why: "His sins between that prayer and the next are forgiven." },
+        { q: "What made Uthman share the wudu hadith?", a: "An ayah about hiding knowledge", wrong: ["He was asked by Umar", "To win an argument", "To end a dispute"], why: "But for an ayah, I would not have told you." },
+        { q: "What did Uthman do just before telling it?", a: "He made wudu", wrong: ["He fasted", "He gave charity", "He rode out"], why: "After making wudu, Uthman told it." }
+      ]
+    },
+    {
       slug: "best-of-you",
       title: "Learn it, teach it",
       line: "The best of you learn the Quran and teach it.",
@@ -1753,6 +1818,19 @@ const UTHMAN: DeepUnit = {
         { q: "Who are the best, in the hadith Uthman told?", a: "Those who learn and teach the Quran", wrong: ["The richest", "The strongest", "The oldest"], why: "Learning it and passing it on." },
         { q: "Which companion narrated it?", a: "Uthman", wrong: ["Umar", "Ali", "Abu Bakr"], why: "Uthman, who gave the ummah one written Quran." },
         { q: "Only learning the Quran is enough; teaching it does not matter.", tf: false, why: "The best do both." }
+      ]
+    },
+    {
+      slug: "weeping-at-graves",
+      title: "The first stage",
+      line: "Uthman wept at graves: the grave is the Hereafter's first stage.",
+      facts: ["His beard would be wet with tears", "Paradise and the Fire did not move him so", "Told by Hani, his freed man"],
+      source: hadith("tirmidhi", "2308", "Hani mawla Uthman", "Hasan", "When Uthman stood at a grave he wept until his beard was wet. He said: the Messenger of Allah ﷺ said: the grave is the first stage of the Hereafter. Whoever is saved from it, what comes after is easier.", "the grave is the first stage among the stages of the Hereafter"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Uthman do when he stood at a grave?", a: "He wept until his beard was wet", wrong: ["He laughed", "He left quickly", "He gave a speech"], why: "He would cry until his beard was soaked." },
+        { q: "What did he ﷺ call the grave, as Uthman told it?", a: "The first stage of the Hereafter", wrong: ["The last stage", "A place of rest only", "The gate of the market"], why: "The grave is the first stage among the stages of the Hereafter." },
+        { q: "If one is saved in the grave, what comes after is harder.", tf: false, why: "If saved from it, what comes after it is easier." }
       ]
     }
   ]
@@ -1767,6 +1845,46 @@ const ALI: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-coat-of-mail",
+      title: "A coat of mail for Fatimah",
+      line: "Ali had nothing to give Fatimah; he ﷺ asked about his armor.",
+      facts: ["It was when Ali married Fatimah", "Ali said: I have nothing", "His armor was called al-Hutamiyyah"],
+      source: hadith("abudawud", "2125", "Abdullah ibn Abbas", "Sahih", "When Ali married Fatimah, the Prophet ﷺ said to him: give her something. He said: I have nothing. He said: where is your Hutamiyyah coat of mail?", "He said: I have nothing with me. He said: Where is your Hutamiyyah"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ tell Ali to do when he married Fatimah?", a: "Give her something", wrong: ["Build her a house", "Hold a big feast", "Wait a year"], why: "Give her something." },
+        { q: "What did Ali say he had to give?", a: "Nothing", wrong: ["A garden", "A hundred camels", "A house in Makkah"], why: "Ali said: I have nothing with me." },
+        { q: "What did the Prophet ﷺ remind Ali that he had?", a: "His coat of mail", wrong: ["His sword", "His horse", "His tent"], why: "Where is your Hutamiyyah coat of mail?" }
+      ]
+    },
+    {
+      slug: "a-bucket-for-a-date",
+      title: "A bucket for a date",
+      line: "Ali drew water for dates: one bucket for one good date.",
+      facts: ["Told by Ali ibn Abi Talib", "One bucket of water, one date", "He asked for good, dried dates"],
+      source: hadith("ibnmajah", "2447", "Ali ibn Abi Talib", "Sahih (Darussalam)", "Ali said: I used to draw water, one bucket for a date, and I asked that they be good, dried dates.", "used to draw water, one bucket for a date"),
+      difficulty: 1,
+      questions: [
+        { q: "What did Ali get for each bucket of water?", a: "One date", wrong: ["A loaf of bread", "A cup of milk", "A bowl of barley"], why: "I used to draw water, one bucket for a date, Ali said." },
+        { q: "What kind of dates did Ali ask for?", a: "Good dried dates", wrong: ["Any dates at all", "Soft fresh dates", "Small broken dates"], why: "I stipulated that they should be good quality, dried dates, Ali said." },
+        { q: "Ali drew water to earn dates.", tf: true, why: "Ali said he drew water, one bucket for a date, and asked for good dates." }
+      ]
+    },
+    {
+      slug: "better-than-servant",
+      title: "Better than a servant",
+      line: "Instead of a servant, Ali and Fatimah were taught a dhikr.",
+      facts: ["Allahu Akbar 34", "SubhanAllah 33", "Alhamdulillah 33"],
+      source: hadith("bukhari", "3705", "Ali ibn Abi Talib", "Sahih", "Fatimah asked for a servant; the Prophet ﷺ came to Ali and Fatimah and taught them to say at bedtime Allahu Akbar 34 times, SubhanAllah 33 and Alhamdulillah 33, better for them than a servant."),
+      difficulty: 3,
+      questions: [
+        { q: "What had Fatimah asked for?", a: "A servant", wrong: ["A house", "Money", "A garden"], why: "Her hands hurt from the grinding stone." },
+        { q: "How many times is Allahu Akbar said?", a: "34", wrong: ["40", "10", "100"], why: "34 Allahu Akbar, 33 SubhanAllah, 33 Alhamdulillah." },
+        { q: "When is this dhikr said?", a: "When going to bed", wrong: ["After Fajr only", "Before eating", "On Fridays"], why: "The Prophet ﷺ taught it for bedtime." },
+        { q: "The Prophet ﷺ said the dhikr was better than a servant.", tf: true, why: "Better for them than what they asked for." }
+      ]
+    },
+    {
       slug: "abu-turab",
       title: "Abu Turab",
       line: "The Prophet ﷺ found Ali dusty in the masjid: get up, Abu Turab!",
@@ -1780,6 +1898,19 @@ const ALI: DeepUnit = {
       ]
     },
     {
+      slug: "first-to-kneel",
+      title: "These two disputants",
+      line: "At Badr, Ali, Hamzah and Ubaydah came out first.",
+      facts: ["The ayah is al-Hajj 22:19", "They faced Utbah, Shaybah and al-Walid", "Ali will kneel first for judgment"],
+      source: hadith("bukhari", "3965", "Qays ibn Ubad", "Sahih", "Ali said: I will be the first to kneel before the Most Merciful for judgment on the Day of Resurrection. Qays said: the ayah these two disputants came about those who fought at Badr: Hamzah, Ali and Ubaydah against Shaybah, Utbah and al-Walid.", "I shall be the first man to kneel down before"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ali say he would be first to do on the Day of Resurrection?", a: "Kneel for judgment before Allah", wrong: ["Enter the market", "Drink from the river", "Speak to the people"], why: "I shall be the first to kneel before the Most Merciful for judgment." },
+        { q: "Which ayah came about Ali, Hamzah and Ubaydah at Badr?", a: "These two disputants, 22:19", wrong: ["Ayat al-Kursi", "The last ayah of al-Baqarah", "The first ayah of al-Alaq"], why: "These two opponents dispute about their Lord was revealed about them." },
+        { q: "Which uncle of the Prophet ﷺ came out beside Ali at Badr?", a: "Hamzah", wrong: ["Abu Lahab", "Abu Talib", "Al-Abbas"], why: "Hamzah, Ali and Ubaydah came out at Badr." }
+      ]
+    },
+    {
       slug: "the-cloak",
       title: "Under the cloak",
       line: "The Prophet ﷺ took Ali, Fatimah, Hasan and Husayn in his cloak.",
@@ -1790,6 +1921,19 @@ const ALI: DeepUnit = {
         { q: "Whom did the Prophet ﷺ wrap in his cloak?", a: "Ali, Fatimah, Hasan and Husayn", wrong: ["Abu Lahab's family", "Only strangers", "No one"], why: "One by one, as each came to him." },
         { q: "Which ayah did he recite then?", a: "Quran 33:33", wrong: ["Quran 2:255", "Quran 112:1", "Quran 1:1"], why: "About Allah purifying the people of the household." },
         { q: "Who told this story?", a: "Aishah", wrong: ["Hafsah", "Khadijah", "Zaynab"], why: "Aishah saw it that morning." }
+      ]
+    },
+    {
+      slug: "treaty",
+      title: "I will not erase it",
+      line: "Writing the treaty, Ali would not erase 'Messenger of Allah'.",
+      facts: ["Quraysh objected to it.", "Then the Prophet ﷺ wrote it himself."],
+      source: hadith("bukhari", "2699", "Al-Bara ibn Azib", "Sahih", "Quraysh refused the words 'Messenger of Allah' in the treaty; the Prophet ﷺ told Ali to rub them out, but Ali said he would never erase it, so the Prophet ﷺ took the paper and wrote."),
+      difficulty: 4,
+      questions: [
+        { q: "Who wrote the treaty with Quraysh?", a: "Ali", wrong: ["Abu Bakr", "Uthman", "Zayd"], why: "He was the writer that day." },
+        { q: "Which words did Quraysh refuse?", a: "Messenger of Allah", wrong: ["In the name of Allah", "Muhammad", "Peace"], why: "They said: if we believed that, we would not stop you." },
+        { q: "What did Ali say?", a: "I will never erase it", wrong: ["Yes, at once", "Let Umar do it", "I cannot write"], why: "Out of love and respect for the Prophet ﷺ." }
       ]
     },
     {
@@ -1832,43 +1976,42 @@ const ALI: DeepUnit = {
       ]
     },
     {
-      slug: "better-than-servant",
-      title: "Better than a servant",
-      line: "Instead of a servant, Ali and Fatimah were taught a dhikr.",
-      facts: ["Allahu Akbar 34", "SubhanAllah 33", "Alhamdulillah 33"],
-      source: hadith("bukhari", "3705", "Ali ibn Abi Talib", "Sahih", "Fatimah asked for a servant; the Prophet ﷺ came to Ali and Fatimah and taught them to say at bedtime Allahu Akbar 34 times, SubhanAllah 33 and Alhamdulillah 33, better for them than a servant."),
+      slug: "baraah-at-mina",
+      title: "Reciting Bara'ah at Mina",
+      line: "He ﷺ sent Ali to recite Bara'ah to the pilgrims at Mina.",
+      facts: ["Abu Bakr led that Hajj", "Ali came after Abu Bakr", "No idolater would do Hajj after that year"],
+      source: hadith("bukhari", "4656", "Abu Hurairah", "Sahih", "Abu Bakr led the Hajj and sent callers on the Day of Nahr to announce at Mina: no idolater shall do Hajj after this year, and none shall go round the Ka'bah naked. Then the Prophet ﷺ sent Ali and told him to recite Bara'ah.", "ordered him to recite aloud in public Surat-Baraa"),
       difficulty: 3,
       questions: [
-        { q: "What had Fatimah asked for?", a: "A servant", wrong: ["A house", "Money", "A garden"], why: "Her hands hurt from the grinding stone." },
-        { q: "How many times is Allahu Akbar said?", a: "34", wrong: ["40", "10", "100"], why: "34 Allahu Akbar, 33 SubhanAllah, 33 Alhamdulillah." },
-        { q: "When is this dhikr said?", a: "When going to bed", wrong: ["After Fajr only", "Before eating", "On Fridays"], why: "The Prophet ﷺ taught it for bedtime." },
-        { q: "The Prophet ﷺ said the dhikr was better than a servant.", tf: true, why: "Better for them than what they asked for." }
+        { q: "Which surah did the Prophet ﷺ send Ali to recite at Mina?", a: "Bara'ah, also called at-Tawbah", wrong: ["Al-Fatihah", "Yasin", "Al-Kahf"], why: "He ordered him to recite Surat Bara'ah aloud in public." },
+        { q: "Who led the pilgrims in that Hajj?", a: "Abu Bakr", wrong: ["Ali", "Umar", "The Prophet ﷺ"], why: "Abu Bakr was the chief of the pilgrims that year." },
+        { q: "What was announced at Mina that year?", a: "No idolater may do Hajj after this year", wrong: ["Hajj is moved to Ramadan", "Only Makkans may come", "The Ka'bah will be closed"], why: "No pagan shall perform Hajj after this year." }
       ]
     },
     {
-      slug: "love-of-ali",
-      title: "A sign of faith",
-      line: "Only a believer loves Ali; only a hypocrite hates him.",
-      facts: ["It was a promise to Ali.", "Told by Ali himself"],
-      source: hadith("muslim", "78", "Ali ibn Abi Talib", "Sahih", "Ali said: the Prophet ﷺ promised me that none but a believer would love me and none but a hypocrite would hate me."),
+      slug: "headscarves-for-the-fatimahs",
+      title: "Silk for the Fatimahs",
+      line: "He ﷺ gave Ali silk to cut into headscarves for women.",
+      facts: ["Ukaydir of Dumah sent it as a gift", "Silk is not for men to wear", "The Fatimahs were women of Ali's home"],
+      source: hadith("muslim", "2071c", "Ali ibn Abi Talib", "Sahih", "Ukaydir of Dumah gave the Messenger of Allah ﷺ a silk garment. He gave it to Ali and said: tear it into head coverings for the Fatimahs.", "Tear it to make head covering for Fitimas out of it"),
       difficulty: 3,
       questions: [
-        { q: "Who loves Ali, by the Prophet's ﷺ promise?", a: "A believer", wrong: ["Everyone", "Only his family", "Only the Ansar"], why: "Loving him is a sign of faith." },
-        { q: "Who hates Ali, by the same promise?", a: "A hypocrite", wrong: ["A stranger", "A child", "A traveller"], why: "Hating him is a sign of hypocrisy." },
-        { q: "Who told the hadith of loving Ali?", a: "Ali himself", wrong: ["Fatimah", "Hasan", "Umar"], why: "Ali said the Prophet ﷺ promised it to him." }
+        { q: "What did the Prophet ﷺ tell Ali to make from the silk?", a: "Head coverings for the women", wrong: ["A robe for himself", "A flag for the army", "A cover for the Ka'bah"], why: "Tear it to make head coverings for the Fatimahs." },
+        { q: "Who first gave the silk garment as a gift?", a: "Ukaydir of Dumah", wrong: ["The Negus", "Heraclius", "Abu Sufyan"], why: "Ukaydir of Dumah presented it." },
+        { q: "The Prophet ﷺ gave Ali the silk so that Ali would wear it.", tf: false, why: "He gave it so that it would be cut into coverings for the women." }
       ]
     },
     {
-      slug: "treaty",
-      title: "I will not erase it",
-      line: "Writing the treaty, Ali would not erase 'Messenger of Allah'.",
-      facts: ["Quraysh objected to it.", "Then the Prophet ﷺ wrote it himself."],
-      source: hadith("bukhari", "2699", "Al-Bara ibn Azib", "Sahih", "Quraysh refused the words 'Messenger of Allah' in the treaty; the Prophet ﷺ told Ali to rub them out, but Ali said he would never erase it, so the Prophet ﷺ took the paper and wrote."),
+      slug: "as-the-prophet-intended",
+      title: "The same intention",
+      line: "Ali came from Yemen for Hajj with the Prophet's ﷺ own intention.",
+      facts: ["It was the Farewell Hajj", "He ﷺ asked Ali his intention", "He told Ali to keep his ihram"],
+      source: hadith("bukhari", "1558", "Anas ibn Malik", "Sahih", "Ali came to the Prophet ﷺ from Yemen. He asked: with what did you enter ihram? Ali said: with what the Prophet ﷺ entered it. He said: keep your ihram as it is.", "I have assumed Ihram with the same intention as that of the Prophet"),
       difficulty: 4,
       questions: [
-        { q: "Who wrote the treaty with Quraysh?", a: "Ali", wrong: ["Abu Bakr", "Uthman", "Zayd"], why: "He was the writer that day." },
-        { q: "Which words did Quraysh refuse?", a: "Messenger of Allah", wrong: ["In the name of Allah", "Muhammad", "Peace"], why: "They said: if we believed that, we would not stop you." },
-        { q: "What did Ali say?", a: "I will never erase it", wrong: ["Yes, at once", "Let Umar do it", "I cannot write"], why: "Out of love and respect for the Prophet ﷺ." }
+        { q: "From where did Ali come to join the Prophet ﷺ for Hajj?", a: "Yemen", wrong: ["Sham", "Iraq", "Abyssinia"], why: "Ali came to the Prophet ﷺ from Yemen." },
+        { q: "What intention did Ali say he had made?", a: "The same as the Prophet's ﷺ", wrong: ["Umrah only", "No intention", "His father's"], why: "With the same intention as that of the Prophet ﷺ." },
+        { q: "What did the Prophet ﷺ tell Ali about his ihram?", a: "Keep it as it is", wrong: ["Leave it at once", "Start it again", "Change it to Umrah"], why: "Keep your ihram as it is." }
       ]
     },
     {
@@ -1885,6 +2028,32 @@ const ALI: DeepUnit = {
       ]
     },
     {
+      slug: "love-of-ali",
+      title: "A sign of faith",
+      line: "Only a believer loves Ali; only a hypocrite hates him.",
+      facts: ["It was a promise to Ali.", "Told by Ali himself"],
+      source: hadith("muslim", "78", "Ali ibn Abi Talib", "Sahih", "Ali said: the Prophet ﷺ promised me that none but a believer would love me and none but a hypocrite would hate me."),
+      difficulty: 3,
+      questions: [
+        { q: "Who loves Ali, by the Prophet's ﷺ promise?", a: "A believer", wrong: ["Everyone", "Only his family", "Only the Ansar"], why: "Loving him is a sign of faith." },
+        { q: "Who hates Ali, by the same promise?", a: "A hypocrite", wrong: ["A stranger", "A child", "A traveller"], why: "Hating him is a sign of hypocrisy." },
+        { q: "Who told the hadith of loving Ali?", a: "Ali himself", wrong: ["Fatimah", "Hasan", "Umar"], why: "Ali said the Prophet ﷺ promised it to him." }
+      ]
+    },
+    {
+      slug: "he-made-them-swear",
+      title: "Except Abu Bakr",
+      line: "Ali made narrators swear, but he trusted Abu Bakr.",
+      facts: ["Ali was careful with hadith", "Abu Bakr told him of repentance", "Wudu, prayer, then asking forgiveness"],
+      source: hadith("tirmidhi", "406", "Asma ibn al-Hakam al-Fazari", "Hasan", "Ali said: when a Companion told me a hadith I asked him to swear, and if he swore I trusted him. Abu Bakr told me, and Abu Bakr spoke the truth: no man sins, then does wudu, prays and asks Allah for forgiveness, but Allah forgives him.", "When a man among his Companions narrated to me I ask him to swear an oath to me about it"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Ali ask of a Companion who told him a hadith?", a: "To swear an oath to it", wrong: ["To write it down", "To bring two witnesses", "To repeat it ten times"], why: "I ask him to swear an oath to me about it." },
+        { q: "Whose word did Ali trust, saying he spoke the truth?", a: "Abu Bakr", wrong: ["Abu Sufyan", "Ka'b al-Ahbar", "Wahb ibn Munabbih"], why: "Abu Bakr narrated to me, and Abu Bakr told the truth." },
+        { q: "What does one do after a sin, in Abu Bakr's hadith?", a: "Wudu, prayer, then ask forgiveness", wrong: ["Fast for a month", "Leave the city", "Give up prayer"], why: "He makes wudu, prays, then seeks forgiveness from Allah." }
+      ]
+    },
+    {
       slug: "praised-umar",
       title: "Ali's words for Umar",
       line: "At Umar's funeral, Ali wished he had deeds like Umar's.",
@@ -1895,6 +2064,19 @@ const ALI: DeepUnit = {
         { q: "Whose deeds did Ali wish to meet Allah with?", a: "Umar's", wrong: ["Abu Jahl's", "His enemies'", "No one's"], why: "He said so at Umar's funeral." },
         { q: "Who did Ali say Umar would be with?", a: "His two companions", wrong: ["The kings of Persia", "No one at all", "The Romans"], why: "The Prophet ﷺ and Abu Bakr." },
         { q: "Ali and Umar loved and honored each other.", tf: true, why: "Ali prayed for Umar's mercy at his funeral." }
+      ]
+    },
+    {
+      slug: "the-best-judge",
+      title: "Our best judge",
+      line: "Umar said: our best reciter is Ubayy, our best judge Ali.",
+      facts: ["Told by Ibn Abbas", "Umar praised Ubayy's reciting", "And Ali's judging"],
+      source: hadith("bukhari", "4481", "Abdullah ibn Abbas", "Sahih", "Umar said: our best reciter of the Quran is Ubayy and our best judge is Ali.", "reciter is Ubai and our best judge is"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar call the best judge among them?", a: "Ali", wrong: ["Abu Bakr", "Uthman", "Khalid"], why: "Our best judge is Ali." },
+        { q: "Whom did Umar call their best reciter?", a: "Ubayy", wrong: ["Ali", "Abu Hurairah", "Bilal"], why: "Our best Quran reciter is Ubayy." },
+        { q: "Who reported Umar's words about Ali?", a: "Ibn Abbas", wrong: ["Anas", "Jabir", "Abu Musa"], why: "Ibn Abbas narrated it." }
       ]
     },
     {
@@ -1947,19 +2129,6 @@ const ALI: DeepUnit = {
         { q: "Whom did Ali name as best after the Prophet ﷺ?", a: "Abu Bakr", wrong: ["Himself", "Uthman", "Hasan"], why: "Then Umar." },
         { q: "What did Ali say when asked 'then you?'", a: "I am one of the Muslims", wrong: ["Yes, me", "Ask Umar", "I am the best"], why: "This was his humility." },
         { q: "Who asked Ali this?", a: "His son Muhammad", wrong: ["His son Husayn", "Fatimah", "Ibn Abbas"], why: "Known as Muhammad ibn al-Hanafiyyah." }
-      ]
-    },
-    {
-      slug: "a-bucket-for-a-date",
-      title: "A bucket for a date",
-      line: "Ali drew water for dates: one bucket for one good date.",
-      facts: ["Told by Ali ibn Abi Talib", "One bucket of water, one date", "He asked for good, dried dates"],
-      source: hadith("ibnmajah", "2447", "Ali ibn Abi Talib", "Sahih (Darussalam)", "Ali said: I used to draw water, one bucket for a date, and I asked that they be good, dried dates.", "used to draw water, one bucket for a date"),
-      difficulty: 1,
-      questions: [
-        { q: "What did Ali get for each bucket of water?", a: "One date", wrong: ["A loaf of bread", "A cup of milk", "A bowl of barley"], why: "I used to draw water, one bucket for a date, Ali said." },
-        { q: "What kind of dates did Ali ask for?", a: "Good dried dates", wrong: ["Any dates at all", "Soft fresh dates", "Small broken dates"], why: "I stipulated that they should be good quality, dried dates, Ali said." },
-        { q: "Ali drew water to earn dates.", tf: true, why: "Ali said he drew water, one bucket for a date, and asked for good dates." }
       ]
     }
   ]

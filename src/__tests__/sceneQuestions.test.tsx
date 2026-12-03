@@ -178,7 +178,9 @@ describe("which questions are asked on a scene", () => {
     // across his whole life, and one place less asks one of his scene questions again; each is still asked in its lesson.
     // Ja'far's unit now tells his life from start to finish, so its review cards and final quiz ask from across his
     // whole life, and four places less ask one of his scene questions again; each is still asked in its own lesson.
-    expect(places).toBe(5696);
+    // Uthman's and Ali's units now tell more of their lives in order, so their review cards and final quizzes ask
+    // from more lessons, and four places less ask one of their scene questions again; each is still asked in its lesson.
+    expect(places).toBe(5692);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {

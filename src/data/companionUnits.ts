@@ -2180,6 +2180,46 @@ const UBAYY: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "master-of-the-reciters",
+      title: "Abu al-Mundhir of Banu an-Najjar",
+      line: "Ubayy ibn Ka'b of the Ansar was called the master of reciters.",
+      facts: ["His kunya was Abu al-Mundhir", "He was of Banu an-Najjar", "He was Abu Talhah's cousin"],
+      source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"),
+      difficulty: 2,
+      questions: [
+        { q: "What does adh-Dhahabi call Ubayy ibn Ka'b?", a: "The master of the reciters", wrong: ["The master of the poets", "The master of the traders", "The master of the riders"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "Adh-Dhahabi: the master of the reciters, Abu al-Mundhir." },
+        { q: "What was Ubayy ibn Ka'b's kunya?", a: "Abu al-Mundhir", wrong: ["Abu Hafs", "Abu Turab", "Abu Hurairah"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "He was Abu al-Mundhir al-Ansari." },
+        { q: "Which clan of the Ansar was Ubayy from?", a: "Banu an-Najjar", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Makhzum"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "He was an-Najjari, of Banu an-Najjar." },
+        { q: "Ubayy was the cousin of Abu Talhah al-Ansari.", tf: true, source: siyar(1, 402, "Ubayy ibn Ka'b", "Ibn Abbas narrated from him the story of Musa and al-Khidr. Ubayy was the son of Abu Talhah al-Ansari's paternal aunt. In the Musnad of Baqi ibn Makhlad he has 164 hadith; three of them are in both al-Bukhari and Muslim, three in al-Bukhari alone and seven in Muslim alone.", "وأبي بن كعب هو ابن عمة أبي طلحة الأنصاري"), why: "Ubayy was the son of Abu Talhah's paternal aunt." }
+      ]
+    },
+    {
+      slug: "aqabah-and-badr",
+      title: "At al-Aqabah and Badr",
+      line: "Ubayy was at al-Aqabah and Badr, and gathered the Quran.",
+      facts: ["He gathered the Quran in the Prophet's ﷺ lifetime", "He recited it to the Prophet ﷺ", "He was a leader in knowledge and deeds"],
+      source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "شهد العقبة، وبدرا، وجمع القرآن في حياة النبي"),
+      difficulty: 2,
+      questions: [
+        { q: "Which pledge was Ubayy present at?", a: "Al-Aqabah", wrong: ["Al-Hudaybiyah only", "The pledge of the women", "None"], why: "He was at al-Aqabah and Badr." },
+        { q: "Which battle did Ubayy fight in?", a: "Badr", wrong: ["Yarmuk", "Al-Qadisiyyah", "Nahawand"], why: "He was present at al-Aqabah and at Badr." },
+        { q: "Ubayy gathered the Quran while the Prophet ﷺ was alive.", tf: true, why: "He gathered the Quran in the lifetime of the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "one-of-four",
+      title: "One of the four",
+      line: "Anas named four Ansar who gathered the Quran; Ubayy was first.",
+      facts: ["Mu'adh ibn Jabal was one", "Zayd ibn Thabit was one", "Abu Zayd, Anas's uncle, was one"],
+      source: siyar(1, 391, "Ubayy ibn Ka'b", "Anas ibn Malik: four men gathered the Quran in the time of the Messenger of Allah ﷺ, all of them from the Ansar: Ubayy ibn Ka'b, Mu'adh ibn Jabal, Zayd ibn Thabit and Abu Zayd. Umar said: Ali is our best judge and Ubayy our best reciter.", "أربعة، كلهم من الأنصار: أبي بن كعب، ومعاذ بن جبل"),
+      difficulty: 3,
+      questions: [
+        { q: "How many gathered the Quran in his ﷺ time, says Anas?", a: "Four", wrong: ["Forty", "Two", "Ten"], why: "Four gathered the Quran in the time of the Messenger of Allah ﷺ." },
+        { q: "Who were the four who gathered the Quran, says Anas?", a: "Men of the Ansar", wrong: ["Men of Quraysh", "Men of Thaqif", "Men of Yemen"], why: "All of them were from the Ansar." },
+        { q: "Which of these was one of Anas's four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Sufyan", "Khalid ibn al-Walid", "Amr ibn al-As"], why: "Ubayy, Mu'adh, Zayd ibn Thabit and Abu Zayd." }
+      ]
+    },
+    {
       slug: "named-by-allah",
       title: "Allah mentioned his name",
       line: "Allah told the Prophet ﷺ to recite the Quran to Ubayy.",
@@ -2245,6 +2285,33 @@ const UBAYY: DeepUnit = {
       ]
     },
     {
+      slug: "the-purse",
+      title: "A purse of a hundred dinars",
+      line: "Ubayy found a purse of gold and announced it for a year.",
+      facts: ["It held a hundred dinars", "He announced it for a full year", "No owner came to claim it"],
+      source: hadith("bukhari", "2426", "Ubayy ibn Ka'b", "Sahih", "I found a purse with a hundred dinars. The Prophet ﷺ said: announce it for a year. No one came, so he said: keep its container and string, count it, and if its owner comes give it to him; otherwise use it.", "I found a purse containing one hundred Diners"),
+      difficulty: 3,
+      questions: [
+        { q: "How much was in the purse Ubayy found?", a: "A hundred dinars", wrong: ["Ten dirhams", "A thousand dinars", "Five dates"], why: "I found a purse containing one hundred dinars." },
+        { q: "What did the Prophet ﷺ tell Ubayy to do first?", a: "Announce it for a year", wrong: ["Keep it at once", "Give it to the poor", "Throw it away"], why: "Make public announcement about it for one year." },
+        { q: "What was Ubayy told to note before using it?", a: "Its container, string and count", wrong: ["The finder's name", "The day of the week", "Nothing at all"], why: "Keep the container and the string, and count the money." }
+      ]
+    },
+    {
+      slug: "ask-ubayy",
+      title: "Ask Ubayy about the Quran",
+      line: "At al-Jabiyah, Umar said: ask Ubayy about the Quran.",
+      facts: ["Zayd for the shares of inheritance", "Mu'adh for fiqh", "Umar respected Ubayy and asked his judgment"],
+      source: siyar(1, 394, "Ubayy ibn Ka'b", "Umar gave a khutbah at al-Jabiyah and said: whoever wants to ask about the Quran, let him come to Ubayy ibn Ka'b; whoever wants to ask about the shares of inheritance, let him come to Zayd; and whoever wants to ask about fiqh, let him come to Mu'adh.", "من أراد أن يسأل عن القرآن، فليأت أبي بن كعب"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar send people to about the Quran?", a: "Ubayy ibn Ka'b", wrong: ["Abu Hurairah", "Khalid", "Abu Sufyan"], why: "Whoever wants to ask about the Quran, let him come to Ubayy ibn Ka'b." },
+        { q: "Where did Umar give this khutbah?", a: "Al-Jabiyah", wrong: ["Makkah", "Kufa", "Badr"], why: "Umar gave the khutbah at al-Jabiyah." },
+        { q: "Whom did Umar name for questions of fiqh?", a: "Mu'adh", wrong: ["Ubayy", "Zayd", "Bilal"], why: "Whoever wants to ask about fiqh, let him come to Mu'adh." },
+        { q: "Umar respected Ubayy and asked him to judge.", tf: true, source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "يجل أبيا، ويتأدب معه، ويتحاكم إليه"), why: "Umar honored Ubayy and referred judgments to him." }
+      ]
+    },
+    {
       slug: "taraweeh",
       title: "Leading the night prayer",
       line: "Umar gathered the people for Ramadan night prayer behind Ubayy.",
@@ -2255,6 +2322,59 @@ const UBAYY: DeepUnit = {
         { q: "In which month did Umar gather the people behind Ubayy?", a: "Ramadan", wrong: ["Muharram", "Shawwal", "Rajab"], why: "It was the Ramadan night prayer." },
         { q: "How were people praying before?", a: "In small separate groups", wrong: ["They did not pray", "Only at home", "Behind Umar"], why: "A man alone, or a man with a small group." },
         { q: "Umar chose Ubayy to lead because he recited so well.", tf: true, why: "He was the best reciter among them." }
+      ]
+    },
+    {
+      slug: "take-allahs-book",
+      title: "Take Allah's Book as your guide",
+      line: "Ubayy's advice: take the Book of Allah as your leader and judge.",
+      facts: ["A man asked him for advice", "Be pleased with it as judge", "It holds news of before and after"],
+      source: siyar(1, 392, "Ubayy ibn Ka'b", "Anas: the Messenger of Allah ﷺ said: the best reciter of my Ummah is Ubayy. A man said to Ubayy: advise me. He said: take the Book of Allah as your leader, and be pleased with it as judge and ruler.", "اتخذ كتاب الله إماما، وارض به قاضيا وحكما"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ubayy tell a man to take as his leader?", a: "The Book of Allah", wrong: ["The ruler of his town", "His tribe's chief", "His wealth"], why: "Take the Book of Allah as your leader." },
+        { q: "What else did Ubayy say to accept the Book as?", a: "Judge and ruler", wrong: ["A charm", "A decoration", "A story only"], why: "Be pleased with it as judge and ruler." },
+        { q: "What had the man asked Ubayy for?", a: "Advice", wrong: ["Money", "A horse", "A wife"], why: "A man said to Ubayy: advise me." }
+      ]
+    },
+    {
+      slug: "the-cloud",
+      title: "Turn its harm from us",
+      line: "Ubayy asked Allah to turn a storm away; others got wet.",
+      facts: ["It was on a journey with Umar", "Ibn Abbas was with him at the back", "Umar: why did you not pray for us too?"],
+      source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "فهاجت سحابة، فقال: اللهم اصرف عنا أذاها"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Ubayy say when a cloud rose?", a: "O Allah, turn its harm away from us", wrong: ["Let us run", "Let us go back", "Nothing"], why: "He said: O Allah, turn its harm away from us." },
+        { q: "Who was with Ubayy at the back of the group?", a: "Ibn Abbas", wrong: ["Umar", "Khalid", "Abu Bakr"], why: "Ibn Abbas: I was at the back of the people with Ubayy." },
+        { q: "What had happened to the others when they caught up?", a: "Their saddles were wet", wrong: ["They were dry too", "They had gone home", "They had found water"], why: "We caught up with them and their saddles were wet." },
+        { q: "Most of Ibn Abbas's knowledge came from Umar, Ali and Ubayy.", tf: true, source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "عامة علم ابن عباس من ثلاثة: عمر، وعلي، وأبي"), why: "Ma'mar: most of Ibn Abbas's knowledge came from three." }
+      ]
+    },
+    {
+      slug: "master-of-the-muslims",
+      title: "The master of the Muslims died today",
+      line: "When Ubayy died, Madinah said: the master of the Muslims died.",
+      facts: ["He died in the time of Umar", "Adh-Dhahabi leans to the year 22", "He died in Madinah"],
+      source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "فإنه قد مات اليوم سيد المسلمين؛ أبي بن كعب"),
+      difficulty: 4,
+      questions: [
+        { q: "What did the people of Madinah call Ubayy when he died?", a: "The master of the Muslims", wrong: ["The last Ansari", "The old reciter", "The judge of Sham"], why: "The master of the Muslims, Ubayy ibn Ka'b, died today." },
+        { q: "In whose time does adh-Dhahabi think Ubayy died?", a: "Umar's", wrong: ["The Prophet's ﷺ", "Mu'awiyah's", "Ali's"], source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "مات سنة اثنتين وعشرين، فالنفس إلى هذا أميل"), why: "What seems clear is that Ubayy died in the time of Umar." },
+        { q: "Which year of death does adh-Dhahabi lean to?", a: "22 AH", wrong: ["2 AH", "60 AH", "100 AH"], source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "مات سنة اثنتين وعشرين، فالنفس إلى هذا أميل"), why: "He died in the year 22, and the heart inclines most to this." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "164 hadith",
+      line: "Ubayy has 164 hadith in the Musnad of Baqi ibn Makhlad.",
+      facts: ["Three are in both al-Bukhari and Muslim", "Seven are in Muslim alone", "Ibn Abbas narrated Musa and al-Khidr from him"],
+      source: siyar(1, 402, "Ubayy ibn Ka'b", "Ibn Abbas narrated from him the story of Musa and al-Khidr. Ubayy was the son of Abu Talhah al-Ansari's paternal aunt. In the Musnad of Baqi ibn Makhlad he has 164 hadith; three of them are in both al-Bukhari and Muslim, three in al-Bukhari alone and seven in Muslim alone.", "له عند بقي بن مخلد: مائة وأربعة وستون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Ubayy's hadith are in the Musnad of Baqi?", a: "164", wrong: ["16", "1,064", "64"], why: "One hundred and sixty-four hadith." },
+        { q: "How many of Ubayy's hadith are in Muslim alone?", a: "Seven", wrong: ["Seventy", "One", "Thirty"], why: "Seven are in Muslim alone." },
+        { q: "Which Companion narrated the story of Musa and al-Khidr from Ubayy?", a: "Ibn Abbas", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Wahb ibn Munabbih"], why: "Ibn Abbas narrated from him the story of Musa and al-Khidr." }
       ]
     }
   ]
