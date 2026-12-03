@@ -25118,5 +25118,415 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "The young man who mocked the adhan became the muezzin of Makkah for life.",
     superHard: "From mocking the adhan, Abu Mahdhurah came to call it until he died.",
     extreme: "He mocked the adhan, was blessed by him ﷺ, and called it in Makkah till death."
+  },
+  // Abu Rafi': his life start to finish
+  // Abu Rafi'. His life in order: Siyar A'lam an-Nubala 2/16-17, Sahih Muslim 357 and 1313, Abu Dawud 2009, an-Nasa'i 862 and 2612, and at-Tirmidhi 657.
+  "Which people did Abu Rafi' come from?": {
+    answer: "The Copts of Egypt",
+    harder: ["Siyar 2/16: min qibt ...: which people?", "The Berbers", "The Nabataeans", "The Kurds"],
+    expert: ["Bukayr ibn al-Ashajj was told Abu Rafi' was one of?", "The Armenians", "The Greeks", "The Yemenis"],
+    superHard: ["The people of Egypt Abu Rafi' came from?", "The Bedouins of Najd", "The people of Hajar", "The Sogdians"],
+    extreme: ["Qibti, said of Abu Rafi', means of?", "The Persians of Iraq", "The Turks", "The people of Sind"]
+  },
+  "What name is given first for Abu Rafi'?": {
+    answer: "Ibrahim",
+    harder: ["Siyar 2/16: yuqal: ismuhu ...: what?", "Yasar", "Salih", "Qays"],
+    expert: ["Before the other saying, Aslam, his name is given as?", "Ruman", "Kaysan", "Nafi'"],
+    superHard: ["The name of a prophet given for Abu Rafi'?", "Musa", "Yusuf", "Isa"],
+    extreme: ["Abu Rafi': Aslam, or first of all?", "Ishaq", "Ya'qub", "Isma'il"]
+  },
+  "Whose slave was Abu Rafi' before the Prophet ﷺ?": {
+    answer: "Al-Abbas",
+    harder: ["Siyar 2/16: kana abdan li-...: whose?", "Hamzah", "Abu Talib", "Abu Sufyan"],
+    expert: ["The uncle who gave Abu Rafi' to the Prophet ﷺ?", "Az-Zubayr ibn Abd al-Muttalib", "Al-Harith", "Abu Lahab"],
+    superHard: ["Abu Rafi' first belonged to which man of Banu Hashim?", "Ja'far", "Aqil", "Nawfal"],
+    extreme: ["Whose Islam did Abu Rafi' announce, his old master's?", "Hakim ibn Hizam", "Safwan", "Ikrimah"]
+  },
+  "Bukayr ibn al-Ashajj was told Abu Rafi' was a Copt.": {
+    answer: "True",
+    harder: "Siyar 2/16: qala Bukayr ibn al-Ashajj: ukhbirtu annahu kana qibtiyyan.",
+    expert: "Bukayr ibn al-Ashajj heard that Abu Rafi' was a Copt.",
+    superHard: "A report from Bukayr also makes Abu Rafi' a Copt of Egypt.",
+    extreme: "Adh-Dhahabi ends Abu Rafi's entry with Bukayr: he was a Copt."
+  },
+  "How did Abu Rafi' come to the Prophet ﷺ?": {
+    answer: "Al-Abbas gave him as a gift",
+    harder: ["Siyar 2/16: fa-wahabahu lin-Nabi ﷺ: how?", "He came as a captive of Uhud", "He was sent by the Negus", "He was bought by Abu Bakr"],
+    expert: ["Wahabahu means al-Abbas did what with Abu Rafi'?", "He sold him to him", "He freed him first", "He lent him for Hajj"],
+    superHard: ["Before being freed, he came to the Prophet ﷺ by?", "Inheritance from Khadijah", "Payment of a debt", "A trade at Ukaz"],
+    extreme: ["Abu Rafi' passed to the Prophet ﷺ from his uncle by?", "As ransom after Badr", "As a gift of Quraysh", "As part of the dowry"]
+  },
+  "What good news did Abu Rafi' bring the Prophet ﷺ?": {
+    answer: "That al-Abbas had become Muslim",
+    harder: ["Siyar 2/16: bashshara an-Nabi ﷺ bi-islam ...: whose?", "That Abu Sufyan had died", "That Khaybar had fallen", "That Hamzah had come"],
+    expert: ["The news for which Abu Rafi' was freed?", "That a caravan arrived", "That the Romans retreated", "That Quraysh made peace"],
+    superHard: ["Abu Rafi' gave glad tidings about his old master's?", "That he had paid a debt", "That he was coming to fight", "That he had married"],
+    extreme: ["Bisharah bi-islam al-Abbas means news?", "That al-Abbas had fallen ill", "That al-Abbas had travelled", "That al-Abbas had a son"]
+  },
+  "What did the Prophet ﷺ do after Abu Rafi's good news?": {
+    answer: "He set him free",
+    harder: ["Siyar 2/16: fa-lamma bashshara ..., a'taqahu: what?", "He gave him land", "He made him a muezzin", "He married him off"],
+    expert: ["A'taqahu, after the news of al-Abbas, means?", "He gave him a camel", "He sent him to Makkah", "He made him a scribe"],
+    superHard: ["His reward for the glad tidings about al-Abbas?", "He gave him gold", "He gave him a sword", "He named him a leader"],
+    extreme: ["Abu Rafi' became the Prophet's ﷺ mawla because?", "He sent him to Egypt", "He kept him as a guard", "He gave him to Ali"]
+  },
+  "What title does adh-Dhahabi give Abu Rafi'?": {
+    answer: "Freed slave of the Messenger ﷺ",
+    harder: ["Siyar 2/16: Abu Rafi', ... Rasul Allah ﷺ: what?", "Cousin of the Messenger ﷺ", "Neighbour of the Messenger ﷺ", "Host of the Messenger ﷺ"],
+    expert: ["Mawla Rasul Allah ﷺ, Abu Rafi's title, means?", "Teacher of the Messenger ﷺ", "Uncle of the Messenger ﷺ", "Doorkeeper of the Messenger ﷺ"],
+    superHard: ["Like Safinah and Thawban, Abu Rafi' was the Prophet's ﷺ?", "Brother in Islam", "Milk brother", "Son in law"],
+    extreme: ["The heading of Abu Rafi's entry in Siyar calls him?", "Treasurer of the Messenger ﷺ", "Messenger to Caesar", "Muezzin of Makkah"]
+  },
+  "Abu Rafi' stayed a slave of the Prophet ﷺ all his life.": {
+    answer: "False",
+    harder: "Siyar 2/16: he ﷺ never freed Abu Rafi', and he stayed a slave until he died.",
+    expert: "Abu Rafi' was never freed after the news of al-Abbas's Islam.",
+    superHard: "Al-Abbas took Abu Rafi' back and kept him as a slave.",
+    extreme: "Abu Rafi' died a slave in the caliphate of Ali."
+  },
+  "What did Abu Rafi' used to roast for the Prophet ﷺ?": {
+    answer: "The liver of a goat",
+    harder: ["Muslim 357: I used to roast the ... of the goat?", "The leg of a lamb", "The neck of a camel", "The ribs of a cow"],
+    expert: ["Abu Rafi' testified he roasted for him ﷺ?", "Meat of a gazelle", "A chicken", "A rabbit"],
+    superHard: ["Kabid ash-shah, which Abu Rafi' roasted, is?", "The head of a ram", "The heart of a camel", "The tail of a sheep"],
+    extreme: ["The food after which he ﷺ prayed without new wudu, roasted by Abu Rafi'?", "Barley bread", "Fried locusts", "Grilled fish"]
+  },
+  "What did he ﷺ do after eating what Abu Rafi' roasted?": {
+    answer: "He prayed without making wudu again",
+    harder: ["Muslim 357: then he prayed and did not perform ...?", "He washed his hands only", "He rinsed his mouth", "He made a full bath"],
+    expert: ["After the roasted liver, he ﷺ went to prayer and?", "He made wudu twice", "He waited an hour", "He changed his clothes"],
+    superHard: ["What Abu Rafi' bore witness to after the liver?", "He prayed at home only", "He slept before praying", "He fasted after it"],
+    extreme: ["Abu Rafi' testifies the cooked liver led to?", "A new wudu before prayer", "Skipping the prayer", "Praying sitting down"]
+  },
+  "What was Abu Rafi' in charge of on the journey, a narrator said?": {
+    answer: "The Prophet's ﷺ baggage",
+    harder: ["Abu Dawud 2009: Musaddad said he kept watch over the ... of the Prophet ﷺ?", "The Prophet's ﷺ camels only", "The Prophet's ﷺ letters", "The Prophet's ﷺ sword"],
+    expert: ["Muslim 1313, other chain: Abu Rafi' was over the ... of him ﷺ?", "The Prophet's ﷺ guards", "The Prophet's ﷺ food", "The Prophet's ﷺ horses"],
+    superHard: ["Thaqal, which Abu Rafi' watched, means?", "The army's flags", "The pilgrims' money", "The sacrifice animals"],
+    extreme: ["Why did Abu Rafi' choose where the tent went?", "He led the prayer", "He knew the land", "He was the guide"]
+  },
+  "Abu Rafi' began his words about the liver with: I bear witness.": {
+    answer: "True",
+    harder: "Muslim 357: ashhadu: I testify that I used to roast the liver of the goat for him ﷺ.",
+    expert: "Abu Rafi' opened his report on the liver with: I testify.",
+    superHard: "Abu Rafi' swore as a witness that he roasted the liver for him ﷺ.",
+    extreme: "Abu Rafi's report on the roasted liver starts: I bear witness."
+  },
+  "Where did Abu Rafi' set up the Prophet's ﷺ tent after Mina?": {
+    answer: "Al-Abtah",
+    harder: ["Muslim 1313: he did not command me to stop at ...?", "Muzdalifah", "Al-Ji'ranah", "Dhul-Hulayfah"],
+    expert: ["Siyar 2/17: lam ya'murni an anzil ...: where?", "Namirah", "At-Tan'im", "Al-Hudaybiyah"],
+    superHard: ["The valley below Makkah where his ﷺ tent was pitched?", "Wadi al-Aqiq", "Batn Urnah", "Wadi Fatimah"],
+    extreme: ["Abu Dawud 2009: Uthman said: that is in ...?", "Sarif", "Al-Juhfah", "Qarn"]
+  },
+  "From where was the Prophet ﷺ leaving when he stopped at al-Abtah?": {
+    answer: "Mina",
+    harder: ["Muslim 1313: when he departed from ...?", "Arafah", "Muzdalifah", "Makkah"],
+    expert: ["Siyar 2/17: hina kharaja min ...: from where?", "Quba", "Uhud", "Al-Madinah"],
+    superHard: ["After the days of stoning, he ﷺ left which place for al-Abtah?", "Al-Hudaybiyah", "Dhul-Majaz", "Ukaz"],
+    extreme: ["Abu Rafi' pitched the tent on the way out of?", "Badr", "Khaybar", "Tabuk"]
+  },
+  "Who chose the place of the tent at al-Abtah?": {
+    answer: "Abu Rafi' himself",
+    harder: ["Muslim 1313: I came and set up his tent of my own ...: who chose?", "Umar", "Ali", "Abu Bakr"],
+    expert: ["Siyar 2/17: wa lakinni ji'tu fa-nazaltu: who?", "Anas", "Abdullah ibn Mas'ud", "Zayd ibn Harithah"],
+    superHard: ["Not by order, but by whose own choice was the tent pitched?", "Aishah", "Ibn Abbas", "Hudhayfah"],
+    extreme: ["He ﷺ came and stopped where whose tent had been set?", "Uthman", "Sa'd", "Mu'adh"]
+  },
+  "The Prophet ﷺ ordered Abu Rafi' to stop at al-Abtah.": {
+    answer: "False",
+    harder: "Muslim 1313: he ﷺ commanded Abu Rafi' to stop at al-Abtah after Mina.",
+    expert: "Abu Rafi' set up the tent at al-Abtah because he ﷺ told him to.",
+    superHard: "Siyar 2/17: he ﷺ ordered me to stop at al-Abtah, Abu Rafi' said.",
+    extreme: "Abu Dawud 2009: he ﷺ commanded Abu Rafi' to camp at al-Abtah."
+  },
+  "Which clan was the man sent to collect sadaqah from?": {
+    answer: "Banu Makhzum",
+    harder: ["Tirmidhi 657: a man from Banu ... to collect charity?", "Banu Umayyah", "Banu Sahm", "Banu Adi"],
+    expert: ["Nasa'i 2612: he ﷺ appointed a man from which clan?", "Banu Asad", "Banu Jumah", "Banu Nawfal"],
+    superHard: ["The clan of Khalid ibn al-Walid, the collector's too?", "Banu Abd Shams", "Banu Amir", "Banu Muttalib"],
+    extreme: ["Al-Makhzumi, who invited Abu Rafi', was of?", "Banu Kinanah", "Banu Thaqif", "Banu Fihr"]
+  },
+  "What did the collector offer Abu Rafi'?": {
+    answer: "To come and get a share",
+    harder: ["Tirmidhi 657: accompany me so that perhaps you may have ...?", "To guard the camels", "To write the lists", "To count the sheep"],
+    expert: ["Siyar 2/17: intaliq ma'i fa-nusib minha: he offered?", "To marry his sister", "To lend him money", "To teach him to ride"],
+    superHard: ["The Makhzumi's invitation to Abu Rafi'?", "To pray with him", "To go to Yemen", "To trade together"],
+    extreme: ["Why did the collector ask Abu Rafi' along?", "To carry water", "To lead the way", "To translate"]
+  },
+  "What did Abu Rafi' do before going with the collector?": {
+    answer: "He asked the Prophet ﷺ first",
+    harder: ["Tirmidhi 657: not until I ask ...: what did he do?", "He asked Ubaydullah", "He asked the Makhzumi's chief", "He asked his wife"],
+    expert: ["Siyar 2/17: fa-ista'dhantuhu: Abu Rafi'?", "He prayed istikharah", "He wrote a will", "He asked Umar"],
+    superHard: ["Abu Rafi's first step when offered a share of sadaqah?", "He took it at once", "He bought a camel", "He told al-Abbas"],
+    extreme: ["Hatta asta'dhina Rasul Allah means?", "He waited for Friday", "He asked Bilal", "He sent a letter"]
+  },
+  "Whose family counts a freed slave as one of them, he ﷺ said?": {
+    answer: "The people who freed him",
+    harder: ["Nasa'i 2612: the freed slave of a ... is one of them?", "His birth tribe", "The ruler", "The judge"],
+    expert: ["Mawla al-qawm min anfusihim: he belongs to?", "The people of his city", "The poor of the masjid", "His new neighbours"],
+    superHard: ["Siyar 2/17: inna mawla al-qawm min ...: whom?", "His father's people", "The army", "The traders"],
+    extreme: ["Why Abu Rafi' shared the rule of Banu Hashim?", "The tribe of his mother", "The Copts", "The Muhajirun"]
+  },
+  "Sadaqah was lawful for Abu Rafi', since he was not from Banu Hashim.": {
+    answer: "False",
+    harder: "Tirmidhi 657: he ﷺ told Abu Rafi' sadaqah was fine for him as he was a Copt.",
+    expert: "Nasa'i 2612: Abu Rafi' was allowed to take sadaqah with the Makhzumi.",
+    superHard: "Siyar 2/17: he ﷺ said a freed slave is not one of his masters.",
+    extreme: "Abu Rafi' went with the collector and took a share of sadaqah."
+  },
+  "Which clan did he ﷺ visit after Asr, Abu Rafi' said?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Nasa'i 862: he would go to Banu ... to speak to them?", "Banu Harithah", "Banu Zafar", "Banu Bayadah"],
+    expert: ["The clan of Sa'd ibn Mu'adh, visited after Asr?", "Banu Sa'idah", "Banu Qurayzah", "Banu Qaynuqa"],
+    superHard: ["Until Maghrib, he ﷺ talked with which Ansari clan?", "Banu Dinar", "Banu Mazin", "Banu Adiy"],
+    extreme: ["The Awsi clan he ﷺ went to between Asr and Maghrib?", "Banu Zurayq", "Banu Sulaym", "Banu Ghifar"]
+  },
+  "Why did Abu Rafi' slow down when he ﷺ said: fie on you?": {
+    answer: "He thought it was meant for him",
+    harder: ["Nasa'i 862: I slowed down because I thought he ...?", "He wanted to pray there", "He heard a call", "He was lost"],
+    expert: ["That upset me, Abu Rafi' said, because?", "He was cold", "He was carrying water", "He was afraid of the dark"],
+    superHard: ["What did Abu Rafi' fear when he heard: uff laka?", "He had missed Maghrib", "He had dropped the luggage", "He had lost the way"],
+    extreme: ["He ﷺ asked: what is the matter with you? Abu Rafi' had?", "Stopped to rest", "Gone to see a friend", "Left to fetch food"]
+  },
+  "What had the collector stolen, he ﷺ said?": {
+    answer: "A striped cloak",
+    harder: ["Nasa'i 862: he stole a ...?", "A copper pot", "A riding saddle", "A silver ring"],
+    expert: ["Namirah, stolen by the zakat collector, is?", "A water skin", "A spear", "A sheep"],
+    superHard: ["The item taken by the man sent to collect zakat?", "A gold coin", "A goat", "A loaf of bread"],
+    extreme: ["What did so-and-so take from the zakat he collected?", "A shield", "A horse", "A tent"]
+  },
+  "What is the thief now clothed in, he ﷺ said?": {
+    answer: "One like it, of Fire",
+    harder: ["Nasa'i 862: now he is clothed with something similar made of ...?", "Chains of iron", "White linen", "Dust"],
+    expert: ["The punishment shown for the stolen namirah?", "A crown of thorns", "A veil of shame", "A belt of stone"],
+    superHard: ["Uff laka: the man is now dressed in?", "Cloth of tar", "Leaves", "Wool of camels"],
+    extreme: ["The garment of the thief of zakat, he ﷺ said?", "Silk of this world", "Armour of brass", "A shroud of cotton"]
+  },
+  "He ﷺ said: fie on you, to Abu Rafi' himself.": {
+    answer: "False",
+    harder: "Nasa'i 862: he ﷺ said: yes, I meant you, Abu Rafi'.",
+    expert: "He ﷺ was angry at Abu Rafi' for walking slowly.",
+    superHard: "Abu Rafi' had stolen the cloak, and he ﷺ scolded him.",
+    extreme: "The words fie on you were for Abu Rafi', who was late for Maghrib."
+  },
+  "Which two battles was Abu Rafi' at, says adh-Dhahabi?": {
+    answer: "Uhud and the Trench",
+    harder: ["Siyar 2/16: shahida ghazwat ... wal-...: which?", "Badr and Uhud", "Khaybar and Hunayn", "Mu'tah and Tabuk"],
+    expert: ["Al-Khandaq and which earlier battle, for Abu Rafi'?", "The Conquest and Ta'if", "Banu Qurayzah and Tabuk", "Dhat ar-Riqa' and Hunayn"],
+    superHard: ["The two battles named in Abu Rafi's Siyar entry?", "Yamamah and Yarmuk", "Nahawand and Jalula", "Badr and Khaybar"],
+    extreme: ["Abu Rafi' was a fighter at the mountain and the ditch:", "Hunayn and Ta'if", "Fadak and Tayma", "Qadisiyyah and Jalula"]
+  },
+  "How does adh-Dhahabi describe Abu Rafi'?": {
+    answer: "A man of knowledge and virtue",
+    harder: ["Siyar 2/16: wa kana dha ilm wa ...: what?", "A man of wealth and land", "A man of war and horses", "A man of poetry and song"],
+    expert: ["Dhu ilm wa fadl means?", "A man of strength and speed", "A man of trade and gold", "A man of tribe and name"],
+    superHard: ["After Uhud and the Trench, adh-Dhahabi calls Abu Rafi'?", "A man of fear and doubt", "A man of play", "A man of the desert"],
+    extreme: ["Abu Rafi's standing, per adh-Dhahabi?", "A chief of the Copts", "A judge of Egypt", "A commander of Kufah"]
+  },
+  "Which son of Abu Rafi' narrated from him?": {
+    answer: "Ubaydullah",
+    harder: ["Siyar 2/16: rawa anhu waladuhu ...: who?", "Ubayy", "Abdullah ibn Umar", "Al-Fadl"],
+    expert: ["Nasa'i 2612: it was narrated from Ibn Abi Rafi', from his father: Ibn Abi Rafi' is?", "Al-Hasan", "Ibrahim", "Salih"],
+    superHard: ["Ali's scribe, the son of Abu Rafi', named?", "Mu'tamir", "Yazid", "Hisham"],
+    extreme: ["Al-Fadl's father, son of Abu Rafi'?", "Rafi'", "Thabit", "Hamzah"]
+  },
+  "Which grandson of Abu Rafi' narrated from him?": {
+    answer: "Al-Fadl ibn Ubaydillah",
+    harder: ["Siyar 2/16: wa hafiduhu ...: who?", "Muhammad ibn Ubaydillah", "Umar ibn Safinah", "Ibrahim ibn Umar"],
+    expert: ["The grandson named after the son of al-Abbas?", "Abdullah ibn al-Fadl", "Ja'far ibn Ubaydillah", "Hasan ibn Rafi'"],
+    superHard: ["Ubaydullah's son, who narrated from his grandfather?", "Ali ibn al-Husayn", "Amr ibn ash-Sharid", "Sa'id al-Maqburi"],
+    extreme: ["Hafid Abi Rafi', in the Siyar list?", "Ubaydullah ibn Abi Rafi'", "Abu Sa'id al-Maqburi", "Bukayr ibn al-Ashajj"]
+  },
+  "A large group narrated from Abu Rafi'.": {
+    answer: "True",
+    harder: "Siyar 2/16: wa jama'ah kathirah: a large group narrated from him.",
+    expert: "Besides his son and grandson, many narrated from Abu Rafi'.",
+    superHard: "Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and many more narrated from him.",
+    extreme: "Adh-Dhahabi says a great number took hadith from Abu Rafi'."
+  },
+  "In whose caliphate did Abu Rafi' die?": {
+    answer: "Ali's",
+    harder: ["Siyar 2/16: tuwuffiya fi khilafat ...: whose?", "Mu'awiyah's", "Al-Hasan's", "Yazid's"],
+    expert: ["Abu Rafi' died under the caliph to whom he left his will:", "Abd al-Malik's", "Marwan's", "Ibn az-Zubayr's"],
+    superHard: ["The caliphate in which Abu Rafi' died, the fourth?", "Umar ibn Abd al-Aziz's", "Uthman's first years", "Abu Bakr's last year"],
+    extreme: ["Under which caliph did Abu Rafi' pass away?", "Al-Walid's", "Hisham's", "Sulayman's"]
+  },
+  "Where is it also said Abu Rafi' died?": {
+    answer: "Al-Kufah",
+    harder: ["Siyar 2/16: qila tuwuffiya bi-... sanat arba'in: where?", "Al-Basrah", "Hims", "Jerusalem"],
+    expert: ["The Iraqi city named for Abu Rafi's death in 40?", "Al-Mada'in", "Wasit", "Mosul"],
+    superHard: ["Where in Iraq Abu Rafi' died, the other saying?", "Baghdad", "Kirbala", "Anbar"],
+    extreme: ["The city of Ali's capital where Abu Rafi' is said to have died?", "Fustat", "Aleppo", "Ta'if"]
+  },
+  "To whom is it said Abu Rafi' left his will?": {
+    answer: "Ali",
+    harder: ["Siyar 2/16: awsa ila ...: whom?", "Ubaydullah", "Al-Hasan", "Umar"],
+    expert: ["The caliph who paid zakat on Abu Rafi's orphans' wealth?", "Uthman", "Mu'awiyah", "Abu Bakr"],
+    superHard: ["Abu Rafi's executor, it is said?", "Ibn Abbas", "Abu Ayyub", "Ammar"],
+    extreme: ["Wasiyyuhu, the one he trusted with his orphans?", "Talhah", "Salman", "Al-Miqdad"]
+  },
+  "What did Ali do with the wealth of Abu Rafi's orphaned sons?": {
+    answer: "He paid its zakat",
+    harder: ["Siyar 2/16: kana Ali yuzakki amwal bani Abi Rafi': what?", "He traded with it", "He built a house with it", "He divided it"],
+    expert: ["Yuzakki amwalahum means Ali?", "He buried it", "He doubled it", "He lent it out"],
+    superHard: ["Ali's care for the orphans' wealth was to?", "Give it to Bayt al-Mal", "Hand it to their uncle", "Spend it on Hajj"],
+    extreme: ["What Ali did each year with the orphans' money?", "He took his share", "He froze it", "He sent it to Egypt"]
+  },
+  "Abu Rafi's sons were grown men when he died.": {
+    answer: "False",
+    harder: "Siyar 2/16: banu Abi Rafi' were grown men who managed their own wealth.",
+    expert: "Ali had nothing to do with the wealth of Abu Rafi's sons.",
+    superHard: "Abu Rafi' left no children behind him.",
+    extreme: "His sons were old enough that no one cared for their wealth."
+  },
+  // Safinah: his life start to finish
+  // Safinah. His life in order: Siyar A'lam an-Nubala 3/172-173, Abu Dawud 3755 and 3932, and Ibn Majah 2526.
+  "What was Safinah's real name, first given?": {
+    answer: "Mihran",
+    harder: ["Siyar 3/173: wa ismuhu ...: what?", "Kaysan", "Yasar", "Salih"],
+    expert: ["The name behind the nickname Safinah?", "Ruwayfi'", "Nafi'", "Aflah"],
+    superHard: ["Before Ruman and Qays, his name is given as?", "Sulaym", "Kathir", "Ziyad"],
+    extreme: ["Safinah's name, which is also a Persian name?", "Rustam", "Bahram", "Sabur"]
+  },
+  "Which other names are also given for Safinah?": {
+    answer: "Ruman and Qays",
+    harder: ["Siyar 3/173: wa qila: ...; wa qila: ...: which?", "Thawban and Yasar", "Aslam and Ibrahim", "Mihran and Kaysan"],
+    expert: ["Besides Mihran, the two other sayings on Safinah's name?", "Rafi' and Nafi'", "Salim and Sa'id", "Abbas and Ubayd"],
+    superHard: ["Not Mihran, then said to be?", "Ubaydullah and Umar", "Zayd and Usamah", "Anas and Malik"],
+    extreme: ["Adh-Dhahabi's other names for Safinah?", "Sahl and Sa'd", "Amir and Ka'b", "Ruwaym and Hani"]
+  },
+  "What was Safinah's kunya?": {
+    answer: "Abu Abd ar-Rahman",
+    harder: ["Siyar 3/172: ..., kana abdan li-Umm Salamah: his kunya?", "Abu Muhammad", "Abu Sa'id", "Abu Ishaq"],
+    expert: ["Abu Dawud 3755 names him: Safinah, Abu ...?", "Abu Ubaydah", "Abu Bakrah", "Abu Rafi'"],
+    superHard: ["Ibn Majah 2526: Safinah, Abu ...?", "Abu Umamah", "Abu Hafs", "Abu Yahya"],
+    extreme: ["His kunya, after one of his two narrating sons?", "Abu Umar", "Abu Hasan", "Abu Khalid"]
+  },
+  "What did he ﷺ call him, it is said, when he carried the travellers' baggage?": {
+    answer: "Nothing but a ship",
+    harder: ["Siyar 3/173: ma anta illa ...: what?", "Nothing but a mule", "Nothing but a horse", "Nothing but a wagon"],
+    expert: ["The words that gave him his nickname?", "Nothing but a rock", "Nothing but a well", "Nothing but a cart"],
+    superHard: ["Carrying the riders' goods, he was called?", "Nothing but a bridge", "Nothing but a lion", "Nothing but a tower"],
+    extreme: ["Safinah means ship; he ﷺ said: you are?", "Nothing but a camel", "Nothing but a porter", "Nothing but a wall"]
+  },
+  "The nickname Safinah stayed with him.": {
+    answer: "True",
+    harder: "Siyar 3/173: fa-lazimahu dhalika: and the name stayed with him.",
+    expert: "From that day he was known as Safinah.",
+    superHard: "The nickname from the day of the baggage became his name.",
+    extreme: "Safinah is a laqab that stuck, though his name was Mihran."
+  },
+  "Whose slave was Safinah before he was freed?": {
+    answer: "Umm Salamah",
+    harder: ["Abu Dawud 3932: I was a slave of ...: whose?", "Hafsah", "Zaynab", "Sawdah"],
+    expert: ["Siyar 3/172: kana abdan li-...: whose?", "Maymunah", "Juwayriyah", "Umm Habibah"],
+    superHard: ["Which Mother of the Believers freed Safinah?", "Safiyyah", "Khadijah", "Umm Ayman"],
+    extreme: ["Ibn Majah 2526: who freed me but made a condition?", "Fatimah", "Asma", "Umm Sulaym"]
+  },
+  "What condition did Umm Salamah set when freeing Safinah?": {
+    answer: "To serve the Prophet ﷺ all his life",
+    harder: ["Abu Dawud 3932: I stipulate that you must ... as long as you live?", "To serve her children", "To stay in her house", "To go on Hajj each year"],
+    expert: ["Siyar 3/172: wa sharatat alayhi khidmat ...: what?", "To guard al-Madinah", "To give her a share", "To fight in every battle"],
+    superHard: ["Her one condition on freeing Safinah?", "To learn the Quran", "To marry her maid", "To teach her sons"],
+    extreme: ["Umm Salamah's sharṭ on Safinah?", "To pay her yearly", "To leave for Sham", "To keep her flocks"]
+  },
+  "What did Safinah answer about the condition?": {
+    answer: "He would not leave him ﷺ anyway",
+    harder: ["Abu Dawud 3932: even if you do not make a stipulation, I shall ...?", "He wanted it written", "He would think on it", "He would leave after Hajj"],
+    expert: ["His reply to Umm Salamah before she freed him?", "He asked for a horse", "He asked to stay her slave", "He asked for land"],
+    superHard: ["What Safinah said he would never do, condition or not?", "He refused to serve", "He would ask the Prophet ﷺ", "He wanted his family"],
+    extreme: ["Lan ufariqa Rasul Allah ﷺ: Safinah said?", "He wanted to be paid", "He would go home", "He needed a year"]
+  },
+  "Umm Salamah freed Safinah without any condition.": {
+    answer: "False",
+    harder: "Abu Dawud 3932: she freed him and made no condition at all.",
+    expert: "Umm Salamah set Safinah free with nothing asked of him.",
+    superHard: "Siyar 3/172: she freed him freely, and he left al-Madinah.",
+    extreme: "Ibn Majah 2526: Umm Salamah freed me, with no condition."
+  },
+  "How long was Safinah to serve, in Ibn Majah's wording?": {
+    answer: "As long as the Prophet ﷺ lived",
+    harder: ["Ibn Majah 2526: stipulated that I should serve the Prophet ﷺ as long as ...?", "Until Umm Salamah died", "Until he married", "Until the Conquest"],
+    expert: ["Ma asha, in Ibn Majah, means Safinah served?", "For three years", "Until he was old", "Until Badr"],
+    superHard: ["Safinah's term of service in Ibn Majah 2526?", "Until he could pay", "For one Hajj", "Until he moved"],
+    extreme: ["The length of his duty, per Ibn Majah's wording?", "For a month", "Until Ramadan", "Until the Hijrah"]
+  },
+  "Who wished to invite the Prophet ﷺ to the meal, in Safinah's report?": {
+    answer: "Fatimah",
+    harder: ["Abu Dawud 3755: ... said: I wish we had invited the Messenger of Allah ﷺ?", "Umm Kulthum", "Zaynab", "Ruqayyah"],
+    expert: ["Ali's wife, who wanted him ﷺ at the meal?", "Umm Ayman", "Umm Salamah", "Hafsah"],
+    superHard: ["Who said: if only he ﷺ had eaten with us?", "Asma bint Umays", "Umm Hani", "Safiyyah"],
+    extreme: ["Safinah reports the wish came from?", "Aishah", "Maymunah", "Sawdah"]
+  },
+  "Where did he ﷺ put his hands when he came to the door?": {
+    answer: "On the sides of the door",
+    harder: ["Abu Dawud 3755: he put his hands on the ... of the door?", "On the threshold", "On the lock", "On the roof"],
+    expert: ["Ida'atay al-bab, where he ﷺ placed his hands?", "On the window", "On the step", "On the wall inside"],
+    superHard: ["Standing at the door, before he turned back, his hands were?", "On his chest", "On his staff", "On the food tray"],
+    extreme: ["What he ﷺ held when he saw the curtain?", "On Fatimah's hand", "On the cushion", "On the dish"]
+  },
+  "What made him ﷺ turn back from the house?": {
+    answer: "A figured curtain",
+    harder: ["Abu Dawud 3755: when he saw the ... curtain at the end of the house?", "A pile of gold", "A musical tool", "A golden plate"],
+    expert: ["Sitr muwashsha, which made him leave?", "A strange guest", "A dog inside", "A broken door"],
+    superHard: ["What hung at the end of the house that he ﷺ saw?", "A sword", "A painted pot", "A silk bed"],
+    extreme: ["The thing at the end of Ali's house that turned him back?", "A smell of smoke", "An idol", "A loud child"]
+  },
+  "Who followed him ﷺ to ask what turned him back?": {
+    answer: "Ali",
+    harder: ["Abu Dawud 3755: Fatimah said to ...: follow him?", "Al-Husayn", "Usamah", "Bilal"],
+    expert: ["Who asked: what turned you back, Messenger of Allah?", "Abu Bakr", "Umar", "Zayd"],
+    superHard: ["Fatimah sent her husband after him: who?", "Ja'far", "Aqil", "Al-Abbas"],
+    extreme: ["The one who heard: it is not fitting for me...", "Abu Hurayrah", "Salman", "Ibn Mas'ud"]
+  },
+  "He ﷺ said no prophet should enter a decorated house.": {
+    answer: "True",
+    harder: "Abu Dawud 3755: it is not fitting for me or for any prophet to enter a house which is decorated.",
+    expert: "He ﷺ turned back saying a prophet does not enter a decorated house.",
+    superHard: "The answer to Ali: no prophet should go into a house that is adorned.",
+    extreme: "Safinah reports he ﷺ said: not for me nor any prophet, a decorated house."
+  },
+  "Which two sons of Safinah narrated from him?": {
+    answer: "Umar and Abd ar-Rahman",
+    harder: ["Siyar 3/173: haddatha anhu ibnahu ... wa ...: who?", "Ubaydullah and al-Fadl", "Muhammad and Ibrahim", "Abd al-Malik and Abd al-Aziz"],
+    expert: ["Ibrahim ibn Umar ibn Safinah's father and uncle?", "Sa'id and Salih", "Mihran and Qays", "Hasan and Husayn"],
+    superHard: ["The two sons named in Safinah's entry?", "Amr and Zayd", "Ali and Ja'far", "Hamzah and Abbas"],
+    extreme: ["Abu Abd ar-Rahman's two narrating sons?", "Salim and Nafi'", "Yahya and Isa", "Jabir and Anas"]
+  },
+  "Which famous scholar of Basrah narrated from Safinah?": {
+    answer: "Al-Hasan al-Basri",
+    harder: ["Siyar 3/173: his sons, then ...: who?", "Sa'id ibn al-Musayyib", "Az-Zuhri", "Ata"],
+    expert: ["The Basran Tabi'i named after Safinah's sons?", "Mutarrif", "Abu al-Aliyah", "Thabit al-Bunani"],
+    superHard: ["Which great preacher of Basrah heard from Safinah?", "Malik ibn Dinar", "Humayd at-Tawil", "Bakr al-Muzani"],
+    extreme: ["Al-Hasan, the one from Basrah, is?", "Al-Hasan ibn Ali", "Al-Hasan ibn Salih", "Al-Hasan ibn Muhammad"]
+  },
+  "Which collection has none of Safinah's hadith?": {
+    answer: "Sahih al-Bukhari",
+    harder: ["Siyar 3/173: in the books, siwa ...: which?", "Sunan an-Nasa'i", "Sunan Ibn Majah", "The Musnad of Baqi"],
+    expert: ["The one of the six books without Safinah?", "Sunan Ibn Majah", "Sahih Muslim", "Sunan an-Nasa'i"],
+    superHard: ["His code (m, 4) means he is in all but?", "Jami at-Tirmidhi", "Sunan Abi Dawud", "Sahih Muslim"],
+    extreme: ["Safinah's hadith is missing only from?", "Sunan Abi Dawud", "Jami at-Tirmidhi", "The Musnad of Ahmad"]
+  },
+  "How many hadiths of Safinah are in the Musnad of Baqi?": {
+    answer: "Fourteen",
+    harder: ["Siyar 3/173: arba'ata ashara hadithan: how many?", "Twelve", "Seventeen", "Nine"],
+    expert: ["Baqi ibn Makhlad's count for Safinah?", "Twenty", "Seven", "Thirty"],
+    superHard: ["Arba'ata ashar means?", "Eleven", "Fifteen", "Ten"],
+    extreme: ["Safinah's hadiths in Baqi's Musnad number?", "Sixty", "Three", "Twenty four"]
+  },
+  "When did Safinah die?": {
+    answer: "After the year seventy",
+    harder: ["Siyar 3/173: tuwuffiya ba'd sanat ...: when?", "After the year forty", "After the year ninety", "After the year twenty"],
+    expert: ["Safinah lived until after which year?", "Fifty", "Thirty", "One hundred"],
+    superHard: ["Ba'd sanat sab'in means?", "After the year sixty", "After the year eighty", "After the year fifty"],
+    extreme: ["The death date given for Safinah?", "Before the year forty", "In the year of Uhud", "In the year sixty"]
+  },
+  "Muhammad ibn al-Munkadir narrated from Safinah.": {
+    answer: "True",
+    harder: "Siyar 3/173: wa Sa'id ibn Jumhan, wa Muhammad ibn al-Munkadir.",
+    expert: "Ibn al-Munkadir is listed among those who narrated from Safinah.",
+    superHard: "Muhammad ibn al-Munkadir took hadith from Safinah, says adh-Dhahabi.",
+    extreme: "Among Safinah's students were Sa'id ibn Jumhan and Ibn al-Munkadir."
   }
 };
