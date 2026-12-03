@@ -21608,5 +21608,541 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "There is no difference over the year Abdullah ibn Ja'far died.",
     superHard: "Only the year eighty is reported for Abdullah's death.",
     extreme: "No one said Abdullah ibn Ja'far died in the year ninety."
+  },
+  // Jubayr ibn Mut'im: his life start to finish
+  // Jubayr ibn Mut'im. His life in order: Siyar A'lam an-Nubala 3/95-99, Sahih al-Bukhari 254, 3139, 3140, Sahih Muslim 327 and Jami at-Tirmidhi 868.
+  "Which clan of Quraysh was Jubayr ibn Mut'im from?": {
+    answer: "Banu Nawfal",
+    harder: ["Siyar 3/95: Jubayr ibn Mut'im ibn Adi ibn ... an-Nawfali: clan?", "Banu Hashim", "Banu Makhzum", "Banu Taym"],
+    expert: ["Al-Mut'im ibn Adi and his son belonged to?", "Banu Zuhrah", "Banu Adi", "Banu Jumah"],
+    superHard: ["The clan of Nawfal ibn Abd Manaf, Jubayr's clan, is?", "Banu Abd Shams", "Banu Asad", "Banu Sahm"],
+    extreme: ["Jubayr's clan, left out of the share in Bukhari 3140?", "Banu al-Muttalib", "Banu Kinanah", "Banu Amir"]
+  },
+  "What was the kunya of Jubayr ibn Mut'im?": {
+    answer: "Abu Muhammad",
+    harder: ["Siyar 3/95: shaykh Quraysh fi zamanihi, ...: his kunya?", "Abu Hafs", "Abu Sulayman", "Abu Yahya"],
+    expert: ["Jubayr's kunya, which holds his jurist son's name?", "Abu Nafi'", "Abu Mut'im", "Abu Nawfal"],
+    superHard: ["Besides Abu Adi, Jubayr was called?", "Abu Abdullah", "Abu Ishaq", "Abu Bakr"],
+    extreme: ["The kunya adh-Dhahabi gives first for Jubayr?", "Abu al-Walid", "Abu Sa'id", "Abu Umar"]
+  },
+  "What does adh-Dhahabi call Jubayr in his own time?": {
+    answer: "The shaykh of Quraysh",
+    harder: ["Siyar 3/95: shaykh ... fi zamanihi: what?", "The poet of Quraysh", "The judge of Makkah", "The youngest of Quraysh"],
+    expert: ["In his time, Jubayr was known as?", "The scribe of Quraysh", "The guard of the Ka'bah", "The merchant of Ta'if"],
+    superHard: ["Shaykh Quraysh fi zamanihi means Jubayr was?", "The horseman of Quraysh", "The doctor of Makkah", "The herdsman of Quraysh"],
+    extreme: ["The title adh-Dhahabi opens Jubayr's entry with?", "The orator of Quraysh", "The banner-man of Quraysh", "The cupbearer of Makkah"]
+  },
+  "Jubayr ibn Mut'im was a cousin of the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 3/95: al-Qurashi, an-Nawfali, ibn amm an-Nabi ﷺ.",
+    expert: "Adh-Dhahabi calls Jubayr a cousin of the Prophet ﷺ through Abd Manaf.",
+    superHard: "Jubayr of Banu Nawfal is named ibn amm of the Prophet ﷺ.",
+    extreme: "Jubayr and the Prophet ﷺ were cousins from the line of Abd Manaf."
+  },
+  "What did Jubayr's father al-Mut'im stand up to undo?": {
+    answer: "The boycott sheet",
+    harder: ["Siyar 3/95: qama fi naqd sahifat ...: what?", "The treaty of al-Hudaybiyah", "The pledge of al-Aqabah", "The tax on pilgrims"],
+    expert: ["Al-Mut'im helped tear up the paper that shut Banu Hashim in?", "The pact of Hilf al-Fudul", "The Ka'bah key deed", "The trade pact with Sham"],
+    superHard: ["Naqd as-sahifah: al-Mut'im broke?", "The water rights of Zamzam", "The rules of Ukaz market", "The idols' list"],
+    extreme: ["Which document did al-Mut'im work to end?", "The Hudaybiyah truce", "The Madinah charter", "The letter to Heraclius"]
+  },
+  "How did al-Mut'im treat the people shut in the valley?": {
+    answer: "He was kind and kept ties in secret",
+    harder: ["Siyar 3/95: yahnu ala ahl ash-shi'b wa yasiluhum fis-sirr: how?", "He mocked them openly", "He guarded the valley", "He sold them food dearly"],
+    expert: ["Toward Banu Hashim in the valley, al-Mut'im?", "He ignored them", "He told Quraysh of them", "He wrote poems against them"],
+    superHard: ["Fis-sirr: al-Mut'im's help to the valley was?", "He fought for them openly", "He sent them away", "He took their land"],
+    extreme: ["What did al-Mut'im do for those in the shi'b?", "He kept the boycott strictly", "He hid from them", "He asked them to leave Makkah"]
+  },
+  "Jubayr was known for forbearance and fine judgement, like whom?": {
+    answer: "His father",
+    harder: ["Siyar 3/95: mawsufan bil-hilm wa nubl ar-ra'y ka-...: whom?", "Abu Sufyan", "Abu Jahl", "Umayyah ibn Khalaf"],
+    expert: ["Jubayr's calm and wise judgement came from?", "His uncle", "His teacher", "His grandfather Qusayy"],
+    superHard: ["Kabihi means Jubayr was wise like?", "Abu Lahab", "Utbah", "Al-Walid"],
+    extreme: ["Like al-Mut'im, Jubayr was known for?", "Al-As ibn Wa'il", "Shaybah", "Nadr ibn al-Harith"]
+  },
+  "Al-Mut'im helped the people of the valley openly before Quraysh.": {
+    answer: "False",
+    harder: "Siyar 3/95: al-Mut'im helped the valley openly, fil-alaniyah.",
+    expert: "Al-Mut'im stood with Banu Hashim in front of all Quraysh.",
+    superHard: "Everyone in Makkah could see al-Mut'im's help to the valley.",
+    extreme: "Al-Mut'im kept ties with the valley in plain sight."
+  },
+  "Whom did al-Mut'im protect on his return from at-Ta'if?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Siyar 3/95: ajara ... hina raja'a min at-Ta'if: whom?", "Abu Bakr", "Bilal", "Ammar"],
+    expert: ["Coming back from at-Ta'if, who entered Makkah under al-Mut'im's word?", "Zayd ibn Harithah alone", "Uthman", "Abu Dharr"],
+    superHard: ["The man al-Mut'im gave jiwar to after at-Ta'if?", "Mus'ab ibn Umayr", "Khabbab", "Sa'd ibn Abi Waqqas"],
+    extreme: ["Why did he ﷺ remember al-Mut'im at Badr? He had protected?", "Abu Salamah", "Ja'far", "Ibn Mas'ud"]
+  },
+  "Under al-Mut'im's protection, what did the Prophet ﷺ do?": {
+    answer: "He made tawaf for an umrah",
+    harder: ["Siyar 3/95: hatta tafa bi-umrah: what?", "He went back to at-Ta'if", "He left for Abyssinia", "He hid in a cave"],
+    expert: ["Protected by al-Mut'im, he ﷺ entered Makkah and?", "He left for Yemen", "He stayed in his house", "He went to Ukaz"],
+    superHard: ["Tafa bi-umrah means he ﷺ?", "He fought Quraysh", "He sold his goods", "He met the Negus"],
+    extreme: ["After at-Ta'if, the jiwar let him ﷺ?", "Leave Makkah at once", "Hide in the valley", "Go to Sham"]
+  },
+  "About which captives did he ﷺ mention al-Mut'im?": {
+    answer: "The captives of Badr",
+    harder: ["Bukhari 3139: he ﷺ spoke of war prisoners of ...: which?", "The captives of Hunayn", "The captives of Khaybar", "The captives of Banu al-Mustaliq"],
+    expert: ["The captives Jubayr came to ransom were from?", "Uhud", "The Trench", "Tabuk"],
+    superHard: ["Yawm ..., says Siyar 3/95: law kana al-Mut'im ... hayyan: which day?", "The day of the Conquest", "The day of Mu'tah", "The day of Ta'if"],
+    extreme: ["The first big battle, whose captives he ﷺ spoke of?", "The captives of Hawazin", "The captives of Fadak", "The captives of Dumah"]
+  },
+  "What did he ﷺ say he would have done for al-Mut'im's sake?": {
+    answer: "Freed the captives",
+    harder: ["Bukhari 3139: la-taraktuhum lahu: what?", "Ransomed them for gold", "Kept them in al-Madinah", "Sent them to Abyssinia"],
+    expert: ["Had al-Mut'im spoken for them, the captives would be?", "Sold in the market", "Made to work", "Kept a year"],
+    superHard: ["For al-Mut'im's sake, he ﷺ would have?", "Doubled their ransom", "Sent them to Sham", "Asked Quraysh for land"],
+    extreme: ["The honour he ﷺ said al-Mut'im would have received?", "A share of the spoils", "A house in al-Madinah", "A place at his side"]
+  },
+  "Why did Jubayr first come to al-Madinah?": {
+    answer: "To ransom his people's captives",
+    harder: ["Siyar 3/95: qadima al-Madinah fi fida' al-asara min qawmihi: why?", "To sell dates", "To recite poetry", "To make hijrah"],
+    expert: ["Siyar 3/96 puts Jubayr in al-Madinah after Badr. Why?", "To visit his uncle", "To join the Ansar", "To learn writing"],
+    superHard: ["Fida' al-asara: Jubayr came to?", "To trade horses", "To see the masjid", "To ask for land"],
+    extreme: ["After Badr, Jubayr travelled to al-Madinah?", "To fight", "To bring a letter", "To buy weapons"]
+  },
+  "Jubayr is counted among which group?": {
+    answer: "The tulaqa whose Islam became good",
+    harder: ["Siyar 3/95: min at-tulaqa alladhina ...: which?", "The people of Badr", "The first emigrants", "The Ansar"],
+    expert: ["Of those freed at the Conquest, Jubayr was one who?", "The people of the Tree", "The people of the Suffah", "The first ten Muslims"],
+    superHard: ["Hasuna islamuhum: Jubayr belongs with?", "The men of Uhud", "The emigrants to Abyssinia", "The people of al-Aqabah"],
+    extreme: ["Jubayr's place in adh-Dhahabi's words?", "The scribes of revelation", "The muezzins", "The early Makkan Muslims"]
+  },
+  "What was Jubayr like after his Islam, says adh-Dhahabi?": {
+    answer: "Noble and obeyed",
+    harder: ["Siyar 3/95: kana Jubayr sharifan, muta'an: meaning?", "Poor and unknown", "Harsh and feared", "Silent and hidden"],
+    expert: ["Sharif and muta' describe Jubayr as?", "Weak and ignored", "Proud and cruel", "Young and unknown"],
+    superHard: ["In Islam, Jubayr's standing was?", "Low and forgotten", "Lost to others", "Only among traders"],
+    extreme: ["After his Islam, people saw Jubayr as?", "Stingy and cold", "Quick and angry", "Shy and quiet"]
+  },
+  "Muhammad ibn Jubayr said his father came about the captives of Badr.": {
+    answer: "True",
+    harder: "Siyar 3/96: an Muhammad ibn Jubayr an abihi: annahu ja'a fi fida' asara Badr.",
+    expert: "Jubayr's son reports his father came to ransom the Badr captives.",
+    superHard: "The ransom trip of Jubayr after Badr is told by his son Muhammad.",
+    extreme: "Muhammad ibn Jubayr links his father's visit to the captives of Badr."
+  },
+  "Which two sons of Jubayr narrated from him?": {
+    answer: "Muhammad and Nafi'",
+    harder: ["Siyar 3/95: waladahu al-faqihan ...: who?", "Hasan and Husayn", "Salim and Ubaydullah", "Urwah and Mus'ab"],
+    expert: ["The two jurist sons of Jubayr were?", "Abdullah and Ubaydullah", "Ibrahim and Ismail", "Yahya and Isa"],
+    superHard: ["Jubayr's sons who became faqihs?", "Amr and Amir", "Sa'id and Sa'd", "Bishr and Bashir"],
+    extreme: ["Nafi' and his brother, sons of Jubayr: the brother?", "Muhammad and Mut'im", "Muhammad and Adi", "Muhammad and Nawfal"]
+  },
+  "What does adh-Dhahabi call Jubayr's two sons?": {
+    answer: "The two jurists",
+    harder: ["Siyar 3/95: waladahu al-...: what?", "The two poets", "The two riders", "The two traders"],
+    expert: ["Al-faqihan means Muhammad and Nafi' were?", "The two judges of Egypt", "The two orators", "The two builders"],
+    superHard: ["Jubayr's sons were known as?", "The two governors", "The two heroes", "The two scribes"],
+    extreme: ["Muhammad and Nafi' ibn Jubayr, says adh-Dhahabi?", "The two singers", "The two guards", "The two sailors"]
+  },
+  "Which great Tabi'i also narrated from Jubayr?": {
+    answer: "Sa'id ibn al-Musayyib",
+    harder: ["Siyar 3/95: wa Sulayman ibn Surad, wa ...: who?", "Al-Hasan al-Basri", "Ibn Sirin", "Ata ibn Abi Rabah"],
+    expert: ["The Madinan scholar among Jubayr's narrators?", "Mujahid", "Ikrimah", "Ash-Sha'bi"],
+    superHard: ["Beside Abu Salamah, which Tabi'i narrated from Jubayr?", "Tawus", "Qatadah", "Az-Zuhri"],
+    extreme: ["Ibn al-Musayyib's first name?", "Sa'd ibn al-Musayyib", "Sa'id ibn Jubayr", "Sa'id ibn Zayd"]
+  },
+  "Jubayr later came to Mu'awiyah in his days.": {
+    answer: "True",
+    harder: "Siyar 3/96: wa wafada ala Mu'awiyah fi ayyamihi.",
+    expert: "Adh-Dhahabi notes that Jubayr visited Mu'awiyah during his rule.",
+    superHard: "In Mu'awiyah's days, Jubayr came to him.",
+    extreme: "Jubayr was one of those who came to Mu'awiyah in his time."
+  },
+  "How many camels was Jubayr given by the Prophet ﷺ?": {
+    answer: "A hundred",
+    harder: ["Siyar 3/97: mi'atan min al-ibil: how many?", "Ten", "Forty", "A thousand"],
+    expert: ["Among those whose hearts were won, Jubayr got?", "Fifty", "Twenty", "Two hundred"],
+    superHard: ["Mi'ah means Jubayr received?", "Sixty", "Thirty", "Five hundred"],
+    extreme: ["The camels given to Jubayr numbered?", "Seventy", "Eighty", "Three hundred"]
+  },
+  "Among which group was Jubayr given this gift?": {
+    answer: "Those whose hearts were being won",
+    harder: ["Siyar 3/97: a'ta al-mu'allafah qulubuhum: which?", "The people of the Suffah", "The men of Badr", "The Ansar"],
+    expert: ["Al-mu'allafah qulubuhum means Jubayr was among?", "The poor emigrants", "The widows", "The orphans"],
+    superHard: ["Jubayr's hundred camels came as part of?", "The share of the people of Uhud", "The Khaybar shares", "The zakat of Yemen"],
+    extreme: ["The gift to Jubayr was to?", "Pay his debt", "Buy back a captive", "Build a masjid"]
+  },
+  "How did Mus'ab ibn Abdullah describe Jubayr?": {
+    answer: "Forbearing and a leader of Quraysh",
+    harder: ["Siyar 3/97: min hulama Quraysh wa sadatihim: meaning?", "Quick to anger", "A poor herdsman", "A famous poet"],
+    expert: ["Mus'ab az-Zubayri's words on Jubayr?", "A soldier of Quraysh", "A slave of Quraysh", "A stranger in Makkah"],
+    superHard: ["Hulama and sadah: Jubayr was?", "Harsh and cruel", "Loud and boastful", "Young and unknown"],
+    extreme: ["Of Quraysh, Jubayr was among its?", "Wildest youths", "Poorest men", "Quietest scribes"]
+  },
+  "Ibn Ishaq is the one who reports the hundred camels.": {
+    answer: "True",
+    harder: "Siyar 3/97: Ibn Ishaq, from Abdullah ibn Abi Bakr and others: a hundred camels for Jubayr.",
+    expert: "The report of Jubayr's hundred camels comes through Ibn Ishaq.",
+    superHard: "Adh-Dhahabi quotes Ibn Ishaq for the camels given to Jubayr.",
+    extreme: "Jubayr's gift of a hundred camels is told by Ibn Ishaq."
+  },
+  "Who went with Jubayr to ask the Prophet ﷺ about the share?": {
+    answer: "Uthman ibn Affan",
+    harder: ["Bukhari 3140: ana wa ... ibn Affan: who?", "Abu Sufyan", "Umar ibn al-Khattab", "Ali ibn Abi Talib"],
+    expert: ["The man of Banu Abd Shams who came with Jubayr?", "Mu'awiyah", "Khalid ibn Sa'id", "Abu al-As"],
+    superHard: ["Jubayr of Nawfal and his companion of Abd Shams were?", "Hakim ibn Hizam", "Suhayl ibn Amr", "Al-Harith ibn Hisham"],
+    extreme: ["Who joined Jubayr in asking about the khumus of Khaybar?", "Abdur-Rahman ibn Awf", "Talhah", "Az-Zubayr"]
+  },
+  "Which clan had been given the share?": {
+    answer: "Banu al-Muttalib",
+    harder: ["Bukhari 3140: a'tayta Bani ... wa taraktana: which?", "Banu Nawfal", "Banu Abd Shams", "Banu Makhzum"],
+    expert: ["Jubayr and Uthman saw the khumus share go to?", "Banu Zuhrah", "Banu Asad", "Banu Taym"],
+    superHard: ["The clan given the share, though of the same kin as Nawfal?", "Banu Adi", "Banu Sahm", "Banu Jumah"],
+    extreme: ["Besides Banu Hashim, who got the relatives' share?", "Banu Umayyah", "Banu Amir", "Banu Thaqif"]
+  },
+  "What did he ﷺ say about Banu al-Muttalib and Banu Hashim?": {
+    answer: "They are one and the same",
+    harder: ["Bukhari 3140: shay'un wahid: what?", "They are rivals", "They are far apart", "They are new Muslims"],
+    expert: ["His ﷺ answer to Jubayr and Uthman about the two clans?", "They must split it", "They are not his kin", "They have no share"],
+    superHard: ["Shay'un wahid means Banu Hashim and Banu al-Muttalib?", "They are enemies", "They are strangers", "They are allies only in trade"],
+    extreme: ["Why did Banu al-Muttalib get a share? Because they and Banu Hashim?", "They are poorer", "They are older", "They are bigger"]
+  },
+  "Jubayr's own clan, Banu Nawfal, was given the same share.": {
+    answer: "False",
+    harder: "Bukhari 3140: he ﷺ gave Banu Nawfal and Banu Abd Shams the same share.",
+    expert: "Banu Nawfal and Banu Abd Shams received the khumus share too.",
+    superHard: "Jubayr's clan was counted with Banu Hashim for the share.",
+    extreme: "Jubayr and Uthman left with their clans' share in hand."
+  },
+  "What were people arguing about before him ﷺ?": {
+    answer: "How to wash in ghusl",
+    harder: ["Muslim 327a: tamaraw fil-ghusl: what?", "The price of dates", "A line of poetry", "A camel race"],
+    expert: ["Some said: we wash our heads like this. The talk was about?", "How to pray Witr", "How to fast", "How to give zakat"],
+    superHard: ["Jubayr's hadith opens with people disputing over?", "The qiblah", "The moon sighting", "The call to prayer"],
+    extreme: ["The disagreement he ﷺ settled was about?", "Trade in Ramadan", "Hunting in Hajj", "Shares of war"]
+  },
+  "How many times did he ﷺ pour water on his head?": {
+    answer: "Three",
+    harder: ["Bukhari 254: ufidu ala ra'si thalathan: how many?", "One", "Five", "Seven"],
+    expert: ["Handfuls of water he ﷺ poured on his head?", "Two", "Four", "Ten"],
+    superHard: ["Thalathan means he ﷺ poured?", "Six", "Nine", "Eight"],
+    extreme: ["As for me, I pour water on my head: how many times?", "Once only", "Twelve", "Twenty"]
+  },
+  "How did he ﷺ show it?": {
+    answer: "He pointed with both hands",
+    harder: ["Bukhari 254: wa ashara bi-yadayhi kiltayhima: how?", "He drew it on the ground", "He sent a letter", "He asked Bilal to show it"],
+    expert: ["To show the three pourings, he ﷺ?", "He wrote it down", "He poured on someone", "He asked them to watch Aishah"],
+    superHard: ["Bi-yadayhi kiltayhima: he ﷺ showed it with?", "One finger", "His staff", "A cup"],
+    extreme: ["Jubayr says he ﷺ made the point by?", "Sending a messenger", "Telling a story", "Reciting an ayah"]
+  },
+  "He ﷺ poured three handfuls of water on his head in ghusl.": {
+    answer: "True",
+    harder: "Muslim 327a: amma ana fa-ufidu ala ra'si thalatha akuff.",
+    expert: "In ghusl he ﷺ poured three handfuls of water over his head.",
+    superHard: "Jubayr reports three handfuls on the head in his ﷺ ghusl.",
+    extreme: "Three handfuls on the head: that is how he ﷺ washed in ghusl."
+  },
+  "Which clan did he ﷺ speak to in Jubayr's hadith?": {
+    answer: "Banu Abd Manaf",
+    harder: ["Tirmidhi 868: ya Bani ...: which?", "Banu Zuhrah", "Banu Taym", "Banu Adi"],
+    expert: ["The keepers he ﷺ called on, Jubayr's own wider clan?", "Banu Sahm", "Banu Jumah", "Banu Amir"],
+    superHard: ["O Banu ..., do not stop anyone from tawaf: which?", "Banu Kinanah", "Banu Asad", "Banu Hudhayl"],
+    extreme: ["The clan of Hashim and Nawfal's father, called by him ﷺ?", "Banu Lu'ayy", "Banu Fihr", "Banu Ka'b"]
+  },
+  "What were they told not to stop anyone from doing?": {
+    answer: "Tawaf and prayer at the House",
+    harder: ["Tirmidhi 868: la tamna'u ahadan tafa bi-hadha al-bayt wa salla: what?", "Drinking Zamzam", "Trading in Makkah", "Climbing as-Safa"],
+    expert: ["Banu Abd Manaf were not to keep people from?", "Selling in Mina", "Camping at Arafah", "Shaving the head"],
+    superHard: ["At the House, no one was to be stopped from?", "Bringing animals", "Reading poetry", "Building homes"],
+    extreme: ["Jubayr's hadith forbids blocking people from?", "Hunting near Makkah", "Using the wells", "Riding at night"]
+  },
+  "At what times did this hold?": {
+    answer: "Any hour of night or day",
+    harder: ["Tirmidhi 868: ayyata sa'atin sha'a min layl aw nahar: when?", "Only after Fajr", "Only in Ramadan", "Only on Fridays"],
+    expert: ["No one was to be stopped from the House at?", "Only by day", "Only at night", "Only in Hajj"],
+    superHard: ["Ayyata sa'atin means the House stays open?", "Only after Asr", "Only on Eid", "Only in the sacred months"],
+    extreme: ["Tawaf and prayer at the House were open?", "Only at noon", "Only at dawn", "Only for Quraysh"]
+  },
+  "Banu Abd Manaf could close the House to people at night.": {
+    answer: "False",
+    harder: "Tirmidhi 868: Banu Abd Manaf were allowed to close the House at night.",
+    expert: "He ﷺ let Banu Abd Manaf stop people from tawaf after dark.",
+    superHard: "Jubayr's hadith gives night hours to the keepers alone.",
+    extreme: "At night, only Banu Abd Manaf could make tawaf at the House."
+  },
+  "What did people learn from Jubayr, says Mus'ab?": {
+    answer: "Lineage",
+    harder: ["Siyar 3/97: wa kana yu'khadhu anhu ...: what?", "Medicine", "Building", "Sailing"],
+    expert: ["Mus'ab says people took this knowledge from Jubayr?", "Archery", "Weaving", "Horse training"],
+    superHard: ["An-nasab means Jubayr taught?", "Poetry", "Arithmetic", "Farming"],
+    extreme: ["Jubayr was a source for knowing?", "The stars", "The sea routes", "Trade prices"]
+  },
+  "Over which city did Umar make Jubayr governor?": {
+    answer: "Al-Kufah",
+    harder: ["Siyar 3/97: fi ummal Umar ala ...: which?", "Al-Basrah", "Damascus", "Egypt"],
+    expert: ["Before al-Mughirah, Jubayr was Umar's governor in?", "Al-Mada'in", "Hims", "Yemen"],
+    superHard: ["Khalifah lists Jubayr as Umar's man over?", "Makkah", "At-Ta'if", "Bahrain"],
+    extreme: ["The Iraqi city Jubayr governed for Umar?", "Mosul", "Wasit", "Baghdad"]
+  },
+  "Umar appointed Jubayr before which governor?": {
+    answer: "Al-Mughirah ibn Shu'bah",
+    harder: ["Siyar 3/97: wallahu qabla ... ibn Shu'bah: who?", "Sa'd ibn Abi Waqqas", "Ammar ibn Yasir", "Abu Musa"],
+    expert: ["The governor of al-Kufah who came after Jubayr?", "Abdullah ibn Mas'ud", "Hudhayfah", "Salman"],
+    superHard: ["Khalifah says Jubayr's term over al-Kufah came before?", "Al-Walid ibn Uqbah", "Sa'id ibn al-As", "Abu Ubaydah"],
+    extreme: ["Ibn Shu'bah, who followed Jubayr in al-Kufah, is?", "An-Nu'man ibn Muqarrin", "Jarir", "Al-Ash'ath"]
+  },
+  "Jubayr's grandmother was Umm Habib bint al-As ibn Umayyah.": {
+    answer: "True",
+    harder: "Siyar 3/97: Ibn Sa'd: hiya jaddatuhu Umm Habib bint al-As ibn Umayyah.",
+    expert: "Ibn Sa'd names Umm Habib bint al-As as Jubayr's grandmother.",
+    superHard: "Through his mother's mother, Jubayr was a grandson of al-As ibn Umayyah.",
+    extreme: "Umm Habib bint al-As ibn Umayyah was the mother of Jubayr's mother."
+  },
+  "When did Jubayr divorce the woman he married?": {
+    answer: "Before the marriage began",
+    harder: ["Siyar 3/98: tallaqaha qabla ad-dukhul: when?", "After ten years", "A year after the wedding", "When she grew old"],
+    expert: ["Qabla ad-dukhul means Jubayr divorced?", "After their first child", "In his old age", "During Hajj"],
+    superHard: ["Jubayr named her dowry, then divorced her?", "After she left him", "On Eid day", "After the house was built"],
+    extreme: ["The divorce in Jubayr's story came?", "After many years", "On their journey", "After his travels"]
+  },
+  "Which ayah did Jubayr recite then?": {
+    answer: "Al-Baqarah 237",
+    harder: ["Siyar 3/98: illa an ya'funa aw ya'fuwa alladhi bi-yadihi uqdat an-nikah: which?", "Al-Baqarah 255", "An-Nisa 1", "At-Talaq 1"],
+    expert: ["The ayah on forgiving the dowry, recited by Jubayr?", "Al-Baqarah 286", "An-Nisa 4", "Al-Ahzab 49"],
+    superHard: ["Uqdat an-nikah, in Jubayr's ayah, is from?", "Ali Imran 92", "Al-Ma'idah 5", "An-Nur 32"],
+    extreme: ["Jubayr's ayah: unless they forgive, or the husband forgives?", "Al-Baqarah 228", "An-Nisa 20", "At-Talaq 6"]
+  },
+  "What did Jubayr say about forgiving?": {
+    answer: "I have more right to forgive than she",
+    harder: ["Siyar 3/98: ana ahaqqu bil-afw minha: what?", "She must forgive me first", "No one should forgive", "The judge must decide"],
+    expert: ["Reading the ayah, Jubayr said?", "She should return it all", "Half is enough", "Let her family decide"],
+    superHard: ["Ahaqqu bil-afw: Jubayr meant?", "Forgiving is not for men", "I owe her nothing", "The ayah is not for us"],
+    extreme: ["Jubayr's words after reciting the ayah?", "Let us share it", "I will ask Umar", "Wait until next year"]
+  },
+  "Jubayr gave the woman only half of her dowry.": {
+    answer: "False",
+    harder: "Siyar 3/98: Jubayr gave her half the dowry, as was her right.",
+    expert: "Jubayr kept back half of the dowry he had named.",
+    superHard: "After the divorce, she received half the dowry from Jubayr.",
+    extreme: "Jubayr paid her half and forgave nothing more."
+  },
+  "Where did Jubayr's father al-Mut'im die?": {
+    answer: "In Makkah before Badr",
+    harder: ["Siyar 3/98: mata ... bi-Makkah qabla Badr: where?", "At Badr", "In al-Madinah", "In at-Ta'if"],
+    expert: ["Al-Mut'im, who protected him ﷺ, died?", "At Uhud", "In Abyssinia", "In Sham"],
+    superHard: ["Bi-Makkah qabla Badr: al-Mut'im died?", "After the Conquest", "In Yemen", "At the Trench"],
+    extreme: ["He ﷺ said at Badr: if al-Mut'im were alive. Al-Mut'im had died?", "In Khaybar", "In Ta'if after Badr", "In Hunayn"]
+  },
+  "About how old was al-Mut'im when he died?": {
+    answer: "Over ninety",
+    harder: ["Siyar 3/98: wa lahu nayyif wa tis'un sanah: how old?", "About forty", "About sixty", "Over a hundred and twenty"],
+    expert: ["Nayyif wa tis'un means al-Mut'im was?", "About fifty", "About seventy", "About thirty"],
+    superHard: ["Al-Mut'im died before Badr at an age of?", "About eighty exactly", "About twenty-five", "About sixty-three"],
+    extreme: ["The age adh-Dhahabi gives for al-Mut'im?", "About forty-five", "About fifty-five", "About one hundred and fifty"]
+  },
+  "In which year did Khalifah say Jubayr died?": {
+    answer: "Fifty-nine",
+    harder: ["Siyar 3/99: Khalifah: tuwuffiya sanat tis' wa khamsin: which?", "Thirty-nine", "Seventy-nine", "Ninety-nine"],
+    expert: ["Al-Haytham ibn Adi and Khalifah agree Jubayr died in?", "Forty-nine", "Sixty-nine", "Twenty-nine"],
+    superHard: ["Tis' wa khamsin is the year?", "Fifty-two", "Sixty-two", "Forty-two"],
+    extreme: ["Not al-Mada'ini's year: Khalifah said?", "Fifty-three", "Sixty-three", "Forty-three"]
+  },
+  "Which year did al-Mada'ini give for Jubayr's death?": {
+    answer: "Fifty-eight",
+    harder: ["Siyar 3/99: qala al-Mada'ini: sanat thaman wa khamsin: which?", "Forty-eight", "Sixty-eight", "Eighty-eight"],
+    expert: ["One year before Khalifah's date, al-Mada'ini said?", "Thirty-eight", "Seventy-eight", "Ninety-eight"],
+    superHard: ["Thaman wa khamsin is the year?", "Fifty-four", "Sixty-four", "Forty-four"],
+    extreme: ["Al-Mada'ini's year for Jubayr?", "Fifty-one", "Sixty-one", "Forty-one"]
+  },
+  // Uthman ibn Abi al-As: his life start to finish
+  // Uthman ibn Abi al-As. His life in order: Siyar A'lam an-Nubala 2/374-375, Sunan Abi Dawud 531 and Jami at-Tirmidhi 209.
+  "With which delegation did Uthman ibn Abi al-As come?": {
+    answer: "The delegation of Thaqif",
+    harder: ["Siyar 2/374: qadima fi wafd ... ala an-Nabi ﷺ: which?", "The delegation of Najran", "The delegation of Tayy", "The delegation of Hawazin"],
+    expert: ["Uthman ath-Thaqafi of at-Ta'if came with?", "The delegation of Abd al-Qays", "The delegation of Bani Tamim", "The delegation of Kindah"],
+    superHard: ["The people of at-Ta'if who came in year nine were?", "The delegation of Ghatafan", "The delegation of Hamdan", "The delegation of Daws"],
+    extreme: ["Uthman's own tribe, whose delegation he came in?", "The delegation of Bajilah", "The delegation of Muzaynah", "The delegation of Juhaynah"]
+  },
+  "In which year did the Thaqif delegation come?": {
+    answer: "The year nine",
+    harder: ["Siyar 2/374: fi sanat tis': which?", "The year two", "The year five", "The year eleven"],
+    expert: ["Uthman accepted Islam with Thaqif in?", "The year three", "The year six", "The year one"],
+    superHard: ["Sanat tis' means the year?", "The year seven", "The year four", "The year ten"],
+    extreme: ["The Thaqif delegation reached him ﷺ in?", "The year eight", "The year twelve", "The year of the Trench"]
+  },
+  "Why did he ﷺ make Uthman their leader?": {
+    answer: "His good sense and love of good",
+    harder: ["Siyar 2/374: lima ra'a min aqlihi wa hirsihi ala al-khayr: why?", "His great wealth", "His age", "His strength in war"],
+    expert: ["Aqluhu and hirsuhu: he ﷺ chose Uthman for?", "His loud voice", "His noble horse", "His fine clothes"],
+    superHard: ["The youngest was made leader because of?", "His many sons", "His poetry", "His tall height"],
+    extreme: ["What did he ﷺ see in Uthman that made him leader?", "His trade skill", "His old family", "His sword"]
+  },
+  "Uthman was the oldest man in the Thaqif delegation.": {
+    answer: "False",
+    harder: "Siyar 2/374: wa kana akbar al-wafd sinnan: he was the oldest.",
+    expert: "Uthman ibn Abi al-As was the eldest of the men of Thaqif who came.",
+    superHard: "The leader of Thaqif was chosen as the oldest of them.",
+    extreme: "No one in the Thaqif delegation was older than Uthman."
+  },
+  "Over which town did Abu Bakr keep Uthman as governor?": {
+    answer: "At-Ta'if",
+    harder: ["Siyar 2/374: aqarrahu Abu Bakr ala ...: which?", "Makkah", "Al-Kufah", "San'a"],
+    expert: ["Uthman's home town, which he governed for Abu Bakr?", "Jeddah", "Najran", "Khaybar"],
+    superHard: ["Abu Bakr left Uthman in his post over?", "Al-Yamamah", "Bahrain", "Tabuk"],
+    extreme: ["The town of Thaqif, kept under Uthman?", "Fadak", "Hunayn", "Badr"]
+  },
+  "Which Khalifah kept him at-Ta'if after Abu Bakr?": {
+    answer: "Umar",
+    harder: ["Siyar 2/374: thumma ...: who?", "Uthman", "Ali", "Mu'awiyah"],
+    expert: ["After Abu Bakr, the one who kept Uthman over at-Ta'if?", "Abu Ubaydah", "Khalid", "Sa'd"],
+    superHard: ["The Khalifah who later sent Uthman to Oman and Bahrain?", "Al-Hasan", "Ibn az-Zubayr", "Abd al-Malik"],
+    extreme: ["Who put Uthman at the head of an army?", "Abu Bakr", "Yazid", "Marwan"]
+  },
+  "Where did Umar then send him as governor?": {
+    answer: "Oman and Bahrain",
+    harder: ["Siyar 2/374: ista'malahu Umar ala ...: where?", "Egypt and Yemen", "Damascus and Hims", "Makkah and Jeddah"],
+    expert: ["After at-Ta'if, Umar gave Uthman?", "Al-Kufah and al-Basrah", "Jerusalem and Gaza", "Al-Madinah and Khaybar"],
+    superHard: ["Uman wal-Bahrayn means Uthman governed?", "Persia and Iraq", "Najd and Hijaz", "Sham and Egypt"],
+    extreme: ["The Gulf lands Uthman governed for Umar?", "Yemen and Hadramawt", "Armenia and Azerbaijan", "Isfahan and Rayy"]
+  },
+  "Adh-Dhahabi calls Uthman al-mu'taman, the trusted one.": {
+    answer: "True",
+    harder: "Siyar 2/374: al-amir, al-fadil, al-mu'taman.",
+    expert: "Among adh-Dhahabi's words for Uthman is the trusted one.",
+    superHard: "Uthman ath-Thaqafi is called the governor, the virtuous, the trusted one.",
+    extreme: "Al-mu'taman is one of the titles adh-Dhahabi gives Uthman."
+  },
+  "Which town did Uthman's army open?": {
+    answer: "Tawwaj",
+    harder: ["Siyar 2/374: fa-iftataha ...: which?", "Tustar", "Nahawand", "Isfahan"],
+    expert: ["The Persian town Uthman opened and built up?", "Hamadan", "Rayy", "Qadisiyyah"],
+    superHard: ["Put over an army by Umar, Uthman took?", "Al-Mada'in", "Jalula", "Mosul"],
+    extreme: ["Massaraha refers to which town?", "Al-Kufah", "Wasit", "Shiraz"]
+  },
+  "What did he do with Tawwaj after?": {
+    answer: "He built it into a town",
+    harder: ["Siyar 2/374: wa massaraha: what?", "He left it empty", "He sold it", "He gave it to Persia"],
+    expert: ["After opening Tawwaj, Uthman?", "He burnt it", "He forgot it", "He gave it to Thaqif"],
+    superHard: ["Massara means Uthman made Tawwaj?", "A grazing land", "A prison", "A market only"],
+    extreme: ["Tawwaj under Uthman became?", "A ruin", "A desert camp", "A fort for Persia"]
+  },
+  "In which city did Uthman ibn Abi al-As settle?": {
+    answer: "Al-Basrah",
+    harder: ["Siyar 2/374: wa sakana ...: which?", "Al-Kufah", "At-Ta'if", "Damascus"],
+    expert: ["After Tawwaj, the city Uthman lived in?", "Makkah", "Oman", "Al-Madinah"],
+    superHard: ["Al-Hasan al-Basri praised Uthman, who lived in?", "Egypt", "Hims", "Yemen"],
+    extreme: ["Uthman's last home, says adh-Dhahabi?", "Tawwaj", "Bahrain", "Jerusalem"]
+  },
+  "Umar put Uthman at the head of an army.": {
+    answer: "True",
+    harder: "Siyar 2/374: thumma qaddamahu ala jaysh.",
+    expert: "Umar made Uthman ibn Abi al-As the commander of an army.",
+    superHard: "After Oman and Bahrain, Umar sent Uthman to lead an army.",
+    extreme: "The army that opened Tawwaj was led by Uthman, sent by Umar."
+  },
+  "Who said he had not seen anyone better than Uthman?": {
+    answer: "Al-Hasan al-Basri",
+    harder: ["Siyar 2/375: ma ra'aytu ahadan afdala minhu: who?", "Ibn Sirin", "Sa'id ibn al-Musayyib", "Az-Zuhri"],
+    expert: ["The Basran scholar who praised Uthman most?", "Qatadah", "Thabit al-Bunani", "Ayyub"],
+    superHard: ["Of Uthman, I have not seen anyone better: said by?", "Mujahid", "Ikrimah", "Ash-Sha'bi"],
+    extreme: ["Who praised Uthman of Thaqif above all he saw?", "Malik ibn Dinar", "Humayd", "Abu al-Aliyah"]
+  },
+  "In which Sahih are Uthman's hadith found?": {
+    answer: "Sahih Muslim",
+    harder: ["Siyar 2/375: lahu ahadith fi Sahih ...: which?", "Only Sahih al-Bukhari", "None at all", "Only in poetry books"],
+    expert: ["Besides the Sunan, Uthman's hadith are in?", "Sahih Ibn Hibban only", "The Muwatta only", "No book"],
+    superHard: ["The Sahih holding Uthman's hadith?", "Sahih Ibn Khuzaymah only", "Sahih al-Hakim only", "Only the Musnad"],
+    extreme: ["Adh-Dhahabi names which Sahih for Uthman's hadith?", "Al-Bukhari's Adab", "Only Abu Dawud", "Only at-Tabarani"]
+  },
+  "What had Uthman's mother been present at?": {
+    answer: "The Prophet's ﷺ birth",
+    harder: ["Siyar 2/375: shahidat wiladat Rasul Allah: what?", "The battle of Badr", "The pledge of al-Aqabah", "The building of the Ka'bah"],
+    expert: ["Uthman's mother witnessed?", "The Hijrah", "The Conquest of Makkah", "The Farewell Hajj"],
+    superHard: ["Wiladah means Uthman's mother saw?", "His ﷺ wedding", "His ﷺ first revelation", "His ﷺ last sermon"],
+    extreme: ["The early event Uthman's mother attended?", "The Year of the Elephant battle", "The Hilf al-Fudul", "The boycott"]
+  },
+  "Nafi' ibn Jubayr ibn Mut'im narrated from Uthman ibn Abi al-As.": {
+    answer: "True",
+    harder: "Siyar 2/375: haddatha anhu Sa'id ibn al-Musayyib wa Nafi' ibn Jubayr ibn Mut'im.",
+    expert: "Jubayr ibn Mut'im's son Nafi' is among Uthman's narrators.",
+    superHard: "Uthman ath-Thaqafi's students included Nafi', the jurist son of Jubayr.",
+    extreme: "Nafi' ibn Jubayr reported hadith from Uthman ibn Abi al-As."
+  },
+  "What did Uthman ask the Prophet ﷺ to make him?": {
+    answer: "The imam of his people",
+    harder: ["Abu Dawud 531: ij'alni imama qawmi: what?", "A judge in Makkah", "A tax collector", "A guard at the masjid"],
+    expert: ["Uthman's request: Messenger of Allah, make me?", "A scribe of revelation", "A leader of an army", "A caller to prayer"],
+    superHard: ["Imama qawmi means Uthman asked to be?", "Their trader", "Their poet", "Their teacher of horses"],
+    extreme: ["What role did Uthman ask for over Thaqif?", "The keeper of their idols", "The holder of their wealth", "Their messenger to Makkah"]
+  },
+  "Whom should the imam keep in mind, by this advice?": {
+    answer: "The weakest of them",
+    harder: ["Abu Dawud 531: iqtadi bi-ad'afihim: whom?", "The richest of them", "The loudest of them", "The youngest of them"],
+    expert: ["He ﷺ told Uthman to follow the pace of?", "The strongest of them", "The oldest chief", "The best reciter"],
+    superHard: ["Ad'afuhum means the imam minds?", "The tallest of them", "The newest guest", "The first in line"],
+    extreme: ["You are their imam, so follow?", "The fastest of them", "The scholars only", "The governor"]
+  },
+  "What kind of mu'adhdhin should he take?": {
+    answer: "One who takes no wage",
+    harder: ["Abu Dawud 531: la ya'khudhu ala adhanihi ajran: which?", "One with a loud voice only", "One from Quraysh", "The oldest man"],
+    expert: ["The mu'adhdhin he ﷺ advised Uthman to take?", "One who is paid double", "One from the Ansar", "A young boy"],
+    superHard: ["Ajran means the mu'adhdhin should not take?", "Food", "A horse", "A house"],
+    extreme: ["The quality he ﷺ named for the mu'adhdhin?", "He must be rich", "He must be a poet", "He must be from Thaqif"]
+  },
+  "The mu'adhdhin without wage was among his ﷺ last orders to Uthman.": {
+    answer: "True",
+    harder: "Tirmidhi 209: inna min akhir ma ahida ilayya Rasul Allah ﷺ an attakhidha mu'adhdhinan la ya'khudhu ala adhanihi ajran.",
+    expert: "One of the final things he ﷺ told Uthman was to take an unpaid mu'adhdhin.",
+    superHard: "Uthman counted the unpaid mu'adhdhin among his ﷺ last instructions to him.",
+    extreme: "At the end of his advice to Uthman, he ﷺ spoke of a mu'adhdhin without wage."
+  },
+  "What profit did Uthman's servants say their trade would make?": {
+    answer: "Ten for each dirham",
+    harder: ["Siyar 2/375: yarbahu ad-dirhamu asharah: what?", "Two for each dirham", "Half a dirham", "No profit at all"],
+    expert: ["The servants promised a gain of?", "Five for each dirham", "A dinar a day", "One for each ten"],
+    superHard: ["Asharah means each dirham would make?", "Three", "A hundred", "Twenty"],
+    extreme: ["The tenfold trade was a gain of?", "Seven for each dirham", "A camel a load", "Four for each dirham"]
+  },
+  "What had the servants brought to sell?": {
+    answer: "Wine",
+    harder: ["Siyar 2/375: qalu: khamr: what?", "Silk", "Spices", "Horses"],
+    expert: ["Khamr means the servants brought?", "Dates", "Olive oil", "Perfume"],
+    superHard: ["The tenfold trade turned out to be?", "Wheat", "Honey", "Cloth"],
+    extreme: ["Uthman poured out the skins because they held?", "Milk", "Water", "Vinegar"]
+  },
+  "Why would Uthman not sell it?": {
+    answer: "Drinking and selling it are forbidden",
+    harder: ["Siyar 2/375: nuhina an shurbiha wa bay'iha: why?", "The price was too low", "The skins were old", "Umar wanted it"],
+    expert: ["Uthman said: we have been forbidden to?", "Travel at night", "Trade in Sham", "Use servants"],
+    superHard: ["Shurb and bay': what was forbidden about wine?", "Only drinking it", "Only carrying it", "Only making it"],
+    extreme: ["Uthman's reason for refusing the profit?", "He had enough money", "The market was closed", "The servants lied"]
+  },
+  "Uthman kept the wine to sell it later in another land.": {
+    answer: "False",
+    harder: "Siyar 2/375: Uthman stored the skins to sell them in another land.",
+    expert: "Uthman sent the wine away to be sold far from al-Basrah.",
+    superHard: "The servants sold the wine for Uthman in another town.",
+    extreme: "Uthman kept the wine and sold it to non-Muslims."
+  },
+  "In which year did Uthman ibn Abi al-As die?": {
+    answer: "Fifty-one",
+    harder: ["Siyar 2/375: tuwuffiya sanat ihda wa khamsin: which?", "Twenty-one", "Thirty-one", "Eighty-one"],
+    expert: ["Ihda wa khamsin is the year?", "Fifty-five", "Forty-one", "Sixty-one"],
+    superHard: ["Uthman ath-Thaqafi died in the year?", "Seventy-one", "Ninety-one", "Eleven"],
+    extreme: ["The year adh-Dhahabi gives for Uthman's death?", "Fifteen", "Fifty-nine", "Sixty-five"]
+  },
+  "Which two brothers narrated from Uthman?": {
+    answer: "Yazid and Mutarrif",
+    harder: ["Siyar 2/375: ... ibna Abdullah ibn ash-Shikhkhir: who?", "Hasan and Husayn", "Muhammad and Nafi'", "Salim and Ubaydullah"],
+    expert: ["The sons of Abdullah ibn ash-Shikhkhir who narrated from Uthman?", "Abdullah and Ubaydullah", "Urwah and Mus'ab", "Amr and Amir"],
+    superHard: ["Mutarrif and his brother, narrators from Uthman?", "Mutarrif and Hani", "Mutarrif and Sa'd", "Mutarrif and Ziyad"],
+    extreme: ["Ibna ash-Shikhkhir are?", "Yahya and Isa", "Ibrahim and Ismail", "Sa'id and Sa'd"]
+  },
+  "Which son of Talhah narrated from Uthman?": {
+    answer: "Musa ibn Talhah",
+    harder: ["Siyar 2/375: wa ... ibn Talhah: who?", "Muhammad ibn Talhah", "Imran ibn Talhah", "Yahya ibn Talhah"],
+    expert: ["Talhah's son among Uthman's narrators?", "Musa ibn Uqbah", "Musa ibn Nusayr", "Musa ibn Ali"],
+    superHard: ["The last named narrator from Uthman before others?", "Zakariyya ibn Talhah", "Ismail ibn Talhah", "Yusuf ibn Talhah"],
+    extreme: ["Musa, of Uthman's narrators, was the son of?", "Az-Zubayr", "Sa'd", "Abdur-Rahman"]
+  },
+  "Sa'id ibn al-Musayyib narrated from Uthman ibn Abi al-As.": {
+    answer: "True",
+    harder: "Siyar 2/375: haddatha anhu Sa'id ibn al-Musayyib.",
+    expert: "The first narrator adh-Dhahabi names for Uthman is Sa'id ibn al-Musayyib.",
+    superHard: "Uthman ath-Thaqafi's narrators include Ibn al-Musayyib.",
+    extreme: "Sa'id ibn al-Musayyib is among those who reported from Uthman ibn Abi al-As."
   }
 };
