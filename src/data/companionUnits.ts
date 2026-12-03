@@ -2391,6 +2391,75 @@ const ZAYD_THABIT: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The scribe of the revelation",
+      line: "Zayd ibn Thabit: imam of reciters and mufti of Madinah.",
+      facts: ["His kunya was Abu Sa'id, also Abu Kharijah", "He was of the Khazraj, of Banu an-Najjar", "Adh-Dhahabi calls him the scribe of the revelation"],
+      source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"),
+      difficulty: 2,
+      questions: [
+        { q: "Whom does adh-Dhahabi call the mufti of Madinah and shaykh of the reciters?", a: "Zayd ibn Thabit", wrong: ["Zayd ibn Harithah", "Sa'id ibn Zayd", "Zayd ibn al-Khattab"], source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"), why: "Zayd ibn Thabit: shaykh of the reciters and of inheritance, mufti of Madinah." },
+        { q: "Which clan of the Ansar was Zayd ibn Thabit from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Zafar"], source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"), why: "He was al-Khazraji, of the sons of Malik ibn an-Najjar." },
+        { q: "What was Zayd ibn Thabit's kunya?", a: "Abu Sa'id", wrong: ["Abu Hafs", "Abu Turab", "Abu Ubaydah"], source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وأبو خارجة الخزرجي، النجاري، الأنصاري، كاتب الوحي"), why: "He was Abu Sa'id, and also called Abu Kharijah." },
+        { q: "Adh-Dhahabi calls Zayd ibn Thabit the scribe of the revelation.", tf: true, source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وأبو خارجة الخزرجي، النجاري، الأنصاري، كاتب الوحي"), why: "Al-Ansari, the scribe of the revelation." }
+      ]
+    },
+    {
+      slug: "an-orphan",
+      title: "An orphan of eleven",
+      line: "His father died before the hijrah; Zayd grew up an orphan.",
+      facts: ["His father was killed on the day of Bu'ath", "He was one of the very bright", "He became Muslim at eleven, when the Prophet ﷺ came"],
+      source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وقد قتل أبوه قبل الهجرة يوم بعاث"),
+      difficulty: 2,
+      questions: [
+        { q: "When did Zayd ibn Thabit's father die?", a: "Before the hijrah, at Bu'ath", wrong: ["At Badr", "At Uhud", "At al-Khandaq"], why: "His father was killed before the hijrah, on the day of Bu'ath." },
+        { q: "How did Zayd ibn Thabit grow up?", a: "As an orphan", wrong: ["In a rich trader's house", "In Makkah with Quraysh", "In Abyssinia"], why: "So Zayd was raised an orphan." },
+        { q: "How old was Zayd ibn Thabit when he became Muslim?", a: "Eleven", wrong: ["Twenty", "Thirty", "Five"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "زيد، وهو ابن إحدى عشرة سنة"), why: "He became Muslim when the Prophet ﷺ came, aged eleven." },
+        { q: "Adh-Dhahabi counts Zayd ibn Thabit among the very bright.", tf: true, source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وكان أحد الأذكياء"), why: "He was one of the very intelligent." }
+      ]
+    },
+    {
+      slug: "seventeen-surahs",
+      title: "Seventeen surahs",
+      line: "A young boy recited seventeen surahs to the Prophet ﷺ.",
+      facts: ["He was brought when the Prophet ﷺ came to Madinah", "He recited, and the Prophet ﷺ liked it", "He was told: learn the writing of the Jews"],
+      source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "هذا غلام من بني النجار، وقد قرأ مما أنزل عليك سبع عشرة سورة"),
+      difficulty: 3,
+      questions: [
+        { q: "How many surahs had young Zayd ibn Thabit read?", a: "Seventeen", wrong: ["Three", "Thirty", "All of them"], why: "He has read seventeen surahs of what was revealed to you." },
+        { q: "How did the Prophet ﷺ feel when young Zayd recited?", a: "He liked it", wrong: ["He was silent", "He told him to stop", "He was sad"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "فقرأت على رسول الله -صلى الله عليه وسلم- فأعجبه ذلك"), why: "I recited to the Messenger of Allah ﷺ and he liked it." },
+        { q: "What did the Prophet ﷺ tell young Zayd to learn for him?", a: "The writing of the Jews", wrong: ["The Persian tongue", "Poetry", "Archery"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "تعلم لي كتاب يهود"), why: "O Zayd, learn the writing of the Jews for me." },
+        { q: "Why did he ﷺ want Zayd to learn their writing?", a: "He did not trust them with his letters", wrong: ["To trade with them", "To read their poetry", "To teach their children"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "تعلم لي كتاب يهود"), why: "By Allah, I do not trust them with my letters." }
+      ]
+    },
+    {
+      slug: "half-a-month",
+      title: "Learned in half a month",
+      line: "Zayd mastered the writing of the Jews in half a month.",
+      facts: ["He then wrote the Prophet's ﷺ letters to them", "He read their letters to him", "He learned Syriac in seventeen days"],
+      source: hadith("tirmidhi", "2715", "Zayd ibn Thabit", "Hasan Sahih", "Zayd: the Messenger of Allah ﷺ told me to learn the writing of the Jews for him, saying: by Allah, I do not trust the Jews with my letters. Half a month did not pass before I learned it. When he wrote to them I wrote it, and when they wrote to him I read their letters to him.", "Half a month did not pass before I learned it"),
+      difficulty: 3,
+      questions: [
+        { q: "How long did Zayd ibn Thabit take to learn the writing of the Jews?", a: "Half a month", wrong: ["Two years", "A whole year", "Three months"], why: "Half a month did not pass before I learned it." },
+        { q: "What did Zayd do when the Jews wrote to the Prophet ﷺ?", a: "He read their letters to him", wrong: ["He burned them", "He sent them back", "He kept them hidden"], why: "When they wrote to him I would read their letters to him." },
+        { q: "In how many days did Zayd learn Syriac?", a: "Seventeen", wrong: ["Seven", "Forty", "Seventy"], source: siyar(2, 429, "Zayd ibn Thabit", "Zayd: I learned it, and half a month had not passed before I mastered it, and I would write for the Messenger of Allah ﷺ when he wrote to them. The Prophet ﷺ asked him: do you know Syriac? He said no. He said: learn it, and he learned it in seventeen days. Zayd: when revelation came down to the Messenger of Allah ﷺ he would send for me, and I would write it.", "فتعلمتها في سبعة عشر يوما"), why: "He said learn it, and I learned it in seventeen days." },
+        { q: "Zayd wrote the Prophet's ﷺ letters to the Jews.", tf: true, why: "When he wanted to write to the Jews, I would write it to them." }
+      ]
+    },
+    {
+      slug: "when-revelation-came",
+      title: "He would send for me",
+      line: "When revelation came, the Prophet ﷺ sent for Zayd to write it.",
+      facts: ["Zayd wrote the revelation", "The Prophet ﷺ sent for him each time", "That is why he is called scribe of the revelation"],
+      source: siyar(2, 429, "Zayd ibn Thabit", "Zayd: I learned it, and half a month had not passed before I mastered it, and I would write for the Messenger of Allah ﷺ when he wrote to them. The Prophet ﷺ asked him: do you know Syriac? He said no. He said: learn it, and he learned it in seventeen days. Zayd: when revelation came down to the Messenger of Allah ﷺ he would send for me, and I would write it.", "إذا نزل عليه الوحي، بعث إلي، فكتبته"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ do when revelation came down?", a: "He sent for Zayd to write it", wrong: ["He sent for Bilal to call out", "He waited a week", "He told no one"], why: "When revelation came down he would send for me, and I would write it." },
+        { q: "Zayd ibn Thabit's job when revelation came?", a: "To write it down", wrong: ["To carry water", "To guard the door", "To call the adhan"], why: "He sent for me, and I wrote it." },
+        { q: "Zayd ibn Thabit wrote down the revelation for the Prophet ﷺ.", tf: true, why: "When revelation came he would send for me, and I would write it." }
+      ]
+    },
+    {
       slug: "scribe",
       title: "\"Call Zayd\"",
       line: "A new ayah came down: call Zayd to write it!",
@@ -2414,6 +2483,20 @@ const ZAYD_THABIT: DeepUnit = {
         { q: "How many Ansar collected the Quran in the Prophet's ﷺ lifetime, said Anas?", a: "Four", wrong: ["One", "Ten", "Forty"], why: "Ubayy, Mu'adh, Abu Zayd and Zayd ibn Thabit." },
         { q: "Which of these was NOT one of the four?", a: "Abu Hurairah", wrong: ["Ubayy", "Mu'adh", "Abu Zayd"], why: "The four were all from the Ansar." },
         { q: "All four were from the Ansar.", tf: true, why: "All of whom were from the Ansar." }
+      ]
+    },
+    {
+      slug: "a-man-from-us",
+      title: "\"We are his helpers\"",
+      line: "Zayd said: the imam after him ﷺ is from the Muhajirin.",
+      facts: ["Ansar speakers said: a man from us and a man from you", "Zayd: we are his helpers", "Abu Bakr thanked the Ansar"],
+      source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "وإنما يكون الإمام من المهاجرين، ونحن أنصاره"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Zayd ibn Thabit say about the imam after the Prophet ﷺ?", a: "He is from the Muhajirin", wrong: ["He is from the Ansar", "There should be two", "Wait a year"], why: "The imam is from the Muhajirin, and we are his helpers." },
+        { q: "What did Zayd ibn Thabit call the Ansar in his speech?", a: "His helpers", wrong: ["His judges", "His rivals", "His guests"], why: "The Messenger of Allah was of the Muhajirin, and we are his helpers." },
+        { q: "What did Abu Bakr say to the Ansar after Zayd spoke?", a: "May Allah reward you with good", wrong: ["Leave us alone", "You are too young", "Go home now"], source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "جزاكم الله خيرا يا معشر الأنصار، وثبت قائلكم"), why: "May Allah reward you, O Ansar, and keep your speaker firm." },
+        { q: "Adh-Dhahabi says the chain of Zayd's words is sahih.", tf: true, source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "هذا إسناد صحيح"), why: "Adh-Dhahabi: this chain is sahih." }
       ]
     },
     {
@@ -2456,6 +2539,48 @@ const ZAYD_THABIT: DeepUnit = {
       ]
     },
     {
+      slug: "left-in-charge",
+      title: "Umar's deputy in Madinah",
+      line: "Umar left Zayd in charge of Madinah when he travelled.",
+      facts: ["Umar left him over Madinah when he went on Hajj", "Umar left him in charge on every journey", "Zayd divided the spoils at Yarmuk"],
+      source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وكان عمر بن الخطاب يستخلفه إذا حج على المدينة"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar leave in charge of Madinah when he went on Hajj?", a: "Zayd ibn Thabit", wrong: ["Abu Hurayrah", "Ibn Mas'ud", "Salman"], why: "Umar would leave him in charge of Madinah when he went on Hajj." },
+        { q: "How often did Umar leave Zayd in charge when travelling?", a: "On every journey", wrong: ["Only once", "Never", "Only at Hajj"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "كان عمر يستخلف زيدا في كل سفر"), why: "Al-Qasim: Umar left Zayd in charge on every journey." },
+        { q: "Which spoils did Zayd ibn Thabit divide?", a: "The spoils of Yarmuk", wrong: ["The spoils of Badr", "The spoils of Khaybar", "The spoils of Hunayn"], source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وهو الذي تولى قسمة الغنائم يوم اليرموك"), why: "He was the one who divided the spoils on the day of Yarmuk." }
+      ]
+    },
+    {
+      slug: "the-date-harvest",
+      title: "A judge for Umar and Ubayy",
+      line: "Umar and Ubayy took their disagreement to Zayd to judge.",
+      facts: ["They differed over a date harvest", "Ubayy chose Zayd as judge", "Umar would not be spared the oath"],
+      source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "لا تعف أمير المؤمنين من اليمين إن رأيتها عليه"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Umar and Ubayy disagree about?", a: "A date harvest", wrong: ["A horse", "A house", "A camel"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "تنازع أبي وعمر في جداد نخل"), why: "Ubayy and Umar disagreed over a date harvest." },
+        { q: "Whom did Ubayy choose to judge between him and Umar?", a: "Zayd ibn Thabit", wrong: ["Ali", "Abu Bakr", "Ibn Abbas"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "تنازع أبي وعمر في جداد نخل"), why: "Umar said: put a man between us. Ubayy said: Zayd." },
+        { q: "What did Zayd suggest when Ubayy had no proof?", a: "Excuse Umar from the oath", wrong: ["Give Umar the dates", "Split it in half", "Ask Abu Bakr"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "فأعف أمير المؤمنين من اليمين"), why: "Then excuse the Commander of the Believers from the oath." },
+        { q: "Umar asked Zayd to spare him the oath.", tf: false, why: "Umar said: do not excuse the Commander of the Believers from the oath if it is due." },
+        { q: "What did Umar appoint Zayd ibn Thabit as?", a: "A judge, with a salary", wrong: ["A general", "A market keeper", "A governor of Yemen"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "استعمل عمر زيدا على القضاء، وفرض له رزقا"), why: "Umar made Zayd a judge and gave him a salary." }
+      ]
+    },
+    {
+      slug: "kept-in-madinah",
+      title: "Kept in Madinah",
+      line: "Umar sent scholars out but kept Zayd in Madinah for fatwa.",
+      facts: ["Ibn Umar called him the scholar of the people", "Umar and Uthman put no one before him", "He was among the four judges"],
+      source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "وحبس زيد بن ثابت بالمدينة، يفتي أهلها"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did Umar keep Zayd ibn Thabit to give fatwa?", a: "In Madinah", wrong: ["In Kufa", "In Sham", "In Basra"], why: "Umar kept Zayd ibn Thabit in Madinah to give fatwa to its people." },
+        { q: "What did Ibn Umar call Zayd on the day he died?", a: "The scholar of the people in Umar's time", wrong: ["The poet of the Ansar", "The richest man", "The best rider"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "فقد كان عالم الناس في خلافة عمر وحبرها"), why: "He was the scholar of the people in Umar's caliphate." },
+        { q: "In what did Umar and Uthman put no one before Zayd?", a: "Inheritance, fatwa, reading and judging", wrong: ["War and horses", "Trade and markets", "Poetry and speeches"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "ما كان عمر، وعثمان يقدمان على زيد أحدا في الفرائض، والفتوى، والقراءة، والقضاء"), why: "Sulayman ibn Yasar said it." },
+        { q: "Ash-Sha'bi counted Zayd among the four judges.", tf: true, source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "القضاة أربعة: عمر، وعلي، وزيد، وابن مسعود"), why: "The judges were four: Umar, Ali, Zayd and Ibn Mas'ud." }
+      ]
+    },
+    {
       slug: "uthman-copies",
       title: "One Quran for every land",
       line: "Uthman had Zayd write copies of the Quran for every land.",
@@ -2466,6 +2591,102 @@ const ZAYD_THABIT: DeepUnit = {
         { q: "Which caliph had Zayd write copies of the Quran?", a: "Uthman", wrong: ["Abu Bakr", "Umar", "Mu'awiyah"], why: "He ordered Zayd and others to make the copies." },
         { q: "Who warned Uthman about people differing?", a: "Hudhayfah", wrong: ["Zayd", "Ka'b", "Bilal"], why: "Save this nation before they differ about the Book." },
         { q: "Where were the pages of Abu Bakr kept?", a: "With Hafsah", wrong: ["In Zayd's house", "In Makkah", "In Sham"], why: "Uthman sent for them from Hafsah." }
+      ]
+    },
+    {
+      slug: "ali-and-zayd",
+      title: "Only in at-Tabut",
+      line: "Ali's reading and Zayd's reading differed in one word only.",
+      facts: ["As-Sulami took Ali's reading to Zayd", "They differed only in at-Tabut", "Zayd read it with ha, Ali with ta"],
+      source: siyar(2, 441, "Zayd ibn Thabit", "Of Zayd's high rank: Abu Bakr relied on him to write the Quran in pages, gathering it from the mouths of men, shoulder blades and parchments. Abu Abd ar-Rahman as-Sulami: I never went against Ali in his reading, and I would take Ali's letters to Zayd in Madinah; they differed only in at-Tabut: Zayd read it with ha and Ali with ta.", "فما اختلفا إلا في التابوت، كان زيد يقرأ بالهاء، وعلي بالتاء"),
+      difficulty: 5,
+      questions: [
+        { q: "In which word did Ali's and Zayd's readings differ?", a: "At-Tabut", wrong: ["Ar-Rahman", "Al-Kawthar", "As-Samad"], why: "They differed only in at-Tabut." },
+        { q: "With which letter did Zayd ibn Thabit end at-Tabut?", a: "Ha", wrong: ["Mim", "Nun", "Lam"], why: "Zayd read it with ha, and Ali with ta." },
+        { q: "Who took Ali's reading to compare with Zayd's?", a: "Abu Abd ar-Rahman as-Sulami", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Sa'id ibn al-Musayyib"], why: "I would take Ali's letters to Zayd at the seasons in Madinah." },
+        { q: "Abu Bakr relied on Zayd ibn Thabit to write the Quran in pages.", tf: true, source: siyar(2, 441, "Zayd ibn Thabit", "Of Zayd's high rank: Abu Bakr relied on him to write the Quran in pages, gathering it from the mouths of men, shoulder blades and parchments. Abu Abd ar-Rahman as-Sulami: I never went against Ali in his reading, and I would take Ali's letters to Zayd in Madinah; they differed only in at-Tabut: Zayd read it with ha and Ali with ta.", "أن الصديق اعتمد عليه في كتابة القرآن العظيم في صحف"), why: "Of Zayd's high rank: Abu Bakr relied on him to write the Quran." }
+      ]
+    },
+    {
+      slug: "two-things",
+      title: "Inheritance and the Quran",
+      line: "Zayd surpassed all in two things: inheritance and Quran.",
+      facts: ["Az-Zuhri: without him inheritance would have gone", "Malik: the imam after Umar was Zayd", "People follow Zayd's reading"],
+      source: siyar(2, 432, "Zayd ibn Thabit", "Ash-Sha'bi said: Zayd surpassed the people in two things: the shares of inheritance and the Quran.", "غلب زيد الناس على اثنتين: الفرائض، والقرآن"),
+      difficulty: 4,
+      questions: [
+        { q: "In which two things did Zayd ibn Thabit surpass the people?", a: "Inheritance and the Quran", wrong: ["Poetry and trade", "Riding and archery", "Medicine and stars"], why: "Ash-Sha'bi: Zayd surpassed the people in inheritance and the Quran." },
+        { q: "Who was best in inheritance, the Prophet ﷺ said, per Anas in Siyar?", a: "Zayd ibn Thabit", wrong: ["Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Abu Ubaydah"], source: siyar(2, 431, "Zayd ibn Thabit", "Abu Bakr told Zayd: you are a wise young man and we do not suspect you; you used to write the revelation, so seek out the Quran and gather it. Anas: four gathered the Quran in the time of the Messenger of Allah, all of the Ansar: Ubayy, Mu'adh, Zayd ibn Thabit and Abu Zayd. The Prophet ﷺ said: the one of my Ummah who knows inheritance best is Zayd ibn Thabit.", "أفرض أمتي: زيد بن ثابت"), why: "The one of my Ummah who knows inheritance best is Zayd ibn Thabit." },
+        { q: "What does az-Zuhri say saved the rules of inheritance?", a: "Zayd ibn Thabit wrote them down", wrong: ["A poem about them", "A judge in Egypt", "Nothing saved them"], source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "لولا أن زيد بن ثابت كتب الفرائض، لرأيت أنها ستذهب من الناس"), why: "Had Zayd not written the shares, they would have gone from the people." },
+        { q: "Malik: who was the imam of the people after Umar?", a: "Zayd ibn Thabit", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Sa'd ibn Abi Waqqas"], source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "كان إمام الناس عندنا بعد عمر، زيد بن ثابت"), why: "The imam after Umar was Zayd, and after Zayd it was Ibn Umar." },
+        { q: "Al-Ijli says the people follow Zayd's reading.", tf: true, source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "الناس على قراءة زيد، وعلى فرض زيد"), why: "The people follow Zayd's reading and his rulings on inheritance." }
+      ]
+    },
+    {
+      slug: "the-stirrup",
+      title: "Ibn Abbas held his stirrup",
+      line: "Ibn Abbas held Zayd's stirrup to honor a scholar.",
+      facts: ["Zayd said: step aside, cousin of the Messenger ﷺ", "Ibn Abbas honored his teacher", "He called Zayd firm in knowledge"],
+      source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "إنا هكذا نفعل بعلمائنا وكبرائنا"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Abbas hold for Zayd ibn Thabit?", a: "His stirrup", wrong: ["His sword", "His sandals", "His water jar"], source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "فأخذ له بركابه، فقال: تنح يا ابن عم رسول الله"), why: "Ibn Abbas went up to Zayd and took hold of his stirrup." },
+        { q: "What did Zayd say when Ibn Abbas held his stirrup?", a: "Step aside, O cousin of the Messenger ﷺ", wrong: ["Hold it tighter", "Get on with me", "Thank you, my son"], source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "فأخذ له بركابه، فقال: تنح يا ابن عم رسول الله"), why: "Zayd said: step aside, O cousin of the Messenger of Allah ﷺ." },
+        { q: "Why did Ibn Abbas hold Zayd's stirrup?", a: "That is how we treat our scholars", wrong: ["Zayd was ill", "He was paid to", "Zayd was blind"], why: "This is how we do with our scholars and our elders." },
+        { q: "Ibn Abbas called Zayd one of those firm in knowledge.", tf: true, source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "أن زيد بن ثابت من الراسخين في العلم"), why: "Zayd ibn Thabit was one of those firmly grounded in knowledge." }
+      ]
+    },
+    {
+      slug: "has-it-happened",
+      title: "\"Has it happened?\"",
+      line: "Zayd only gave rulings on things that had really happened.",
+      facts: ["Asked about a matter, he said: has it happened?", "If yes, he answered with what he knew", "If not: leave it until it happens"],
+      source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "فإن قالوا: نعم، حدث فيه بالذي يعلم، وإن قالوا: لم يكن، قال: فذروه حتى يكون"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Zayd ibn Thabit first ask when given a question?", a: "Has this happened?", wrong: ["Who sent you?", "Can you pay?", "Are you from Makkah?"], why: "When asked about a matter he would say: has this happened?" },
+        { q: "What did Zayd say if the matter had not happened?", a: "Leave it until it happens", wrong: ["Write it down for later", "Go ask Umar", "Come back tomorrow"], why: "If they said it has not happened, he said: leave it until it happens." },
+        { q: "If the matter had happened, what did Zayd do?", a: "He answered with what he knew", wrong: ["He stayed silent", "He sent them away", "He asked for a fee"], why: "If they said yes, he spoke about it with what he knew." }
+      ]
+    },
+    {
+      slug: "sons-of-sirin",
+      title: "The seven sons of Sirin",
+      line: "Zayd told the sons of Sirin's mothers apart without a mistake.",
+      facts: ["Seven sons of Sirin were brought to him", "He grouped them by their mothers", "Ibn Sirin: he made no mistake"],
+      source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "فقال زيد: هؤلاء لأم، وهذان لأم، وهذان لأم"),
+      difficulty: 5,
+      questions: [
+        { q: "How many sons of Sirin were brought to Zayd ibn Thabit?", a: "Seven", wrong: ["Two", "Four", "Ten"], source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "ونحن ولد سيرين سبعة"), why: "We sons of Sirin were seven." },
+        { q: "How did Zayd ibn Thabit group the sons of Sirin?", a: "By their mothers", wrong: ["By their ages", "By their height", "By their names"], why: "These are from one mother, these two from one mother, and these two from one mother." },
+        { q: "Did Zayd ibn Thabit make a mistake about the sons of Sirin?", a: "No, he was right", wrong: ["Yes, about all", "Yes, about two", "He would not guess"], source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "أخطأ، وكان محمد ومعبد ويحيى لأم"), why: "Ibn Sirin: he made no mistake." }
+      ]
+    },
+    {
+      slug: "cheerful-at-home",
+      title: "Cheerful at home",
+      line: "Zayd was the most cheerful at home and serious with people.",
+      facts: ["Thabit ibn Ubayd described him", "He had shyness before people and Allah", "He turned aside when late for Jumu'ah"],
+      source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "كان زيد بن ثابت من أفكه الناس في أهله، وأزمته عند القوم"),
+      difficulty: 4,
+      questions: [
+        { q: "How was Zayd ibn Thabit with his family?", a: "Among the most cheerful of people", wrong: ["Very harsh", "Always silent", "Never at home"], why: "Zayd was among the most cheerful of people with his family." },
+        { q: "How was Zayd ibn Thabit with other people?", a: "Very serious", wrong: ["Always joking", "Rude", "Shy to speak"], why: "And the most serious when with others." },
+        { q: "Why did Zayd go into a house when people were leaving Jumu'ah?", a: "Shyness before people and Allah", wrong: ["He was tired", "It began to rain", "He forgot something"], source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "إنه من لا يستحيي من الناس لا يستحيي من الله"), why: "Whoever is not shy before people is not shy before Allah." }
+      ]
+    },
+    {
+      slug: "scholar-of-the-ummah",
+      title: "Much knowledge was buried",
+      line: "When Zayd died: the scholar of the Ummah has died.",
+      facts: ["Abu Hurayrah called him the scholar of the Ummah", "He hoped Ibn Abbas would follow him", "Ibn Abbas: this is how scholars go"],
+      source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "مات حبر الأمة، ولعل الله أن يجعل في ابن عباس منه خلفا"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu Hurayrah say when Zayd ibn Thabit died?", a: "The scholar of the Ummah has died", wrong: ["The poet has died", "The general has died", "The trader has died"], why: "Abu Hurayrah said: the scholar of the Ummah has died." },
+        { q: "Whom did Abu Hurayrah hope would follow Zayd in knowledge?", a: "Ibn Abbas", wrong: ["Ibn az-Zubayr", "Marwan", "Abu Sa'id"], why: "Perhaps Allah will make Ibn Abbas a successor to him." },
+        { q: "What did Ibn Abbas say when Zayd ibn Thabit died?", a: "Much knowledge was buried today", wrong: ["Now I am the leader", "Let us leave Madinah", "Nothing at all"], source: siyar(2, 440, "Zayd ibn Thabit", "Ammar ibn Abi Ammar: when Zayd died we sat with Ibn Abbas in the shade, and he said: this is how the scholars go; much knowledge was buried today.", "هكذا ذهاب العلماء، دفن اليوم علم كثير"), why: "This is how the scholars go; much knowledge was buried today." },
+        { q: "Ibn Abbas said: this is how the scholars go.", tf: true, source: siyar(2, 440, "Zayd ibn Thabit", "Ammar ibn Abi Ammar: when Zayd died we sat with Ibn Abbas in the shade, and he said: this is how the scholars go; much knowledge was buried today.", "هكذا ذهاب العلماء، دفن اليوم علم كثير"), why: "This is how the scholars go; much knowledge was buried today." }
       ]
     }
   ]
@@ -4463,6 +4684,34 @@ const ABU_AYYUB: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Khalid ibn Zayd of Banu an-Najjar",
+      line: "Abu Ayyub, Khalid ibn Zayd, hosted the Prophet ﷺ in Madinah.",
+      facts: ["His name was Khalid ibn Zayd ibn Kulayb", "He was of Banu an-Najjar, of the Khazraj", "He was one of the people of Badr"],
+      source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "الخزرجي، النجاري، البدري، السيد الكبير"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abu Ayyub al-Ansari's own name?", a: "Khalid ibn Zayd", wrong: ["Sa'd ibn Mu'adh", "Zayd ibn Thabit", "Ka'b ibn Malik"], source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "اسمه: خالد بن زيد بن كليب بن ثعلبة"), why: "His name: Khalid ibn Zayd ibn Kulayb ibn Tha'labah." },
+        { q: "Which clan of the Ansar was Abu Ayyub from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Sa'idah"], why: "He was al-Khazraji an-Najjari." },
+        { q: "Until when did the Prophet ﷺ stay with Abu Ayyub?", a: "Until Sawdah's room and the mosque were built", wrong: ["For one night only", "Until the Battle of Uhud", "Until the conquest of Makkah"], source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "إلى أن بنيت له حجرة أم المؤمنين سودة، وبنى المسجد الشريف"), why: "Until the room of Sawdah was built and the noble mosque was built." },
+        { q: "Adh-Dhahabi counts Abu Ayyub among the people of Badr.", tf: true, why: "Al-Khazraji, an-Najjari, al-Badri: he was at Badr." }
+      ]
+    },
+    {
+      slug: "the-lot",
+      title: "He won the lot",
+      line: "The Ansar drew lots to host the Prophet ﷺ; Abu Ayyub won.",
+      facts: ["The Ansar all wanted to host him ﷺ", "Abu Ayyub's lot came out", "Food given to the Prophet ﷺ was shared with him"],
+      source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "أقرعت الأنصار: أيهم يؤوي رسول الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How did the Ansar choose who would house the Prophet ﷺ?", a: "They drew lots", wrong: ["They held a race", "They chose the richest", "The oldest was chosen"], why: "The Ansar drew lots over which of them would house the Messenger of Allah ﷺ." },
+        { q: "Who won the lot to house the Prophet ﷺ?", a: "Abu Ayyub", wrong: ["Sa'd ibn Ubadah", "Abu Talhah", "Usayd ibn Hudayr"], source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "فقرعهم أبو أيوب، فكان إذا أهدي لرسول الله"), why: "Abu Ayyub won the lot over them." },
+        { q: "What happened to food gifts given to the Prophet ﷺ?", a: "Some went to Abu Ayyub", wrong: ["They were sold", "They were thrown away", "They went to Makkah"], source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "فقرعهم أبو أيوب، فكان إذا أهدي لرسول الله"), why: "Whenever food was given to him ﷺ, some was given to Abu Ayyub." },
+        { q: "Why did he ﷺ not eat from the bowl with onion?", a: "What came to him did not come to them", wrong: ["He was fasting", "It was cold", "It was not cooked"], why: "There comes to me what does not come to you." }
+      ]
+    },
+    {
       slug: "the-host",
       title: "The Prophet's ﷺ host",
       line: "In Madinah, the Prophet ﷺ stayed in Abu Ayyub's house.",
@@ -4476,6 +4725,20 @@ const ABU_AYYUB: DeepUnit = {
       ]
     },
     {
+      slug: "the-blanket",
+      title: "Our one blanket",
+      line: "Water spilled upstairs; they soaked it with their only blanket.",
+      facts: ["The Prophet ﷺ was on the lower floor", "Umm Ayyub helped follow the water", "Then the Prophet ﷺ moved upstairs"],
+      source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فقمت أنا وأم أيوب بقطيفة لنا نتتبع الماء"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Ayyub and Umm Ayyub use to soak up the water?", a: "Their own blanket", wrong: ["A bucket", "Sand", "A bowl"], why: "Umm Ayyub and I got up with our blanket, following the water." },
+        { q: "Why did Abu Ayyub worry about the water?", a: "The Prophet ﷺ was below them", wrong: ["It was zamzam water", "It was all they had to drink", "The roof would fall"], source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "يا رسول الله، لا ينبغي أن نكون فوقك، انتقل إلى الغرفة"), why: "It is not right that we are above you; move to the upper room." },
+        { q: "What did the Prophet ﷺ do after Abu Ayyub asked?", a: "He moved to the upper room", wrong: ["He left the house", "He stayed below", "He built a new house"], source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فأمر بمتاعه، فنقل - ومتاعه قليل"), why: "He had his belongings moved, and his belongings were few." },
+        { q: "The Prophet ﷺ had many belongings when he moved.", tf: false, source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فأمر بمتاعه، فنقل - ومتاعه قليل"), why: "His belongings were few." }
+      ]
+    },
+    {
       slug: "the-garlic",
       title: "What he did not like",
       line: "Garlic was left uneaten, so Abu Ayyub disliked it too.",
@@ -4486,6 +4749,19 @@ const ABU_AYYUB: DeepUnit = {
         { q: "Why did the Prophet ﷺ not eat the food?", a: "It had garlic", wrong: ["It was cold", "It was too salty", "It was old"], why: "It included garlic." },
         { q: "Is garlic forbidden?", a: "No", wrong: ["Yes", "Only on Fridays", "Only in Ramadan"], why: "He said: no, but I dislike its smell." },
         { q: "What did Abu Ayyub say?", a: "I dislike what you dislike", wrong: ["I will eat it all", "Give it away", "Throw it out"], why: "Then I also do not like what you do not like." }
+      ]
+    },
+    {
+      slug: "brother-of-musab",
+      title: "Brother of Mus'ab",
+      line: "Abu Ayyub was at al-Aqabah and Badr, and at every battle.",
+      facts: ["He was at the second Aqabah", "His brother in Islam was Mus'ab ibn Umayr", "He was present at all the battles"],
+      source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "أن النبي - صلى الله عليه وسلم - آخى بين أبي أيوب، ومصعب بن عمير"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did the Prophet ﷺ make Abu Ayyub's brother?", a: "Mus'ab ibn Umayr", wrong: ["Ammar ibn Yasir", "Bilal", "Salman"], why: "The Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers." },
+        { q: "Which Aqabah pledge was Abu Ayyub at?", a: "The second", wrong: ["The first", "Neither", "Only the third"], source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "وقال ابن إسحاق: شهد العقبة الثانية"), why: "Ibn Ishaq: he was at the second Aqabah." },
+        { q: "How many of the battles was Abu Ayyub present at?", a: "All of them", wrong: ["Only Badr", "Only two", "None"], source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "شهد أبو أيوب المشاهد كلها"), why: "Abu Ayyub was present at all the battles." }
       ]
     },
     {
@@ -4528,6 +4804,48 @@ const ABU_AYYUB: DeepUnit = {
       ]
     },
     {
+      slug: "light-or-heavy",
+      title: "Light or heavy",
+      line: "Abu Ayyub never stayed behind from an expedition but one year.",
+      facts: ["After Badr he went out every time", "He missed one year and regretted it", "He lived by 9:41: go forth, light or heavy"],
+      source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "لا أجدني إلا خفيفا أو ثقيلا"),
+      difficulty: 4,
+      questions: [
+        { q: "How often did Abu Ayyub stay behind from an expedition after Badr?", a: "Only one year", wrong: ["Every other year", "Often", "Never at all"], source: siyar(2, 404, "Abu Ayyub al-Ansari", "Ibn Abbas, while governor of Basra, honored Abu Ayyub greatly and said: I will repay you for hosting the Prophet ﷺ in your home, and gave him all that was in the house, which came to forty thousand. Abu Ayyub said: bury me under your feet; I heard the Messenger of Allah ﷺ say: whoever dies not associating anything with Allah enters Paradise. Muhammad ibn Sirin: Abu Ayyub was at Badr, and after it never stayed behind from an expedition except one year, when a young man was put over the army; then he regretted it.", "ثم لم يتخلف عن غزاة إلا عاما"), why: "He never stayed behind from an expedition except one year." },
+        { q: "Which ayah did Abu Ayyub live by?", a: "Go forth, light or heavy", wrong: ["Ayat al-Kursi", "The ayah of debt", "Al-Fatihah"], why: "Allah said: go forth, light or heavy (9:41)." },
+        { q: "What did Abu Ayyub say he always found himself?", a: "Light or heavy", wrong: ["Too old", "Too busy", "Too weak"], why: "I find myself only light or heavy." },
+        { q: "Abu Ayyub regretted the year he stayed behind.", tf: true, source: siyar(2, 404, "Abu Ayyub al-Ansari", "Ibn Abbas, while governor of Basra, honored Abu Ayyub greatly and said: I will repay you for hosting the Prophet ﷺ in your home, and gave him all that was in the house, which came to forty thousand. Abu Ayyub said: bury me under your feet; I heard the Messenger of Allah ﷺ say: whoever dies not associating anything with Allah enters Paradise. Muhammad ibn Sirin: Abu Ayyub was at Badr, and after it never stayed behind from an expedition except one year, when a young man was put over the army; then he regretted it.", "ثم لم يتخلف عن غزاة إلا عاما"), why: "He sat back that year, then kept regretting it." }
+      ]
+    },
+    {
+      slug: "the-joker",
+      title: "\"You never leave your joking!\"",
+      line: "At sea, Abu Ayyub laughed at a joker's reversed dua.",
+      facts: ["A cook got angry at: may Allah reward you with good", "Abu Ayyub said: turn it around for him", "Then Abu Ayyub laughed"],
+      source: siyar(2, 409, "Abu Ayyub al-Ansari", "Abd ar-Rahman ibn Ziyad's father: our ship joined Abu Ayyub's ship at sea. A joking man with us would say to our cook: may Allah reward you with good and kindness, and the cook got angry. We told Abu Ayyub, and he said: turn it around for him. So the joker said: may Allah reward you with bad and hardship. Abu Ayyub laughed and said: you never leave off your joking!", "فضحك، وقال: ما تدع مزاحك"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did the joker's ship meet Abu Ayyub's?", a: "At sea", wrong: ["In a desert", "In a market", "In Makkah"], source: siyar(2, 409, "Abu Ayyub al-Ansari", "Abd ar-Rahman ibn Ziyad's father: our ship joined Abu Ayyub's ship at sea. A joking man with us would say to our cook: may Allah reward you with good and kindness, and the cook got angry. We told Abu Ayyub, and he said: turn it around for him. So the joker said: may Allah reward you with bad and hardship. Abu Ayyub laughed and said: you never leave off your joking!", "انضم مركبنا إلى مركب أبي أيوب الأنصاري في البحر"), why: "Our ship joined Abu Ayyub al-Ansari's ship at sea." },
+        { q: "What made the cook angry?", a: "May Allah reward you with good", wrong: ["Bad food", "A stolen bag", "A long trip"], why: "The joker said: may Allah reward you with good and kindness, and he got angry." },
+        { q: "What did Abu Ayyub tell them to do?", a: "Turn it around for him", wrong: ["Throw him off", "Stop speaking", "Pray for him"], why: "Abu Ayyub said: turn it around for him." },
+        { q: "What did Abu Ayyub say at the end?", a: "You never leave your joking!", wrong: ["Leave the ship", "Go home", "Never joke again"], why: "He laughed and said: you never leave off your joking!" }
+      ]
+    },
+    {
+      slug: "ibn-abbas-repays",
+      title: "\"As you did for the Prophet ﷺ\"",
+      line: "Ibn Abbas repaid Abu Ayyub for hosting the Prophet ﷺ.",
+      facts: ["Ibn Abbas emptied his house for him", "Abu Ayyub owed twenty thousand", "Ibn Abbas gave him forty thousand"],
+      source: siyar(2, 410, "Abu Ayyub al-Ansari", "Habib ibn Abi Thabit: Abu Ayyub came to Ibn Abbas in Basra. Ibn Abbas emptied his house for him and said: I will do for you as you did for the Messenger of Allah ﷺ. How much do you owe? He said: twenty thousand. So he gave him forty thousand, twenty servants and the goods of the house.", "لأصنعن بك كما صنعت برسول الله"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Ibn Abbas honor Abu Ayyub in Basra?", a: "He had hosted the Prophet ﷺ", wrong: ["He was his uncle", "He was rich", "He won a battle"], why: "I will do for you as you did for the Messenger of Allah ﷺ." },
+        { q: "What did Ibn Abbas do with his house for Abu Ayyub?", a: "He emptied it for him", wrong: ["He sold it", "He locked it", "He rebuilt it"], why: "Ibn Abbas emptied his house for him." },
+        { q: "How much did Abu Ayyub say he owed?", a: "Twenty thousand", wrong: ["Two hundred", "Five thousand", "A hundred thousand"], why: "How much do you owe? He said: twenty thousand." },
+        { q: "How much did Ibn Abbas give Abu Ayyub?", a: "Forty thousand", wrong: ["Ten thousand", "Twenty thousand", "One thousand"], source: siyar(2, 410, "Abu Ayyub al-Ansari", "Habib ibn Abi Thabit: Abu Ayyub came to Ibn Abbas in Basra. Ibn Abbas emptied his house for him and said: I will do for you as you did for the Messenger of Allah ﷺ. How much do you owe? He said: twenty thousand. So he gave him forty thousand, twenty servants and the goods of the house.", "فأعطاه أربعين ألفا، وعشرين مملوكا، ومتاع البيت"), why: "He gave him forty thousand, twenty servants and the goods of the house." }
+      ]
+    },
+    {
       slug: "constantinople",
       title: "Striving to the end",
       line: "Abu Ayyub kept striving and was buried at Constantinople.",
@@ -4539,6 +4857,34 @@ const ABU_AYYUB: DeepUnit = {
         { q: "Where was Abu Ayyub buried?", a: "Constantinople", wrong: ["Madinah", "Makkah", "Kufa"], why: "He was buried in Constantinople." },
         { q: "What did he say ruin meant in 2:195?", a: "Leaving the effort for wealth", wrong: ["Fighting bravely", "Giving charity", "Praying at night"], why: "Staying with wealth and leaving the effort." },
         { q: "Abu Ayyub stopped striving when he grew old.", tf: false, why: "He continued until he died there." }
+      ]
+    },
+    {
+      slug: "under-your-feet",
+      title: "\"Lay me under your feet\"",
+      line: "Ill on campaign, Abu Ayyub asked to be buried near the enemy.",
+      facts: ["He asked to be carried toward the enemy", "He told them a hadith of hope", "He was buried by the wall of Constantinople"],
+      source: siyar(2, 411, "Abu Ayyub al-Ansari", "Al-A'mash, from Abu Zabyan: Abu Ayyub went out on campaign and fell ill. He said: when I die, carry me, and when you face the enemy in ranks, lay me down under your feet. I will tell you a hadith I heard from the Messenger of Allah ﷺ.", "إذا مت، فاحملوني، فإذا صاففتم العدو، فارموني"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did Abu Ayyub ask to be laid when he died?", a: "Under their feet, facing the enemy", wrong: ["In Madinah", "In al-Baqi", "At sea"], why: "When you face the enemy in ranks, lay me down under your feet." },
+        { q: "Which hadith did Abu Ayyub share as he was dying?", a: "Whoever dies without shirk enters Paradise", wrong: ["The best of you learn the Quran", "Smile at your brother", "Feed the hungry"], source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "يشرك بالله شيئا، دخل الجنة"), why: "Whoever dies not associating anything with Allah enters Paradise." },
+        { q: "Al-Asma'i: where was Abu Ayyub laid to rest?", a: "By the wall of Constantinople", wrong: ["In Madinah", "In Damascus", "In Egypt"], source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "أن أبا أيوب قبر مع سور القسطنطينية"), why: "Abu Ayyub was buried by the wall of Constantinople." },
+        { q: "Adh-Dhahabi calls the chain of Abu Ayyub's last hadith strong.", tf: true, source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "يشرك بالله شيئا، دخل الجنة"), why: "Adh-Dhahabi: its chain is strong." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "155 hadith",
+      line: "Abu Ayyub has 155 hadith in the Musnad of Baqi.",
+      facts: ["Seven are in both al-Bukhari and Muslim", "Five are in Muslim alone", "Sa'id ibn al-Musayyib narrated from him"],
+      source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"),
+      difficulty: 5,
+      questions: [
+        { q: "How many hadith of Abu Ayyub are in the Musnad of Baqi?", a: "155", wrong: ["15", "550", "1,550"], why: "In the Musnad of Baqi he has 155 hadith." },
+        { q: "How many of Abu Ayyub's hadith are in both al-Bukhari and Muslim?", a: "Seven", wrong: ["Seventy", "One", "Twenty"], source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"), why: "Seven of them are in both al-Bukhari and Muslim." },
+        { q: "How many of Abu Ayyub's hadith are in Muslim alone?", a: "Five", wrong: ["Fifty", "None", "Fifteen"], source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"), why: "Five hadith are in Muslim alone." },
+        { q: "Sa'id ibn al-Musayyib narrated from Abu Ayyub.", tf: true, source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "حدث عنه: جابر بن سمرة، والبراء بن عازب"), why: "Jabir ibn Samurah, al-Bara, Sa'id ibn al-Musayyib and others narrated from him." }
       ]
     }
   ]
