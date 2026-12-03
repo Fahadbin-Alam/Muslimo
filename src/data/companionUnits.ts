@@ -8221,4 +8221,408 @@ const SAMURAH: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH];
+const IBN_UMAR: DeepUnit = {
+  key: "ibn-umar",
+  topicId: "sahabah",
+  branchId: "sahabi-abdullah-ibn-umar",
+  branch: { title: "Abdullah ibn Umar", description: "Umar's son who followed the Prophet's ﷺ steps word for word and freed a thousand people." },
+  name: "Abdullah ibn Umar",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "his-name",
+      title: "Abu Abd ar-Rahman, son of Umar",
+      line: "Abdullah ibn Umar was called Abu Abd ar-Rahman, of Quraysh.",
+      facts: ["He was the son of Umar ibn al-Khattab", "His kunya was Abu Abd ar-Rahman", "Adh-Dhahabi calls him the shaykh of Islam"],
+      source: siyar(3, 204, "Abdullah ibn Umar", "... ibn Adi ibn Ka'b ibn Lu'ayy ibn Ghalib: the imam, the model, the shaykh of Islam, Abu Abd ar-Rahman al-Qurashi al-Adawi, of Makkah and then Madinah. He accepted Islam young, then emigrated with his father before he reached puberty. He was thought too young on the day of Uhud, so his first battle was the Trench, and he was among those who pledged under the Tree. His mother, and the mother of the Mother of the Believers Hafsah, was Zaynab bint Maz'un, sister of Uthman ibn Maz'un al-Jumahi. He narrated much beneficial knowledge from the Prophet ﷺ, and from his father, Abu Bakr, Uthman, Ali, Bilal, Suhayb, Zayd ibn Thabit, his uncle Zayd, Sa'd, Ibn Mas'ud, his sister Hafsah, Aishah and others.", "الإمام، القدوة، شيخ الإسلام، أبو عبد الرحمن القرشي، العدوي، المكي، ثم المدني"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abdullah ibn Umar's kunya?", a: "Abu Abd ar-Rahman", wrong: ["Abu Hafs", "Abu Bakr", "Abu Muhammad"], why: "Abu Abd ar-Rahman al-Qurashi al-Adawi." },
+        { q: "Which clan of Quraysh was Ibn Umar from?", a: "Banu Adi", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Makhzum"], why: "He was al-Qurashi al-Adawi." },
+        { q: "Where did Ibn Umar live after Makkah?", a: "Madinah", wrong: ["Kufa", "Damascus", "Ta'if"], why: "Al-Makki, then al-Madani." },
+        { q: "Adh-Dhahabi calls Ibn Umar the shaykh of Islam.", tf: true, why: "The imam, the model, the shaykh of Islam." }
+      ]
+    },
+    {
+      slug: "his-mother",
+      title: "Hafsah's full brother",
+      line: "Ibn Umar and Hafsah had the same mother, Zaynab bint Maz'un.",
+      facts: ["His mother was Zaynab bint Maz'un", "She was the mother of Hafsah too", "She was the sister of Uthman ibn Maz'un"],
+      source: siyar(3, 204, "Abdullah ibn Umar", "... ibn Adi ibn Ka'b ibn Lu'ayy ibn Ghalib: the imam, the model, the shaykh of Islam, Abu Abd ar-Rahman al-Qurashi al-Adawi, of Makkah and then Madinah. He accepted Islam young, then emigrated with his father before he reached puberty. He was thought too young on the day of Uhud, so his first battle was the Trench, and he was among those who pledged under the Tree. His mother, and the mother of the Mother of the Believers Hafsah, was Zaynab bint Maz'un, sister of Uthman ibn Maz'un al-Jumahi. He narrated much beneficial knowledge from the Prophet ﷺ, and from his father, Abu Bakr, Uthman, Ali, Bilal, Suhayb, Zayd ibn Thabit, his uncle Zayd, Sa'd, Ibn Mas'ud, his sister Hafsah, Aishah and others.", "وأمه وأم أم المؤمنين حفصة: زينب بنت مظعون؛ أخت عثمان بن مظعون الجمحي"),
+      difficulty: 2,
+      questions: [
+        { q: "Who was Ibn Umar's mother?", a: "Zaynab bint Maz'un", wrong: ["Umm Kulthum bint Ali", "Hafsah bint Umar", "Asma bint Umays"], why: "His mother was Zaynab bint Maz'un." },
+        { q: "Which Mother of the Believers had the same mother as Ibn Umar?", a: "Hafsah", wrong: ["Aishah", "Umm Salamah", "Sawdah"], why: "His mother and the mother of Hafsah was Zaynab bint Maz'un." },
+        { q: "Whose sister was Ibn Umar's mother?", a: "Uthman ibn Maz'un", wrong: ["Uthman ibn Affan", "Abu Ubaydah", "Sa'id ibn Zayd"], why: "Sister of Uthman ibn Maz'un al-Jumahi." },
+        { q: "Ibn Umar narrated from his sister Hafsah.", tf: true, source: siyar(3, 204, "Abdullah ibn Umar", "... ibn Adi ibn Ka'b ibn Lu'ayy ibn Ghalib: the imam, the model, the shaykh of Islam, Abu Abd ar-Rahman al-Qurashi al-Adawi, of Makkah and then Madinah. He accepted Islam young, then emigrated with his father before he reached puberty. He was thought too young on the day of Uhud, so his first battle was the Trench, and he was among those who pledged under the Tree. His mother, and the mother of the Mother of the Believers Hafsah, was Zaynab bint Maz'un, sister of Uthman ibn Maz'un al-Jumahi. He narrated much beneficial knowledge from the Prophet ﷺ, and from his father, Abu Bakr, Uthman, Ali, Bilal, Suhayb, Zayd ibn Thabit, his uncle Zayd, Sa'd, Ibn Mas'ud, his sister Hafsah, Aishah and others.", "وحفصة أخته، وعائشة، وغيرهم"), why: "He narrated from his sister Hafsah, Aishah and others." }
+      ]
+    },
+    {
+      slug: "young-muslim",
+      title: "A Muslim before he was grown",
+      line: "Ibn Umar accepted Islam young and emigrated with his father.",
+      facts: ["He accepted Islam as a boy", "He emigrated with his father Umar", "He had not yet reached puberty"],
+      source: siyar(3, 204, "Abdullah ibn Umar", "... ibn Adi ibn Ka'b ibn Lu'ayy ibn Ghalib: the imam, the model, the shaykh of Islam, Abu Abd ar-Rahman al-Qurashi al-Adawi, of Makkah and then Madinah. He accepted Islam young, then emigrated with his father before he reached puberty. He was thought too young on the day of Uhud, so his first battle was the Trench, and he was among those who pledged under the Tree. His mother, and the mother of the Mother of the Believers Hafsah, was Zaynab bint Maz'un, sister of Uthman ibn Maz'un al-Jumahi. He narrated much beneficial knowledge from the Prophet ﷺ, and from his father, Abu Bakr, Uthman, Ali, Bilal, Suhayb, Zayd ibn Thabit, his uncle Zayd, Sa'd, Ibn Mas'ud, his sister Hafsah, Aishah and others.", "أسلم وهو صغير، ثم هاجر مع أبيه لم يحتلم"),
+      difficulty: 2,
+      questions: [
+        { q: "When did Ibn Umar accept Islam?", a: "As a young boy", wrong: ["As an old man", "After Badr", "At the Conquest"], why: "He accepted Islam while young." },
+        { q: "With whom did Ibn Umar make the Hijrah?", a: "His father", wrong: ["His uncle", "Abu Bakr", "Mus'ab"], why: "He emigrated with his father." },
+        { q: "Had Ibn Umar reached puberty at the Hijrah?", a: "Not yet", wrong: ["Yes, long before", "Yes, just then", "He was married"], why: "He emigrated with his father before reaching puberty." },
+        { q: "Ibn Umar made the Hijrah as a grown man.", tf: false, why: "He emigrated with his father before he reached puberty." }
+      ]
+    },
+    {
+      slug: "fourteen-and-fifteen",
+      title: "Fourteen at Uhud, fifteen at the Trench",
+      line: "Turned back at fourteen, allowed at fifteen.",
+      facts: ["At Uhud he was fourteen and not allowed", "At the Trench he was fifteen and allowed", "Umar ibn Abd al-Aziz made fifteen the line"],
+      source: hadith("bukhari", "2664", "Ibn Umar", "Sahih", "The Messenger of Allah ﷺ called me before him on the eve of Uhud when I was fourteen, and did not allow me. He called me on the eve of the Trench when I was fifteen, and allowed me. Umar ibn Abd al-Aziz said: this is the line between a child and a man.", "he called me in front of him on the eve of the battle of the Trench when I was fifteen years old"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Ibn Umar on the eve of Uhud?", a: "Fourteen", wrong: ["Ten", "Twelve", "Eighteen"], source: hadith("bukhari", "2664", "Ibn Umar", "Sahih", "The Messenger of Allah ﷺ called me before him on the eve of Uhud when I was fourteen, and did not allow me. He called me on the eve of the Trench when I was fifteen, and allowed me. Umar ibn Abd al-Aziz said: this is the line between a child and a man.", "while I was fourteen years of age at that time"), why: "On the eve of Uhud I was fourteen, and he did not allow me." },
+        { q: "How old was Ibn Umar on the eve of the Trench?", a: "Fifteen", wrong: ["Fourteen", "Thirteen", "Twenty"], why: "On the eve of the Trench I was fifteen, and he allowed me." },
+        { q: "Which caliph made fifteen the age of manhood after hearing this?", a: "Umar ibn Abd al-Aziz", wrong: ["Umar ibn al-Khattab", "Uthman", "Mu'awiyah"], source: hadith("bukhari", "2664", "Ibn Umar", "Sahih", "The Messenger of Allah ﷺ called me before him on the eve of Uhud when I was fourteen, and did not allow me. He called me on the eve of the Trench when I was fifteen, and allowed me. Umar ibn Abd al-Aziz said: this is the line between a child and a man.", "is the limit between childhood and manhood"), why: "Umar ibn Abd al-Aziz said: fifteen is the limit between childhood and manhood." },
+        { q: "Ibn Umar pledged under the Tree.", tf: true, source: siyar(3, 204, "Abdullah ibn Umar", "... ibn Adi ibn Ka'b ibn Lu'ayy ibn Ghalib: the imam, the model, the shaykh of Islam, Abu Abd ar-Rahman al-Qurashi al-Adawi, of Makkah and then Madinah. He accepted Islam young, then emigrated with his father before he reached puberty. He was thought too young on the day of Uhud, so his first battle was the Trench, and he was among those who pledged under the Tree. His mother, and the mother of the Mother of the Believers Hafsah, was Zaynab bint Maz'un, sister of Uthman ibn Maz'un al-Jumahi. He narrated much beneficial knowledge from the Prophet ﷺ, and from his father, Abu Bakr, Uthman, Ali, Bilal, Suhayb, Zayd ibn Thabit, his uncle Zayd, Sa'd, Ibn Mas'ud, his sister Hafsah, Aishah and others.", "وهو ممن بايع تحت الشجرة"), why: "He was among those who pledged under the Tree." }
+      ]
+    },
+    {
+      slug: "conquest-at-twenty",
+      title: "Twenty at the Conquest",
+      line: "Ibn Umar was at the Conquest of Makkah at twenty.",
+      facts: ["He was at the Conquest of Makkah", "He was twenty years old", "Mujahid reported it"],
+      source: siyar(3, 210, "Abdullah ibn Umar", "Abu Ishaq, from al-Bara: I and Ibn Umar were shown on the day of Badr, and the Messenger of Allah ﷺ found us too young. Mujahid said: Ibn Umar was at the Conquest when he was twenty.", "وقال مجاهد: شهد ابن عمر الفتح، وله عشرون سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "How old was Ibn Umar at the Conquest of Makkah?", a: "Twenty", wrong: ["Fifteen", "Thirty", "Twelve"], why: "Ibn Umar was at the Conquest when he was twenty." },
+        { q: "Who said Ibn Umar was at the Conquest at twenty?", a: "Mujahid", wrong: ["Nafi", "Ikrimah", "Ata"], why: "Mujahid said it." },
+        { q: "Which lands did Ibn Umar go to on campaign?", a: "Sham, Iraq, Basrah and Persia", wrong: ["India and China", "Rome and Spain", "Yemen only"], source: siyar(3, 208, "Abdullah ibn Umar", "He came to Sham, Iraq, Basrah and Persia on campaign. Ubaydullah ibn Umar, from Nafi: Ibn Umar used to colour his beard yellow. Zayd ibn Aslam: Ibn Umar used yellow dye until it filled his clothes. He was asked: you dye with yellow? He said: I saw the Messenger of Allah ﷺ dye with it. Hisham ibn Urwah said: I saw Ibn Umar's hair reaching his shoulders; I was brought to him and he kissed me.", "قدم الشام، والعراق، والبصرة، وفارس غازيا"), why: "He came to Sham, Iraq, Basrah and Persia on campaign." },
+        { q: "Ibn Umar was at the conquest of Egypt.", tf: true, source: siyar(3, 209, "Abdullah ibn Umar", "Abu Bakr ibn al-Barqi said: he was of middle height, dyed with yellow, and died in Makkah. Ibn Yunus said: Ibn Umar was at the conquest of Egypt and marked out a house there, and more than forty of its people narrated from him. Abu Ishaq as-Sabi'i said: I saw Ibn Umar, brown, large-bodied, his lower garment to the middle of his shins, doing tawaf. It is firmly reported that he said: I was shown to the Messenger of Allah ﷺ on the day of Uhud when I was fourteen, and he did not allow me.", "شهد ابن عمر فتح مصر، واختط بها"), why: "Ibn Yunus: Ibn Umar was at the conquest of Egypt." }
+      ]
+    },
+    {
+      slug: "master-of-himself",
+      title: "Master of himself",
+      line: "No young man of Quraysh held back from the world like him.",
+      facts: ["Ibn Mas'ud praised him", "He held himself back from the world", "Jabir said the world did not sway him"],
+      source: siyar(3, 211, "Abdullah ibn Umar", "Ibrahim said: Ibn Mas'ud said: of the young men of Quraysh, the one with most control over himself against the world is Abdullah ibn Umar. Salim ibn Abi al-Ja'd, from Jabir: there is none of us who met the world but it swayed him toward it, except Ibn Umar. From Aishah: I have seen no one hold more firmly to the first way than Ibn Umar. Abu Salamah ibn Abd ar-Rahman said: Ibn Umar died equal to his father in virtue.", "إن من أملك شباب قريش لنفسه عن الدنيا عبد الله بن عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Mas'ud praise in Ibn Umar?", a: "Control over himself against the world", wrong: ["His wealth", "His poetry", "His speed"], why: "Of the young men of Quraysh, the one with most control over himself against the world." },
+        { q: "Who said the world swayed all of them except Ibn Umar?", a: "Jabir", wrong: ["Anas", "Abu Hurayrah", "Ibn Abbas"], source: siyar(3, 211, "Abdullah ibn Umar", "Ibrahim said: Ibn Mas'ud said: of the young men of Quraysh, the one with most control over himself against the world is Abdullah ibn Umar. Salim ibn Abi al-Ja'd, from Jabir: there is none of us who met the world but it swayed him toward it, except Ibn Umar. From Aishah: I have seen no one hold more firmly to the first way than Ibn Umar. Abu Salamah ibn Abd ar-Rahman said: Ibn Umar died equal to his father in virtue.", "ما منا أحد أدرك الدنيا إلا وقد مالت به، إلا ابن عمر"), why: "Jabir: none of us met the world but it swayed him, except Ibn Umar." },
+        { q: "What did Aishah say Ibn Umar held to most firmly?", a: "The first way", wrong: ["His father's wealth", "His tribe", "The market"], source: siyar(3, 211, "Abdullah ibn Umar", "Ibrahim said: Ibn Mas'ud said: of the young men of Quraysh, the one with most control over himself against the world is Abdullah ibn Umar. Salim ibn Abi al-Ja'd, from Jabir: there is none of us who met the world but it swayed him toward it, except Ibn Umar. From Aishah: I have seen no one hold more firmly to the first way than Ibn Umar. Abu Salamah ibn Abd ar-Rahman said: Ibn Umar died equal to his father in virtue.", "ما رأيت أحدا ألزم للأمر الأول من ابن عمر"), why: "I have seen no one hold more firmly to the first way than Ibn Umar." },
+        { q: "Ibn Mas'ud praised Ibn Umar among the youth of Quraysh.", tf: true, why: "Of the young men of Quraysh, Abdullah ibn Umar." }
+      ]
+    },
+    {
+      slug: "no-peer",
+      title: "A time with no peer",
+      line: "Umar had peers in his time; his son lived on with none.",
+      facts: ["Abu Salamah compared him with his father", "Umar had peers in his time", "Ibn Umar remained when he had no peer"],
+      source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "إن عمر كان في زمان له فيه نظراء، وإن ابن عمر بقي في زمان ليس له فيه نظير"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Abu Salamah say Ibn Umar was special?", a: "He remained in a time with no peer", wrong: ["He was richer than Umar", "He ruled longer", "He had more sons"], why: "Ibn Umar remained in a time when he had no peer." },
+        { q: "Who said Ibn Umar died equal to his father in virtue?", a: "Abu Salamah", wrong: ["Ibn Abbas", "Az-Zuhri", "Ikrimah"], source: siyar(3, 211, "Abdullah ibn Umar", "Ibrahim said: Ibn Mas'ud said: of the young men of Quraysh, the one with most control over himself against the world is Abdullah ibn Umar. Salim ibn Abi al-Ja'd, from Jabir: there is none of us who met the world but it swayed him toward it, except Ibn Umar. From Aishah: I have seen no one hold more firmly to the first way than Ibn Umar. Abu Salamah ibn Abd ar-Rahman said: Ibn Umar died equal to his father in virtue.", "مات ابن عمر وهو في الفضل مثل أبيه"), why: "Abu Salamah: Ibn Umar died equal to his father in virtue." },
+        { q: "Whom would Ibn al-Musayyib testify for as of Paradise?", a: "Ibn Umar", wrong: ["Himself", "Ka'b al-Ahbar", "His own son"], source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "لو شهدت لأحد أنه من أهل الجنة، لشهدت لابن عمر"), why: "If I were to testify for anyone, I would testify for Ibn Umar." },
+        { q: "Ibn al-Musayyib said Ibn Umar was the best of those left when he died.", tf: true, source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "كان ابن عمر يوم مات خير من بقي"), why: "On the day Ibn Umar died he was the best of those who remained." }
+      ]
+    },
+    {
+      slug: "most-scrupulous",
+      title: "No one more scrupulous",
+      line: "Tawus said he never saw anyone more careful in religion.",
+      facts: ["Tawus praised his wara', his scrupulousness", "Maymun ibn Mihran said the same", "He planted no tree after the Prophet ﷺ"],
+      source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "وعن طاووس: ما رأيت أورع من ابن عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Tawus say about Ibn Umar?", a: "He never saw anyone more scrupulous", wrong: ["He was too strict", "He was the best poet", "He spoke too much"], why: "I have seen no one more scrupulous than Ibn Umar." },
+        { q: "What did Ibn Umar never do after the Prophet ﷺ died?", a: "Plant a tree", wrong: ["Pray at night", "Give charity", "Go to Hajj"], source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "ما غرست غرسا منذ توفي رسول الله"), why: "I have not planted a single tree since the Messenger of Allah ﷺ died." },
+        { q: "What were Ibn Umar's house things worth, said Maymun?", a: "Under a hundred dirhams", wrong: ["A thousand dinars", "Ten camels", "A palace"], source: siyar(3, 213, "Abdullah ibn Umar", "Ibn Sirin said: the engraving of Ibn Umar's ring was: Abdullah ibn Umar. Abu Ja'far al-Baqir said: when Ibn Umar heard a hadith from the Messenger of Allah ﷺ he would not add to it nor take from it, and no one was like him in that. Maymun said: I went in to Ibn Umar and valued everything in his house of furniture, and it was not worth a hundred dirhams.", "فقومت كل شيء في بيته من أثاث ما يسوى مائة درهم"), why: "I valued everything in his house, and it was not worth a hundred dirhams." },
+        { q: "Maymun ibn Mihran also praised Ibn Umar's scrupulousness.", tf: true, source: siyar(3, 212, "Abdullah ibn Umar", "Abu Salamah said: Umar lived in a time when he had peers, and Ibn Umar remained in a time when he had no peer. Ibn al-Musayyib said: if I were to testify for anyone that he is of the people of Paradise, I would testify for Ibn Umar. Qatadah heard Ibn al-Musayyib say: on the day Ibn Umar died he was the best of those who remained. From Tawus: I have seen no one more scrupulous than Ibn Umar. Amr ibn Dinar said: Ibn Umar said: I have not planted a single tree since the Messenger of Allah ﷺ died. Musa ibn Dihqan said: I saw Ibn Umar wear his lower garment to the middle of his shins.", "وكذا يروى عن: ميمون بن مهران"), why: "The same is reported from Maymun ibn Mihran." }
+      ]
+    },
+    {
+      slug: "word-for-word",
+      title: "Not a word more or less",
+      line: "Ibn Umar passed on hadith without adding or dropping a word.",
+      facts: ["He added nothing to a hadith", "He took nothing away", "No one was like him in that"],
+      source: siyar(3, 213, "Abdullah ibn Umar", "Ibn Sirin said: the engraving of Ibn Umar's ring was: Abdullah ibn Umar. Abu Ja'far al-Baqir said: when Ibn Umar heard a hadith from the Messenger of Allah ﷺ he would not add to it nor take from it, and no one was like him in that. Maymun said: I went in to Ibn Umar and valued everything in his house of furniture, and it was not worth a hundred dirhams.", "كان ابن عمر إذا سمع من رسول الله -صلى الله عليه وسلم - حديثا لا يزيد ولا ينقص"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Ibn Umar pass on what he heard?", a: "Without adding or dropping anything", wrong: ["In his own words", "Only the meaning", "Shortened"], why: "He would not add to it nor take from it." },
+        { q: "Who described Ibn Umar's exactness?", a: "Abu Ja'far al-Baqir", wrong: ["Al-Hasan al-Basri", "Abu Hanifah", "Al-Bukhari"], why: "Abu Ja'far al-Baqir said it." },
+        { q: "How many hadith did ash-Sha'bi hear from Ibn Umar in a year?", a: "One", wrong: ["Ten", "A hundred", "None"], source: siyar(3, 214, "Abdullah ibn Umar", "Ash-Sha'bi said: I sat with Ibn Umar for a year and heard him narrate only one hadith from the Prophet ﷺ. Mujahid said: I accompanied Ibn Umar to Madinah and heard him narrate only one hadith from the Messenger of Allah ﷺ. Asim ibn Muhammad al-Umari, from his father: I never heard Ibn Umar mention the Prophet ﷺ without weeping. Nafi: when Ibn Umar recited: has the time not come for those who believe that their hearts humble themselves to the remembrance of Allah, he wept until weeping overcame him.", "جالست ابن عمر سنة، فما سمعته يحدث عن النبي -صلى الله عليه وسلم - إلا حديثا واحدا"), why: "I sat with Ibn Umar for a year and heard only one hadith." },
+        { q: "Mujahid travelled with Ibn Umar and heard many hadith on the way.", tf: false, source: siyar(3, 214, "Abdullah ibn Umar", "Ash-Sha'bi said: I sat with Ibn Umar for a year and heard him narrate only one hadith from the Prophet ﷺ. Mujahid said: I accompanied Ibn Umar to Madinah and heard him narrate only one hadith from the Messenger of Allah ﷺ. Asim ibn Muhammad al-Umari, from his father: I never heard Ibn Umar mention the Prophet ﷺ without weeping. Nafi: when Ibn Umar recited: has the time not come for those who believe that their hearts humble themselves to the remembrance of Allah, he wept until weeping overcame him.", "صحبت ابن عمر إلى المدينة، فما سمعته يحدث عن رسول الله -صلى الله عليه وسلم - إلا حديثا"), why: "He heard him narrate only one hadith." }
+      ]
+    },
+    {
+      slug: "his-tears",
+      title: "He wept at the Prophet's ﷺ name",
+      line: "Ibn Umar never mentioned the Prophet ﷺ without weeping.",
+      facts: ["He wept when he mentioned the Prophet ﷺ", "Al-Hadid 16 made him weep", "Al-Mutaffifin 6 made him fall weeping"],
+      source: siyar(3, 214, "Abdullah ibn Umar", "Ash-Sha'bi said: I sat with Ibn Umar for a year and heard him narrate only one hadith from the Prophet ﷺ. Mujahid said: I accompanied Ibn Umar to Madinah and heard him narrate only one hadith from the Messenger of Allah ﷺ. Asim ibn Muhammad al-Umari, from his father: I never heard Ibn Umar mention the Prophet ﷺ without weeping. Nafi: when Ibn Umar recited: has the time not come for those who believe that their hearts humble themselves to the remembrance of Allah, he wept until weeping overcame him.", "ما سمعت ابن عمر ذكر النبي -صلى الله عليه وسلم - إلا بكى"),
+      difficulty: 3,
+      questions: [
+        { q: "What happened whenever Ibn Umar mentioned the Prophet ﷺ?", a: "He wept", wrong: ["He smiled", "He stood up", "He fell silent"], why: "I never heard Ibn Umar mention the Prophet ﷺ without weeping." },
+        { q: "Which ayah made Ibn Umar weep until it overcame him?", a: "Has the time not come for those who believe", wrong: ["The Throne Verse", "Al-Fatihah", "Say: He is Allah, One"], source: siyar(3, 214, "Abdullah ibn Umar", "Ash-Sha'bi said: I sat with Ibn Umar for a year and heard him narrate only one hadith from the Prophet ﷺ. Mujahid said: I accompanied Ibn Umar to Madinah and heard him narrate only one hadith from the Messenger of Allah ﷺ. Asim ibn Muhammad al-Umari, from his father: I never heard Ibn Umar mention the Prophet ﷺ without weeping. Nafi: when Ibn Umar recited: has the time not come for those who believe that their hearts humble themselves to the remembrance of Allah, he wept until weeping overcame him.", "ألم يأن للذين آمنوا أن تخشع قلوبهم لذكر الله"), why: "When he recited: has the time not come for those who believe, he wept." },
+        { q: "At which ayah did Ibn Umar weep and stop reading?", a: "The day mankind stands for the Lord of the worlds", wrong: ["Read in the name of your Lord", "By the morning light", "We gave you al-Kawthar"], source: siyar(3, 235, "Abdullah ibn Umar", "Nafi, from Ibn Umar: he used to pray through the night, then say: Nafi, has the dawn hour come? I would say: no. He would go back to prayer until I said: yes. Then he would sit, seek forgiveness and make dua until morning. Tawus said: I have not seen anyone pray like Ibn Umar, more fully facing the qiblah with his face, hands and feet.", "أن ابن عمر قرأ، فبلغ"), why: "He reached: the day mankind will stand before the Lord of the worlds, and wept until he fell." },
+        { q: "Ibn Umar wept while Ubayd ibn Umayr was preaching.", tf: true, source: siyar(3, 214, "Abdullah ibn Umar", "Ash-Sha'bi said: I sat with Ibn Umar for a year and heard him narrate only one hadith from the Prophet ﷺ. Mujahid said: I accompanied Ibn Umar to Madinah and heard him narrate only one hadith from the Messenger of Allah ﷺ. Asim ibn Muhammad al-Umari, from his father: I never heard Ibn Umar mention the Prophet ﷺ without weeping. Nafi: when Ibn Umar recited: has the time not come for those who believe that their hearts humble themselves to the remembrance of Allah, he wept until weeping overcame him.", "وعبيد يقص، فرأيت ابن عمر، ودموعه تهراق"), why: "I saw Ibn Umar with Ubayd ibn Umayr preaching, and his tears were flowing." }
+      ]
+    },
+    {
+      slug: "at-home",
+      title: "Wudu and the mushaf",
+      line: "At home: wudu for each prayer, the mushaf between.",
+      facts: ["Nafi was asked what he did at home", "Wudu for every prayer", "The mushaf between the prayers"],
+      source: siyar(3, 215, "Abdullah ibn Umar", "Nafi was asked: what did Ibn Umar do at home? He said: you could not manage it: wudu for every prayer, and the mushaf between them. Nafi: if Ibn Umar missed the Isha prayer in congregation, he spent the rest of his night in prayer. Nafi said: Ibn Umar did not fast while travelling, and hardly ever left fasting at home. Ibn Shihab, from Salim: Ibn Umar never cursed a servant of his except once, and then he freed him. Ata the freed man of Ibn Siba said: I lent Ibn Umar two thousand dirhams, and he repaid me with two hundred dirhams more.", "لا تطيقونه: الوضوء لكل صلاة، والمصحف فيما بينهما"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Umar do between prayers at home?", a: "Read the mushaf", wrong: ["Slept", "Traded", "Wrote poetry"], why: "Wudu for every prayer, and the mushaf between them." },
+        { q: "How often did Ibn Umar make wudu at home?", a: "For every prayer", wrong: ["Once a day", "Only on Fridays", "Only for Fajr"], why: "Wudu for every prayer." },
+        { q: "What did Ibn Umar do if he missed Isha in congregation?", a: "Prayed the rest of the night", wrong: ["Slept early", "Prayed it the next day", "Fasted the next day"], source: siyar(3, 215, "Abdullah ibn Umar", "Nafi was asked: what did Ibn Umar do at home? He said: you could not manage it: wudu for every prayer, and the mushaf between them. Nafi: if Ibn Umar missed the Isha prayer in congregation, he spent the rest of his night in prayer. Nafi said: Ibn Umar did not fast while travelling, and hardly ever left fasting at home. Ibn Shihab, from Salim: Ibn Umar never cursed a servant of his except once, and then he freed him. Ata the freed man of Ibn Siba said: I lent Ibn Umar two thousand dirhams, and he repaid me with two hundred dirhams more.", "أن ابن عمر كان إذا فاتته العشاء في جماعة، أحيى بقية ليلته"), why: "He spent the rest of his night in prayer." },
+        { q: "Nafi said: you could not manage what Ibn Umar did at home.", tf: true, why: "He said: you could not manage it." }
+      ]
+    },
+    {
+      slug: "till-the-dawn",
+      title: "Nafi, has dawn come?",
+      line: "Ibn Umar prayed through the night, asking Nafi if dawn had come.",
+      facts: ["He prayed through the night", "He asked Nafi if the pre-dawn had come", "Then he sought forgiveness until morning"],
+      source: siyar(3, 235, "Abdullah ibn Umar", "Nafi, from Ibn Umar: he used to pray through the night, then say: Nafi, has the dawn hour come? I would say: no. He would go back to prayer until I said: yes. Then he would sit, seek forgiveness and make dua until morning. Tawus said: I have not seen anyone pray like Ibn Umar, more fully facing the qiblah with his face, hands and feet.", "أنه كان يحيي الليل صلاة، ثم يقول: يا نافع، أسحرنا؟"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Umar ask Nafi during the night?", a: "Has the pre-dawn come?", wrong: ["Is the food ready?", "Who is at the door?", "Has the rain stopped?"], why: "He would say: Nafi, has the dawn hour come?" },
+        { q: "What did Ibn Umar do once the pre-dawn came?", a: "Sat, sought forgiveness and made dua", wrong: ["Slept", "Ate a big meal", "Went to the market"], source: siyar(3, 235, "Abdullah ibn Umar", "Nafi, from Ibn Umar: he used to pray through the night, then say: Nafi, has the dawn hour come? I would say: no. He would go back to prayer until I said: yes. Then he would sit, seek forgiveness and make dua until morning. Tawus said: I have not seen anyone pray like Ibn Umar, more fully facing the qiblah with his face, hands and feet.", "فيقعد، ويستغفر، ويدعو حتى يصبح"), why: "He would sit, seek forgiveness and make dua until morning." },
+        { q: "What did Tawus say about Ibn Umar's prayer?", a: "No one faced the qiblah more fully", wrong: ["It was too short", "It was too loud", "He prayed sitting"], source: siyar(3, 235, "Abdullah ibn Umar", "Nafi, from Ibn Umar: he used to pray through the night, then say: Nafi, has the dawn hour come? I would say: no. He would go back to prayer until I said: yes. Then he would sit, seek forgiveness and make dua until morning. Tawus said: I have not seen anyone pray like Ibn Umar, more fully facing the qiblah with his face, hands and feet.", "ما رأيت مصليا مثل ابن عمر أشد استقبالا للقبلة بوجهه وكفيه وقدميه"), why: "No one faced the qiblah more fully, with face, hands and feet." },
+        { q: "When Nafi said no, Ibn Umar went back to prayer.", tf: true, why: "He would go back to prayer until I said: yes." }
+      ]
+    },
+    {
+      slug: "his-fasting",
+      title: "Fasting at home",
+      line: "Ibn Umar did not fast on journeys, and hardly stopped at home.",
+      facts: ["He did not fast while travelling", "At home he hardly ever left fasting", "Nafi reported it"],
+      source: siyar(3, 215, "Abdullah ibn Umar", "Nafi was asked: what did Ibn Umar do at home? He said: you could not manage it: wudu for every prayer, and the mushaf between them. Nafi: if Ibn Umar missed the Isha prayer in congregation, he spent the rest of his night in prayer. Nafi said: Ibn Umar did not fast while travelling, and hardly ever left fasting at home. Ibn Shihab, from Salim: Ibn Umar never cursed a servant of his except once, and then he freed him. Ata the freed man of Ibn Siba said: I lent Ibn Umar two thousand dirhams, and he repaid me with two hundred dirhams more.", "كان ابن عمر لا يصوم في السفر، ولا يكاد يفطر في الحضر"),
+      difficulty: 3,
+      questions: [
+        { q: "Did Ibn Umar fast while travelling?", a: "No", wrong: ["Yes, always", "Only on Mondays", "Only in winter"], why: "Ibn Umar did not fast while travelling." },
+        { q: "How did Ibn Umar fast at home?", a: "He hardly ever stopped", wrong: ["Never", "Only Ramadan", "Once a month"], why: "He hardly ever left fasting at home." },
+        { q: "How long had Ibn Umar gone without eating his fill, he told a man?", a: "Four months", wrong: ["Four days", "Four years", "Forty days"], source: siyar(3, 222, "Abdullah ibn Umar", "Ibn Sirin: a man said to Ibn Umar: shall I make you a jawarish, a digestive? He said: what is it? He said: something that eases you when food weighs on you. He said: I have not eaten my fill for four months, and not because I cannot find it, but I knew a people who were full one time and hungry another.", "فقال: ما شبعت منذ أربعة أشهر"), why: "I have not eaten my fill for four months." },
+        { q: "Ibn Umar said he could not find food to eat his fill.", tf: false, source: siyar(3, 222, "Abdullah ibn Umar", "Ibn Sirin: a man said to Ibn Umar: shall I make you a jawarish, a digestive? He said: what is it? He said: something that eases you when food weighs on you. He said: I have not eaten my fill for four months, and not because I cannot find it, but I knew a people who were full one time and hungry another.", "وما ذاك أن لا أكون له واجدا"), why: "Not because I cannot find it, but I knew a people who were full one time and hungry another." }
+      ]
+    },
+    {
+      slug: "cursed-once",
+      title: "He cursed only once",
+      line: "Ibn Umar cursed a servant only once, and then freed him.",
+      facts: ["He cursed a servant only once", "Then he freed him", "Another time he stopped mid-word"],
+      source: siyar(3, 215, "Abdullah ibn Umar", "Nafi was asked: what did Ibn Umar do at home? He said: you could not manage it: wudu for every prayer, and the mushaf between them. Nafi: if Ibn Umar missed the Isha prayer in congregation, he spent the rest of his night in prayer. Nafi said: Ibn Umar did not fast while travelling, and hardly ever left fasting at home. Ibn Shihab, from Salim: Ibn Umar never cursed a servant of his except once, and then he freed him. Ata the freed man of Ibn Siba said: I lent Ibn Umar two thousand dirhams, and he repaid me with two hundred dirhams more.", "ما لعن ابن عمر خادما له إلا مرة، فأعتقه"),
+      difficulty: 3,
+      questions: [
+        { q: "How many times did Ibn Umar curse a servant?", a: "Once", wrong: ["Never", "Every day", "Three times"], why: "Ibn Umar never cursed a servant except once." },
+        { q: "What did Ibn Umar do after cursing his servant?", a: "Freed him", wrong: ["Sold him", "Beat him", "Sent him away"], why: "Then he freed him." },
+        { q: "What did Ibn Umar say when he stopped a curse halfway?", a: "I do not like to say this word", wrong: ["He deserves it", "Forgive me later", "Bring me water"], source: siyar(3, 218, "Abdullah ibn Umar", "It seemed to me he meant the words of Allah: you will not attain righteousness until you spend from what you love. Ibn Shihab: Ibn Umar wanted to curse a servant; he began and did not finish, and said: I do not like to say this word. Nafi: twenty-some thousand were brought to Ibn Umar, and he did not stand up until he had given it away. Ayyub ibn Wa'il: ten thousand were brought to Ibn Umar and he gave it out, and in the morning he was asking to buy fodder for his camel for a dirham on credit. Nafi: Ibn Umar did not die until he had freed a thousand people or more.", "ما أحب أن أقول هذه الكلمة"), why: "He did not finish it and said: I do not like to say this word." },
+        { q: "Salim, Ibn Umar's son, reported this.", tf: true, why: "Ibn Shihab, from Salim." }
+      ]
+    },
+    {
+      slug: "repaid-more",
+      title: "He paid back more",
+      line: "Ibn Umar borrowed two thousand and repaid two hundred extra.",
+      facts: ["Ata lent him two thousand dirhams", "He paid back two hundred more", "No extra was set in the loan"],
+      source: siyar(3, 215, "Abdullah ibn Umar", "Nafi was asked: what did Ibn Umar do at home? He said: you could not manage it: wudu for every prayer, and the mushaf between them. Nafi: if Ibn Umar missed the Isha prayer in congregation, he spent the rest of his night in prayer. Nafi said: Ibn Umar did not fast while travelling, and hardly ever left fasting at home. Ibn Shihab, from Salim: Ibn Umar never cursed a servant of his except once, and then he freed him. Ata the freed man of Ibn Siba said: I lent Ibn Umar two thousand dirhams, and he repaid me with two hundred dirhams more.", "أقرضت ابن عمر ألفي درهم، فوفانيها بزائد مائتي درهم"),
+      difficulty: 3,
+      questions: [
+        { q: "How much did Ata lend Ibn Umar?", a: "Two thousand dirhams", wrong: ["Two hundred", "Twenty thousand", "Two dinars"], why: "I lent Ibn Umar two thousand dirhams." },
+        { q: "How much extra did Ibn Umar pay back?", a: "Two hundred dirhams", wrong: ["Nothing", "Two thousand", "Twenty"], why: "He repaid me with two hundred more." },
+        { q: "Whose freed man was Ata, the lender?", a: "Ibn Siba", wrong: ["Ibn Umar", "Ibn Abbas", "Abu Bakr"], why: "Ata the freed man of Ibn Siba." },
+        { q: "Ibn Umar paid back less than he borrowed.", tf: false, why: "He repaid two hundred more." }
+      ]
+    },
+    {
+      slug: "where-is-allah",
+      title: "Then where is Allah?",
+      line: "A shepherd asked: then where is Allah? Ibn Umar freed him.",
+      facts: ["Ibn Umar tested a shepherd slave", "The shepherd said: then where is Allah?", "Ibn Umar bought him, freed him and gave him the flock"],
+      source: siyar(3, 216, "Abdullah ibn Umar", "Abdullah ibn Dinar said: I went out with Ibn Umar to Makkah. A shepherd came down to us from a mountain. Ibn Umar said: sell me a sheep from the flock. He said: I am a slave. He said: tell your master the wolf ate it. He said: then where is Allah? Ibn Umar said: where is Allah! Then he wept, and later bought him and freed him. In the report of Ibn Abi Rawwad, from Nafi: he freed him and bought him the flock.", "قال: فأين الله - عز وجل -؟"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Ibn Umar tell the shepherd to say to his master?", a: "The wolf ate it", wrong: ["It ran away", "It was sold", "It got sick"], source: siyar(3, 216, "Abdullah ibn Umar", "Abdullah ibn Dinar said: I went out with Ibn Umar to Makkah. A shepherd came down to us from a mountain. Ibn Umar said: sell me a sheep from the flock. He said: I am a slave. He said: tell your master the wolf ate it. He said: then where is Allah? Ibn Umar said: where is Allah! Then he wept, and later bought him and freed him. In the report of Ibn Abi Rawwad, from Nafi: he freed him and bought him the flock.", "قال: قل لسيدك: أكلها الذئب"), why: "Tell your master the wolf ate it." },
+        { q: "What did the shepherd answer?", a: "Then where is Allah?", wrong: ["Pay me more", "My master is away", "I will think"], why: "He said: then where is Allah?" },
+        { q: "What did Ibn Umar do for the shepherd later?", a: "Bought him and freed him", wrong: ["Hired him", "Reported him", "Forgot him"], source: siyar(3, 216, "Abdullah ibn Umar", "Abdullah ibn Dinar said: I went out with Ibn Umar to Makkah. A shepherd came down to us from a mountain. Ibn Umar said: sell me a sheep from the flock. He said: I am a slave. He said: tell your master the wolf ate it. He said: then where is Allah? Ibn Umar said: where is Allah! Then he wept, and later bought him and freed him. In the report of Ibn Abi Rawwad, from Nafi: he freed him and bought him the flock.", "ثم بكى، ثم اشتراه بعد، فأعتقه"), why: "Then he wept, and later bought him and freed him." },
+        { q: "In one report, Ibn Umar also bought him the flock.", tf: true, source: siyar(3, 216, "Abdullah ibn Umar", "Abdullah ibn Dinar said: I went out with Ibn Umar to Makkah. A shepherd came down to us from a mountain. Ibn Umar said: sell me a sheep from the flock. He said: I am a slave. He said: tell your master the wolf ate it. He said: then where is Allah? Ibn Umar said: where is Allah! Then he wept, and later bought him and freed him. In the report of Ibn Abi Rawwad, from Nafi: he freed him and bought him the flock.", "فأعتقه، واشترى له الغنم"), why: "He freed him and bought him the flock." }
+      ]
+    },
+    {
+      slug: "what-he-loved",
+      title: "What he loved, he gave",
+      line: "Whatever of his wealth Ibn Umar liked, he gave for Allah.",
+      facts: ["He gave away what pleased him most", "He made his favourite camel a sacrifice", "He freed Nafi rather than sell him"],
+      source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "ما أعجب ابن عمر شيء من ماله إلا قدمه"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Umar do with things of his that he liked?", a: "Gave them for Allah", wrong: ["Locked them away", "Sold them", "Showed them off"], why: "Nothing of his wealth pleased Ibn Umar but he gave it away." },
+        { q: "What did Ibn Umar do with the she-camel he liked?", a: "Made her a sacrifice", wrong: ["Raced her", "Sold her", "Rode her to Sham"], source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "فجللها، وقلدها، وجعلها في بدنه"), why: "He made her one of his sacrificial animals." },
+        { q: "How much did Abdullah ibn Ja'far offer for Nafi?", a: "Ten thousand", wrong: ["One hundred", "One thousand", "A camel"], source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "أعطى عبد الله بن جعفر ابن عمر بنافع عشرة آلاف"), why: "Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi." },
+        { q: "Ibn Umar sold Nafi for ten thousand.", tf: false, source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "هو حر لوجه الله"), why: "He said: he is free for the sake of Allah." }
+      ]
+    },
+    {
+      slug: "erase-it-yourself",
+      title: "Erase it yourself",
+      line: "A slave gave up; Ibn Umar freed him and his family.",
+      facts: ["A slave could not finish paying for his freedom", "Ibn Umar let him erase the contract himself", "He freed him, his two sons and their mothers"],
+      source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "فمحاها، ففاضت عينا عبد الله، وقال: اذهب فأنت حر"),
+      difficulty: 3,
+      questions: [
+        { q: "How much was the slave's freedom contract?", a: "Forty thousand", wrong: ["Four thousand", "Four hundred", "A hundred thousand"], source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "غلاما له بأربعين ألفا"), why: "Ibn Umar made a contract with a slave for forty thousand." },
+        { q: "What did Ibn Umar say when the slave asked him to erase it?", a: "Erase it yourself if you wish", wrong: ["Pay the rest", "Go to the judge", "I will sell you"], source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "فقال: لا، ولكن امحها أنت إن شئت"), why: "No, but erase it yourself if you wish." },
+        { q: "What did Ibn Umar say after it was erased?", a: "Go, you are free", wrong: ["Go back to work", "Now pay double", "Leave the city"], why: "Go, you are free." },
+        { q: "Ibn Umar also freed the man's two sons.", tf: true, source: siyar(3, 217, "Abdullah ibn Umar", "Nafi said: nothing of his wealth pleased Ibn Umar but he gave it away for Allah. Once, riding his she-camel, he liked her, so he made her kneel, told Nafi to take off her saddle, and made her one of his sacrificial animals. A slave of his had a contract to buy his freedom for forty thousand; he paid fifteen thousand, then came and said: I cannot pay, here is my contract, erase it. Ibn Umar said: no, but erase it yourself if you wish. He erased it, and Abdullah's eyes filled with tears, and he said: go, you are free. He said: be good to my two sons. He said: they are free. Abdullah ibn Ja'far offered Ibn Umar ten thousand for Nafi; he said: is there not something better than that? He is free for the sake of Allah.", "قال: هما حران"), why: "He said: they are free." }
+      ]
+    },
+    {
+      slug: "a-thousand-freed",
+      title: "A thousand freed",
+      line: "Ibn Umar gave his money away fast and freed a thousand people.",
+      facts: ["He gave twenty-some thousand away before standing up", "Next day he bought fodder on credit", "He freed a thousand people or more"],
+      source: siyar(3, 218, "Abdullah ibn Umar", "It seemed to me he meant the words of Allah: you will not attain righteousness until you spend from what you love. Ibn Shihab: Ibn Umar wanted to curse a servant; he began and did not finish, and said: I do not like to say this word. Nafi: twenty-some thousand were brought to Ibn Umar, and he did not stand up until he had given it away. Ayyub ibn Wa'il: ten thousand were brought to Ibn Umar and he gave it out, and in the morning he was asking to buy fodder for his camel for a dirham on credit. Nafi: Ibn Umar did not die until he had freed a thousand people or more.", "ما مات ابن عمر حتى أعتق ألف إنسان، أو زاد"),
+      difficulty: 3,
+      questions: [
+        { q: "How many people had Ibn Umar freed by his death?", a: "A thousand or more", wrong: ["Ten", "A hundred", "None"], why: "Ibn Umar did not die until he had freed a thousand people or more." },
+        { q: "What did Ibn Umar do when twenty-some thousand were brought to him?", a: "Gave it all before standing", wrong: ["Bought land", "Kept it for his sons", "Sent it back"], source: siyar(3, 218, "Abdullah ibn Umar", "It seemed to me he meant the words of Allah: you will not attain righteousness until you spend from what you love. Ibn Shihab: Ibn Umar wanted to curse a servant; he began and did not finish, and said: I do not like to say this word. Nafi: twenty-some thousand were brought to Ibn Umar, and he did not stand up until he had given it away. Ayyub ibn Wa'il: ten thousand were brought to Ibn Umar and he gave it out, and in the morning he was asking to buy fodder for his camel for a dirham on credit. Nafi: Ibn Umar did not die until he had freed a thousand people or more.", "أتي ابن عمر ببضعة وعشرين ألفا، فما قام حتى أعطاها"), why: "He did not stand up until he had given it away." },
+        { q: "After giving out ten thousand, what did Ibn Umar buy on credit?", a: "Fodder for his camel", wrong: ["A new house", "A sword", "Silk clothes"], source: siyar(3, 218, "Abdullah ibn Umar", "It seemed to me he meant the words of Allah: you will not attain righteousness until you spend from what you love. Ibn Shihab: Ibn Umar wanted to curse a servant; he began and did not finish, and said: I do not like to say this word. Nafi: twenty-some thousand were brought to Ibn Umar, and he did not stand up until he had given it away. Ayyub ibn Wa'il: ten thousand were brought to Ibn Umar and he gave it out, and in the morning he was asking to buy fodder for his camel for a dirham on credit. Nafi: Ibn Umar did not die until he had freed a thousand people or more.", "وأصبح يطلب لراحلته علفا بدرهم نسيئة"), why: "In the morning he was seeking fodder for his camel for a dirham on credit." },
+        { q: "Ibn Umar kept the money he was given.", tf: false, why: "He gave it away and freed a thousand people." }
+      ]
+    },
+    {
+      slug: "the-grapes",
+      title: "The grapes for the beggar",
+      line: "Ill and longing for grapes, Ibn Umar gave them to a beggar.",
+      facts: ["He was ill and wanted grapes", "A beggar followed the grapes in", "He said: give them to him"],
+      source: siyar(3, 220, "Abdullah ibn Umar", "Nafi said: Ibn Umar was ill and longed for grapes when they first came in. His wife sent a dirham and bought a bunch, and a beggar followed the messenger. When he came in, the beggar said: the beggar, the beggar. Ibn Umar said: give it to him. They gave it to him.", "فقال ابن عمر: أعطوه إياه"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Ibn Umar long for when he was ill?", a: "Grapes", wrong: ["Meat", "Honey", "Milk"], source: siyar(3, 220, "Abdullah ibn Umar", "Nafi said: Ibn Umar was ill and longed for grapes when they first came in. His wife sent a dirham and bought a bunch, and a beggar followed the messenger. When he came in, the beggar said: the beggar, the beggar. Ibn Umar said: give it to him. They gave it to him.", "مرض ابن عمر، فاشتهى عنبا أول ما جاء"), why: "Ibn Umar was ill and longed for grapes." },
+        { q: "Who followed the grapes into the house?", a: "A beggar", wrong: ["A thief", "A cat", "A guest from Kufa"], why: "A beggar followed the messenger in." },
+        { q: "What did Ibn Umar say about the grapes?", a: "Give them to him", wrong: ["Hide them", "Sell them", "Share half"], why: "Ibn Umar said: give it to him." },
+        { q: "The grapes cost a dirham.", tf: true, source: siyar(3, 220, "Abdullah ibn Umar", "Nafi said: Ibn Umar was ill and longed for grapes when they first came in. His wife sent a dirham and bought a bunch, and a beggar followed the messenger. When he came in, the beggar said: the beggar, the beggar. Ibn Umar said: give it to him. They gave it to him.", "فأرسلت امرأته بدرهم، فاشترت به عنقودا"), why: "His wife sent a dirham and bought a bunch." }
+      ]
+    },
+    {
+      slug: "just-to-greet",
+      title: "Out only to say salam",
+      line: "Ibn Umar went out with no need but to greet people.",
+      facts: ["He went out just to give salam", "He greeted small and great", "He loved to be greeted back"],
+      source: siyar(3, 221, "Abdullah ibn Umar", "Husayn: Ibn Umar said: I go out with no need except to greet people with salam and have them greet me. Abu Amr an-Nadabi said: I went out with Ibn Umar, and he did not meet anyone small or great without greeting him. Uthman ibn Ibrahim al-Hatibi said: I saw Ibn Umar trim his moustache so closely I thought he was plucking it.", "إني لأخرج وما لي حاجة إلا أن أسلم على الناس، ويسلمون علي"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did Ibn Umar sometimes go out?", a: "Only to greet people", wrong: ["To trade", "To hunt", "To collect debts"], why: "I go out with no need except to greet people." },
+        { q: "Whom did Ibn Umar greet when out?", a: "Everyone, small or great", wrong: ["Only scholars", "Only Quraysh", "Only men he knew"], source: siyar(3, 221, "Abdullah ibn Umar", "Husayn: Ibn Umar said: I go out with no need except to greet people with salam and have them greet me. Abu Amr an-Nadabi said: I went out with Ibn Umar, and he did not meet anyone small or great without greeting him. Uthman ibn Ibrahim al-Hatibi said: I saw Ibn Umar trim his moustache so closely I thought he was plucking it.", "فما لقي صغيرا ولا كبيرا إلا سلم عليه"), why: "He did not meet anyone small or great without greeting him." },
+        { q: "What did Ibn Umar want from people besides greeting them?", a: "That they greet him back", wrong: ["Gifts", "Praise", "Their votes"], why: "That I greet people and they greet me." },
+        { q: "Ibn Umar greeted children too.", tf: true, source: siyar(3, 221, "Abdullah ibn Umar", "Husayn: Ibn Umar said: I go out with no need except to greet people with salam and have them greet me. Abu Amr an-Nadabi said: I went out with Ibn Umar, and he did not meet anyone small or great without greeting him. Uthman ibn Ibrahim al-Hatibi said: I saw Ibn Umar trim his moustache so closely I thought he was plucking it.", "فما لقي صغيرا ولا كبيرا إلا سلم عليه"), why: "He greeted everyone small or great." }
+      ]
+    },
+    {
+      slug: "his-look",
+      title: "Brown and large",
+      line: "Ibn Umar was brown and large, with a yellow-dyed beard.",
+      facts: ["He was brown and large-bodied", "His hair reached his shoulders", "He dyed his beard yellow"],
+      source: siyar(3, 209, "Abdullah ibn Umar", "Abu Bakr ibn al-Barqi said: he was of middle height, dyed with yellow, and died in Makkah. Ibn Yunus said: Ibn Umar was at the conquest of Egypt and marked out a house there, and more than forty of its people narrated from him. Abu Ishaq as-Sabi'i said: I saw Ibn Umar, brown, large-bodied, his lower garment to the middle of his shins, doing tawaf. It is firmly reported that he said: I was shown to the Messenger of Allah ﷺ on the day of Uhud when I was fourteen, and he did not allow me.", "رأيت ابن عمر آدم، جسيما، إزاره إلى نصف الساقين، يطوف"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Abu Ishaq describe Ibn Umar?", a: "Brown and large-bodied", wrong: ["Pale and thin", "Short and red", "Tall and fair"], why: "I saw Ibn Umar, brown and large-bodied." },
+        { q: "Where did Ibn Umar's lower garment reach?", a: "The middle of his shins", wrong: ["His ankles", "The ground", "His knees"], why: "His lower garment to the middle of his shins." },
+        { q: "What colour did Ibn Umar dye his beard?", a: "Yellow", wrong: ["Black", "Red", "Blue"], source: siyar(3, 208, "Abdullah ibn Umar", "He came to Sham, Iraq, Basrah and Persia on campaign. Ubaydullah ibn Umar, from Nafi: Ibn Umar used to colour his beard yellow. Zayd ibn Aslam: Ibn Umar used yellow dye until it filled his clothes. He was asked: you dye with yellow? He said: I saw the Messenger of Allah ﷺ dye with it. Hisham ibn Urwah said: I saw Ibn Umar's hair reaching his shoulders; I was brought to him and he kissed me.", "أن ابن عمر كان يصفر لحيته"), why: "Ibn Umar used to colour his beard yellow." },
+        { q: "Ibn Umar's hair reached his shoulders.", tf: true, source: siyar(3, 208, "Abdullah ibn Umar", "He came to Sham, Iraq, Basrah and Persia on campaign. Ubaydullah ibn Umar, from Nafi: Ibn Umar used to colour his beard yellow. Zayd ibn Aslam: Ibn Umar used yellow dye until it filled his clothes. He was asked: you dye with yellow? He said: I saw the Messenger of Allah ﷺ dye with it. Hisham ibn Urwah said: I saw Ibn Umar's hair reaching his shoulders; I was brought to him and he kissed me.", "رأيت شعر ابن عمر يضرب منكبيه"), why: "I saw Ibn Umar's hair reaching his shoulders." }
+      ]
+    },
+    {
+      slug: "his-ring",
+      title: "His ring and his clothes",
+      line: "He feared fine cloth would make him proud.",
+      facts: ["His ring read: Abdullah ibn Umar", "He wore coarse clothes", "He feared a soft garment would make him proud"],
+      source: siyar(3, 213, "Abdullah ibn Umar", "Ibn Sirin said: the engraving of Ibn Umar's ring was: Abdullah ibn Umar. Abu Ja'far al-Baqir said: when Ibn Umar heard a hadith from the Messenger of Allah ﷺ he would not add to it nor take from it, and no one was like him in that. Maymun said: I went in to Ibn Umar and valued everything in his house of furniture, and it was not worth a hundred dirhams.", "كان نقش خاتم ابن عمر: (عبد الله بن عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "What was engraved on Ibn Umar's ring?", a: "Abdullah ibn Umar", wrong: ["Muhammad Rasulullah", "Allah is enough", "Umar"], why: "The engraving of Ibn Umar's ring was: Abdullah ibn Umar." },
+        { q: "Why did Ibn Umar fear the soft garment from Khurasan?", a: "It might make him proud", wrong: ["It was silk", "It was stolen", "It was too costly"], source: siyar(3, 233, "Abdullah ibn Umar", "Qaz'ah said: I saw coarse clothes on Ibn Umar, and said: I have brought you a soft garment made in Khurasan; it would please me to see it on you. He said: show it to me. He touched it and said: is it silk? I said: no, it is cotton. He said: I fear to wear it; I fear to be proud and boastful, and Allah does not love every proud boaster.", "إني أخاف أن ألبسه، أخاف أكون مختالا فخورا"), why: "I fear to be proud and boastful." },
+        { q: "What was the soft garment made of?", a: "Cotton", wrong: ["Silk", "Wool", "Leather"], source: siyar(3, 233, "Abdullah ibn Umar", "Qaz'ah said: I saw coarse clothes on Ibn Umar, and said: I have brought you a soft garment made in Khurasan; it would please me to see it on you. He said: show it to me. He touched it and said: is it silk? I said: no, it is cotton. He said: I fear to wear it; I fear to be proud and boastful, and Allah does not love every proud boaster.", "قلت: لا، إنه من قطن"), why: "I said: no, it is cotton." },
+        { q: "Qaz'ah saw Ibn Umar in coarse clothes.", tf: true, source: siyar(3, 233, "Abdullah ibn Umar", "Qaz'ah said: I saw coarse clothes on Ibn Umar, and said: I have brought you a soft garment made in Khurasan; it would please me to see it on you. He said: show it to me. He touched it and said: is it silk? I said: no, it is cotton. He said: I fear to wear it; I fear to be proud and boastful, and Allah does not love every proud boaster.", "رأيت على ابن عمر ثيابا خشنة"), why: "I saw coarse clothes on Ibn Umar." }
+      ]
+    },
+    {
+      slug: "not-the-best",
+      title: "Just a servant of Allah",
+      line: "Ibn Umar said: I am just a servant of Allah.",
+      facts: ["A man called him the best of people", "He said: I am not", "I hope in Allah and fear Him"],
+      source: siyar(3, 236, "Abdullah ibn Umar", "Ayyub, from Nafi: a man said to Ibn Umar: O best of people, or son of the best of people. He said: I am not the best of people, nor the son of the best of people, but I am one of the servants of Allah: I hope in Allah and fear Him. By Allah, you will keep at a man until you destroy him.", "ولكني عبد من عباد الله، أرجو الله، وأخافه"),
+      difficulty: 3,
+      questions: [
+        { q: "What did a man call Ibn Umar?", a: "Best of people", wrong: ["Prince of Madinah", "King of Arabs", "Teacher of kings"], source: siyar(3, 236, "Abdullah ibn Umar", "Ayyub, from Nafi: a man said to Ibn Umar: O best of people, or son of the best of people. He said: I am not the best of people, nor the son of the best of people, but I am one of the servants of Allah: I hope in Allah and fear Him. By Allah, you will keep at a man until you destroy him.", "أن رجلا قال لابن عمر: يا خير الناس"), why: "A man said: O best of people." },
+        { q: "What did Ibn Umar say he was?", a: "One of the servants of Allah", wrong: ["The best of people", "A great imam", "A son of a king"], why: "I am one of the servants of Allah." },
+        { q: "What did Ibn Umar say praise does to a man?", a: "It ruins him", wrong: ["It helps him", "It feeds him", "It cures him"], source: siyar(3, 236, "Abdullah ibn Umar", "Ayyub, from Nafi: a man said to Ibn Umar: O best of people, or son of the best of people. He said: I am not the best of people, nor the son of the best of people, but I am one of the servants of Allah: I hope in Allah and fear Him. By Allah, you will keep at a man until you destroy him.", "والله لن تزالوا بالرجل حتى تهلكوه"), why: "You will keep at a man until you destroy him." },
+        { q: "Ibn Umar said he both hopes in Allah and fears Him.", tf: true, why: "I hope in Allah and fear Him." }
+      ]
+    },
+    {
+      slug: "no-judge",
+      title: "Excuse me from judging",
+      line: "Asked to be a judge, Ibn Umar asked to be excused.",
+      facts: ["Uthman asked him to judge between people", "Ibn Umar asked to be excused", "Adh-Dhahabi praises him for refusing"],
+      source: siyar(3, 223, "Abdullah ibn Umar", "Abdullah ibn Waqid said: I saw Ibn Umar praying; had you seen him you would have seen him standing still and humble. Abdullah ibn Mawhab: Uthman said to Ibn Umar: go and judge between the people. He said: will you excuse me from that?", "أن عثمان قال لابن عمر: اذهب، فاقض بين الناس"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Uthman ask Ibn Umar to do?", a: "Judge between the people", wrong: ["Lead the army", "Collect zakah", "Rule Egypt"], why: "Uthman said: go and judge between the people." },
+        { q: "What did Ibn Umar answer Uthman?", a: "Will you excuse me?", wrong: ["Yes, at once", "Only in Makkah", "After Hajj"], source: siyar(3, 223, "Abdullah ibn Umar", "Abdullah ibn Waqid said: I saw Ibn Umar praying; had you seen him you would have seen him standing still and humble. Abdullah ibn Mawhab: Uthman said to Ibn Umar: go and judge between the people. He said: will you excuse me from that?", "قال: أو تعفيني من ذلك"), why: "He said: will you excuse me from that?" },
+        { q: "What did Ibn Umar refuse, as well as judging, in adh-Dhahabi's praise?", a: "The caliphate", wrong: ["Gifts from friends", "Prayer in the masjid", "Hajj"], source: siyar(3, 235, "Abdullah ibn Umar", "Nafi, from Ibn Umar: he used to pray through the night, then say: Nafi, has the dawn hour come? I would say: no. He would go back to prayer until I said: yes. Then he would sit, seek forgiveness and make dua until morning. Tawus said: I have not seen anyone pray like Ibn Umar, more fully facing the qiblah with his face, hands and feet.", "من رجل تعرض عليه الخلافة، فيأباها، والقضاء من مثل عثمان، فيرده"), why: "A man offered the caliphate who refused it, and judging from the like of Uthman, and refused it." },
+        { q: "Ibn Umar was glad to be made a judge.", tf: false, why: "He asked Uthman to excuse him." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "2,630 hadith",
+      line: "Ibn Umar has 2,630 hadith, with 168 in both Sahihs.",
+      facts: ["2,630 hadith with repeats", "168 in both Sahihs", "Al-Bukhari alone eighty-one, Muslim thirty-one"],
+      source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "ولابن عمر في (مسند بقي) : ألفان وست مائة وثلاثون حديثا بالمكرر"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith does Ibn Umar have in the Musnad of Baqi?", a: "2,630", wrong: ["263", "630", "26,300"], why: "Two thousand six hundred and thirty hadith with repeats." },
+        { q: "How many of Ibn Umar's hadith are in both Sahihs?", a: "168", wrong: ["16", "81", "1,680"], source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "واتفقا له على: مائة وثمانية وستين حديثا"), why: "They agree on one hundred and sixty-eight of them." },
+        { q: "How many of Ibn Umar's hadith are in al-Bukhari alone?", a: "81", wrong: ["31", "18", "168"], source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "وانفرد له البخاري: بأحد وثمانين حديثا، ومسلم: بأحد وثلاثين"), why: "Al-Bukhari alone has eighty-one." },
+        { q: "Muslim alone has thirty-one of Ibn Umar's hadith.", tf: true, source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "وانفرد له البخاري: بأحد وثمانين حديثا، ومسلم: بأحد وثلاثين"), why: "And Muslim thirty-one." }
+      ]
+    },
+    {
+      slug: "his-children",
+      title: "Sixteen children",
+      line: "Ibn Umar had sixteen children, among them Salim and Hamzah.",
+      facts: ["He had sixteen children in all", "His wife Safiyyah was of Thaqif", "His kunya came from his son Abd ar-Rahman"],
+      source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "فالجملة: ستة عشر"),
+      difficulty: 4,
+      questions: [
+        { q: "How many children did Ibn Umar have in all?", a: "Sixteen", wrong: ["Six", "Ten", "Twenty-six"], why: "In all, sixteen." },
+        { q: "Which wife of Ibn Umar was of Thaqif?", a: "Safiyyah bint Abi Ubayd", wrong: ["Umm Alqamah", "Ramlah", "Atikah"], source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "وأولاده من صفية بنت أبي عبيد بن مسعود الثقفي"), why: "His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi." },
+        { q: "Which son gave Ibn Umar his kunya?", a: "Abd ar-Rahman", wrong: ["Salim", "Hamzah", "Bilal"], source: siyar(3, 238, "Abdullah ibn Umar", "Ibn Umar has in the Musnad of Baqi two thousand six hundred and thirty hadith with repeats. Al-Bukhari and Muslim agree on one hundred and sixty-eight of them; al-Bukhari alone has eighty-one, and Muslim thirty-one. His children from Safiyyah bint Abi Ubayd ibn Mas'ud ath-Thaqafi: Abu Bakr, Waqid, Abdullah, Abu Ubaydah, Umar, Hafsah and Sawdah. From Umm Alqamah al-Muharibiyyah: Abd ar-Rahman, after whom he was called. In all, sixteen.", "ومن أم علقمة المحاربية: عبد الرحمن، وبه يكنى"), why: "Abd ar-Rahman, after whom he was called." },
+        { q: "Ibn Umar's big bowl of tharid fed his sons and whoever came.", tf: true, source: siyar(3, 239, "Abdullah ibn Umar", "Abu Ja'far al-Qari: I went out with Ibn Umar from Makkah. He had a big bowl of tharid around which his sons, his companions and whoever came gathered, until some ate standing.", "وكان له جفنة من ثريد يجتمع عليها بنوه، وأصحابه، وكل من جاء"), why: "His sons, his companions and whoever came gathered around it." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "His death in Makkah",
+      line: "Ibn Umar died in Makkah in 73 or 74 AH.",
+      facts: ["He died in Makkah", "Most say 73 or 74 AH", "He was buried at Fakhkh"],
+      source: siyar(3, 231, "Abdullah ibn Umar", "Salim ibn Abdullah: my father died in Makkah and was buried at Fakhkh, in the year seventy-four, aged eighty-four. He told me to bury him outside the Haram, but we could not, so we buried him at Fakhkh, in the Haram, in the graveyard of the Muhajirun.", "مات أبي بمكة، ودفن بفخ، سنة أربع وسبعين، وهو ابن أربع وثمانين"),
+      difficulty: 3,
+      questions: [
+        { q: "In which city did Ibn Umar die?", a: "Makkah", wrong: ["Madinah", "Kufa", "Damascus"], why: "My father died in Makkah." },
+        { q: "Where was Ibn Umar buried?", a: "Fakhkh", wrong: ["Al-Baqi", "Uhud", "Quba"], why: "He was buried at Fakhkh." },
+        { q: "Where had Ibn Umar asked to be buried?", a: "Outside the Haram", wrong: ["Next to his father", "In the masjid", "At Uhud"], source: siyar(3, 231, "Abdullah ibn Umar", "Salim ibn Abdullah: my father died in Makkah and was buried at Fakhkh, in the year seventy-four, aged eighty-four. He told me to bury him outside the Haram, but we could not, so we buried him at Fakhkh, in the Haram, in the graveyard of the Muhajirun.", "وأوصاني أن أدفنه خارج الحرم، فلم نقدر"), why: "He told me to bury him outside the Haram, but we could not." },
+        { q: "Adh-Dhahabi thinks he died at the end of 73 AH.", tf: true, source: siyar(3, 232, "Abdullah ibn Umar", "Malik said: Ibn Umar reached eighty-seven. Abu Nu'aym, al-Haytham ibn Adi, Abu Mushir and others said: he died in the year seventy-three. Sa'id ibn Ufayr, Khalifah and others said: in seventy-four. The apparent view is that he died at the end of the year seventy-three.", "والظاهر أنه توفي في آخر سنة ثلاث"), why: "The apparent view is that he died at the end of seventy-three." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH];
