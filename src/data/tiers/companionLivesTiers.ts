@@ -14937,5 +14937,791 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "One of Khabbab's hadith is found only in Muslim.",
     superHard: "Muslim, without al-Bukhari, has one hadith from Khabbab.",
     extreme: "Khabbab's Muslim-only hadith number one."
+  },
+  // Abdullah ibn Umar. His life in order: Siyar A'lam an-Nubala 3/203-239 and the hadith.
+  // Abdullah ibn Umar. His life in order: Siyar A'lam an-Nubala 3/203-239 and the hadith.
+  "What was Abdullah ibn Umar's kunya?": {
+    answer: "Abu Abd ar-Rahman",
+    harder: ["Siyar 3/204: Abu Abd ar-Rahman al-Qurashi: what kunya?", "Abu Hafs", "Abu Bakr", "Abu Muhammad"],
+    expert: ["Umar's son Abdullah was called?", "Abu Salim", "Abu Hamzah", "Abu Ubaydah"],
+    superHard: ["The shaykh of Islam of Banu Adi was known as?", "Abu Ja'far", "Abu Yahya", "Abu Sa'id"],
+    extreme: ["Hafsah's brother went by the kunya?", "Abu Ayyub", "Abu Musa", "Abu Dharr"]
+  },
+  "Which clan of Quraysh was Ibn Umar from?": {
+    answer: "Banu Adi",
+    harder: ["Siyar 3/204: al-Qurashi al-Adawi: which clan?", "Banu Hashim", "Banu Umayyah", "Banu Makhzum"],
+    expert: ["Ibn Umar's clan, through Adi ibn Ka'b?", "Banu Taym", "Banu Zuhrah", "Banu Asad"],
+    superHard: ["Umar and his son belonged to which branch of Quraysh?", "Banu Jumah", "Banu Sahm", "Banu Abd Shams"],
+    extreme: ["Al-Adawi points to which clan?", "Banu Nawfal", "Banu Amir", "Banu Abd ad-Dar"]
+  },
+  "Where did Ibn Umar live after Makkah?": {
+    answer: "Madinah",
+    harder: ["Siyar 3/204: al-Makki thumma al-Madani: where?", "Kufa", "Damascus", "Ta'if"],
+    expert: ["After the Hijrah, Ibn Umar made his home in?", "Basrah", "Fustat", "Jerusalem"],
+    superHard: ["Malik called Ibn Umar the imam of which city?", "Yemen", "Hims", "Mada'in"],
+    extreme: ["The city Ibn Umar gave fatwa in for sixty years?", "Khurasan", "Bahrain", "Mosul"]
+  },
+  "Adh-Dhahabi calls Ibn Umar the shaykh of Islam.": {
+    answer: "True",
+    harder: "Siyar 3/204: al-imam al-qudwah shaykh al-Islam: Ibn Umar.",
+    expert: "Among Ibn Umar's titles in the Siyar is shaykh al-Islam.",
+    superHard: "Adh-Dhahabi names Abdullah ibn Umar the shaykh of Islam.",
+    extreme: "The imam and model Ibn Umar is called shaykh of Islam."
+  },
+  "Who was Ibn Umar's mother?": {
+    answer: "Zaynab bint Maz'un",
+    harder: ["Siyar 3/204: wa ummuhu Zaynab bint Maz'un: who?", "Umm Kulthum bint Ali", "Hafsah bint Umar", "Asma bint Umays"],
+    expert: ["The mother of Ibn Umar and Hafsah was?", "Atikah bint Zayd", "Umm Ruman", "Fatimah bint al-Khattab"],
+    superHard: ["Uthman ibn Maz'un's sister, Ibn Umar's mother, was?", "Ramlah bint Abi Sufyan", "Umm Salamah", "Zaynab bint Jahsh"],
+    extreme: ["Umar's wife, mother of Abdullah, was?", "Safiyyah bint Abi Ubayd", "Jamilah bint Thabit", "Umm Hakim"]
+  },
+  "Which Mother of the Believers had the same mother as Ibn Umar?": {
+    answer: "Hafsah",
+    harder: ["Siyar 3/204: wa umm umm al-mu'minin Hafsah: who?", "Aishah", "Umm Salamah", "Sawdah"],
+    expert: ["Ibn Umar's full sister, a wife of the Prophet ﷺ?", "Zaynab", "Maymunah", "Juwayriyah"],
+    superHard: ["The daughter of Umar and Zaynab bint Maz'un?", "Umm Habibah", "Safiyyah", "Khadijah"],
+    extreme: ["Which Mother of the Believers was Ibn Umar's sister?", "Aishah bint Abi Bakr", "Zaynab bint Khuzaymah", "Ramlah"]
+  },
+  "Whose sister was Ibn Umar's mother?": {
+    answer: "Uthman ibn Maz'un",
+    harder: ["Siyar 3/204: ukht Uthman ibn Maz'un al-Jumahi: whose?", "Uthman ibn Affan", "Abu Ubaydah", "Sa'id ibn Zayd"],
+    expert: ["Ibn Umar's maternal uncle was?", "Mus'ab ibn Umayr", "Abdullah ibn Jahsh", "Abu Salamah"],
+    superHard: ["Zaynab bint Maz'un's brother, of Banu Jumah?", "Safwan ibn Umayyah", "Abu Mahdhurah", "Umayyah ibn Khalaf"],
+    extreme: ["The Muhajir of Banu Jumah who was Ibn Umar's uncle?", "Uthman ibn Talhah", "Khalid ibn Sa'id", "Amr ibn al-As"]
+  },
+  "Ibn Umar narrated from his sister Hafsah.": {
+    answer: "True",
+    harder: "Siyar 3/204: wa Hafsah ukhtihi: Ibn Umar narrated from her.",
+    expert: "Hafsah is among those Ibn Umar narrated from.",
+    superHard: "Ibn Umar took knowledge from his sister Hafsah and from Aishah.",
+    extreme: "Adh-Dhahabi lists Hafsah among Ibn Umar's sources."
+  },
+  "When did Ibn Umar accept Islam?": {
+    answer: "As a young boy",
+    harder: ["Siyar 3/204: aslama wa huwa saghir: when?", "As an old man", "After Badr", "At the Conquest"],
+    expert: ["Ibn Umar became Muslim?", "After Uhud", "After his father died", "At Hudaybiyah"],
+    superHard: ["The age at which Ibn Umar entered Islam?", "Forty", "Twenty-five", "Sixty"],
+    extreme: ["Ibn Umar's Islam came?", "After the Trench", "After Khaybar", "At Tabuk"]
+  },
+  "With whom did Ibn Umar make the Hijrah?": {
+    answer: "His father",
+    harder: ["Siyar 3/204: hajara ma'a abihi: with whom?", "His uncle", "Abu Bakr", "Mus'ab"],
+    expert: ["Ibn Umar emigrated to Madinah with?", "His mother only", "Ali", "Hamzah"],
+    superHard: ["The boy Abdullah went to Madinah alongside?", "Bilal", "Ibn Mas'ud", "Suhayb"],
+    extreme: ["Ibn Umar's company on the Hijrah?", "His sister Hafsah alone", "His teacher", "His grandfather"]
+  },
+  "Had Ibn Umar reached puberty at the Hijrah?": {
+    answer: "Not yet",
+    harder: ["Siyar 3/204: lam yahtalim: had he?", "Yes, long before", "Yes, just then", "He was married"],
+    expert: ["At the Hijrah, Ibn Umar was?", "A married man", "A grown warrior", "Over twenty"],
+    superHard: ["Was Ibn Umar an adult when he emigrated?", "Yes, about twenty", "Yes, a father", "Yes, aged thirty"],
+    extreme: ["Ibn Umar's age stage at the Hijrah?", "Grey-haired", "In his prime", "Past forty"]
+  },
+  "Ibn Umar made the Hijrah as a grown man.": {
+    answer: "False",
+    harder: "Siyar 3/204: Ibn Umar emigrated after reaching manhood.",
+    expert: "Ibn Umar was already an adult at the Hijrah.",
+    superHard: "Abdullah ibn Umar emigrated as a grown man.",
+    extreme: "Ibn Umar had reached puberty before the Hijrah."
+  },
+  "How old was Ibn Umar on the eve of Uhud?": {
+    answer: "Fourteen",
+    harder: ["Bukhari 2664: wa ana ibn arba' ashrah: how old?", "Ten", "Twelve", "Eighteen"],
+    expert: ["When turned back from Uhud, Ibn Umar was?", "Thirteen", "Sixteen", "Nine"],
+    superHard: ["Ibn Umar's age at Uhud, by his own word?", "Fifteen", "Seventeen", "Eleven"],
+    extreme: ["One year short of fighting age at Uhud, Ibn Umar was?", "Twenty", "Eight", "Nineteen"]
+  },
+  "How old was Ibn Umar on the eve of the Trench?": {
+    answer: "Fifteen",
+    harder: ["Bukhari 2664: wa ana ibn khams ashrah: how old?", "Fourteen", "Thirteen", "Twenty"],
+    expert: ["When allowed to fight at the Trench, Ibn Umar was?", "Sixteen", "Twelve", "Eighteen"],
+    superHard: ["Ibn Umar's age at his first battle?", "Seventeen", "Ten", "Twenty-two"],
+    extreme: ["At the Trench, the Prophet ﷺ allowed Ibn Umar at age?", "Nineteen", "Eleven", "Twenty-five"]
+  },
+  "Which caliph made fifteen the age of manhood after hearing this?": {
+    answer: "Umar ibn Abd al-Aziz",
+    harder: ["Bukhari 2664: Nafi went to Umar ibn Abd al-Aziz: who?", "Umar ibn al-Khattab", "Uthman", "Mu'awiyah"],
+    expert: ["Nafi told this to the caliph?", "Abd al-Malik", "Al-Walid", "Sulayman"],
+    superHard: ["The caliph who wrote to his governors about fifteen?", "Hisham", "Yazid ibn Abd al-Malik", "Marwan"],
+    extreme: ["Who said fifteen is the line between child and man?", "Al-Mansur", "Harun", "Al-Ma'mun"]
+  },
+  "Ibn Umar pledged under the Tree.": {
+    answer: "True",
+    harder: "Siyar 3/204: mimman baya'a taht ash-shajarah: Ibn Umar.",
+    expert: "Ibn Umar is counted among those of the Pledge under the Tree.",
+    superHard: "At al-Hudaybiyah, Ibn Umar gave the pledge under the Tree.",
+    extreme: "Ibn Umar was one of the people of Ridwan."
+  },
+  "How old was Ibn Umar at the Conquest of Makkah?": {
+    answer: "Twenty",
+    harder: ["Siyar 3/210: wa lahu ishrun sanah: how old?", "Fifteen", "Thirty", "Twelve"],
+    expert: ["Mujahid gives Ibn Umar's age at the Conquest as?", "Eighteen", "Twenty-five", "Sixteen"],
+    superHard: ["At the Conquest, Ibn Umar was aged?", "Seventeen", "Twenty-three", "Thirty-two"],
+    extreme: ["Ibn Umar entered Makkah conquered at age?", "Fourteen", "Twenty-eight", "Nineteen"]
+  },
+  "Who said Ibn Umar was at the Conquest at twenty?": {
+    answer: "Mujahid",
+    harder: ["Siyar 3/210: wa qala Mujahid: who?", "Nafi", "Ikrimah", "Ata"],
+    expert: ["The Makkan Tabi'i who gave Ibn Umar's age at the Conquest?", "Tawus", "Sa'id ibn Jubayr", "Amr ibn Dinar"],
+    superHard: ["Ibn Umar was twenty at the Conquest, said?", "Salim", "Ibn Sirin", "Al-Hasan"],
+    extreme: ["The student of Ibn Abbas who reported it?", "Ash-Sha'bi", "Qatadah", "Az-Zuhri"]
+  },
+  "Which lands did Ibn Umar go to on campaign?": {
+    answer: "Sham, Iraq, Basrah and Persia",
+    harder: ["Siyar 3/208: qadima ash-Sham wal-Iraq wal-Basrah wa Faris ghaziyan: where?", "India and China", "Rome and Spain", "Yemen only"],
+    expert: ["Ibn Umar's campaigns took him to?", "Ethiopia and Sudan", "Constantinople and Rome", "Sind and Hind"],
+    superHard: ["Adh-Dhahabi lists Ibn Umar's campaigns in?", "Khurasan and Transoxiana", "Andalus and Morocco", "Armenia and Georgia"],
+    extreme: ["The lands Ibn Umar came to as a fighter?", "Oman and Bahrain", "Crete and Cyprus", "Yemen and Hadramawt"]
+  },
+  "Ibn Umar was at the conquest of Egypt.": {
+    answer: "True",
+    harder: "Siyar 3/209: shahida Ibn Umar fath Misr: Ibn Yunus.",
+    expert: "Ibn Yunus says Ibn Umar was present when Egypt was opened.",
+    superHard: "Ibn Umar marked out a house in Egypt after its conquest.",
+    extreme: "Over forty Egyptians narrated from Ibn Umar, who was at its conquest."
+  },
+  "What did Ibn Mas'ud praise in Ibn Umar?": {
+    answer: "Control over himself against the world",
+    harder: ["Siyar 3/211: amlak shabab Quraysh li-nafsihi an ad-dunya: what?", "His wealth", "His poetry", "His speed"],
+    expert: ["Among the youth of Quraysh, Ibn Umar was best at?", "Trade", "Horse racing", "Speeches"],
+    superHard: ["Ibn Mas'ud's praise of young Ibn Umar was for?", "His strength in war", "His family line", "His beautiful voice"],
+    extreme: ["What made Ibn Umar stand out among young Quraysh, said Ibn Mas'ud?", "His height", "His riches", "His archery"]
+  },
+  "Who said the world swayed all of them except Ibn Umar?": {
+    answer: "Jabir",
+    harder: ["Siyar 3/211: an Jabir: who?", "Anas", "Abu Hurayrah", "Ibn Abbas"],
+    expert: ["Salim ibn Abi al-Ja'd reported it from?", "Abu Sa'id", "Sahl ibn Sa'd", "Zayd ibn Thabit"],
+    superHard: ["The Companion who said none escaped the world but Ibn Umar?", "Abu Ayyub", "Abu Musa", "Al-Bara"],
+    extreme: ["Of the Ansar, who praised Ibn Umar this way?", "Ubayy ibn Ka'b", "Abu Talhah", "Sa'd ibn Ubadah"]
+  },
+  "What did Aishah say Ibn Umar held to most firmly?": {
+    answer: "The first way",
+    harder: ["Siyar 3/211: alzam lil-amr al-awwal: what?", "His father's wealth", "His tribe", "The market"],
+    expert: ["Aishah: no one kept more to ___ than Ibn Umar?", "New customs", "The rulers", "His trade"],
+    superHard: ["Ibn Umar held on, said Aishah, to?", "Poetry", "The court", "His lands"],
+    extreme: ["What did Aishah see Ibn Umar never leave?", "His sword", "His horse", "His palm trees"]
+  },
+  "Ibn Mas'ud praised Ibn Umar among the youth of Quraysh.": {
+    answer: "True",
+    harder: "Siyar 3/211: min amlak shabab Quraysh: Ibn Mas'ud on Ibn Umar.",
+    expert: "Ibn Mas'ud singled out Ibn Umar among Quraysh's young men.",
+    superHard: "Ibn Mas'ud said no young Qurashi held back from the world like Ibn Umar.",
+    extreme: "Of Quraysh's young men, Ibn Mas'ud praised Abdullah ibn Umar."
+  },
+  "Why did Abu Salamah say Ibn Umar was special?": {
+    answer: "He remained in a time with no peer",
+    harder: ["Siyar 3/212: baqiya fi zaman laysa lahu fihi nazir: why?", "He was richer than Umar", "He ruled longer", "He had more sons"],
+    expert: ["Umar had peers; Ibn Umar, said Abu Salamah?", "Had many teachers", "Had a bigger army", "Lived in Makkah"],
+    superHard: ["Comparing father and son, Abu Salamah said Ibn Umar?", "Was a better speaker", "Was stronger", "Was a caliph too"],
+    extreme: ["Abu Salamah's point about Ibn Umar's time?", "It was full of his equals", "It was a time of peace only", "It was before Islam"]
+  },
+  "Who said Ibn Umar died equal to his father in virtue?": {
+    answer: "Abu Salamah",
+    harder: ["Siyar 3/211: qala Abu Salamah ibn Abd ar-Rahman: who?", "Ibn Abbas", "Az-Zuhri", "Ikrimah"],
+    expert: ["The son of Abd ar-Rahman ibn Awf who said it?", "Humayd", "Ibrahim", "Mus'ab"],
+    superHard: ["Who compared Ibn Umar with his father at Ibn Abi Layla's gathering?", "Abu Ishaq", "Ash-Sha'bi", "Al-Aswad"],
+    extreme: ["Ibn Umar was like his father in virtue, said?", "Ata", "Ibn Sirin", "Tawus"]
+  },
+  "Whom would Ibn al-Musayyib testify for as of Paradise?": {
+    answer: "Ibn Umar",
+    harder: ["Siyar 3/212: la-shahidtu li-Ibn Umar: whom?", "Himself", "Ka'b al-Ahbar", "His own son"],
+    expert: ["Sa'id ibn al-Musayyib's one name for Paradise?", "Abu Hurayrah", "Ibn Abbas", "Anas"],
+    superHard: ["If he testified for anyone, Ibn al-Musayyib said, it would be?", "Umar ibn Abd al-Aziz", "Urwah", "Salim"],
+    extreme: ["Ibn al-Musayyib's choice of a man of Paradise?", "Zayd ibn Thabit", "Jabir", "Abu Sa'id"]
+  },
+  "Ibn al-Musayyib said Ibn Umar was the best of those left when he died.": {
+    answer: "True",
+    harder: "Siyar 3/212: kana Ibn Umar yawm mata khayr man baqiya.",
+    expert: "On the day of his death, Ibn Umar was the best of those still living, said Ibn al-Musayyib.",
+    superHard: "Qatadah heard Ibn al-Musayyib call Ibn Umar the best of those remaining.",
+    extreme: "Ibn al-Musayyib ranked Ibn Umar first among the living when he died."
+  },
+  "What did Tawus say about Ibn Umar?": {
+    answer: "He never saw anyone more scrupulous",
+    harder: ["Siyar 3/212: ma ra'aytu awra' min Ibn Umar: what?", "He was too strict", "He was the best poet", "He spoke too much"],
+    expert: ["Tawus praised Ibn Umar's?", "Wealth", "Height", "Speeches"],
+    superHard: ["In wara', Tawus put Ibn Umar?", "Below Ibn Abbas", "Equal to many", "Behind his students"],
+    extreme: ["Tawus's word on Ibn Umar?", "He was harsh", "He was a merchant", "He was quiet"]
+  },
+  "What did Ibn Umar never do after the Prophet ﷺ died?": {
+    answer: "Plant a tree",
+    harder: ["Siyar 3/212: ma gharastu gharsan: what?", "Pray at night", "Give charity", "Go to Hajj"],
+    expert: ["Since the Prophet ﷺ died, Ibn Umar never?", "Smiled", "Fasted", "Travelled"],
+    superHard: ["Amr ibn Dinar: Ibn Umar said he had not, since the Prophet ﷺ?", "Bought a slave", "Ridden a camel", "Worn white"],
+    extreme: ["What did Ibn Umar give up after the Prophet ﷺ died?", "Wudu", "Greeting people", "Visiting Makkah"]
+  },
+  "What were Ibn Umar's house things worth, said Maymun?": {
+    answer: "Under a hundred dirhams",
+    harder: ["Siyar 3/213: ma yuswa mi'at dirham: worth?", "A thousand dinars", "Ten camels", "A palace"],
+    expert: ["Maymun valued Ibn Umar's furniture at?", "Ten thousand", "Five hundred dinars", "A farm"],
+    superHard: ["Everything in Ibn Umar's house was worth?", "A gold chest", "A thousand dirhams", "Two horses"],
+    extreme: ["Maymun ibn Mihran's estimate of Ibn Umar's home goods?", "A fortune", "Like a king's", "Hundreds of dinars"]
+  },
+  "Maymun ibn Mihran also praised Ibn Umar's scrupulousness.": {
+    answer: "True",
+    harder: "Siyar 3/212: wa kadha yurwa an Maymun ibn Mihran.",
+    expert: "Like Tawus, Maymun ibn Mihran called Ibn Umar most scrupulous.",
+    superHard: "Maymun ibn Mihran is reported to praise Ibn Umar's wara'.",
+    extreme: "The same praise of Ibn Umar is reported from Maymun ibn Mihran."
+  },
+  "How did Ibn Umar pass on what he heard?": {
+    answer: "Without adding or dropping anything",
+    harder: ["Siyar 3/213: la yazidu wa la yanqusu: how?", "In his own words", "Only the meaning", "Shortened"],
+    expert: ["Ibn Umar's hadith from the Prophet ﷺ were told?", "With his own notes", "Made longer", "With poems added"],
+    superHard: ["When Ibn Umar narrated, he?", "Summed it up", "Changed hard words", "Added a story"],
+    extreme: ["Al-Baqir: Ibn Umar's way with a hadith was?", "To explain it his way", "To leave half", "To mix two together"]
+  },
+  "Who described Ibn Umar's exactness?": {
+    answer: "Abu Ja'far al-Baqir",
+    harder: ["Siyar 3/213: wa qala Abu Ja'far al-Baqir: who?", "Al-Hasan al-Basri", "Abu Hanifah", "Al-Bukhari"],
+    expert: ["The son of Zayn al-Abidin who praised Ibn Umar?", "Ja'far as-Sadiq", "Zayd ibn Ali", "Abdullah ibn al-Hasan"],
+    superHard: ["Muhammad ibn Ali, who praised Ibn Umar, is known as?", "Ibn al-Hanafiyyah", "As-Sajjad", "Al-Kazim"],
+    extreme: ["No one was like Ibn Umar in exactness, said?", "Ibn Sirin", "Ibrahim an-Nakha'i", "Ash-Sha'bi"]
+  },
+  "How many hadith did ash-Sha'bi hear from Ibn Umar in a year?": {
+    answer: "One",
+    harder: ["Siyar 3/214: illa hadithan wahidan: how many?", "Ten", "A hundred", "None"],
+    expert: ["Sitting a year with Ibn Umar, ash-Sha'bi heard?", "Seven", "Fifty", "Twenty"],
+    superHard: ["Ash-Sha'bi's count of hadith from Ibn Umar in a year?", "Two", "Three", "Forty"],
+    extreme: ["In a year with Ibn Umar, ash-Sha'bi heard how many?", "Twelve", "Five", "Thirty"]
+  },
+  "Mujahid travelled with Ibn Umar and heard many hadith on the way.": {
+    answer: "False",
+    harder: "Siyar 3/214: Mujahid heard many hadith from Ibn Umar on the road to Madinah.",
+    expert: "On the way to Madinah, Ibn Umar narrated hadith after hadith to Mujahid.",
+    superHard: "Mujahid said Ibn Umar narrated a great deal on their journey.",
+    extreme: "Travelling with Mujahid, Ibn Umar told dozens of hadith."
+  },
+  "What happened whenever Ibn Umar mentioned the Prophet ﷺ?": {
+    answer: "He wept",
+    harder: ["Siyar 3/214: illa baka: what?", "He smiled", "He stood up", "He fell silent"],
+    expert: ["Muhammad al-Umari: at the Prophet's ﷺ mention, Ibn Umar?", "Laughed", "Recited poetry", "Left the gathering"],
+    superHard: ["Ibn Umar's tears came whenever he?", "Ate", "Traded", "Rode"],
+    extreme: ["What did Ibn Umar always do on naming the Prophet ﷺ?", "Raised his voice", "Changed the subject", "Slept"]
+  },
+  "Which ayah made Ibn Umar weep until it overcame him?": {
+    answer: "Has the time not come for those who believe",
+    harder: ["Siyar 3/214: alam ya'ni lilladhina amanu: which?", "The Throne Verse", "Al-Fatihah", "Say: He is Allah, One"],
+    expert: ["Al-Hadid 16, which made Ibn Umar weep, begins?", "Glorify the name of your Lord", "By the fig and the olive", "When the sky splits"],
+    superHard: ["Nafi: Ibn Umar was overcome by tears at?", "Indeed We sent it down in the Night of Power", "By time", "Say: I seek refuge in the Lord of daybreak"],
+    extreme: ["The ayah on hearts humbled to Allah's remembrance starts?", "O you who believe, fasting is prescribed", "Read in the name of your Lord", "Blessed is He in whose hand is the kingdom"]
+  },
+  "At which ayah did Ibn Umar weep and stop reading?": {
+    answer: "The day mankind stands for the Lord of the worlds",
+    harder: ["Siyar 3/235-236: yawma yaqumu an-nas li-rabb al-alamin: which?", "Read in the name of your Lord", "By the morning light", "We gave you al-Kawthar"],
+    expert: ["Al-Mutaffifin 6, where Ibn Umar fell weeping, says?", "The Most Merciful taught the Quran", "When the earth is shaken", "Say: O disbelievers"],
+    superHard: ["Ibn Umar could not read on past?", "Have We not expanded your chest", "By the dawn", "The Hour has drawn near"],
+    extreme: ["The ayah that made Ibn Umar fall down weeping?", "Praise be to Allah, Lord of the worlds", "He frowned and turned away", "Indeed, We have granted you a clear victory"]
+  },
+  "Ibn Umar wept while Ubayd ibn Umayr was preaching.": {
+    answer: "True",
+    harder: "Siyar 3/214: Ibn Umar inda Ubayd ibn Umayr, wa dumu'uhu tuhraq.",
+    expert: "Yusuf ibn Mahak saw Ibn Umar in tears at Ubayd ibn Umayr's talk.",
+    superHard: "When Ubayd ibn Umayr preached, Ibn Umar's tears flowed.",
+    extreme: "Ubayd ibn Umayr's reminder made Ibn Umar weep."
+  },
+  "What did Ibn Umar do between prayers at home?": {
+    answer: "Read the mushaf",
+    harder: ["Siyar 3/215: wal-mushaf fima baynahuma: what?", "Slept", "Traded", "Wrote poetry"],
+    expert: ["Between prayers at home, Ibn Umar had?", "Guests all day", "His accounts", "His hunting gear"],
+    superHard: ["Nafi: at home, between the prayers, Ibn Umar?", "Rested", "Visited the market", "Taught horses"],
+    extreme: ["Ibn Umar filled the time between prayers at home with?", "Stories", "Sleep", "Business letters"]
+  },
+  "How often did Ibn Umar make wudu at home?": {
+    answer: "For every prayer",
+    harder: ["Siyar 3/215: al-wudu li-kull salah: how often?", "Once a day", "Only on Fridays", "Only for Fajr"],
+    expert: ["Nafi said Ibn Umar's wudu at home was?", "Once for all five", "Twice a day", "Only when needed"],
+    superHard: ["At home, Ibn Umar renewed wudu?", "Every other prayer", "Each morning", "Weekly"],
+    extreme: ["Ibn Umar's wudu habit at home?", "Only before Jumu'ah", "Only before Isha", "Only after sleep"]
+  },
+  "What did Ibn Umar do if he missed Isha in congregation?": {
+    answer: "Prayed the rest of the night",
+    harder: ["Siyar 3/215: ahya baqiyyat laylatihi: what?", "Slept early", "Prayed it the next day", "Fasted the next day"],
+    expert: ["Missing Isha with the people, Ibn Umar would?", "Give charity", "Read poetry", "Go to bed"],
+    superHard: ["Ibn Umar made up for missing Isha in jama'ah by?", "Fasting a week", "Freeing a slave", "Praying it twice"],
+    extreme: ["When Isha in congregation passed him, Ibn Umar?", "Wept and slept", "Travelled", "Fed the poor"]
+  },
+  "Nafi said: you could not manage what Ibn Umar did at home.": {
+    answer: "True",
+    harder: "Siyar 3/215: la tutiqunahu: Nafi on Ibn Umar at home.",
+    expert: "Asked about Ibn Umar at home, Nafi said: you could not bear it.",
+    superHard: "Nafi told them Ibn Umar's home worship was beyond them.",
+    extreme: "Nafi said Ibn Umar's routine at home was too much for others."
+  },
+  "What did Ibn Umar ask Nafi during the night?": {
+    answer: "Has the pre-dawn come?",
+    harder: ["Siyar 3/235: ya Nafi', a-saharna?: what?", "Is the food ready?", "Who is at the door?", "Has the rain stopped?"],
+    expert: ["Through the night, Ibn Umar kept asking Nafi?", "Is the camel fed?", "Where is my sandal?", "Is the lamp lit?"],
+    superHard: ["Praying at night, Ibn Umar's question to Nafi?", "Has anyone come?", "Is it Friday?", "Did you eat?"],
+    extreme: ["Ibn Umar checked with Nafi about?", "The market price", "The guests", "The weather"]
+  },
+  "What did Ibn Umar do once the pre-dawn came?": {
+    answer: "Sat, sought forgiveness and made dua",
+    harder: ["Siyar 3/235: yaq'udu wa yastaghfiru wa yad'u: what?", "Slept", "Ate a big meal", "Went to the market"],
+    expert: ["At sahar, Ibn Umar stopped praying and?", "Read letters", "Rode out", "Called his sons"],
+    superHard: ["When Nafi said yes, Ibn Umar?", "Went to bed", "Took a walk", "Started trading"],
+    extreme: ["Ibn Umar spent the pre-dawn until morning in?", "Sleep", "Talk", "Travel"]
+  },
+  "What did Tawus say about Ibn Umar's prayer?": {
+    answer: "No one faced the qiblah more fully",
+    harder: ["Siyar 3/235: ashadd istiqbalan lil-qiblah: what?", "It was too short", "It was too loud", "He prayed sitting"],
+    expert: ["Tawus: in prayer, Ibn Umar's face, hands and feet?", "Moved a lot", "Were covered", "Turned to the side"],
+    superHard: ["Ibn Umar's prayer, in Tawus's eyes?", "Rushed", "Only two rak'ahs", "Without bowing"],
+    extreme: ["Tawus praised how Ibn Umar in prayer?", "Raised his voice", "Prayed fast", "Prayed on a horse"]
+  },
+  "When Nafi said no, Ibn Umar went back to prayer.": {
+    answer: "True",
+    harder: "Siyar 3/235: fa-yu'awid as-salah: Ibn Umar.",
+    expert: "If the pre-dawn had not come, Ibn Umar returned to prayer.",
+    superHard: "Ibn Umar kept praying until Nafi said the pre-dawn had come.",
+    extreme: "Hearing no from Nafi, Ibn Umar prayed again."
+  },
+  "Did Ibn Umar fast while travelling?": {
+    answer: "No",
+    harder: ["Siyar 3/215: la yasumu fis-safar: did he?", "Yes, always", "Only on Mondays", "Only in winter"],
+    expert: ["Nafi: on journeys, Ibn Umar's fasting?", "Every day", "Every other day", "Three days a week"],
+    superHard: ["Travelling, did Ibn Umar keep voluntary fasts?", "Yes, more than at home", "Yes, on Thursdays", "Yes, on long trips"],
+    extreme: ["Ibn Umar's fasting on a journey?", "He fasted daily", "He fasted half", "He fasted Mondays"]
+  },
+  "How did Ibn Umar fast at home?": {
+    answer: "He hardly ever stopped",
+    harder: ["Siyar 3/215: la yakadu yuftiru fil-hadar: how?", "Never", "Only Ramadan", "Once a month"],
+    expert: ["At home, Ibn Umar's fasting was?", "Only Mondays", "Rare", "Only the white days"],
+    superHard: ["Nafi: when not travelling, Ibn Umar?", "Never fasted", "Fasted only Ashura", "Fasted one day a year"],
+    extreme: ["Ibn Umar at home, in fasting?", "Fasted only in winter", "Fasted only on Fridays", "Did not fast"]
+  },
+  "How long had Ibn Umar gone without eating his fill, he told a man?": {
+    answer: "Four months",
+    harder: ["Siyar 3/222: ma shabi'tu mundhu arba'at ashhur: how long?", "Four days", "Four years", "Forty days"],
+    expert: ["Offered a digestive, Ibn Umar said he had not been full for?", "A week", "A year", "Two days"],
+    superHard: ["Ibn Umar's answer to the jawarish offer: not full for?", "Ten days", "Ten years", "One night"],
+    extreme: ["Ibn Umar told Ibn Sirin's man he had not eaten his fill in?", "Six days", "Forty years", "Three hours"]
+  },
+  "Ibn Umar said he could not find food to eat his fill.": {
+    answer: "False",
+    harder: "Siyar 3/222: Ibn Umar said he was hungry because he had no food.",
+    expert: "Ibn Umar did not eat his fill because food could not be found.",
+    superHard: "Ibn Umar said he was not full because he was poor.",
+    extreme: "Ibn Umar blamed lack of food for never being full."
+  },
+  "How many times did Ibn Umar curse a servant?": {
+    answer: "Once",
+    harder: ["Siyar 3/215: illa marrah: how many?", "Never", "Every day", "Three times"],
+    expert: ["Salim: Ibn Umar cursed a servant of his how often?", "Twice", "Often", "Ten times"],
+    superHard: ["The number of times Ibn Umar cursed a servant?", "Seven", "Four", "Five"],
+    extreme: ["Ibn Umar's curses on servants numbered?", "Many", "Two", "A hundred"]
+  },
+  "What did Ibn Umar do after cursing his servant?": {
+    answer: "Freed him",
+    harder: ["Siyar 3/215: fa-a'taqahu: what?", "Sold him", "Beat him", "Sent him away"],
+    expert: ["The one servant Ibn Umar cursed was then?", "Given to Nafi", "Sent to Kufa", "Made to fast"],
+    superHard: ["To make up for the curse, Ibn Umar?", "Fasted a month", "Paid him", "Prayed all night"],
+    extreme: ["After his only curse, Ibn Umar's servant?", "Was punished", "Was kept forever", "Ran away"]
+  },
+  "What did Ibn Umar say when he stopped a curse halfway?": {
+    answer: "I do not like to say this word",
+    harder: ["Siyar 3/218: ma uhibbu an aqula hadhihi al-kalimah: what?", "He deserves it", "Forgive me later", "Bring me water"],
+    expert: ["Ibn Umar broke off his curse and said?", "Finish it for me", "Leave the house", "I will curse him tomorrow"],
+    superHard: ["Starting to curse a servant, Ibn Umar stopped and said?", "Beat him", "He is free", "Call Nafi"],
+    extreme: ["Ibn Shihab: Ibn Umar's words after the half curse?", "That was right", "Allah will judge", "Say it louder"]
+  },
+  "Salim, Ibn Umar's son, reported this.": {
+    answer: "True",
+    harder: "Siyar 3/215: Ibn Shihab an Salim: the one curse.",
+    expert: "The report of Ibn Umar's single curse comes from his son Salim.",
+    superHard: "Ibn Shihab heard from Salim that his father cursed only once.",
+    extreme: "Salim ibn Abdullah told of his father's one curse."
+  },
+  "How much did Ata lend Ibn Umar?": {
+    answer: "Two thousand dirhams",
+    harder: ["Siyar 3/215: alfay dirham: how much?", "Two hundred", "Twenty thousand", "Two dinars"],
+    expert: ["Ata's loan to Ibn Umar was?", "A thousand dirhams", "Five hundred dirhams", "Ten thousand dirhams"],
+    superHard: ["Ibn Umar borrowed from Ata?", "Three thousand", "Four thousand", "Twelve hundred"],
+    extreme: ["The loan before the extra two hundred?", "One hundred", "Eight hundred", "Twenty-two hundred"]
+  },
+  "How much extra did Ibn Umar pay back?": {
+    answer: "Two hundred dirhams",
+    harder: ["Siyar 3/215: bi-za'id mi'atay dirham: how much?", "Nothing", "Two thousand", "Twenty"],
+    expert: ["Ibn Umar's extra on repaying Ata?", "Fifty dirhams", "One dinar", "Five hundred"],
+    superHard: ["Above the loan, Ibn Umar added?", "A hundred dirhams", "A camel", "A thousand"],
+    extreme: ["Ata got back two thousand plus?", "Ten dirhams", "Three hundred", "Four hundred"]
+  },
+  "Whose freed man was Ata, the lender?": {
+    answer: "Ibn Siba",
+    harder: ["Siyar 3/215: Ata mawla Ibn Siba': whose?", "Ibn Umar", "Ibn Abbas", "Abu Bakr"],
+    expert: ["Ata who lent Ibn Umar was the mawla of?", "Ibn Abi Rabah", "Ibn az-Zubayr", "Talhah"],
+    superHard: ["The lender Ata was freed by?", "Ibn Mas'ud", "Ibn Ja'far", "Sa'd"],
+    extreme: ["Abu az-Zubayr narrated from Ata, freed man of?", "Ibn Amr", "Uthman", "Ibn Awf"]
+  },
+  "Ibn Umar paid back less than he borrowed.": {
+    answer: "False",
+    harder: "Siyar 3/215: Ibn Umar repaid Ata less than the loan.",
+    expert: "Ata got back only part of his two thousand.",
+    superHard: "Ibn Umar paid Ata two hundred short.",
+    extreme: "Ibn Umar returned eighteen hundred for two thousand."
+  },
+  "What did Ibn Umar tell the shepherd to say to his master?": {
+    answer: "The wolf ate it",
+    harder: ["Siyar 3/216: qul li-sayyidik: what excuse?", "A thief took it", "It fell in a well", "It died of thirst"],
+    expert: ["Ibn Umar tested the shepherd: tell your master that?", "It ran away", "It was sold", "It got sick"],
+    superHard: ["The excuse Ibn Umar offered the slave for one sheep?", "The guests ate it", "The rain drowned it", "A neighbour took it"],
+    extreme: ["Sell me a sheep and say to your master?", "It was lost in the hills", "It went to Makkah", "It broke a leg"]
+  },
+  "What did the shepherd answer?": {
+    answer: "Then where is Allah?",
+    harder: ["Siyar 3/216: fa-ayna Allah: whose words?", "My master will know", "Give me a dirham first", "I fear my master"],
+    expert: ["Tested by Ibn Umar, the slave shepherd replied?", "Pay me more", "My master is away", "I will think"],
+    superHard: ["The words that made Ibn Umar weep, from the shepherd?", "Take two instead", "Ask my master", "It is not mine to sell"],
+    extreme: ["The shepherd refused to lie, saying?", "The flock is counted", "Others are watching", "The wolf is not here"]
+  },
+  "What did Ibn Umar do for the shepherd later?": {
+    answer: "Bought him and freed him",
+    harder: ["Siyar 3/216: ishtarahu fa-a'taqah: what?", "Hired him as his own shepherd", "Gave him a reward of dates", "Praised him to his master"],
+    expert: ["After weeping, Ibn Umar's deed for the honest shepherd?", "Hired him", "Reported him", "Forgot him"],
+    superHard: ["How did Ibn Umar repay the shepherd's honesty?", "Taught him the Quran", "Married him to his daughter", "Made him a judge"],
+    extreme: ["The slave who said where is Allah ended up?", "Sold to another master", "Sent to Kufa", "Made a soldier"]
+  },
+  "In one report, Ibn Umar also bought him the flock.": {
+    answer: "True",
+    harder: "Siyar 3/216: Ibn Umar freed him and bought him the sheep.",
+    expert: "Along with his freedom, the shepherd was given the flock.",
+    superHard: "Ibn Umar bought the shepherd the sheep he had guarded.",
+    extreme: "The freed shepherd also got the flock, in one report."
+  },
+  "What did Ibn Umar do with things of his that he liked?": {
+    answer: "Gave them for Allah",
+    harder: ["Siyar 3/217: ma a'jaba Ibn Umar shay' illa qaddamah: what?", "Kept them as signs of blessing", "Gave them to his sons", "Sold them and gave the price"],
+    expert: ["Whatever pleased Ibn Umar of his wealth, he?", "Locked them away", "Sold them", "Showed them off"],
+    superHard: ["Nafi: what happened to what Ibn Umar loved most?", "He kept it near him", "He hid it from guests", "He used it on journeys"],
+    extreme: ["The rule Ibn Umar kept with things he liked?", "Never use them", "Keep them for Eid", "Lend them to friends"]
+  },
+  "What did Ibn Umar do with the she-camel he liked?": {
+    answer: "Made her a sacrifice",
+    harder: ["Siyar 3/217: ja'alaha fi budnih: what?", "Gave her to a poor man", "Freed her in the desert", "Used her for Hajj each year"],
+    expert: ["The camel Ibn Umar was pleased with became?", "Raced her", "Sold her", "Rode her to Sham"],
+    superHard: ["Riding a camel he admired, Ibn Umar then?", "Bought another like her", "Gave her to Nafi", "Named her after his father"],
+    extreme: ["Ibn Umar draped and garlanded his favourite camel to?", "Show her at the market", "Take her to war", "Give her to the caliph"]
+  },
+  "How much did Abdullah ibn Ja'far offer for Nafi?": {
+    answer: "Ten thousand",
+    harder: ["Siyar 3/217: ashrat alaf bi-Nafi': how much?", "Twenty thousand", "Five hundred", "Two thousand"],
+    expert: ["The price Abdullah ibn Ja'far put on Nafi?", "One hundred", "One thousand", "A camel"],
+    superHard: ["Ibn Ja'far's offer to Ibn Umar for his servant Nafi?", "Forty thousand", "A farm", "Three hundred"],
+    extreme: ["For Nafi, Ibn Umar turned down?", "Fifty thousand", "A garden in Ta'if", "Two horses"]
+  },
+  "Ibn Umar sold Nafi for ten thousand.": {
+    answer: "False",
+    harder: "Siyar 3/217: Ibn Umar took ten thousand for Nafi.",
+    expert: "Abdullah ibn Ja'far bought Nafi from Ibn Umar.",
+    superHard: "Nafi went to Abdullah ibn Ja'far for ten thousand.",
+    extreme: "Ibn Umar accepted Ibn Ja'far's offer for Nafi."
+  },
+  "How much was the slave's freedom contract?": {
+    answer: "Forty thousand",
+    harder: ["Siyar 3/217: bi-arba'in alfan: how much?", "Fourteen thousand", "Four thousand dinars", "Twenty thousand"],
+    expert: ["Ibn Umar's contract with his slave was for?", "Four thousand", "Four hundred", "A hundred thousand"],
+    superHard: ["The kitabah of Ibn Umar's slave was set at?", "Ten thousand", "Thirty thousand", "Two thousand"],
+    extreme: ["The slave who could not finish owed on a contract of?", "Eighty thousand", "Six thousand", "Sixty thousand"]
+  },
+  "What did Ibn Umar say when the slave asked him to erase it?": {
+    answer: "Erase it yourself if you wish",
+    harder: ["Siyar 3/217: imhuha anta in shi't: what?", "I will erase it for you", "Bring a witness first", "Wait until Hajj"],
+    expert: ["Asked to cancel the contract, Ibn Umar replied?", "Pay the rest", "Go to the judge", "I will sell you"],
+    superHard: ["Ibn Umar's answer to the tired slave: no, but?", "Work one more year", "Ask my son Salim", "Pay half"],
+    extreme: ["Ibn Umar told the slave who begged him to cancel it?", "Ask my son Salim", "Let Nafi decide", "Call a scribe"]
+  },
+  "What did Ibn Umar say after it was erased?": {
+    answer: "Go, you are free",
+    harder: ["Siyar 3/217: idhhab fa-anta hurr: what?", "Now serve me freely", "Go and work for others", "You owe nothing but thanks"],
+    expert: ["Once the slave wiped the contract, Ibn Umar said?", "Go back to work", "Now pay double", "Leave the city"],
+    superHard: ["Ibn Umar's eyes filled, then he told the slave?", "Stay with me", "Find your own master", "Do not tell anyone"],
+    extreme: ["The words that ended the erased contract?", "Go, you are sold", "Go, you owe one half", "Go to Kufa"]
+  },
+  "Ibn Umar also freed the man's two sons.": {
+    answer: "True",
+    harder: "Siyar 3/217: Ibn Umar said of the two sons: they are free.",
+    expert: "The slave's two boys were freed along with him.",
+    superHard: "Ibn Umar declared the slave's sons free as well.",
+    extreme: "Both of the slave's sons gained their freedom from Ibn Umar."
+  },
+  "How many people had Ibn Umar freed by his death?": {
+    answer: "A thousand or more",
+    harder: ["Siyar 3/218: alf insan aw zad: how many?", "About a hundred", "Three hundred", "Seven hundred"],
+    expert: ["The number freed by Ibn Umar in his life?", "Ten", "A hundred", "None"],
+    superHard: ["Before his death, Ibn Umar freed?", "Five hundred", "Twenty", "Only Nafi"],
+    extreme: ["Ibn Umar did not die until he had freed?", "Sixty", "His own family only", "Forty"]
+  },
+  "What did Ibn Umar do when twenty-some thousand were brought to him?": {
+    answer: "Gave it all before standing",
+    harder: ["Siyar 3/218: fa-ma qama hatta a'taha: what?", "Gave half and kept half", "Sent it to the treasury", "Spent it on Hajj"],
+    expert: ["With twenty-some thousand in front of him, Ibn Umar?", "Bought land", "Kept it for his sons", "Sent it back"],
+    superHard: ["The money brought to Ibn Umar was gone when?", "After a month", "After Eid", "After a year"],
+    extreme: ["How long did twenty-some thousand stay with Ibn Umar?", "A week", "Until the caliph asked", "Until his death"]
+  },
+  "After giving out ten thousand, what did Ibn Umar buy on credit?": {
+    answer: "Fodder for his camel",
+    harder: ["Siyar 3/218: alafan bi-dirham nasi'ah: what?", "Bread for his family", "Oil for his lamp", "Water for his guests"],
+    expert: ["The morning after giving ten thousand, Ibn Umar sought on credit?", "A new house", "A sword", "Silk clothes"],
+    superHard: ["Having given everything, Ibn Umar owed a dirham for?", "A shroud", "A book", "A sheep"],
+    extreme: ["What did Ibn Umar need a dirham's credit for?", "A cloak", "Dates", "A rope"]
+  },
+  "Ibn Umar kept the money he was given.": {
+    answer: "False",
+    harder: "Siyar 3/218: Ibn Umar stored the twenty-some thousand.",
+    expert: "Ibn Umar saved the wealth that came to him.",
+    superHard: "The thousands given to Ibn Umar stayed in his house.",
+    extreme: "Ibn Umar held on to his gifts and freed no one."
+  },
+  "What did Ibn Umar long for when he was ill?": {
+    answer: "Grapes",
+    harder: ["Siyar 3/220: fa-ishtaha inaban: what?", "Fresh dates", "Figs", "Pomegranates"],
+    expert: ["Ill, Ibn Umar wanted the first of the season's?", "Meat", "Honey", "Milk"],
+    superHard: ["The food Ibn Umar craved in his sickness?", "Barley bread", "Fish", "Watermelon"],
+    extreme: ["His wife sent a dirham to buy Ibn Umar?", "Olives", "Butter", "Apples"]
+  },
+  "Who followed the grapes into the house?": {
+    answer: "A beggar",
+    harder: ["Siyar 3/220: fa-tabi'ahu sa'il: who?", "A neighbour's child", "A traveller", "A servant"],
+    expert: ["The bunch of grapes was followed in by?", "A thief", "A cat", "A guest from Kufa"],
+    superHard: ["When the grapes came, who came after them?", "A man selling more", "A doctor", "His son"],
+    extreme: ["Who asked at the door as the grapes arrived?", "A merchant", "A soldier", "A slave girl"]
+  },
+  "What did Ibn Umar say about the grapes?": {
+    answer: "Give them to him",
+    harder: ["Siyar 3/220: a'tuhu iyyah: what?", "Give him half", "Give him a dirham instead", "Let him wait"],
+    expert: ["Seeing the beggar, ill Ibn Umar said of the grapes?", "Hide them", "Sell them", "Share half"],
+    superHard: ["The grapes Ibn Umar longed for went to?", "His wife", "His sons", "The masjid"],
+    extreme: ["Ibn Umar's order when the beggar came?", "Buy him another bunch", "Send him away", "Feed him tomorrow"]
+  },
+  "The grapes cost a dirham.": {
+    answer: "True",
+    harder: "Siyar 3/220: his wife sent a dirham and bought a bunch.",
+    expert: "One dirham bought the grapes Ibn Umar longed for.",
+    superHard: "The bunch of grapes was bought for a single dirham.",
+    extreme: "A dirham was the price of Ibn Umar's grapes."
+  },
+  "Why did Ibn Umar sometimes go out?": {
+    answer: "Only to greet people",
+    harder: ["Siyar 3/221: ma li haja illa an usallim: why?", "To visit graves", "To check prices", "To pray in Quba"],
+    expert: ["Ibn Umar said he went out with no need except?", "To trade", "To hunt", "To collect debts"],
+    superHard: ["At-Tufayl went to the market with Ibn Umar who wanted?", "To buy dates", "To meet the governor", "To find a servant"],
+    extreme: ["Why did Ibn Umar walk through the market without buying?", "To learn prices", "To find his son", "To watch the scales"]
+  },
+  "Whom did Ibn Umar greet when out?": {
+    answer: "Everyone, small or great",
+    harder: ["Siyar 3/221: saghiran wa la kabiran: whom?", "Only his elders", "Only the poor", "Only Muslims he knew"],
+    expert: ["In the market, Ibn Umar gave salam to?", "Only scholars", "Only Quraysh", "Only men he knew"],
+    superHard: ["Whom did Ibn Umar pass without greeting?", "Children", "Traders", "Strangers"],
+    extreme: ["Ibn Umar met no one without greeting him: which people?", "Only the old", "Only his tribe", "Only the rich"]
+  },
+  "What did Ibn Umar want from people besides greeting them?": {
+    answer: "That they greet him back",
+    harder: ["Siyar 3/221: wa yusallimuna alayya: what?", "That they ask his advice", "That they visit him", "That they pray for his father"],
+    expert: ["Ibn Umar went out to greet people and wanted?", "Gifts", "Praise", "Their votes"],
+    superHard: ["Greeting was two ways for Ibn Umar: he gave it and wanted?", "Their news", "Their dates", "Their stories"],
+    extreme: ["Besides giving salam, what did Ibn Umar hope for?", "Their thanks", "A seat", "A meal"]
+  },
+  "Ibn Umar greeted children too.": {
+    answer: "True",
+    harder: "Siyar 3/221: Ibn Umar met no one small or great without salam.",
+    expert: "Even the young got Ibn Umar's greeting.",
+    superHard: "Ibn Umar gave salam to the small as well as the great.",
+    extreme: "No child Ibn Umar met in the market went ungreeted."
+  },
+  "How did Abu Ishaq describe Ibn Umar?": {
+    answer: "Brown and large-bodied",
+    harder: ["Siyar 3/209: adam jasiman: how?", "Fair and slim", "Short and brown", "Thin and tall"],
+    expert: ["Abu Ishaq saw Ibn Umar as?", "Pale and thin", "Short and red", "Tall and fair"],
+    superHard: ["Ibn Umar's colour and frame?", "White and small", "Red and stout", "Dark and thin"],
+    extreme: ["The look of Ibn Umar in the Siyar?", "Rosy and short", "Pale and bent", "Yellow and lean"]
+  },
+  "Where did Ibn Umar's lower garment reach?": {
+    answer: "The middle of his shins",
+    harder: ["Siyar 3/209: ila ansaf saqayh: where?", "His knees", "His heels", "His toes"],
+    expert: ["Abu Ishaq saw Ibn Umar's izar end at?", "His ankles", "The ground", "His knees"],
+    superHard: ["Ibn Umar kept his lower garment?", "Trailing behind him", "Over his feet", "Down to the dust"],
+    extreme: ["How long was Ibn Umar's izar?", "To his ankles", "Past his heels", "Over his sandals"]
+  },
+  "What colour did Ibn Umar dye his beard?": {
+    answer: "Yellow",
+    harder: ["Siyar 3/208: yusaffiru lihyatah: what colour?", "Brown", "Orange with henna", "Dark with katam"],
+    expert: ["Ibn Umar coloured his beard?", "Black", "Red", "Blue"],
+    superHard: ["The dye in Ibn Umar's beard was?", "Green", "White", "Purple"],
+    extreme: ["Ibn Umar's beard was made?", "Pure black", "Grey", "Bright red"]
+  },
+  "Ibn Umar's hair reached his shoulders.": {
+    answer: "True",
+    harder: "Siyar 3/208: Ibn Umar's hair touched his shoulders.",
+    expert: "Ibn Umar wore his hair long to the shoulders.",
+    superHard: "A man saw Ibn Umar's hair striking his shoulders.",
+    extreme: "Ibn Umar's hair hung down to his shoulders."
+  },
+  "What was engraved on Ibn Umar's ring?": {
+    answer: "Abdullah ibn Umar",
+    harder: ["Siyar 3/213: naqsh khatam Ibn Umar: what?", "La ilaha illa Allah", "Ibn al-Faruq", "Umar's son"],
+    expert: ["Ibn Umar's ring read?", "Muhammad Rasulullah", "Allah is enough", "Umar"],
+    superHard: ["The name cut into Ibn Umar's seal?", "Abu Abd ar-Rahman", "Ibn al-Khattab", "Al-Adawi"],
+    extreme: ["What did Ibn Umar's seal ring say?", "Trust in Allah", "Salim", "Nafi"]
+  },
+  "Why did Ibn Umar fear the soft garment from Khurasan?": {
+    answer: "It might make him proud",
+    harder: ["Siyar 3/233: mukhtalan fakhuran: why?", "It was too warm", "It came from a ruler", "It was a gift for his son"],
+    expert: ["Qaz'ah's Khurasan cloth worried Ibn Umar because?", "It was silk", "It was stolen", "It was too costly"],
+    superHard: ["Ibn Umar would not wear the fine garment for fear of?", "Cold", "Envy", "Debt"],
+    extreme: ["The soft cloth from Khurasan was refused because?", "It was dyed", "It was red", "It was used"]
+  },
+  "What was the soft garment made of?": {
+    answer: "Cotton",
+    harder: ["Siyar 3/233: innahu min qutn: what?", "Linen", "Camel hair", "Khazz"],
+    expert: ["Qaz'ah told Ibn Umar the soft cloth was?", "Silk", "Wool", "Leather"],
+    superHard: ["Not silk, said Qaz'ah, but?", "Fur", "Goat hair", "Brocade"],
+    extreme: ["The Khurasan garment's cloth?", "Velvet", "Hemp", "Felt"]
+  },
+  "Qaz'ah saw Ibn Umar in coarse clothes.": {
+    answer: "True",
+    harder: "Siyar 3/233: Qaz'ah saw rough clothes on Ibn Umar.",
+    expert: "Ibn Umar wore rough garments when Qaz'ah met him.",
+    superHard: "Qaz'ah found Ibn Umar dressed in coarse cloth.",
+    extreme: "The clothes Qaz'ah saw on Ibn Umar were rough."
+  },
+  "What did a man call Ibn Umar?": {
+    answer: "Best of people",
+    harder: ["Siyar 3/236: ya khayr an-nas: what?", "Son of the best", "Imam of Makkah", "Light of Madinah"],
+    expert: ["Praising him, a man said to Ibn Umar: O?", "Prince of Madinah", "King of Arabs", "Teacher of kings"],
+    superHard: ["The title Ibn Umar refused from a man?", "Scholar of Quraysh", "Lion of Allah", "Master of the Ansar"],
+    extreme: ["Ibn Umar said I am not, when called?", "The most learned", "The bravest", "The richest"]
+  },
+  "What did Ibn Umar say he was?": {
+    answer: "One of the servants of Allah",
+    harder: ["Siyar 3/236: abd min ibad Allah: what?", "The least of the Companions", "A sinner who repents", "The son of Umar only"],
+    expert: ["Called the best, Ibn Umar answered he was?", "The best of people", "A great imam", "A son of a king"],
+    superHard: ["I am not the best, said Ibn Umar, but?", "A student of my father", "A man of Quraysh", "An old man"],
+    extreme: ["Ibn Umar's words about himself?", "A judge", "A soldier of Allah", "A teacher"]
+  },
+  "What did Ibn Umar say praise does to a man?": {
+    answer: "It ruins him",
+    harder: ["Siyar 3/236: hatta tuhlikuh: what?", "It makes him lazy", "It makes him rich", "It makes him famous"],
+    expert: ["Keep praising a man, warned Ibn Umar, and?", "It helps him", "It feeds him", "It cures him"],
+    superHard: ["Ibn Umar's warning about praising a man?", "It is a gift", "It is sunnah", "It is harmless"],
+    extreme: ["You will keep at a man until you?", "Teach him", "Honor him", "Free him"]
+  },
+  "Ibn Umar said he both hopes in Allah and fears Him.": {
+    answer: "True",
+    harder: "Siyar 3/236: Ibn Umar said: I hope in Allah and fear Him.",
+    expert: "Ibn Umar joined hope in Allah with fear of Him.",
+    superHard: "Ibn Umar named himself a servant who hopes and fears.",
+    extreme: "Both hope and fear of Allah were in Ibn Umar's answer."
+  },
+  "What did Uthman ask Ibn Umar to do?": {
+    answer: "Judge between the people",
+    harder: ["Siyar 3/223: fa-iqdi bayna an-nas: what?", "Teach in the masjid", "Lead the Hajj", "Write the mushaf"],
+    expert: ["Uthman wanted Ibn Umar to?", "Lead the army", "Collect zakah", "Rule Egypt"],
+    superHard: ["The post Uthman offered Ibn Umar?", "Governor of Basra", "Keeper of the treasury", "Imam of Makkah"],
+    extreme: ["Uthman said to Ibn Umar: go and?", "Fight in Africa", "Count the people", "Guard the city"]
+  },
+  "What did Ibn Umar answer Uthman?": {
+    answer: "Will you excuse me?",
+    harder: ["Siyar 3/223: aw tu'fini: what?", "Ask my father's friends", "Give me a year", "Let me pray first"],
+    expert: ["Offered the judgeship, Ibn Umar said?", "Yes, at once", "Only in Makkah", "After Hajj"],
+    superHard: ["Ibn Umar's reply to Uthman's order to judge?", "With pleasure", "Only on Fridays", "If Salim helps"],
+    extreme: ["How did Ibn Umar meet Uthman's request?", "He agreed", "He fled", "He stayed silent"]
+  },
+  "What did Ibn Umar refuse, as well as judging, in adh-Dhahabi's praise?": {
+    answer: "The caliphate",
+    harder: ["Siyar 3/235: tu'radu alayhi al-khilafah: what?", "The governorship of Iraq", "Command of the army", "A share of the treasury"],
+    expert: ["Adh-Dhahabi: a man offered judging and also?", "Gifts from friends", "Prayer in the masjid", "Hajj"],
+    superHard: ["Besides judging, Ibn Umar turned down?", "Marriage", "Trade", "Teaching"],
+    extreme: ["Two offices Ibn Umar refused: judging and?", "Leading Hajj", "Calling adhan", "Writing letters"]
+  },
+  "Ibn Umar was glad to be made a judge.": {
+    answer: "False",
+    harder: "Siyar 3/223: Ibn Umar gladly accepted judging from Uthman.",
+    expert: "Ibn Umar wanted to be the judge of the people.",
+    superHard: "Uthman's offer to judge pleased Ibn Umar.",
+    extreme: "Ibn Umar took the judgeship without asking to be excused."
+  },
+  "How many hadith does Ibn Umar have in the Musnad of Baqi?": {
+    answer: "2,630",
+    harder: ["Siyar 3/238: alfan wa sittu mi'ah wa thalathun: how many?", "2,360", "1,630", "3,260"],
+    expert: ["Baqi ibn Makhlad's count for Ibn Umar?", "263", "630", "26,300"],
+    superHard: ["Ibn Umar's hadith with repeats?", "2,036", "6,230", "2,600"],
+    extreme: ["The Musnad of Baqi gives Ibn Umar?", "2,300", "1,260", "3,630"]
+  },
+  "How many of Ibn Umar's hadith are in both Sahihs?": {
+    answer: "168",
+    harder: ["Siyar 3/238: mi'ah wa thamaniyah wa sittin: how many?", "186", "158", "118"],
+    expert: ["Al-Bukhari and Muslim agree on how many of Ibn Umar's?", "16", "81", "1,680"],
+    superHard: ["Ibn Umar's agreed-upon hadith?", "68", "268", "148"],
+    extreme: ["Of 2,630, both Sahihs share?", "861", "106", "31"]
+  },
+  "How many of Ibn Umar's hadith are in al-Bukhari alone?": {
+    answer: "81",
+    harder: ["Siyar 3/238: bi-ahad wa thamanin: how many?", "71", "91", "108"],
+    expert: ["Al-Bukhari, without Muslim, has from Ibn Umar?", "31", "18", "168"],
+    superHard: ["Ibn Umar's Bukhari-only hadith?", "61", "801", "13"],
+    extreme: ["Only in al-Bukhari, from Ibn Umar?", "41", "88", "51"]
+  },
+  "Muslim alone has thirty-one of Ibn Umar's hadith.": {
+    answer: "True",
+    harder: "Siyar 3/238: Muslim has thirty-one of Ibn Umar's on his own.",
+    expert: "Thirty-one of Ibn Umar's hadith are found only in Muslim.",
+    superHard: "Muslim, without al-Bukhari, has thirty-one from Ibn Umar.",
+    extreme: "Ibn Umar's Muslim-only hadith number thirty-one."
+  },
+  "How many children did Ibn Umar have in all?": {
+    answer: "Sixteen",
+    harder: ["Siyar 3/238: sittata ashar: how many?", "Twelve", "Eighteen", "Fourteen"],
+    expert: ["Ibn Umar's children, in all?", "Six", "Ten", "Twenty-six"],
+    superHard: ["Adh-Dhahabi's total for Ibn Umar's sons and daughters?", "Eight", "Thirteen", "Twenty"],
+    extreme: ["The number of Ibn Umar's children?", "Four", "Nine", "Thirty"]
+  },
+  "Which wife of Ibn Umar was of Thaqif?": {
+    answer: "Safiyyah bint Abi Ubayd",
+    harder: ["Siyar 3/238: Safiyyah bint Abi Ubayd ath-Thaqafi: who?", "Hafsah bint Umar", "Zaynab bint Maz'un", "Umm Kulthum"],
+    expert: ["Ibn Umar's Thaqafi wife?", "Umm Alqamah", "Ramlah", "Atikah"],
+    superHard: ["The mother of many of Ibn Umar's children, from Thaqif?", "Asma bint Umays", "Umm Salamah", "Sawdah"],
+    extreme: ["Ibn Umar's wife, a daughter of Abu Ubayd?", "Layla", "Maymunah", "Ruqayyah"]
+  },
+  "Which son gave Ibn Umar his kunya?": {
+    answer: "Abd ar-Rahman",
+    harder: ["Siyar 3/238: wa bihi yukna: who?", "Ubaydullah", "Waqid", "Abu Bakr"],
+    expert: ["Abu Abd ar-Rahman was named for which son?", "Salim", "Hamzah", "Bilal"],
+    superHard: ["The son of Umm Alqamah, behind Ibn Umar's kunya?", "Abdullah", "Zayd", "Umar"],
+    extreme: ["Ibn Umar's kunya came from?", "His son Salim", "His father", "His brother"]
+  },
+  "Ibn Umar's big bowl of tharid fed his sons and whoever came.": {
+    answer: "True",
+    harder: "Siyar 3/239: his sons, friends and every comer gathered at his tharid bowl.",
+    expert: "Ibn Umar kept a bowl of tharid for family and guests.",
+    superHard: "Whoever came could eat from Ibn Umar's bowl of tharid.",
+    extreme: "Ibn Umar's tharid bowl brought sons and visitors together."
+  },
+  "In which city did Ibn Umar die?": {
+    answer: "Makkah",
+    harder: ["Siyar 3/231: mata abi bi-Makkah: where?", "Ta'if", "Jeddah", "Mina"],
+    expert: ["Salim: my father died in?", "Madinah", "Kufa", "Damascus"],
+    superHard: ["Ibn Umar's death city?", "Basra", "Khaybar", "Jerusalem"],
+    extreme: ["The city where Ibn Umar died, after Hajj?", "Yanbu", "Egypt", "Al-Yamamah"]
+  },
+  "Where was Ibn Umar buried?": {
+    answer: "Fakhkh",
+    harder: ["Siyar 3/231: wa dufina bi-Fakhkh: where?", "Al-Ma'lah", "Arafah", "Dhu Tuwa"],
+    expert: ["The burial place of Ibn Umar?", "Al-Baqi", "Uhud", "Quba"],
+    superHard: ["Ibn Umar's grave is at?", "Badr", "Mina", "Ta'if"],
+    extreme: ["Salim buried his father at?", "Hunayn", "Sarif", "Tan'im"]
+  },
+  "Where had Ibn Umar asked to be buried?": {
+    answer: "Outside the Haram",
+    harder: ["Siyar 3/231: kharij al-Haram: where?", "Near Khadijah", "In his house", "In Madinah"],
+    expert: ["Ibn Umar's wish for his grave was?", "Next to his father", "In the masjid", "At Uhud"],
+    superHard: ["Salim could not fulfil his father's wish to be buried?", "At al-Baqi", "On Mount Uhud", "Beside the Kaaba"],
+    extreme: ["Ibn Umar left word to bury him?", "In Quba", "In Syria", "Near Hafsah"]
+  },
+  "Adh-Dhahabi thinks he died at the end of 73 AH.": {
+    answer: "True",
+    harder: "Siyar 3/232: the apparent view is that he died at the end of seventy-three.",
+    expert: "Adh-Dhahabi leans to late 73 AH for Ibn Umar's death.",
+    superHard: "The end of the year 73 is adh-Dhahabi's view of Ibn Umar's death.",
+    extreme: "Adh-Dhahabi: Ibn Umar most likely died late in 73."
   }
 };
