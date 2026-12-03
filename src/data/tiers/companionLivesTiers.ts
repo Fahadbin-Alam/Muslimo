@@ -10502,5 +10502,505 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "His ﷺ eyes shed tears as he told of Ja'far's death.",
     superHard: "Aishah saw grief in his ﷺ face when the news of Ja'far came.",
     extreme: "He ﷺ said: do not weep for my brother after today."
+  },
+  // Zayd ibn Harithah and his son Usamah. Their lives in order: Siyar A'lam an-Nubala 1/220-230, 2/496-507 and the hadith.
+  // Siyar 1/220-230 and the hadith: Zayd ibn Harithah from a boy taken by raiders, to the Prophet's ﷺ house, Badr, his commands and Paradise.
+  "What was Zayd ibn Harithah's kunya?": {
+    answer: "Abu Usamah",
+    harder: ["Siyar 1/220: adh-Dhahabi gives Zayd which kunya?", "Abu Zayd", "Abu Hurairah", "Abu Salamah"],
+    expert: ["Zayd was called father of whom?", "Abu Ubaydah", "Abu Dujanah", "Abu Qatadah"],
+    superHard: ["Named after his beloved son, Zayd's kunya was?", "Abu Muhammad", "Abu Abdullah", "Abu Umamah"],
+    extreme: ["Abu ____ al-Kalbi: Zayd ibn Harithah's kunya?", "Abu Hafs", "Abu Ayyub", "Abu Talhah"]
+  },
+  "Which tribe was Zayd ibn Harithah from?": {
+    answer: "Kalb",
+    harder: ["Siyar 1/220: Zayd ibn Harithah al-____?", "Qurashi", "Tamimi", "Ansari"],
+    expert: ["Zayd's nisbah al-Kalbi names which tribe?", "Thaqif", "Hudhayl", "Ghifar"],
+    superHard: ["Zayd's father's tribe, of Quda'ah?", "Juhaynah", "Aslam", "Muzaynah"],
+    extreme: ["The tribe Zayd was born into, before Makkah?", "Quraysh", "Aws", "Khazraj"]
+  },
+  "Who was Zayd ibn Harithah's grandfather?": {
+    answer: "Sharahil",
+    harder: ["Siyar 1/220: Zayd ibn Harithah ibn ____ (or Shurahbil)?", "Abd Manaf", "Qusayy", "Kilab"],
+    expert: ["Harithah's father, Zayd's grandfather, was?", "Abd al-Muttalib", "Hashim", "Nawfal"],
+    superHard: ["Zayd's lineage: Zayd ibn Harithah ibn ____ ibn Ka'b?", "Umayyah", "Makhzum", "Zuhrah"],
+    extreme: ["Zayd's grandfather, also given as Shurahbil?", "Abd Shams", "Khuwaylid", "Asad"]
+  },
+  "Zayd is the only Companion Allah names in the Quran.": {
+    answer: "True",
+    harder: "Siyar 1/220: Allah named no Companion in His Book but Zayd.",
+    expert: "Adh-Dhahabi: among the Companions, only Zayd is named in the Quran.",
+    superHard: "Zayd's name is in the Quran, and no other Companion's is.",
+    extreme: "Surah al-Ahzab names Zayd, the one Companion named in the Quran."
+  },
+  "What does adh-Dhahabi call Zayd and his son?": {
+    answer: "The beloved and the father of the beloved",
+    harder: ["Siyar 1/220: hibb rasulillah wa abu hibbihi: who?", "The poet and his son", "The judge and his son", "The trader and his son"],
+    expert: ["Zayd and Usamah: what were they to the Prophet ﷺ?", "Two strangers to him", "Two of his scribes only", "Two of his guards only"],
+    superHard: ["Adh-Dhahabi's words for Zayd, father of Usamah?", "The rich man and his heir", "The first and the last", "The elder and the younger"],
+    extreme: ["How is Zayd tied to Usamah in his ﷺ love?", "He was the poet and his son", "He was the reader and his son", "He was the archer and his son"]
+  },
+  "Who was the beloved son of Zayd?": {
+    answer: "Usamah",
+    harder: ["Siyar 1/220: the beloved, son of the beloved?", "Abdullah ibn Umar", "Anas", "Ali"],
+    expert: ["Zayd's son, also called beloved of the Prophet ﷺ?", "Al-Hasan", "Ibn Abbas", "Jabir"],
+    superHard: ["Abu Usamah is named after which son?", "Muhammad", "Zayd", "Harithah"],
+    extreme: ["Which son of Umm Ayman was Zayd's?", "Ayman", "Salim", "Thawban"]
+  },
+  "What does adh-Dhahabi call Zayd among the freed men?": {
+    answer: "Their master",
+    harder: ["Siyar 1/220: sayyid al-mawali: what was Zayd to them?", "The last of them", "The youngest of them", "The richest of them"],
+    expert: ["Zayd's rank among the freed slaves, says adh-Dhahabi?", "The least of them", "A stranger to them", "The poorest of them"],
+    superHard: ["Adh-Dhahabi: Zayd was ____ of the mawali?", "The servant", "The scribe", "The poet"],
+    extreme: ["Among men freed from slavery, Zayd was?", "Their guard", "Their trader", "Their judge"]
+  },
+  "Zayd was the first of the freed men to accept Islam.": {
+    answer: "True",
+    harder: "Siyar 1/220: asbaquhum ila al-Islam: Zayd was first of the freed men.",
+    expert: "No freed man came to Islam before Zayd, says adh-Dhahabi.",
+    superHard: "Adh-Dhahabi: Zayd was the master of the freed men and the first to Islam.",
+    extreme: "Of the mawali, Zayd ibn Harithah was the earliest Muslim."
+  },
+  "Who took young Zayd from his family, says Jabalah?": {
+    answer: "Horsemen from Tihamah",
+    harder: ["Tirmidhi 3815: khaylun min Tihamah: who took Zayd?", "Romans", "Persians", "His uncles"],
+    expert: ["Jabalah: Zayd was taken as a boy by whom?", "Sailors from Yemen", "Abyssinians", "Men of Khaybar"],
+    superHard: ["Who carried young Zayd off from his family?", "Riders of Ghassan", "His own father", "Men of Madinah"],
+    extreme: ["Zayd's brother says raiders from where took him?", "Iraq", "Egypt", "Sham"]
+  },
+  "Into whose hands did Zayd come?": {
+    answer: "Khadijah",
+    harder: ["Siyar 1/223: waqa'a ila ____: whom did Zayd come to?", "Abu Lahab", "Abu Sufyan", "Abu Jahl"],
+    expert: ["Who had Zayd before she gave him to the Prophet ﷺ?", "Aishah", "Hafsah", "Sawdah"],
+    superHard: ["Young Zayd ended up in the house of which woman?", "Fatimah", "Umm Ayman", "Halimah"],
+    extreme: ["Zayd was a gift from whom to the Prophet ﷺ?", "Abu Talib", "Waraqah", "Hakim ibn Hizam"]
+  },
+  "To whom did Khadijah give Zayd?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 1/223: fa wahabathu li ____: to whom?", "Her father", "Abu Bakr", "Waraqah"],
+    expert: ["Khadijah gave young Zayd to whom?", "Her nephew Hakim", "Abu Talib", "Her daughter"],
+    superHard: ["Zayd was Khadijah's gift to whom?", "Her brother", "Abu Lahab", "Abbas"],
+    extreme: ["Whose servant did Zayd become, through Khadijah?", "Abu Jahl's", "Uthman's", "Al-Arqam's"]
+  },
+  "Which tribe was Zayd's mother from?": {
+    answer: "Tayy",
+    harder: ["Tirmidhi 3815: ummuna kanat min ____: which tribe?", "Quraysh", "Thaqif", "Khazraj"],
+    expert: ["Jabalah: our mother was from which tribe?", "Kalb", "Aws", "Hawazin"],
+    superHard: ["Zayd and Jabalah's mother came from?", "Kinanah", "Ghatafan", "Asad"],
+    extreme: ["The mother's tribe Jabalah names?", "Tamim", "Bakr", "Hudhayl"]
+  },
+  "Who came to take Zayd home?": {
+    answer: "His brother Jabalah",
+    harder: ["Tirmidhi 3815: who asked the Prophet ﷺ to send Zayd with him?", "His son Usamah", "Abu Lahab", "Khadijah's father"],
+    expert: ["Which of Zayd's family came to Makkah for him?", "His cousin Harith", "His uncle Ka'b", "His mother"],
+    superHard: ["Jabalah ibn Harithah was Zayd's?", "Uncle", "Son", "Master"],
+    extreme: ["Who narrated Zayd's choice, being the one who came for him?", "Usamah", "Zayd's mother", "Waraqah"]
+  },
+  "What did the Prophet ﷺ say when Jabalah asked for Zayd?": {
+    answer: "If he goes, I will not stop him",
+    harder: ["Tirmidhi 3815: in intalaqa ma'ak lam amna'hu: what?", "He may never go", "Pay me first", "Come back next year"],
+    expert: ["His ﷺ answer when Zayd's brother asked for him?", "He stays, whatever he says", "Ask Khadijah", "Take him by force"],
+    superHard: ["Whose choice was it, he ﷺ said, to go or stay?", "Jabalah's choice", "Abu Talib's choice", "The tribe's choice"],
+    extreme: ["What did he ﷺ say to Jabalah of Zayd?", "He is not for sale", "He is too young to go", "Wait until Hajj"]
+  },
+  "What did Zayd answer?": {
+    answer: "I will not choose anyone over you",
+    harder: ["Tirmidhi 3815: la akhtaru alayka ahadan: Zayd's reply?", "I will go with my brother", "Let me think a year", "I will go and come back"],
+    expert: ["Given the choice, what did Zayd tell the Prophet ﷺ?", "Let my mother decide", "I choose my tribe", "I choose Khadijah"],
+    superHard: ["Zayd's words, by Allah, to the Prophet ﷺ?", "I want my freedom first", "I will go home", "I choose my father"],
+    extreme: ["What did Zayd say when free to leave?", "Send me to Kalb", "Ask my brother", "I will go next year"]
+  },
+  "Jabalah came to see that Zayd's choice was the better one.": {
+    answer: "True",
+    harder: "Tirmidhi 3815: Jabalah said his brother's view was better than his.",
+    expert: "Zayd's brother later judged Zayd's choice better than his own.",
+    superHard: "Jabalah: I saw my brother's view was better than mine.",
+    extreme: "The brother who came for Zayd came to agree with him."
+  },
+  "Who adopted Salim, as the Prophet ﷺ had adopted Zayd?": {
+    answer: "Abu Hudhayfah",
+    harder: ["Nasa'i 3224: tabanna Saliman: who?", "Abu Bakr", "Abu Talib", "Abu Sufyan"],
+    expert: ["Salim was adopted, like Zayd, by whom?", "Umar", "Uthman", "Az-Zubayr"],
+    superHard: ["Which man of Badr adopted Salim?", "Abu Ubaydah", "Abu Dujanah", "Abu Talhah"],
+    extreme: ["Aishah: who took Salim as a son?", "Abu Hurairah", "Abu Dharr", "Abu Ayyub"]
+  },
+  "After the ayah, by whose name was each adopted son called?": {
+    answer: "His own father's",
+    harder: ["Nasa'i 3224: ud'uhum li aba'ihim: called after whom?", "The one who adopted him", "His tribe's chief", "His mother's"],
+    expert: ["After 33:5, Zayd was called son of whom?", "His adoptive father", "His master's", "No one's"],
+    superHard: ["What name did adopted sons go back to?", "Their mother's", "Their city's", "Their master's"],
+    extreme: ["Zayd ibn Muhammad became Zayd ibn ____: whose name?", "His tribe's", "His brother's", "His grandfather's"]
+  },
+  "What if a man's father was not known, says an-Nasa'i's report?": {
+    answer: "He was named after his former masters",
+    harder: ["Nasa'i 3224: if his father was unknown, what?", "He had no name", "He took the caliph's name", "He was called son of Adam"],
+    expert: ["An adopted son with no known father was called?", "Son of his mother only", "Son of the city", "Son of no one"],
+    superHard: ["Mawla: whose name did an unknown-father son take?", "The judge's", "His tribe chief's", "The imam's"],
+    extreme: ["Aishah: no known father, then he was linked to whom?", "His brother", "His neighbor", "His teacher"]
+  },
+  "Who lists Zayd among the people of Badr, with others?": {
+    answer: "Ibn Ishaq",
+    harder: ["Siyar 1/225: which historian names Zayd at Badr?", "Ka'b al-Ahbar", "Ibn Khaldun", "Al-Mas'udi"],
+    expert: ["Fiman shahida Badran: Zayd is listed by whom?", "At-Tabari only", "Al-Jahiz", "Ibn Battutah"],
+    superHard: ["Which biographer of the Seerah lists Zayd at Badr?", "Ibn Kathir only", "Al-Ghazali", "Ibn Sina"],
+    extreme: ["Adh-Dhahabi cites whom for Zayd at Badr?", "Ibn Rushd", "Al-Bayruni", "Ibn Hazm only"]
+  },
+  "Zayd ibn Harithah was at Badr.": {
+    answer: "True",
+    harder: "Siyar 1/225: Zayd is among those who were at Badr.",
+    expert: "Ibn Ishaq lists Zayd ibn Harithah among the men of Badr.",
+    superHard: "Zayd was one of the people of Badr.",
+    extreme: "Zayd fought at Badr, says Ibn Ishaq."
+  },
+  "Which battle is Zayd listed in by Ibn Ishaq?": {
+    answer: "Badr",
+    harder: ["Siyar 1/225: Ibn Ishaq names Zayd among those at?", "Al-Qadisiyyah", "Yarmuk", "Nahawand"],
+    expert: ["Fiman shahida ____: Zayd's first great battle?", "Ajnadayn", "Al-Yamamah", "Jalula"],
+    superHard: ["Ibn Ishaq's list holding Zayd's name is of?", "Tustar", "Buwayb", "Al-Hirah"],
+    extreme: ["Zayd was among the men of which battle?", "Dhat as-Sawari", "Al-Qadisiyyah", "Fihl"]
+  },
+  "Who said: I fought with Ibn Harithah when he ﷺ made him our leader?": {
+    answer: "Salamah ibn al-Akwa",
+    harder: ["Bukhari 4272: who fought with Ibn Harithah as commander?", "Abu Jahl", "Abu Sufyan", "Ka'b al-Ahbar"],
+    expert: ["Which Companion said Zayd was made his leader?", "Abu Lahab", "Umayyah", "Utbah"],
+    superHard: ["The swift runner who fought under Zayd?", "Wahshi", "Ikrimah", "Safwan"],
+    extreme: ["Who narrated fighting under Zayd's command?", "Suhayl", "Al-Walid", "Amr ibn Hisham"]
+  },
+  "Who made Zayd the leader over Salamah's group?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Bukhari 4272: ista'malahu alayna: who?", "Abu Bakr", "Khalid", "Zayd's tribe"],
+    expert: ["Who appointed Zayd over Salamah ibn al-Akwa?", "Umar", "Uthman", "The men chose him"],
+    superHard: ["Salamah: Ibn Harithah led us, made so by whom?", "Ali", "Sa'd", "Abu Ubaydah"],
+    extreme: ["Who gave Zayd his commands in the battles?", "Khadijah", "Jabalah", "Abu Talib"]
+  },
+  "Salamah fought both with the Prophet ﷺ and under Zayd.": {
+    answer: "True",
+    harder: "Bukhari 4272: Salamah fought with the Prophet ﷺ, and under Ibn Harithah.",
+    expert: "Salamah ibn al-Akwa went out with him ﷺ and under Zayd too.",
+    superHard: "Salamah fought under Zayd's command, made by the Prophet ﷺ.",
+    extreme: "Salamah fought in battles he ﷺ led, and others Zayd led."
+  },
+  "What did the Prophet ﷺ say about Zayd's command?": {
+    answer: "He was most fit for it",
+    harder: ["Muslim 2426b: in kana la khaliqan lil-imarah: what?", "He was too young", "He was a stranger", "He should step down"],
+    expert: ["His ﷺ answer to those who objected to Zayd's command?", "Choose another", "He was unfit", "Ask the tribe"],
+    superHard: ["By Allah, Zayd was ____ for command, he ﷺ said?", "Too weak", "Too poor", "Too quiet"],
+    extreme: ["What did he ﷺ affirm of Zayd, father of Usamah?", "He was unsuited", "He was late", "He was harsh"]
+  },
+  "Where did the Prophet ﷺ say this, in Muslim's report?": {
+    answer: "On the minbar",
+    harder: ["Muslim 2426b: wa huwa ala al-minbar: where?", "On a camel", "In the market", "At Badr"],
+    expert: ["Where was he ﷺ when he praised Zayd's command?", "At home", "In Makkah", "At the well"],
+    superHard: ["His ﷺ words about Zayd and Usamah were said where?", "At Arafah", "In the valley", "At Uhud"],
+    extreme: ["Ibn Umar: he ﷺ said it standing where?", "At the gate", "On a hill", "In a tent"]
+  },
+  "Some people had objected to Zayd's command before.": {
+    answer: "True",
+    harder: "Muslim 2426b: they objected to his father's command before.",
+    expert: "He ﷺ said: you objected to the command of his father, Zayd.",
+    superHard: "Zayd's command was criticized before Usamah's.",
+    extreme: "Objection to Usamah's command echoed the one to Zayd's."
+  },
+  "How dear was Zayd to the Prophet ﷺ, in this report?": {
+    answer: "Dearest to him among people",
+    harder: ["Muslim 2426b: ahabba an-nasi ilayya: how dear?", "Not close at all", "Only a servant", "A stranger to him"],
+    expert: ["What did he ﷺ say of Zayd's place in his heart?", "Least of all", "Like any man", "Far from him"],
+    superHard: ["Of all people, how did he ﷺ hold Zayd?", "As a hired man", "As a guest", "As a rival"],
+    extreme: ["Zayd was ____ to him among people, he ﷺ swore?", "Unknown", "Hated", "Strange"]
+  },
+  "Who met the Prophet ﷺ when he entered Paradise, in Buraydah's report?": {
+    answer: "A young woman",
+    harder: ["Siyar 1/230: istaqbalatni jariyah: who met him ﷺ?", "An old man", "A lion", "A king"],
+    expert: ["Buraydah's report: who received him ﷺ in Paradise?", "A horseman", "A child", "A bird"],
+    superHard: ["Whom did he ﷺ meet in Paradise, who belonged to Zayd?", "A servant boy", "A camel", "A tree"],
+    extreme: ["In Paradise he ﷺ was met by whom, in this report?", "A prophet", "A guard", "Zayd himself"]
+  },
+  "Whom did the young woman say she was for?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Siyar 1/230: ana li ____: for whom?", "Abu Lahab", "Abu Sufyan", "The Negus"],
+    expert: ["The maiden in Paradise was promised to whom?", "Usamah", "Ja'far", "Bilal"],
+    superHard: ["Buraydah: she said she was for which Companion?", "Salman", "Ammar", "Suhayb"],
+    extreme: ["Jariyah in Paradise: whose was she?", "Khalid's", "Hamzah's", "Mus'ab's"]
+  },
+  "How does adh-Dhahabi grade the chain of this report?": {
+    answer: "Hasan",
+    harder: ["Siyar 1/230: isnaduhu ____: what grade?", "Fabricated", "Very weak", "Unknown"],
+    expert: ["What is the chain of Buraydah's report, says adh-Dhahabi?", "Broken", "Rejected", "Abandoned"],
+    superHard: ["Adh-Dhahabi's grade for the maiden-for-Zayd report?", "Weak", "Munkar", "Mawdu"],
+    extreme: ["How does adh-Dhahabi judge this chain?", "Matruk", "Mudtarib", "Batil"]
+  },
+  // Siyar 2/496-507 and the hadith: Usamah ibn Zayd from the Prophet's ﷺ house, to leading an army at eighteen, to his death at al-Jurf.
+  "What was Usamah ibn Zayd's kunya?": {
+    answer: "Abu Zayd",
+    harder: ["Siyar 2/497: Usamah's kunya, after his father?", "Abu Hurairah", "Abu Dharr", "Abu Bakr"],
+    expert: ["Usamah was called father of whom, like his own father's name?", "Abu Usamah", "Abu Ubaydah", "Abu Ayyub"],
+    superHard: ["Adh-Dhahabi: Usamah's kunya, also said Abu Muhammad?", "Abu Hafs", "Abu Talhah", "Abu Qatadah"],
+    extreme: ["Abu ____: the kunya of the son of Zayd ibn Harithah?", "Abu Sa'id", "Abu Musa", "Abu Umamah"]
+  },
+  "Who was Usamah's father?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Siyar 2/497: Usamah ibn Zayd ibn ____?", "Zayd ibn Thabit", "Zayd ibn Arqam", "Zayd ibn al-Khattab"],
+    expert: ["Usamah's father was which Zayd, named in the Quran?", "Zayd ibn Sahl", "Zayd ibn Amr", "Zayd ibn Khalid"],
+    superHard: ["The beloved son of the beloved: whose son was Usamah?", "Sa'd ibn Mu'adh", "Harithah ibn Suraqah", "Salim ibn Ma'qil"],
+    extreme: ["Usamah ibn Zayd ibn Harithah ibn ____: whose line?", "Ja'far ibn Abi Talib", "Hamzah", "Bilal"]
+  },
+  "What does adh-Dhahabi call Usamah?": {
+    answer: "The great leader",
+    harder: ["Siyar 2/497: al-amir al-kabir: what title?", "The great poet", "The great trader", "The great judge"],
+    expert: ["Al-mawla, al-amir al-kabir: what is Usamah called?", "The great scribe", "The great reciter", "The great runner"],
+    superHard: ["Adh-Dhahabi's title for Usamah, son of Zayd?", "The great archer", "The great caller", "The great merchant"],
+    extreme: ["Which title marks Usamah's command?", "The great builder", "The great farmer", "The great orator"]
+  },
+  "Usamah was called the beloved of the Messenger of Allah ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/497: hibb rasulillah ﷺ: adh-Dhahabi's words for Usamah.",
+    expert: "Usamah ibn Zayd was known as the beloved of the Prophet ﷺ.",
+    superHard: "Like his father Zayd, Usamah was called the beloved ﷺ.",
+    extreme: "Usamah, the beloved son of the beloved, son of Zayd."
+  },
+  "Who was Usamah's mother?": {
+    answer: "Umm Ayman",
+    harder: ["Siyar 2/497: Usamah's mother, the Prophet's ﷺ nurse?", "Umm Salamah", "Umm Sulaym", "Umm Habibah"],
+    expert: ["Barakah, who nursed the Prophet ﷺ, was mother of?", "Umm Kulthum", "Umm Hani", "Umm Haram"],
+    superHard: ["Usamah's mother was the nurse of whom, and named?", "Umm Ammarah", "Umm Atiyyah", "Umm Ruman"],
+    extreme: ["Which freed woman was the mother of Usamah?", "Umm al-Fadl", "Umm Mabad", "Umm Shurayk"]
+  },
+  "Who raised Usamah, says adh-Dhahabi?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Siyar 2/498: rabbahu: who raised Usamah and loved him?", "Abu Bakr", "Abu Talib", "Umar"],
+    expert: ["Usamah grew up in the care of whom?", "His uncle Jabalah", "Khadijah's father", "Abbas"],
+    superHard: ["Who brought up Usamah and loved him greatly?", "Uthman", "Ali", "Abu Ubaydah"],
+    extreme: ["In whose house was Usamah raised?", "Abu Sufyan's", "Al-Arqam's", "Hakim's"]
+  },
+  "How much older was Usamah than al-Hasan?": {
+    answer: "More than ten years",
+    harder: ["Siyar 2/498: akbar min al-Hasan bi-?", "One year", "Forty years", "He was younger"],
+    expert: ["The age gap between Usamah and al-Hasan?", "Two years", "Thirty years", "None"],
+    superHard: ["Usamah was older than al-Hasan by about?", "Five years", "Twenty-five years", "Fifty years"],
+    extreme: ["How did Usamah's age compare to al-Hasan's?", "Same age", "A year younger", "Twenty years younger"]
+  },
+  "Adh-Dhahabi describes Usamah as brave.": {
+    answer: "True",
+    harder: "Siyar 2/498: shuja'an: adh-Dhahabi calls Usamah brave.",
+    expert: "Adh-Dhahabi: Usamah was light of spirit, quick and brave.",
+    superHard: "Usamah was courageous, says adh-Dhahabi.",
+    extreme: "Shatir, shuja': adh-Dhahabi praises Usamah's courage."
+  },
+  "What did the Prophet ﷺ want to do for little Usamah?": {
+    answer: "Wipe his nose",
+    harder: ["Tirmidhi 3818: he ﷺ went to do what for Usamah?", "Cut his hair", "Buy him clothes", "Teach him to ride"],
+    expert: ["What did he ﷺ go to clean for young Usamah?", "His sandals", "His bowl", "His clothes"],
+    superHard: ["Aishah saw him ﷺ about to do what for Usamah?", "Wash his feet", "Carry him to the market", "Name him"],
+    extreme: ["Love him, for I love him: said while doing what?", "Feeding him", "Dressing him", "Teaching him"]
+  },
+  "What did Aishah offer when he ﷺ went to wipe Usamah's nose?": {
+    answer: "To do it herself",
+    harder: ["Tirmidhi 3818: da'ni hatta akuna ana: Aishah's offer?", "To call Umm Ayman", "To send him out", "Nothing"],
+    expert: ["Aishah said leave it to me: what did she mean?", "To call his mother", "To take him outside", "To ask Zayd"],
+    superHard: ["What did Aishah ask to do for Usamah?", "To give him food", "To bring water", "To call a servant"],
+    extreme: ["Aishah's words when he ﷺ bent to Usamah?", "Let Zayd do it", "Leave him", "Call Barakah"]
+  },
+  "What did the Prophet ﷺ tell Aishah about Usamah?": {
+    answer: "Love him, for I love him",
+    harder: ["Tirmidhi 3818: ahibbihi fa inni uhibbuhu: what?", "Leave him alone", "Send him home", "Teach him to read"],
+    expert: ["His ﷺ reply to Aishah about the boy Usamah?", "Let his mother do it", "He is not ours", "He must learn"],
+    superHard: ["Ya Aishah, ____: his ﷺ words of Usamah?", "Feed him", "Wash him", "Keep him"],
+    extreme: ["What did he ﷺ ask Aishah to feel for Usamah?", "Pity him", "Fear him", "Ignore him"]
+  },
+  "Whom did Quraysh send to plead for the Makhzumi woman?": {
+    answer: "Usamah",
+    harder: ["Bukhari 3475: man yajtari'u alayhi illa ____?", "Abu Sufyan", "Khalid", "Abbas"],
+    expert: ["Who alone dared speak to him ﷺ for the woman?", "Abu Bakr", "Umar", "Ali"],
+    superHard: ["Quraysh sent the beloved to intercede: who?", "Zayd", "Bilal", "Anas"],
+    extreme: ["Which young man pleaded for the thief of Makhzum?", "Ibn Umar", "Ibn Abbas", "Jabir"]
+  },
+  "Why did Quraysh think Usamah could speak to the Prophet ﷺ?": {
+    answer: "He was his beloved",
+    harder: ["Bukhari 3475: hibb rasulillah ﷺ: why Usamah?", "He was his uncle", "He was a judge", "He was rich"],
+    expert: ["What made Usamah the one Quraysh chose?", "He was eldest", "He was a poet", "He was Makhzumi"],
+    superHard: ["Quraysh chose Usamah to speak for what reason?", "He was a scholar", "He was a leader of Makkah", "He was her cousin"],
+    extreme: ["None dares but Usamah, since he was?", "His scribe", "His guard", "His in-law"]
+  },
+  "What did the Prophet ﷺ ask Usamah?": {
+    answer: "Do you intercede in Allah's set punishments?",
+    harder: ["Bukhari 3475: atashfa'u fi haddin: what did he ﷺ ask?", "Why are you late?", "Who sent you?", "Did you pray?"],
+    expert: ["His ﷺ question when Usamah spoke for the woman?", "Is she your kin?", "How much was taken?", "Where is she?"],
+    superHard: ["What did he ﷺ say to Usamah first?", "Go back home", "Bring Quraysh", "Call her family"],
+    extreme: ["Usamah was asked, about a hadd of Allah?", "Will you pay for it?", "Will you judge it?", "Will you witness it?"]
+  },
+  "He ﷺ said nations before were ruined by favoring the noble.": {
+    answer: "True",
+    harder: "Bukhari 3475: those before were ruined, forgiving the noble thief.",
+    expert: "He ﷺ said: they punished the weak and let the noble go, so they perished.",
+    superHard: "In the Makhzumi woman's case he ﷺ warned of past nations' ruin.",
+    extreme: "Favoring the high-born in punishment ruined earlier peoples, he ﷺ said."
+  },
+  "How old was Usamah when he was made commander?": {
+    answer: "Eighteen",
+    harder: ["Siyar 2/500: lahu thamaniya ashrata sanah: his age?", "Thirty", "Fifty", "Ten"],
+    expert: ["At what age did he ﷺ make Usamah leader?", "Twenty-five", "Forty", "Fifteen"],
+    superHard: ["Usamah led an army with Umar in it, aged?", "Twenty", "Sixty", "Twelve"],
+    extreme: ["How young was Usamah as commander?", "Thirty-three", "Twenty-two", "Fourteen"]
+  },
+  "Who was in the army Usamah led, says adh-Dhahabi?": {
+    answer: "Umar and the senior Companions",
+    harder: ["Siyar 2/500: wa fil-jaysh Umar wal-kibar: who?", "Only young boys", "Only the Ansar", "No one from Makkah"],
+    expert: ["Which great man served under Usamah?", "Abu Sufyan only", "Only freed men", "Only Bedouins"],
+    superHard: ["Usamah, eighteen, led men like whom?", "Only his tribe", "Only the Muhajirun's sons", "Only archers"],
+    extreme: ["Adh-Dhahabi: Usamah's army held whom?", "Only new Muslims", "Only riders from Yemen", "Only Quraysh's chiefs"]
+  },
+  "Where was Usamah's army sent to raid?": {
+    answer: "Sham",
+    harder: ["Siyar 2/500: jaysh li-ghazw ____: where?", "Yemen", "Persia", "Abyssinia"],
+    expert: ["Usamah's army marched toward which land?", "Iraq", "Egypt", "Bahrain"],
+    superHard: ["Toward Rome's lands, Usamah's army went to?", "Najd", "Oman", "Hijaz"],
+    extreme: ["His ﷺ last army, under Usamah, was for?", "Khaybar", "Makkah", "Ta'if"]
+  },
+  "What did the ill Prophet ﷺ do with his hands over Usamah?": {
+    answer: "Placed them on him, then raised them",
+    harder: ["Tirmidhi 3817: yada'u yadayhi alayya wa yarfa'uhuma: what?", "Waved him away", "Pointed to the door", "Wrote a letter"],
+    expert: ["In his last illness, his ﷺ hands over Usamah?", "Pushed him away", "Held a cup", "Covered his face"],
+    superHard: ["Usamah: his ﷺ hands did what over me?", "Clapped", "Pointed at the army", "Lay still"],
+    extreme: ["The sign he ﷺ gave Usamah when he could not speak?", "Shook his head", "Turned away", "Closed his eyes"]
+  },
+  "What did Usamah understand from it?": {
+    answer: "He was making dua for him",
+    harder: ["Tirmidhi 3817: fa a'rifu annahu yad'u li: what?", "He wanted water", "He was angry", "He wanted him to leave"],
+    expert: ["Usamah knew the raised hands meant?", "Go to the army", "Call Aishah", "Bring a pen"],
+    superHard: ["What did the hands over Usamah mean?", "He was saying farewell only", "He was in pain", "He was counting"],
+    extreme: ["Usamah read his ﷺ silent act as?", "A call to stop the army", "A request for food", "A sign to pray"]
+  },
+  "The Prophet ﷺ could not speak at that time.": {
+    answer: "True",
+    harder: "Tirmidhi 3817: he ﷺ was too weak to speak to Usamah.",
+    expert: "In his last illness he ﷺ could not speak when Usamah came.",
+    superHard: "Usamah found him ﷺ silent, unable to speak, yet making dua.",
+    extreme: "Without words he ﷺ made dua for Usamah."
+  },
+  "Who sent Usamah's army after the Prophet ﷺ passed away?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 2/497: as-Siddiq hurried to send whom?", "Umar", "Ali", "Khalid"],
+    expert: ["Which caliph sent Usamah's army on?", "Uthman", "Mu'awiyah", "Al-Hasan"],
+    superHard: ["Who sent Usamah out right after the Prophet ﷺ died?", "Abu Ubaydah", "Az-Zubayr", "Talhah"],
+    extreme: ["Anfadha jaysha Usamah: who did it?", "Sa'd", "Ibn Mas'ud", "Abbas"]
+  },
+  "Where did Usamah's army raid?": {
+    answer: "Ubna, near al-Balqa",
+    harder: ["Siyar 2/497: aghara ala ____: where did they raid?", "Khaybar", "Ta'if", "Hunayn"],
+    expert: ["Usamah's men struck which place in Sham's south?", "Tabuk", "Dumat al-Jandal", "Ayla"],
+    superHard: ["Near al-Balqa, Usamah's army raided?", "Mu'tah town", "Busra", "Jerusalem"],
+    extreme: ["Which place did the army Abu Bakr sent reach?", "Damascus", "Hims", "Antioch"]
+  },
+  "Usamah's army had left before the Prophet ﷺ passed away.": {
+    answer: "False",
+    harder: "Siyar 2/497: Usamah's army had marched before he ﷺ died.",
+    expert: "Usamah's army was gone from Madinah when he ﷺ passed away.",
+    superHard: "Abu Bakr did not need to send Usamah's army out.",
+    extreme: "The army left in his ﷺ life and came back before he died."
+  },
+  "How did Umar greet Usamah every time?": {
+    answer: "Peace be on you, O leader",
+    harder: ["Siyar 2/501: as-salamu alayka ayyuha al-amir: who said it?", "Peace be on you, O boy", "Welcome, servant", "Hello, son of Zayd"],
+    expert: ["Umar's words whenever he met Usamah?", "Peace, O freed man", "Peace, O young one", "Peace, O Kalbi"],
+    superHard: ["How did Caliph Umar always greet Usamah?", "Peace, O Abu Zayd only", "Welcome, my son", "Peace, O soldier"],
+    extreme: ["Umar, now caliph, called Usamah what?", "O student", "O servant", "O neighbor"]
+  },
+  "Why did Umar call Usamah: O leader?": {
+    answer: "Usamah was his leader when he ﷺ died",
+    harder: ["Siyar 2/501: wa anta alayya amir: why?", "Usamah was caliph", "Usamah was older", "Usamah was his teacher"],
+    expert: ["Umar: he ﷺ passed away while you were my ____?", "Usamah was his neighbor", "Usamah was his guest", "Usamah was his scribe"],
+    superHard: ["Why did Umar keep calling Usamah leader?", "Usamah won Badr", "Usamah ruled Sham", "Usamah was rich"],
+    extreme: ["Umar's reason for the greeting O amir?", "Usamah was a judge", "Usamah was his son-in-law", "Usamah led Hajj"]
+  },
+  "Umar greeted Usamah this way only once.": {
+    answer: "False",
+    harder: "Siyar 2/501: Umar greeted Usamah as leader just one time.",
+    expert: "Umar called Usamah O leader only on the day of the army.",
+    superHard: "After the army came back, Umar stopped calling Usamah leader.",
+    extreme: "Umar used O leader for Usamah once, then never again."
+  },
+  "Which two days did Usamah ask about?": {
+    answer: "Monday and Thursday",
+    harder: ["Nasa'i 2358: Usamah asked why he ﷺ fasted which days?", "Friday and Saturday", "Sunday and Wednesday", "Tuesday and Friday"],
+    expert: ["He ﷺ fasted two weekdays; Usamah named them?", "Saturday and Sunday", "Wednesday and Friday", "Tuesday and Thursday"],
+    superHard: ["Days the deeds are shown, Usamah asked about?", "Monday and Friday", "Sunday and Tuesday", "Thursday and Saturday"],
+    extreme: ["Al-ithnayn wal-khamis: which days?", "Friday and Monday", "Wednesday and Saturday", "Tuesday and Sunday"]
+  },
+  "What happens on Monday and Thursday, he ﷺ told Usamah?": {
+    answer: "Deeds are shown to Allah",
+    harder: ["Nasa'i 2358: tu'radu fihima al-a'mal: what?", "Markets open", "Rain falls", "Armies march"],
+    expert: ["Why did he ﷺ fast Monday and Thursday, he told Usamah?", "Hajj begins", "The moon is new", "Zakat is due"],
+    superHard: ["On these two days, what is shown to the Lord?", "The stars", "The rain", "The year's harvest"],
+    extreme: ["What is raised to the Lord of the worlds on them?", "Prayers of the dead only", "Names of the newborn", "Sermons"]
+  },
+  "How did he ﷺ like his deeds to be shown?": {
+    answer: "While he was fasting",
+    harder: ["Nasa'i 2358: wa ana sa'im: how did he ﷺ like it?", "While he slept", "While travelling", "While eating"],
+    expert: ["His ﷺ wish when his deeds were shown on those days?", "While at war", "While in Makkah", "While teaching"],
+    superHard: ["Why fast Monday and Thursday? To be shown ____?", "While praying at night", "While giving charity", "While on Hajj"],
+    extreme: ["He ﷺ loved his deeds to rise while he was?", "Silent", "Riding", "Reciting"]
+  },
+  "Who was the man Ibn Umar saw in the mosque?": {
+    answer: "Muhammad, Usamah's son",
+    harder: ["Bukhari 3734: hadha Muhammad ibn ____: who?", "Usamah himself", "Ali's son", "A stranger from Yemen"],
+    expert: ["Whose son did Ibn Umar see in the mosque?", "Zayd's son", "Umar's son", "Talhah's son"],
+    superHard: ["Ibn Umar was told the man was the son of?", "Ja'far", "Abu Bakr", "Az-Zubayr"],
+    extreme: ["The man Ibn Umar watched was Usamah's?", "Brother", "Nephew", "Servant"]
+  },
+  "What did Ibn Umar say about Usamah's son?": {
+    answer: "The Prophet ﷺ would have loved him",
+    harder: ["Bukhari 3734: law ra'ahu rasulullah ﷺ la-ahabbahu: what?", "He looks like Umar", "He should leave", "He is a poet"],
+    expert: ["Ibn Umar: had he ﷺ seen him, he would have?", "Sent him home", "Made him a judge", "Named him"],
+    superHard: ["Ibn Umar's words on Muhammad ibn Usamah?", "He is a stranger", "He is too proud", "He is not his son"],
+    extreme: ["What did Ibn Umar wish of Usamah's son?", "That he leave the mosque", "That he pray more", "That he marry"]
+  },
+  "Ibn Umar lowered his head when he heard the man's name.": {
+    answer: "True",
+    harder: "Bukhari 3734: Ibn Umar bowed his head and dug the earth with his hands.",
+    expert: "Hearing Muhammad ibn Usamah's name, Ibn Umar bowed his head.",
+    superHard: "Ibn Umar looked down and touched the earth, moved by the name.",
+    extreme: "Ibn Umar bent his head on learning the man was Usamah's son."
+  },
+  "How many of Usamah's hadith are in the Musnad of Baqi?": {
+    answer: "118",
+    harder: ["Siyar 2/507: Usamah's hadith in Musnad Baqi?", "18", "1,018", "8"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many of Usamah's?", "81", "180", "11"],
+    superHard: ["Usamah narrated how many hadith, in Musnad Baqi?", "28", "218", "108"],
+    extreme: ["Mi'ah wa thamaniyata ashar: Usamah's count?", "138", "88", "15"]
+  },
+  "How many of them are in both al-Bukhari and Muslim?": {
+    answer: "Fifteen",
+    harder: ["Siyar 2/507: khamsata ashar: in both Sahihs?", "Fifty", "One", "One hundred"],
+    expert: ["Usamah's hadith shared by al-Bukhari and Muslim?", "Five", "Twenty-five", "Two"],
+    superHard: ["Of Usamah's 118, how many are agreed upon?", "Fifty-five", "Eight", "Thirty"],
+    extreme: ["Muttafaq alayhi from Usamah: how many?", "Forty", "Twelve", "Ninety"]
+  },
+  "Which Companions narrated from Usamah?": {
+    answer: "Abu Hurairah and Ibn Abbas",
+    harder: ["Siyar 2/497: haddatha anhu: which Companions?", "Abu Jahl and Utbah", "No one", "Only his sons"],
+    expert: ["Which two Companions learned from Usamah?", "Abu Lahab and his sons", "Musaylimah and Sajah", "Only Ka'b al-Ahbar"],
+    superHard: ["Usamah's hadith went on through which Companions?", "Only the tabi'in", "Wahb ibn Munabbih", "Umayyah and Ubayy"],
+    extreme: ["Adh-Dhahabi names which Companions from Usamah?", "Only his freed men", "Abu Sufyan and Hind", "Al-Walid and al-As"]
+  },
+  "What did Ibn Umar say at Usamah's funeral?": {
+    answer: "Hurry with the beloved of the Messenger ﷺ",
+    harder: ["Siyar 2/507: ajjilu bi-hibb rasulillah: who said it?", "Wait until night", "Bury him in Sham", "Do not pray over him"],
+    expert: ["Ibn Umar's words at Usamah's burial?", "Carry him to Makkah", "Wash him again", "Wait for Mu'awiyah"],
+    superHard: ["Before the sun rises, said Ibn Umar: do what?", "Call his tribe", "Delay the prayer", "Read his will"],
+    extreme: ["What urged Ibn Umar at Usamah's funeral?", "Go slowly", "Bring his sword", "Wait for his sons"]
+  },
+  "Where did Usamah die, says az-Zuhri?": {
+    answer: "Al-Jurf",
+    harder: ["Siyar 2/507: mata Usamah bil-____: where?", "Damascus", "Kufa", "Makkah"],
+    expert: ["Az-Zuhri: Usamah's death place, near Madinah?", "Quba", "Uhud", "Al-Aqiq"],
+    superHard: ["Usamah died where, the old camp of his army?", "Basra", "Egypt", "Ta'if"],
+    extreme: ["The place az-Zuhri names for Usamah's death?", "Badr", "Khaybar", "Tabuk"]
+  },
+  "When did Usamah die, says Ibn Sa'd?": {
+    answer: "Late in the caliphate of Mu'awiyah",
+    harder: ["Siyar 2/507: fi akhir khilafat Mu'awiyah: when?", "In Abu Bakr's time", "In Umar's time", "Before Badr"],
+    expert: ["Ibn Sa'd's date for Usamah's death?", "Early in Uthman's caliphate", "In the year of Tabuk", "In Ali's first year"],
+    superHard: ["Usamah lived on until which caliph's last years?", "Umar's", "Abu Bakr's", "Uthman's"],
+    extreme: ["When did the beloved son of the beloved die?", "In the Prophet's ﷺ life", "Under Abu Bakr", "Under Umar"]
   }
 };

@@ -3126,6 +3126,62 @@ const ZAYD_HARITHAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "abu-usamah",
+      title: "Abu Usamah of Kalb",
+      line: "Zayd ibn Harithah of the tribe of Kalb was called Abu Usamah.",
+      facts: ["His grandfather was Sharahil", "Adh-Dhahabi calls him the leader and the martyr", "Allah named no other Companion in the Quran"],
+      source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "أبو أسامة الكلبي، ثم المحمدي"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Zayd ibn Harithah's kunya?", a: "Abu Usamah", wrong: ["Abu Hafs", "Abu Ayyub", "Abu Talhah"], why: "Adh-Dhahabi calls him Abu Usamah al-Kalbi." },
+        { q: "Which tribe was Zayd ibn Harithah from?", a: "Kalb", wrong: ["Quraysh", "Tamim", "Aws"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "زيد بن حارثة الكلبي"), why: "Adh-Dhahabi calls him Zayd ibn Harithah al-Kalbi." },
+        { q: "Who was Zayd ibn Harithah's grandfather?", a: "Sharahil", wrong: ["Abd al-Muttalib", "Hashim", "Nawfal"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "ابن شراحيل - أو شرحبيل - بن كعب"), why: "Ibn Sharahil, or Shurahbil, ibn Ka'b." },
+        { q: "Zayd is the only Companion Allah names in the Quran.", tf: true, source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "ولم يسم الله -تعالى- في كتابه صحابيا باسمه إلا زيد بن حارثة"), why: "Adh-Dhahabi: Allah named no Companion in His Book except Zayd." }
+      ]
+    },
+    {
+      slug: "the-beloved",
+      title: "The beloved, and his father",
+      line: "Zayd was the Prophet's ﷺ beloved, and his beloved's father.",
+      facts: ["His son Usamah was also called the beloved", "He was the master of the freed men", "He was the first freed man to accept Islam"],
+      source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "وحب رسول الله -صلى الله عليه وسلم- وأبو حبه"),
+      difficulty: 1,
+      questions: [
+        { q: "What does adh-Dhahabi call Zayd and his son?", a: "The beloved and the father of the beloved", wrong: ["The poet and his son", "The trader and his son", "The judge and his son"], why: "The beloved of the Messenger of Allah ﷺ and the father of his beloved." },
+        { q: "Who was the beloved son of Zayd?", a: "Usamah", wrong: ["Ali", "Anas", "Abdullah ibn Umar"], why: "Zayd was the father of the beloved, Usamah." },
+        { q: "What does adh-Dhahabi call Zayd among the freed men?", a: "Their master", wrong: ["The last of them", "The youngest of them", "The richest of them"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "سيد الموالي، وأسبقهم إلى الإسلام"), why: "The master of the freed men and the first of them to Islam." },
+        { q: "Zayd was the first of the freed men to accept Islam.", tf: true, source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "سيد الموالي، وأسبقهم إلى الإسلام"), why: "Adh-Dhahabi: the first of them to Islam." }
+      ]
+    },
+    {
+      slug: "taken-as-a-boy",
+      title: "Taken from his family",
+      line: "Horsemen took young Zayd; Khadijah gave him to the Prophet ﷺ.",
+      facts: ["His mother was from Tayy and died young", "His brother Jabalah tells the story", "Zayd came into the hands of Khadijah"],
+      source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "فجاءت خيل من تهامة، فأخذت زيدا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who took young Zayd from his family, says Jabalah?", a: "Horsemen from Tihamah", wrong: ["Romans", "Persians", "His uncles"], why: "Horsemen from Tihamah came and took Zayd." },
+        { q: "Into whose hands did Zayd come?", a: "Khadijah", wrong: ["Abu Lahab", "Abu Sufyan", "Abu Jahl"], source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "فوقع إلى خديجة، فوهبته لرسول الله"), why: "He came to Khadijah, and she gave him to the Messenger of Allah ﷺ." },
+        { q: "To whom did Khadijah give Zayd?", a: "The Messenger of Allah ﷺ", wrong: ["Her father", "Abu Bakr", "Waraqah"], why: "She gave him to the Messenger of Allah ﷺ." },
+        { q: "Which tribe was Zayd's mother from?", a: "Tayy", wrong: ["Quraysh", "Thaqif", "Khazraj"], source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "إن أمنا كانت من طيئ"), why: "Jabalah: our mother was from Tayy." }
+      ]
+    },
+    {
+      slug: "i-will-not-choose-anyone",
+      title: "\"I will not choose anyone over you\"",
+      line: "Zayd's brother came to take him home; Zayd chose the Prophet ﷺ.",
+      facts: ["The Prophet ﷺ let Zayd decide", "Zayd swore he would choose no one over him", "Jabalah said: my brother's view was better than mine"],
+      source: hadith("tirmidhi", "3815", "Jabalah ibn Harithah", "Hasan", "Jabalah said: I came to the Messenger of Allah ﷺ and said: send my brother Zayd with me. He said: here he is; if he goes with you, I will not stop him. Zayd said: O Messenger of Allah, by Allah, I will not choose anyone over you.", "by Allah, I will not choose anyone over you"),
+      difficulty: 2,
+      questions: [
+        { q: "Who came to take Zayd home?", a: "His brother Jabalah", wrong: ["His son Usamah", "Abu Lahab", "Khadijah's father"], why: "Jabalah ibn Harithah, Zayd's brother, came and asked." },
+        { q: "What did the Prophet ﷺ say when Jabalah asked for Zayd?", a: "If he goes, I will not stop him", wrong: ["He may never go", "Pay me first", "Come back next year"], why: "Here he is; if he goes with you, I will not stop him." },
+        { q: "What did Zayd answer?", a: "I will not choose anyone over you", wrong: ["I will go with my brother", "Let me think a year", "I will go and come back"], why: "By Allah, I will not choose anyone over you." },
+        { q: "Jabalah came to see that Zayd's choice was the better one.", tf: true, why: "I considered the view of my brother better than my own." }
+      ]
+    },
+    {
       slug: "zayd-ibn-muhammad",
       title: "Called by his father's name",
       line: "People called him Zayd ibn Muhammad, until an ayah came.",
@@ -3137,6 +3193,19 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "What did people call Zayd at first?", a: "Zayd ibn Muhammad", wrong: ["Zayd ibn Umar", "Zayd ibn Thabit", "Zayd al-Yamani"], why: "They called him Zayd ibn Muhammad." },
         { q: "What did the ayah tell people to do?", a: "Call them by their fathers' names", wrong: ["Give them new names", "Never use names", "Call them by tribes only"], why: "Call them by the names of their fathers." },
         { q: "Who was Zayd's real father?", a: "Harithah", wrong: ["Muhammad ﷺ", "Abu Talib", "Thabit"], why: "He is Zayd ibn Harithah." }
+      ]
+    },
+    {
+      slug: "like-salim",
+      title: "An adopted son",
+      line: "Zayd was the Prophet's ﷺ adopted son, until the ayah came.",
+      facts: ["Abu Hudhayfah adopted Salim the same way", "Then Allah said: call them by their fathers", "Each went back to his own father's name"],
+      source: hadith("nasai", "3224", "Aishah", "Sahih", "Aishah and Umm Salamah said: Abu Hudhayfah adopted Salim as the Messenger of Allah ﷺ had adopted Zayd ibn Harithah. When Allah revealed about Zayd: call them by their fathers, each of them went back to being called after his father.", "as the Messenger of Allah had adopted Zaid bin Harithah"),
+      difficulty: 2,
+      questions: [
+        { q: "Who adopted Salim, as the Prophet ﷺ had adopted Zayd?", a: "Abu Hudhayfah", wrong: ["Abu Bakr", "Abu Talib", "Abu Sufyan"], why: "Abu Hudhayfah adopted Salim as the Messenger of Allah ﷺ had adopted Zayd." },
+        { q: "After the ayah, by whose name was each adopted son called?", a: "His own father's", wrong: ["The one who adopted him", "His tribe's chief", "His mother's"], why: "Each of them went back to being called after his father." },
+        { q: "What if a man's father was not known, says an-Nasa'i's report?", a: "He was named after his former masters", wrong: ["He had no name", "He took the caliph's name", "He was called son of Adam"], why: "If his father was unknown, he was named after his former masters." }
       ]
     },
     {
@@ -3154,16 +3223,29 @@ const ZAYD_HARITHAH: DeepUnit = {
       ]
     },
     {
-      slug: "same-feet",
-      title: "Father and son",
-      line: "A man saw Zayd's and Usamah's feet and knew they were family.",
-      facts: ["Zayd and his son Usamah were asleep under a cover.", "An expert in family looks saw only their feet.", "He said they were father and son, and the Prophet ﷺ was pleased."],
-      source: hadith("bukhari", "3731", "Aishah", "Sahih", "Usamah ibn Zayd and Zayd ibn Harithah were lying asleep. A man skilled in family likeness said: these feet are from one another. The Prophet ﷺ was pleased and told Aishah about it.", "These feet (of Usama and his father) are of persons belonging to the same lineage"),
+      slug: "at-badr",
+      title: "A man of Badr",
+      line: "Ibn Ishaq and others list Zayd among those at Badr.",
+      facts: ["Zayd fought beside the Prophet ﷺ", "He made the hijrah to Madinah", "He later led many raids"],
+      source: siyar(1, 225, "Zayd ibn Harithah", "He ﷺ said: here he is; if he goes, I will not stop him. Zayd said: no, by Allah, I will never choose anyone over you. Jabalah said: I saw that my brother's view was better than mine. Ibn Ishaq and others list Zayd among those at Badr. Salamah ibn al-Akwa said: I went out with the Messenger of Allah ﷺ, and I went out with Zayd ibn Harithah, whom he made our leader.", "فيمن شهد بدرا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who lists Zayd among the people of Badr, with others?", a: "Ibn Ishaq", wrong: ["Ka'b al-Ahbar", "Ibn Khaldun", "Al-Mas'udi"], why: "Ibn Ishaq and others name him among those at Badr." },
+        { q: "Zayd ibn Harithah was at Badr.", tf: true, why: "He is listed among those who were at Badr." },
+        { q: "Which battle is Zayd listed in by Ibn Ishaq?", a: "Badr", wrong: ["Al-Qadisiyyah", "Yarmuk", "Nahawand"], why: "Ibn Ishaq lists him among those who were at Badr." }
+      ]
+    },
+    {
+      slug: "he-made-him-our-leader",
+      title: "Our leader",
+      line: "Salamah ibn al-Akwa fought under Zayd, whom he ﷺ made leader.",
+      facts: ["The Prophet ﷺ often made Zayd leader", "Salamah fought with both of them", "Zayd led raids in the Prophet's ﷺ lifetime"],
+      source: hadith("bukhari", "4272", "Salamah ibn al-Akwa", "Sahih", "Salamah said: I fought along with the Prophet ﷺ, and I also fought along with Ibn Harithah when the Prophet ﷺ made him our leader.", "I also fought along with Ibn Haritha when the Prophet made him our commander"),
       difficulty: 3,
       questions: [
-        { q: "Who was Zayd's son?", a: "Usamah", wrong: ["Anas", "Jabir", "Ka'b"], why: "Usamah ibn Zayd was his son." },
-        { q: "What did the man look at?", a: "Their feet", wrong: ["Their faces", "Their clothes", "Their camels"], why: "These feet are of persons of the same lineage." },
-        { q: "The Prophet ﷺ was happy with what he said.", tf: true, why: "The Prophet ﷺ was pleased and told Aishah." }
+        { q: "Who said: I fought with Ibn Harithah when he ﷺ made him our leader?", a: "Salamah ibn al-Akwa", wrong: ["Abu Jahl", "Abu Sufyan", "Ka'b al-Ahbar"], why: "Salamah ibn al-Akwa said it." },
+        { q: "Who made Zayd the leader over Salamah's group?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "Khalid", "Zayd's tribe"], why: "When the Prophet ﷺ made him our commander." },
+        { q: "Salamah fought both with the Prophet ﷺ and under Zayd.", tf: true, why: "I fought with the Prophet ﷺ, and with Ibn Harithah as our commander." }
       ]
     },
     {
@@ -3177,6 +3259,33 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "What did the Prophet ﷺ call Zayd?", a: "Our brother", wrong: ["A stranger", "Our guest", "Our enemy"], why: "You are our brother and our freed slave." },
         { q: "Whose daughter did they all want to care for?", a: "Hamzah's", wrong: ["Abu Jahl's", "Umar's", "Uthman's"], why: "They each asked to care for Hamzah's daughter." },
         { q: "Zayd was harshly sent away.", tf: false, why: "He was told: you are our brother." }
+      ]
+    },
+    {
+      slug: "same-feet",
+      title: "Father and son",
+      line: "A man saw Zayd's and Usamah's feet and knew they were family.",
+      facts: ["Zayd and his son Usamah were asleep under a cover.", "An expert in family looks saw only their feet.", "He said they were father and son, and the Prophet ﷺ was pleased."],
+      source: hadith("bukhari", "3731", "Aishah", "Sahih", "Usamah ibn Zayd and Zayd ibn Harithah were lying asleep. A man skilled in family likeness said: these feet are from one another. The Prophet ﷺ was pleased and told Aishah about it.", "These feet (of Usama and his father) are of persons belonging to the same lineage"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Zayd's son?", a: "Usamah", wrong: ["Anas", "Jabir", "Ka'b"], why: "Usamah ibn Zayd was his son." },
+        { q: "What did the man look at?", a: "Their feet", wrong: ["Their faces", "Their clothes", "Their camels"], why: "These feet are of persons of the same lineage." },
+        { q: "The Prophet ﷺ was happy with what he said.", tf: true, why: "The Prophet ﷺ was pleased and told Aishah." }
+      ]
+    },
+    {
+      slug: "fit-to-lead",
+      title: "Most fit to lead",
+      line: "He ﷺ said of Zayd: he was most fit to lead.",
+      facts: ["He ﷺ said it on the minbar", "Some had objected to Zayd leading", "He ﷺ said: he was dearest to me"],
+      source: hadith("muslim", "2426b", "Abdullah ibn Umar", "Sahih", "The Messenger of Allah ﷺ said on the minbar: you object to Usamah's command as you objected before to his father's. By Allah, he was most fit for it, and by Allah, he was dearest to me among people.", "By Allah, he was most competent for it and, by Allah, he was dearest to me amongst people"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ say about Zayd's command?", a: "He was most fit for it", wrong: ["He was too young", "He was a stranger", "He should step down"], why: "By Allah, he was most competent for it." },
+        { q: "Where did the Prophet ﷺ say this, in Muslim's report?", a: "On the minbar", wrong: ["On a camel", "In the market", "At Badr"], why: "Salim's report: he said it on the pulpit." },
+        { q: "Some people had objected to Zayd's command before.", tf: true, why: "You object as you objected before to the command of his father." },
+        { q: "How dear was Zayd to the Prophet ﷺ, in this report?", a: "Dearest to him among people", wrong: ["Not close at all", "Only a servant", "A stranger to him"], why: "By Allah, he was dearest to me among people." }
       ]
     },
     {
@@ -3204,6 +3313,19 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "Who took the flag after the three martyrs?", a: "Khalid, a Sword of Allah", wrong: ["Usamah", "Abu Musa", "Hudhayfah"], why: "A Sword amongst the Swords of Allah took it." },
         { q: "The Prophet ﷺ wept for them.", tf: true, why: "The Prophet's ﷺ eyes were shedding tears." }
       ]
+    },
+    {
+      slug: "in-paradise",
+      title: "Waiting in Paradise",
+      line: "In Paradise he ﷺ saw a maiden who said: I am Zayd's.",
+      facts: ["He ﷺ entered Paradise and was met by her", "He asked: whose are you?", "Adh-Dhahabi calls its chain hasan"],
+      source: siyar(1, 230, "Zayd ibn Harithah", "Buraydah: the Messenger of Allah ﷺ said: I entered Paradise and a young woman met me. I said: whose are you? She said: I am for Zayd ibn Harithah. Adh-Dhahabi: its chain is hasan.", "قالت: أنا لزيد بن حارثة"),
+      difficulty: 3,
+      questions: [
+        { q: "Who met the Prophet ﷺ when he entered Paradise, in Buraydah's report?", a: "A young woman", wrong: ["An old man", "A lion", "A king"], why: "A young woman met me." },
+        { q: "Whom did the young woman say she was for?", a: "Zayd ibn Harithah", wrong: ["Abu Lahab", "Abu Sufyan", "The Negus"], why: "She said: I am for Zayd ibn Harithah." },
+        { q: "How does adh-Dhahabi grade the chain of this report?", a: "Hasan", wrong: ["Fabricated", "Very weak", "Unknown"], why: "Adh-Dhahabi: its chain is hasan." }
+      ]
     }
   ]
 };
@@ -3218,6 +3340,34 @@ const USAMAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The great leader",
+      line: "Usamah was the Prophet's ﷺ beloved, son of his freed man.",
+      facts: ["His father was Zayd ibn Harithah", "His kunya was Abu Zayd", "Adh-Dhahabi calls him the great leader"],
+      source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "حب رسول الله -صلى الله عليه وسلم- ومولاه، وابن مولاه"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Usamah ibn Zayd's kunya?", a: "Abu Zayd", wrong: ["Abu Hurairah", "Abu Dharr", "Abu Bakr"], why: "Adh-Dhahabi: Abu Zayd, and it is also said Abu Muhammad." },
+        { q: "Who was Usamah's father?", a: "Zayd ibn Harithah", wrong: ["Zayd ibn Thabit", "Zayd ibn Arqam", "Zayd ibn al-Khattab"], source: siyar(2, 496, "Usamah ibn Zayd", "Adh-Dhahabi begins the life of Usamah ibn Zayd ibn Harithah ibn Sharahil, the freed man, the great leader.", "أسامة بن زيد بن حارثة بن شراحيل"), why: "Usamah ibn Zayd ibn Harithah ibn Sharahil." },
+        { q: "What does adh-Dhahabi call Usamah?", a: "The great leader", wrong: ["The great poet", "The great trader", "The great judge"], source: siyar(2, 496, "Usamah ibn Zayd", "Adh-Dhahabi begins the life of Usamah ibn Zayd ibn Harithah ibn Sharahil, the freed man, the great leader.", "المولى، الأمير الكبير"), why: "The freed man, the great leader." },
+        { q: "Usamah was called the beloved of the Messenger of Allah ﷺ.", tf: true, why: "Adh-Dhahabi: the beloved of the Messenger of Allah ﷺ." }
+      ]
+    },
+    {
+      slug: "son-of-umm-ayman",
+      title: "Son of Umm Ayman",
+      line: "Usamah's mother was Umm Ayman, who had cared for the Prophet ﷺ.",
+      facts: ["The Prophet ﷺ raised Usamah", "He loved him greatly", "Usamah was quick and brave"],
+      source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "وهو ابن حاضنة النبي -صلى الله عليه وسلم-: أم أيمن"),
+      difficulty: 1,
+      questions: [
+        { q: "Who was Usamah's mother?", a: "Umm Ayman", wrong: ["Umm Salamah", "Umm Sulaym", "Umm Habibah"], why: "He was the son of the Prophet's ﷺ nurse, Umm Ayman." },
+        { q: "Who raised Usamah, says adh-Dhahabi?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "Abu Talib", "Umar"], source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "رباه النبي -صلى الله عليه وسلم- وأحبه كثيرا"), why: "The Prophet ﷺ raised him and loved him greatly." },
+        { q: "How much older was Usamah than al-Hasan?", a: "More than ten years", wrong: ["One year", "Forty years", "He was younger"], source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "هو كان أكبر من الحسن بأزيد من عشر سنين"), why: "Adh-Dhahabi: more than ten years older than al-Hasan." },
+        { q: "Adh-Dhahabi describes Usamah as brave.", tf: true, source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "خفيف الروح، شاطرا، شجاعا"), why: "Light of spirit, quick and brave." }
+      ]
+    },
+    {
       slug: "loved-child",
       title: "A loved child",
       line: "The Prophet ﷺ held Usamah and Al-Hasan and prayed for them.",
@@ -3231,6 +3381,19 @@ const USAMAH: DeepUnit = {
       ]
     },
     {
+      slug: "love-him",
+      title: "\"Love him, for I love him\"",
+      line: "He ﷺ told Aishah of little Usamah: love him, I love him.",
+      facts: ["He ﷺ went to wipe Usamah's nose", "Aishah said: let me do it", "He ﷺ said: O Aishah, love him"],
+      source: hadith("tirmidhi", "3818", "Aishah", "Hasan", "The Prophet ﷺ wanted to wipe Usamah's running nose. Aishah said: leave it to me so that I may do it. He said: O Aishah, love him, for I love him.", "Leave it to me so that I may be the one to do it"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ want to do for little Usamah?", a: "Wipe his nose", wrong: ["Cut his hair", "Buy him clothes", "Teach him to ride"], why: "He wanted to wipe Usamah's running nose." },
+        { q: "What did Aishah offer when he ﷺ went to wipe Usamah's nose?", a: "To do it herself", wrong: ["To call Umm Ayman", "To send him out", "Nothing"], why: "Leave it to me so that I may be the one to do it." },
+        { q: "What did the Prophet ﷺ tell Aishah about Usamah?", a: "Love him, for I love him", wrong: ["Leave him alone", "Send him home", "Teach him to read"], why: "O Aishah, love him, for I love him." }
+      ]
+    },
+    {
       slug: "to-allah-belongs",
       title: "What Allah takes",
       line: "Usamah heard the Prophet ﷺ teach patience at a child's death.",
@@ -3241,6 +3404,20 @@ const USAMAH: DeepUnit = {
         { q: "What did the Prophet ﷺ say belongs to Allah?", a: "What He takes and what He gives", wrong: ["Only gold", "Only the sky", "Only the Kaaba"], why: "Whatever Allah takes and gives is for Him." },
         { q: "What did he tell his daughter to be?", a: "Patient", wrong: ["Angry", "Silent forever", "Afraid"], why: "She should be patient and hope for reward." },
         { q: "Crying with tears from sadness is allowed.", tf: true, why: "The Prophet's ﷺ own eyes shed tears." }
+      ]
+    },
+    {
+      slug: "the-makhzumi-woman",
+      title: "Only Usamah dared",
+      line: "Quraysh said: only Usamah, his ﷺ beloved, dares speak to him.",
+      facts: ["A woman of Banu Makhzum had stolen", "Quraysh wanted someone to plead for her", "He ﷺ said: the law of Allah is the same for all"],
+      source: hadith("bukhari", "3475", "Aishah", "Sahih", "Quraysh were worried about the woman of Banu Makhzum who had stolen. They said: no one dares to speak for her except Usamah ibn Zayd, the beloved of the Messenger of Allah ﷺ. When Usamah spoke, he ﷺ said: do you intercede in one of Allah's set punishments?", "No one dare to do so except Usama bin Zaid the beloved one to Allah"),
+      difficulty: 2,
+      questions: [
+        { q: "Whom did Quraysh send to plead for the Makhzumi woman?", a: "Usamah", wrong: ["Abu Sufyan", "Khalid", "Abbas"], why: "No one dares except Usamah ibn Zayd, the beloved." },
+        { q: "Why did Quraysh think Usamah could speak to the Prophet ﷺ?", a: "He was his beloved", wrong: ["He was his uncle", "He was a judge", "He was rich"], why: "Usamah ibn Zayd, the beloved of the Messenger of Allah ﷺ." },
+        { q: "What did the Prophet ﷺ ask Usamah?", a: "Do you intercede in Allah's set punishments?", wrong: ["Why are you late?", "Who sent you?", "Did you pray?"], why: "Do you intercede in one of Allah's set punishments?" },
+        { q: "He ﷺ said nations before were ruined by favoring the noble.", tf: true, why: "If a noble stole they forgave him, and if a poor man stole they punished him." }
       ]
     },
     {
@@ -3283,6 +3460,32 @@ const USAMAH: DeepUnit = {
       ]
     },
     {
+      slug: "eighteen",
+      title: "A leader at eighteen",
+      line: "Usamah was eighteen when the Prophet ﷺ made him a commander.",
+      facts: ["The army was going to Sham", "Umar and the senior Companions were in it", "Some objected because he was young"],
+      source: siyar(2, 500, "Usamah ibn Zayd", "Adh-Dhahabi: when the Prophet ﷺ put Usamah in command of that army, he was eighteen years old.", "كان عمره ثماني عشرة سنة"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Usamah when he was made commander?", a: "Eighteen", wrong: ["Thirty", "Fifty", "Ten"], why: "Adh-Dhahabi: he was eighteen years old." },
+        { q: "Who was in the army Usamah led, says adh-Dhahabi?", a: "Umar and the senior Companions", wrong: ["Only young boys", "Only the Ansar", "No one from Makkah"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "وفي الجيش عمر والكبار"), why: "In the army were Umar and the senior Companions." },
+        { q: "Where was Usamah's army sent to raid?", a: "Sham", wrong: ["Yemen", "Persia", "Abyssinia"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "استعمله النبي -صلى الله عليه وسلم- على جيش لغزو الشام"), why: "He made him leader of an army to raid Sham." }
+      ]
+    },
+    {
+      slug: "a-silent-dua",
+      title: "A dua without words",
+      line: "In his last illness he ﷺ raised his hands over Usamah.",
+      facts: ["Usamah came back into Madinah", "The Prophet ﷺ could not speak", "He placed his hands on Usamah, then raised them"],
+      source: hadith("tirmidhi", "3817", "Usamah ibn Zayd", "Hasan", "Usamah said: when the Messenger of Allah ﷺ became very ill, I came in to him and he could not speak. He began placing his hands on me and raising them, so I knew he was making dua for me.", "so I knew he was supplicating for me"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the ill Prophet ﷺ do with his hands over Usamah?", a: "Placed them on him, then raised them", wrong: ["Waved him away", "Pointed to the door", "Wrote a letter"], why: "He began to place his hands on me and raise them." },
+        { q: "What did Usamah understand from it?", a: "He was making dua for him", wrong: ["He wanted water", "He was angry", "He wanted him to leave"], why: "So I knew he was supplicating for me." },
+        { q: "The Prophet ﷺ could not speak at that time.", tf: true, why: "He was unable to speak because of weakness." }
+      ]
+    },
+    {
       slug: "most-beloved",
       title: "The army to Sham",
       line: "Usamah led the army to Sham, loved by the Prophet ﷺ.",
@@ -3293,6 +3496,84 @@ const USAMAH: DeepUnit = {
         { q: "Where was Usamah's army going?", a: "Sham", wrong: ["Yemen", "Persia", "Egypt"], why: "The troops were sent to Syria, called Sham." },
         { q: "What did the Prophet ﷺ say about Usamah?", a: "He is most beloved to me", wrong: ["He is too young", "Send someone else", "He must stay home"], why: "He is the most beloved of all people to me." },
         { q: "Being young stopped Usamah from leading.", tf: false, why: "The Prophet ﷺ made him commander." }
+      ]
+    },
+    {
+      slug: "abu-bakr-sends-the-army",
+      title: "Abu Bakr sends the army",
+      line: "After he ﷺ passed away, Abu Bakr hurried to send Usamah's army.",
+      facts: ["The army had not left when he ﷺ died", "Abu Bakr would not hold it back", "They raided Ubna near al-Balqa"],
+      source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "فبادر الصديق ببعثهم، فأغاروا على أبنى"),
+      difficulty: 3,
+      questions: [
+        { q: "Who sent Usamah's army after the Prophet ﷺ passed away?", a: "Abu Bakr", wrong: ["Umar", "Ali", "Khalid"], why: "As-Siddiq hurried to send them." },
+        { q: "Where did Usamah's army raid?", a: "Ubna, near al-Balqa", wrong: ["Khaybar", "Ta'if", "Hunayn"], why: "They raided Ubna, in the area of al-Balqa." },
+        { q: "Usamah's army had left before the Prophet ﷺ passed away.", tf: false, why: "It had not set out when he ﷺ passed away." }
+      ]
+    },
+    {
+      slug: "peace-on-you-o-leader",
+      title: "\"Peace be on you, O leader\"",
+      line: "Umar always greeted Usamah: peace be on you, O leader.",
+      facts: ["Umar had been in Usamah's army", "He said: you were my leader when he ﷺ died", "It is reported from more than one way"],
+      source: siyar(2, 501, "Usamah ibn Zayd", "Aishah said: the Messenger of Allah ﷺ wanted to wipe Usamah's nose, and I said: let me do it. He said: O Aishah, love him, for I love him. And from more than one way, from Umar: he never met Usamah without saying: peace be on you, O leader, and the mercy of Allah; the Messenger of Allah ﷺ passed away while you were my leader.", "السلام عليك أيها الأمير ورحمة الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Umar greet Usamah every time?", a: "Peace be on you, O leader", wrong: ["Peace be on you, O boy", "Welcome, servant", "Hello, son of Zayd"], why: "He never met him without saying: peace be on you, O leader." },
+        { q: "Why did Umar call Usamah: O leader?", a: "Usamah was his leader when he ﷺ died", wrong: ["Usamah was caliph", "Usamah was older", "Usamah was his teacher"], source: siyar(2, 501, "Usamah ibn Zayd", "Aishah said: the Messenger of Allah ﷺ wanted to wipe Usamah's nose, and I said: let me do it. He said: O Aishah, love him, for I love him. And from more than one way, from Umar: he never met Usamah without saying: peace be on you, O leader, and the mercy of Allah; the Messenger of Allah ﷺ passed away while you were my leader.", "وأنت علي أمير"), why: "The Messenger of Allah ﷺ passed away while you were my leader." },
+        { q: "Umar greeted Usamah this way only once.", tf: false, why: "He never met him without saying it." }
+      ]
+    },
+    {
+      slug: "monday-and-thursday",
+      title: "Monday and Thursday",
+      line: "Usamah asked why he ﷺ fasted Monday and Thursday.",
+      facts: ["He ﷺ said: deeds are shown to Allah on them", "He liked to be fasting when they are shown", "Usamah kept this fast even when old"],
+      source: hadith("nasai", "2358", "Usamah ibn Zayd", "Hasan Sahih", "Usamah said: you fast two days, Monday and Thursday. He ﷺ said: those are two days in which deeds are shown to the Lord of the worlds, and I like my deeds to be shown when I am fasting.", "Those are two days in which deeds are shown to the Lord of the worlds"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two days did Usamah ask about?", a: "Monday and Thursday", wrong: ["Friday and Saturday", "Sunday and Wednesday", "Tuesday and Friday"], why: "I said: Monday and Thursday." },
+        { q: "What happens on Monday and Thursday, he ﷺ told Usamah?", a: "Deeds are shown to Allah", wrong: ["Markets open", "Rain falls", "Armies march"], why: "Deeds are shown to the Lord of the worlds." },
+        { q: "How did he ﷺ like his deeds to be shown?", a: "While he was fasting", wrong: ["While he slept", "While travelling", "While eating"], why: "I like my deeds to be shown when I am fasting." }
+      ]
+    },
+    {
+      slug: "his-son-muhammad",
+      title: "He would have loved him",
+      line: "Ibn Umar said of Usamah's son: he ﷺ would have loved him.",
+      facts: ["Ibn Umar saw a man in the mosque", "He was told: that is Muhammad ibn Usamah", "Ibn Umar lowered his head"],
+      source: hadith("bukhari", "3734", "Abdullah ibn Dinar", "Sahih", "Ibn Umar saw a man in the mosque and was told: he is Muhammad ibn Usamah. Ibn Umar lowered his head and said: if the Messenger of Allah ﷺ had seen him, he would have loved him.", "bowed his head and dug the earth with his hands and then, said"),
+      difficulty: 4,
+      questions: [
+        { q: "Who was the man Ibn Umar saw in the mosque?", a: "Muhammad, Usamah's son", wrong: ["Usamah himself", "Ali's son", "A stranger from Yemen"], why: "He is Muhammad ibn Usamah." },
+        { q: "What did Ibn Umar say about Usamah's son?", a: "The Prophet ﷺ would have loved him", wrong: ["He looks like Umar", "He should leave", "He is a poet"], why: "If the Messenger of Allah ﷺ had seen him, he would have loved him." },
+        { q: "Ibn Umar lowered his head when he heard the man's name.", tf: true, why: "He bowed his head and dug the earth with his hands." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "118 hadith",
+      line: "Usamah has 118 hadith in the Musnad of Baqi.",
+      facts: ["Fifteen are in both al-Bukhari and Muslim", "Abu Hurairah and Ibn Abbas narrated from him", "So did his sons Hasan and Muhammad"],
+      source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "مائة وثمانية عشر حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Usamah's hadith are in the Musnad of Baqi?", a: "118", wrong: ["18", "1,018", "8"], why: "One hundred and eighteen hadith." },
+        { q: "How many of them are in both al-Bukhari and Muslim?", a: "Fifteen", wrong: ["Fifty", "One", "One hundred"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "منها في البخاري ومسلم: خمسة عشر"), why: "Fifteen are in both al-Bukhari and Muslim." },
+        { q: "Which Companions narrated from Usamah?", a: "Abu Hurairah and Ibn Abbas", wrong: ["Abu Jahl and Utbah", "No one", "Only his sons"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "حدث عنه: أبو هريرة، وابن عباس"), why: "Abu Hurairah, Ibn Abbas and others narrated from him." }
+      ]
+    },
+    {
+      slug: "hurry-with-the-beloved",
+      title: "Hurry with the beloved",
+      line: "Ibn Umar at his funeral: hurry with the Prophet's ﷺ beloved.",
+      facts: ["He died at al-Jurf, near Madinah", "It was late in Mu'awiyah's caliphate", "Ibn Umar said: before the sun rises"],
+      source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "عجلوا بحب رسول الله قبل أن تطلع الشمس"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Ibn Umar say at Usamah's funeral?", a: "Hurry with the beloved of the Messenger ﷺ", wrong: ["Wait until night", "Bury him in Sham", "Do not pray over him"], why: "Hurry with the beloved of the Messenger of Allah ﷺ before the sun rises." },
+        { q: "Where did Usamah die, says az-Zuhri?", a: "Al-Jurf", wrong: ["Damascus", "Kufa", "Makkah"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "قال الزهري: مات أسامة بالجرف"), why: "Az-Zuhri: Usamah died at al-Jurf." },
+        { q: "When did Usamah die, says Ibn Sa'd?", a: "Late in the caliphate of Mu'awiyah", wrong: ["In Abu Bakr's time", "In Umar's time", "Before Badr"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "مات في آخر خلافة معاوية"), why: "Ibn Sa'd: he died late in the caliphate of Mu'awiyah." }
       ]
     }
   ]
