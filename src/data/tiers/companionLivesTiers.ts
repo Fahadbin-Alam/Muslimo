@@ -29229,5 +29229,479 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "At Badr, Ukkashah fought bravely and well.",
     superHard: "Adh-Dhahabi praises Ukkashah's fighting at Badr.",
     extreme: "Ukkashah showed great courage on the day of Badr."
+  },
+  // Companion lives: al-Ala ibn al-Hadrami, Ma'n ibn Adi, Ikrimah ibn Abi Jahl and Abdullah ibn Abdullah ibn Ubayy
+  // Al-Ala ibn al-Hadrami. His life in order: Siyar A'lam an-Nubala 1/262-265.
+  "Al-Ala ibn al-Hadrami was an ally of which clan?": {
+    answer: "Banu Umayyah",
+    harder: ["Siyar 1/262: kana min hulafa' Bani ...: which?", "Banu Makhzum", "Banu Adi", "Banu Nawfal"],
+    expert: ["The Qurashi clan al-Ala was allied to?", "Banu Asad", "Banu Sahm", "Banu Jumah"],
+    superHard: ["Al-Ala's alliance in Makkah was with?", "Banu Abd ad-Dar", "Banu Amir", "Banu Muttalib"],
+    extreme: ["Hadrami by origin, Umawi by alliance: which clan?", "Banu Taym", "Banu Hashim", "Banu Zuhrah"]
+  },
+  "Al-Ala was counted among the leading men of which group?": {
+    answer: "The Muhajirun",
+    harder: ["Siyar 1/262: wa min sadat al-...: which group?", "The Ansar", "The Aws", "The Khazraj"],
+    expert: ["Adh-Dhahabi calls al-Ala a chief of the?", "People of the Bench", "Bedouins", "People of Ta'if"],
+    superHard: ["Al-Ala's standing was among the?", "Hypocrites", "Freed captives of Makkah", "People of the Book"],
+    extreme: ["Sayyid of which company of Companions?", "Those who came after the conquest", "The Ansar of Quba", "The Banu Salamah"]
+  },
+  "Which well at the upper end of Makkah is named after al-Ala's brother?": {
+    answer: "The well of Maymun",
+    harder: ["Siyar 1/262: bi'r ... allati bi-a'la Makkah: whose?", "The well of Ghars", "The well of Arees", "The well of Ma'unah"],
+    expert: ["Maymun ibn al-Hadrami gave his name to?", "A gate of the Ka'bah", "A mountain pass", "A market"],
+    superHard: ["The well at the top of Makkah from al-Ala's family?", "The well of Badr", "The well of Zamzam", "The well of Rumah"],
+    extreme: ["Al-Ala's brother's well, dug before the mission?", "The well of Bida'ah", "The well of Ha", "The well of Uruwah"]
+  },
+  "When did Maymun ibn al-Hadrami dig his well?": {
+    answer: "Before the Prophet's ﷺ mission",
+    harder: ["Siyar 1/262: ihtafaraha qabla al-mab'ath: when?", "After Badr", "In the year of the Trench", "After the Prophet ﷺ passed away"],
+    expert: ["Was the well of Maymun dug before or after the mission?", "After the Hijrah", "During Abu Bakr's rule", "In the year of Hudaybiyah"],
+    superHard: ["The well of Maymun dates from?", "Umar's caliphate", "The conquest of Makkah", "The Farewell Hajj"],
+    extreme: ["Maymun dug it in which era?", "The Umayyad era", "The year of Tabuk", "The year of the delegations"]
+  },
+  "Which two brothers of al-Ala does adh-Dhahabi name besides Maymun?": {
+    answer: "Amr and Amir",
+    harder: ["Siyar 1/262: wa akhawahuma: ... wa ...: who?", "Ubaydah and Utbah", "Shaybah and Walid", "Hani and Sakhr"],
+    expert: ["Al-Ala's brothers apart from Maymun were?", "Qays and Sa'd", "Hisham and Ayyash", "Zayd and Khalid"],
+    superHard: ["Name the other two sons of al-Hadrami.", "Asim and Ma'n", "Talhah and Mus'ab", "Harith and Nawfal"],
+    extreme: ["Besides al-Ala and Maymun, al-Hadrami's sons were?", "Rafi and Ruwayfi", "Hamzah and Abbas", "Utbah and Shaybah"]
+  },
+  "According to Ibn Ishaq, which man was al-Ala's father allied with?": {
+    answer: "Harb ibn Umayyah",
+    harder: ["Siyar 1/263: hilf ... ibn Umayyah: who?", "Utbah ibn Rabi'ah", "Abu Lahab", "Hisham ibn al-Mughirah"],
+    expert: ["Al-Hadrami's ally in Makkah was?", "Abu Jahl", "Abd Allah ibn Jud'an", "Umayyah ibn Khalaf"],
+    superHard: ["The father of Abu Sufyan, al-Hadrami's ally?", "Abd Manaf", "Nawfal ibn Khuwaylid", "Qusayy"],
+    extreme: ["Ibn Ishaq names the ally of al-Ala's father as?", "As ibn Wa'il", "Al-Mut'im ibn Adi", "Suhayl ibn Amr"]
+  },
+  "Al-Ala's father al-Hadrami came from Hadramawt.": {
+    answer: "True",
+    harder: "Siyar 1/263: wa huwa min bilad Hadramawt: true?",
+    expert: "Ibn Ishaq says al-Ala's father was from the land of Hadramawt.",
+    superHard: "The name al-Hadrami points to Hadramawt, his father's land.",
+    extreme: "Al-Hadrami, father of al-Ala, was a man of Hadramawt."
+  },
+  "Which land did the Prophet ﷺ put al-Ala in charge of?": {
+    answer: "Al-Bahrain",
+    harder: ["Siyar 1/263: wallahu Rasulullah ﷺ ...: where?", "Najran", "Al-Yamamah", "Hadramawt"],
+    expert: ["Al-Ala's governorship under the Prophet ﷺ was over?", "Makkah", "Khaybar", "Tabuk"],
+    superHard: ["Where did the Prophet ﷺ send al-Ala as governor?", "Al-Jund", "Dumat al-Jandal", "Al-Ta'if"],
+    extreme: ["The eastern land al-Ala ruled for the Prophet ﷺ?", "Iraq", "Persia", "Egypt"]
+  },
+  "Which two caliphs also made al-Ala governor of al-Bahrain?": {
+    answer: "Abu Bakr and Umar",
+    harder: ["Siyar 1/263: thumma waliyaha li-... wa ...: who?", "Umar and Uthman", "Uthman alone", "Abu Bakr alone"],
+    expert: ["After the Prophet ﷺ, al-Ala kept al-Bahrain under?", "Uthman and Ali", "Ali alone", "Mu'awiyah"],
+    superHard: ["Al-Ala governed under the Prophet ﷺ and which successors?", "Uthman and Ali", "Uthman alone", "Ali alone"],
+    extreme: ["Al-Ala governed al-Bahrain for which pair?", "Ali and Uthman", "Umar and Ali", "Uthman and Umar"]
+  },
+  "According to al-Miswar, who replaced al-Ala in al-Bahrain in the Prophet's ﷺ time?": {
+    answer: "Aban ibn Sa'id",
+    harder: ["Siyar 1/264: thumma azalahu bi-...: who?", "Amr ibn Sa'id", "Sa'id ibn al-As", "Utbah ibn Usayd"],
+    expert: ["Al-Miswar ibn Makhramah names al-Ala's replacement as?", "Abu Ubaydah", "Abu Dharr", "Arfajah"],
+    superHard: ["A son of Sa'id ibn al-As who took al-Bahrain from al-Ala?", "Yazid ibn Abi Sufyan", "Attab ibn Usayd", "Uthman ibn Abi al-As"],
+    extreme: ["Who took over al-Bahrain after al-Ala, per al-Miswar?", "Abu Musa al-Ash'ari", "Ali ibn Abi Talib", "Jarir ibn Abdullah"]
+  },
+  "How did al-Ala begin his letter to the Prophet ﷺ?": {
+    answer: "With his own name",
+    harder: ["Siyar 1/263: fa-bada'a bi-...: with what?", "With a long greeting to his tribe", "With a verse of poetry", "With the date"],
+    expert: ["The first words of al-Ala's letter were?", "The name of his city", "A list of taxes", "His father's praises"],
+    superHard: ["Ibn Sirin reports al-Ala opened his letter by?", "Asking for an army", "Naming Abu Bakr", "Thanking the Ansar"],
+    extreme: ["What came first in al-Ala's letter, per his son?", "A seal of gold", "A drawing", "A riddle"]
+  },
+  "How long may an emigrant stay in Makkah after Hajj, in al-Ala's hadith?": {
+    answer: "Three days",
+    harder: ["Bukhari 3933: thalathan: how long?", "Seven days", "Forty days", "Two weeks"],
+    expert: ["After Mina, the Muhajir may remain in Makkah for?", "No time at all", "A full year", "Until Ramadan"],
+    superHard: ["The limit al-Ala narrated for a Muhajir in Makkah?", "Ten nights", "One night", "Thirty days"],
+    extreme: ["Al-Ala's hadith: an emigrant's stay after his rites is?", "As long as he likes", "Until his money ends", "Five days"]
+  },
+  "Which Companion narrated the three-days hadith from al-Ala?": {
+    answer: "As-Sa'ib ibn Yazid",
+    harder: ["Siyar 1/263: rawahu anhu: ... ibn Yazid: who?", "Anas ibn Malik", "Abu Sa'id", "Ibn Abbas"],
+    expert: ["The young Companion who heard al-Ala's hadith?", "Abu Hurayrah", "Jabir ibn Abdullah", "Ibn Umar"],
+    superHard: ["Who heard the three-days hadith directly from al-Ala?", "Umar ibn Abd al-Aziz", "Ibn Sirin", "Abd ar-Rahman ibn Humayd"],
+    extreme: ["Nephew of an-Namir, he narrated from al-Ala: who?", "An-Nu'man ibn Bashir", "Abu Bakrah", "Arfajah"]
+  },
+  "Which caliph asked as-Sa'ib about staying in Makkah?": {
+    answer: "Umar ibn Abd al-Aziz",
+    harder: ["Bukhari 3933: sami'tu ... yas'alu as-Sa'ib: who?", "Umar ibn al-Khattab", "Abd al-Malik", "Mu'awiyah"],
+    expert: ["The later caliph who asked about staying in Makkah?", "Hisham ibn Abd al-Malik", "Al-Walid", "Sulayman"],
+    superHard: ["Who wanted to know as-Sa'ib's hadith on Makkah?", "Abu Bakr", "Uthman", "Ali"],
+    extreme: ["The Umayyad caliph famed for justice who asked as-Sa'ib?", "Al-Mansur", "Harun ar-Rashid", "Al-Ma'mun"]
+  },
+  "How many riders left Madinah with al-Ala?": {
+    answer: "Sixteen",
+    harder: ["Siyar 1/264: fi sittata ashara rakiban: how many?", "Twelve", "Forty", "Seventy"],
+    expert: ["Ibn Sa'd counts al-Ala's starting riders at?", "A thousand", "Ten thousand", "Four"],
+    superHard: ["Al-Ala set out for al-Bahrain with how many?", "Three hundred and thirteen", "Two hundred", "Thirty"],
+    extreme: ["The small band that left Madinah with al-Ala numbered?", "Five", "Sixty", "Ninety"]
+  },
+  "What did Abu Bakr's letter for al-Ala order?": {
+    answer: "Every Muslim he passed should march with him",
+    harder: ["Siyar 1/264: an yanfira ma'ahu kullu man marra bihi: what?", "Every Muslim should stay at home", "Every tribe should send gold", "Every rider should go back"],
+    expert: ["Abu Bakr's written order to those al-Ala passed?", "Pay him a tax", "Close their gates", "Write to Madinah first"],
+    superHard: ["How did al-Ala's small band grow, per Abu Bakr's letter?", "He hired soldiers", "He bought camels", "He waited for Umar"],
+    extreme: ["The letter told every Muslim on al-Ala's road to?", "Give him only food", "Avoid him", "Pray for him only"]
+  },
+  "Which fort did al-Ala reach first?": {
+    answer: "Juwatha",
+    harder: ["Siyar 1/264: hatta lahiqa bi-hisn ...: which?", "Hisn al-Qamus", "Hisn Na'im", "Hisn Fadak"],
+    expert: ["The first fort al-Ala fought at in al-Bahrain?", "Hisn Khaybar", "Hisn al-Watih", "Hisn Ta'if"],
+    superHard: ["Al-Ala's first battle on the way was at the fort of?", "Az-Zarah", "Darin", "Al-Qatif"],
+    extreme: ["In al-Bahrain, the fort al-Ala came to before al-Qatif?", "Hisn Uhud", "Hisn Badr", "Hisn Hunayn"]
+  },
+  "What happened to the force gathered at al-Qatif?": {
+    answer: "They fled",
+    harder: ["Siyar 1/264: fa-qatalahum, fa-...: what happened?", "They surrendered at once", "They won", "They became his allies"],
+    expert: ["At al-Qatif, al-Ala's enemy?", "Held the city for years", "Marched on Madinah", "Paid jizyah first"],
+    superHard: ["The outcome at al-Qatif for the gathered force?", "They captured al-Ala", "They asked for peace", "They hid in a fort"],
+    extreme: ["Al-Ala fought those at al-Qatif and they?", "Defeated him", "Signed a treaty", "Joined Musaylimah"]
+  },
+  "Where did al-Ala camp to besiege az-Zarah?": {
+    answer: "Al-Khatt on the coast",
+    harder: ["Siyar 1/265: fa-nazala ... ala sahil al-bahr: where?", "Al-Qatif's market", "The desert of ad-Dahna", "Juwatha"],
+    expert: ["Al-Ala's camp against az-Zarah was at?", "The island of Darin", "Nyas", "Hajar's oasis"],
+    superHard: ["The coastal camp from which al-Ala besieged az-Zarah?", "The port of Jeddah", "Al-Ubullah", "Aden"],
+    extreme: ["Where did al-Ala set up by the sea?", "A ship off Persia", "The hills of Oman", "Basrah's gate"]
+  },
+  "How long did the siege of az-Zarah last?": {
+    answer: "Until Abu Bakr passed away",
+    harder: ["Siyar 1/265: ila an tuwuffiya as-Siddiq: until when?", "Until Umar arrived", "Until winter", "Until the year twenty-one"],
+    expert: ["Al-Ala kept az-Zarah under siege until?", "The Battle of al-Yarmuk", "The fall of Damascus", "The year eight"],
+    superHard: ["The siege of az-Zarah ended around?", "The death of Umar", "The Hijrah", "The Battle of Badr"],
+    extreme: ["Which event marked the end of the siege?", "Uthman's caliphate", "The conquest of Makkah", "Ramadan"]
+  },
+  "The people of az-Zarah asked al-Ala for peace, and he agreed.": {
+    answer: "True",
+    harder: "Siyar 1/265: fa-talaba ahl az-Zarah as-sulh fa-salahahum: true?",
+    expert: "Al-Ala made peace with the people of az-Zarah when they asked.",
+    superHard: "After the long siege, az-Zarah sought terms and al-Ala accepted.",
+    extreme: "Az-Zarah's people requested peace, and al-Ala granted it."
+  },
+  "What did Arfajah build on the island he conquered off Persia?": {
+    answer: "A masjid",
+    harder: ["Siyar 1/265: wa-ttakhadha biha masjidan: what?", "A lighthouse", "A palace", "A school"],
+    expert: ["On the Persian island, Arfajah set up?", "A prison", "A treasury", "A tower"],
+    superHard: ["After cutting off the ships, Arfajah built?", "A wall", "A bridge", "A garden"],
+    extreme: ["Arfajah's first building on conquered Persian land?", "A bathhouse", "A stable", "A fort for himself"]
+  },
+  "Whose post did Umar give to al-Ala?": {
+    answer: "Utbah ibn Ghazwan's",
+    harder: ["Siyar 1/265: sir ila Utbah ibn ...: whose post?", "Al-Mughirah's", "Abu Ubaydah's", "Mu'awiyah's"],
+    expert: ["Umar wrote: go to him, I have given you his work: whom?", "Amr ibn al-As's", "Salman's", "Ammar's"],
+    superHard: ["The founder of al-Basrah whose post went to al-Ala?", "Abu Bakrah's", "An-Nu'man's", "Jarir's"],
+    extreme: ["Al-Ala was to replace which governor?", "Sa'id ibn Zayd's", "Hudhayfah's", "Abu Hurayrah's"]
+  },
+  "What did Umar tell al-Ala to keep in mind about Utbah?": {
+    answer: "To know his right",
+    harder: ["Siyar 1/265: fa-'rif lahu ...: what?", "To punish him", "To take his house", "To send him to Syria"],
+    expert: ["Umar's advice to al-Ala concerning Utbah?", "To check his accounts", "To ignore him", "To keep him as a guard"],
+    superHard: ["Though al-Ala would be of more use, Umar asked him to?", "Report on Utbah", "Take Utbah's wealth", "Forbid Utbah's prayer"],
+    extreme: ["Umar's last word on Utbah in the letter?", "Make him a soldier", "Banish him", "Ask him nothing"]
+  },
+  "Which two Companions set out with al-Ala?": {
+    answer: "Abu Hurayrah and Abu Bakrah",
+    harder: ["Siyar 1/265: minhum: Abu Hurayrah wa ...: who?", "Abu Ayyub", "Abu Dharr", "Abu Musa"],
+    expert: ["Al-Ala's group on the way to al-Basrah included?", "Ibn Mas'ud and Ubayy", "Talhah and az-Zubayr", "Mu'adh and Abu Ubaydah"],
+    superHard: ["Two well-known Companions in al-Ala's last journey?", "Hudhayfah and Salman", "Sa'd and Sa'id", "Ibn Umar and Ibn Abbas"],
+    extreme: ["Abu Hurayrah travelled with al-Ala and?", "Anas ibn Malik", "Al-Bara ibn Azib", "Jabir"]
+  },
+  "Where did al-Ala pass away on the road?": {
+    answer: "Nyas",
+    harder: ["Siyar 1/265: fa-lamma kanu bi-...: where?", "Al-Khatt", "Az-Zarah", "Hajar"],
+    expert: ["Al-Ala died before al-Basrah, at?", "Al-Basrah's gate", "Kufah", "Madinah"],
+    superHard: ["The place of al-Ala's death on the way?", "Al-Qadisiyyah", "Mada'in", "Hirah"],
+    extreme: ["Name the stop where al-Ala passed away.", "Ad-Dahna", "Yanbu", "Tabuk"]
+  },
+  "Al-Ala reached al-Basrah and governed it for years.": {
+    answer: "False",
+    harder: "Siyar 1/263: fa-mata qabla an yasila ilayha: al-Ala governed al-Basrah.",
+    expert: "Al-Ala ruled al-Basrah for a long time after Utbah.",
+    superHard: "Al-Ala arrived in al-Basrah and served there as governor.",
+    extreme: "Umar's new post for al-Ala lasted many years in al-Basrah."
+  },
+  "Who governed al-Bahrain for Umar after al-Ala?": {
+    answer: "Abu Hurayrah",
+    harder: ["Siyar 1/263: wa waliya ba'dahu al-Bahrayn li-Umar: who?", "Abu Musa", "Uthman ibn Abi al-As", "Al-Mughirah"],
+    expert: ["Umar's governor of al-Bahrain after al-Ala's death?", "Abu Ubaydah", "Salman", "Khalid"],
+    superHard: ["Al-Ala's successor over al-Bahrain was?", "Ammar", "Sa'd ibn Abi Waqqas", "Utbah"],
+    extreme: ["The Companion of the many hadith who governed al-Bahrain?", "Ibn Mas'ud", "Anas", "Jabir"]
+  },
+  "In which year did al-Ala ibn al-Hadrami pass away?": {
+    answer: "The year twenty-one",
+    harder: ["Siyar 1/264: tuwuffiya sanata: which year?", "The year twelve", "The year forty", "The year sixteen"],
+    expert: ["Al-Ala's death came in which year after the Hijrah?", "The year three", "The year fifty", "The year eight"],
+    superHard: ["The year adh-Dhahabi gives for al-Ala's death?", "The year thirty", "The year two", "The year sixty"],
+    extreme: ["Al-Ala died in Umar's caliphate, in the year?", "Thirteen", "Twenty-five", "Thirty-two"]
+  },
+  // Ma'n ibn Adi. His life in order: Siyar A'lam an-Nubala 1/320-321 and Bukhari 4021.
+  "What rare skill did Ma'n ibn Adi have before Islam?": {
+    answer: "He could write Arabic",
+    harder: ["Siyar 1/320: kana yaktub al-arabiyyah qabla al-Islam: what?", "He could speak Greek", "He could heal wounds", "He could read the stars"],
+    expert: ["Ma'n's skill, rare among the Ansar before Islam?", "He could forge iron", "He could tame horses", "He could sail"],
+    superHard: ["Before Islam, Ma'n ibn Adi already knew how to?", "Recite the Torah", "Build forts", "Weave silk"],
+    extreme: ["What could Ma'n do with a pen before Islam?", "Draw maps", "Nothing at all", "Copy Persian books"]
+  },
+  "Which two great events did Ma'n ibn Adi witness?": {
+    answer: "Al-Aqabah and Badr",
+    harder: ["Siyar 1/320: al-Aqabi, al-Badri: which two?", "The Trench and Khaybar only", "Mu'tah and Tabuk only", "Hudaybiyah only"],
+    expert: ["Ma'n is called Aqabi and Badri: meaning he was at?", "Uhud and Hunayn only", "The conquest only", "No battle"],
+    superHard: ["The pledge and the first battle Ma'n attended?", "The Hijrah and Uhud only", "Ta'if and Tabuk only", "Khaybar only"],
+    extreme: ["Ma'n ibn Adi's two great titles come from?", "Yarmuk and Qadisiyyah", "Mu'tah and Hunayn", "Hudaybiyah and Khaybar"]
+  },
+  "Ma'n ibn Adi was one of the chiefs of the Ansar.": {
+    answer: "True",
+    harder: "Siyar 1/320: min sadat al-Ansar: true?",
+    expert: "Adh-Dhahabi counts Ma'n among the leading men of the Ansar.",
+    superHard: "Ma'n ibn Adi was a chief among the Ansar.",
+    extreme: "Among the Ansar, Ma'n ibn Adi was one of the leaders."
+  },
+  "What did Ibn Sa'd say about Ma'n's family line?": {
+    answer: "He has descendants today",
+    harder: ["Siyar 1/320: wa lahu aqib al-yawm: what?", "He had no children", "His sons died young", "His line went to Persia"],
+    expert: ["Ibn Sa'd's note on Ma'n's offspring?", "None survived", "Only daughters", "They all became poets"],
+    superHard: ["Did Ma'n's family line last, per Ibn Sa'd?", "No, it ended", "Only for one generation", "No one knows"],
+    extreme: ["What remains of Ma'n's line in Ibn Sa'd's time?", "Nothing", "A single grandson in Yemen", "Only his brother's line"]
+  },
+  "Which brother of Ma'n was chief of Banu al-Ajlan?": {
+    answer: "Asim ibn Adi",
+    harder: ["Siyar 1/321: wa kana ... sayyid Bani al-Ajlan: who?", "Thabit ibn Aqram", "Abu Lubabah", "Rifa'ah ibn Abd al-Mundhir"],
+    expert: ["The chief of Banu al-Ajlan, Ma'n's brother?", "Uwaym ibn Sa'idah", "Abu al-Haytham", "Sa'd ibn Mu'adh"],
+    superHard: ["Father of Abu al-Baddah, brother of Ma'n?", "Abu Dujanah", "Zayd ibn al-Khattab", "Usayd ibn Hudayr"],
+    extreme: ["Ma'n's brother whose hadith is in the four Sunan?", "Abbad ibn Bishr", "Al-Bara ibn Ma'rur", "Ubayy ibn Ka'b"]
+  },
+  "Ma'n's brother Asim was also present at Badr.": {
+    answer: "True",
+    harder: "Siyar 1/321: shahida Asim Badran aydan: true?",
+    expert: "Like Ma'n, his brother Asim ibn Adi was at Badr.",
+    superHard: "Asim ibn Adi, Ma'n's brother, was also a man of Badr.",
+    extreme: "Both sons of Adi, Ma'n and Asim, were at Badr."
+  },
+  "What did many people say as they wept over the Prophet ﷺ?": {
+    answer: "We wish we had died before him",
+    harder: ["Siyar 1/321: laytana mitna qablahu: what?", "We will leave Islam", "We want a new prophet", "We will go to Syria"],
+    expert: ["Weeping for the Prophet ﷺ, people wished?", "For more wealth", "To return to Makkah", "For a long life"],
+    superHard: ["The people's wish, as Urwah heard it?", "To have been born later", "To have never met him", "To travel far"],
+    extreme: ["In their grief, many said they wished?", "To stop praying", "To be left alone", "To become kings"]
+  },
+  "What were those people afraid of after the Prophet ﷺ?": {
+    answer: "Being tested after him",
+    harder: ["Siyar 1/321: nakhsha an nuftatana ba'dahu: what?", "Hunger in Madinah", "Roman armies", "Losing their trade"],
+    expert: ["Why did they wish they had died before him?", "They were tired of life", "They had debts", "They were sick"],
+    superHard: ["What did the weeping people fear?", "A flood", "A drought", "The Persians"],
+    extreme: ["Their fear after the Prophet's ﷺ death was?", "Old age", "The desert heat", "Poverty"]
+  },
+  "Why did Ma'n not wish he had died before the Prophet ﷺ?": {
+    answer: "To believe him in death as in life",
+    harder: ["Siyar 1/321: hatta usaddiqahu mayyitan: why?", "To lead the prayer", "To be a governor", "To write the Quran"],
+    expert: ["Ma'n wanted to live on in order to?", "Grow rich", "See his grandsons", "Rule the Ansar"],
+    superHard: ["What did Ma'n want to keep doing after the Prophet ﷺ died?", "Fighting the Ansar", "Leaving Madinah", "Hiding his faith"],
+    extreme: ["Ma'n's answer to those who wished they had died first?", "He wished to die first too", "He said nothing", "He left the gathering"]
+  },
+  "Who does Urwah name as the two righteous Ansar who met Abu Bakr and Umar?": {
+    answer: "Uwaym ibn Sa'idah and Ma'n ibn Adi",
+    harder: ["Bukhari 4021: rajulan salihan: Uwaym and who?", "Sa'd ibn Ubadah and Bashir", "Usayd and Abu Talhah", "Ubayy and Mu'adh"],
+    expert: ["The two Badri Ansar on the road to the Saqifah?", "Abu Ayyub and Abu Dujanah", "Hassan and Ka'b", "Zayd and Ubayy"],
+    superHard: ["Urwah's two names for the righteous men?", "Al-Bara and Sa'd ibn Mu'adh", "Khubayb and Asim", "Thabit and Qays"],
+    extreme: ["Who met Umar and Abu Bakr before the Saqifah?", "Abbad and Usayd", "Mu'adh and Ubayy", "Hudhayfah and Ammar"]
+  },
+  "Where were Abu Bakr and Umar heading when Ma'n met them?": {
+    answer: "The Saqifah of Banu Sa'idah",
+    harder: ["Siyar 1/320: yuridan saqifat Bani ...: where?", "The house of Abu Ayyub", "The masjid of Banu Salamah", "The well of Rumah"],
+    expert: ["The meeting place of the Ansar that day?", "The Ka'bah", "The Baqi'", "The camp at al-Jurf"],
+    superHard: ["Abu Bakr and Umar were going to the Ansar's?", "Market", "Palm gardens", "Fortress"],
+    extreme: ["The Saqifah belonged to which clan?", "Banu an-Najjar", "Banu Salimah", "Banu Abd al-Ashhal"]
+  },
+  "What did the two men tell Abu Bakr and Umar?": {
+    answer: "No harm if you stay away; settle your affair",
+    harder: ["Siyar 1/321: la alaykum an la taqrabuhum: what?", "Go quickly and speak first", "Turn back to Makkah", "Fight them"],
+    expert: ["The advice of the two Ansar to Abu Bakr and Umar?", "Wait a year", "Call the army", "Ask the Bedouins"],
+    superHard: ["Ma'n and his companion told the two Muhajirun to?", "Leave Madinah", "Hide in a house", "Bring weapons"],
+    extreme: ["What was the two men's message on the road?", "Choose an Ansari", "Say nothing ever", "Go to Quba"]
+  },
+  "Where and when was Ma'n ibn Adi martyred?": {
+    answer: "Al-Yamamah, in the year twelve",
+    harder: ["Siyar 1/321: istashhada yawm al-Yamamah sanata ...: when?", "Badr, in the year two", "Khaybar, in the year seven", "Hunayn, in the year eight"],
+    expert: ["Ma'n fell as a martyr at?", "Ajnadayn, in the year thirteen", "Nahawand, in the year twenty-one", "Qadisiyyah, in the year fifteen"],
+    superHard: ["The battle against Musaylimah's army claimed Ma'n in?", "The year five", "The year thirty", "The year one"],
+    extreme: ["Ma'n's martyrdom: place and year?", "At sea, in the year thirty", "Egypt, in the year twenty", "Iraq, in the year fourteen"]
+  },
+  // Ikrimah ibn Abi Jahl. His life in order: Siyar A'lam an-Nubala 1/323-324.
+  "What was Ikrimah ibn Abi Jahl's kunya?": {
+    answer: "Abu Uthman",
+    harder: ["Siyar 1/323: ash-sharif, ar-ra'is, ash-shahid, Abu ...: what?", "Abu Khalid", "Abu Ja'far", "Abu Ubaydah"],
+    expert: ["The son of Abu Jahl was known as?", "Abu al-Hakam", "Abu Lahab", "Abu Talib"],
+    superHard: ["Ikrimah's kunya, as adh-Dhahabi gives it?", "Abu Bakr", "Abu Hurayrah", "Abu Musa"],
+    extreme: ["Al-Makhzumi al-Makki, the martyr, Abu ...?", "Abu Zayd", "Abu Hudhayfah", "Abu Ayyub"]
+  },
+  "Which clan's leadership passed to Ikrimah after his father?": {
+    answer: "Banu Makhzum",
+    harder: ["Siyar 1/323: tahawwalat ri'asat Bani ...: which?", "Banu Abd Shams", "Banu Adi", "Banu Taym"],
+    expert: ["Ikrimah became chief of which Qurashi clan?", "Banu Jumah", "Banu Sahm", "Banu Nawfal"],
+    superHard: ["After Badr, the leaders of Makhzum were?", "Banu Hashim's sons", "Banu Asad's sons", "Banu Zuhrah's sons"],
+    extreme: ["Abu Jahl's clan, which Ikrimah then led?", "Banu Amir", "Banu Muttalib", "Banu Abd ad-Dar"]
+  },
+  "How does adh-Dhahabi describe Ikrimah's Islam?": {
+    answer: "It was wholly good",
+    harder: ["Siyar 1/323: wa hasuna islamuhu bil-marrah: how?", "It was weak", "It was short", "It was hidden"],
+    expert: ["After he became Muslim, Ikrimah's Islam was?", "Doubtful", "Only in name", "Lost later"],
+    superHard: ["Adh-Dhahabi's verdict on Ikrimah's faith?", "It wavered", "It was forced", "It was secret"],
+    extreme: ["How good was Ikrimah's Islam?", "Half-hearted", "Short-lived", "Never tested"]
+  },
+  "What would Ikrimah say when he swore a firm oath?": {
+    answer: "By the One who saved me on the day of Badr",
+    harder: ["Siyar 1/323: la wal-ladhi najjani yawm Badr: what?", "By my father Abu Jahl", "By al-Lat", "By my horse"],
+    expert: ["Ikrimah's oath remembered which day he was saved?", "By the day of Uhud's victory", "By the Trench", "By Hunayn"],
+    superHard: ["Ibn Abi Mulaykah reports Ikrimah's oath as?", "By the stars", "By Makhzum's honour", "By my sword"],
+    extreme: ["Ikrimah swore by the One who saved him at?", "By the One who saved me at the Trench", "By the One who saved me at Mu'tah", "By the One who saved me at Ta'if"]
+  },
+  "Who fled Makkah with Ikrimah when the Prophet ﷺ entered it?": {
+    answer: "Safwan ibn Umayyah",
+    harder: ["Siyar 1/323: haraba minha Ikrimah wa ... ibn Umayyah: who?", "Ubayy ibn Khalaf", "Utbah ibn Rabi'ah", "Shaybah"],
+    expert: ["The son of Umayyah ibn Khalaf who fled with Ikrimah?", "Hakim ibn Hizam", "Al-Abbas", "Abu Sufyan ibn al-Harith"],
+    superHard: ["Two Qurashi chiefs fled at the conquest: Ikrimah and?", "Uthman ibn Talhah", "Amr ibn al-As", "Khalid"],
+    extreme: ["Ikrimah's companion in flight from Makkah?", "Abu Jahl", "Suhayl", "Al-Walid ibn al-Walid"]
+  },
+  "What did the Prophet ﷺ do for Ikrimah and Safwan after they fled?": {
+    answer: "Granted them safety and pardoned them",
+    harder: ["Siyar 1/324: yu'amminuhuma wa safaha anhuma: what?", "Exiled them to Yemen", "Took their camels", "Ignored them"],
+    expert: ["The Prophet's ﷺ response to the two who fled?", "He cursed them", "He sent Khalid after them", "He took their sons"],
+    superHard: ["How did the two fugitives come back?", "As prisoners", "Never", "In chains"],
+    extreme: ["What message did the Prophet ﷺ send the two runaways?", "A warning of war", "A demand for gold", "Nothing"]
+  },
+  "After the pardon, Ikrimah and Safwan stayed away for good.": {
+    answer: "False",
+    harder: "Siyar 1/324: fa-aqbala ilayhi: Ikrimah and Safwan never came back.",
+    expert: "Ikrimah and Safwan refused the pardon and stayed away.",
+    superHard: "Even with safety granted, the two never returned to the Prophet ﷺ.",
+    extreme: "Ikrimah and Safwan ignored the Prophet's ﷺ offer of safety."
+  },
+  "How did ash-Shafi'i describe Ikrimah?": {
+    answer: "Praiseworthy in his service to Islam",
+    harder: ["Siyar 1/324: kana mahmud al-bala' fil-Islam: what?", "Blameworthy in Islam", "A man of no deeds", "A late convert who did little"],
+    expert: ["Ash-Shafi'i's praise of Ikrimah was for?", "His wealth", "His poetry", "His houses"],
+    superHard: ["What did ash-Shafi'i say of Ikrimah's record?", "It was weak", "It was unknown", "It was short"],
+    extreme: ["Ikrimah's service in Islam, per ash-Shafi'i?", "Poor", "Hidden", "Disputed"]
+  },
+  "At which battle did Ikrimah dismount and fight, per Abu Ishaq?": {
+    answer: "Al-Yarmuk",
+    harder: ["Siyar 1/324: nazala Ikrimah yawm ...: which?", "Hunayn", "Badr", "Uhud"],
+    expert: ["Abu Ishaq as-Sabi'i places Ikrimah's last stand at?", "Ajnadayn", "Damascus", "Fihl"],
+    superHard: ["The battle in Syria where Ikrimah fought on foot?", "Tabuk", "Dhat as-Salasil", "Al-Qadisiyyah"],
+    extreme: ["Ikrimah was martyred, per Abu Ishaq, at?", "Al-Yamamah", "Buzakhah", "Nahawand"]
+  },
+  "How many wounds were found on Ikrimah after his martyrdom?": {
+    answer: "Over seventy",
+    harder: ["Siyar 1/324: bid'an wa sab'in: how many?", "About thirty", "Over a hundred", "Seven"],
+    expert: ["The wounds of spear, arrow and sword on Ikrimah numbered?", "Twenty", "Three", "Fifty exactly"],
+    superHard: ["Abu Ishaq counts Ikrimah's wounds at?", "Over ninety", "Just one", "Twelve"],
+    extreme: ["Ikrimah's wounds at al-Yarmuk numbered?", "Under twenty", "Over eighty", "About five"]
+  },
+  "Which battle do Urwah and Ibn Sa'd name for Ikrimah's death?": {
+    answer: "Ajnadayn",
+    harder: ["Siyar 1/324: qutila yawm ...: which?", "Al-Yarmuk", "Mu'tah", "Fihl"],
+    expert: ["The other view, from Urwah, on where Ikrimah fell?", "Damascus", "Hims", "Busra"],
+    superHard: ["Ibn Sa'd and others say Ikrimah died at?", "The Trench", "Tabuk", "Khaybar"],
+    extreme: ["Besides al-Yarmuk, which battle is named for Ikrimah's death?", "Al-Qadisiyyah", "Nahawand", "Jalula"]
+  },
+  "Ikrimah left many sons who carried his name.": {
+    answer: "False",
+    harder: "Siyar 1/324: wa lam yu'qib Ikrimah: he left many sons.",
+    expert: "Ikrimah's line went on through many sons.",
+    superHard: "The son of Abu Jahl left a large family of sons after him.",
+    extreme: "Ikrimah had sons who carried his line to later days."
+  },
+  "Ikrimah fought on foot at al-Yarmuk.": {
+    answer: "True",
+    harder: "Siyar 1/324: nazala Ikrimah yawm al-Yarmuk: true?",
+    expert: "At al-Yarmuk, Ikrimah dismounted and fought fiercely.",
+    superHard: "Ikrimah got down from his mount and fought at al-Yarmuk.",
+    extreme: "On the day of al-Yarmuk, Ikrimah fought on foot until he fell."
+  },
+  // Abdullah ibn Abdullah ibn Ubayy. His life in order: Siyar A'lam an-Nubala 1/322 and Bukhari 1269.
+  "What was Abdullah ibn Abdullah ibn Ubayy's first name?": {
+    answer: "Al-Hubab",
+    harder: ["Siyar 1/322: wa kana ismuhu ...: what?", "Al-Hakam", "Harb", "Asram"],
+    expert: ["Before the Prophet ﷺ renamed him, he was called?", "Zayd", "Ghurab", "Shihab"],
+    superHard: ["The old name his father took his kunya from?", "Hazn", "Sakhr", "Jabbar"],
+    extreme: ["His father's kunya was Abu what?", "Abu Lahab", "Abu Amir", "Abu Sufyan"]
+  },
+  "Who changed al-Hubab's name to Abdullah?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Siyar 1/322: fa-ghayyarahu ... wa sammahu Abdullah: who?", "Abu Bakr", "Sa'd ibn Ubadah", "His mother"],
+    expert: ["The new name Abdullah was given by?", "His uncle", "The Ansar", "Umar"],
+    superHard: ["Who gave the son of Ibn Ubayy his new name?", "Ali", "Zayd ibn Thabit", "Abu Ayyub"],
+    extreme: ["Al-Hubab became Abdullah at whose word?", "His wife", "Uthman", "Ibn Mas'ud"]
+  },
+  "His father's kunya came from the son's old name.": {
+    answer: "True",
+    harder: "Siyar 1/322: wa bihi kana abuhu yukna: true?",
+    expert: "Ibn Ubayy was known as Abu al-Hubab after his son's first name.",
+    superHard: "The father's kunya was taken from al-Hubab.",
+    extreme: "Abu al-Hubab was the father's kunya, from his son's old name."
+  },
+  "How does adh-Dhahabi rank Abdullah ibn Abdullah among the Companions?": {
+    answer: "Among the leading and best of them",
+    harder: ["Siyar 1/322: min sadat as-sahabah wa akhyarihim: how?", "Among the least known", "Among the hypocrites", "Among the Bedouins"],
+    expert: ["Adh-Dhahabi's words for the believing son?", "A man of doubt", "A late convert", "A poet only"],
+    superHard: ["Was Abdullah ibn Abdullah a leading Companion?", "No, a minor one", "He was never Muslim", "Unknown"],
+    extreme: ["Abdullah's place among the Sahabah?", "Last of them", "One of the weak", "Not counted"]
+  },
+  "Which battles did Abdullah ibn Abdullah witness?": {
+    answer: "Badr and what came after",
+    harder: ["Siyar 1/322: shahida Badran wa ma ba'daha: which?", "Only the Trench", "Only Hunayn", "None"],
+    expert: ["Abdullah was present at?", "Only Tabuk", "Only Khaybar", "Only the conquest"],
+    superHard: ["From which battle did Abdullah's battles begin?", "Uhud", "The Trench", "Hunayn"],
+    extreme: ["Abdullah's first great battle was?", "Mu'tah", "Khaybar", "Tabuk"]
+  },
+  "Where was Abdullah ibn Abdullah martyred?": {
+    answer: "Al-Yamamah",
+    harder: ["Siyar 1/322: istashhada Abdullah yawm ...: where?", "Badr", "Al-Yarmuk", "Khaybar"],
+    expert: ["The battle in which the believing son fell?", "Ajnadayn", "Al-Qadisiyyah", "Ta'if"],
+    superHard: ["Abdullah ibn Abdullah's martyrdom was in the war against?", "The Romans at Mu'tah", "Hawazin", "Persia"],
+    extreme: ["Abdullah fell in Abu Bakr's time at?", "Buzakhah", "Nahawand", "Damascus"]
+  },
+  "In which year did Abdullah's father die?": {
+    answer: "The year nine",
+    harder: ["Siyar 1/322: wa qad mata abuhu sanata ...: which?", "The year four", "The year one", "The year ten"],
+    expert: ["Ibn Ubayy died in the year of?", "Badr", "The Trench", "Hudaybiyah"],
+    superHard: ["The year the chief of hypocrites died?", "The year three", "The year seven", "The year twelve"],
+    extreme: ["Abdullah's father passed away in?", "The year six", "The year eight", "The year thirteen"]
+  },
+  "What did the son first ask the Prophet ﷺ to give him?": {
+    answer: "His shirt",
+    harder: ["Bukhari 1269: a'tini qamisaka: what?", "His cloak", "His sandals", "His staff"],
+    expert: ["Ibn Umar says the son asked for the Prophet's ﷺ?", "Sword", "Ring", "Turban"],
+    superHard: ["The item the son wanted for his father's body?", "His bow", "His shield", "His mat"],
+    extreme: ["What did the Prophet ﷺ give the son?", "His mantle of Yemen", "His camel", "His water skin"]
+  },
+  "What did the son want the shirt for?": {
+    answer: "To shroud his father in it",
+    harder: ["Bukhari 1269: ukaffinuhu fihi: why?", "To wear on Eid", "To give as charity", "To keep as a gift"],
+    expert: ["The son's purpose for the shirt?", "To sell it", "To hang it on a wall", "To wear at prayer"],
+    superHard: ["Why did the son want the Prophet's ﷺ shirt?", "For a wedding", "For a journey", "For his son"],
+    extreme: ["What would the son do with the shirt?", "Give it to the poor", "Lend it", "Burn it"]
+  },
+  "Why, says adh-Dhahabi, did the Prophet ﷺ do this for the father?": {
+    answer: "To honour his son",
+    harder: ["Siyar 1/322: ikraman li-waladihi: why?", "To honour the father", "To please the Khazraj", "Because he asked"],
+    expert: ["Adh-Dhahabi says it was done for the sake of?", "His tribe", "His wealth", "His poetry"],
+    superHard: ["The shirt and prayer were out of regard for?", "The hypocrites", "The Jews of Madinah", "The Muhajirun"],
+    extreme: ["Adh-Dhahabi's reason for the Prophet's ﷺ kindness?", "To honour Umar", "To honour Ibn Ubayy's wife", "To honour Sa'd ibn Ubadah"]
+  },
+  "Which surah has the verse revealed after this, about not praying over them?": {
+    answer: "At-Tawbah",
+    harder: ["Siyar 1/322: wa la tusalli ala ahadin minhum: which surah?", "Al-Munafiqun", "An-Nisa", "Al-Ahzab"],
+    expert: ["The verse forbidding prayer over them is in?", "Al-Ma'idah", "An-Nur", "Al-Fath"],
+    superHard: ["Surah of the verse: and never pray over any of them?", "Al-Hashr", "Al-Imran", "Muhammad"],
+    extreme: ["Which surah's 84th verse was revealed after?", "Yusuf", "Al-Kahf", "Ar-Ra'd"]
+  },
+  "The Prophet ﷺ refused the son's request for his shirt.": {
+    answer: "False",
+    harder: "Bukhari 1269: fa-a'tahu qamisahu: the Prophet ﷺ refused.",
+    expert: "The son asked for the shirt and the Prophet ﷺ said no.",
+    superHard: "The Prophet ﷺ kept his shirt and sent the son away.",
+    extreme: "The son's request for the shirt was turned down."
   }
 };
