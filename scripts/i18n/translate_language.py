@@ -34,6 +34,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from content_catalog import read_catalog, write_catalog  # noqa: E402  (lesson text is split by first letter)
 SOURCE = ROOT / "scripts/i18n/content-source.json"
 MODEL = "claude-opus-5-5"
 LANG, LANG_NAME = "id", "Indonesian"
@@ -163,7 +165,7 @@ def entries(upto, ranked=None):
     out = [(f"ui:{i}", "ui", text) for i, text in enumerate(ui_strings())]
     seen = {text for _, _, text in out}
     if SKIP_DONE:
-        done = set(load(ROOT / f"src/translations/ui/{LANG}.json")) | set(load(ROOT / f"src/translations/content/{LANG}.json"))
+        done = set(load(ROOT / f"src/translations/ui/{LANG}.json")) | set(read_catalog(LANG))
         out = [e for e in out if e[2] not in done]
         seen |= done
     source = load(ranked) if ranked else load(SOURCE)
@@ -443,14 +445,17 @@ def cmd_apply(a, work):
             ui[r["en"]] = r[LANG]
         elif r["kind"] != "source" or r[LANG] != r["en"]:
             content[r["en"]] = r[LANG]
-    for half, data in (("ui", ui), ("content", content)):
-        path = ROOT / f"src/translations/{half}/{LANG}.json"
-        if SKIP_DONE and path.exists():
-            data = {**load(path), **data}
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-            f.write("\n")
-        print(path.relative_to(ROOT), len(data))
+    path = ROOT / f"src/translations/ui/{LANG}.json"
+    if SKIP_DONE and path.exists():
+        ui = {**load(path), **ui}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(ui, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(path.relative_to(ROOT), len(ui))
+    if SKIP_DONE:
+        content = {**read_catalog(LANG), **content}
+    write_catalog(LANG, content)  # lesson text is split by first letter (content_catalog.py)
+    print(f"src/translations/content/{LANG}/", len(content))
     scripture = [r for r in rows.values() if r["scripture"]]
     with open(work / "scripture-lines.jsonl", "a" if SKIP_DONE else "w", encoding="utf-8") as f:
         for r in scripture:

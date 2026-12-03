@@ -10,7 +10,7 @@ Work files (requests, batch ids, findings) go to --work, by default /mnt/project
   python3 scripts/i18n/check_translations.py submit --lang bn,ur,ar  # the whole check as Message Batches (half price)
   python3 scripts/i18n/check_translations.py status
   python3 scripts/i18n/check_translations.py collect           # findings-<lang>.jsonl + cost so far
-  python3 scripts/i18n/check_translations.py apply --lang bn   # writes safe fixes into src/translations/content/bn.json
+  python3 scripts/i18n/check_translations.py apply --lang bn   # writes safe fixes into src/translations/content/bn/
 
 Rules the check follows (Fahad's): the meaning must stay the English meaning, nothing is added; Quran and hadith
 wording in a translation is never rewritten by the model (quotes are only flagged, for a person to check against the
@@ -26,7 +26,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "scripts/i18n/content-source.json"
-CONTENT = ROOT / "src/translations/content"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from content_catalog import read_catalog, write_catalog  # noqa: E402  (lesson text is split by first letter)
 MODEL = "claude-opus-5-5"
 LANGS = {"bn": "Bengali", "ur": "Urdu", "ar": "Arabic"}
 SCRIPT = {"bn": re.compile(r"[ঀ-৿]"), "ur": re.compile(r"[؀-ۿ]"), "ar": re.compile(r"[؀-ۿ]")}
@@ -89,7 +90,7 @@ def load_json(path):
 def chunks(lang):
     """Requests for one language: lists of (id, kind, english, translation), in app order."""
     source = load_json(SOURCE)
-    catalog = load_json(CONTENT / f"{lang}.json")
+    catalog = read_catalog(lang)
     out, cur, size = [], [], 0
     for i, entry in enumerate(source):
         tr = catalog.get(entry["text"])
@@ -277,8 +278,7 @@ def safe_fix(issue):
 def cmd_apply(args):
     work = Path(args.work)
     for lang in args.lang.split(","):
-        path = CONTENT / f"{lang}.json"
-        catalog = load_json(path)
+        catalog = read_catalog(lang)
         applied, held = 0, []
         types = set(args.types.split(","))
         for line in open(work / f"{args.source}-{lang}.jsonl", encoding="utf-8"):
@@ -293,8 +293,7 @@ def cmd_apply(args):
                 continue
             catalog[issue["en"]] = issue["fix"].strip()
             applied += 1
-        with open(path, "w", encoding="utf-8") as f:
-            f.write(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        write_catalog(lang, catalog)
         with open(work / f"held-{lang}.jsonl", "w", encoding="utf-8") as f:
             for issue in held:
                 f.write(json.dumps(issue, ensure_ascii=False) + "\n")
