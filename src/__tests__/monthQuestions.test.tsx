@@ -87,7 +87,9 @@ const REVIEWED: Record<string, number> = {
   // Siyar 1/64: al-Bukhari and others say Az-Zubayr was martyred in Rajab of the year 36.
   "In which month did Az-Zubayr die?": 6,
   // Siyar 2/18: Suhayb died in Shawwal of the year 38.
-  "In which month did Suhayb die?": 9
+  "In which month did Suhayb die?": 9,
+  // Sahih al-Bukhari 67: in the talk Abu Bakrah heard, he ﷺ asked: is it not Dhul-Hijjah?
+  "Which month did the Prophet ﷺ name in the talk Abu Bakrah heard?": 11
 };
 
 // Their answers are all months, but the year shows the months in order, and that would answer them.
@@ -143,7 +145,7 @@ describe("which questions are asked on the year", () => {
     expect(monthsFor(question("Ashura is in Muharram.", ["True", "False"], 0, "true_false"))).toBeUndefined();
   });
 
-  it("asks the course's 19 month questions on the year, each one read and checked", () => {
+  it("asks the course's 20 month questions on the year, each one read and checked", () => {
     const asked: Record<string, number> = {};
     for (const { challenge } of allChallenges()) {
       const months = monthsFor(challenge);
