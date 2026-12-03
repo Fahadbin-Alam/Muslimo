@@ -11489,5 +11489,681 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Who told the Musa and al-Khidr story, hearing it from Ubayy?", "Abu Hurairah", "Anas", "Jabir"],
     superHard: ["Ubayy's famous hadith of Musa went on through which Companion?", "Ibn Umar", "Aishah", "Abu Sa'id"],
     extreme: ["The young cousin of the Prophet ﷺ who learned Musa's story from Ubayy?", "Ali", "Ja'far", "Al-Fadl"]
+  },
+  // Zayd ibn Thabit. His life in order: Siyar A'lam an-Nubala 2/426-441 and the hadith.
+  // Zayd ibn Thabit. His life in order: Siyar A'lam an-Nubala 2/426-441 and the hadith.
+  "Whom does adh-Dhahabi call the mufti of Madinah and shaykh of the reciters?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Siyar 2/426: shaykh al-muqri'in wal-fardiyyin: who?", "Zayd ibn Harithah", "Sa'id ibn Zayd", "Zayd ibn al-Khattab"],
+    expert: ["The great imam of Banu an-Najjar, mufti of Madinah?", "Zayd ibn Arqam", "Zayd ibn Sahl", "Zayd ibn Khalid"],
+    superHard: ["Which Zayd was shaykh of the scholars of inheritance?", "Zayd ibn Amr", "Zayd al-Khayr", "Zayd ibn Sa'nah"],
+    extreme: ["Ibn ad-Dahhak's grandson, imam of reciters in Madinah?", "Ibn Umm Maktum", "Ubayy ibn Ka'b", "Mu'adh ibn Jabal"]
+  },
+  "Which clan of the Ansar was Zayd ibn Thabit from?": {
+    answer: "Banu an-Najjar",
+    harder: ["Siyar 2/426: ibn Malik ibn an-Najjar: Zayd's clan?", "Banu Abd al-Ashhal", "Banu Salimah", "Banu Zafar"],
+    expert: ["Zayd ibn Thabit, like Ubayy and Anas, was of which clan?", "Banu Sa'idah", "Banu Harithah", "Banu Amr ibn Awf"],
+    superHard: ["The Khazraji clan of the boy who read seventeen surahs?", "Banu Hashim", "Banu Zuhrah", "Banu Taym"],
+    extreme: ["Al-Khazraji an-Najjari: which clan was Zayd ibn Thabit's?", "Banu Dinar", "Banu Bayadah", "Banu Wa'il"]
+  },
+  "What was Zayd ibn Thabit's kunya?": {
+    answer: "Abu Sa'id",
+    harder: ["Siyar 2/427: Abu ____, wa Abu Kharijah: Zayd's kunya?", "Abu Hafs", "Abu Turab", "Abu Ubaydah"],
+    expert: ["Bukhari, Muslim and an-Nasa'i: Zayd ibn Thabit is called?", "Abu Ayyub", "Abu Talhah", "Abu Qatadah"],
+    superHard: ["Zayd ibn Thabit's kunya, besides Abu Kharijah?", "Abu Umamah", "Abu Usayd", "Abu Dujanah"],
+    extreme: ["Named after his son Sa'id, Zayd ibn Thabit was?", "Abu Dharr", "Abu Musa", "Abu Mas'ud"]
+  },
+  "Adh-Dhahabi calls Zayd ibn Thabit the scribe of the revelation.": {
+    answer: "True",
+    harder: "Siyar 2/427: katib al-wahy: Zayd ibn Thabit.",
+    expert: "Zayd ibn Thabit is known as the writer of the revelation.",
+    superHard: "Adh-Dhahabi's titles for Zayd ibn Thabit include scribe of the revelation.",
+    extreme: "Abu Kharijah al-Ansari was the scribe of the revelation."
+  },
+  "When did Zayd ibn Thabit's father die?": {
+    answer: "Before the hijrah, at Bu'ath",
+    harder: ["Siyar 2/427: qubayl al-hijrah yawm Bu'ath: whose father?", "At Badr", "At Uhud", "At al-Khandaq"],
+    expert: ["Zayd ibn Thabit lost his father in which event?", "At Mu'tah", "At Hunayn", "At Khaybar"],
+    superHard: ["Thabit ibn ad-Dahhak died at which battle of the Aws and Khazraj?", "At al-Yamamah", "At Tabuk", "At Yarmuk"],
+    extreme: ["Why was Zayd ibn Thabit an orphan by the hijrah?", "His father died at Ta'if", "His father died at Makkah", "His father died at sea"]
+  },
+  "How did Zayd ibn Thabit grow up?": {
+    answer: "As an orphan",
+    harder: ["Siyar 2/427: rubbiya Zayd yatiman: how?", "In a rich trader's house", "In Makkah with Quraysh", "In Abyssinia"],
+    expert: ["After Bu'ath, Zayd ibn Thabit was raised how?", "As a prince", "As a slave", "In the desert of Najd"],
+    superHard: ["Zayd ibn Thabit's childhood after his father died?", "In his uncle's palace", "In Sham", "With the Romans"],
+    extreme: ["How does adh-Dhahabi describe Zayd's upbringing?", "As a shepherd", "As a soldier", "As a sailor"]
+  },
+  "How old was Zayd ibn Thabit when he became Muslim?": {
+    answer: "Eleven",
+    harder: ["Siyar 2/428: ibn ihda ashrata sanah: how old?", "Twenty", "Thirty", "Five"],
+    expert: ["Zayd's age when the Prophet ﷺ came to Madinah?", "Fifteen", "Eighteen", "Seven"],
+    superHard: ["Kharijah's father was how old on the Prophet's ﷺ arrival?", "Nine", "Thirteen", "Sixteen"],
+    extreme: ["How old was the boy who read seventeen surahs?", "Twelve", "Fourteen", "Eight"]
+  },
+  "Adh-Dhahabi counts Zayd ibn Thabit among the very bright.": {
+    answer: "True",
+    harder: "Siyar 2/427: kana ahad al-adhkiya': Zayd ibn Thabit.",
+    expert: "Zayd ibn Thabit was one of the most intelligent people.",
+    superHard: "Zayd was quick to learn, says adh-Dhahabi.",
+    extreme: "Adh-Dhahabi says Zayd ibn Thabit was very clever."
+  },
+  "How many surahs had young Zayd ibn Thabit read?": {
+    answer: "Seventeen",
+    harder: ["Siyar 2/428: sab'a ashrata surah: how many?", "Three", "Thirty", "All of them"],
+    expert: ["The boy of Banu an-Najjar had read how many surahs?", "Seven", "Ten", "Forty"],
+    superHard: ["How many surahs did Zayd recite to the Prophet ﷺ at first?", "Twenty", "Five", "Twelve"],
+    extreme: ["Zayd ibn Thabit, aged eleven, had how many surahs?", "Fifteen", "Nineteen", "Twenty-seven"]
+  },
+  "How did the Prophet ﷺ feel when young Zayd recited?": {
+    answer: "He liked it",
+    harder: ["Siyar 2/428: fa-a'jabahu dhalik: his ﷺ reaction?", "He was silent", "He told him to stop", "He was sad"],
+    expert: ["The boy of Banu an-Najjar recited; what did he ﷺ feel?", "He was angry", "He was worried", "He was unsure"],
+    superHard: ["His ﷺ response to Zayd's seventeen surahs?", "He sent him home", "He laughed at him", "He corrected him"],
+    extreme: ["When Zayd recited to him ﷺ, the result was?", "He asked for more", "He turned away", "He told him to wait"]
+  },
+  "What did the Prophet ﷺ tell young Zayd to learn for him?": {
+    answer: "The writing of the Jews",
+    harder: ["Siyar 2/428: ta'allam li kitab Yahud: what?", "The Persian tongue", "Poetry", "Archery"],
+    expert: ["Zayd was asked to learn which script for him ﷺ?", "The Greek script", "The Coptic script", "The Indian script"],
+    superHard: ["Which writing did he ﷺ want Zayd to master for letters?", "The writing of Quraysh", "The writing of Yemen", "The writing of Rome"],
+    extreme: ["Tirmidhi 2715: Zayd learned what for him ﷺ?", "Swimming", "Horse riding", "Building"]
+  },
+  "Why did he ﷺ want Zayd to learn their writing?": {
+    answer: "He did not trust them with his letters",
+    harder: ["Siyar 2/428: ma amanuhum ala kitabi: why?", "To trade with them", "To read their poetry", "To teach their children"],
+    expert: ["Why did he ﷺ not want others writing to the Jews for him?", "They were too slow", "They were too far", "They were too old"],
+    superHard: ["Tirmidhi 2715: the reason for Zayd's lessons?", "To read their old tales", "To learn their songs", "To copy their laws"],
+    extreme: ["What did he ﷺ say about the Jews and his letters?", "They write too much", "They lose letters", "They write badly"]
+  },
+  "How long did Zayd ibn Thabit take to learn the writing of the Jews?": {
+    answer: "Half a month",
+    harder: ["Tirmidhi 2715: nisf shahr: how long?", "Two years", "A whole year", "Three months"],
+    expert: ["Zayd mastered the Jews' writing in how long?", "Forty days", "A week", "Six months"],
+    superHard: ["How soon could Zayd write to the Jews for him ﷺ?", "After a year", "After Badr", "After Khaybar"],
+    extreme: ["Siyar 2/429: ma mada li nisf shahr hatta hadhaqtuh: how long?", "A full month", "Seventeen days", "Two months"]
+  },
+  "What did Zayd do when the Jews wrote to the Prophet ﷺ?": {
+    answer: "He read their letters to him",
+    harder: ["Tirmidhi 2715: when they wrote to him ﷺ, Zayd did what?", "He burned them", "He sent them back", "He kept them hidden"],
+    expert: ["Letters from the Jews to him ﷺ were handled how?", "Read by a Jew", "Left unopened", "Read by Umar"],
+    superHard: ["Zayd's job when Jewish letters came to him ﷺ?", "To answer them alone", "To copy them for the market", "To carry them to Makkah"],
+    extreme: ["Zayd's task with letters the Jews sent him ﷺ?", "He hid them from him", "He gave them to Bilal", "He threw them away"]
+  },
+  "In how many days did Zayd learn Syriac?": {
+    answer: "Seventeen",
+    harder: ["Siyar 2/429: sab'ata ashara yawman: how many?", "Seven", "Forty", "Seventy"],
+    expert: ["Zayd learned as-Suryaniyyah in how many days?", "Ten", "Thirty", "Three"],
+    superHard: ["Atuhsin as-Suryaniyyah? Zayd learned it in?", "Twenty", "Fifteen", "Sixty"],
+    extreme: ["The days Zayd took for Syriac match which number?", "Twelve", "Nineteen", "Twenty-seven"]
+  },
+  "Zayd wrote the Prophet's ﷺ letters to the Jews.": {
+    answer: "True",
+    harder: "Tirmidhi 2715: Zayd would write for him ﷺ to the Jews.",
+    expert: "After half a month, Zayd wrote his ﷺ letters to the Jews.",
+    superHard: "Zayd ibn Thabit wrote and read the Prophet's ﷺ letters with the Jews.",
+    extreme: "The scribe of the Prophet's ﷺ letters to the Jews was Zayd."
+  },
+  "What did the Prophet ﷺ do when revelation came down?": {
+    answer: "He sent for Zayd to write it",
+    harder: ["Siyar 2/429: ba'atha ilayya fa-katabtuh: who?", "He sent for Bilal to call out", "He waited a week", "He told no one"],
+    expert: ["When the wahy came, whom did he ﷺ send for?", "He sent for Abu Hurayrah", "He sent for Hassan", "He sent for Anas"],
+    superHard: ["Zayd: when revelation came down to him ﷺ, he would?", "Recite it only at night", "Keep it to himself", "Wait for Jibril again"],
+    extreme: ["What happened each time revelation came, per Zayd?", "He ﷺ went to the market", "He ﷺ called the army", "He ﷺ left Madinah"]
+  },
+  "Zayd ibn Thabit's job when revelation came?": {
+    answer: "To write it down",
+    harder: ["Siyar 2/429: fa-katabtuh: Zayd's task?", "To carry water", "To guard the door", "To call the adhan"],
+    expert: ["What did Zayd do with the wahy when called?", "Sing it", "Count it", "Carry it to Makkah"],
+    superHard: ["Sent for when revelation came, Zayd did what?", "Lit the lamps", "Fetched the camels", "Swept the mosque"],
+    extreme: ["Katib al-wahy: Zayd's work with the revelation?", "Teaching archery", "Selling scrolls", "Guarding the gate"]
+  },
+  "Zayd ibn Thabit wrote down the revelation for the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/429: when revelation came he ﷺ sent for Zayd, who wrote it.",
+    expert: "Zayd was called to write each time revelation came.",
+    superHard: "The Prophet ﷺ used Zayd ibn Thabit as a scribe of the Quran.",
+    extreme: "Zayd ibn Thabit wrote the wahy when the Prophet ﷺ called him."
+  },
+  "What did Zayd ibn Thabit say about the imam after the Prophet ﷺ?": {
+    answer: "He is from the Muhajirin",
+    harder: ["Siyar 2/433: al-imam min al-Muhajirin: whose words?", "He is from the Ansar", "There should be two", "Wait a year"],
+    expert: ["Ansar speakers said: a man from us, a man from you. Zayd said?", "Choose by lot", "Ask the Bedouins", "Let Quraysh fight"],
+    superHard: ["Zayd: the Messenger ﷺ was of the Muhajirin, so the imam is?", "From Banu an-Najjar", "From Yemen", "From Ta'if"],
+    extreme: ["Zayd's answer to the two-leaders idea after the Prophet ﷺ?", "Two leaders are better", "No leader is needed", "Wait for Ali"]
+  },
+  "What did Zayd ibn Thabit call the Ansar in his speech?": {
+    answer: "His helpers",
+    harder: ["Siyar 2/433: nahnu ansaruh: what are the Ansar?", "His judges", "His rivals", "His guests"],
+    expert: ["Zayd: we were the Messenger's ﷺ helpers, and we are the imam's?", "Masters", "Partners", "Teachers"],
+    superHard: ["How did Zayd describe the Ansar's place with the imam?", "His rulers", "His enemies", "His servants only"],
+    extreme: ["Zayd's word for the Ansar beside the Muhajir imam?", "His critics", "His judges", "His heirs"]
+  },
+  "What did Abu Bakr say to the Ansar after Zayd spoke?": {
+    answer: "May Allah reward you with good",
+    harder: ["Siyar 2/433: jazakumullah khayran: who to whom?", "Leave us alone", "You are too young", "Go home now"],
+    expert: ["Abu Bakr's words after Zayd's speech?", "Be silent, Zayd", "We will fight you", "Choose your own man"],
+    superHard: ["Abu Bakr's first words to the Ansar after Zayd spoke?", "We thank Quraysh", "Go to your homes", "Choose again"],
+    extreme: ["Abu Bakr's dua for the Ansar, before keep your speaker firm?", "May Allah forgive you", "May Allah guide you", "May Allah make you rich"]
+  },
+  "Adh-Dhahabi says the chain of Zayd's words is sahih.": {
+    answer: "True",
+    harder: "Siyar 2/433: hadha isnad sahih: Zayd's words on the imam.",
+    expert: "Adh-Dhahabi grades Zayd's speech after the Prophet's ﷺ death as sahih.",
+    superHard: "The report of Zayd's speech to the Ansar has a sahih chain.",
+    extreme: "Abu Sa'id's report of Zayd's words has a sahih chain, says adh-Dhahabi."
+  },
+  "Whom did Umar leave in charge of Madinah when he went on Hajj?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Siyar 2/427: yastakhlifuhu idha hajja: whom?", "Abu Hurayrah", "Ibn Mas'ud", "Salman"],
+    expert: ["Umar's deputy over Madinah during his Hajj?", "Ubayy ibn Ka'b", "Abu Musa", "Ammar ibn Yasir"],
+    superHard: ["Umar on Hajj; who stayed in charge of Madinah?", "Mu'adh ibn Jabal", "Hudhayfah", "Abu Ubaydah"],
+    extreme: ["Who did Umar trust with Madinah when he travelled?", "Sa'd ibn Abi Waqqas", "Al-Mughirah", "Amr ibn al-As"]
+  },
+  "How often did Umar leave Zayd in charge when travelling?": {
+    answer: "On every journey",
+    harder: ["Siyar 2/434: fi kulli safar: how often?", "Only once", "Never", "Only at Hajj"],
+    expert: ["Al-Qasim: Umar made Zayd his deputy how often?", "Only in war", "Twice", "Only in Ramadan"],
+    superHard: ["When did Umar leave Zayd in his place?", "Only for Umrah", "Only in winter", "Only when ill"],
+    extreme: ["How often was Zayd Umar's stand-in when Umar left?", "Once a year", "Only in Ramadan", "Only when ill"]
+  },
+  "Which spoils did Zayd ibn Thabit divide?": {
+    answer: "The spoils of Yarmuk",
+    harder: ["Siyar 2/427: qismat al-ghana'im yawm al-Yarmuk: who?", "The spoils of Badr", "The spoils of Khaybar", "The spoils of Hunayn"],
+    expert: ["Zayd ibn Thabit was put over the spoils of which battle?", "The spoils of al-Qadisiyyah", "The spoils of Nahawand", "The spoils of Jalula"],
+    superHard: ["Which battle in Sham did Zayd divide the spoils for?", "The spoils of Mu'tah", "The spoils of Tabuk", "The spoils of Ajnadayn"],
+    extreme: ["The battle whose spoils Zayd ibn Thabit shared out?", "The spoils of al-Yamamah", "The spoils of Uhud", "The spoils of Banu Qurayzah"]
+  },
+  "What did Umar and Ubayy disagree about?": {
+    answer: "A date harvest",
+    harder: ["Siyar 2/435: jidad nakhl: what?", "A horse", "A house", "A camel"],
+    expert: ["Umar and Ubayy took which case to Zayd?", "A well", "A sword", "A field of wheat"],
+    superHard: ["Ubayy wept over a dispute with Umar about?", "A slave", "A loan of gold", "A garden wall"],
+    extreme: ["The palm-tree dispute between Ubayy and Umar was over?", "A sale of sheep", "A road", "A shop"]
+  },
+  "Whom did Ubayy choose to judge between him and Umar?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Siyar 2/435: qala Ubayy: Zayd: who judged?", "Ali", "Abu Bakr", "Ibn Abbas"],
+    expert: ["Umar: put a man between us. Ubayy named?", "Ibn Mas'ud", "Abu Musa", "Mu'adh"],
+    superHard: ["The judge Umar and Ubayy went to together?", "Abu Hurayrah", "Sa'd ibn Abi Waqqas", "Ammar"],
+    extreme: ["Which scribe of the revelation judged Umar's case?", "Ubayy himself", "Mu'awiyah", "Hanzalah"]
+  },
+  "What did Zayd suggest when Ubayy had no proof?": {
+    answer: "Excuse Umar from the oath",
+    harder: ["Siyar 2/435: fa-a'fi amir al-mu'minin min al-yamin: what?", "Give Umar the dates", "Split it in half", "Ask Abu Bakr"],
+    expert: ["Ubayy had no witness. Zayd's suggestion?", "Make Ubayy swear", "Drop the case", "Wait a year"],
+    superHard: ["Zayd's offer to Umar, out of respect, in the date case?", "Spare him the judging", "Spare him the journey", "Spare him the payment"],
+    extreme: ["Out of respect, Zayd proposed what for Umar?", "A seat of honor only", "A second judge", "A gift of dates"]
+  },
+  "Umar asked Zayd to spare him the oath.": {
+    answer: "False",
+    harder: "Siyar 2/435: Umar told Zayd to excuse the Commander of the Believers from the oath.",
+    expert: "Umar accepted Zayd's offer to free him from the oath.",
+    superHard: "Umar was pleased to skip the oath as Commander of the Believers.",
+    extreme: "Umar said a ruler need not take an oath before a judge."
+  },
+  "What did Umar appoint Zayd ibn Thabit as?": {
+    answer: "A judge, with a salary",
+    harder: ["Siyar 2/435: ala al-qada' wa farada lahu rizqan: what?", "A general", "A market keeper", "A governor of Yemen"],
+    expert: ["Nafi': Umar made Zayd what?", "A tax collector", "A caller to prayer", "A guard"],
+    superHard: ["Umar gave Zayd a salary for which work?", "For leading armies", "For copying books", "For guarding the treasury"],
+    extreme: ["Zayd's office under Umar, says Nafi'?", "Governor of Sham", "Leader of Hajj", "Head of the market"]
+  },
+  "Where did Umar keep Zayd ibn Thabit to give fatwa?": {
+    answer: "In Madinah",
+    harder: ["Siyar 2/434: habasa Zayd bil-Madinah: where?", "In Kufa", "In Sham", "In Basra"],
+    expert: ["Umar spread the scholars out but kept Zayd where?", "In Makkah", "In Egypt", "In Yemen"],
+    superHard: ["Ibn Umar: Zayd gave fatwa to the people of?", "Ta'if", "Bahrain", "Khaybar"],
+    extreme: ["Which city kept Zayd while others went to the lands?", "Jerusalem", "Damascus", "Hims"]
+  },
+  "What did Ibn Umar call Zayd on the day he died?": {
+    answer: "The scholar of the people in Umar's time",
+    harder: ["Siyar 2/434: alim an-nas fi khilafat Umar: who said it?", "The poet of the Ansar", "The richest man", "The best rider"],
+    expert: ["Salim's father's words when Zayd ibn Thabit died?", "The last of the Badris", "The bravest Ansari", "The oldest Companion"],
+    superHard: ["Ibn Umar described Zayd as what under Umar?", "Umar's treasurer", "Umar's doorkeeper", "Umar's general"],
+    extreme: ["How did Ibn Umar praise Zayd at his death?", "The best archer", "The best swimmer", "The best trader"]
+  },
+  "In what did Umar and Uthman put no one before Zayd?": {
+    answer: "Inheritance, fatwa, reading and judging",
+    harder: ["Siyar 2/434: al-fara'id wal-fatwa wal-qira'ah wal-qada': whose?", "War and horses", "Trade and markets", "Poetry and speeches"],
+    expert: ["Sulayman ibn Yasar: Umar and Uthman preferred Zayd in?", "Leading armies", "Collecting zakah", "Building mosques"],
+    superHard: ["Zayd came first with Umar and Uthman in which fields?", "Medicine and stars", "Riding and archery", "Farming and trade"],
+    extreme: ["Four things Zayd led in, per Sulayman ibn Yasar?", "Hunting, riding, poetry, trade", "Adhan, khutbah, war, Hajj", "Wealth, lineage, horses, land"]
+  },
+  "Ash-Sha'bi counted Zayd among the four judges.": {
+    answer: "True",
+    harder: "Siyar 2/434: al-qudah arba'ah: Umar, Ali, Zayd and Ibn Mas'ud.",
+    expert: "Zayd ibn Thabit is one of the four judges named by ash-Sha'bi.",
+    superHard: "Ash-Sha'bi listed Umar, Ali, Zayd and Ibn Mas'ud as the judges.",
+    extreme: "Zayd was a judge alongside Umar, Ali and Ibn Mas'ud, says ash-Sha'bi."
+  },
+  "In which word did Ali's and Zayd's readings differ?": {
+    answer: "At-Tabut",
+    harder: ["Siyar 2/441: fa-ma ikhtalafa illa fit-tabut: which word?", "Ar-Rahman", "Al-Kawthar", "As-Samad"],
+    expert: ["As-Sulami: Ali and Zayd read alike except one word?", "Al-Fil", "Al-Falaq", "Al-Asr"],
+    superHard: ["The single word Zayd and Ali read differently?", "Al-Kursi", "As-Sirat", "Al-Mizan"],
+    extreme: ["Zayd's ha against Ali's ta: which word?", "Al-Jannah", "As-Salah", "Az-Zakah"]
+  },
+  "With which letter did Zayd ibn Thabit end at-Tabut?": {
+    answer: "Ha",
+    harder: ["Siyar 2/441: Zayd yaqra'u bil-ha': which letter?", "Mim", "Nun", "Lam"],
+    expert: ["Ali read at-Tabut with ta; Zayd with?", "Ba", "Sin", "Dal"],
+    superHard: ["Zayd's ending for at-Tabut, unlike Ali?", "Ya", "Kaf", "Ra"],
+    extreme: ["Which letter marks Zayd's reading of at-Tabut?", "Alif", "Fa", "Qaf"]
+  },
+  "Who took Ali's reading to compare with Zayd's?": {
+    answer: "Abu Abd ar-Rahman as-Sulami",
+    harder: ["Siyar 2/441: kuntu ajma'u huruf Ali: who said it?", "Abu Hurayrah", "Anas ibn Malik", "Sa'id ibn al-Musayyib"],
+    expert: ["The reciter of Kufa who never went against Ali's reading?", "Alqamah", "Masruq", "Al-Aswad"],
+    superHard: ["Who met Zayd at the seasons with Ali's letters?", "Ibn Sirin", "Kharijah", "Ata ibn Yasar"],
+    extreme: ["Ali's student who brought his reading to Zayd?", "Abu Wa'il", "Zirr ibn Hubaysh", "Ash-Sha'bi"]
+  },
+  "Abu Bakr relied on Zayd ibn Thabit to write the Quran in pages.": {
+    answer: "True",
+    harder: "Siyar 2/441: as-Siddiq relied on Zayd to write the Quran in suhuf.",
+    expert: "Adh-Dhahabi counts Abu Bakr's trust in Zayd for the Quran among his honors.",
+    superHard: "Zayd wrote the Quran in pages for Abu Bakr.",
+    extreme: "Abu Bakr's pages of the Quran were written by Zayd ibn Thabit."
+  },
+  "In which two things did Zayd ibn Thabit surpass the people?": {
+    answer: "Inheritance and the Quran",
+    harder: ["Siyar 2/432: al-fara'id wal-Qur'an: whose two?", "Poetry and trade", "Riding and archery", "Medicine and stars"],
+    expert: ["Ash-Sha'bi: Zayd beat everyone in which two?", "Speeches and war", "Building and farming", "Lineage and poetry"],
+    superHard: ["Zayd's two fields above all, per ash-Sha'bi?", "Hadith and history", "Arabic and Persian", "Judging and war"],
+    extreme: ["What two did Zayd lead the people in?", "Fasting and Hajj", "Trade and travel", "Swimming and riding"]
+  },
+  "Who was best in inheritance, the Prophet ﷺ said, per Anas in Siyar?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Siyar 2/431: afradu ummati: who?", "Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Abu Ubaydah"],
+    expert: ["Afradu ummati, said he ﷺ, about whom?", "Ali", "Ibn Mas'ud", "Abu Bakr"],
+    superHard: ["Best in the shares of inheritance, in his ﷺ words?", "Ibn Abbas", "Umar", "Abu Hurayrah"],
+    extreme: ["Whose knowledge of fara'id did he ﷺ praise most?", "Abu Musa", "Uthman", "Anas"]
+  },
+  "What does az-Zuhri say saved the rules of inheritance?": {
+    answer: "Zayd ibn Thabit wrote them down",
+    harder: ["Siyar 2/436: lawla anna Zayd kataba al-fara'id: what?", "A poem about them", "A judge in Egypt", "Nothing saved them"],
+    expert: ["Az-Zuhri: why did inheritance not vanish?", "Umar's khutbah", "A book from Sham", "The caliph's order"],
+    superHard: ["The fara'id stayed with the people because?", "Umar memorized them", "Ali taught them in Kufa", "They were in poems"],
+    extreme: ["Az-Zuhri credits which act of Zayd for inheritance?", "His teaching in Kufa", "His travels", "His sermon at Badr"]
+  },
+  "Malik: who was the imam of the people after Umar?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Siyar 2/436: imam an-nas indana ba'da Umar: who?", "Abu Hurayrah", "Anas ibn Malik", "Sa'd ibn Abi Waqqas"],
+    expert: ["Malik: the imam between Umar and Ibn Umar?", "Ali", "Ubayy", "Anas"],
+    superHard: ["Madinah's imam after Umar, in Malik's words?", "Ibn Abbas", "Jabir", "Abu Sa'id"],
+    extreme: ["Malik named whom as imam before Ibn Umar?", "Sa'id ibn al-Musayyib", "Nafi'", "Abu Sa'id"]
+  },
+  "Al-Ijli says the people follow Zayd's reading.": {
+    answer: "True",
+    harder: "Siyar 2/436: an-nas ala qira'at Zayd wa ala fard Zayd.",
+    expert: "Al-Ijli: people read as Zayd read and divide as Zayd divided.",
+    superHard: "Zayd's reading and inheritance rulings are what people follow.",
+    extreme: "Al-Ijli says Zayd's reading is the one people follow."
+  },
+  "What did Ibn Abbas hold for Zayd ibn Thabit?": {
+    answer: "His stirrup",
+    harder: ["Siyar 2/437: fa-akhadha lahu bi-rikabih: what?", "His sword", "His sandals", "His water jar"],
+    expert: ["Ibn Abbas honored Zayd by holding his?", "Cloak", "Staff", "Book"],
+    superHard: ["What part of Zayd's riding gear did Ibn Abbas hold?", "The saddle", "The reins only", "The whip"],
+    extreme: ["The cousin of the Prophet ﷺ took hold of Zayd's?", "Hand", "Turban", "Shoe"]
+  },
+  "What did Zayd say when Ibn Abbas held his stirrup?": {
+    answer: "Step aside, O cousin of the Messenger ﷺ",
+    harder: ["Siyar 2/437: tanahha ya ibn amm rasulillah ﷺ: who said it?", "Hold it tighter", "Get on with me", "Thank you, my son"],
+    expert: ["Zayd's words to Ibn Abbas at the stirrup?", "Go ahead of me", "Bring my horse", "Ride behind me"],
+    superHard: ["Zayd tried to stop Ibn Abbas, saying?", "You are too young", "Ask your father", "Pay me first"],
+    extreme: ["How did Zayd address Ibn Abbas at the stirrup?", "O son of Umar", "O student of Ubayy", "O man of Makkah"]
+  },
+  "Why did Ibn Abbas hold Zayd's stirrup?": {
+    answer: "That is how we treat our scholars",
+    harder: ["Siyar 2/437: hakadha naf'alu bi-ulama'ina: why?", "Zayd was ill", "He was paid to", "Zayd was blind"],
+    expert: ["Ibn Abbas's reason for honoring Zayd?", "He was his servant", "Zayd asked him", "Umar ordered it"],
+    superHard: ["Ibn Abbas's answer when Zayd told him to step aside?", "I want a ride", "You are my father", "It is my turn"],
+    extreme: ["What lesson does the stirrup story teach?", "Riding is hard", "Old men need help", "Horses are precious"]
+  },
+  "Ibn Abbas called Zayd one of those firm in knowledge.": {
+    answer: "True",
+    harder: "Siyar 2/437: min ar-rasikhin fil-ilm: Ibn Abbas on Zayd.",
+    expert: "Ibn Abbas said Zayd was among those firmly grounded in knowledge.",
+    superHard: "Masruq also found Zayd firm in knowledge in Madinah.",
+    extreme: "Ibn Abbas: the Companions knew Zayd was grounded in knowledge."
+  },
+  "What did Zayd ibn Thabit first ask when given a question?": {
+    answer: "Has this happened?",
+    harder: ["Siyar 2/438: akana hadha?: what did Zayd ask?", "Who sent you?", "Can you pay?", "Are you from Makkah?"],
+    expert: ["Zayd's first reply to a question on a matter?", "What is your name?", "Where is your proof?", "Did Umar ask it?"],
+    superHard: ["Before giving a ruling, Zayd checked?", "The time of day", "The man's tribe", "The weather"],
+    extreme: ["Musa ibn Ali's father: Zayd would ask: by Allah, ____?", "Are you sure?", "Is it written?", "Is it old?"]
+  },
+  "What did Zayd say if the matter had not happened?": {
+    answer: "Leave it until it happens",
+    harder: ["Siyar 2/438: fa-dharuhu hatta yakun: what?", "Write it down for later", "Go ask Umar", "Come back tomorrow"],
+    expert: ["Zayd's answer to a question about something not yet real?", "Guess it", "Ask the Jews", "Vote on it"],
+    superHard: ["How did Zayd treat made-up questions?", "He wrote books on them", "He answered at length", "He got angry"],
+    extreme: ["If it has not happened, Zayd said?", "Ask Ibn Abbas", "Pray on it", "Pay a fine"]
+  },
+  "If the matter had happened, what did Zayd do?": {
+    answer: "He answered with what he knew",
+    harder: ["Siyar 2/438: haddatha fihi bil-ladhi ya'lam: what?", "He stayed silent", "He sent them away", "He asked for a fee"],
+    expert: ["When told yes, it happened, Zayd did what?", "He asked for witnesses only", "He waited a month", "He sent it to Umar"],
+    superHard: ["Zayd spoke on real matters with what?", "With guesses", "With poetry", "With stories"],
+    extreme: ["Zayd's rule for real cases: speak with?", "What others say", "What pleases them", "What is easiest"]
+  },
+  "How many sons of Sirin were brought to Zayd ibn Thabit?": {
+    answer: "Seven",
+    harder: ["Siyar 2/438: walad Sirin sab'ah: how many?", "Two", "Four", "Ten"],
+    expert: ["Ibn Sirin and his brothers before Zayd numbered?", "Five", "Three", "Nine"],
+    superHard: ["How many brothers did Abu al-Walid bring to Zayd?", "Six", "Eight", "Twelve"],
+    extreme: ["The sons of Sirin on Hajj, met with Zayd, were?", "Eleven", "Twenty", "Fourteen"]
+  },
+  "How did Zayd ibn Thabit group the sons of Sirin?": {
+    answer: "By their mothers",
+    harder: ["Siyar 2/438: ha'ula'i li-umm: how did he group?", "By their ages", "By their height", "By their names"],
+    expert: ["Zayd sorted the sons of Sirin by what?", "By their trades", "By their voices", "By their clothes"],
+    superHard: ["These two from one mother: how was Zayd grouping them?", "By their ranks", "By their teachers", "By their towns"],
+    extreme: ["Looking at the seven, how did Zayd split them?", "By their fathers", "By their tribes", "By their birthdays"]
+  },
+  "Did Zayd ibn Thabit make a mistake about the sons of Sirin?": {
+    answer: "No, he was right",
+    harder: ["Siyar 2/439: fa-ma akhta': was Zayd wrong?", "Yes, about all", "Yes, about two", "He would not guess"],
+    expert: ["Ibn Sirin on Zayd's guess about the mothers?", "He was half right", "He got one wrong", "He asked for help"],
+    superHard: ["Muhammad, Ma'bad and Yahya were of one mother. Zayd?", "Missed it", "Said they were three mothers", "Refused"],
+    extreme: ["Zayd's grouping of the seven brothers turned out?", "Wrong", "Unknown", "Partly wrong"]
+  },
+  "How was Zayd ibn Thabit with his family?": {
+    answer: "Among the most cheerful of people",
+    harder: ["Siyar 2/439: min afkah an-nas fi ahlih: who?", "Very harsh", "Always silent", "Never at home"],
+    expert: ["Thabit ibn Ubayd: at home, Zayd was?", "Very strict", "Very sad", "Very quiet"],
+    superHard: ["How did Zayd's family find him?", "Cold", "Angry", "Distant"],
+    extreme: ["Zayd's manner at home, unlike with people?", "Stern", "Grim", "Silent"]
+  },
+  "How was Zayd ibn Thabit with other people?": {
+    answer: "Very serious",
+    harder: ["Siyar 2/439: wa azmatuhu ind al-qawm: how?", "Always joking", "Rude", "Shy to speak"],
+    expert: ["Cheerful at home, Zayd with others was?", "Playful", "Loud", "Careless"],
+    superHard: ["Thabit ibn Ubayd: Zayd among people was the most?", "Talkative", "Joking", "Lazy"],
+    extreme: ["Zayd's manner in public?", "Laughing", "Teasing", "Boastful"]
+  },
+  "Why did Zayd go into a house when people were leaving Jumu'ah?": {
+    answer: "Shyness before people and Allah",
+    harder: ["Siyar 2/439: man la yastahyi min an-nas: why?", "He was tired", "It began to rain", "He forgot something"],
+    expert: ["Late for Jumu'ah, Zayd hid in a house because?", "He was hungry", "He was cold", "He lost his way"],
+    superHard: ["Zayd's reason, in his words, for hiding when late?", "Fear of the crowd", "Love of quiet", "Dislike of noise"],
+    extreme: ["What lesson did Zayd give when late for Jumu'ah?", "Speed matters", "Houses are holy", "Rest is good"]
+  },
+  "What did Abu Hurayrah say when Zayd ibn Thabit died?": {
+    answer: "The scholar of the Ummah has died",
+    harder: ["Siyar 2/439: mata hibr al-ummah: who said it?", "The poet has died", "The general has died", "The trader has died"],
+    expert: ["Abu Hurayrah's words, hibr al-ummah, at Zayd's death?", "The imam of Quraysh has died", "The best rider has died", "The last Badri has died"],
+    superHard: ["Abu Hurayrah's title for Zayd at his death?", "The rider of Madinah", "The judge of Kufa", "The last Badri"],
+    extreme: ["How did Abu Hurayrah mourn Zayd?", "The voice of Madinah is gone", "The sword of Islam is gone", "The trader is gone"]
+  },
+  "Whom did Abu Hurayrah hope would follow Zayd in knowledge?": {
+    answer: "Ibn Abbas",
+    harder: ["Siyar 2/439: fi Ibn Abbas minhu khalafan: whom?", "Ibn az-Zubayr", "Marwan", "Abu Sa'id"],
+    expert: ["Abu Hurayrah: perhaps Allah makes a successor to Zayd in?", "Ibn Umar", "Anas", "Jabir"],
+    superHard: ["The young scholar hoped to fill Zayd's place?", "Kharijah", "Sa'id ibn al-Musayyib", "Urwah"],
+    extreme: ["Who was Zayd's hoped-for successor, per Abu Hurayrah?", "Abu Hurayrah himself", "Ibn Mas'ud", "Ubayy"]
+  },
+  "What did Ibn Abbas say when Zayd ibn Thabit died?": {
+    answer: "Much knowledge was buried today",
+    harder: ["Siyar 2/440: dufina al-yawm ilm kathir: who said it?", "Now I am the leader", "Let us leave Madinah", "Nothing at all"],
+    expert: ["Ibn Abbas in the shade, after Zayd's burial, said?", "Madinah is empty", "Let us pray", "The rain is coming"],
+    superHard: ["Ibn Abbas's words at Zayd's death?", "A poet died", "A rich man died", "A soldier died"],
+    extreme: ["Ammar ibn Abi Ammar heard Ibn Abbas say?", "Zayd was wrong often", "We will forget him", "Zayd left no students"]
+  },
+  "Ibn Abbas said: this is how the scholars go.": {
+    answer: "True",
+    harder: "Siyar 2/440: hakadha dhahab al-ulama': Ibn Abbas on Zayd's death.",
+    expert: "At Zayd's death Ibn Abbas spoke of how scholars leave.",
+    superHard: "Ibn Abbas taught that knowledge goes when scholars die.",
+    extreme: "Sitting in the shade after Zayd died, Ibn Abbas spoke of scholars passing."
+  },
+  // Abu Ayyub al-Ansari. His life in order: Siyar A'lam an-Nubala 2/402-413 and the hadith.
+  // Abu Ayyub al-Ansari. His life in order: Siyar A'lam an-Nubala 2/402-413 and the hadith.
+  "What was Abu Ayyub al-Ansari's own name?": {
+    answer: "Khalid ibn Zayd",
+    harder: ["Siyar 2/402: ismuhu Khalid ibn Zayd ibn Kulayb: whose name?", "Sa'd ibn Mu'adh", "Zayd ibn Thabit", "Ka'b ibn Malik"],
+    expert: ["The host of the Prophet ﷺ in Madinah was named?", "Sa'd ibn Ubadah", "Usayd ibn Hudayr", "Khalid ibn al-Walid"],
+    superHard: ["Abu Ayyub's name, son of Zayd ibn Kulayb?", "Khalid ibn Sa'id", "Zayd ibn Arqam", "Ubayy ibn Ka'b"],
+    extreme: ["Ibn Kulayb ibn Tha'labah of Banu an-Najjar was?", "Mu'adh ibn Afra", "Abu Talhah Zayd", "As'ad ibn Zurarah"]
+  },
+  "Which clan of the Ansar was Abu Ayyub from?": {
+    answer: "Banu an-Najjar",
+    harder: ["Siyar 2/402: an-Najjari: Abu Ayyub's clan?", "Banu Abd al-Ashhal", "Banu Salimah", "Banu Sa'idah"],
+    expert: ["The Prophet ﷺ stayed among which clan, at Abu Ayyub's?", "Banu Amr ibn Awf", "Banu Zafar", "Banu Harithah"],
+    superHard: ["Abu Ayyub and Ubayy shared which clan?", "Banu Bayadah", "Banu Zurayq", "Banu Wa'il"],
+    extreme: ["Khalid ibn Zayd, of Malik ibn an-Najjar, was of?", "Banu Hashim", "Banu Taym", "Banu Adi"]
+  },
+  "Until when did the Prophet ﷺ stay with Abu Ayyub?": {
+    answer: "Until Sawdah's room and the mosque were built",
+    harder: ["Siyar 2/402: ila an buniyat hujrat Sawdah: until when?", "For one night only", "Until the Battle of Uhud", "Until the conquest of Makkah"],
+    expert: ["How long did Abu Ayyub's house host him ﷺ?", "Until Ramadan", "Until Badr", "For three days"],
+    superHard: ["What ended the Prophet's ﷺ stay at Abu Ayyub's?", "The hijrah to Ta'if", "A fire in the house", "The Battle of the Trench"],
+    extreme: ["He ﷺ left Abu Ayyub's house once what was ready?", "His tent at Quba", "A house in Makkah", "A fort at Khaybar"]
+  },
+  "Adh-Dhahabi counts Abu Ayyub among the people of Badr.": {
+    answer: "True",
+    harder: "Siyar 2/402: al-Badri: Abu Ayyub al-Ansari.",
+    expert: "Abu Ayyub, Khalid ibn Zayd, fought at Badr.",
+    superHard: "Urwah and others list Abu Ayyub among the men of Badr.",
+    extreme: "Abu Ayyub, the Prophet's ﷺ host, was a Badri."
+  },
+  "How did the Ansar choose who would house the Prophet ﷺ?": {
+    answer: "They drew lots",
+    harder: ["Siyar 2/407: aqra'at al-Ansar: how did they choose?", "They held a race", "They chose the richest", "The oldest was chosen"],
+    expert: ["Abu Ayyub won the right to host him ﷺ how?", "By paying gold", "By a duel", "By a vote"],
+    superHard: ["Every Ansari wanted him ﷺ; so they?", "Asked Abu Bakr to choose", "Waited a month", "Built a new house"],
+    extreme: ["The way the Ansar settled who hosts him ﷺ?", "They wrestled", "They asked a poet", "They wrote names on walls"]
+  },
+  "Who won the lot to house the Prophet ﷺ?": {
+    answer: "Abu Ayyub",
+    harder: ["Siyar 2/407: fa-qara'ahum: whose lot came out?", "Sa'd ibn Ubadah", "Abu Talhah", "Usayd ibn Hudayr"],
+    expert: ["Which Ansari won the draw for his ﷺ stay?", "As'ad ibn Zurarah", "Sa'd ibn Mu'adh", "Ubayy ibn Ka'b"],
+    superHard: ["Khalid ibn Zayd won which honor by lot?", "Hosting Abu Bakr", "Carrying the flag", "Leading the prayer"],
+    extreme: ["The winner of the Ansar's lot to host him ﷺ?", "Mu'adh ibn Jabal", "Zayd ibn Thabit", "Anas ibn Malik"]
+  },
+  "What happened to food gifts given to the Prophet ﷺ?": {
+    answer: "Some went to Abu Ayyub",
+    harder: ["Siyar 2/407: uhdiya li-Abi Ayyub: what?", "They were sold", "They were thrown away", "They went to Makkah"],
+    expert: ["Gifts of food for him ﷺ were shared with whom?", "With Quraysh", "With the Jews", "With no one"],
+    superHard: ["When food came to him ﷺ, Abu Ayyub got?", "Nothing", "A bill", "Only the bones"],
+    extreme: ["Abu Ayyub's share of food sent to him ﷺ?", "None at all", "Only water", "Only bread crusts"]
+  },
+  "Why did he ﷺ not eat from the bowl with onion?": {
+    answer: "What came to him did not come to them",
+    harder: ["Siyar 2/407: yaghshani ma la yaghshakum: why?", "He was fasting", "It was cold", "It was not cooked"],
+    expert: ["The onion bowl at Abu Ayyub's: his ﷺ reason?", "Onion is haram", "He disliked the cook", "It was too much"],
+    superHard: ["His ﷺ words when he left the onion?", "I am full", "Give it to Bilal", "Throw it away"],
+    extreme: ["Why was the onion left by him ﷺ, not forbidden?", "It was for guests", "It was old", "It was too spicy"]
+  },
+  "What did Abu Ayyub and Umm Ayyub use to soak up the water?": {
+    answer: "Their own blanket",
+    harder: ["Siyar 2/406: bi-qatifah lana: with what?", "A bucket", "Sand", "A bowl"],
+    expert: ["Umm Ayyub and her husband chased the water with?", "Their cloaks", "A broom", "Straw"],
+    superHard: ["Water spilled above him ﷺ; they used?", "A sponge", "Dates", "Ashes"],
+    extreme: ["Their one qatifah was used for what?", "To cover him ﷺ", "To sit on", "To sell"]
+  },
+  "Why did Abu Ayyub worry about the water?": {
+    answer: "The Prophet ﷺ was below them",
+    harder: ["Siyar 2/406: la yanbaghi an nakuna fawqak: why?", "It was zamzam water", "It was all they had to drink", "The roof would fall"],
+    expert: ["The spilled water troubled Abu Ayyub because?", "Guests were coming", "It was cold", "The floor was new"],
+    superHard: ["Abu Ayyub's fear about the upper room?", "Thieves were near", "The jar was costly", "Umm Ayyub was ill"],
+    extreme: ["Why move him ﷺ upstairs, said Abu Ayyub?", "For more light", "For more air", "For a better view"]
+  },
+  "What did the Prophet ﷺ do after Abu Ayyub asked?": {
+    answer: "He moved to the upper room",
+    harder: ["Siyar 2/406: fa-amara bi-mata'ih fa-nuqil: what?", "He left the house", "He stayed below", "He built a new house"],
+    expert: ["His ﷺ answer to: it is not right we are above you?", "He went to Quba", "He refused", "He moved to a tent"],
+    superHard: ["Where did he ﷺ go in Abu Ayyub's house?", "To the cellar", "To the roof garden", "To the stable"],
+    extreme: ["After the water, his ﷺ belongings went?", "To the mosque", "To Sa'd's house", "To Makkah"]
+  },
+  "The Prophet ﷺ had many belongings when he moved.": {
+    answer: "False",
+    harder: "Siyar 2/406: wa mata'uhu kathir: he ﷺ had much.",
+    expert: "Moving his ﷺ things upstairs took many men.",
+    superHard: "The Prophet ﷺ owned a great deal at Abu Ayyub's house.",
+    extreme: "His ﷺ goods at Abu Ayyub's filled the room."
+  },
+  "Whom did the Prophet ﷺ make Abu Ayyub's brother?": {
+    answer: "Mus'ab ibn Umayr",
+    harder: ["Siyar 2/405: akha bayna Abi Ayyub wa ____: who?", "Ammar ibn Yasir", "Bilal", "Salman"],
+    expert: ["Abu Ayyub's brother from the Muhajirin?", "Abu Ubaydah", "Sa'id ibn Zayd", "Khabbab"],
+    superHard: ["The Makkan teacher paired with Abu Ayyub?", "Abdullah ibn Jahsh", "Uthman ibn Maz'un", "Zayd ibn Harithah"],
+    extreme: ["Ibn Ishaq: Abu Ayyub's Muhajir brother?", "Hamzah", "Ja'far", "Talhah"]
+  },
+  "Which Aqabah pledge was Abu Ayyub at?": {
+    answer: "The second",
+    harder: ["Siyar 2/405: al-Aqabah ath-thaniyah: which?", "The first", "Neither", "Only the third"],
+    expert: ["Ibn Ishaq: Abu Ayyub pledged at which Aqabah?", "The fourth", "The Ridwan pledge", "None of them"],
+    superHard: ["The big Aqabah of seventy men had Abu Ayyub at?", "The Aqabah of Ta'if", "Only the women's", "The pledge at Badr"],
+    extreme: ["Abu Ayyub's pledge before the hijrah was?", "At Hudaybiyah", "At Hunayn", "At Tabuk"]
+  },
+  "How many of the battles was Abu Ayyub present at?": {
+    answer: "All of them",
+    harder: ["Siyar 2/405: al-mashahid kullaha: how many?", "Only Badr", "Only two", "None"],
+    expert: ["Abu Ayyub's record of battles with him ﷺ?", "Only Uhud", "Half of them", "Only the last"],
+    superHard: ["Which battles did Abu Ayyub miss with him ﷺ?", "Uhud and Khandaq", "Badr only", "Most of them"],
+    extreme: ["Badr, Uhud and the rest: Abu Ayyub was at?", "Only Khaybar", "Only Tabuk", "Only Badr and Uhud"]
+  },
+  "How often did Abu Ayyub stay behind from an expedition after Badr?": {
+    answer: "Only one year",
+    harder: ["Siyar 2/404: lam yatakhallaf illa aman: how often?", "Every other year", "Often", "Never at all"],
+    expert: ["Ibn Sirin: how many years did Abu Ayyub sit out?", "Two years", "Ten years", "Five years"],
+    superHard: ["After Badr, Abu Ayyub missed how many campaigns?", "Most of them", "Three", "All in winter"],
+    extreme: ["Abu Ayyub sat out only when a young man led. How often?", "Every year", "Only in Ramadan", "Only when ill"]
+  },
+  "Which ayah did Abu Ayyub live by?": {
+    answer: "Go forth, light or heavy",
+    harder: ["Siyar 2/405: infiru khifafan wa thiqalan: which ayah?", "Ayat al-Kursi", "The ayah of debt", "Al-Fatihah"],
+    expert: ["At-Tawbah 9:41 for Abu Ayyub said?", "Sit with the weak", "Rest in old age", "Stay in Madinah"],
+    superHard: ["Why did old Abu Ayyub keep going out? Which ayah?", "The ayah of fasting", "The ayah of wudu", "The ayah of Hajj"],
+    extreme: ["Abu Ayyub's proof for always marching?", "The ayah of the cave", "The ayah of light", "The ayah of the throne"]
+  },
+  "What did Abu Ayyub say he always found himself?": {
+    answer: "Light or heavy",
+    harder: ["Siyar 2/405: la ajiduni illa khafifan aw thaqilan: what?", "Too old", "Too busy", "Too weak"],
+    expert: ["Abu Ayyub: I find myself only?", "Tired", "Sick", "Excused"],
+    superHard: ["Abu Ayyub's answer to staying home in old age?", "Excused by age", "Too far", "Too poor"],
+    extreme: ["Abu Ayyub never found himself what, so he went?", "Neither light nor heavy", "Light only", "Heavy only"]
+  },
+  "Abu Ayyub regretted the year he stayed behind.": {
+    answer: "True",
+    harder: "Siyar 2/404: ja'ala yatalahhaf: Abu Ayyub regretted sitting out.",
+    expert: "Abu Ayyub grieved over the one campaign he missed.",
+    superHard: "Missing one expedition caused Abu Ayyub sorrow.",
+    extreme: "Ibn Sirin says Abu Ayyub kept regretting the year he sat out."
+  },
+  "Where did the joker's ship meet Abu Ayyub's?": {
+    answer: "At sea",
+    harder: ["Siyar 2/409: fil-bahr: where?", "In a desert", "In a market", "In Makkah"],
+    expert: ["Abu Ayyub's ship and theirs joined where?", "On a river", "At a well", "In a port only"],
+    superHard: ["The joker story took place where?", "In Basra", "In Kufa", "In Madinah"],
+    extreme: ["Abd ar-Rahman ibn Ziyad's father met Abu Ayyub?", "In Damascus", "On Hajj", "At Badr"]
+  },
+  "What made the cook angry?": {
+    answer: "May Allah reward you with good",
+    harder: ["Siyar 2/409: jazakallahu khayran wa birran: what?", "Bad food", "A stolen bag", "A long trip"],
+    expert: ["The joker's words that upset the cook?", "May Allah forgive you", "Peace be on you", "Thank you"],
+    superHard: ["Which dua strangely angered the cook?", "May you be blessed", "Go in peace", "Good morning"],
+    extreme: ["What did the joker keep saying to the cook?", "You cook badly", "Hurry up", "More salt"]
+  },
+  "What did Abu Ayyub tell them to do?": {
+    answer: "Turn it around for him",
+    harder: ["Siyar 2/409: iqlibuhu lah: what?", "Throw him off", "Stop speaking", "Pray for him"],
+    expert: ["Abu Ayyub's advice about the angry cook?", "Ignore him", "Pay him", "Feed him"],
+    superHard: ["How did Abu Ayyub say to handle the cook?", "Leave him alone", "Change ships", "Tell the captain"],
+    extreme: ["Abu Ayyub's playful answer to the cook's anger?", "Say nothing", "Say it louder", "Say it twice"]
+  },
+  "What did Abu Ayyub say at the end?": {
+    answer: "You never leave your joking!",
+    harder: ["Siyar 2/409: ma tada'u mizahak: what?", "Leave the ship", "Go home", "Never joke again"],
+    expert: ["Abu Ayyub laughed at the joker and said?", "You are wise", "You are cruel", "You are late"],
+    superHard: ["After: may Allah reward you with bad, Abu Ayyub?", "Got angry", "Left", "Wept"],
+    extreme: ["Abu Ayyub's words with a laugh, at sea?", "Fear Allah", "Be silent", "Ask forgiveness"]
+  },
+  "Why did Ibn Abbas honor Abu Ayyub in Basra?": {
+    answer: "He had hosted the Prophet ﷺ",
+    harder: ["Siyar 2/410: kama sana'ta bi-rasulillah ﷺ: why?", "He was his uncle", "He was rich", "He won a battle"],
+    expert: ["Ibn Abbas repaid Abu Ayyub for what?", "For a loan", "For teaching him", "For a horse"],
+    superHard: ["What had Abu Ayyub done that Ibn Abbas rewarded?", "Fought at Yarmuk", "Written the Quran", "Built a mosque"],
+    extreme: ["Ibn Abbas: I will do for you as you did for?", "For my father", "For Umar", "For Ali"]
+  },
+  "What did Ibn Abbas do with his house for Abu Ayyub?": {
+    answer: "He emptied it for him",
+    harder: ["Siyar 2/410: farragha lahu baytah: what?", "He sold it", "He locked it", "He rebuilt it"],
+    expert: ["Ibn Abbas's house when Abu Ayyub came?", "Was closed", "Was too small", "Was far away"],
+    superHard: ["How did Ibn Abbas host Abu Ayyub in Basra?", "In a tent", "In the mosque", "In the market"],
+    extreme: ["Ibn Abbas left his whole house to?", "His sons", "The poor", "The army"]
+  },
+  "How much did Abu Ayyub say he owed?": {
+    answer: "Twenty thousand",
+    harder: ["Siyar 2/410: ishrun alfan: how much?", "Two hundred", "Five thousand", "A hundred thousand"],
+    expert: ["Kam alayk? Abu Ayyub's debt was?", "Forty thousand", "Ten thousand", "Two thousand"],
+    superHard: ["Abu Ayyub's debt, which Ibn Abbas doubled?", "Thirty thousand", "Fifty thousand", "Six thousand"],
+    extreme: ["The sum Abu Ayyub owed when he came to Basra?", "Eight thousand", "Twelve thousand", "Ninety thousand"]
+  },
+  "How much did Ibn Abbas give Abu Ayyub?": {
+    answer: "Forty thousand",
+    harder: ["Siyar 2/410: arba'in alfan: how much?", "Ten thousand", "Twenty thousand", "One thousand"],
+    expert: ["Abu Ayyub owed twenty thousand; Ibn Abbas gave?", "Thirty thousand", "Sixty thousand", "Twenty-five thousand"],
+    superHard: ["Double the debt: Ibn Abbas's gift was?", "Eighty thousand", "Four thousand", "Fourteen thousand"],
+    extreme: ["Besides servants and goods, Ibn Abbas gave?", "Four hundred", "Seventy thousand", "Two thousand"]
+  },
+  "Where did Abu Ayyub ask to be laid when he died?": {
+    answer: "Under their feet, facing the enemy",
+    harder: ["Siyar 2/411: farmuni tahta aqdamikum: where?", "In Madinah", "In al-Baqi", "At sea"],
+    expert: ["Abu Ayyub, ill on campaign, asked to be buried?", "Beside the Prophet ﷺ", "In his house", "In Makkah"],
+    superHard: ["Idha saffaftum al-aduww: where should he lie?", "In a city mosque", "By the sea", "On a hill far away"],
+    extreme: ["Abu Ayyub's wish for his burial on campaign?", "Back home", "In Damascus", "In Egypt"]
+  },
+  "Which hadith did Abu Ayyub share as he was dying?": {
+    answer: "Whoever dies without shirk enters Paradise",
+    harder: ["Siyar 2/412: man mata la yushriku billahi shay'an: which?", "The best of you learn the Quran", "Smile at your brother", "Feed the hungry"],
+    expert: ["Abu Ayyub's last hadith to the army?", "Cleanliness is half of faith", "Make things easy", "Do not get angry"],
+    superHard: ["What hope did Abu Ayyub give the army?", "Martyrs never feel pain", "Armies always win", "The sea is pure"],
+    extreme: ["Abu Ayyub's final words of hope were about?", "Charity cools anger", "Patience is light", "Prayer is a cure"]
+  },
+  "Al-Asma'i: where was Abu Ayyub laid to rest?": {
+    answer: "By the wall of Constantinople",
+    harder: ["Siyar 2/412: ma'a sur al-Qustantiniyyah: where?", "In Madinah", "In Damascus", "In Egypt"],
+    expert: ["The host of the Prophet ﷺ rests where?", "In Basra", "In Kufa", "In Jerusalem"],
+    superHard: ["Al-Asma'i: Abu Ayyub's grave is near?", "Rome's gate", "Alexandria's port", "Antioch's wall"],
+    extreme: ["Abu Ayyub's burial place, far from Madinah?", "Beside Mount Uhud", "In al-Baqi", "At Quba"]
+  },
+  "Adh-Dhahabi calls the chain of Abu Ayyub's last hadith strong.": {
+    answer: "True",
+    harder: "Siyar 2/412: isnaduhu qawi: Abu Ayyub's last hadith.",
+    expert: "Adh-Dhahabi grades Abu Ayyub's dying hadith as having a strong chain.",
+    superHard: "The report of Abu Ayyub's final hadith is strong, says adh-Dhahabi.",
+    extreme: "Abu Ayyub's hadith on dying without shirk has a strong chain."
+  },
+  "How many hadith of Abu Ayyub are in the Musnad of Baqi?": {
+    answer: "155",
+    harder: ["Siyar 2/403: mi'ah wa khamsah wa khamsun: how many?", "15", "550", "1,550"],
+    expert: ["Musnad Baqi holds how many of Abu Ayyub's?", "105", "165", "255"],
+    superHard: ["Abu Ayyub's hadith count with Baqi ibn Makhlad?", "150", "515", "55"],
+    extreme: ["Baqi ibn Makhlad's count for Abu Ayyub?", "145", "125", "185"]
+  },
+  "How many of Abu Ayyub's hadith are in both al-Bukhari and Muslim?": {
+    answer: "Seven",
+    harder: ["Siyar 2/403: fil-Bukhari wa Muslim sab'ah: how many?", "Seventy", "One", "Twenty"],
+    expert: ["Abu Ayyub's agreed-upon hadith number?", "Three", "Nine", "Seventeen"],
+    superHard: ["Muttafaq alayh from Abu Ayyub: how many?", "Two", "Eleven", "Four"],
+    extreme: ["Both Sahihs share how many of Abu Ayyub's?", "Twelve", "Six", "Ten"]
+  },
+  "How many of Abu Ayyub's hadith are in Muslim alone?": {
+    answer: "Five",
+    harder: ["Siyar 2/403: wa fi Muslim khamsah: how many?", "Fifty", "None", "Fifteen"],
+    expert: ["Muslim, not al-Bukhari, has how many of Abu Ayyub's?", "Two", "Eight", "Twelve"],
+    superHard: ["Infarada Muslim from Abu Ayyub: how many?", "Three", "Nine", "Seven"],
+    extreme: ["Abu Ayyub's hadith found only in Muslim?", "One", "Six", "Twenty"]
+  },
+  "Sa'id ibn al-Musayyib narrated from Abu Ayyub.": {
+    answer: "True",
+    harder: "Siyar 2/403: haddatha anhu Sa'id ibn al-Musayyib: Abu Ayyub's student.",
+    expert: "Abu Ayyub's hadith reached Sa'id ibn al-Musayyib.",
+    superHard: "Jabir ibn Samurah and Sa'id ibn al-Musayyib narrated from Abu Ayyub.",
+    extreme: "Among Abu Ayyub's students was Sa'id ibn al-Musayyib."
   }
 };
