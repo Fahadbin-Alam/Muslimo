@@ -28769,5 +28769,465 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Al-Bara went back to praying the way the Prophet ﷺ prayed.",
     superHard: "Al-Bara left his own choice and followed the Prophet's ﷺ qiblah.",
     extreme: "Once he heard the answer, al-Bara returned to the Prophet's ﷺ direction."
+  },
+  // At-Tufayl ibn Amr: his life start to finish
+  // At-Tufayl ibn Amr ad-Dawsi. His life in order: Siyar A'lam an-Nubala 1/344-346.
+  "Which tribe did at-Tufayl ibn Amr lead?": {
+    answer: "Daws",
+    harder: ["Siyar 1/344: at-Tufayl ibn Amr ibn Tarif ad-...: which tribe?", "Thaqif", "Kinanah", "Hudhayl"],
+    expert: ["The tribe of Abu Hurayrah, led by at-Tufayl?", "Bajilah", "Muzaynah", "Ashja"],
+    superHard: ["Ad-Dawsi, said of at-Tufayl, names which tribe?", "Sulaym", "Asad", "Ghatafan"],
+    extreme: ["At-Tufayl was an obeyed chief of?", "Khuza'ah", "Bakr", "Kalb"]
+  },
+  "Daws is a branch of which larger tribe?": {
+    answer: "Al-Azd",
+    harder: ["Siyar 1/344: wa Daws batn min al-...: which?", "Mudar", "Rabi'ah", "Kindah"],
+    expert: ["Adh-Dhahabi places Daws within?", "Khuza'ah", "Ghassan", "Lakhm"],
+    superHard: ["The great tribe whose branch is Daws?", "Madhhij", "Tayy", "Hamdan"],
+    extreme: ["At-Tufayl's people were a clan of?", "Qays", "Thaqif", "Kinanah"]
+  },
+  "What title was at-Tufayl given?": {
+    answer: "Dhu an-Nur",
+    harder: ["Siyar 1/344: wa kana at-Tufayl yulaqqab dha ...: what?", "Dhu al-Qarnayn", "Dhu an-Nurayn", "Dhu al-Kifl"],
+    expert: ["The one with the light was at-Tufayl's?", "Sayf Allah", "Al-Faruq", "As-Siddiq"],
+    superHard: ["Ibn al-Kalbi explains which title of at-Tufayl?", "Dhu al-Bijadayn", "Dhu al-Khimar", "Dhu al-Kala"],
+    extreme: ["At-Tufayl's nickname, from the light he was given?", "Dhu al-Ghurrah", "Dhu ar-Ri'atayn", "Dhu at-Taj"]
+  },
+  "Where did at-Tufayl accept Islam?": {
+    answer: "In Makkah before the Hijrah",
+    harder: ["Siyar 1/344: aslama qabla al-hijrah bi-...: where?", "In Ta'if after the siege", "In Yemen at home", "In Madinah at Quba"],
+    expert: ["At-Tufayl became Muslim when and where?", "At Hudaybiyah", "On the day of the conquest", "At the farewell Hajj"],
+    superHard: ["Before the Hijrah, at-Tufayl accepted Islam in?", "In Abyssinia", "In Sham", "In Iraq"],
+    extreme: ["The place of at-Tufayl's Islam, says adh-Dhahabi?", "At Khaybar's fall", "At Hunayn", "In the year of delegations"]
+  },
+  "How does adh-Dhahabi describe at-Tufayl among the Arabs?": {
+    answer: "An obeyed chief",
+    harder: ["Siyar 1/344: kana sayyidan muta'an min ashraf al-Arab: what?", "A rich merchant", "A famous knight", "A known soothsayer"],
+    expert: ["At-Tufayl's rank among the nobles of the Arabs?", "A camel herder", "A hired guide", "A slave set free"],
+    superHard: ["Sayyid muta', said of at-Tufayl, means?", "A feared raider", "A silent scholar", "A lone traveller"],
+    extreme: ["Adh-Dhahabi's first words on at-Tufayl's standing?", "A tribal judge", "A war poet", "A temple keeper"]
+  },
+  "At-Tufayl asked the Prophet ﷺ for a sign to take to his people.": {
+    answer: "True",
+    harder: "Siyar 1/344: ib'ath bi ilayhim, waj'al li ayah.",
+    expert: "At-Tufayl said: send me to them and give me a sign.",
+    superHard: "Before going back to Daws, at-Tufayl asked for a sign.",
+    extreme: "At-Tufayl wanted a sign to help him call his people."
+  },
+  "What was at-Tufayl among his people before Islam?": {
+    answer: "A poet and a chief",
+    harder: ["Siyar 1/345: kuntu rajulan sha'iran, sayyidan fi qawmi: what?", "A soldier and a guard", "A farmer and a miller", "A doctor and a teacher"],
+    expert: ["Quraysh greeted at-Tufayl as what?", "A traveller and a stranger", "A boy and a student", "A slave and a servant"],
+    superHard: ["At-Tufayl's two roles in Daws before Islam?", "A smith and a builder", "A scribe and a judge", "A sailor and a trader"],
+    extreme: ["How did at-Tufayl describe himself on reaching Makkah?", "A herder and a hunter", "A priest and a reader", "A guard and a rider"]
+  },
+  "What did Quraysh say the Prophet's ﷺ speech was like?": {
+    answer: "Magic",
+    harder: ["Siyar 1/345: fa-innama hadithuhu kas-...: what?", "Wind", "A dream", "Thunder"],
+    expert: ["Quraysh warned at-Tufayl that the Prophet's ﷺ words were like?", "Medicine", "Honey", "Rain"],
+    superHard: ["The charge Quraysh made about his ﷺ speech to at-Tufayl?", "A lullaby", "A riddle", "A curse"],
+    extreme: ["Quraysh said his ﷺ words split families like?", "Fire", "A blade", "A storm"]
+  },
+  "What did at-Tufayl put in his ears?": {
+    answer: "Cotton",
+    harder: ["Siyar 1/345: fa-hashawtuha kursufan: what?", "Clay", "Cloth", "Wax"],
+    expert: ["To block the Prophet's ﷺ words, at-Tufayl used?", "Sand", "Grass", "Feathers"],
+    superHard: ["At-Tufayl went to the masjid with his ears stuffed with?", "Dates", "Wool", "Bark"],
+    extreme: ["Kursuf in at-Tufayl's story means?", "Silk", "Linen", "Leather"]
+  },
+  "What made at-Tufayl take out the cotton?": {
+    answer: "He trusted himself to judge",
+    harder: ["Siyar 1/345: fa-in kana amruhu rushdan akhadhtu minh: why?", "His father told him", "He grew curious of the crowd", "The Prophet ﷺ called him"],
+    expert: ["At-Tufayl decided to listen because?", "He was tired of the cotton", "Quraysh left the masjid", "A child led him"],
+    superHard: ["Why did at-Tufayl call stopping his ears weakness?", "He feared Quraysh", "He wanted to argue", "He was lost"],
+    extreme: ["At-Tufayl's reason for listening at last?", "He lost a bet", "He wanted poetry", "He felt ill"]
+  },
+  "What did at-Tufayl say of the words he heard?": {
+    answer: "He never heard better speech",
+    harder: ["Siyar 1/345: fa-lam asma' qattu kalaman ahsana minh: what?", "It sounded strange", "It was in another tongue", "It was whispered"],
+    expert: ["Hearing the Prophet ﷺ, at-Tufayl found the words?", "Too fast to follow", "Like the poets", "Harsh and cold"],
+    superHard: ["At-Tufayl's verdict on what he heard in the masjid?", "He could not hear it", "It was magic indeed", "It frightened him"],
+    extreme: ["Ya subhan Allah, said at-Tufayl, about?", "The crowd in the masjid", "The heat of Makkah", "The size of the Ka'bah"]
+  },
+  "At-Tufayl followed the Prophet ﷺ home and accepted Islam there.": {
+    answer: "True",
+    harder: "Siyar 1/345: fa-arada alayya al-Islam fa-aslamt.",
+    expert: "At-Tufayl went to the Prophet's ﷺ house and became Muslim.",
+    superHard: "In the Prophet's ﷺ house, Islam was presented to at-Tufayl and he accepted.",
+    extreme: "At-Tufayl asked to hear the religion at his ﷺ house and believed."
+  },
+  "What did the Prophet ﷺ ask Allah for at-Tufayl?": {
+    answer: "A sign to help him",
+    harder: ["Siyar 1/345: Allahumma ij'al lahu ayah tu'inuh: what?", "Victory over Quraysh", "A safe road", "Good rain for Daws"],
+    expert: ["The Prophet's ﷺ dua for at-Tufayl going home?", "Many camels", "A strong horse", "A new house"],
+    superHard: ["At-Tufayl asked for a sign; the Prophet ﷺ prayed for?", "A long journey", "A big feast", "A royal title"],
+    extreme: ["Before at-Tufayl left Makkah, his ﷺ dua was for?", "Wealth for Daws", "Health for his father", "An army"]
+  },
+  "Where did the light first appear on at-Tufayl?": {
+    answer: "Between his eyes",
+    harder: ["Siyar 1/345: wada'a Allah bayna ... nuran kash-shihab: where?", "On his chest", "On his palm", "On his feet"],
+    expert: ["Coming over the pass, at-Tufayl saw a light on?", "His saddlebag", "His sandal", "His shield"],
+    superHard: ["The first place of at-Tufayl's light, like a lamp?", "On his neck", "On his shoulder", "Over his tent"],
+    extreme: ["Allah placed a light like a shihab on at-Tufayl's?", "His beard", "His hair", "His back"]
+  },
+  "Why did at-Tufayl ask that the light leave his face?": {
+    answer: "Daws might think it a punishment",
+    harder: ["Siyar 1/346: akhsha an yazunnu annaha muthlah: why?", "He wanted to hide at night", "It frightened his camel", "It made him proud"],
+    expert: ["At-Tufayl feared his people would see the light as?", "A crown of kings", "A gift from Quraysh", "A sign of illness"],
+    superHard: ["Allahumma fi ghayri wajhi: why did at-Tufayl ask this?", "He could not see", "He was too tired", "He feared enemies"],
+    extreme: ["At-Tufayl did not want the light on his face because?", "It showed him to robbers", "It burned his skin", "It blinded his family"]
+  },
+  "Where did the light move to?": {
+    answer: "The tip of his whip",
+    harder: ["Siyar 1/346: fa-waqa'a fi ra's ...: where?", "The neck of his camel", "His tent pole", "His sword hilt"],
+    expert: ["Riding to Daws, at-Tufayl's light hung on?", "His staff", "His cloak", "His water skin"],
+    superHard: ["Like a hanging lamp, the light rested on?", "His bow", "His shield", "His banner"],
+    extreme: ["The light left his face and settled on?", "His sandal", "His ring", "His belt"]
+  },
+  "Who in at-Tufayl's family accepted Islam first?": {
+    answer: "His father",
+    harder: ["Siyar 1/346: fa-ataani abi ... fa-aslama: who?", "His mother", "His son Amr", "His sister"],
+    expert: ["An old man met at-Tufayl at the pass and believed: who?", "His cousin", "A servant", "A neighbour"],
+    superHard: ["Ayy bunayy, dini dinuk, said whom?", "His teacher", "His chief", "His friend"],
+    extreme: ["Who said to at-Tufayl: my son, my religion is your religion?", "His grandfather", "His brother", "His wife's father"]
+  },
+  "At-Tufayl's father answered: my religion is your religion.": {
+    answer: "True",
+    harder: "Siyar 1/346: qala: ayy bunayy, dini dinuk.",
+    expert: "At-Tufayl's old father followed him into Islam.",
+    superHard: "The first of at-Tufayl's household to believe was his father.",
+    extreme: "Hearing his son's Islam, at-Tufayl's father accepted it too."
+  },
+  "How did Daws first answer at-Tufayl's call?": {
+    answer: "They refused",
+    harder: ["Siyar 1/346: fa-abat alayya wa ta'asat: what?", "They welcomed it", "They sent gifts", "They asked Quraysh"],
+    expert: ["At-Tufayl's first call to Daws met with?", "They agreed at once", "They built a masjid", "They chose a new chief"],
+    superHard: ["Daws's first reply to Islam, as at-Tufayl tells it?", "They moved away", "They fought Quraysh", "They wrote poems"],
+    extreme: ["When at-Tufayl first called his tribe, Daws?", "They went to Madinah", "They burned their idols", "They split in two"]
+  },
+  "What did the Prophet ﷺ say when at-Tufayl complained of Daws?": {
+    answer: "O Allah, guide Daws",
+    harder: ["Siyar 1/346: Allahumma ihdi ...: what?", "O Allah, punish Daws", "Leave Daws to me", "Daws are lost"],
+    expert: ["Asked to pray against Daws, the Prophet ﷺ said?", "O Allah, scatter Daws", "Wait for Daws", "Daws will never believe"],
+    superHard: ["The dua the Prophet ﷺ made for at-Tufayl's people?", "O Allah, enrich Daws", "O Allah, humble Daws", "O Allah, move Daws"],
+    extreme: ["Instead of a curse, the Prophet ﷺ prayed?", "O Allah, defeat Daws", "O Allah, test Daws", "O Allah, silence Daws"]
+  },
+  "What did at-Tufayl do after the Prophet's ﷺ dua for Daws?": {
+    answer: "Went back and kept calling them",
+    harder: ["Siyar 1/346: fa-aqamtu bayna zahranihim ad'uhum: what?", "Joined the army at Badr", "Settled in Makkah", "Made Hijrah at once"],
+    expert: ["After the dua, at-Tufayl spent the next years?", "Trading in Sham", "Fighting at Uhud", "Living in Madinah"],
+    superHard: ["At-Tufayl answered the dua for Daws by?", "Writing to their chiefs", "Sending his son", "Waiting in Makkah"],
+    extreme: ["Where did at-Tufayl stay while the Muslims fought Badr?", "In Abyssinia", "With Quraysh", "In Ta'if"]
+  },
+  "Which battles passed at-Tufayl by while he called Daws?": {
+    answer: "Badr, Uhud and the Trench",
+    harder: ["Siyar 1/346: wa sabaqatni ...: which?", "Badr and Hunayn", "Uhud and Tabuk", "The Trench and Mu'tah"],
+    expert: ["At-Tufayl missed which three battles?", "Khaybar, Hunayn and Ta'if", "Mu'tah, Tabuk and Hunayn", "Badr, Khaybar and Tabuk"],
+    superHard: ["Busy with Daws, at-Tufayl was not at?", "Hunayn, Ta'if and Tabuk", "Uhud, Khaybar and Mu'tah", "The Trench, Hunayn and Tabuk"],
+    extreme: ["The battles at-Tufayl says went ahead without him?", "Mu'tah, Yarmuk and Badr", "Uhud, Hunayn and Ta'if", "Tabuk, Khaybar and Uhud"]
+  },
+  "How many households of Daws did at-Tufayl bring?": {
+    answer: "Eighty or ninety",
+    harder: ["Siyar 1/346: thumma qadimtu bi-thamanin aw tis'in ...: how many?", "Thirty or forty", "Sixty or seventy", "A hundred or more"],
+    expert: ["At-Tufayl came to the Prophet ﷺ with Daws households numbering?", "Twelve", "Seven", "Three hundred"],
+    superHard: ["The size of the Daws group at-Tufayl brought?", "Fifty", "Fifteen", "Forty"],
+    extreme: ["After years of calling, at-Tufayl arrived with how many homes?", "Twenty", "Seventy", "Two"]
+  },
+  "At-Tufayl called Daws to Islam only once and then left them.": {
+    answer: "False",
+    harder: "Siyar 1/346: at-Tufayl left Daws after one call.",
+    expert: "At-Tufayl gave up on Daws after their first refusal.",
+    superHard: "After the dua, at-Tufayl never returned to Daws.",
+    extreme: "At-Tufayl stayed away from Daws until the conquest of Makkah."
+  },
+  "Which idol did at-Tufayl ask to burn?": {
+    answer: "Dhu al-Kaffayn",
+    harder: ["Siyar 1/346: ib'athni ila ... sanam Amr ibn Humamah: which?", "Manat", "Wadd", "Suwa"],
+    expert: ["The idol of Daws that at-Tufayl set fire to?", "Isaf", "Na'ilah", "Yaghuth"],
+    superHard: ["After the conquest, at-Tufayl went to burn?", "Dhu ash-Shara", "Nasr", "Ya'uq"],
+    extreme: ["The idol named for two palms, burned by at-Tufayl?", "Al-Lat", "Hubal", "Al-Uzza's shrine"]
+  },
+  "Whose idol was Dhu al-Kaffayn?": {
+    answer: "Amr ibn Humamah",
+    harder: ["Siyar 1/346: Dhu al-Kaffayn, sanam ...: whose?", "Amr ibn Hisham", "Amr ibn al-As", "Amr ibn Abd Wudd"],
+    expert: ["The owner of the idol at-Tufayl burned?", "Utbah ibn Rabi'ah", "Al-Walid ibn al-Mughirah", "As ibn Wa'il"],
+    superHard: ["Dhu al-Kaffayn belonged to which man of Daws?", "Abu Lahab", "Abu Sufyan", "Safwan"],
+    extreme: ["Amr ibn ... owned Dhu al-Kaffayn: who?", "Amr ibn Luhayy", "Amr ibn Umayyah", "Amr ibn Murrah"]
+  },
+  "What did the Prophet ﷺ answer when at-Tufayl asked to burn it?": {
+    answer: "Yes, go to it",
+    harder: ["Siyar 1/346: ajal, fa-ukhruj ilayh: what?", "No, leave it", "Ask Daws first", "After Ramadan"],
+    expert: ["The Prophet's ﷺ reply to the request to burn the idol?", "Take Khalid with you", "Not this year", "Break it, do not burn it"],
+    superHard: ["Asked about Dhu al-Kaffayn, he ﷺ said?", "Let Daws decide", "Wait until Hajj", "I will go myself"],
+    extreme: ["Ajal, fa-ukhruj ilayh means?", "Go home now", "Stay with me", "Leave Daws alone"]
+  },
+  "Which son went with at-Tufayl against Musaylimah?": {
+    answer: "Amr",
+    harder: ["Siyar 1/346: wa ma'i ibni ...: who?", "Khalid", "Hisham", "Tamim"],
+    expert: ["At-Tufayl's son who was wounded at al-Yamamah?", "Malik", "Harith", "Umayr"],
+    superHard: ["The son who later fell at al-Yarmuk?", "Bishr", "Nu'man", "Qays"],
+    extreme: ["At-Tufayl rode against Musaylimah with his son?", "Ubayd", "Jabir", "Hassan"]
+  },
+  "Where was at-Tufayl martyred?": {
+    answer: "Al-Yamamah",
+    harder: ["Siyar 1/346: fa-qutila at-Tufayl yawm ...: where?", "Hunayn", "Badr", "Khaybar"],
+    expert: ["At-Tufayl fell fighting Musaylimah at?", "Tabuk", "Nahawand", "Qadisiyyah"],
+    superHard: ["At-Tufayl's place of martyrdom?", "Dumat al-Jandal", "Ajnadayn", "Fihl"],
+    extreme: ["The battle where at-Tufayl died, his son wounded?", "The Trench", "Hunayn", "Mu'tah"]
+  },
+  "At-Tufayl's son Amr was later martyred at al-Yarmuk.": {
+    answer: "True",
+    harder: "Siyar 1/346: wa juriha ibnuh, thumma qutila yawm al-Yarmuk.",
+    expert: "Wounded at al-Yamamah, Amr ibn at-Tufayl fell at al-Yarmuk.",
+    superHard: "At-Tufayl's son survived al-Yamamah and was martyred at al-Yarmuk.",
+    extreme: "Amr, son of at-Tufayl, died at al-Yarmuk after his father."
+  },
+  // Zayd ibn al-Khattab and Ukkashah ibn Mihsan: their lives start to finish
+  // Zayd ibn al-Khattab. His life in order: Siyar A'lam an-Nubala 1/298.
+  "Whose brother was Zayd ibn al-Khattab?": {
+    answer: "Umar ibn al-Khattab",
+    harder: ["Siyar 1/298: akhu amir al-mu'minin ...: who?", "Abu Ubaydah", "Sa'id ibn Zayd", "Az-Zubayr"],
+    expert: ["The Commander of the Believers who was Zayd's brother?", "Mu'awiyah", "Abu Bakr as-Siddiq", "Uthman ibn Affan"],
+    superHard: ["Zayd ibn al-Khattab's famous younger brother?", "Khalid ibn al-Walid", "Talhah", "Sa'd ibn Abi Waqqas"],
+    extreme: ["Al-Adawi, brother of a caliph: which caliph?", "Ali ibn Abi Talib", "Umar ibn Abd al-Aziz", "Abu Bakr"]
+  },
+  "Who was older, Zayd or his brother Umar?": {
+    answer: "Zayd",
+    harder: ["Siyar 1/298: wa kana asanna min Umar: who?", "Umar was older", "Born the same year", "Abdullah ibn Umar"],
+    expert: ["Of the two sons of al-Khattab, the elder was?", "Umar", "Neither, they were twins", "Sa'id"],
+    superHard: ["Umar's elder brother in Islam and in years?", "Hafsah's uncle Qudamah", "Sa'id ibn Zayd", "Uthman ibn Maz'un"],
+    extreme: ["Who came first in age and in Islam, of the two brothers?", "Umar", "Both together", "No one says"]
+  },
+  "What was Zayd ibn al-Khattab's kunya?": {
+    answer: "Abu Abd ar-Rahman",
+    harder: ["Siyar 1/298: at-taqi, Abu ... al-Qurashi: what?", "Abu Hafs", "Abu Yahya", "Abu Ishaq"],
+    expert: ["The kunya of Umar's elder brother?", "Abu Ubaydah", "Abu Bakr", "Abu Abdullah"],
+    superHard: ["Zayd ibn al-Khattab was called father of whom?", "Abu Zayd", "Abu Muhammad", "Abu Umar"],
+    extreme: ["Named for his son, Zayd's kunya was?", "Abu Hamzah", "Abu Salamah", "Abu Ayyub"]
+  },
+  "How does adh-Dhahabi describe Zayd's height?": {
+    answer: "Very tall",
+    harder: ["Siyar 1/298: wa kana asmar, tawilan jiddan: what?", "Short and stout", "Slightly short", "Very thin"],
+    expert: ["Zayd ibn al-Khattab was dark and?", "Of medium build", "Bald", "Lame"],
+    superHard: ["Adh-Dhahabi's word for Zayd's build?", "Small", "Bent", "Broad and short"],
+    extreme: ["Physically, Umar's brother Zayd was?", "Very short", "Plump", "Fair and small"]
+  },
+  "With whom did the Prophet ﷺ make Zayd a brother?": {
+    answer: "Ma'n ibn Adi",
+    harder: ["Siyar 1/298: akha baynahu wa bayna ... al-Ajlani: who?", "Uwaym ibn Sa'idah", "Asim ibn Adi", "Abbad ibn Bishr"],
+    expert: ["Zayd's Ansari brother in the brotherhood?", "Usayd ibn Hudayr", "Abu Talhah", "Sa'd ibn Mu'adh"],
+    superHard: ["The Ajlani paired with Zayd ibn al-Khattab?", "Thabit ibn Aqram", "Abu Lubabah", "Rifa'ah"],
+    extreme: ["Zayd's partner in the Prophet's ﷺ brotherhood?", "Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Abu Ayyub"]
+  },
+  "Zayd ibn al-Khattab was at Badr.": {
+    answer: "True",
+    harder: "Siyar 1/298: shahida Badran wal-mashahid.",
+    expert: "Zayd ibn al-Khattab fought at Badr and the battles after it.",
+    superHard: "Umar's brother Zayd was a man of Badr.",
+    extreme: "Adh-Dhahabi counts Zayd among those at Badr."
+  },
+  "What did Umar offer Zayd on the day of Badr?": {
+    answer: "His armour",
+    harder: ["Siyar 1/298: qala lahu Umar yawm Badr: ilbas ...: what?", "His cloak", "His shield", "His camel"],
+    expert: ["Umar wanted Zayd to put on his?", "His helmet", "His turban", "His sandals"],
+    superHard: ["At Badr, Umar's gift to protect his brother?", "His spear", "His bow", "His banner"],
+    extreme: ["Ilbas dir'i, said Umar: what?", "Take my horse", "Hold my sword", "Carry my water"]
+  },
+  "Why did Zayd refuse Umar's armour?": {
+    answer: "He wanted martyrdom as Umar did",
+    harder: ["Siyar 1/298: inni urid min ash-shahadah ma turid: why?", "He did not like iron", "He was too tall for it", "He had a better one"],
+    expert: ["Zayd's answer to Umar about the armour?", "He was too young", "He wanted to run fast", "He feared pride"],
+    superHard: ["What did Zayd want as much as Umar wanted it?", "Victory alone", "The spoils", "The banner"],
+    extreme: ["The reason both brothers left the armour?", "It was broken", "It was borrowed", "It was lost"]
+  },
+  "In the end, who wore the armour at Badr?": {
+    answer: "Neither of them",
+    harder: ["Siyar 1/298: fa-tarakaha jami'an: who wore it?", "Umar alone", "Zayd alone", "Ali"],
+    expert: ["After their talk, the armour went to?", "Hamzah", "A servant", "Bilal"],
+    superHard: ["The outcome of the brothers' armour talk?", "Zayd took it", "They took turns", "Umar gave it away"],
+    extreme: ["Taraka-ha jami'an means the armour?", "Was shared", "Was sold", "Was given to Zayd"]
+  },
+  "On which day did the brothers argue over the armour?": {
+    answer: "The day of Badr",
+    harder: ["Siyar 1/298: wa laqad qala lahu Umar yawm ...: which?", "The day of Khaybar", "The day of Tabuk", "The day of Mu'tah"],
+    expert: ["The battle where Umar offered Zayd his armour?", "Al-Yamamah", "Uhud", "Hunayn"],
+    superHard: ["Umar and Zayd both sought martyrdom at?", "The Trench", "Ta'if", "Al-Yarmuk"],
+    extreme: ["The armour exchange between Zayd and Umar came at?", "Al-Qadisiyyah", "Hudaybiyah", "Tabuk"]
+  },
+  "Zayd took Umar's armour and wore it at Badr.": {
+    answer: "False",
+    harder: "Siyar 1/298: Zayd put on Umar's armour.",
+    expert: "Zayd accepted the armour his brother offered at Badr.",
+    superHard: "At Badr, Zayd fought in Umar's armour.",
+    extreme: "Umar's armour protected Zayd at Badr."
+  },
+  "What did Zayd carry on the day of al-Yamamah?": {
+    answer: "The banner of the Muslims",
+    harder: ["Siyar 1/298: wa kanat ... al-muslimin ma'ahu yawm al-Yamamah: what?", "The keys of the camp", "The tents", "The horses"],
+    expert: ["Zayd advanced into the enemy holding?", "A torch", "A shield wall", "A drum"],
+    superHard: ["Zayd's role at al-Yamamah?", "Guarding the women", "Leading the archers", "Scouting the road"],
+    extreme: ["At al-Yamamah, Zayd kept moving forward with?", "The spoils", "Musaylimah's flag", "The supplies"]
+  },
+  "Who took the banner when Zayd fell?": {
+    answer: "Salim, freed man of Abu Hudhayfah",
+    harder: ["Siyar 1/298: fa-akhadhaha ... mawla Abi Hudhayfah: who?", "Abu Hudhayfah himself", "Al-Bara ibn Malik", "Wahshi"],
+    expert: ["After Zayd, the banner at al-Yamamah passed to?", "Abu Dujanah", "Abbad ibn Bishr", "Ma'n ibn Adi"],
+    superHard: ["The reciter who lifted the fallen banner?", "Ubayy ibn Ka'b", "Abu Musa", "Mu'adh ibn Jabal"],
+    extreme: ["The banner Zayd carried was taken next by?", "Ikrimah", "Abdullah ibn Umar", "Ammar ibn Yasir"]
+  },
+  "What did Umar say about Zayd after al-Yamamah?": {
+    answer: "He was first to Islam and martyrdom",
+    harder: ["Siyar 1/298: aslama qabli, wa ...: what?", "He was a better rider", "He knew more Quran", "He was stronger"],
+    expert: ["Umar's grief for Zayd took which words?", "He left too soon", "He should have waited", "He disobeyed me"],
+    superHard: ["Umar said Zayd beat him to two things: what?", "Wealth and fame", "Marriage and children", "Hajj and Umrah"],
+    extreme: ["Aslama qabli, wa istashhada qabli: about whom?", "He was the eldest of Quraysh", "He was Umar's teacher", "He led the army"]
+  },
+  "What brought Zayd's memory back to Umar?": {
+    answer: "The east wind",
+    harder: ["Siyar 1/298: ma habbat as-saba illa ...: what?", "The north wind", "Rain clouds", "Desert dust"],
+    expert: ["Umar found Zayd's scent whenever?", "He passed Uhud", "He read Quran", "He saw the banner"],
+    superHard: ["As-saba, which made Umar remember Zayd, is?", "The west wind", "A storm", "Morning dew"],
+    extreme: ["Umar's sign of missing his brother?", "The sound of horses", "The smell of musk", "The Friday call"]
+  },
+  "In which year was Zayd ibn al-Khattab martyred?": {
+    answer: "The year twelve",
+    harder: ["Siyar 1/298: istashhada fi Rabi al-Awwal, sanat ...: which?", "The year ten", "The year fourteen", "The year sixteen"],
+    expert: ["Zayd fell in Rabi al-Awwal of?", "The year eleven", "The year thirteen", "The year five"],
+    superHard: ["Al-Yamamah, where Zayd was martyred, came in?", "The year three", "The year twenty-three", "The year thirty"],
+    extreme: ["Zayd ibn al-Khattab's year of martyrdom?", "The year one", "The year six", "The year nineteen"]
+  },
+  "Umar grieved for his brother Zayd.": {
+    answer: "True",
+    harder: "Siyar 1/298: wa haz'ina alayhi Umar.",
+    expert: "Zayd's martyrdom brought Umar great sorrow.",
+    superHard: "Umar mourned Zayd and spoke of him often.",
+    extreme: "Umar's sadness for Zayd showed even in the east wind."
+  },
+  // Ukkashah ibn Mihsan. His life in order: Siyar A'lam an-Nubala 1/307-308, Bukhari 5811.
+  "What was Ukkashah ibn Mihsan's kunya?": {
+    answer: "Abu Mihsan",
+    harder: ["Siyar 1/307: as-sa'id ash-shahid, Abu ... al-Asadi: what?", "Abu Bishr", "Abu Umar", "Abu Salamah"],
+    expert: ["Ukkashah carried the kunya of his father's name: what?", "Abu Hasan", "Abu Laylah", "Abu Thabit"],
+    superHard: ["The fortunate martyr al-Asadi was called?", "Abu Zayd", "Abu Khalid", "Abu Ali"],
+    extreme: ["Ukkashah ibn Mihsan's kunya?", "Abu Muhammad", "Abu Hudhayfah", "Abu Musa"]
+  },
+  "Ukkashah was an ally of which tribe?": {
+    answer: "Quraysh",
+    harder: ["Siyar 1/307: halif ...: whose ally?", "Banu Hashim alone", "The Khazraj", "Ghatafan"],
+    expert: ["Al-Asadi Ukkashah was allied to?", "Kinanah", "Tamim", "Banu Sulaym"],
+    superHard: ["Ukkashah's alliance in Makkah was with?", "The Aws", "Thaqif", "Hudhayl"],
+    extreme: ["Though of Asad, Ukkashah stood with?", "Banu Bakr", "Khuza'ah", "Muzaynah"]
+  },
+  "Which expedition did the Prophet ﷺ put Ukkashah in charge of?": {
+    answer: "The expedition to al-Ghamr",
+    harder: ["Siyar 1/307: ista'malahu ala sariyyat ...: which?", "The expedition to Fadak", "The expedition to Badr al-Maw'id", "The expedition to Turabah"],
+    expert: ["Ukkashah's command, given by the Prophet ﷺ?", "The raid on Dhat as-Salasil", "The raid on Banu Mustaliq", "The march to Tabuk"],
+    superHard: ["The sariyyah led by Ukkashah went to?", "Khaybar", "Ta'if", "Hunayn"],
+    extreme: ["Al-Ghamr was the target of whose expedition?", "Zayd ibn Harithah's", "Usamah's", "Khalid's"]
+  },
+  "What happened on Ukkashah's expedition to al-Ghamr?": {
+    answer: "They met no harm",
+    harder: ["Siyar 1/307: fa-lam yalqaw kaydan: what?", "They fought hard", "They took many captives", "They were ambushed"],
+    expert: ["The result of the al-Ghamr expedition?", "They lost a man", "They found no water", "They turned back early"],
+    superHard: ["Ukkashah's men at al-Ghamr?", "Were defeated", "Were lost for days", "Made a treaty"],
+    extreme: ["Lam yalqaw kaydan means the expedition?", "Met heavy fighting", "Lost its leader", "Ran out of food"]
+  },
+  "How old was Ukkashah when the Prophet ﷺ passed away?": {
+    answer: "Forty-four",
+    harder: ["Siyar 1/307: wa Ukkashah ibn arba' wa arba'in: how old?", "Fifty-four", "Thirty-four", "Forty"],
+    expert: ["Umm Qays gave Ukkashah's age at the Prophet's ﷺ death as?", "Fifty", "Thirty-eight", "Sixty-three"],
+    superHard: ["Ukkashah's age in the year the Prophet ﷺ passed away?", "Thirty-three", "Forty-seven", "Twenty-nine"],
+    extreme: ["Per his sister, Ukkashah was how old then?", "Forty-one", "Forty-nine", "Fifty-five"]
+  },
+  "Ukkashah was one of the most handsome of men.": {
+    answer: "True",
+    harder: "Siyar 1/307: wa kana min ajmal ar-rijal.",
+    expert: "Adh-Dhahabi notes Ukkashah's great beauty.",
+    superHard: "Ukkashah ibn Mihsan was known for his good looks.",
+    extreme: "Among the men of his time, Ukkashah was one of the most handsome."
+  },
+  "How many of the ummah enter Paradise without reckoning?": {
+    answer: "Seventy thousand",
+    harder: ["Bukhari 5811: a group of ... will enter Paradise without accounts: how many?", "Seven million", "Seventy-seven", "Seven hundred thousand"],
+    expert: ["The number Ukkashah heard of, entering without account?", "Twelve thousand", "Forty thousand", "One hundred"],
+    superHard: ["Abu Hurayrah's report: those without reckoning number?", "Seven thousand", "Seven", "Seventy million"],
+    extreme: ["Ukkashah asked to join a group of how many?", "Three hundred thirteen", "Ten thousand", "Seven hundred"]
+  },
+  "What will the faces of the seventy thousand be like?": {
+    answer: "Shining like the moon",
+    harder: ["Bukhari 5811: their faces will be shining like ...: what?", "Gold", "Fire", "Pearls"],
+    expert: ["Those without reckoning have faces like?", "The dawn", "Snow", "Lightning"],
+    superHard: ["Ukkashah heard the seventy thousand would shine like?", "Lamps of oil", "Polished swords", "Rivers"],
+    extreme: ["The light on the faces of the seventy thousand?", "Like the stars", "Like the sun", "Like candles"]
+  },
+  "What did Ukkashah ask the Prophet ﷺ?": {
+    answer: "To pray he be one of them",
+    harder: ["Bukhari 5811: invoke Allah for me that He may include me ...: what?", "To lead them", "To see them", "To count them"],
+    expert: ["Standing with his cloak, Ukkashah asked for?", "Paradise for his family", "A long life", "Wealth"],
+    superHard: ["Ukkashah's request on hearing of the seventy thousand?", "A place near the Prophet ﷺ", "Forgiveness for his sins", "Victory"],
+    extreme: ["What did Ukkashah want the Prophet ﷺ to ask Allah?", "To keep him safe", "To give him sons", "To make him rich"]
+  },
+  "What was the Prophet's ﷺ dua for Ukkashah?": {
+    answer: "O Allah, make him one of them",
+    harder: ["Bukhari 5811: Allahumma ij'alhu ...: what?", "O Allah, guide him", "O Allah, heal him", "O Allah, protect him"],
+    expert: ["The Prophet ﷺ answered Ukkashah with?", "O Allah, enrich him", "O Allah, honour him", "O Allah, keep him"],
+    superHard: ["Ukkashah's request was granted with the words?", "You are with me", "Ask again later", "Be patient"],
+    extreme: ["The Prophet ﷺ prayed for Ukkashah to be?", "A leader of them", "A teacher of them", "A guard of them"]
+  },
+  "What did the Prophet ﷺ tell the Ansari who asked next?": {
+    answer: "Ukkashah has gone before you",
+    harder: ["Bukhari 5811: sabaqaka biha ...: what?", "You will be next", "Abu Bakr is ahead", "Wait for me"],
+    expert: ["The second man was told?", "Yes, you too", "Not today", "You are already one"],
+    superHard: ["After Ukkashah, another man asked and heard?", "Go to Ukkashah", "Pray more", "Ask Allah yourself"],
+    extreme: ["The reply to the Ansari who stood after Ukkashah?", "There is room for you", "Sit down", "Come tomorrow"]
+  },
+  "Ukkashah was the first to stand and ask that day.": {
+    answer: "True",
+    harder: "Bukhari 5811: Ukkashah stood first, then an Ansari stood.",
+    expert: "Ukkashah asked before the man of the Ansar did.",
+    superHard: "The Ansari who asked was second, after Ukkashah.",
+    extreme: "Ukkashah was quicker than everyone to ask."
+  },
+  "Where was Ukkashah martyred?": {
+    answer: "Buzakhah",
+    harder: ["Siyar 1/307: wa qutila ... bi-...: where?", "Ajnadayn", "Al-Qadisiyyah", "Dumat al-Jandal"],
+    expert: ["Ukkashah fell as a scout near?", "Tabuk", "Hunayn", "Badr"],
+    superHard: ["The place of Ukkashah's martyrdom in the year eleven?", "Nahawand", "Uhud", "Al-Jisr"],
+    extreme: ["Ukkashah's martyrdom came at?", "Ta'if", "Khaybar", "Fadak"]
+  },
+  "In whose caliphate was Ukkashah martyred?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 1/307: fi khilafat ... as-Siddiq: whose?", "Umar al-Faruq", "Uthman", "Ali"],
+    expert: ["Ukkashah died a year after the Prophet ﷺ, under?", "Mu'awiyah", "Umar", "Al-Hasan"],
+    superHard: ["The caliph when Ukkashah fell at Buzakhah?", "Uthman ibn Affan", "Umar ibn al-Khattab", "Ali ibn Abi Talib"],
+    extreme: ["As-Siddiq's caliphate saw the death of?", "Uthman", "Ali", "Umar"]
+  },
+  "Which year does adh-Dhahabi say is correct for his martyrdom?": {
+    answer: "The year eleven",
+    harder: ["Siyar 1/308: wa as-sahih anna maqtalahu kana fi sanat ...: which?", "The year twelve", "The year ten", "The year thirteen"],
+    expert: ["Adh-Dhahabi corrects Ukkashah's year from twelve to?", "The year fourteen", "The year eight", "The year nine"],
+    superHard: ["The right year of Ukkashah's martyrdom, by adh-Dhahabi?", "The year two", "The year twenty", "The year thirty-five"],
+    extreme: ["Ukkashah was martyred in which hijri year?", "The year sixteen", "The year five", "The year forty"]
+  },
+  "Which commander sent Ukkashah ahead as a scout?": {
+    answer: "Khalid ibn al-Walid",
+    harder: ["Siyar 1/308: wa kana ... qad jahhazahu tali'atan lahu: who?", "Sa'd ibn Abi Waqqas", "Shurahbil", "Al-Muthanna"],
+    expert: ["Ukkashah scouted ahead of whose army?", "Amr ibn al-As's", "Ikrimah's", "Abu Ubaydah's"],
+    superHard: ["The general who sent two riders ahead at Buzakhah?", "Usamah ibn Zayd", "Al-Ala al-Hadrami", "Yazid ibn Abi Sufyan"],
+    extreme: ["Ukkashah and Thabit rode as scouts for?", "Abu Bakr himself", "Umar", "Az-Zubayr"]
+  },
+  "Who rode with Ukkashah as a scout?": {
+    answer: "Thabit ibn Aqram",
+    harder: ["Siyar 1/308: ma'a ... al-Ansari al-Ajlani: who?", "Ma'n ibn Adi", "Asim ibn Adi", "Uwaym ibn Sa'idah"],
+    expert: ["The Badri Ajlani at Ukkashah's side?", "Abu Lubabah", "Rifa'ah ibn Rafi", "Sahl ibn Hunayf"],
+    superHard: ["Ukkashah's fellow scout on two horses?", "Abu Qatadah", "Salamah ibn al-Akwa", "Az-Zubayr"],
+    extreme: ["The Ansari who rode with Ukkashah, of great standing?", "Abbad ibn Bishr", "Usayd ibn Hudayr", "Abu Talhah"]
+  },
+  "Ukkashah fought well on the day of Badr.": {
+    answer: "True",
+    harder: "Siyar 1/308: wa qad abla Ukkashah yawm Badr bala'an hasanan.",
+    expert: "At Badr, Ukkashah fought bravely and well.",
+    superHard: "Adh-Dhahabi praises Ukkashah's fighting at Badr.",
+    extreme: "Ukkashah showed great courage on the day of Badr."
   }
 };
