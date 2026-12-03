@@ -12643,5 +12643,609 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Shaqiq ibn Salamah, a student of Hudhayfah, is known as?", "Abu Hanifah", "Abu Yusuf", "Abu Nu'aym"],
     superHard: ["A Kufan student who took Hudhayfah's hadith?", "Malik ibn Anas", "Ash-Shafi'i", "Ahmad ibn Hanbal"],
     extreme: ["First in adh-Dhahabi's list of Hudhayfah's students?", "Al-Bukhari", "Ibn Sa'd", "Al-Hakim"]
+  },
+  // Abu ad-Darda: his life in order (Siyar 2/335-353 and the hadith)
+  // Abu ad-Darda. His life in order: Siyar A'lam an-Nubala 2/335-353 and the hadith.
+  "What was Abu ad-Darda's own name?": {
+    answer: "Uwaymir",
+    harder: ["Siyar 2/335: Abu ad-Darda, Uwaymir ibn Zayd: whose name?", "Khalid", "Jundub", "Hudhayfah"],
+    expert: ["The judge of Damascus was named?", "Sa'd", "Mu'adh", "Ubadah"],
+    superHard: ["The wise man of this Ummah's own name?", "Amir ibn Fuhayrah", "Zayd", "Ubayy"],
+    extreme: ["Ibn Zayd ibn Qays of the Khazraj, known as Abu ad-Darda, was?", "Thabit", "Qays", "Rafi"]
+  },
+  "What does adh-Dhahabi call Abu ad-Darda?": {
+    answer: "The wise man of this Ummah",
+    harder: ["Siyar 2/335: hakim hadhihi al-ummah: who?", "The sword of Allah", "The keeper of the secret", "The lion of Allah"],
+    expert: ["Which title belongs to Uwaymir in the Siyar?", "The scribe of the revelation", "The interpreter of the Quran", "The trustworthy one"],
+    superHard: ["Adh-Dhahabi's title for the master of Damascus's reciters?", "The caller to prayer", "The first to Islam", "The host of the Prophet ﷺ"],
+    extreme: ["Abu ad-Darda is remembered by which title?", "The best of riders", "The father of the poor", "The judge of Yemen"]
+  },
+  "In which city was Abu ad-Darda the master of the reciters?": {
+    answer: "Damascus",
+    harder: ["Siyar 2/335: sayyid al-qurra' bi-...: which city?", "Kufa", "Basra", "Makkah"],
+    expert: ["Abu ad-Darda led the Quran reciters of?", "Hims", "Jerusalem", "Madinah"],
+    superHard: ["The city where Abu ad-Darda judged and taught?", "Aleppo", "Cairo", "Ta'if"],
+    extreme: ["Where was Uwaymir the master of reciters?", "Yemen", "Bahrain", "Isfahan"]
+  },
+  "Abu ad-Darda was from the Khazraj of the Ansar.": {
+    answer: "True",
+    harder: "Siyar 2/335: al-Ansari al-Khazraji: Abu ad-Darda.",
+    expert: "Uwaymir Abu ad-Darda belonged to the Khazraj.",
+    superHard: "Adh-Dhahabi names Abu ad-Darda among the Khazraj of the Ansar.",
+    extreme: "Abu ad-Darda's tribe was the Khazraj."
+  },
+  "What was Abu ad-Darda's work before Islam?": {
+    answer: "He was a merchant",
+    harder: ["Siyar 2/337: kuntu tajiran: what was he?", "He was a farmer", "He was a soldier", "He was a poet"],
+    expert: ["Before the Prophet ﷺ was sent, Uwaymir earned by?", "He was a shepherd", "He was a judge", "He was a scribe"],
+    superHard: ["Abu ad-Darda's trade before Islam?", "He was a blacksmith", "He was a sailor", "He was a builder"],
+    extreme: ["What did Abu ad-Darda give up to hold to worship?", "He was a tax collector", "He was a guard", "He was a hunter"]
+  },
+  "What did Abu ad-Darda choose when trade and worship clashed?": {
+    answer: "He held to worship",
+    harder: ["Siyar 2/338: fa-taraktu at-tijarah wa lazimtu al-ibadah: what?", "He held to trade", "He moved to Makkah", "He did both more"],
+    expert: ["When the two would not come together, Abu ad-Darda?", "Gave up worship", "Hired a partner", "Asked Umar"],
+    superHard: ["Between his shop and his worship, Abu ad-Darda kept?", "His shop", "Neither", "His camels"],
+    extreme: ["After Islam came, Abu ad-Darda's choice was?", "More trade", "Moving to Sham", "Building a house"]
+  },
+  "What does adh-Dhahabi say is best?": {
+    answer: "Joining both, with jihad",
+    harder: ["Siyar 2/338: al-afdal jam' al-amrayn ma'a al-jihad: what?", "Only trade", "Only sleep", "Only travel"],
+    expert: ["Adh-Dhahabi's view on trade and worship?", "Leave all trade", "Leave all worship", "Choose by age"],
+    superHard: ["Like as-Siddiq and Ibn Awf, the best way is?", "Only fasting", "Only teaching", "Only travelling"],
+    extreme: ["Adh-Dhahabi's note after Abu ad-Darda's choice?", "Trade is wrong", "Worship is enough alone", "Jihad is not needed"]
+  },
+  "Adh-Dhahabi says the rights of wife and children must still be met.": {
+    answer: "True",
+    harder: "Siyar 2/338: la budda min an-nahdah bi-huquq az-zawjah wal-iyal.",
+    expert: "Even for the worshipper, adh-Dhahabi says family rights stay due.",
+    superHard: "Adh-Dhahabi: whoever leaves trade must still care for his family.",
+    extreme: "Worship never cancels a wife's and children's rights, says adh-Dhahabi."
+  },
+  "On which day did Abu ad-Darda accept Islam?": {
+    answer: "The day of Badr",
+    harder: ["Siyar 2/341: aslama yawma Badr: when?", "The day of the Hijrah", "The day of Khaybar", "The conquest of Makkah"],
+    expert: ["Sa'id ibn Abd al-Aziz: Abu ad-Darda became Muslim on?", "The day of Uhud", "The day of Hunayn", "The day of the Trench"],
+    superHard: ["Uwaymir's Islam came late, on which day?", "The day of Tabuk", "The day of Mu'tah", "The day of Hudaybiyah"],
+    extreme: ["Abu ad-Darda accepted Islam, then was at Uhud. He accepted it on?", "The Farewell Hajj", "The night journey", "The first Aqabah"]
+  },
+  "How did Abu az-Zahiriyyah describe Abu ad-Darda's Islam?": {
+    answer: "One of the last Ansar to accept it",
+    harder: ["Siyar 2/340: min akhir al-Ansar islaman: how?", "The first of the Ansar", "The first of Quraysh", "Before the Hijrah"],
+    expert: ["Was Abu ad-Darda early or late among the Ansar to Islam?", "Among the earliest", "In the middle", "Before Mus'ab came"],
+    superHard: ["Abu ad-Darda's place among the Ansar in Islam?", "With the first six", "At the first Aqabah", "With Sa'd ibn Mu'adh"],
+    extreme: ["Abu az-Zahiriyyah says Abu ad-Darda came to Islam?", "Before Badr by years", "As a child", "In Makkah"]
+  },
+  "How much did Umar give Abu ad-Darda each month?": {
+    answer: "Four hundred",
+    harder: ["Siyar 2/341: fa-farada lahu fi arba' mi'ah: how much?", "Forty", "Four thousand", "One hundred"],
+    expert: ["Umar's monthly pay for Abu ad-Darda?", "Two hundred", "Eight hundred", "Fifty"],
+    superHard: ["Placed with the Badris, Abu ad-Darda received monthly?", "Three hundred", "Six hundred", "Ten"],
+    extreme: ["Umar set Abu ad-Darda's monthly share at?", "Five hundred", "One thousand", "Seventy"]
+  },
+  "With whom did Umar place Abu ad-Darda in pay?": {
+    answer: "The people of Badr",
+    harder: ["Siyar 2/341: alhaqahu fi al-Badriyyin: with whom?", "The people of Makkah", "The new Muslims", "The traders"],
+    expert: ["Though not at Badr, Abu ad-Darda was paid like?", "The people of Uhud", "The children", "The freed slaves"],
+    superHard: ["Umar joined Abu ad-Darda's share to?", "The Muhajirun of Abyssinia", "The people of Ta'if", "The Bedouins"],
+    extreme: ["Abu ad-Darda's rank in Umar's register?", "With the late Muslims", "With the women", "With the soldiers of Persia"]
+  },
+  "To whom did Abu ad-Darda recite the Quran?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Siyar 2/336: tala ala an-Nabi ﷺ: to whom?", "Ubayy ibn Ka'b", "Ibn Mas'ud", "Zayd ibn Thabit"],
+    expert: ["We never heard he recited to anyone else but?", "Mu'adh", "Salim", "Abu Musa"],
+    superHard: ["Abu ad-Darda took his recitation straight from?", "Umar", "Uthman", "Ali"],
+    extreme: ["Whose recitation did the master of Damascus learn directly?", "Abu Ayyub", "Ubadah", "Mus'ab"]
+  },
+  "When did Abu ad-Darda gather the whole Quran?": {
+    answer: "In the Prophet's ﷺ lifetime",
+    harder: ["Siyar 2/336: jama'a al-Qur'an fi hayat Rasul Allah: when?", "In Umar's time", "In Uthman's time", "After Yarmuk"],
+    expert: ["Anas counts Abu ad-Darda among four who gathered it, when?", "In Abu Bakr's time", "In Mu'awiyah's time", "After Uthman's copies"],
+    superHard: ["Abu ad-Darda had the whole Quran by when?", "After he moved to Sham", "After the conquest of Cyprus", "In his old age"],
+    extreme: ["Abu ad-Darda was a gatherer of the Quran from when?", "After Yamamah", "After Badr only", "After the Hijrah year 20"]
+  },
+  "Where did Abu ad-Darda sit to teach recitation?": {
+    answer: "Damascus",
+    harder: ["Siyar 2/336: tasaddara lil-iqra' bi-...: where?", "Madinah", "Kufa", "Hims"],
+    expert: ["In Uthman's caliphate, Abu ad-Darda taught Quran in?", "Basra", "Egypt", "Yemen"],
+    superHard: ["The 1,600 students sat with Abu ad-Darda in?", "Jerusalem", "Makkah", "Ta'if"],
+    extreme: ["Ibn Amir learned from Abu ad-Darda in which city?", "Aleppo", "Baghdad", "Mosul"]
+  },
+  "Abu ad-Darda's wife was known as a scholar.": {
+    answer: "True",
+    harder: "Siyar 2/336: zawjatuhu Umm ad-Darda al-alimah.",
+    expert: "Umm ad-Darda, his wife, was a scholar who narrated from him.",
+    superHard: "Adh-Dhahabi calls Umm ad-Darda al-alimah: the scholar.",
+    extreme: "Among Abu ad-Darda's students was his wife, a scholar."
+  },
+  "In Makhul's report, what was Abu ad-Darda known for?": {
+    answer: "Wisdom",
+    harder: ["Siyar 2/341: tabi'ahum Uwaymir bil-aql: what?", "Mercy", "Trust", "Recitation"],
+    expert: ["The Companions said Uwaymir followed them in?", "Strength", "Speed", "Wealth"],
+    superHard: ["Abu Bakr for mercy, Umar for truth, and Abu ad-Darda for?", "Courage", "Poetry", "Riding"],
+    extreme: ["What quality did the Companions give Abu ad-Darda?", "Generosity", "Silence", "Beauty"]
+  },
+  "Who was the most merciful of them, the Companions said?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 2/341: arhamuna bina: who?", "Umar", "Mu'adh", "Ubayy"],
+    expert: ["In Makhul's list, mercy belonged to?", "Abu Ubaydah", "Ali", "Uthman"],
+    superHard: ["Before Umar's truth, the list began with whose mercy?", "Ibn Mas'ud", "Zayd", "Abu ad-Darda"],
+    extreme: ["The Companions' most merciful to them was?", "Salman", "Abu Dharr", "Sa'd"]
+  },
+  "Who knew halal and haram best, the Companions said?": {
+    answer: "Mu'adh",
+    harder: ["Siyar 2/341: a'lamuna bil-haram wal-halal: who?", "Abu Ubaydah", "Umar", "Abu ad-Darda"],
+    expert: ["In Makhul's list, knowledge of halal and haram was?", "Ubayy", "Ibn Mas'ud", "Zayd"],
+    superHard: ["Which Companion was most knowing of what is allowed?", "Abu Bakr", "Ali", "Uthman"],
+    extreme: ["Makhul names who for halal and haram?", "Salman", "Ammar", "Bilal"]
+  },
+  "Ibn Ishaq: who followed knowledge and action most?": {
+    answer: "Abu ad-Darda",
+    harder: ["Siyar 2/341: atba'una lil-ilm wal-amal: who?", "Abu Ubaydah", "Ubayy", "Ibn Mas'ud"],
+    expert: ["The Companions said who followed knowledge with deeds most?", "Mu'adh", "Zayd", "Salman"],
+    superHard: ["Who did the Companions call most following of knowledge and action?", "Abu Hurairah", "Anas", "Jabir"],
+    extreme: ["Knowledge plus action, most of all, in whom?", "Abu Musa", "Ammar", "Bilal"]
+  },
+  "How far would Abu ad-Darda go for one forgotten ayah?": {
+    answer: "To Bark al-Ghimad",
+    harder: ["Siyar 2/342: rajulan bi-Bark al-Ghimad: where?", "To the next house", "Nowhere at all", "To the market"],
+    expert: ["For an ayah he forgot, Abu ad-Darda would travel to?", "To Hims only", "To his garden", "To the mosque door"],
+    superHard: ["A man far away who could remind him, he would reach at?", "To the next street", "To his students only", "To Kufa only"],
+    extreme: ["Abu ad-Darda's longest journey for one ayah would be?", "To his neighbor", "To the city gate", "To his wife"]
+  },
+  "What did Abu ad-Darda tell people to do while he lived?": {
+    answer: "Ask me",
+    harder: ["Siyar 2/342: saluni: what?", "Leave me", "Pay me", "Follow me to war"],
+    expert: ["If you lose me, you lose a great man; so?", "Praise me", "Write my name", "Visit my grave"],
+    superHard: ["Abu ad-Darda's urging before his death?", "Fear me", "Forget me", "Obey me"],
+    extreme: ["Al-A'mash reports Abu ad-Darda saying?", "Leave Damascus", "Learn poetry", "Trade more"]
+  },
+  "Abu ad-Darda said one forgotten ayah was not worth a journey.": {
+    answer: "False",
+    harder: "Siyar 2/342: he would not travel to Bark al-Ghimad for one ayah.",
+    expert: "Abu ad-Darda said he would not travel far for a forgotten ayah.",
+    superHard: "For one forgotten ayah, Abu ad-Darda would stay at home.",
+    extreme: "Abu ad-Darda thought one ayah was too small for a journey."
+  },
+  "Who named Abu ad-Darda among four to seek knowledge from?": {
+    answer: "Mu'adh ibn Jabal",
+    harder: ["Siyar 2/342: lamma hadarat Mu'adhan al-wafah: who?", "Umar", "Abu Bakr", "Ali"],
+    expert: ["Dying of the plague, who said: seek knowledge with four?", "Abu Ubaydah", "Shurahbil", "Yazid"],
+    superHard: ["Yazid ibn Umayrah heard which dying man name four?", "Ubadah", "Salman", "Bilal"],
+    extreme: ["The man asked: advise us, at his death, was?", "Ubayy", "Abu Ayyub", "Zayd"]
+  },
+  "Which of these was NOT among Mu'adh's four?": {
+    answer: "Abu Hurairah",
+    harder: ["Siyar 2/343: the four: who was not one?", "Salman", "Ibn Mas'ud", "Abdullah ibn Salam"],
+    expert: ["Mu'adh named four; which name is missing?", "Abu ad-Darda", "Salman", "Ibn Mas'ud"],
+    superHard: ["Not in Mu'adh's list of four teachers?", "Abdullah ibn Salam", "Abu ad-Darda", "Salman"],
+    extreme: ["Mu'adh did not name which Companion?", "Ibn Mas'ud", "Abdullah ibn Salam", "Abu ad-Darda"]
+  },
+  "Ibn Umar: who were the two wise men?": {
+    answer: "Mu'adh and Abu ad-Darda",
+    harder: ["Siyar 2/343: Mu'adh wa Abu ad-Darda': who?", "Abu Bakr and Umar", "Salman and Ammar", "Ubayy and Zayd"],
+    expert: ["Tell us about the two wise men, said Ibn Umar. Who?", "Ali and Ibn Abbas", "Sa'd and Sa'id", "Talhah and Zubayr"],
+    superHard: ["Khalid ibn Ma'dan: Ibn Umar's two wise men?", "Abu Ubaydah and Khalid", "Bilal and Suhayb", "Anas and Jabir"],
+    extreme: ["The two Ibn Umar called al-aqilan?", "Abu Musa and Hudhayfah", "Ibn Mas'ud and Ammar", "Uthman and Ali"]
+  },
+  "Masruq: the Companions' knowledge ended with six, Abu ad-Darda among them.": {
+    answer: "True",
+    harder: "Siyar 2/343: Masruq: intaha ila sittah, with Abu ad-Darda.",
+    expert: "Masruq counts Abu ad-Darda among six in whom knowledge ended.",
+    superHard: "Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud: Masruq's six.",
+    extreme: "Abu ad-Darda is in Masruq's six of the Companions' knowledge."
+  },
+  "Who wrote to Umar asking for teachers for Sham?": {
+    answer: "Yazid ibn Abi Sufyan",
+    harder: ["Siyar 2/344: kataba ilayhi Yazid ibn Abi Sufyan: who?", "Khalid ibn al-Walid", "Amr ibn al-As", "Abu Ubaydah"],
+    expert: ["Who told Umar: the people of Sham have grown many?", "Shurahbil ibn Hasanah", "Mu'adh", "Sa'd"],
+    superHard: ["The governor who asked for Quran teachers for Sham?", "Iyad ibn Ghanm", "Habib ibn Maslamah", "Mu'awiyah"],
+    extreme: ["Help me with men to teach them, wrote?", "Amr ibn Abasah", "Dihyah", "Usamah"]
+  },
+  "Why did Abu Ayyub not go to Sham?": {
+    answer: "He was a very old man",
+    harder: ["Siyar 2/344: hadha shaykh kabir: why?", "He was ill", "He was in Yemen", "He refused"],
+    expert: ["Ubayy was ill; Abu Ayyub stayed back because?", "He was the judge", "He was in Makkah", "He was poor"],
+    superHard: ["Of the five, Abu Ayyub was left out since?", "He was travelling", "He was a merchant", "He was blind"],
+    extreme: ["What did the five say of Abu Ayyub?", "He is busy", "He is young", "He is away at war"]
+  },
+  "Which city did Umar tell them to start with?": {
+    answer: "Hims",
+    harder: ["Siyar 2/344: ibda'u bi-Hims: which?", "Damascus", "Jerusalem", "Aleppo"],
+    expert: ["Umar: you will find people different; begin with?", "Palestine", "Ba'labakk", "Antioch"],
+    superHard: ["Mu'adh, Ubadah and Abu ad-Darda first stayed in?", "Tiberias", "Gaza", "Tripoli"],
+    extreme: ["Where did the three teachers first settle?", "Jordan", "Basra", "Kufa"]
+  },
+  "Where did Abu ad-Darda go after Hims?": {
+    answer: "Damascus",
+    harder: ["Siyar 2/344: kharaja Abu ad-Darda ila ...: where?", "Palestine", "Egypt", "Madinah"],
+    expert: ["Ubadah stayed in Hims and Abu ad-Darda left for?", "Jerusalem", "Iraq", "Cyprus"],
+    superHard: ["Mu'adh went to Palestine and Abu ad-Darda to?", "Aleppo", "Amwas", "Ramlah"],
+    extreme: ["Abu ad-Darda's city after the teaching in Hims?", "Yemen", "Makkah", "Basra"]
+  },
+  "Abu ad-Darda stayed in Damascus until he died.": {
+    answer: "True",
+    harder: "Siyar 2/344: lam yazal Abu ad-Darda bi-Dimashq hatta mat.",
+    expert: "From Hims to Damascus, Abu ad-Darda never left it till death.",
+    superHard: "Abu ad-Darda died in Damascus where he had taught.",
+    extreme: "Damascus was Abu ad-Darda's home to the end."
+  },
+  "In whose time did Abu ad-Darda become judge of Damascus?": {
+    answer: "Uthman",
+    harder: ["Siyar 2/336: wa wuliya al-qada' ... fi dawlat ...: whose?", "Abu Bakr", "Ali", "The Prophet ﷺ"],
+    expert: ["The caliph under whom Abu ad-Darda judged Damascus?", "Umar ibn Abd al-Aziz", "Mu'awiyah", "Hasan"],
+    superHard: ["Abu ad-Darda judged Damascus in the caliphate of?", "Abu Ubaydah", "Yazid", "Marwan"],
+    extreme: ["In whose rule was the first known judge of Damascus?", "Abd al-Malik", "Al-Walid", "Hisham"]
+  },
+  "Where was Abu ad-Darda's house in Damascus?": {
+    answer: "Bab al-Barid",
+    harder: ["Siyar 2/336: daruhu bi-Bab al-Barid: where?", "Bab Tuma", "The citadel", "Outside the walls"],
+    expert: ["The house later called Dar al-Ghazzi stood at?", "Bab al-Jabiyah", "Bab Kaysan", "The market"],
+    superHard: ["Abu ad-Darda's home in Damascus was at which gate?", "Bab Sharqi", "Bab as-Saghir", "Bab al-Faradis"],
+    extreme: ["Adh-Dhahabi places the judge's house at?", "By the river", "On the mountain", "In Hims"]
+  },
+  "What did he say after judging, as the two turned to go?": {
+    answer: "Come back and tell me your case again",
+    harder: ["Siyar 2/345: irji'a ilayya, a'ida alayya qadiyyatakuma: what?", "Pay the fine now", "Never return", "Go to Madinah"],
+    expert: ["Yahya ibn Sa'id: Abu ad-Darda called the two back to?", "Swear again", "Pay him", "Bring witnesses tomorrow"],
+    superHard: ["After his ruling, Abu ad-Darda would ask the parties?", "To leave Damascus", "To shake hands only", "To write it down"],
+    extreme: ["The careful judge's words to the two leaving?", "Do not argue again", "You are both wrong", "Ask Umar"]
+  },
+  "Abu ad-Darda is the first judge of Damascus on record.": {
+    answer: "True",
+    harder: "Siyar 2/336: awwal man dhukira lana min qudatiha.",
+    expert: "Adh-Dhahabi says no judge of Damascus before Abu ad-Darda is known.",
+    superHard: "The list of Damascus's judges begins with Abu ad-Darda.",
+    extreme: "Under Uthman, Abu ad-Darda became Damascus's first known judge."
+  },
+  "How many were in Abu ad-Darda's reading circle?": {
+    answer: "Over 1,600",
+    harder: ["Siyar 2/346: alfan wa sitta mi'ah wa nayyifan: how many?", "About 40", "About 300", "Over 16,000"],
+    expert: ["Count those in our circle, he said. They were?", "About 160", "About 100", "About 6,000"],
+    superHard: ["Muslim ibn Mishkam counted Abu ad-Darda's students at?", "About 600", "About 60", "Over 10,000"],
+    extreme: ["The circle that read ten by ten numbered?", "About 1,000 exactly", "About 260", "Over 6,000"]
+  },
+  "In groups of how many did they read?": {
+    answer: "Ten",
+    harder: ["Siyar 2/346: yatasabaqun ashrah ashrah: how many?", "Two", "Fifty", "A hundred"],
+    expert: ["Each group with its own teacher had how many?", "Five", "Twenty", "Forty"],
+    superHard: ["The students raced each other in groups of?", "Three", "Seven", "Thirty"],
+    extreme: ["Every teacher in his circle had how many students?", "Twelve", "Fifteen", "Sixty"]
+  },
+  "Who was at the front of his students?": {
+    answer: "Ibn Amir",
+    harder: ["Siyar 2/346: kana Ibn Amir muqaddaman: who?", "Ibn Abbas", "Ibn Umar", "Ibn Mas'ud"],
+    expert: ["Which later Quran reader led Abu ad-Darda's circle?", "Ibn Kathir", "Nafi", "Asim"],
+    superHard: ["Abdullah ibn Amir al-Yahsubi was where in the circle?", "Ibn Jubayr", "Ibn Sirin", "Ibn Shihab"],
+    extreme: ["The student foremost among the 1,600?", "Ibn Abi Layla", "Ibn Hazm", "Ibn Ishaq"]
+  },
+  "When a student mastered his part, where did he go?": {
+    answer: "To recite to Abu ad-Darda",
+    harder: ["Siyar 2/353: tahawwala ila Abi ad-Darda: where?", "Home to rest", "To the market", "To Madinah"],
+    expert: ["After his ten's teacher, a master student moved up to?", "To the caliph", "To Hims", "To the army"],
+    superHard: ["The last step for a student in the circle was?", "To write a book", "To leave Damascus", "To teach poetry"],
+    extreme: ["Who heard the best students recite at the end?", "To Mu'adh", "To his own father", "To nobody"]
+  },
+  "Abu ad-Darda began these circles for reciting.": {
+    answer: "True",
+    harder: "Siyar 2/346: wa huwa alladhi sanna hadhihi al-halaq lil-qira'ah.",
+    expert: "The Quran circles of Damascus began with Abu ad-Darda.",
+    superHard: "Abu ad-Darda is the one who started the reciting circles.",
+    extreme: "Adh-Dhahabi credits Abu ad-Darda with the reading circles."
+  },
+  "What did Abu ad-Darda ask his students before getting up?": {
+    answer: "Is there a feast we can attend?",
+    harder: ["Siyar 2/346: hal min walimah aw aqiqah: what?", "Who owes me money?", "Who will carry me?", "What is for dinner?"],
+    expert: ["Done teaching, Abu ad-Darda would ask?", "Who is absent?", "Who is sick?", "Who is rich?"],
+    superHard: ["His question about a wedding or an aqiqah was?", "Who is travelling?", "Where is the meat?", "Who cooked?"],
+    extreme: ["Before leaving the circle he asked his students?", "Is it raining?", "Is the market open?", "Who has a horse?"]
+  },
+  "If there was no feast, what did he say?": {
+    answer: "O Allah, I am fasting",
+    harder: ["Siyar 2/346: Allahumma inni ushhiduka anni sa'im: what?", "Then I will sleep", "Then bring food", "Then go home"],
+    expert: ["No wedding or aqiqah today, so Abu ad-Darda?", "Then I will eat at home", "Then I will travel", "Then I will teach more"],
+    superHard: ["Abu ad-Darda's words when no invitation came?", "Let us go out", "Let us buy food", "Let us rest"],
+    extreme: ["With no feast to go to, his day became?", "Then I will judge", "Then I will trade", "Then I will visit Hims"]
+  },
+  "Abu ad-Darda would answer invitations to an aqiqah.": {
+    answer: "True",
+    harder: "Siyar 2/346: he asked: is there a walimah or aqiqah we can attend?",
+    expert: "Abu ad-Darda went to aqiqah and wedding feasts when invited.",
+    superHard: "A wedding feast or aqiqah would take Abu ad-Darda from his fast.",
+    extreme: "Abu ad-Darda looked for feasts to attend after his teaching."
+  },
+  "What did Abu ad-Darda say teacher and learner share?": {
+    answer: "The reward",
+    harder: ["Siyar 2/347: sharikan fi al-ajr: what?", "The money", "The blame", "Nothing"],
+    expert: ["The scholar and the student are partners in?", "The tiredness", "The house", "The food"],
+    superHard: ["Learn, he said, for the teacher and learner share?", "The fame", "The books", "The salary"],
+    extreme: ["What do the alim and muta'allim share?", "The mistakes", "The years", "The road"]
+  },
+  "What worried Abu ad-Darda about the scholars?": {
+    answer: "They were passing away",
+    harder: ["Siyar 2/347: ara ulama'akum yadhhabun: what?", "They were too rich", "They were too young", "They spoke too much"],
+    expert: ["Why do I see your scholars...? What were they doing?", "Moving to Makkah", "Getting angry", "Writing poems"],
+    superHard: ["Abu ad-Darda's worry: the ignorant not learning and scholars?", "Growing proud", "Selling books", "Staying silent"],
+    extreme: ["What was happening to the scholars, said Abu ad-Darda?", "They were fighting", "They were trading", "They were sleeping"]
+  },
+  "How many woes for one who knows and does not act?": {
+    answer: "Seven",
+    harder: ["Siyar 2/347: sab' marrat: how many?", "One", "Three", "Ten"],
+    expert: ["Knowing without doing earns how many woes, he said?", "Two", "Five", "Forty"],
+    superHard: ["Once for not knowing, and for knowing but not doing?", "Four", "Six", "Twelve"],
+    extreme: ["Maymun ibn Mihran's report: woe how many times?", "Nine", "Eleven", "Seventy"]
+  },
+  "Abu ad-Darda said there is one woe for one who does not know.": {
+    answer: "True",
+    harder: "Siyar 2/347: wayl lilladhi la ya'lam marrah.",
+    expert: "Woe once to the one who does not know, said Abu ad-Darda.",
+    superHard: "The one who does not know gets one woe; the one who knows and does not act, seven.",
+    extreme: "Abu ad-Darda gave a single woe to the one without knowledge."
+  },
+  "What was Abu ad-Darda's most frequent worship, says Umm ad-Darda?": {
+    answer: "Reflection and taking lessons",
+    harder: ["Siyar 2/348: at-tafakkur wal-i'tibar: what?", "Long travel", "Giving speeches", "Writing poems"],
+    expert: ["Awn asked which worship was most; Umm ad-Darda said?", "Long fasting", "Giving charity", "Night prayer"],
+    superHard: ["Abu ad-Darda's main worship, by his wife's word?", "Pilgrimage", "Teaching", "Fighting"],
+    extreme: ["Which worship filled Abu ad-Darda's days most?", "Building mosques", "Visiting graves", "Reading letters"]
+  },
+  "What is the scattering of the heart, said Abu ad-Darda?": {
+    answer: "Having wealth in every valley",
+    harder: ["Siyar 2/348: an yuj'ala li fi kulli wadin mal: what?", "Having no friends", "Forgetting names", "Sleeping too much"],
+    expert: ["Tafriqat al-qalb, in Abu ad-Darda's words, is?", "Having many children", "Moving house", "Losing a debate"],
+    superHard: ["What scatters the heart, he explained?", "Too much prayer", "Long journeys", "Many books"],
+    extreme: ["Abu ad-Darda feared a heart split by?", "Poetry", "Hunger", "Sleep"]
+  },
+  "Abu ad-Darda sought refuge from a scattered heart.": {
+    answer: "True",
+    harder: "Siyar 2/348: a'udhu billah min tafriqat al-qalb.",
+    expert: "Bilal ibn Sa'd heard Abu ad-Darda seek refuge from a scattered heart.",
+    superHard: "Abu ad-Darda asked Allah to protect him from a heart split by wealth.",
+    extreme: "Wealth in every valley was what Abu ad-Darda sought refuge from."
+  },
+  "Why did Abu ad-Darda love poverty?": {
+    answer: "As humility before his Lord",
+    harder: ["Siyar 2/349: uhibbu al-faqr tawadu'an li-rabbi: why?", "To avoid tax", "To be praised", "To travel light"],
+    expert: ["Poverty, one of three things he loved, was for?", "To test his wife", "To rest", "To be free of guests"],
+    superHard: ["Mu'awiyah ibn Qurrah: Abu ad-Darda loved being poor for?", "For fame", "For safety", "For the market"],
+    extreme: ["What made poverty dear to Abu ad-Darda?", "Fewer visitors", "Less work", "Less travel"]
+  },
+  "Why did Abu ad-Darda love death?": {
+    answer: "Out of longing for his Lord",
+    harder: ["Siyar 2/349: wal-mawt ishtiyaqan li-rabbi: why?", "He was tired", "He was afraid", "He was in debt"],
+    expert: ["Death was dear to Abu ad-Darda because of?", "His illness", "His enemies", "His age"],
+    superHard: ["One of three things people hate; he loved it for?", "To rest from people", "To meet his father", "To end his work"],
+    extreme: ["What made death beloved to Abu ad-Darda?", "Grief", "Boredom", "Poverty"]
+  },
+  "Why did Abu ad-Darda love sickness?": {
+    answer: "As an expiation for his sins",
+    harder: ["Siyar 2/349: wal-marad takfiran li-khati'ati: why?", "To rest from work", "To get visitors", "To skip travel"],
+    expert: ["Sickness was dear to him because it?", "Brought gifts", "Kept him home", "Made him thin"],
+    superHard: ["Abu ad-Darda welcomed illness as?", "A reason to rest", "A test of doctors", "A sign of age"],
+    extreme: ["The third thing he loved, sickness, was for?", "Sympathy", "Sleep", "Silence"]
+  },
+  "What happened to Abu ad-Darda's eye?": {
+    answer: "It hurt until its sight went",
+    harder: ["Siyar 2/349: awja'at aynuhu hatta dhahabat: what?", "It was hit by an arrow", "It healed at once", "Nothing happened"],
+    expert: ["Yahya ibn Abi Kathir's father: Abu ad-Darda's eye?", "It was hurt at Uhud", "It turned red only", "It was cured by a doctor"],
+    superHard: ["What did Abu ad-Darda lose late in life?", "His hearing", "His hand", "His voice"],
+    extreme: ["People urged him to pray because his eye?", "Was itchy", "Was swollen a day", "Was stung by a bee"]
+  },
+  "Why did he not pray for his eye?": {
+    answer: "He had not finished praying for his sins",
+    harder: ["Siyar 2/349: ma faraghtu ba'd min du'a'ihi li-dhunubi: why?", "He did not believe in dua", "He was too busy", "He forgot"],
+    expert: ["Abu ad-Darda's answer when told to pray for his eye?", "My eye is fine", "Ask the doctor", "Pray for me yourselves"],
+    superHard: ["How can I pray for my eye, he said, when?", "When I am old", "When it is late", "When I am poor"],
+    extreme: ["Abu ad-Darda put his sins before his eye because?", "He hated doctors", "He wanted pity", "He had no time"]
+  },
+  "Abu ad-Darda cared more about his sins than his eye.": {
+    answer: "True",
+    harder: "Siyar 2/349: he was still praying for his sins, not his eye.",
+    expert: "Losing his sight, Abu ad-Darda kept asking forgiveness first.",
+    superHard: "Abu ad-Darda's dua was busy with his sins, not his lost sight.",
+    extreme: "For Abu ad-Darda, forgiveness came before healing his eye."
+  },
+  "Remember Allah in ease, and He will remember you in what?": {
+    answer: "Hardship",
+    harder: ["Siyar 2/350: yadhkuruka fi ad-darra': in what?", "Wealth", "Travel", "Sleep"],
+    expert: ["Advise me, said a man. Remember Allah in ease, He remembers you in?", "Old age", "Battle only", "The market"],
+    superHard: ["Abu ad-Darda: remember Allah in good times; He remembers you in?", "Your youth", "Your trade", "Your house"],
+    extreme: ["As-sarra' for you, and Allah's remembrance of you in?", "Victory", "Ramadan", "Hajj"]
+  },
+  "When you remember the dead, what did he advise?": {
+    answer: "Count yourself as one of them",
+    harder: ["Siyar 2/350: fa-j'al nafsaka ka-ahadihim: what?", "Forget them quickly", "Cry all day", "Visit their houses"],
+    expert: ["Abdullah ibn Murrah: count yourself among whom?", "The living", "The rich", "The scholars"],
+    superHard: ["Abu ad-Darda's advice on thinking of those who died?", "Think of their wealth", "Speak of their faults", "Write their names"],
+    extreme: ["Remembering the dead should lead you to?", "Fear the grave only", "Stay home", "Avoid funerals"]
+  },
+  "What is better than much that distracts you?": {
+    answer: "A little that is enough",
+    harder: ["Siyar 2/350: qalilan yughnika: what?", "Even more", "Nothing at all", "Gold"],
+    expert: ["Abu ad-Darda: kathir yulhik is beaten by?", "A big house", "A strong horse", "Many friends"],
+    superHard: ["Better than much that keeps you busy, he said, is?", "Much that is halal", "A rich wife", "A good job"],
+    extreme: ["Which did Abu ad-Darda prefer to distracting wealth?", "Borrowed money", "Silk clothes", "A garden"]
+  },
+  "Whose dua did he warn people to beware of?": {
+    answer: "The one who was wronged",
+    harder: ["Siyar 2/350: iyyaka wa da'wat al-mazlum: whose?", "The traveller", "The rich man", "The child"],
+    expert: ["Abu Wa'il: his duas rise to Allah like sparks of fire. Whose?", "The fasting man", "The parent", "The scholar"],
+    superHard: ["Abu ad-Darda warned of which dua most?", "The sick man's", "The orphan's guardian's", "The judge's"],
+    extreme: ["Which dua rises like sparks, said Abu ad-Darda?", "The guest's", "The neighbor's", "The king's"]
+  },
+  "Abu ad-Darda said that sin is soon forgotten.": {
+    answer: "False",
+    harder: "Siyar 2/350: Abu ad-Darda said al-ithm yunsa: sin is forgotten.",
+    expert: "Abu ad-Darda taught that sins fade away by themselves.",
+    superHard: "Goodness wears out and sin is forgotten, said Abu ad-Darda.",
+    extreme: "Abu ad-Darda said no one remembers a sin for long."
+  },
+  "When did Abu ad-Darda weep?": {
+    answer: "When Cyprus was conquered",
+    harder: ["Siyar 2/351: lamma futihat Qubrus: when?", "When Makkah was opened", "At his wedding", "At Badr"],
+    expert: ["The captives passed by Abu ad-Darda after which conquest?", "Jerusalem", "Damascus", "Egypt"],
+    superHard: ["Jubayr saw Abu ad-Darda weep on the day of?", "The fall of Persia", "Yarmuk", "Qadisiyyah"],
+    extreme: ["Abu ad-Darda wept at a victory: which?", "Khaybar", "Hunayn", "Tabuk"]
+  },
+  "Who asked Abu ad-Darda why he wept?": {
+    answer: "Jubayr ibn Nufayr",
+    harder: ["Siyar 2/351: ya Jubayr: who asked?", "Mu'adh", "Umar", "Salman"],
+    expert: ["You weep on a day Allah honored Islam? Who said it?", "Abu Idris", "Ibn Amir", "Bilal his son"],
+    superHard: ["Abd ar-Rahman ibn Jubayr's father, who asked him, was?", "Ka'b al-Ahbar", "Fadalah", "Ubadah"],
+    extreme: ["Who was with Abu ad-Darda when the captives passed?", "Muslim ibn Mishkam", "Yazid", "Abu Umamah"]
+  },
+  "What brought that people down, said Abu ad-Darda?": {
+    answer: "They disobeyed Allah",
+    harder: ["Siyar 2/351: idh asaw Allah: what?", "They were too few", "They had no ships", "Bad weather"],
+    expert: ["Strong and on top, that nation fell because?", "They lost their king", "They ran out of food", "They were tired"],
+    superHard: ["Abu ad-Darda's reason for Cyprus's fall?", "They trusted Rome", "Their walls were weak", "Their sea froze"],
+    extreme: ["Why did the people of Cyprus meet what Jubayr saw?", "Bad luck", "Their leaders fled", "They had no army"]
+  },
+  "Servants who disobey Allah are small in His sight.": {
+    answer: "True",
+    harder: "Siyar 2/351: ma ahwan al-ibad ala Allah idha hum asawhu.",
+    expert: "How small the servants are to Allah when they disobey, said Abu ad-Darda.",
+    superHard: "Abu ad-Darda wept because disobedience makes people small before Allah.",
+    extreme: "At Cyprus, Abu ad-Darda taught that sin lowers people before Allah."
+  },
+  "How many brothers in Allah did Abu ad-Darda pray for?": {
+    answer: "360",
+    harder: ["Siyar 2/351: sittun wa thalath mi'ah khalil: how many?", "36", "100", "1,000"],
+    expert: ["Umm ad-Darda counted his brothers in Allah at?", "300", "60", "3,600"],
+    superHard: ["In his prayer, Abu ad-Darda named how many friends?", "160", "40", "600"],
+    extreme: ["The number of brothers Abu ad-Darda prayed for?", "260", "500", "70"]
+  },
+  "Who asked him why he prayed for so many?": {
+    answer: "Umm ad-Darda",
+    harder: ["Siyar 2/351: fa-qultu lahu fi dhalik: who said it?", "His son Bilal", "Salman", "Mu'adh"],
+    expert: ["Who reports the 360 brothers in Allah?", "Jubayr ibn Nufayr", "Ibn Amir", "Yazid"],
+    superHard: ["His wife heard his long dua and asked. She was?", "Khawlah", "Umm Salamah", "Asma"],
+    extreme: ["The scholar who asked Abu ad-Darda about his list?", "Hafsah", "Umm Sulaym", "Zaynab"]
+  },
+  "What do the angels say when you pray for an absent brother?": {
+    answer: "And for you the same",
+    harder: ["Siyar 2/351: wa laka bi-mithl: what?", "Ameen only", "Pray more", "Nothing"],
+    expert: ["Two angels set with you say what, said Abu ad-Darda?", "Allah heard you", "Peace be on you", "Go on"],
+    superHard: ["Why pray for 360 brothers? Because angels say?", "Well done", "May you be rich", "Ask again"],
+    extreme: ["The angels' reply to a dua for a brother in his absence?", "Be patient", "Wait", "Forgive him"]
+  },
+  "What did Alqamah ask Allah for in Sham?": {
+    answer: "A good companion",
+    harder: ["Bukhari 3742: bless me with a good pious companion: what?", "Wealth", "A safe road", "A house"],
+    expert: ["After two rak'ahs in Sham, Alqamah's dua was for?", "Knowledge", "A wife", "Rain"],
+    superHard: ["Alqamah's dua that Abu ad-Darda answered by sitting near?", "Health", "Victory", "A job"],
+    extreme: ["What did the Kufan Alqamah want from Allah in Sham?", "A teacher's book", "A horse", "A guide home"]
+  },
+  "Who came and sat by Alqamah?": {
+    answer: "Abu ad-Darda",
+    harder: ["Bukhari 3742: an old man sat by him: who?", "Mu'adh", "Ubadah", "Bilal"],
+    expert: ["Allah sent Alqamah a companion in Sham. Who?", "Salman", "Fadalah", "Abu Umamah"],
+    superHard: ["The old man in Sham who asked: where are you from?", "Ka'b", "Abu Idris", "Jubayr"],
+    extreme: ["Alqamah's answered prayer in Sham was meeting?", "Abu Ubaydah", "Khalid", "Shurahbil"]
+  },
+  "Where was Alqamah from?": {
+    answer: "Kufa",
+    harder: ["Bukhari 3742: from the people of ...: where?", "Makkah", "Yemen", "Egypt"],
+    expert: ["Abu ad-Darda asked: is not Ibn Mas'ud among you? Alqamah's city?", "Basra", "Madinah", "Ta'if"],
+    superHard: ["Alqamah, student of Ibn Mas'ud, came to Sham from?", "Hims", "Bahrain", "Jerusalem"],
+    extreme: ["The visitor who prayed for a companion lived in?", "Damascus", "Khurasan", "Oman"]
+  },
+  "Alqamah prayed two rak'ahs before asking for a companion.": {
+    answer: "True",
+    harder: "Bukhari 3742: Alqamah offered a two-rak'at prayer, then asked.",
+    expert: "In Sham, Alqamah prayed two rak'ahs and then made his dua.",
+    superHard: "Alqamah's dua for a good companion came after two rak'ahs.",
+    extreme: "Two rak'ahs, then: O Allah, give me a good companion."
+  },
+  "Which deed did he ﷺ call the best and purest?": {
+    answer: "The remembrance of Allah",
+    harder: ["Tirmidhi 3377: he said: dhikru Allah: which deed?", "Building houses", "Long travel", "Trade"],
+    expert: ["Higher in your ranks than meeting the enemy is?", "Owning horses", "Feeding guests only", "Sleeping early"],
+    superHard: ["Abu ad-Darda narrated: purest with your Master is?", "Gold and silver given", "Building walls", "Many children"],
+    extreme: ["What did he ﷺ say is better than gold and silver spent?", "Fine clothes", "A big house", "Trade profit"]
+  },
+  "Dhikr is better for you than spending what?": {
+    answer: "Gold and silver",
+    harder: ["Tirmidhi 3377: spending adh-dhahab wal-wariq: what?", "Dates and milk", "Time and sleep", "Bread and water"],
+    expert: ["The remembrance of Allah beats spending which metals?", "Iron and copper", "Bronze and tin", "Lead and brass"],
+    superHard: ["Better than giving which, said he ﷺ, is dhikr?", "Wool and cotton", "Wheat and barley", "Camels and sheep"],
+    extreme: ["In Abu ad-Darda's hadith, dhikr is better than giving?", "Salt and spices", "Oil and honey", "Horses and swords"]
+  },
+  "Who narrated the dhikr hadith in Tirmidhi 3377?": {
+    answer: "Abu ad-Darda",
+    harder: ["Tirmidhi 3377: narrated by whom?", "Abu Ayyub", "Ubadah", "Fadalah"],
+    expert: ["Mu'adh added to it, but who narrated the best-deed hadith?", "Mu'adh", "Salman", "Bilal"],
+    superHard: ["The wise man of the Ummah narrated which hadith on dhikr? Who is he?", "Abu Hurairah", "Anas", "Jabir"],
+    extreme: ["The judge of Damascus narrated it. Who?", "Abu Musa", "Abu Dharr", "Ibn Umar"]
+  },
+  "What did Abu ad-Darda keep saying as he died?": {
+    answer: "Who will work for a day like this?",
+    harder: ["Siyar 2/352: man ya'malu li-mithli yawmi hadha: what?", "Bring me water", "Call my son", "Where is Mu'adh?"],
+    expert: ["Umm ad-Darda: at death he kept repeating?", "Open the window", "I want to see Hims", "Who will judge after me?"],
+    superHard: ["His last words, about his day and resting place, were?", "Pay my debt", "Bury me in Madinah", "I have no fear"],
+    extreme: ["Abu ad-Darda's dying question to those around him?", "Is it morning?", "Where is my book?", "Who won?"]
+  },
+  "Who reported his last words?": {
+    answer: "Umm ad-Darda",
+    harder: ["Siyar 2/352: qalat Umm ad-Darda': who?", "Jubayr ibn Nufayr", "Salman", "Ibn Amir"],
+    expert: ["Who heard Abu ad-Darda say: who will work for a day like this?", "Bilal his son", "Abu Idris", "Fadalah"],
+    superHard: ["The scholar wife who told his final words?", "Khawlah", "Asma", "Safiyyah"],
+    extreme: ["Whose report gives Abu ad-Darda's dying words?", "Yazid", "Maslamah", "Muslim ibn Mishkam"]
+  },
+  "Whoever remembers death much, what grows less, he said?": {
+    answer: "His joy and his envy",
+    harder: ["Siyar 2/353: qalla farahuhu wa qalla hasaduhu: what?", "His sleep and food", "His wealth and land", "His friends"],
+    expert: ["Remembering death often lessens which two things?", "His prayers and fasts", "His children", "His knowledge"],
+    superHard: ["Abu ad-Darda: think of death much and you lose some?", "Hope and patience", "Fear and faith", "Health and strength"],
+    extreme: ["What two shrink in one who remembers death much?", "His trade and travel", "His anger and voice", "His hunger and thirst"]
+  },
+  "In which year after the Hijrah did Abu ad-Darda die?": {
+    answer: "32",
+    harder: ["Siyar 2/353: sanat ithnatayn wa thalathin: which year?", "11", "40", "60"],
+    expert: ["Al-Waqidi, Abu Mushir and Ibn Numayr give his death as?", "35", "25", "50"],
+    superHard: ["The same year as Ibn Mas'ud, Abu ad-Darda died in?", "30", "45", "20"],
+    extreme: ["Before Uthman's killing, Abu ad-Darda died in the year?", "36", "38", "28"]
+  },
+  "Did Abu ad-Darda die before or after Uthman's killing?": {
+    answer: "Before it",
+    harder: ["Siyar 2/353: qabla maqtal Uthman: when?", "After it", "On the same day", "Years after it"],
+    expert: ["Abu Abdullah al-Ash'ari: his death, against Uthman's killing?", "After it", "Long after it", "On that day"],
+    superHard: ["Abu ad-Darda's death fell where against Uthman's?", "The same week", "Ten years later", "After Yazid"],
+    extreme: ["Relative to Uthman's killing, when did Abu ad-Darda die?", "Years after it", "Months after it", "One year after it"]
+  },
+  "What did he say when Ibn Mas'ud's death reached him?": {
+    answer: "He left no one like him",
+    harder: ["Siyar 2/353: lam yukhallif ba'dahu mithlahu: what?", "He was young", "Bury him here", "I will lead now"],
+    expert: ["Hearing of Ibn Mas'ud's death, Abu ad-Darda said?", "He was from Hudhayl", "He owed me", "Kufa is lost"],
+    superHard: ["Abu ad-Darda's words for Ibn Mas'ud at his death?", "He was a poor man", "He was old", "He was strict"],
+    extreme: ["Harith ibn Zahir reports Abu ad-Darda mourning Ibn Mas'ud with?", "Let us pray", "Send his books", "Tell Umar"]
+  },
+  "How many hadith are narrated from Abu ad-Darda?": {
+    answer: "179",
+    harder: ["Siyar 2/337: mi'ah wa tis'ah wa sab'un: how many?", "79", "1,179", "17"],
+    expert: ["Abu ad-Darda's total narrated hadith?", "197", "97", "1,790"],
+    superHard: ["Adh-Dhahabi gives Abu ad-Darda how many hadith?", "155", "281", "64"],
+    extreme: ["The count of hadith from the wise man of the Ummah?", "170", "190", "119"]
+  },
+  "How many of Abu ad-Darda's hadith are in both Sahihs?": {
+    answer: "2",
+    harder: ["Siyar 2/337: ittafaqa lahu ala hadithayn: how many?", "12", "20", "8"],
+    expert: ["Al-Bukhari and Muslim agree on how many from him?", "3", "5", "7"],
+    superHard: ["Abu ad-Darda's agreed-upon hadith number?", "1", "4", "10"],
+    extreme: ["In both Sahihs together, Abu ad-Darda has?", "6", "9", "13"]
+  },
+  "How many of Abu ad-Darda's hadith are in Muslim alone?": {
+    answer: "8",
+    harder: ["Siyar 2/337: wa Muslim bi-thamaniyah: how many?", "3", "18", "80"],
+    expert: ["Only in Muslim, from Abu ad-Darda?", "2", "5", "12"],
+    superHard: ["Muslim has alone how many of his hadith?", "4", "10", "17"],
+    extreme: ["Abu ad-Darda's Muslim-only count?", "6", "9", "11"]
+  },
+  "Which Companion narrated from Abu ad-Darda?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 2/336: rawa anhu Anas ibn Malik: who?", "Abu Bakr", "Umar", "Bilal"],
+    expert: ["A senior Companion who took hadith from Abu ad-Darda?", "Abu Ubaydah", "Uthman", "Hamzah"],
+    superHard: ["Besides Fadalah and Ibn Abbas, who narrated from him?", "Khalid", "Sa'd ibn Mu'adh", "Mus'ab"],
+    extreme: ["First in adh-Dhahabi's list of those narrating from him?", "Ali", "Talhah", "Zubayr"]
   }
 };

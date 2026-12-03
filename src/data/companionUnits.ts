@@ -5495,6 +5495,62 @@ const ABU_DARDA: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The wise man of this Ummah",
+      line: "Abu ad-Darda, Uwaymir, was the wise man of this Ummah.",
+      facts: ["His name was Uwaymir ibn Zayd ibn Qays", "He was al-Ansari al-Khazraji", "He was the judge of Damascus"],
+      source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "حكيم هذه الأمة، وسيد القراء بدمشق"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abu ad-Darda's own name?", a: "Uwaymir", wrong: ["Khalid", "Jundub", "Hudhayfah"], source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "أبو الدرداء، عويمر بن زيد بن قيس"), why: "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays." },
+        { q: "What does adh-Dhahabi call Abu ad-Darda?", a: "The wise man of this Ummah", wrong: ["The sword of Allah", "The keeper of the secret", "The lion of Allah"], why: "He is the wise man of this Ummah." },
+        { q: "In which city was Abu ad-Darda the master of the reciters?", a: "Damascus", wrong: ["Kufa", "Basra", "Makkah"], why: "The master of the reciters in Damascus." },
+        { q: "Abu ad-Darda was from the Khazraj of the Ansar.", tf: true, source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "ابن ثعلبة بن عبد الله ms1336 الأنصاري، الخزرجي"), why: "Adh-Dhahabi calls him al-Ansari al-Khazraji." }
+      ]
+    },
+    {
+      slug: "trade-or-worship",
+      title: "Trade or worship",
+      line: "Abu ad-Darda left trade to give himself to worship.",
+      facts: ["He was a merchant before Islam", "Trade and worship did not come together for him", "Adh-Dhahabi: family rights must still be met"],
+      source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "كنت تاجرا قبل المبعث"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu ad-Darda's work before Islam?", a: "He was a merchant", wrong: ["He was a farmer", "He was a soldier", "He was a poet"], why: "I was a merchant before the Prophet ﷺ was sent." },
+        { q: "What did Abu ad-Darda choose when trade and worship clashed?", a: "He held to worship", wrong: ["He held to trade", "He moved to Makkah", "He did both more"], source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "فتركت التجارة، ولزمت العبادة"), why: "So I left trade and held to worship." },
+        { q: "What does adh-Dhahabi say is best?", a: "Joining both, with jihad", wrong: ["Only trade", "Only sleep", "Only travel"], source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "الأفضل جمع الأمرين مع الجهاد"), why: "The best is to join both matters, with jihad." },
+        { q: "Adh-Dhahabi says the rights of wife and children must still be met.", tf: true, source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "ولكن لا بد من النهضة بحقوق الزوجة والعيال"), why: "But the rights of the wife and children must be met." }
+      ]
+    },
+    {
+      slug: "late-to-islam",
+      title: "Last of the Ansar to Islam",
+      line: "Abu ad-Darda came to Islam late, on the day of Badr.",
+      facts: ["He accepted Islam on the day of Badr", "He was one of the last Ansar to Islam", "Umar placed him with the people of Badr"],
+      source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أن أبا الدرداء أسلم يوم بدر، وشهد أحدا"),
+      difficulty: 3,
+      questions: [
+        { q: "On which day did Abu ad-Darda accept Islam?", a: "The day of Badr", wrong: ["The day of the Hijrah", "The day of Khaybar", "The conquest of Makkah"], why: "Abu ad-Darda accepted Islam on the day of Badr." },
+        { q: "How did Abu az-Zahiriyyah describe Abu ad-Darda's Islam?", a: "One of the last Ansar to accept it", wrong: ["The first of the Ansar", "The first of Quraysh", "Before the Hijrah"], source: siyar(2, 340, "Abu ad-Darda", "Abu az-Zahiriyyah: Abu ad-Darda was one of the last of the Ansar to accept Islam.", "كان أبو الدرداء من آخر الأنصار إسلاما"), why: "Abu ad-Darda was one of the last of the Ansar to accept Islam." },
+        { q: "How much did Umar give Abu ad-Darda each month?", a: "Four hundred", wrong: ["Forty", "Four thousand", "One hundred"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وفرض له عمر في أربع مائة"), why: "Umar gave him four hundred a month." },
+        { q: "With whom did Umar place Abu ad-Darda in pay?", a: "The people of Badr", wrong: ["The people of Makkah", "The new Muslims", "The traders"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "ألحقه في البدريين"), why: "He placed him with the people of Badr." }
+      ]
+    },
+    {
+      slug: "recited-to-him",
+      title: "He recited to the Prophet ﷺ",
+      line: "Abu ad-Darda learned the Quran from the Prophet ﷺ himself.",
+      facts: ["He recited the Quran to the Prophet ﷺ", "He gathered the whole Quran in his ﷺ lifetime", "He taught recitation in Damascus"],
+      source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وهو معدود فيمن تلا على النبي -صلى الله عليه وسلم-"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did Abu ad-Darda recite the Quran?", a: "The Prophet ﷺ", wrong: ["Ubayy ibn Ka'b", "Ibn Mas'ud", "Zayd ibn Thabit"], why: "He is counted among those who recited to the Prophet ﷺ." },
+        { q: "When did Abu ad-Darda gather the whole Quran?", a: "In the Prophet's ﷺ lifetime", wrong: ["In Umar's time", "In Uthman's time", "After Yarmuk"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وهو معدود فيمن جمع القرآن في حياة رسول الله"), why: "He is counted among those who gathered the Quran in his ﷺ lifetime." },
+        { q: "Where did Abu ad-Darda sit to teach recitation?", a: "Damascus", wrong: ["Madinah", "Kufa", "Hims"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وتصدر للإقراء بدمشق في خلافة عثمان"), why: "He sat to teach recitation in Damascus in the caliphate of Uthman." },
+        { q: "Abu ad-Darda's wife was known as a scholar.", tf: true, source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وزوجته؛ أم الدرداء العالمة"), why: "Adh-Dhahabi names his wife: Umm ad-Darda the scholar." }
+      ]
+    },
+    {
       slug: "four-who-gathered",
       title: "One of four",
       line: "Abu ad-Darda was one of four who gathered the whole Quran.",
@@ -5505,6 +5561,33 @@ const ABU_DARDA: DeepUnit = {
         { q: "What had Abu ad-Darda gathered?", a: "The whole Quran", wrong: ["Gold coins", "An army", "Camels"], why: "None had collected the Quran but four." },
         { q: "Who else was among the four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Jahl", "Abu Lahab", "Musaylimah"], why: "Mu'adh, Zayd ibn Thabit and Abu Zayd were the others." },
         { q: "Anas named four men who had gathered the Quran.", tf: true, why: "None had collected the Quran but four persons." }
+      ]
+    },
+    {
+      slug: "the-companions-said",
+      title: "What the Companions said of him",
+      line: "The Companions said Abu ad-Darda followed knowledge with action.",
+      facts: ["Each Companion was known for something", "Abu ad-Darda was known for wisdom", "He followed knowledge with action most"],
+      source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أتبعنا للعلم والعمل أبو الدرداء"),
+      difficulty: 4,
+      questions: [
+        { q: "In Makhul's report, what was Abu ad-Darda known for?", a: "Wisdom", wrong: ["Mercy", "Trust", "Recitation"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وتبعهم عويمر أبو الدرداء بالعقل"), why: "Uwaymir Abu ad-Darda followed them in wisdom." },
+        { q: "Who was the most merciful of them, the Companions said?", a: "Abu Bakr", wrong: ["Umar", "Mu'adh", "Ubayy"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أرحمنا بنا أبو بكر"), why: "The most merciful of us to us is Abu Bakr." },
+        { q: "Who knew halal and haram best, the Companions said?", a: "Mu'adh", wrong: ["Abu Ubaydah", "Umar", "Abu ad-Darda"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وأعلمنا بالحرام والحلال معاذ"), why: "The most knowing of us in halal and haram is Mu'adh." },
+        { q: "Ibn Ishaq: who followed knowledge and action most?", a: "Abu ad-Darda", wrong: ["Abu Ubaydah", "Ubayy", "Ibn Mas'ud"], why: "The one of us who follows knowledge and action most is Abu ad-Darda." }
+      ]
+    },
+    {
+      slug: "one-forgotten-ayah",
+      title: "One forgotten ayah",
+      line: "For one forgotten ayah, he would travel to Bark al-Ghimad.",
+      facts: ["He loved the Quran deeply", "He would travel far for one ayah", "He said: ask me before you lose me"],
+      source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "لو أنسيت آية لم أجد أحدا يذكرنيها إلا رجلا ببرك الغماد، رحلت إليه"),
+      difficulty: 3,
+      questions: [
+        { q: "How far would Abu ad-Darda go for one forgotten ayah?", a: "To Bark al-Ghimad", wrong: ["To the next house", "Nowhere at all", "To the market"], why: "If only a man at Bark al-Ghimad could remind me, I would travel to him." },
+        { q: "What did Abu ad-Darda tell people to do while he lived?", a: "Ask me", wrong: ["Leave me", "Pay me", "Follow me to war"], source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "سلوني، فوالله لئن فقدتموني"), why: "Ask me, for by Allah, if you lose me, you will lose a great man." },
+        { q: "Abu ad-Darda said one forgotten ayah was not worth a journey.", tf: false, why: "He said he would travel to Bark al-Ghimad for it." }
       ]
     },
     {
@@ -5521,16 +5604,74 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
-      slug: "heaviest-on-the-scale",
-      title: "Heaviest on the Scale",
-      line: "Abu ad-Darda taught: good character is heaviest on the Scale.",
-      facts: ["On the Day of Judgment, deeds are weighed.", "Nothing weighs more than good character.", "Allah dislikes the rude, foul-mouthed person."],
-      source: hadith("tirmidhi", "2002", "Abu Darda", "Sahih (Al-Albani)", "Nothing is heavier on the believer's Scale on the Day of Judgment than good character, and Allah is angered by the shameless, obscene person.", "Nothing is heavier on the … Scale on the Day of Judgment than good character"),
-      difficulty: 2,
+      slug: "seek-knowledge-with-four",
+      title: "Seek knowledge with four",
+      line: "Dying, Mu'adh named Abu ad-Darda among four to learn from.",
+      facts: ["Mu'adh was asked for advice at his death", "He named four men of knowledge", "Abu ad-Darda was named first"],
+      source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "فالتمسوا العلم عند أربعة: عند عويمر أبي"),
+      difficulty: 4,
       questions: [
-        { q: "What is heaviest on the believer's Scale?", a: "Good character", wrong: ["Prayer at night", "Fasting", "Charity"], why: "Nothing is heavier than good character." },
-        { q: "Whom does Allah dislike?", a: "The rude, foul-mouthed person", wrong: ["The kind person", "The patient person", "The shy person"], why: "Allah is angered by the shameless obscene person." },
-        { q: "Good manners count on the Day of Judgment.", tf: true, why: "They are weighed on the Scale." }
+        { q: "Who named Abu ad-Darda among four to seek knowledge from?", a: "Mu'adh ibn Jabal", wrong: ["Umar", "Abu Bakr", "Ali"], why: "When death came to Mu'adh, he said: seek knowledge with four." },
+        { q: "Which of these was NOT among Mu'adh's four?", a: "Abu Hurairah", wrong: ["Salman", "Ibn Mas'ud", "Abdullah ibn Salam"], source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "الدرداء، وسلمان، وابن مسعود، وعبد الله بن سلام"), why: "The four: Abu ad-Darda, Salman, Ibn Mas'ud and Abdullah ibn Salam." },
+        { q: "Ibn Umar: who were the two wise men?", a: "Mu'adh and Abu ad-Darda", wrong: ["Abu Bakr and Umar", "Salman and Ammar", "Ubayy and Zayd"], source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "فيقول: معاذ، وأبو الدرداء"), why: "He said: Mu'adh and Abu ad-Darda." },
+        { q: "Masruq: the Companions' knowledge ended with six, Abu ad-Darda among them.", tf: true, source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "وجدت علم الصحابة انتهى إلى ستة"), why: "Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud." }
+      ]
+    },
+    {
+      slug: "sent-to-sham",
+      title: "Sent to teach Sham",
+      line: "Umar sent Abu ad-Darda to teach the Quran in Sham.",
+      facts: ["Sham needed teachers of the Quran", "Abu Ayyub was old and Ubayy was ill", "Mu'adh, Ubadah and Abu ad-Darda went"],
+      source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "فخرج: معاذ، وعبادة، وأبو الدرداء"),
+      difficulty: 4,
+      questions: [
+        { q: "Who wrote to Umar asking for teachers for Sham?", a: "Yazid ibn Abi Sufyan", wrong: ["Khalid ibn al-Walid", "Amr ibn al-As", "Abu Ubaydah"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "كتب إليه يزيد بن أبي سفيان"), why: "Yazid ibn Abi Sufyan wrote to him." },
+        { q: "Why did Abu Ayyub not go to Sham?", a: "He was a very old man", wrong: ["He was ill", "He was in Yemen", "He refused"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "هذا شيخ كبير - لأبي أيوب"), why: "They said: this one is a very old man, meaning Abu Ayyub." },
+        { q: "Which city did Umar tell them to start with?", a: "Hims", wrong: ["Damascus", "Jerusalem", "Aleppo"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "فقال عمر: ابدؤوا بحمص"), why: "Umar said: begin with Hims." },
+        { q: "Where did Abu ad-Darda go after Hims?", a: "Damascus", wrong: ["Palestine", "Egypt", "Madinah"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "وخرج أبو الدرداء إلى دمشق، ومعاذ إلى فلسطين"), why: "Abu ad-Darda went to Damascus, and Mu'adh to Palestine." },
+        { q: "Abu ad-Darda stayed in Damascus until he died.", tf: true, source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "ولم يزل أبو الدرداء بدمشق حتى مات"), why: "Abu ad-Darda stayed in Damascus until he died." }
+      ]
+    },
+    {
+      slug: "first-judge",
+      title: "The first judge of Damascus",
+      line: "Abu ad-Darda was the first known judge of Damascus.",
+      facts: ["He became judge under Uthman", "His house was at Bab al-Barid", "He asked people to repeat their case"],
+      source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "فهو أول من ذكر لنا من قضاتها"),
+      difficulty: 3,
+      questions: [
+        { q: "In whose time did Abu ad-Darda become judge of Damascus?", a: "Uthman", wrong: ["Abu Bakr", "Ali", "The Prophet ﷺ"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وولي القضاء بدمشق، في دولة عثمان"), why: "He became judge in Damascus in the time of Uthman." },
+        { q: "Where was Abu ad-Darda's house in Damascus?", a: "Bab al-Barid", wrong: ["Bab Tuma", "The citadel", "Outside the walls"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وداره بباب البريد"), why: "His house was at Bab al-Barid." },
+        { q: "What did he say after judging, as the two turned to go?", a: "Come back and tell me your case again", wrong: ["Pay the fine now", "Never return", "Go to Madinah"], source: siyar(2, 345, "Abu ad-Darda", "Yahya ibn Sa'id: when Abu ad-Darda judged between two people and they turned to leave, he would look at them and say: come back to me and tell me your case again. Abu ad-Darda wrote to Maslamah ibn Mukhallad: when a servant does a sin against Allah, Allah hates him, and when Allah hates him, He makes His servants hate him.", "ارجعا إلي، أعيدا علي قضيتكما"), why: "Come back to me, and tell me your case again." },
+        { q: "Abu ad-Darda is the first judge of Damascus on record.", tf: true, why: "He is the first of its judges mentioned to us." }
+      ]
+    },
+    {
+      slug: "the-reading-circle",
+      title: "A circle of 1,600",
+      line: "Over 1,600 students read the Quran in his circle.",
+      facts: ["They read in groups of ten", "Each ten had their own teacher", "He walked among them, standing"],
+      source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "فجاؤوا ألفا وست ms1341 مائة ونيفا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many were in Abu ad-Darda's reading circle?", a: "Over 1,600", wrong: ["About 40", "About 300", "Over 16,000"], why: "They came to one thousand six hundred and some." },
+        { q: "In groups of how many did they read?", a: "Ten", wrong: ["Two", "Fifty", "A hundred"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "ويتسابقون عشرة عشرة"), why: "They read, racing each other ten by ten." },
+        { q: "Who was at the front of his students?", a: "Ibn Amir", wrong: ["Ibn Abbas", "Ibn Umar", "Ibn Mas'ud"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "وكان ابن عامر مقدما فيهم"), why: "Ibn Amir was at the front of them." },
+        { q: "When a student mastered his part, where did he go?", a: "To recite to Abu ad-Darda", wrong: ["Home to rest", "To the market", "To Madinah"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "فإذا أحكم الرجل منهم، تحول إلى أبي الدرداء"), why: "When a man mastered it, he moved to Abu ad-Darda to recite to him." },
+        { q: "Abu ad-Darda began these circles for reciting.", tf: true, source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "وهو الذي سن هذه الحلق للقراءة"), why: "He is the one who began these circles for reciting." }
+      ]
+    },
+    {
+      slug: "any-feast",
+      title: "Is there a wedding feast?",
+      line: "If there was no feast to attend, he said: I am fasting.",
+      facts: ["After teaching he asked about feasts", "He went to a wedding or aqiqah", "If none, he fasted that day"],
+      source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "هل من وليمة أو عقيقة"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu ad-Darda ask his students before getting up?", a: "Is there a feast we can attend?", wrong: ["Who owes me money?", "Who will carry me?", "What is for dinner?"], why: "Is there a wedding feast or an aqiqah we can attend?" },
+        { q: "If there was no feast, what did he say?", a: "O Allah, I am fasting", wrong: ["Then I will sleep", "Then bring food", "Then go home"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "اللهم إني أشهدك أني صائم"), why: "O Allah, I bear witness to You that I am fasting." },
+        { q: "Abu ad-Darda would answer invitations to an aqiqah.", tf: true, why: "Is there a wedding feast or an aqiqah we can attend?" }
       ]
     },
     {
@@ -5547,6 +5688,114 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
+      slug: "partners-in-reward",
+      title: "Partners in the reward",
+      line: "The one who teaches and the one who learns share the reward.",
+      facts: ["He feared scholars passing on", "He urged the ignorant to learn", "Knowing without doing brings seven woes"],
+      source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "فإن العالم والمتعلم شريكان في الأجر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu ad-Darda say teacher and learner share?", a: "The reward", wrong: ["The money", "The blame", "Nothing"], why: "The one who teaches and the one who learns are partners in the reward." },
+        { q: "What worried Abu ad-Darda about the scholars?", a: "They were passing away", wrong: ["They were too rich", "They were too young", "They spoke too much"], source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "ما لي أرى علماءكم يذهبون"), why: "Why do I see your scholars leaving and your ignorant not learning?" },
+        { q: "How many woes for one who knows and does not act?", a: "Seven", wrong: ["One", "Three", "Ten"], source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "وويل للذي يعلم ولا يعمل سبع مرات"), why: "Woe seven times to the one who knows and does not act." },
+        { q: "Abu ad-Darda said there is one woe for one who does not know.", tf: true, source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "ويل للذي لا يعلم مرة"), why: "Woe once to the one who does not know." }
+      ]
+    },
+    {
+      slug: "alqamah-prayer",
+      title: "An answered prayer in Sham",
+      line: "Alqamah prayed for a good companion, and met Abu ad-Darda.",
+      facts: ["Alqamah prayed two rak'ahs in Sham", "He asked Allah for a good companion", "An old man sat by him: Abu ad-Darda"],
+      source: hadith("bukhari", "3742", "Alqamah", "Sahih", "Alqamah said: I went to Sham, prayed two rak'ahs and said: O Allah, give me a good companion. An old man came and sat by me, and they said: this is Abu ad-Darda. I said: I prayed to Allah for a good companion, and He sent you to me.", "Bless me with a good pious companion"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Alqamah ask Allah for in Sham?", a: "A good companion", wrong: ["Wealth", "A safe road", "A house"], why: "O Allah, bless me with a good pious companion." },
+        { q: "Who came and sat by Alqamah?", a: "Abu ad-Darda", wrong: ["Mu'adh", "Ubadah", "Bilal"], why: "An old man came and sat by my side: it was Abu ad-Darda." },
+        { q: "Where was Alqamah from?", a: "Kufa", wrong: ["Makkah", "Yemen", "Egypt"], why: "He asked me: where are you from? I said: from the people of Kufa." },
+        { q: "Alqamah prayed two rak'ahs before asking for a companion.", tf: true, why: "I offered a two-rak'at prayer and then said: O Allah." }
+      ]
+    },
+    {
+      slug: "reflection",
+      title: "His most frequent worship",
+      line: "His wife said his most frequent worship was reflection.",
+      facts: ["Awn asked Umm ad-Darda about his worship", "She said: reflection and taking lessons", "He feared a heart scattered by wealth"],
+      source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "قالت: التفكر والاعتبار"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu ad-Darda's most frequent worship, says Umm ad-Darda?", a: "Reflection and taking lessons", wrong: ["Long travel", "Giving speeches", "Writing poems"], why: "She said: reflection and taking lessons." },
+        { q: "What is the scattering of the heart, said Abu ad-Darda?", a: "Having wealth in every valley", wrong: ["Having no friends", "Forgetting names", "Sleeping too much"], source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "أن يجعل لي في كل واد مال"), why: "That I have wealth in every valley." },
+        { q: "Abu ad-Darda sought refuge from a scattered heart.", tf: true, source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "أعوذ بالله من تفرقة القلب"), why: "I seek refuge with Allah from the scattering of the heart." }
+      ]
+    },
+    {
+      slug: "three-he-loved",
+      title: "Three things people hate",
+      line: "He loved poverty, sickness and death, for Allah's sake.",
+      facts: ["Poverty, as humility before his Lord", "Death, out of longing for his Lord", "Sickness, to wipe away his sins"],
+      source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "ثلاثة أحبهن ويكرههن الناس: الفقر، والمرض، والموت"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Abu ad-Darda love poverty?", a: "As humility before his Lord", wrong: ["To avoid tax", "To be praised", "To travel light"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "أحب الفقر تواضعا لربي"), why: "I love poverty as humility before my Lord." },
+        { q: "Why did Abu ad-Darda love death?", a: "Out of longing for his Lord", wrong: ["He was tired", "He was afraid", "He was in debt"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "والموت اشتياقا لربي"), why: "Death out of longing for my Lord." },
+        { q: "Why did Abu ad-Darda love sickness?", a: "As an expiation for his sins", wrong: ["To rest from work", "To get visitors", "To skip travel"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "والمرض تكفيرا لخطيئتي"), why: "Sickness as an expiation for my sins." }
+      ]
+    },
+    {
+      slug: "his-eye",
+      title: "Not yet done with my sins",
+      line: "He lost his eye's sight, yet prayed only for his sins.",
+      facts: ["His eye hurt until its sight went", "People said: why not pray for it?", "He was still praying for his sins"],
+      source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "ما فرغت بعد من دعائه لذنوبي، فكيف أدعو لعيني"),
+      difficulty: 4,
+      questions: [
+        { q: "What happened to Abu ad-Darda's eye?", a: "It hurt until its sight went", wrong: ["It was hit by an arrow", "It healed at once", "Nothing happened"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "أن أبا الدرداء أوجعت عينه حتى ذهبت"), why: "Abu ad-Darda's eye hurt until its sight went." },
+        { q: "Why did he not pray for his eye?", a: "He had not finished praying for his sins", wrong: ["He did not believe in dua", "He was too busy", "He forgot"], why: "I have not yet finished praying for my sins; how can I pray for my eye?" },
+        { q: "Abu ad-Darda cared more about his sins than his eye.", tf: true, why: "He said he had not finished praying for his sins." }
+      ]
+    },
+    {
+      slug: "advise-me",
+      title: "Advise me",
+      line: "Remember Allah in ease, and He will remember you in hardship.",
+      facts: ["A man asked him for advice", "Remember Allah in ease", "Count yourself among the dead"],
+      source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "اذكر الله في السراء، يذكرك في الضراء"),
+      difficulty: 3,
+      questions: [
+        { q: "Remember Allah in ease, and He will remember you in what?", a: "Hardship", wrong: ["Wealth", "Travel", "Sleep"], why: "Remember Allah in times of ease, and He will remember you in hardship." },
+        { q: "When you remember the dead, what did he advise?", a: "Count yourself as one of them", wrong: ["Forget them quickly", "Cry all day", "Visit their houses"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وإذا ذكرت الموتى، فاجعل نفسك كأحدهم"), why: "When you remember the dead, count yourself as one of them." },
+        { q: "What is better than much that distracts you?", a: "A little that is enough", wrong: ["Even more", "Nothing at all", "Gold"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "واعلم أن قليلا يغنيك خير من كثير يلهيك"), why: "A little that is enough for you is better than much that distracts you." },
+        { q: "Whose dua did he warn people to beware of?", a: "The one who was wronged", wrong: ["The traveller", "The rich man", "The child"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وإياك ms1343 ودعوة المظلوم"), why: "Beware of the dua of the one wronged." },
+        { q: "Abu ad-Darda said that sin is soon forgotten.", tf: false, source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وأن البر لا يبلى، وأن الإثم لا ينسى"), why: "Goodness does not wear out, and sin is not forgotten." }
+      ]
+    },
+    {
+      slug: "best-of-deeds",
+      title: "Better than gold and silver",
+      line: "He narrated: the remembrance of Allah is the best deed.",
+      facts: ["He ﷺ asked: shall I tell you the best deed?", "Better than spending gold and silver", "It is the remembrance of Allah"],
+      source: hadith("tirmidhi", "3377", "Abu ad-Darda", "Sahih (Al-Albani)", "The Prophet ﷺ said: shall I not tell you of the best of your deeds, the purest with your Master, the highest in your ranks, better for you than spending gold and silver and better than meeting your enemy? They said: yes. He said: the remembrance of Allah.", "Should I not inform you of the best of your deed"),
+      difficulty: 3,
+      questions: [
+        { q: "Which deed did he ﷺ call the best and purest?", a: "The remembrance of Allah", wrong: ["Building houses", "Long travel", "Trade"], why: "He said: the remembrance of Allah." },
+        { q: "Dhikr is better for you than spending what?", a: "Gold and silver", wrong: ["Dates and milk", "Time and sleep", "Bread and water"], why: "Better for you than spending gold and silver." },
+        { q: "Who narrated the dhikr hadith in Tirmidhi 3377?", a: "Abu ad-Darda", wrong: ["Abu Ayyub", "Ubadah", "Fadalah"], why: "Abu ad-Darda narrated that the Prophet ﷺ said it." }
+      ]
+    },
+    {
+      slug: "heaviest-on-the-scale",
+      title: "Heaviest on the Scale",
+      line: "Abu ad-Darda taught: good character is heaviest on the Scale.",
+      facts: ["On the Day of Judgment, deeds are weighed.", "Nothing weighs more than good character.", "Allah dislikes the rude, foul-mouthed person."],
+      source: hadith("tirmidhi", "2002", "Abu Darda", "Sahih (Al-Albani)", "Nothing is heavier on the believer's Scale on the Day of Judgment than good character, and Allah is angered by the shameless, obscene person.", "Nothing is heavier on the … Scale on the Day of Judgment than good character"),
+      difficulty: 2,
+      questions: [
+        { q: "What is heaviest on the believer's Scale?", a: "Good character", wrong: ["Prayer at night", "Fasting", "Charity"], why: "Nothing is heavier than good character." },
+        { q: "Whom does Allah dislike?", a: "The rude, foul-mouthed person", wrong: ["The kind person", "The patient person", "The shy person"], why: "Allah is angered by the shameless obscene person." },
+        { q: "Good manners count on the Day of Judgment.", tf: true, why: "They are weighed on the Scale." }
+      ]
+    },
+    {
       slug: "no-cursing",
       title: "Cursers cannot intercede",
       line: "Abu ad-Darda warned: people who curse will not intercede.",
@@ -5560,6 +5809,33 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
+      slug: "360-brothers",
+      title: "360 brothers in his prayers",
+      line: "Abu ad-Darda prayed for 360 brothers in Allah by name.",
+      facts: ["He had 360 brothers in Allah", "He prayed for them in his prayer", "He wanted the angels to pray for him"],
+      source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "كان لأبي الدرداء ستون وثلاث مائة خليل في الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How many brothers in Allah did Abu ad-Darda pray for?", a: "360", wrong: ["36", "100", "1,000"], why: "Abu ad-Darda had three hundred and sixty brothers in Allah." },
+        { q: "Who asked him why he prayed for so many?", a: "Umm ad-Darda", wrong: ["His son Bilal", "Salman", "Mu'adh"], why: "Umm ad-Darda said: I asked him about it." },
+        { q: "What do the angels say when you pray for an absent brother?", a: "And for you the same", wrong: ["Ameen only", "Pray more", "Nothing"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "وكل الله به ملكين يقولان: ولك بمثل"), why: "Allah sets two angels with him who say: and for you the same." }
+      ]
+    },
+    {
+      slug: "cyprus",
+      title: "Tears at Cyprus",
+      line: "On the day Cyprus was conquered, Abu ad-Darda wept.",
+      facts: ["The captives passed by him", "Jubayr asked: you weep on such a day?", "He said: how small sinners are to Allah"],
+      source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "لما فتحت قبرس، مر بالسبي على أبي الدرداء، فبكى"),
+      difficulty: 4,
+      questions: [
+        { q: "When did Abu ad-Darda weep?", a: "When Cyprus was conquered", wrong: ["When Makkah was opened", "At his wedding", "At Badr"], why: "When Cyprus was conquered, the captives passed by him and he wept." },
+        { q: "Who asked Abu ad-Darda why he wept?", a: "Jubayr ibn Nufayr", wrong: ["Mu'adh", "Umar", "Salman"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "قال: يا جبير! بينا هذه الأمة قاهرة ظاهرة"), why: "He answered: O Jubayr, this nation was strong and on top." },
+        { q: "What brought that people down, said Abu ad-Darda?", a: "They disobeyed Allah", wrong: ["They were too few", "They had no ships", "Bad weather"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "إذ عصوا الله، فلقوا ما ترى"), why: "They disobeyed Allah, and they met what you see." },
+        { q: "Servants who disobey Allah are small in His sight.", tf: true, source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "ما أهون العباد على الله إذا هم عصوه"), why: "How small the servants are to Allah when they disobey Him." }
+      ]
+    },
+    {
       slug: "prayer-remains",
       title: "Only the prayer is left",
       line: "In old age, Abu ad-Darda grieved that good habits were fading.",
@@ -5570,6 +5846,46 @@ const ABU_DARDA: DeepUnit = {
         { q: "Why was Abu ad-Darda angry?", a: "People left their good habits", wrong: ["He lost money", "He was hungry", "Someone took his camel"], why: "I do not find them doing the good things they used to do." },
         { q: "Which good deed did people still keep?", a: "Praying in congregation", wrong: ["Fasting every day", "Night travel", "Long trade trips"], why: "Except the offering of congregational prayer." },
         { q: "Who told this story about Abu ad-Darda?", a: "His wife Umm ad-Darda", wrong: ["Abu Jahl", "Caesar", "Alqamah"], why: "Salim heard Umm ad-Darda saying it." }
+      ]
+    },
+    {
+      slug: "his-last-words",
+      title: "Who will work for a day like this?",
+      line: "Dying, he asked: who will work for a day like this?",
+      facts: ["Umm ad-Darda heard his last words", "He spoke of his day and his resting place", "He urged people to prepare"],
+      source: siyar(2, 352, "Abu ad-Darda", "Umm ad-Darda: when death came to Abu ad-Darda, he began to say: who will work for a day like this day of mine? Who will work for a resting place like this one of mine?", "من يعمل لمثل يومي هذا، من يعمل لمثل مضجعي هذا"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu ad-Darda keep saying as he died?", a: "Who will work for a day like this?", wrong: ["Bring me water", "Call my son", "Where is Mu'adh?"], why: "Who will work for a day like this day of mine?" },
+        { q: "Who reported his last words?", a: "Umm ad-Darda", wrong: ["Jubayr ibn Nufayr", "Salman", "Ibn Amir"], why: "Umm ad-Darda: when death came to him, he began to say this." },
+        { q: "Whoever remembers death much, what grows less, he said?", a: "His joy and his envy", wrong: ["His sleep and food", "His wealth and land", "His friends"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "من أكثر ذكر الموت، قل فرحه، وقل حسده"), why: "Whoever remembers death much, his joy and his envy grow less." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Before the days of trial",
+      line: "Abu ad-Darda died in the year 32, before Uthman's killing.",
+      facts: ["Al-Waqidi and others: the year 32", "He died before Uthman was killed", "He mourned Ibn Mas'ud before he died"],
+      source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "مات أبو الدرداء سنة اثنتين وثلاثين"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year after the Hijrah did Abu ad-Darda die?", a: "32", wrong: ["11", "40", "60"], why: "Al-Waqidi, Abu Mushir and Ibn Numayr: he died in the year thirty-two." },
+        { q: "Did Abu ad-Darda die before or after Uthman's killing?", a: "Before it", wrong: ["After it", "On the same day", "Years after it"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "مات أبو الدرداء قبل مقتل عثمان"), why: "Abu ad-Darda died before the killing of Uthman." },
+        { q: "What did he say when Ibn Mas'ud's death reached him?", a: "He left no one like him", wrong: ["He was young", "Bury him here", "I will lead now"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "أما إنه لم يخلف بعده مثله"), why: "He has not left anyone like him after him." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "179 hadith",
+      line: "One hundred and seventy-nine hadith are narrated from him.",
+      facts: ["179 hadith are narrated from him", "Two are in both Sahihs", "Anas ibn Malik narrated from him"],
+      source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "ويروى له: مائة وتسعة وسبعون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are narrated from Abu ad-Darda?", a: "179", wrong: ["79", "1,179", "17"], why: "One hundred and seventy-nine hadith are narrated from him." },
+        { q: "How many of Abu ad-Darda's hadith are in both Sahihs?", a: "2", wrong: ["12", "20", "8"], source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "واتفقا له على حديثين"), why: "Al-Bukhari and Muslim agree on two of them." },
+        { q: "How many of Abu ad-Darda's hadith are in Muslim alone?", a: "8", wrong: ["3", "18", "80"], source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "وانفرد البخاري بثلاثة، ومسلم بثمانية"), why: "Al-Bukhari alone has three, and Muslim alone eight." },
+        { q: "Which Companion narrated from Abu ad-Darda?", a: "Anas ibn Malik", wrong: ["Abu Bakr", "Umar", "Bilal"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "روى عنه: أنس بن مالك، وفضالة بن عبيد، وابن عباس"), why: "Anas, Fadalah ibn Ubayd and Ibn Abbas narrated from him." }
       ]
     }
   ]
