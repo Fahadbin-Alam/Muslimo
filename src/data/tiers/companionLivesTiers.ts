@@ -29703,5 +29703,423 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "The son asked for the shirt and the Prophet ﷺ said no.",
     superHard: "The Prophet ﷺ kept his shirt and sent the son away.",
     extreme: "The son's request for the shirt was turned down."
+  },
+  // Companion lives: Umayr ibn Sa'd, Mu'ayqib, Safwan ibn Umayyah and Abu Sufyan ibn al-Harith
+  // Umayr ibn Sa'd. His life in order: Siyar A'lam an-Nubala 2/557-560.
+  "What did Umar call Umayr ibn Sa'd, out of admiration?": {
+    answer: "One of a kind",
+    harder: ["Siyar 2/560: yusammihi: nasij wahdihi: what?", "The sword of Islam", "The scholar of the ummah", "The keeper of secrets"],
+    expert: ["Umar's name for Umayr, per Ibn Sirin?", "The faithful one", "The Badri", "The orphan"],
+    superHard: ["Nasij wahdihi: what did Umar mean by it?", "A weaver by trade", "A lonely man", "A man without family"],
+    extreme: ["The nickname Umar gave the governor of Hims?", "The truthful", "The patient", "The generous"]
+  },
+  "Which conquest did Umayr ibn Sa'd witness with Abu Ubaydah?": {
+    answer: "Damascus",
+    harder: ["Siyar 2/557: shahida fath ... ma'a Abi Ubaydah: which?", "Makkah", "Khaybar", "Ta'if"],
+    expert: ["Umayr was present at the conquest of which Syrian city?", "Antioch", "Aleppo", "Gaza"],
+    superHard: ["With Abu Ubaydah, Umayr saw the conquest of?", "Alexandria", "Kufah", "Tustar"],
+    extreme: ["The great city whose conquest Umayr witnessed?", "Ctesiphon", "Rome", "Basrah"]
+  },
+  "Which two cities did Umayr govern for Umar?": {
+    answer: "Damascus and Hims",
+    harder: ["Siyar 2/557: wa waliya ... wa ... li-Umar: which?", "Madinah and Makkah", "Bahrain and Oman", "Yemen and Najran"],
+    expert: ["Umayr's two governorships for Umar were?", "Kufah and Mada'in", "Jerusalem and Gaza", "Egypt and Alexandria"],
+    superHard: ["Umar trusted Umayr with which Syrian cities?", "Aleppo and Antioch", "Busra and Amman", "Tyre and Sidon"],
+    extreme: ["Which pair of cities did Umayr ibn Sa'd rule?", "Ta'if and Jeddah", "Basrah and Ahwaz", "Mosul and Raqqah"]
+  },
+  "Umayr ibn Sa'd was counted among the ascetics.": {
+    answer: "True",
+    harder: "Siyar 2/558: wa kana min az-zuhhad: true?",
+    expert: "Al-Qaddah counts Umayr ibn Sa'd among the people of zuhd.",
+    superHard: "The governor of Hims, Umayr, was one of the ascetics.",
+    extreme: "Umayr ibn Sa'd lived as one of the ascetics."
+  },
+  "Whom did Umayr succeed as governor of Hims?": {
+    answer: "Sa'id ibn Amir",
+    harder: ["Siyar 2/559: tuwuffiya ... wa qama makanahu Umayr: who?", "Abu Ubaydah", "Mu'adh ibn Jabal", "Shurahbil ibn Hasanah"],
+    expert: ["The governor of Hims before Umayr?", "Abu ad-Darda", "Ubadah ibn as-Samit", "Habib ibn Maslamah"],
+    superHard: ["Ibn Shihab: when he died, Umayr took his place: who?", "Mu'awiyah", "Abu Hurayrah", "Salman"],
+    extreme: ["Umayr's predecessor in Hims, son of Hidhyam's line?", "Iyad ibn Ghanm", "Yazid ibn Abi Sufyan", "Amr ibn al-As"]
+  },
+  "To which tribe of the Ansar did Umayr belong?": {
+    answer: "The Aws",
+    harder: ["Siyar 2/557: al-Ansari, al-...: which?", "Banu Sa'idah", "Banu an-Najjar", "Banu Zurayq"],
+    expert: ["Umayr ibn Sa'd was an Ansari of?", "Banu al-Harith", "Banu Salimah", "Banu Bayadah"],
+    superHard: ["The Ansari branch Umayr came from?", "Banu Dinar", "Banu Mazin", "Banu Adi"],
+    extreme: ["Al-Awsi means Umayr was from?", "The Khazraj", "Banu Qaynuqa", "Quraysh"]
+  },
+  "Whose words did Umayr report to the Prophet ﷺ?": {
+    answer: "Al-Julas ibn Suwayd's",
+    harder: ["Siyar 2/558: rafa'a ila an-Nabi ﷺ kalam al-...: whose?", "Ubayy ibn Khalaf's", "Al-Akhnas's", "Wahb's"],
+    expert: ["The guardian whose words Umayr carried to the Prophet ﷺ?", "Ibn Ubayy's", "Abu Lahab's", "Musaylimah's"],
+    superHard: ["Umayr told the Prophet ﷺ what his guardian said: who?", "Mu'attib ibn Qushayr's", "Nabtal's", "Qays's"],
+    extreme: ["Whose speech did young Umayr report?", "Abu Sufyan's", "Al-Walid's", "Umayyah's"]
+  },
+  "How was Umayr related to al-Julas ibn Suwayd?": {
+    answer: "He was an orphan in his care",
+    harder: ["Siyar 2/558: wa kana yatiman fi hijrihi: how?", "He was his slave", "He was his uncle", "He was his rival"],
+    expert: ["Umayr's place in al-Julas's household?", "Hired worker", "Guest", "Neighbour"],
+    superHard: ["Al-Julas raised Umayr as?", "His own son by birth", "His servant", "His student"],
+    extreme: ["Umayr grew up under al-Julas as?", "His prisoner", "His grandson", "His heir"]
+  },
+  "What did Ibn Umar say to Umayr's son about his father?": {
+    answer: "No Companion was better than him",
+    harder: ["Siyar 2/559: ma kana min al-muslimin rajul ... afdal min abik: what?", "He was the oldest Companion", "He was a poor rider", "He wrote the Quran"],
+    expert: ["Ibn Umar's praise of Umayr ibn Sa'd?", "He knew all the hadith", "He was brave only", "He was very rich"],
+    superHard: ["To Abd ar-Rahman ibn Umayr, Ibn Umar said his father was?", "Average", "Harsh", "Unknown"],
+    extreme: ["How highly did Ibn Umar rank Umayr?", "Below most Companions", "Equal to Abu Hurayrah only", "Not a Companion"]
+  },
+  "Who, on the pulpit of Hims, said: what an excellent man Umayr was?": {
+    answer: "Mu'awiyah",
+    harder: ["Siyar 2/559: khataba ... ala minbar Hims: who?", "Yazid ibn Abi Sufyan", "Khalid ibn al-Walid", "Amr ibn al-As"],
+    expert: ["The governor of all Syria who praised Umayr?", "Abu Musa", "Ubadah", "Habib"],
+    superHard: ["Wa li-ni'ma al-Umayr kan: who said it?", "Sa'id ibn Amir", "Ibn Umar", "Abu ad-Darda"],
+    extreme: ["Who listed Hims's good governors and praised Umayr?", "Iyad ibn Ghanm", "Shurahbil", "Salman"]
+  },
+  "Who was the first governor of Hims, in Mu'awiyah's speech?": {
+    answer: "Iyad ibn Ghanm",
+    harder: ["Siyar 2/559: awwal man waliya alaykum: who?", "Mu'awiyah himself", "Abu Ubaydah", "Khalid"],
+    expert: ["Mu'awiyah named the first governor of Hims as?", "Sa'id ibn Zayd", "Habib ibn Maslamah", "Abu ad-Darda"],
+    superHard: ["The governor of Hims who came before Sa'id ibn Amir?", "Ubadah ibn as-Samit", "Shurahbil", "Yazid"],
+    extreme: ["Who, said Mu'awiyah, was better than him and governed first?", "Umayr", "Amr ibn al-As", "Khalid ibn Sa'id"]
+  },
+  "According to al-Qaddah, Umayr fought in the Prophet's ﷺ battles.": {
+    answer: "False",
+    harder: "Siyar 2/558: lam yashhad shay'an min al-mashahid: Umayr fought in them.",
+    expert: "Al-Qaddah says Umayr ibn Sa'd was at many of the Prophet's ﷺ battles.",
+    superHard: "Al-Qaddah counts Umayr among the men of Badr and Uhud.",
+    extreme: "Umayr ibn Sa'd fought beside the Prophet ﷺ, per al-Qaddah."
+  },
+  // Mu'ayqib ibn Abi Fatimah. His life in order: Siyar A'lam an-Nubala 2/491-493.
+  "What was Mu'ayqib trusted to keep for the Prophet ﷺ?": {
+    answer: "His seal ring",
+    harder: ["Siyar 2/491: wa kana aminan ala khatam an-Nabi ﷺ: what?", "His mantle", "His bow", "His staff"],
+    expert: ["The Prophet's ﷺ item in Mu'ayqib's keeping?", "His shield", "His turban", "His mat"],
+    superHard: ["Mu'ayqib was amin over the Prophet's ﷺ?", "Letters to kings", "Camels of charity", "Spare sandals"],
+    extreme: ["What does khatam mean in Mu'ayqib's title?", "His helmet", "His sword belt", "His drinking cup"]
+  },
+  "Mu'ayqib was an ally of which clan?": {
+    answer: "Banu Abd Shams",
+    harder: ["Siyar 2/491: wa min hulafa' Bani ...: which?", "Banu Adi", "Banu Taym", "Banu Sahm"],
+    expert: ["The Qurashi clan Mu'ayqib was allied to?", "Banu Jumah", "Banu Asad", "Banu Nawfal"],
+    superHard: ["Ad-Dawsi by tribe, ally of which Makkan clan?", "Banu Abd ad-Dar", "Banu Amir", "Banu Muttalib"],
+    extreme: ["Mu'ayqib's Makkan alliance was with?", "Banu Thaqif", "Banu Kinanah", "Banu Khuza'ah"]
+  },
+  "What did Abu Bakr put Mu'ayqib in charge of?": {
+    answer: "The fay'",
+    harder: ["Siyar 2/491: ista'malahu Abu Bakr ala al-...: what?", "The ships", "The prisons", "The mint"],
+    expert: ["Mu'ayqib's post under Abu Bakr?", "Leading the prayer", "Writing the Quran", "Judging in Yemen"],
+    superHard: ["Abu Bakr trusted Mu'ayqib with?", "The Ka'bah's keys", "The army of Iraq", "The water of Zamzam"],
+    extreme: ["Under Abu Bakr, Mu'ayqib handled?", "The poets", "The horses of war", "The Bedouin tribes"]
+  },
+  "What did Mu'ayqib look after for Umar?": {
+    answer: "The treasury",
+    harder: ["Siyar 2/491: wa waliya bayt al-mal li-Umar: what?", "The courts", "The calendar", "The roads"],
+    expert: ["Umar's bayt al-mal was kept by?", "Umar's armour", "The camels of zakat only", "The letters"],
+    superHard: ["Mu'ayqib's job in Umar's caliphate?", "Governor of Egypt", "Commander at Qadisiyyah", "Teacher in Kufah"],
+    extreme: ["Under Umar, Mu'ayqib looked after?", "The masjid lamps", "The wells", "The markets"]
+  },
+  "How many hadiths did Mu'ayqib narrate?": {
+    answer: "Two",
+    harder: ["Siyar 2/491: rawa hadithayn: how many?", "Seventy", "Five", "One hundred"],
+    expert: ["Mu'ayqib's number of hadiths?", "Four hundred", "Twelve", "Forty"],
+    superHard: ["Adh-Dhahabi counts Mu'ayqib's hadiths at?", "Three", "Ten", "Fifty"],
+    extreme: ["How few hadiths did the keeper of the ring narrate?", "One", "Six", "Nine"]
+  },
+  "Adh-Dhahabi accepts the claim that Mu'ayqib was at Badr.": {
+    answer: "False",
+    harder: "Siyar 2/491: wa la yasihhu hadha: adh-Dhahabi accepts Badr for Mu'ayqib.",
+    expert: "Adh-Dhahabi agrees with Ibn Mandah that Mu'ayqib fought at Badr.",
+    superHard: "Mu'ayqib being at Badr is sound, says adh-Dhahabi.",
+    extreme: "Adh-Dhahabi confirms Ibn Mandah's report that Mu'ayqib was a Badri."
+  },
+  "To which land did Mu'ayqib make his first hijrah?": {
+    answer: "Abyssinia",
+    harder: ["Siyar 2/491: wa lahu hijrah ila al-...: where?", "Ta'if", "Syria", "Bahrain"],
+    expert: ["Mu'ayqib's hijrah before Madinah was to?", "Iraq", "Oman", "Najran"],
+    superHard: ["Mu'ayqib came back with Ja'far from?", "Yemen", "Egypt", "Persia"],
+    extreme: ["The land of an-Najashi where Mu'ayqib emigrated?", "Rome", "India", "Sham"]
+  },
+  "Which illness was Mu'ayqib tested with?": {
+    answer: "Leprosy",
+    harder: ["Siyar 2/491: wa kana mubtala bil-judham: which?", "Fever", "Plague", "Paralysis"],
+    expert: ["Mu'ayqib's long illness was?", "A lame leg", "A cough", "Weak eyes"],
+    superHard: ["The disease that spread in Mu'ayqib?", "Malaria", "Smallpox", "Gout"],
+    extreme: ["Al-judham, Mu'ayqib's trial, is?", "Blindness", "Deafness", "A broken back"]
+  },
+  "What did Umar call Mu'ayqib when asking the two Yemenis for treatment?": {
+    answer: "This righteous man",
+    harder: ["Siyar 2/492: li-hadha ar-rajul as-salih: what?", "This old man", "This poor man", "This sick slave"],
+    expert: ["Umar's words for Mu'ayqib to the doctors?", "My treasurer", "The Dawsi", "My friend from Makkah"],
+    superHard: ["How did Umar describe Mu'ayqib to the men of Yemen?", "This unlucky man", "This weak man", "This stranger"],
+    extreme: ["Umar asked: have you a cure for whom?", "This Bedouin", "This child", "This governor"]
+  },
+  "What did the two men from Yemen promise for Mu'ayqib's illness?": {
+    answer: "To stop it growing worse",
+    harder: ["Siyar 2/492: nudawihi dawa'an yuqifuhu: what?", "A full cure in a week", "To make it spread", "Nothing but prayer"],
+    expert: ["The Yemenis said they could not remove it, but could?", "Hide it", "Move it", "Double it"],
+    superHard: ["Their remedy for Mu'ayqib would?", "Cure him at once", "Make him sleep", "Change his colour"],
+    extreme: ["What could the two doctors do for him?", "Make him young", "Give him sight", "Nothing"]
+  },
+  "What did Umar say about a remedy that only stops it growing?": {
+    answer: "That is great wellbeing",
+    harder: ["Siyar 2/492: afiyah azimah: what?", "That is useless", "That is too costly", "That is forbidden"],
+    expert: ["Umar's reply to the doctors' offer?", "We will wait", "Go away", "Ask Abu Bakr"],
+    superHard: ["How did Umar value a cure that only halts the illness?", "Small help", "No help", "A harm"],
+    extreme: ["Umar's two words when he heard the plan?", "Not enough", "Too late", "Try again"]
+  },
+  "Umar drank from the vessel after Mu'ayqib, at the same spot.": {
+    answer: "True",
+    harder: "Siyar 2/492: fa-yada'u fahu mawdi'a fihi: true?",
+    expert: "Umar put his mouth where Mu'ayqib's mouth had been and drank.",
+    superHard: "Umar shared Mu'ayqib's drinking vessel, drinking from the same place.",
+    extreme: "Abdullah ibn Ja'far saw Umar drink after Mu'ayqib from the same spot."
+  },
+  "What did Umar tell Mu'ayqib when he joined the meal?": {
+    answer: "Eat from what is in front of you",
+    harder: ["Siyar 2/493: kul mimma yalik: what?", "Eat alone later", "Take only bread", "Do not eat"],
+    expert: ["Umar's words to Mu'ayqib at the dish?", "Wait outside", "Eat from the far side", "Give your share away"],
+    superHard: ["At Umar's meal, Mu'ayqib was told to eat?", "From the middle", "After everyone", "Only fruit"],
+    extreme: ["Umar asked Mu'ayqib to eat from?", "My side of the dish", "A separate pot", "The guests' dish"]
+  },
+  "Until whose caliphate did Mu'ayqib live?": {
+    answer: "Uthman's",
+    harder: ["Siyar 2/493: asha Mu'ayqib ila khilafat ...: whose?", "Abu Bakr's", "Umar ibn Abd al-Aziz's", "Yazid's"],
+    expert: ["Mu'ayqib was still alive in the caliphate of?", "Only the Prophet's ﷺ lifetime", "Abd al-Malik's", "Marwan's"],
+    superHard: ["The keeper of the ring lived on into?", "Al-Walid's caliphate", "Hisham's caliphate", "Sulayman's caliphate"],
+    extreme: ["Mu'ayqib reached which caliph's time?", "Al-Mansur's", "Harun's", "Al-Ma'mun's"]
+  },
+  "What does adh-Dhahabi say of one who eats with such a man, trusting Allah?": {
+    answer: "He is a believer",
+    harder: ["Siyar 2/493: fa-huwa mu'min: what?", "He is careless", "He is wrong", "He is sinful"],
+    expert: ["Eating with him, relying on Allah, makes one?", "A fool", "A doctor", "A hypocrite"],
+    superHard: ["Adh-Dhahabi's word for the one who eats with him in trust?", "Reckless", "Rude", "Forgetful"],
+    extreme: ["Trusting Allah and sharing his food: adh-Dhahabi calls him?", "Ignorant", "Proud", "Guilty"]
+  },
+  // Safwan ibn Umayyah. His life in order: Siyar A'lam an-Nubala 2/563-564, Tirmidhi 3004 and Muslim 2313.
+  "When did Safwan ibn Umayyah become Muslim?": {
+    answer: "After the conquest of Makkah",
+    harder: ["Siyar 2/563: aslama ba'da al-fath: when?", "At al-Aqabah", "In the year of Uhud", "Before the boycott"],
+    expert: ["Safwan's Islam came in which period?", "Before the first revelation", "During the Hijrah", "At Hudaybiyah"],
+    superHard: ["The chief of Jumah accepted Islam?", "Before Badr", "In the year of the Trench", "Never"],
+    extreme: ["Safwan became Muslim, per adh-Dhahabi?", "In the year of Khaybar", "In the year of the elephant", "At the Farewell Hajj only"]
+  },
+  "What was Safwan's role at al-Yarmuk?": {
+    answer: "Commander of a squadron",
+    harder: ["Siyar 2/563: shahida al-Yarmuk amiran ala kurdus: what?", "Overall commander", "A spy", "A guard of the camp"],
+    expert: ["At al-Yarmuk, Safwan led?", "The whole army", "The cavalry of Persia", "The navy"],
+    superHard: ["Safwan's post in the Yarmuk army?", "A doctor", "A poet", "A cook"],
+    extreme: ["Amir ala kurdus means Safwan?", "Carried the banner", "Kept the treasury", "Wrote the letters"]
+  },
+  "Safwan was one of the great men of Quraysh.": {
+    answer: "True",
+    harder: "Siyar 2/563: wa kana min kubara' Quraysh: true?",
+    expert: "Adh-Dhahabi counts Safwan among the chiefs of Quraysh.",
+    superHard: "Safwan ibn Umayyah was one of the leading men of Quraysh.",
+    extreme: "Among Quraysh, Safwan ibn Umayyah was a great man."
+  },
+  "With whom was Safwan's father killed?": {
+    answer: "Abu Jahl",
+    harder: ["Siyar 2/563: qutila abuhu ma'a ...: whom?", "Al-Mut'im ibn Adi", "Abu Sufyan", "Al-Walid ibn al-Mughirah"],
+    expert: ["Umayyah ibn Khalaf was killed alongside?", "Ka'b ibn al-Ashraf", "Abu Rafi", "Ubayy ibn Khalaf at Uhud"],
+    superHard: ["Safwan's father died in the same battle as?", "Abu Lahab", "Al-As ibn Wa'il", "Abu Talib"],
+    extreme: ["Umayyah ibn Khalaf fell with which leader of Quraysh?", "Abu Sufyan ibn Harb", "Suhayl ibn Amr", "Ikrimah"]
+  },
+  "Where did Safwan sleep when he first came to Madinah?": {
+    answer: "In the masjid",
+    harder: ["Siyar 2/563: fa-nama fil-masjid: where?", "In the market", "At Quba", "On the road"],
+    expert: ["Safwan's pillow was his cloak, and his bed was?", "An inn", "A palm garden", "A tent"],
+    superHard: ["Arriving in Madinah, Safwan slept?", "At the house of Abu Bakr", "In the Baqi'", "By the well of Rumah"],
+    extreme: ["Where did the cloak-pillow story happen?", "In Makkah", "At Mina", "At Hunayn"]
+  },
+  "Why did Safwan rush to Madinah after becoming Muslim?": {
+    answer: "He was told whoever does not emigrate is ruined",
+    harder: ["Siyar 2/563: man lam yuhajir halak: why?", "He was banished from Makkah", "He owed money in Makkah", "He wanted to trade"],
+    expert: ["What made Safwan travel to Madinah?", "A letter from Umar", "A dream", "A sick son"],
+    superHard: ["Safwan came to Madinah because he heard?", "Makkah would be destroyed", "The Prophet ﷺ was ill", "A war was coming"],
+    extreme: ["The saying that sent Safwan to Madinah?", "Seek knowledge even in China", "Travel and be healthy", "Leave your homes"]
+  },
+  "What did the Prophet ﷺ tell Safwan to do?": {
+    answer: "Go back to the valleys of Makkah",
+    harder: ["Siyar 2/564: farji' ila abatih Makkah: what?", "Stay in the masjid", "Go to Syria", "Go to Ta'if"],
+    expert: ["The Prophet's ﷺ answer to Safwan's worry?", "Remain in Madinah", "Go to Quba", "Follow the army"],
+    superHard: ["Safwan was told to return to?", "His camels in Najd", "Yemen", "Abyssinia"],
+    extreme: ["La ya Aba Wahb: then what did he ﷺ say?", "Build a house here", "Join the Ansar", "Leave Arabia"]
+  },
+  "What kunya did the Prophet ﷺ use for Safwan?": {
+    answer: "Abu Wahb",
+    harder: ["Siyar 2/564: la ya Aba ...: what?", "Abu Umayyah", "Abu Talhah", "Abu Jahl"],
+    expert: ["Safwan was known as Abu ...?", "Abu al-Hakam", "Abu Ubaydah", "Abu Bakr"],
+    superHard: ["The kunya of Safwan ibn Umayyah?", "Abu Khalaf", "Abu Abdullah", "Abu Hurayrah"],
+    extreme: ["How did the Prophet ﷺ address Safwan?", "O Abu Hafs", "O Abu Ayyub", "O Abu Dharr"]
+  },
+  "On which day did the Prophet ﷺ pray against Safwan and two others?": {
+    answer: "The day of Uhud",
+    harder: ["Tirmidhi 3004: yawm Uhud: which?", "The day of the conquest", "The day of Tabuk", "The day of Khaybar"],
+    expert: ["Ibn Umar dates the prayer against them to?", "Hudaybiyah", "Badr", "Mu'tah"],
+    superHard: ["The battle after which Al Imran 128 came down?", "The Trench", "Hunayn", "Ta'if"],
+    extreme: ["In which battle was Safwan still an enemy, per Ibn Umar?", "Tabuk", "The conquest", "The Farewell Hajj"]
+  },
+  "Which two others were named with Safwan at Uhud?": {
+    answer: "Abu Sufyan and al-Harith ibn Hisham",
+    harder: ["Tirmidhi 3004: Abu Sufyan, al-Harith ibn Hisham and who?", "Utbah and Shaybah", "Abu Jahl and Ubayy", "Al-Walid and al-As"],
+    expert: ["Safwan was named alongside?", "Abu Lahab and his wife", "Ka'b and Huyayy", "Musaylimah and Tulayhah"],
+    superHard: ["The three named at Uhud were Safwan and?", "Al-Akhnas and Ikrimah", "Khalid and Amr", "Nawfal and Rabi'ah"],
+    extreme: ["Who shared Safwan's fate in Tirmidhi 3004?", "Ubayy ibn Khalaf and Umayyah", "Abu Amir and Ibn Ubayy", "An-Nadr and Uqbah"]
+  },
+  "Which verse was revealed then?": {
+    answer: "Not for you is the decision",
+    harder: ["Tirmidhi 3004: laysa laka min al-amri shay': which?", "The help of Allah has come", "Read in the name of your Lord", "Say: He is Allah, One"],
+    expert: ["Al Imran 128 begins?", "Do not grieve", "Be patient", "They ask you about the spirit"],
+    superHard: ["The verse about Safwan and the others?", "Indeed We have given you victory", "Perish the hands of Abu Lahab", "When the sky splits"],
+    extreme: ["What Allah revealed after the prayer at Uhud?", "Fight in the way of Allah", "Your Lord has not left you", "Woe to every slanderer"]
+  },
+  "What happened to the three men in the end?": {
+    answer: "They became Muslim, and their Islam was good",
+    harder: ["Tirmidhi 3004: fa-aslamu fa-hasuna islamuhum: what?", "They fled to Rome", "They died at Uhud", "They stayed in disbelief"],
+    expert: ["Allah turned to them, and they?", "Fought the Muslims again", "Moved to Yemen", "Lost their wealth"],
+    superHard: ["The end of Safwan, Abu Sufyan and al-Harith?", "They became hypocrites", "They were exiled", "They were captured"],
+    extreme: ["How did the story of the three close?", "With their deaths at Badr", "With a treaty only", "With silence"]
+  },
+  "Of the three, whose Islam does adh-Dhahabi call the best?": {
+    answer: "Al-Harith ibn Hisham's",
+    harder: ["Siyar 2/564: ahsanuhum islaman al-...: who?", "Abu Sufyan ibn Harb's", "Safwan ibn Umayyah's", "Suhayl's"],
+    expert: ["Adh-Dhahabi's pick of the three for the best Islam?", "Ikrimah's", "Khalid's", "Amr's"],
+    superHard: ["The brother of Abu Jahl whom adh-Dhahabi praised most?", "Abu Lahab's", "Ubayy's", "Utbah's"],
+    extreme: ["Best in Islam among Safwan and his two companions?", "None", "All equal", "Safwan himself"]
+  },
+  "After which battle did the Prophet ﷺ give Safwan these camels?": {
+    answer: "Hunayn",
+    harder: ["Muslim 2313: fa-qatalu bi-Hunayn: which?", "Uhud", "The Trench", "Mu'tah"],
+    expert: ["Safwan's hundred camels came from the spoils of?", "Badr", "Dumat al-Jandal", "Bani Qurayzah"],
+    superHard: ["The battle with Hawazin after the conquest?", "Khaybar", "Tabuk", "Bani al-Mustaliq"],
+    extreme: ["Ibn Shihab: they fought at ... and then he gave Safwan: where?", "Ta'if's walls only", "Najd", "Yamamah"]
+  },
+  "How many times was Safwan given a hundred camels?": {
+    answer: "Three times",
+    harder: ["Muslim 2313: mi'ah thumma mi'ah thumma mi'ah: how many times?", "Four times", "Seven times", "Once"],
+    expert: ["A hundred, then a hundred, then?", "Nothing more", "Ten", "Fifty"],
+    superHard: ["Safwan's camels at Hunayn totalled?", "One hundred", "Two hundred", "One thousand"],
+    extreme: ["How often did the Prophet ﷺ repeat his gift to Safwan?", "Never", "Every year", "Twice only"]
+  },
+  "How did Safwan feel about the Prophet ﷺ when the giving began?": {
+    answer: "He was the most hated of people to him",
+    harder: ["Muslim 2313: wa innahu la-abghad an-nas ilayya: how?", "He was dear to him", "He was a stranger to him", "He was his teacher"],
+    expert: ["Before the gifts, the Prophet ﷺ was to Safwan?", "His best friend", "His relative he loved", "Nothing at all"],
+    superHard: ["Safwan's heart toward him at first was full of?", "Love", "Fear only", "Pity"],
+    extreme: ["Safwan said that at first, the Prophet ﷺ was?", "The dearest of people", "Like a brother", "Unknown to him"]
+  },
+  "What did the Prophet ﷺ become to Safwan in the end?": {
+    answer: "The most beloved of people",
+    harder: ["Muslim 2313: hatta innahu la-ahabb an-nas ilayya: what?", "The most feared of people", "A rival", "A stranger"],
+    expert: ["He kept giving until, to Safwan, he was?", "Still hated", "Just a ruler", "A creditor"],
+    superHard: ["What changed Safwan's hatred, in the end, into?", "Indifference", "Envy", "Doubt"],
+    extreme: ["Safwan's final feeling toward the Prophet ﷺ?", "Mild respect", "Fear", "Anger"]
+  },
+  "Who heard Safwan tell this story?": {
+    answer: "Sa'id ibn al-Musayyib",
+    harder: ["Muslim 2313: qala Sa'id ibn ...: who?", "Sa'id ibn Jubayr", "Sa'id ibn Zayd", "Sa'id ibn al-As"],
+    expert: ["The Tabi'i who heard Safwan's words?", "Ikrimah", "Nafi'", "Mujahid"],
+    superHard: ["Ibn Shihab took it from?", "Al-Hasan al-Basri", "Ata", "Ibn Sirin"],
+    extreme: ["Safwan told it to which scholar of Madinah?", "Az-Zuhri directly", "Malik", "Rabi'ah"]
+  },
+  // Abu Sufyan ibn al-Harith. His life in order: Siyar A'lam an-Nubala 1/202-205.
+  "How was Abu Sufyan ibn al-Harith related to the Prophet ﷺ?": {
+    answer: "He was his cousin",
+    harder: ["Siyar 1/202: huwa ibn amm an-Nabi ﷺ: how?", "His nephew", "His brother-in-law", "His foster father"],
+    expert: ["The son of al-Harith ibn Abd al-Muttalib was the Prophet's ﷺ?", "Uncle", "Grandfather", "Servant"],
+    superHard: ["Abu Sufyan ibn al-Harith was, to the Prophet ﷺ, a?", "Half-brother", "Nephew", "Grandson"],
+    extreme: ["Through al-Harith, Abu Sufyan was the Prophet's ﷺ?", "Son", "Great-uncle", "Stepbrother"]
+  },
+  "Which two brothers did Abu Sufyan ibn al-Harith have?": {
+    answer: "Nawfal and Rabi'ah",
+    harder: ["Siyar 1/202: akhu ... wa ...: who?", "Talib and Aqil", "Abdullah and Ubaydullah", "Hashim and Muttalib"],
+    expert: ["The sons of al-Harith besides Abu Sufyan?", "Ali and Ja'far", "Qutham and al-Fadl", "Hamzah and Abbas"],
+    superHard: ["Abu Sufyan's brothers in Siyar?", "Al-Walid and Hisham", "Amr and Amir", "Sa'd and Sa'id"],
+    extreme: ["Name Abu Sufyan ibn al-Harith's brothers.", "Utbah and Mu'attib", "Zayd and Usamah", "Khalid and Aban"]
+  },
+  "Who nursed both the Prophet ﷺ and Abu Sufyan ibn al-Harith?": {
+    answer: "Halimah",
+    harder: ["Siyar 1/203: arda'at-huma ...: who?", "Aminah", "Fatimah bint Asad", "Hind"],
+    expert: ["Abu Sufyan's milk-mother, shared with the Prophet ﷺ?", "Umm Kulthum", "Safiyyah", "Asma"],
+    superHard: ["The Sa'di woman who nursed them both?", "Umm Habibah", "Barakah", "Thuwaybah"],
+    extreme: ["Abu Sufyan was the Prophet's ﷺ brother by nursing through?", "Sumayyah", "Khadijah", "Umm Salamah"]
+  },
+  "Where did Abu Sufyan meet the Prophet ﷺ as a Muslim?": {
+    answer: "On the road, before he entered Makkah",
+    harder: ["Siyar 1/203: fi at-tariq qabla an yadkhul Makkah: where?", "At Uhud", "In Ta'if", "In Abyssinia"],
+    expert: ["Abu Sufyan's first meeting as a Muslim was?", "After Hunayn", "In the masjid of Quba", "At Arafah"],
+    superHard: ["When did Abu Sufyan come to the Prophet ﷺ?", "At Badr", "At Hudaybiyah", "At Tabuk"],
+    extreme: ["The place of the meeting, on the way to?", "Madinah", "Syria", "Yemen"]
+  },
+  "Why did the Prophet ﷺ first turn away from him?": {
+    answer: "Because of the harm he had done before",
+    harder: ["Siyar 1/203: bada minhu umur fi adhiyyat an-Nabi ﷺ: why?", "He was dressed badly", "He spoke too loudly", "He brought no gift"],
+    expert: ["What made the Prophet ﷺ turn from his cousin?", "His poverty", "His age", "His accent"],
+    superHard: ["The reason for the cold welcome?", "He had missed Badr", "He had a sickness", "He came at night"],
+    extreme: ["Abu Sufyan's past that troubled the Prophet ﷺ?", "His debts", "His travels", "His trade"]
+  },
+  "Abu Sufyan humbled himself until the Prophet ﷺ softened toward him.": {
+    answer: "True",
+    harder: "Siyar 1/203: fa-tadhallala ... hatta raqqa lahu: true?",
+    expert: "Abu Sufyan kept humbling himself until the Prophet ﷺ was gentle with him.",
+    superHard: "The Prophet ﷺ softened toward Abu Sufyan after he humbled himself.",
+    extreme: "By humbling himself, Abu Sufyan won the Prophet's ﷺ kindness."
+  },
+  "What was Abu Sufyan ibn al-Harith known for besides his family?": {
+    answer: "He was a poet",
+    harder: ["Siyar 1/203: min ash-shu'ara': what?", "A merchant of silk", "A builder", "A horse breeder"],
+    expert: ["Abu Sufyan's skill with words made him?", "A scribe of the Quran", "A judge", "A preacher"],
+    superHard: ["Among Quraysh, Abu Sufyan ibn al-Harith was counted with the?", "Doctors", "Archers", "Sailors"],
+    extreme: ["What gift did Abu Sufyan have?", "Healing", "Reading stars", "Tracking footprints"]
+  },
+  "Abu Sufyan held the mule's bridle and stood firm at Hunayn.": {
+    answer: "True",
+    harder: "Siyar 1/203: wa akhadha bi-lijam al-baghlah: true?",
+    expert: "At Hunayn, when people fled, Abu Sufyan held the mule's bridle.",
+    superHard: "Abu Sufyan ibn al-Harith stood firm beside the Prophet ﷺ at Hunayn.",
+    extreme: "With al-Abbas, Abu Sufyan stayed with the Prophet ﷺ at Hunayn."
+  },
+  "What did Abu Sufyan say to his family as he was dying?": {
+    answer: "Do not weep for me",
+    harder: ["Siyar 1/204: la tabku alayya: what?", "Weep loudly", "Recite poetry", "Call the doctor"],
+    expert: ["Abu Sufyan's last request to his family?", "Send for Umar", "Free my slaves", "Sell my house"],
+    superHard: ["On his deathbed, Abu Sufyan ibn al-Harith said?", "I fear the grave", "I want Makkah", "Pray for my sons"],
+    extreme: ["His dying words began with?", "Bring water", "Open the door", "Write my will"]
+  },
+  "Why did he tell them not to weep?": {
+    answer: "He had not stained himself with a sin since Islam",
+    harder: ["Siyar 1/204: lam atanattaf bi-khati'ah mundhu aslamt: why?", "He was very old", "He was going to Makkah", "Weeping is forbidden"],
+    expert: ["The reason Abu Sufyan gave for no tears?", "He was rich", "He had many sons", "He was a poet"],
+    superHard: ["What did Abu Sufyan say of his life since Islam?", "He sinned often", "He wasted it", "He forgot it"],
+    extreme: ["Abu Sufyan's hope at death rested on?", "His wealth", "His tribe", "His poetry"]
+  },
+  "In his poem for the Prophet ﷺ, what did Abu Sufyan say was lost?": {
+    answer: "The revelation that Jibril brought",
+    harder: ["Siyar 1/204: faqadna al-wahy wat-tanzil: what?", "Our camels", "Our houses", "Our swords"],
+    expert: ["Abu Sufyan's elegy mourns the loss of?", "Makkah's trade", "The Ka'bah", "The rain"],
+    superHard: ["What came morning and evening, now lost, in his poem?", "Caravans", "Guests", "Armies"],
+    extreme: ["The greatest loss in Abu Sufyan's elegy?", "Gold", "Youth", "Friends"]
+  },
+  "Who led the funeral prayer for Abu Sufyan ibn al-Harith?": {
+    answer: "Umar",
+    harder: ["Siyar 1/204: wa salla alayhi ...: who?", "Al-Abbas", "Ali", "Uthman"],
+    expert: ["The caliph who prayed over Abu Sufyan ibn al-Harith?", "Abu Bakr", "Mu'awiyah", "Ali"],
+    superHard: ["Abu Sufyan died in Madinah; who prayed over him?", "Abu Hurayrah", "Zayd ibn Thabit", "Ibn Umar"],
+    extreme: ["Over Abu Sufyan's body, the prayer was led by?", "His son", "Nawfal", "Rabi'ah"]
+  },
+  "How did Abu Sufyan spend summer middays, per Sa'id ibn al-Musayyib?": {
+    answer: "In prayer",
+    harder: ["Siyar 1/205: kana yusalli fis-sayf nisf an-nahar: how?", "Swimming", "Sleeping", "Trading"],
+    expert: ["Ibn al-Musayyib says Abu Sufyan's summer noons were for?", "Hunting", "Poetry", "Travel"],
+    superHard: ["What filled his time from Zuhr to Asr?", "Visiting friends", "Farming", "Resting"],
+    extreme: ["Abu Sufyan in the summer heat was found?", "In the market", "At the well", "Riding"]
+  },
+  "What did Ibn Sa'd say about Abu Sufyan's descendants?": {
+    answer: "His line has come to an end",
+    harder: ["Siyar 1/205: inqarada nasl Abi Sufyan: what?", "His line ruled Syria", "They are many today", "They became scholars"],
+    expert: ["Ibn Sa'd on Abu Sufyan ibn al-Harith's offspring?", "They spread to Iraq", "They became poets", "They kept his house"],
+    superHard: ["Does Abu Sufyan ibn al-Harith have descendants today, per Ibn Sa'd?", "Yes, many", "Only in Makkah", "Only daughters"],
+    extreme: ["What happened to the line of Abu Sufyan ibn al-Harith?", "It joined the Umayyads", "It moved to Yemen", "It became Ansar"]
   }
 };
