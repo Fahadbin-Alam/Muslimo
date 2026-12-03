@@ -12581,4 +12581,267 @@ const RAFI: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM, ABU_USAYD, RAFI];
+const DIHYAH: DeepUnit = {
+  key: "dihyah",
+  topicId: "sahabah",
+  branchId: "sahabi-dihyah-al-kalbi",
+  branch: { title: "Dihyah al-Kalbi", description: "The messenger to Caesar, whose looks were nearest to Jibril's." },
+  name: "Dihyah al-Kalbi",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "the-man-from-kalb",
+      title: "The man from Kalb",
+      line: "Dihyah al-Kalbi, companion and messenger of the Prophet ﷺ.",
+      facts: ["His name: Dihyah ibn Khalifah al-Kalbi", "He was from Kalb, of Quda'ah", "He carried the letter to Busra"],
+      source: siyar(2, 550, "Dihyah al-Kalbi", "Dihyah ibn Khalifah ibn Farwah ibn Fadalah al-Kalbi al-Quda'i: the companion of the Prophet ﷺ,", "دحية بن خليفة بن فروة بن فضالة الكلبي"),
+      difficulty: 2,
+      questions: [
+        { q: "What was the name of Dihyah al-Kalbi's father?", a: "Khalifah", wrong: ["Farwah", "Fadalah", "Mas'ud"], source: siyar(2, 550, "Dihyah al-Kalbi", "Dihyah ibn Khalifah ibn Farwah ibn Fadalah al-Kalbi al-Quda'i: the companion of the Prophet ﷺ,", "دحية بن خليفة بن فروة"), why: "He was Dihyah ibn Khalifah ibn Farwah ibn Fadalah al-Kalbi." },
+        { q: "Which tribe does the name al-Kalbi point to for Dihyah?", a: "Kalb", wrong: ["Quraysh", "Khazraj", "Thaqif"], why: "Al-Kalbi means he was from the tribe of Kalb." },
+        { q: "Which larger group was Dihyah's tribe part of?", a: "Quda'ah", wrong: ["Mudar", "Aws", "Hawazin"], source: siyar(2, 550, "Dihyah al-Kalbi", "Dihyah ibn Khalifah ibn Farwah ibn Fadalah al-Kalbi al-Quda'i: the companion of the Prophet ﷺ,", "القضاعي."), why: "Adh-Dhahabi calls him al-Quda'i, of Quda'ah." },
+        { q: "What does adh-Dhahabi call Dihyah first of all?", a: "Companion of the Prophet ﷺ", wrong: ["A king of Sham", "A poet of Kalb", "A trader of Busra"], source: siyar(2, 550, "Dihyah al-Kalbi", "Dihyah ibn Khalifah ibn Farwah ibn Fadalah al-Kalbi al-Quda'i: the companion of the Prophet ﷺ,", "صاحب النبي -صلى الله عليه وسلم-"), why: "He calls him sahib an-Nabi ﷺ, the Companion of the Prophet ﷺ." },
+        { q: "Dihyah was the Prophet's ﷺ messenger with his letter to the great one of Busra.", tf: true, source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "ورسوله بكتابه إلى عظيم بصرى، ليوصله إلى هرقل."), why: "He was his messenger with his letter to the great one of Busra, to pass it on to Heraclius." }
+      ]
+    },
+    {
+      slug: "the-letter-to-caesar",
+      title: "The letter to Caesar",
+      line: "Dihyah carried the letter that invited Caesar to Islam.",
+      facts: ["He ﷺ wrote to Caesar, inviting him to Islam", "Dihyah carried it to the governor of Busra", "The governor sent it on to Caesar"],
+      source: hadith("bukhari", "2940", "Ibn Abbas", "Sahih", "The Messenger of Allah ﷺ wrote to Caesar, inviting him to Islam, and sent his letter with Dihyah al-Kalbi, telling him to hand it to the governor of Busra, who would pass it on to Caesar.", "invited him to Islam and sent him his letter with Dihya Al-Kalbi"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did the Prophet ﷺ write the letter Dihyah carried?", a: "Caesar", wrong: ["The Negus", "Khosrau", "The king of Yemen"], why: "He ﷺ wrote to Caesar and invited him to Islam." },
+        { q: "To whom was Dihyah told to hand the letter?", a: "The governor of Busra", wrong: ["Caesar in person", "The bishop of Rome", "Abu Sufyan"], source: hadith("bukhari", "2940", "Ibn Abbas", "Sahih", "The Messenger of Allah ﷺ wrote to Caesar, inviting him to Islam, and sent his letter with Dihyah al-Kalbi, telling him to hand it to the governor of Busra, who would pass it on to Caesar.", "ordered to hand it over to the Governor of Busra who would forward it to Caesar"), why: "He was ordered to hand it to the governor of Busra, who would forward it to Caesar." },
+        { q: "What did the letter Dihyah carried invite Caesar to?", a: "Islam", wrong: ["A trade pact", "A war", "A marriage"], why: "He ﷺ wrote to Caesar and invited him to Islam." },
+        { q: "Where had Caesar walked to, giving thanks for victory over Persia?", a: "From Hims to Ilya", wrong: ["From Busra to Makkah", "From Rome to Egypt", "From Damascus to Iraq"], source: hadith("bukhari", "2940", "Ibn Abbas", "Sahih", "Caesar, in thanks to Allah for his victory over the Persian forces, had walked from Hims to Ilya, that is Jerusalem.", "Caesar as a sign of gratitude to Allah, had walked from Hims to Ilya"), why: "In thanks for his victory over the Persians, Caesar had walked from Hims to Ilya." },
+        { q: "Dihyah was told to carry the letter all the way to Caesar himself.", tf: false, why: "No. He was to hand it to the governor of Busra, who would forward it to Caesar." }
+      ]
+    },
+    {
+      slug: "in-the-time-of-the-truce",
+      title: "In the time of the truce",
+      line: "Dihyah went to Caesar after al-Hudaybiyah, during the truce.",
+      facts: ["Khalifah said it was the year five", "Adh-Dhahabi: no, it was after al-Hudaybiyah", "Abu Sufyan says so in the Sahih"],
+      source: siyar(2, 555, "Dihyah al-Kalbi", "Khalifah ibn Khayyat said: in the year five the Prophet ﷺ sent Dihyah to Caesar. I say: so he said, but it was only after al-Hudaybiyah, in the time of the truce, as", "وإنما كان ذلك بعد الحديبية في زمن الصلح"),
+      difficulty: 4,
+      questions: [
+        { q: "Which year did Khalifah ibn Khayyat give for Dihyah's trip to Caesar?", a: "The year five", wrong: ["The year one", "The year ten", "The year twenty"], source: siyar(2, 555, "Dihyah al-Kalbi", "Khalifah ibn Khayyat said: in the year five the Prophet ﷺ sent Dihyah to Caesar. I say: so he said, but it was only after al-Hudaybiyah, in the time of the truce, as", "في سنة خمس بعث النبي -صلى الله عليه وسلم- دحية إلى قيصر"), why: "Khalifah said: in the year five the Prophet ﷺ sent Dihyah to Caesar." },
+        { q: "When does adh-Dhahabi say Dihyah was really sent to Caesar?", a: "After al-Hudaybiyah, in the truce", wrong: ["Before Badr", "After the death of Abu Bakr", "In the year of Uhud"], why: "He says it was only after al-Hudaybiyah, in the time of the truce." },
+        { q: "Whose long hadith in the Sahih does adh-Dhahabi use to fix the date?", a: "Abu Sufyan's", wrong: ["Anas's", "Aishah's", "Abu Hurayrah's"], source: siyar(2, 556, "Dihyah al-Kalbi", "Abu Sufyan mentioned in the long hadith in the Sahih. Dihyah has three rare hadith in the Musnad of Baqi.", "ذكره أبو سفيان في الحديث الطويل الذي في (الصحيح"), why: "As Abu Sufyan mentioned in the long hadith in the Sahih." },
+        { q: "Why was Abu Sufyan in Sham when Dihyah's letter came?", a: "Trading, during the truce", wrong: ["Fighting the Romans", "Learning from monks", "Visiting family"], source: hadith("bukhari", "2940", "Ibn Abbas", "Sahih", "At that time Abu Sufyan ibn Harb was in Sham with some men of Quraysh who had come as merchants during the truce between the Messenger of Allah ﷺ and the disbelievers of Quraysh.", "as merchants during the truce that had been concluded between"), why: "They had come to Sham as merchants during the truce." },
+        { q: "Abu Sufyan said Dihyah gave the letter to the governor of Busra, who sent it to Heraclius.", tf: true, source: hadith("bukhari", "4553", "Ibn Abbas", "Sahih", "Abu Sufyan said: I set out during the truce. While I was in Sham, a letter of the Prophet ﷺ was brought to Heraclius. Dihyah al-Kalbi had brought it and given it to the governor of Busra, who forwarded it to Heraclius.", "Dihya Al-Kalbi had brought and given it to the governor of Busra, and the latter forwarded it to Heraclius"), why: "Dihyah brought it to the governor of Busra, and he forwarded it to Heraclius." }
+      ]
+    },
+    {
+      slug: "a-muslim-before-badr",
+      title: "A Muslim before Badr",
+      line: "Dihyah became Muslim before Badr and lived until Mu'awiyah.",
+      facts: ["He became Muslim before Badr", "He was not at Badr itself", "He lived on into Mu'awiyah's time"],
+      source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "قال ابن سعد: أسلم دحية قبل بدر، ولم"),
+      difficulty: 3,
+      questions: [
+        { q: "When did Dihyah become Muslim, says Ibn Sa'd?", a: "Before Badr", wrong: ["After the Conquest", "In the year of Tabuk", "In Abu Bakr's time"], why: "Ibn Sa'd said: Dihyah became Muslim before Badr." },
+        { q: "Was Dihyah present at Badr?", a: "No, he was not", wrong: ["Yes, as a rider", "Yes, as a guard", "Yes, as an archer"], why: "He became Muslim before Badr but was not present at it." },
+        { q: "Until whose time did Dihyah live?", a: "Mu'awiyah's", wrong: ["Abu Bakr's", "Umar's only", "Abd al-Malik's"], source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "بقي إلى زمن معاوية."), why: "He lived on until the time of Mu'awiyah." },
+        { q: "Whom was Dihyah likened to, Ibn Sa'd says?", a: "Jibril", wrong: ["Yusuf", "Musa", "Ibrahim"], source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "وكان يشبه بجبريل"), why: "He was likened to Jibril." },
+        { q: "A report that Dihyah became Muslim only in Abu Bakr's time is called munkar.", tf: true, source: siyar(2, 554, "Dihyah al-Kalbi", "A rejected (munkar) hadith is narrated that Dihyah became Muslim in the time of Abu Bakr.", "ويروى حديث منكر: أن دحية أسلم زمن أبي بكر"), why: "Adh-Dhahabi calls that report munkar, rejected." }
+      ]
+    },
+    {
+      slug: "the-likeness-of-jibril",
+      title: "The likeness of Jibril",
+      line: "He ﷺ saw Jibril; Dihyah looked most like him.",
+      facts: ["He ﷺ saw Jibril", "Dihyah was the closest in looks to him", "Dihyah was very handsome"],
+      source: hadith("muslim", "167", "Jabir ibn Abdullah", "Sahih", "The Prophet ﷺ said: the prophets were shown to me. And I saw Jibril, and the one I saw nearest in resemblance to him was Dihyah; in the narration of Ibn Rumh: Dihyah ibn Khalifah.", "and I saw Dihya nearest in resemblance to him"),
+      difficulty: 3,
+      questions: [
+        { q: "In Jabir's hadith, who looked most like Jibril?", a: "Dihyah", wrong: ["Urwah ibn Mas'ud", "Abu Bakr", "Jarir"], why: "He ﷺ said: I saw Dihya nearest in resemblance to him." },
+        { q: "In Ibn Rumh's narration, how is Dihyah named?", a: "Dihyah ibn Khalifah", wrong: ["Dihyah ibn Farwah", "Dihyah ibn Jarir", "Dihyah ibn Sa'id"], source: hadith("muslim", "167", "Jabir ibn Abdullah", "Sahih", "The Prophet ﷺ said: the prophets were shown to me. And I saw Jibril, and the one I saw nearest in resemblance to him was Dihyah; in the narration of Ibn Rumh: Dihyah ibn Khalifah.", "but in the narration of Ibn Rumh it is Dihya b. Khalifa"), why: "In the narration of Ibn Rumh it is Dihyah ibn Khalifah." },
+        { q: "Why would Jibril sometimes come in Dihyah's form, says adh-Dhahabi?", a: "He was the most handsome Companion there", wrong: ["He was the oldest Companion", "He was the Prophet's ﷺ cousin", "He was a king's son"], source: siyar(2, 554, "Dihyah al-Kalbi", "Something similar was narrated by Yahya ibn Ya'mar from Ibn Umar. A man said to Awanah ibn al-Hakam: the most handsome of people is Jarir ibn Abdullah al-Bajali. He said: rather, the most handsome of people is the one in whose form Jibril came down, meaning Dihyah. There is no doubt that Dihyah was the most handsome of the Companions living in al-Madinah, and this is well known, which is why Jibril would sometimes come down in his form. As for Jarir, he only came to al-Madinah a little before the death of the Prophet ﷺ.", "ولا ريب أن دحية كان أجمل الصحابة الموجودين بالمدينة"), why: "Dihyah was the most handsome of the Companions in al-Madinah, so Jibril would sometimes come in his form." },
+        { q: "Who said the most handsome is the one in whose form Jibril came?", a: "Awanah ibn al-Hakam", wrong: ["Ibn Sa'd", "Khalifah", "Duhaym"], source: siyar(2, 554, "Dihyah al-Kalbi", "Something similar was narrated by Yahya ibn Ya'mar from Ibn Umar. A man said to Awanah ibn al-Hakam: the most handsome of people is Jarir ibn Abdullah al-Bajali. He said: rather, the most handsome of people is the one in whose form Jibril came down, meaning Dihyah. There is no doubt that Dihyah was the most handsome of the Companions living in al-Madinah, and this is well known, which is why Jibril would sometimes come down in his form. As for Jarir, he only came to al-Madinah a little before the death of the Prophet ﷺ.", "بل أجمل الناس من نزل جبريل على صورته"), why: "Awanah said: rather, the most handsome of people is the one in whose form Jibril came down, meaning Dihyah." },
+        { q: "Why does adh-Dhahabi set Jarir aside in this?", a: "He came to al-Madinah only near the end", wrong: ["He was not handsome", "He never met Jibril", "He lived in Yemen always"], source: siyar(2, 554, "Dihyah al-Kalbi", "Something similar was narrated by Yahya ibn Ya'mar from Ibn Umar. A man said to Awanah ibn al-Hakam: the most handsome of people is Jarir ibn Abdullah al-Bajali. He said: rather, the most handsome of people is the one in whose form Jibril came down, meaning Dihyah. There is no doubt that Dihyah was the most handsome of the Companions living in al-Madinah, and this is well known, which is why Jibril would sometimes come down in his form. As for Jarir, he only came to al-Madinah a little before the death of the Prophet ﷺ.", "فأما جرير فإنما وفد إلى المدينة قبل موت النبي -صلى الله عليه وسلم- بقليل."), why: "Jarir only came to al-Madinah a little before the death of the Prophet ﷺ." },
+        { q: "Adh-Dhahabi says Jibril came in Dihyah's form every single time.", tf: false, why: "No. He says Jibril would sometimes, rubbama, come in his form." }
+      ]
+    },
+    {
+      slug: "yarmuk-and-al-mizzah",
+      title: "Yarmuk and al-Mizzah",
+      line: "Dihyah led a squadron at al-Yarmuk and settled at al-Mizzah.",
+      facts: ["He was at the battle of al-Yarmuk", "He led a squadron, a kurdus", "He lived at al-Mizzah; his line is in al-Biqa'"],
+      source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "وقد شهد اليرموك، وكان على كردوس"),
+      difficulty: 3,
+      questions: [
+        { q: "Which great battle in Sham was Dihyah at?", a: "Al-Yarmuk", wrong: ["Al-Qadisiyyah", "Nahawand", "Mu'tah"], why: "He was present at al-Yarmuk." },
+        { q: "What did Dihyah command at al-Yarmuk?", a: "A squadron, a kurdus", wrong: ["The whole army", "The camels", "The archers of Kalb"], why: "He was in command of a kurdus, a squadron." },
+        { q: "Where did Dihyah settle?", a: "Al-Mizzah", wrong: ["Al-Kufah", "Busra", "Hims"], source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "وسكن المزة"), why: "He lived at al-Mizzah." },
+        { q: "Where are Dihyah's descendants, says Duhaym?", a: "Al-Biqa'", wrong: ["Al-Madinah", "Baghdad", "Egypt"], source: siyar(2, 552, "Dihyah al-Kalbi", "Duhaym said: his descendants are in al-Biqa'. Ibn Makula recorded among his forefathers al-Kharj, which means the one with the big belly.", "وقال دحيم: ذريته بالبقاع."), why: "Duhaym said: his descendants are in al-Biqa'." },
+        { q: "Ibn Makula recorded al-Kharj among Dihyah's forefathers.", tf: true, source: siyar(2, 552, "Dihyah al-Kalbi", "Duhaym said: his descendants are in al-Biqa'. Ibn Makula recorded among his forefathers al-Kharj, which means the one with the big belly.", "وقيد ابن ماكولا في أجداده (الخرج"), why: "Ibn Makula recorded al-Kharj among his forefathers." }
+      ]
+    },
+    {
+      slug: "those-who-learned-from-dihyah",
+      title: "Those who learned from Dihyah",
+      line: "Ash-Sha'bi and others narrated from Dihyah.",
+      facts: ["He narrated hadith", "Ash-Sha'bi and al-Qurazi narrated from him", "Baqi's Musnad has three rare hadith of his"],
+      source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "حدث عنه: منصور بن سعيد الكلبي"),
+      difficulty: 4,
+      questions: [
+        { q: "Which great Kufan scholar narrated from Dihyah?", a: "Amir ash-Sha'bi", wrong: ["Ibrahim an-Nakha'i", "Sufyan ath-Thawri", "Al-Hasan al-Basri"], source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "وعامر الشعبي، وخالد بن يزيد بن معاوية."), why: "Amir ash-Sha'bi is among those who narrated from him." },
+        { q: "Which al-Qurazi narrated from Dihyah?", a: "Muhammad ibn Ka'b", wrong: ["Atiyyah", "Ka'b ibn Asad", "Az-Zubayr ibn Bata"], source: siyar(2, 551, "Dihyah al-Kalbi", "and his messenger with his letter to the great one of Busra, to pass it on to Heraclius. He narrated hadith. Those who narrated from him: Mansur ibn Sa'id al-Kalbi, Muhammad ibn Ka'b al-Qurazi, Abdullah ibn Shaddad ibn al-Had, Amir ash-Sha'bi and Khalid ibn Yazid ibn Mu'awiyah. He was at al-Yarmuk, in command of a squadron, and he lived at al-Mizzah. Ibn Sa'd said: Dihyah became Muslim before Badr but was not present at it. He was likened to Jibril, and he lived on until the time of Mu'awiyah.", "ومحمد بن كعب القرظي"), why: "Muhammad ibn Ka'b al-Qurazi narrated from him." },
+        { q: "Which narrator of Dihyah shared his tribe's name?", a: "Mansur ibn Sa'id al-Kalbi", wrong: ["Abdullah ibn Shaddad", "Khalid ibn Yazid", "Amir ash-Sha'bi"], why: "Mansur ibn Sa'id al-Kalbi narrated from him." },
+        { q: "How many hadith of Dihyah are in the Musnad of Baqi?", a: "Three", wrong: ["Thirty", "One hundred", "Twelve"], source: siyar(2, 556, "Dihyah al-Kalbi", "Abu Sufyan mentioned in the long hadith in the Sahih. Dihyah has three rare hadith in the Musnad of Baqi.", "ولدحية في (مسند بقي) : ثلاثة أحاديث غرائب."), why: "Dihyah has three rare hadith in the Musnad of Baqi." },
+        { q: "Khalid ibn Yazid ibn Mu'awiyah narrated from Dihyah.", tf: true, why: "Adh-Dhahabi names Khalid ibn Yazid ibn Mu'awiyah among his narrators." }
+      ]
+    }
+  ]
+};
+
+const ABU_THALABAH: DeepUnit = {
+  key: "abu-thalabah",
+  topicId: "sahabah",
+  branchId: "sahabi-abu-thalabah-al-khushani",
+  branch: { title: "Abu Tha'labah al-Khushani", description: "Pledged under the tree, taught in Sham, died in prostration." },
+  name: "Abu Tha'labah al-Khushani",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "known-by-his-kunya",
+      title: "Known by his kunya",
+      line: "Abu Tha'labah al-Khushani is hardly known except by his kunya.",
+      facts: ["He was a Companion of the Prophet ﷺ", "His real name is disputed", "Al-Bukhari said his name was Jurhum"],
+      source: siyar(2, 567, "Abu Tha'labah al-Khushani", "Abu Tha'labah al-Khushani: the companion of the Prophet ﷺ.", "أبو ثعلبة الخشني"),
+      difficulty: 3,
+      questions: [
+        { q: "How does adh-Dhahabi first describe Abu Tha'labah al-Khushani?", a: "Companion of the Prophet ﷺ", wrong: ["A follower of the Companions", "A judge of Egypt", "A poet of Kalb"], source: siyar(2, 567, "Abu Tha'labah al-Khushani", "Abu Tha'labah al-Khushani: the companion of the Prophet ﷺ.", "صاحب النبي -صلى الله عليه وسلم-."), why: "He calls him sahib an-Nabi ﷺ, a Companion of the Prophet ﷺ." },
+        { q: "What name did al-Bukhari give for Abu Tha'labah?", a: "Jurhum", wrong: ["Jarir", "Jubayr", "Ja'far"], source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "وقال البخاري: اسمه جرهم."), why: "Al-Bukhari said: his name is Jurhum." },
+        { q: "Which name do Ahmad and Ibn Ma'in give for Abu Tha'labah?", a: "Jurhum ibn Nashim", wrong: ["Jurhum ibn Malik", "Jarir ibn Abdullah", "Nashim ibn Amr"], source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "فقيل: جرهم بن ناشم، قاله: أحمد بن حنبل"), why: "It is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in and others said." },
+        { q: "How is Abu Tha'labah mostly known, says adh-Dhahabi?", a: "Only by his kunya", wrong: ["By his father's name", "By his town", "By his tribe alone"], source: siyar(2, 569, "Abu Tha'labah al-Khushani", "And other names are given, and he is hardly known except by his kunya. Ad-Daraqutni and others said: he was among the people of the Pledge of Ridwan; the Prophet ﷺ gave him a share on the day of Khaybar and sent him to his people. His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ.", "ولا يكاد يعرف إلا بكنيته."), why: "He is hardly known except by his kunya." },
+        { q: "The scholars all agree on Abu Tha'labah's real name.", tf: false, source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "اختلف في اسمه"), why: "No. Adh-Dhahabi says: his name is disputed." }
+      ]
+    },
+    {
+      slug: "under-the-tree-and-at-khaybar",
+      title: "Under the tree and at Khaybar",
+      line: "He pledged under the tree and had a share at Khaybar.",
+      facts: ["He was at the Pledge of Ridwan", "He ﷺ gave him a share at Khaybar", "He ﷺ sent him to his people"],
+      source: siyar(2, 569, "Abu Tha'labah al-Khushani", "And other names are given, and he is hardly known except by his kunya. Ad-Daraqutni and others said: he was among the people of the Pledge of Ridwan; the Prophet ﷺ gave him a share on the day of Khaybar and sent him to his people. His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ.", "هو من أهل بيعة الرضوان"),
+      difficulty: 3,
+      questions: [
+        { q: "Which famous pledge was Abu Tha'labah part of?", a: "The Pledge of Ridwan", wrong: ["The first Aqabah", "The second Aqabah", "The pledge of women"], why: "Ad-Daraqutni and others said he was among the people of the Pledge of Ridwan." },
+        { q: "On which day did he ﷺ give Abu Tha'labah a share?", a: "The day of Khaybar", wrong: ["The day of Badr", "The day of Hunayn", "The day of Tabuk"], source: siyar(2, 569, "Abu Tha'labah al-Khushani", "And other names are given, and he is hardly known except by his kunya. Ad-Daraqutni and others said: he was among the people of the Pledge of Ridwan; the Prophet ﷺ gave him a share on the day of Khaybar and sent him to his people. His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ.", "وأسهم له النبي -صلى الله عليه وسلم- يوم خيبر"), why: "The Prophet ﷺ gave him a share on the day of Khaybar." },
+        { q: "Where did he ﷺ send Abu Tha'labah?", a: "To his own people", wrong: ["To Caesar", "To Yemen as judge", "To Makkah as governor"], source: siyar(2, 569, "Abu Tha'labah al-Khushani", "And other names are given, and he is hardly known except by his kunya. Ad-Daraqutni and others said: he was among the people of the Pledge of Ridwan; the Prophet ﷺ gave him a share on the day of Khaybar and sent him to his people. His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ.", "وأرسله إلى قومه."), why: "He ﷺ sent him to his people." },
+        { q: "Which brother of Abu Tha'labah also became Muslim?", a: "Amr ibn Jurhum", wrong: ["Malik ibn Jurhum", "Sa'd ibn Jurhum", "Zayd ibn Jurhum"], source: siyar(2, 569, "Abu Tha'labah al-Khushani", "And other names are given, and he is hardly known except by his kunya. Ad-Daraqutni and others said: he was among the people of the Pledge of Ridwan; the Prophet ﷺ gave him a share on the day of Khaybar and sent him to his people. His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ.", "وأخوه: عمرو بن جرهم أسلم على عهد النبي"), why: "His brother Amr ibn Jurhum became Muslim in the time of the Prophet ﷺ." },
+        { q: "Abu Tha'labah's brother became Muslim only after the Prophet ﷺ died.", tf: false, why: "No. His brother Amr became Muslim in the time of the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "a-land-of-the-people-of-the-book",
+      title: "A land of the People of the Book",
+      line: "May we eat from the vessels of the People of the Book?",
+      facts: ["He lived among the People of the Book", "Use other vessels if you can find them", "If not, wash theirs and eat"],
+      source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "Abu Tha'labah said: we live in a land of the People of the Book; may we eat from their vessels? He ﷺ said: if you can find other vessels, do not eat from theirs; if you cannot, wash their vessels and eat from them.", "We are living in a land ruled by the people of the Scripture"),
+      difficulty: 3,
+      questions: [
+        { q: "Who ruled the land where Abu Tha'labah lived?", a: "The People of the Book", wrong: ["The Persians", "The idol worshippers of Makkah", "No one at all"], why: "He said: we are living in a land ruled by the people of the Scripture." },
+        { q: "What did he ﷺ tell Abu Tha'labah to do first about their vessels?", a: "Use other vessels if he can", wrong: ["Break their vessels", "Buy their vessels", "Never eat at all"], source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "Abu Tha'labah said: we live in a land of the People of the Book; may we eat from their vessels? He ﷺ said: if you can find other vessels, do not eat from theirs; if you cannot, wash their vessels and eat from them.", "if you can get utensils other than theirs, do not eat out of theirs"), why: "If you can get utensils other than theirs, do not eat out of theirs." },
+        { q: "If Abu Tha'labah found no other vessels, what was he to do?", a: "Wash theirs, then eat", wrong: ["Go hungry", "Eat with his hands only", "Ask them to wash them"], source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "Abu Tha'labah said: we live in a land of the People of the Book; may we eat from their vessels? He ﷺ said: if you can find other vessels, do not eat from theirs; if you cannot, wash their vessels and eat from them.", "but if you cannot get other than theirs, wash their utensils and eat out of it"), why: "If you cannot get other than theirs, wash their utensils and eat out of it." },
+        { q: "Abu Tha'labah was told never to touch their vessels, even when washed.", tf: false, why: "No. If he could find no others, he was to wash them and eat from them." }
+      ]
+    },
+    {
+      slug: "a-bow-and-a-hound",
+      title: "A bow and a hound",
+      line: "He hunted with his bow and hound, saying Allah's name.",
+      facts: ["He hunted with a bow and with hounds", "Say Allah's name, then eat", "Found days later? Eat if not spoiled"],
+      source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "Abu Tha'labah said: in that land there is much game, and I hunt with my bow, with my untrained hound and with my trained hound. He ﷺ said: if you hunt with your bow after mentioning Allah's name, eat of it.", "I hunt the game with my bow and with my hound that is not trained and with my trained hound"),
+      difficulty: 4,
+      questions: [
+        { q: "What was plentiful in Abu Tha'labah's land?", a: "Game", wrong: ["Gold", "Rivers", "Dates"], source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "Abu Tha'labah said: in that land there is much game, and I hunt with my bow, with my untrained hound and with my trained hound.", "In that land there is plenty of game"), why: "He said: in that land there is plenty of game." },
+        { q: "What did he ﷺ say to do before hunting with the bow?", a: "Mention Allah's name", wrong: ["Wash the bow", "Pray two rak'ahs", "Fast that day"], source: hadith("bukhari", "5478", "Abu Tha'labah al-Khushani", "Sahih", "He ﷺ said: if you hunt an animal with your bow after mentioning Allah's name, eat of it.", "If you hunt an animal with your bow after mentioning"), why: "If you hunt with your bow after mentioning Allah's name, eat of it." },
+        { q: "What did Abu Tha'labah hunt with besides his bow?", a: "Trained and untrained hounds", wrong: ["Falcons only", "Nets only", "Traps of stone"], why: "He hunted with his bow, his untrained hound and his trained hound." },
+        { q: "Game shot and found three days later may be eaten if?", a: "It has not gone rotten", wrong: ["It is still warm", "It is cooked at once", "A judge allows it"], source: hadith("muslim", "1931b", "Abu Tha'labah al-Khushani", "Sahih", "About one who finds the game he shot three days later, he ﷺ said: eat it, provided it has not gone rotten.", "Eat it, provided it has not gone rotten"), why: "He ﷺ said: eat it, provided it has not gone rotten." },
+        { q: "Abu Tha'labah was told that anything found days later is never allowed.", tf: false, why: "No. He ﷺ said: eat it, provided it has not gone rotten." }
+      ]
+    },
+    {
+      slug: "the-fangs-of-wild-beasts",
+      title: "The fangs of wild beasts",
+      line: "Abu Tha'labah narrated: no eating of beasts with fangs.",
+      facts: ["He ﷺ forbade beasts with fangs", "Az-Zuhri first heard it in Sham", "Abu Idris brought it to him"],
+      source: hadith("bukhari", "5530", "Abu Tha'labah al-Khushani", "Sahih", "The Messenger of Allah ﷺ forbade eating the meat of beasts that have fangs.", "forbade the eating of the meat of beasts having fangs"),
+      difficulty: 3,
+      questions: [
+        { q: "What meat did Abu Tha'labah report was forbidden?", a: "Beasts with fangs", wrong: ["All birds", "All fish", "Sheep and goats"], why: "He ﷺ forbade the eating of the meat of beasts having fangs." },
+        { q: "Where did az-Zuhri first hear Abu Tha'labah's hadith on fangs?", a: "In Sham", wrong: ["In Makkah", "In Iraq", "In Yemen"], source: hadith("bukhari", "5780", "Abu Tha'labah al-Khushani", "Sahih", "The Prophet ﷺ forbade eating wild animals that have fangs. Az-Zuhri said: I did not hear this narration until I went to Sham.", "I did not hear this narration except when I went to Sham"), why: "Az-Zuhri said: I did not hear this narration except when I went to Sham." },
+        { q: "Who brought Abu Tha'labah's fangs hadith to Ibn Shihab?", a: "Abu Idris", wrong: ["Sa'id ibn al-Musayyib", "Urwah", "Nafi'"], source: hadith("muslim", "1932b", "Abu Tha'labah al-Khushani", "Sahih", "Ibn Shihab said: I did not hear this from our scholars in the Hijaz, until Abu Idris narrated it to me, and he was one of the jurists of Sham.", "until Abu Idris narrated that to me and he was one of the jurists of Syria"), why: "Abu Idris narrated it to him, one of the jurists of Sham." },
+        { q: "Abu Idris, who passed it on, was one of the jurists of Sham.", tf: true, why: "Ibn Shihab said Abu Idris was one of the jurists of Syria." }
+      ]
+    },
+    {
+      slug: "stay-close-together",
+      title: "Stay close together",
+      line: "Scattering in the valleys is from Shaytan, he ﷺ said.",
+      facts: ["On a march, people scattered in the valleys", "He ﷺ said: this scattering is from Shaytan", "After that they camped close together"],
+      source: hadith("abudawud", "2628", "Abu Tha'labah al-Khushani", "Sahih (Al-Albani)", "When they camped, the people scattered in the glens and valleys. The Messenger of Allah ﷺ said: your scattering in these glens and valleys is only from Shaytan. After that they kept so close when they camped that it was said a single cloth spread over them would cover them all.", "Your scattering in these glens and wadis is only of the devil"),
+      difficulty: 3,
+      questions: [
+        { q: "What did people do when they camped, in Abu Tha'labah's hadith?", a: "Scattered in the valleys", wrong: ["Lit great fires", "Raced their horses", "Slept without guards"], why: "When they camped, the people scattered in the glens and valleys." },
+        { q: "Whom did he ﷺ say the scattering came from?", a: "Shaytan", wrong: ["The heat", "The enemy", "The camels"], why: "Your scattering in these glens and valleys is only from Shaytan." },
+        { q: "How close did they camp after that?", a: "One cloth could cover them all", wrong: ["A mile apart", "In two camps", "Each in his own valley"], source: hadith("abudawud", "2628", "Abu Tha'labah al-Khushani", "Sahih (Al-Albani)", "After that they kept so close when they camped that it was said a single cloth spread over them would cover them all.", "if a cloth were spread over them, it would cover them all"), why: "It used to be said: if a cloth were spread over them, it would cover them all." },
+        { q: "After this, the Companions camped close together.", tf: true, why: "They afterwards kept close together when they camped." }
+      ]
+    },
+    {
+      slug: "a-teacher-in-sham",
+      title: "A teacher in Sham",
+      line: "He settled in Sham, and its scholars learned from him.",
+      facts: ["He settled in Sham", "He also narrated from Mu'adh and Abu Ubaydah", "Abu Idris and Jubayr ibn Nufayr learned from him"],
+      source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "نزل الشام."),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Abu Tha'labah settle?", a: "Sham", wrong: ["Iraq", "Egypt", "Yemen"], why: "He settled in Sham." },
+        { q: "Which two Companions did Abu Tha'labah narrate from?", a: "Mu'adh and Abu Ubaydah", wrong: ["Abu Bakr and Umar", "Ali and Talhah", "Ubayy and Zayd"], source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "وله: عن معاذ بن جبل، وأبي عبيدة."), why: "He also narrated from Mu'adh ibn Jabal and Abu Ubaydah." },
+        { q: "Which great scholar of Sham is first among his narrators?", a: "Abu Idris al-Khawlani", wrong: ["Al-Awza'i", "Al-Layth", "Malik"], source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "حدث عنه: أبو إدريس الخولاني، وجبير بن نفير"), why: "Those who narrated from him: Abu Idris al-Khawlani, Jubayr ibn Nufayr and others." },
+        { q: "Which town of Sham is he said to have lived in?", a: "Darayya", wrong: ["Busra", "Hims", "Aylah"], source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "وقيل: سكن داريا."), why: "It is said he lived at Darayya." },
+        { q: "Abu Tha'labah has descendants in the village of al-Balat.", tf: true, source: siyar(2, 568, "Abu Tha'labah al-Khushani", "He narrated a number of hadith, and he also narrated from Mu'adh ibn Jabal and Abu Ubaydah. Those who narrated from him include Abu Idris al-Khawlani, Jubayr ibn Nufayr, Abu Raja' al-Utaridi, Abu Asma' ar-Rahbi, Sa'id ibn al-Musayyib, Abu az-Zahiriyyah, Makhul (if he heard from him), Umayr ibn Hani' and others. He settled in Sham. It is said he lived at Darayya, and it is said at the village of al-Balat, where he has descendants. His name is disputed: it is said Jurhum ibn Nashim, as Ahmad ibn Hanbal, Ibn Ma'in, Ibn al-Madini, Ibn Sa'd and Abu Bakr ibn Zanjawayh said. Sa'id ibn Abd al-Aziz said: Jurthum ibn Lashir. Al-Bukhari said: his name is Jurhum. And other names are given.", "وله بها ذرية."), why: "It is said at the village of al-Balat, where he has descendants." }
+      ]
+    },
+    {
+      slug: "devoted-to-worship",
+      title: "Devoted to worship",
+      line: "Devote yourself to worship, and Allah suffices you.",
+      facts: ["Abu Tha'labah: Allah suffices the devoted worshipper", "Adh-Dhahabi: earning is part of devotion", "The best food is what your hand earns"],
+      source: siyar(2, 570, "Abu Tha'labah al-Khushani", "Isma'il ibn Ubaydullah said: while Abu Tha'labah al-Khushani and Ka'b were sitting together, Abu Tha'labah said: no servant devotes himself to the worship of Allah but Allah spares him the burden of this world. I say: part of devoting oneself to worship is working for a living, above all for one who has a family. The Prophet ﷺ said: the best that a man eats is from what his own right hand has earned. Abu az-Zahiriyyah said: I heard Abu Tha'labah say: I hope that Allah will not make me die choking as I see you choke at death. Then while he was praying in the depth of the night, he was taken while in prostration. His daughter saw in a dream that her father had died, and she woke in fright and called to her mother: where is my father? She said: in", "ما من عبد تفرغ لعبادة الله، إلا كفاه الله مؤونة الدنيا."),
+      difficulty: 4,
+      questions: [
+        { q: "Whom does Allah spare the burden of the world, said Abu Tha'labah?", a: "One devoted to His worship", wrong: ["One who owns much land", "One who never travels", "One who has no family"], why: "No servant devotes himself to the worship of Allah but Allah spares him the burden of this world." },
+        { q: "What does adh-Dhahabi say is part of devotion to worship?", a: "Working to earn a living", wrong: ["Leaving all work", "Living in the desert", "Fasting every day"], source: siyar(2, 570, "Abu Tha'labah al-Khushani", "Isma'il ibn Ubaydullah said: while Abu Tha'labah al-Khushani and Ka'b were sitting together, Abu Tha'labah said: no servant devotes himself to the worship of Allah but Allah spares him the burden of this world. I say: part of devoting oneself to worship is working for a living, above all for one who has a family. The Prophet ﷺ said: the best that a man eats is from what his own right hand has earned. Abu az-Zahiriyyah said: I heard Abu Tha'labah say: I hope that Allah will not make me die choking as I see you choke at death. Then while he was praying in the depth of the night, he was taken while in prostration. His daughter saw in a dream that her father had died, and she woke in fright and called to her mother: where is my father? She said: in", "قلت: من التفرغ للعبادة السعي في السبب، ولا سيما لمن له عيال."), why: "He says: part of devoting oneself to worship is working for a living, above all for one with a family." },
+        { q: "For whom is earning a living most needed, says adh-Dhahabi?", a: "One who has a family", wrong: ["One who is old", "One who is a scholar", "One who lives in a city"], why: "Above all for one who has a family, li-man lahu iyal." },
+        { q: "What is the best a man eats, in the hadith adh-Dhahabi cites?", a: "What his own hand has earned", wrong: ["What he is given as a gift", "What he finds on the road", "What a king sends him"], source: siyar(2, 570, "Abu Tha'labah al-Khushani", "Isma'il ibn Ubaydullah said: while Abu Tha'labah al-Khushani and Ka'b were sitting together, Abu Tha'labah said: no servant devotes himself to the worship of Allah but Allah spares him the burden of this world. I say: part of devoting oneself to worship is working for a living, above all for one who has a family. The Prophet ﷺ said: the best that a man eats is from what his own right hand has earned. Abu az-Zahiriyyah said: I heard Abu Tha'labah say: I hope that Allah will not make me die choking as I see you choke at death. Then while he was praying in the depth of the night, he was taken while in prostration. His daughter saw in a dream that her father had died, and she woke in fright and called to her mother: where is my father? She said: in", "إن أفضل ما أكل الرجل من كسب يمينه"), why: "The best that a man eats is from what his own right hand has earned." },
+        { q: "Adh-Dhahabi says devotion to worship means leaving all work.", tf: false, why: "No. He says working for a living is part of devotion, above all for one with a family." }
+      ]
+    },
+    {
+      slug: "taken-in-prostration",
+      title: "Taken in prostration",
+      line: "Abu Tha'labah died in sujud, praying in the night.",
+      facts: ["He hoped for an easy death", "He died in prostration in the night prayer", "He died in the year seventy-five"],
+      source: siyar(2, 570, "Abu Tha'labah al-Khushani", "Isma'il ibn Ubaydullah said: while Abu Tha'labah al-Khushani and Ka'b were sitting together, Abu Tha'labah said: no servant devotes himself to the worship of Allah but Allah spares him the burden of this world. I say: part of devoting oneself to worship is working for a living, above all for one who has a family. The Prophet ﷺ said: the best that a man eats is from what his own right hand has earned. Abu az-Zahiriyyah said: I heard Abu Tha'labah say: I hope that Allah will not make me die choking as I see you choke at death. Then while he was praying in the depth of the night, he was taken while in prostration. His daughter saw in a dream that her father had died, and she woke in fright and called to her mother: where is my father? She said: in", "فبينا هو يصلي في جوف الليل، قبض وهو ساجد"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Tha'labah hope Allah would spare him at death?", a: "Dying while choking", wrong: ["Dying far from home", "Dying in winter", "Dying at sea"], source: siyar(2, 570, "Abu Tha'labah al-Khushani", "Isma'il ibn Ubaydullah said: while Abu Tha'labah al-Khushani and Ka'b were sitting together, Abu Tha'labah said: no servant devotes himself to the worship of Allah but Allah spares him the burden of this world. I say: part of devoting oneself to worship is working for a living, above all for one who has a family. The Prophet ﷺ said: the best that a man eats is from what his own right hand has earned. Abu az-Zahiriyyah said: I heard Abu Tha'labah say: I hope that Allah will not make me die choking as I see you choke at death. Then while he was praying in the depth of the night, he was taken while in prostration. His daughter saw in a dream that her father had died, and she woke in fright and called to her mother: where is my father? She said: in", "إني لأرجو ألا يخنقني الله كما أراكم تخنقون."), why: "He said: I hope Allah will not make me die choking, as I see you choke at death." },
+        { q: "When did Abu Tha'labah pass away?", a: "In the night prayer", wrong: ["At the Friday sermon", "On a journey", "In the market"], why: "While he was praying in the depth of the night, he was taken." },
+        { q: "In which position was Abu Tha'labah taken?", a: "Prostration, sujud", wrong: ["Standing", "Sitting", "Bowing"], why: "He was taken while in prostration, wa huwa sajid." },
+        { q: "Where did his wife say he was?", a: "In his place of prayer", wrong: ["In the market", "With his brother", "In the masjid of Damascus"], source: siyar(2, 571, "Abu Tha'labah al-Khushani", "his place of prayer. She called him, and he did not answer, so she went to wake him and found him dead. Abu Hassan az-Ziyadi and Abu Ubayd said: he died in the year seventy-five.", "مصلاه، فنادته، فلم يجبها"), why: "His wife said: in his place of prayer. Their daughter called him, and he did not answer." },
+        { q: "In which year did Abu Tha'labah die?", a: "Seventy-five", wrong: ["Thirty-five", "Fifty", "One hundred"], source: siyar(2, 571, "Abu Tha'labah al-Khushani", "his place of prayer. She called him, and he did not answer, so she went to wake him and found him dead. Abu Hassan az-Ziyadi and Abu Ubayd said: he died in the year seventy-five.", "قال أبو حسان الزيادي، وأبو عبيد: توفي سنة خمس وسبعين."), why: "Abu Hassan az-Ziyadi and Abu Ubayd said: he died in the year seventy-five." },
+        { q: "Abu Tha'labah's daughter found him dead in his place of prayer.", tf: true, why: "She went to wake him and found him dead." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM, ABU_USAYD, RAFI, DIHYAH, ABU_THALABAH];
