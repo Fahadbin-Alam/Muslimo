@@ -5878,7 +5878,7 @@ const ABU_DARDA: DeepUnit = {
       slug: "his-hadith",
       title: "179 hadith",
       line: "One hundred and seventy-nine hadith are narrated from him.",
-      facts: ["179 hadith are narrated from him", "Two are in both Sahihs", "Muslim alone has eight"],
+      facts: ["179 hadith are narrated from him", "Two are in both Sahihs", "Anas ibn Malik narrated from him"],
       source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "ويروى له: مائة وتسعة وسبعون حديثا"),
       difficulty: 4,
       questions: [
