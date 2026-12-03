@@ -5,6 +5,7 @@ import { planRamadanReminders } from "./ramadanReminders";
 import { getStoredItem, setStoredItem } from "./appStorage";
 import { PRAYERS, PRAYER_LABELS, defaultPrayerNudgePrefs, getPrayerTimes, type PrayerName, type PrayerNudgePrefs } from "./prayerTimes";
 import { RESUME_REMINDER_AFTER_MS, getLastLearningTime, isSameCalendarDay } from "./reminderContent";
+import { atReminderMinute, currentReminderMinute, lastLessonTime } from "./reminderTime";
 
 // Prayer-time lessons: a tiny lesson nudge a little after each salah. The phone
 // (prayerNudges.native.ts) schedules them; this file holds the saved setting, the rules and the copy.
@@ -19,8 +20,6 @@ const NUDGE_GAP_MS = 60 * 60 * 1000;
 /** Nothing in the middle of the night (a very early Fajr in a northern summer). */
 const NIGHT_START_HOUR = 23;
 const NIGHT_END_HOUR = 5;
-/** The come-back reminders' evening slot (islamicNotifications / comebackReminders). */
-const EVENING_REMINDER_HOUR = 19;
 
 export function loadPrayerNudgePrefs(): PrayerNudgePrefs {
   const fallback = defaultPrayerNudgePrefs();
@@ -65,7 +64,7 @@ export function planPrayerNudges(prefs: PrayerNudgePrefs, user: UserProfile | un
   const reminders = user?.reminderPreferences;
   // In Ramadan the suhoor and iftar reminders take the place of a nudge close to them (Maghrib's, at iftar).
   const otherReminders = [
-    ...comebackSlots(lastLearningAt, reminders?.streakReminders !== false, reminders?.islamicReminders !== false, now),
+    ...comebackSlots(lastLearningAt, reminders?.streakReminders !== false, reminders?.islamicReminders !== false, now, currentReminderMinute(lastLessonTime(user))),
     ...planRamadanReminders(prefs, now).map((reminder) => reminder.at.getTime()),
     ...planLeagueReminders(user, "en", now).map((reminder) => reminder.at.getTime())
   ];
@@ -100,9 +99,9 @@ export function planPrayerNudges(prefs: PrayerNudgePrefs, user: UserProfile | un
   return nudges;
 }
 
-// When the come-back reminders may ring: a few hours after the last lesson, and the evening of
-// each later day with no lesson yet. A later lesson reschedules both kinds.
-function comebackSlots(lastLearningAt: number | undefined, evening: boolean, resume: boolean, now: number) {
+// When the come-back reminders may ring: a few hours after the last lesson, and each later day with no
+// lesson yet at the daily reminder time (services/reminderTime). A later lesson reschedules both kinds.
+function comebackSlots(lastLearningAt: number | undefined, evening: boolean, resume: boolean, now: number, minute: number) {
   if (!lastLearningAt) {
     return [];
   }
@@ -112,9 +111,10 @@ function comebackSlots(lastLearningAt: number | undefined, evening: boolean, res
   }
   if (evening) {
     for (let offset = 0; offset < NUDGE_DAYS_AHEAD; offset += 1) {
-      const day = new Date(now);
-      day.setHours(EVENING_REMINDER_HOUR, 0, 0, 0);
-      day.setDate(day.getDate() + offset);
+      const noon = new Date(now);
+      noon.setHours(12, 0, 0, 0);
+      noon.setDate(noon.getDate() + offset);
+      const day = atReminderMinute(noon, minute);
       if (!isSameCalendarDay(lastLearningAt, day.getTime())) {
         slots.push(day.getTime());
       }

@@ -755,6 +755,157 @@ const JAFAR: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Abdullah of Banu Hashim",
+      line: "Ja'far was the Prophet's ﷺ cousin and Ali's brother.",
+      facts: ["His kunya was Abu Abdullah", "He was ten years older than Ali", "Adh-Dhahabi calls him a banner of those who strive"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "ابن عم رسول الله -صلى الله عليه وسلم-"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Ja'far ibn Abi Talib's kunya?", a: "Abu Abdullah", wrong: ["Abu Muhammad", "Abu Hafs", "Abu Sulayman"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "علم المجاهدين، أبو عبد الله"), why: "Adh-Dhahabi calls him Abu Abdullah." },
+        { q: "How was Ja'far related to the Prophet ﷺ?", a: "His cousin", wrong: ["His uncle", "His brother-in-law only", "His foster brother"], why: "Ja'far's father Abu Talib was the Prophet's ﷺ uncle." },
+        { q: "How much older than Ali was Ja'far?", a: "Ten years", wrong: ["One year", "Twenty years", "Forty years"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وهو أسن من علي بعشر سنين"), why: "Adh-Dhahabi: he was ten years older than Ali." },
+        { q: "Ja'far and Ali were brothers.", tf: true, why: "Adh-Dhahabi: Ja'far, the brother of Ali ibn Abi Talib." }
+      ]
+    },
+    {
+      slug: "his-mother",
+      title: "Son of Fatimah bint Asad",
+      line: "Ja'far's mother was Fatimah bint Asad of Banu Hashim.",
+      facts: ["Ali and Aqil had the same mother", "She was from Banu Hashim too", "So Ja'far was Hashimi on both sides"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "أمهم: فاطمة بنت أسد بن هاشم بن عبد مناف"),
+      difficulty: 1,
+      questions: [
+        { q: "Who was Ja'far's mother?", a: "Fatimah bint Asad", wrong: ["Aminah bint Wahb", "Safiyyah bint Abd al-Muttalib", "Halimah as-Sa'diyyah"], why: "Shabab: their mother was Fatimah bint Asad." },
+        { q: "Which brothers shared Ja'far's mother, says Shabab?", a: "Ali and Aqil", wrong: ["Hamzah and Abbas", "Zayd and Usamah", "Abu Lahab and Abu Jahl"], why: "Ali, Ja'far and Aqil: their mother was Fatimah bint Asad." },
+        { q: "Fatimah bint Asad was from Banu Hashim.", tf: true, why: "She was Fatimah bint Asad ibn Hashim ibn Abd Manaf." }
+      ]
+    },
+    {
+      slug: "an-early-muslim",
+      title: "Muslim after thirty-one people",
+      line: "Ibn Ishaq says Ja'far became Muslim after thirty-one people.",
+      facts: ["He was one of the first Muslims in Makkah", "He believed while Islam was still secret", "Later he made both hijrahs"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "أسلم جعفر بعد أحد وثلاثين نفسا"),
+      difficulty: 2,
+      questions: [
+        { q: "After how many people did Ja'far become Muslim, says Ibn Ishaq?", a: "Thirty-one", wrong: ["Three", "Three hundred", "One thousand"], why: "Ibn Ishaq: Ja'far became Muslim after thirty-one people." },
+        { q: "Ja'far became Muslim only after the Conquest of Makkah.", tf: false, why: "He was among the first Muslims; he was in Abyssinia long before the Conquest." },
+        { q: "How many hijrahs did Ja'far make?", a: "Two", wrong: ["One", "None", "Five"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "هاجر الهجرتين، وهاجر من الحبشة إلى المدينة"), why: "Adh-Dhahabi: he made both hijrahs, to Abyssinia and from it to Madinah." }
+      ]
+    },
+    {
+      slug: "a-king-who-wrongs-no-one",
+      title: "A king who wrongs no one",
+      line: "He ﷺ said: in Abyssinia is a king who wrongs no one.",
+      facts: ["Makkah had become hard for the Muslims", "He ﷺ told them to go there until Allah gave relief", "Umm Salamah: we found the best home and best neighbor"],
+      source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "إن بأرض الحبشة ملكا لا يظلم أحد عنده"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did the Prophet ﷺ send the Muslims to Abyssinia?", a: "Its king wronged no one", wrong: ["It was close to Makkah", "Its people were Muslim", "It had much gold"], why: "In the land of Abyssinia is a king under whom no one is wronged." },
+        { q: "How long were they to stay, in the Prophet's ﷺ words?", a: "Until Allah gives relief and a way out", wrong: ["Forty days", "One year", "Until the king dies"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "حتى يجعل الله لكم فرجا ومخرجا"), why: "Go to his land until Allah gives you relief and a way out." },
+        { q: "How did Umm Salamah describe their stay in Abyssinia?", a: "The best home with the best neighbor", wrong: ["A hard and hungry life", "A prison", "A short visit"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "فنزلنا بخير دار إلى خير جار أمنا على ديننا"), why: "We stayed in the best home with the best neighbor, safe in our religion." },
+        { q: "The Muslims went to Abyssinia because Makkah became hard for them.", tf: true, why: "Umm Salamah: when Makkah became hard for us and the Companions were harmed." }
+      ]
+    },
+    {
+      slug: "eighty-men",
+      title: "About eighty men",
+      line: "Ibn Mas'ud said: about eighty of us were sent to the Negus.",
+      facts: ["Ja'far and Ibn Mas'ud were among them", "So was Uthman ibn Maz'un", "Quraysh sent two men with a gift after them"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "إلى النجاشي ثمانين رجلا"),
+      difficulty: 2,
+      questions: [
+        { q: "About how many men went to the Negus, says Ibn Mas'ud?", a: "Eighty", wrong: ["Eight", "Eight hundred", "Three"], why: "Ibn Mas'ud: he ﷺ sent us to the Negus, eighty men." },
+        { q: "Who sent the Muslims to the Negus?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Talib", "Quraysh", "The Negus himself"], why: "Ibn Mas'ud: the Messenger of Allah ﷺ sent us to the Negus." },
+        { q: "Whom did Quraysh send after them, in Ibn Mas'ud's report?", a: "Amr ibn al-As and Umarah ibn al-Walid", wrong: ["Abu Jahl and Abu Lahab", "Abu Sufyan and Hind", "Khalid and Ikrimah"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وبعثت قريش عمرو بن العاص، وعمارة بن الوليد بهدية"), why: "Quraysh sent the two with a gift." },
+        { q: "Ibn Mas'ud was among the Muslims sent to the Negus.", tf: true, why: "He said: me, Ja'far and others." }
+      ]
+    },
+    {
+      slug: "send-them-back",
+      title: "Send them back!",
+      line: "Quraysh asked the Negus to send the Muslims back to Makkah.",
+      facts: ["They brought gifts for him and his generals", "The generals said: they speak the truth", "The Negus said: not before I speak with them"],
+      source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "لا أردهم إليهم حتى أكلمهم"),
+      difficulty: 2,
+      questions: [
+        { q: "In Umm Salamah's report, whom did Quraysh send to the Negus?", a: "Amr ibn al-As and Abdullah ibn Abi Rabi'ah", wrong: ["Abu Jahl and Utbah", "Abu Sufyan and Suhayl", "Umayyah and Ubayy"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فبعثوا عمرو بن العاص، وعبد الله بن أبي ربيعة"), why: "Umm Salamah: they sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah." },
+        { q: "What did the envoys bring for the Negus and his generals?", a: "Gifts", wrong: ["An army", "A letter from Rome", "Nothing at all"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فجمعوا هدايا له، ولبطارقته"), why: "They gathered gifts for him and his generals." },
+        { q: "What did the Negus say before deciding?", a: "Not until I speak with them", wrong: ["Take them at once", "I do not care", "Pay me more"], why: "No, by Allah, I will not send them back until I speak with them." },
+        { q: "The Negus was pleased with the envoys' request.", tf: false, why: "He grew angry and refused to hand them over unheard." }
+      ]
+    },
+    {
+      slug: "i-will-speak-for-you",
+      title: "\"I will speak for you\"",
+      line: "Ja'far told the Muslims: I will speak for you before the king.",
+      facts: ["He came in and gave greetings of peace", "He would not prostrate to the king", "He said: we prostrate to none but Allah"],
+      source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "فقال جعفر: أنا خطيبكم"),
+      difficulty: 2,
+      questions: [
+        { q: "Who spoke for the Muslims before the Negus?", a: "Ja'far", wrong: ["Uthman ibn Maz'un", "Ibn Mas'ud", "Abu Musa"], why: "Ja'far said: I am your speaker." },
+        { q: "Why did Ja'far not prostrate to the king?", a: "We prostrate to none but Allah", wrong: ["He was too tired", "He did not see him", "The king forbade it"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "إنا لا نسجد إلا لله"), why: "He said: we prostrate to none but Allah." },
+        { q: "What else did Ja'far say their Messenger ﷺ told them?", a: "To pray and give zakat", wrong: ["To fight the king", "To leave Abyssinia", "To bring gifts"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "وأمرنا بالصلاة، والزكاة"), why: "And he told us to pray and give zakat." },
+        { q: "Ja'far greeted the king when he came in.", tf: true, why: "Ibn Mas'ud: he came in and gave the greeting." }
+      ]
+    },
+    {
+      slug: "what-we-were",
+      title: "\"We were a people of shirk\"",
+      line: "Before the Negus, Ja'far set out how Islam changed his people.",
+      facts: ["We worshipped idols and ate dead meat", "Allah sent a Prophet whose truthfulness we knew", "He called us to worship Allah alone"],
+      source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "أيها الملك! كنا قوما على الشرك، نعبد الأوثان"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far say his people once worshipped?", a: "Idols", wrong: ["The sun", "Fire", "Kings"], why: "We were a people of shirk; we worshipped idols." },
+        { q: "What did Ja'far say they knew about their Prophet ﷺ?", a: "His loyalty, truthfulness and trust", wrong: ["Only his wealth", "Only his strength", "Nothing before"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "نعرف وفاءه وصدقه وأمانته"), why: "A Prophet from among us whose loyalty, truthfulness and trust we knew." },
+        { q: "What did the Prophet ﷺ call them to, said Ja'far?", a: "Worship Allah alone, keep family ties", wrong: ["Gather wealth", "Fight their neighbors", "Obey the idols"], source: siyar(1, 215, "Ja'far ibn Abi Talib", "Umm Salamah tells of their hijrah to the Negus: Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah with gifts for him and his generals, asking him to send the young men back. The Negus grew angry: no, by Allah, I will not send them back until I speak with them; a people who sought refuge in my land and chose to live near me. The one who spoke to him was Ja'far ibn Abi Talib. He said: O king, we were a people of shirk; we worshipped idols, ate dead meat and treated neighbors badly. Then Allah sent us a Prophet from among ourselves whose loyalty, truthfulness and trust we knew. He called us to worship Allah alone, keep the ties of kinship, be good to neighbors, pray and fast. The king asked: do you have anything of what he brought?", "فدعانا إلى أن نعبد الله وحده، ونصل الرحم"), why: "Worship Allah alone, keep ties of kinship, be good to neighbors, pray and fast." },
+        { q: "Ja'far said they used to treat neighbors badly before Islam.", tf: true, why: "We treated neighbors badly; Islam taught us to be good to them." }
+      ]
+    },
+    {
+      slug: "kaf-ha-ya-ayn-sad",
+      title: "Kaf Ha Ya Ayn Sad",
+      line: "Ja'far recited the start of Surah Maryam, and the Negus wept.",
+      facts: ["The king asked: have you anything he brought?", "The Negus wept until his beard was wet", "His bishops wept too"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فقرأ عليهم صدرا من سورة"),
+      difficulty: 3,
+      questions: [
+        { q: "Which surah did Ja'far recite to the Negus?", a: "Maryam, Kaf Ha Ya Ayn Sad", wrong: ["Al-Fatihah", "Al-Baqarah", "Yasin"], why: "He recited the opening of Kaf Ha Ya Ayn Sad, Surah Maryam." },
+        { q: "How much did the Negus weep?", a: "Until his beard was wet", wrong: ["He did not weep", "One tear", "He laughed"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فبكى - والله - النجاشي، حتى أخضل لحيته"), why: "The Negus wept until his beard was wet." },
+        { q: "What did the Negus say of the words Ja'far recited?", a: "From the same lamp Musa brought", wrong: ["Old stories", "Poetry", "Magic"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "ليخرج من المشكاة التي جاء بها موسى"), why: "This speech comes from the same lamp Musa brought." },
+        { q: "The bishops wept until their scrolls were wet.", tf: true, why: "His bishops wept until their scrolls were wet." }
+      ]
+    },
+    {
+      slug: "the-word-of-allah",
+      title: "The word of Allah",
+      line: "Ja'far said of Isa: we say what Allah says.",
+      facts: ["Amr said: they differ from you on Isa", "Ja'far: the word Allah cast to the virgin Maryam", "The Negus let the Muslims stay where they wished"],
+      source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "نقول كما قال الله: روح الله، وكلمته"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far say about Isa son of Maryam?", a: "We say as Allah says", wrong: ["We do not know him", "He was a king", "We do not speak of him"], why: "We say as Allah says: the spirit of Allah and His word." },
+        { q: "Who tried to turn the king against the Muslims over Isa?", a: "Amr ibn al-As", wrong: ["Ja'far", "The bishops", "Ibn Mas'ud"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "فقال عمرو: إنهم يخالفونك"), why: "Amr said: they differ from you about the son of Maryam and his mother." },
+        { q: "What did the Negus tell the Muslims after hearing Ja'far?", a: "Stay wherever you wish", wrong: ["Leave my land", "Go back to Makkah", "Stay in prison"], source: siyar(1, 207, "Ja'far ibn Abi Talib", "The two envoys told the Negus: some of our people have settled in your land and left our religion. He sent for them, and Ja'far said: I will speak for you. He came in and greeted, and they said: why do you not prostrate to the king? He said: we prostrate to none but Allah; Allah sent us a Messenger who told us to prostrate only to Allah, and told us to pray and give zakat. Asked about the son of Maryam and his mother, Ja'far said: we say as Allah says, the spirit of Allah and His word, which He cast to the virgin whom no man had touched. The Negus said: I bear witness that he is the Messenger of Allah, the one Isa foretold in the Injil. He told them: stay wherever you wish, and he sent back the gift of the other two.", "وقال: انزلوا حيث شئتم"), why: "He said: settle wherever you wish." },
+        { q: "The Negus kept the gift of the two envoys.", tf: false, why: "He ordered their gift sent back to them." }
+      ]
+    },
+    {
+      slug: "sons-in-abyssinia",
+      title: "Three sons born in Abyssinia",
+      line: "Ja'far went with his wife Asma bint Umays; three sons were born.",
+      facts: ["Their names: Abdullah, Awn and Muhammad", "All three were born in Abyssinia", "Asma made the hijrah with Ja'far"],
+      source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "هاجر جعفر إلى الحبشة بزوجته أسماء بنت عميس"),
+      difficulty: 2,
+      questions: [
+        { q: "Who was Ja'far's wife in Abyssinia?", a: "Asma bint Umays", wrong: ["Umm Salamah", "Ruqayyah", "Sawdah"], why: "Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays." },
+        { q: "Which sons of Ja'far were born in Abyssinia?", a: "Abdullah, Awn and Muhammad", wrong: ["Hasan and Husayn", "Zayd and Usamah", "Ali and Aqil"], source: siyar(1, 216, "Ja'far ibn Abi Talib", "Ja'far said yes, and recited the opening of Surah Kaf Ha Ya Ayn Sad. The Negus wept until his beard was wet, and his bishops wept until their scrolls were wet. He said: this speech comes from the same lamp Musa brought; go in safety, by Allah I will not hand them over to you. Ali, Ja'far and Aqil were sons of Fatimah bint Asad. Al-Waqidi: Ja'far went to Abyssinia with his wife Asma bint Umays, and there she bore Abdullah, Awn and Muhammad. Ibn Ishaq: Ja'far became Muslim after thirty-one people.", "فولدت هناك: عبد الله، وعونا، ومحمدا"), why: "There she bore Abdullah, Awn and Muhammad." },
+        { q: "Ja'far's sons were born in Makkah.", tf: false, why: "They were born in Abyssinia." }
+      ]
+    },
+    {
       slug: "abyssinia",
       title: "Far away in Abyssinia",
       line: "Ja'far led the Muslims who lived with the Negus in Abyssinia.",
@@ -781,6 +932,33 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "two-hijrahs",
+      title: "You have two hijrahs",
+      line: "He ﷺ told the people of the boat: you have two hijrahs.",
+      facts: ["Umar told Asma: we made hijrah before you", "Asma told the Prophet ﷺ what he said", "Abu Musa's people asked her to repeat it again and again"],
+      source: hadith("bukhari", "4231", "Abu Musa al-Ash'ari", "Sahih", "When Asma told the Prophet ﷺ what Umar had said, he said: he has no more right to me than you; he and his companions have one hijrah, and you, the people of the boat, have two hijrahs.", "you, the people of the boat, have"),
+      difficulty: 3,
+      questions: [
+        { q: "How many hijrahs did the Prophet ﷺ give the people of the boat?", a: "Two", wrong: ["One", "None", "Three"], why: "You, the people of the boat, have two hijrahs." },
+        { q: "Who told Asma bint Umays: we made hijrah before you?", a: "Umar", wrong: ["Abu Bakr", "Ali", "Abu Hurairah"], source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Umar came to Hafsah while Asma bint Umays was with her and said: we made hijrah before you, so we have more right to the Messenger of Allah ﷺ than you.", "so we have got more right than you over Allah"), why: "Umar said it in Hafsah's house." },
+        { q: "Where were the people of the boat while the others were with the Prophet ﷺ?", a: "Far away in Abyssinia", wrong: ["In Madinah", "In Yemen", "In Sham"], source: hadith("bukhari", "4230", "Abu Musa al-Ash'ari", "Sahih", "Asma said: you were with the Messenger of Allah ﷺ, who fed your hungry and taught your ignorant, while we were in the far-off hated land of Abyssinia, all for the sake of the Messenger of Allah ﷺ.", "we were in the far-off hated land of Ethiopia"), why: "Asma: we were in the far land of Abyssinia, for the sake of the Messenger of Allah ﷺ." },
+        { q: "The people of the boat were overjoyed by what the Prophet ﷺ said.", tf: true, why: "Nothing in the world made them happier, said Asma." }
+      ]
+    },
+    {
+      slug: "a-few-months-in-madinah",
+      title: "A few months in Madinah",
+      line: "After Khaybar, Ja'far stayed in Madinah only a few months.",
+      facts: ["He reached the Muslims at Khaybar after it was taken", "Then he was sent with the army to Mu'tah", "Mu'tah was near al-Karak"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "فأقام بالمدينة أشهرا"),
+      difficulty: 3,
+      questions: [
+        { q: "How long did Ja'far stay in Madinah after Khaybar?", a: "Some months", wrong: ["Ten years", "One day", "Twenty years"], why: "Adh-Dhahabi: he stayed in Madinah some months." },
+        { q: "Near which place was Mu'tah, says adh-Dhahabi?", a: "Al-Karak", wrong: ["Ta'if", "Badr", "Khaybar"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "على جيش غزوة مؤتة بناحية الكرك"), why: "The army of Mu'tah, in the area of al-Karak." },
+        { q: "How did the Prophet ﷺ feel when Ja'far came back?", a: "Very glad", wrong: ["Angry", "He did not notice", "Worried"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وقد سر رسول الله -صلى الله عليه وسلم- كثيرا بقدومه"), why: "The Prophet ﷺ was very glad at his coming." }
+      ]
+    },
+    {
       slug: "like-me",
       title: "\"You look like me\"",
       line: "The Prophet ﷺ told Ja'far: you resemble me in looks and manners.",
@@ -791,6 +969,20 @@ const JAFAR: DeepUnit = {
         { q: "What did the Prophet ﷺ tell Ja'far?", a: "You resemble me in looks and manners", wrong: ["You are the bravest", "You are the richest", "You are the oldest"], why: "In appearance and character." },
         { q: "Who got to care for Hamzah's daughter?", a: "Her aunt, Ja'far's wife", wrong: ["Ali", "Zayd", "Abu Bakr"], why: "The aunt is like the mother." },
         { q: "The Prophet ﷺ spoke kindly to all three cousins.", tf: true, why: "Each one heard a sweet word from him." }
+      ]
+    },
+    {
+      slug: "the-aunt-is-like-the-mother",
+      title: "Three cousins and one girl",
+      line: "Ja'far said: she is my cousin, and her aunt is my wife.",
+      facts: ["Zayd had brought Hamzah's daughter from Makkah", "Ali and Zayd wanted her too", "The Prophet ﷺ decided for Ja'far"],
+      source: hadith("abudawud", "2278", "Ali ibn Abi Talib", "Sahih", "Ali said: Zayd brought Hamzah's daughter from Makkah. Ja'far said: I have more right to her; she is my uncle's daughter and her aunt is my wife. The Prophet ﷺ said: I decide for Ja'far; she will live with her aunt, and the aunt is like the mother.", "She will live with her maternal aunt. The maternal aunt is like mother"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Ja'far say he had more right to Hamzah's daughter?", a: "Her aunt was his wife", wrong: ["He was the oldest", "He was the richest", "He found her first"], why: "She is my uncle's daughter and her maternal aunt is my wife." },
+        { q: "Who brought Hamzah's daughter out of Makkah, in Ali's report?", a: "Zayd ibn Harithah", wrong: ["Ja'far", "Abu Bakr", "Khalid"], why: "Ali: Zayd ibn Harithah went out to Makkah and brought her." },
+        { q: "For whom did the Prophet ﷺ decide about the girl?", a: "Ja'far", wrong: ["Ali", "Zayd", "Abbas"], why: "As for the girl, I decide in favour of Ja'far." },
+        { q: "Ali's report says the girl would live with her maternal aunt.", tf: true, why: "She will live with her maternal aunt; the aunt is like the mother." }
       ]
     },
     {
@@ -807,6 +999,33 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "he-fed-abu-hurairah",
+      title: "He fed Abu Hurairah",
+      line: "Ja'far took hungry Abu Hurairah home and fed him what he had.",
+      facts: ["Abu Hurairah tied stones on his belly from hunger", "Ja'far was very kind to the poor", "If nothing was left, he gave them the empty skin"],
+      source: hadith("bukhari", "5432", "Abu Hurairah", "Sahih", "Abu Hurairah said: I used to tie stones on my belly from hunger. Ja'far ibn Abi Talib was very kind to the poor; he took us and fed us whatever was in his house.", "was very kind to the poor, and he used to take us and feed us"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Hurairah tie on his belly from hunger?", a: "Stones", wrong: ["A belt of gold", "Leaves", "A rope of dates"], why: "I used to bind stones over my belly." },
+        { q: "What did Ja'far feed the poor he took home?", a: "Whatever was in his house", wrong: ["Only meat", "Nothing", "Food he bought from Rome"], why: "He fed us with whatever was available in his house." },
+        { q: "Ja'far was very kind to the poor, says Abu Hurairah.", tf: true, why: "Ja'far ibn Abi Talib was very kind to the poor." }
+      ]
+    },
+    {
+      slug: "the-army-of-the-leaders",
+      title: "The army of the leaders",
+      line: "He ﷺ said: Zayd leads; if he falls, Ja'far, then Ibn Rawahah.",
+      facts: ["This army was called the army of the leaders", "Ja'far was named second", "He ﷺ said: you do not know which is better"],
+      source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "عليكم زيد، فإن أصيب، فجعفر"),
+      difficulty: 3,
+      questions: [
+        { q: "What was the army of Mu'tah called, says Abu Qatadah?", a: "The army of the leaders", wrong: ["The army of hardship", "The army of the poor", "The army of the ship"], source: siyar(1, 208, "Ja'far ibn Abi Talib", "Umm Salamah said: when Makkah became hard for us and the Companions were harmed, the Messenger of Allah ﷺ said: in the land of Abyssinia there is a king under whom no one is wronged, so go to his land until Allah gives you relief and a way out. So we went in groups and stayed in the best home with the best neighbor, safe in our religion. Abu Qatadah said: the Messenger of Allah ﷺ sent the army of the leaders and said: Zayd leads you; if he falls, then Ja'far; if Ja'far falls, then Ibn Rawahah.", "بعث رسول الله -صلى الله عليه وسلم- جيش الأمراء"), why: "Jaysh al-Umara: the army of the leaders." },
+        { q: "Who was named to lead after Ja'far?", a: "Abdullah ibn Rawahah", wrong: ["Khalid ibn al-Walid", "Umar", "Usamah"], why: "If Ja'far falls, then Ibn Rawahah." },
+        { q: "What did the Prophet ﷺ tell Ja'far about the order?", a: "You do not know which is better", wrong: ["You will lead first", "Stay in Madinah", "Take my sword"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "امضوا، فإنك لا تدري أي ذلك خير"), why: "Go on, for you do not know which of that is better." },
+        { q: "Ja'far was named first to lead at Mu'tah.", tf: false, why: "Zayd first, then Ja'far, then Ibn Rawahah." }
+      ]
+    },
+    {
       slug: "mutah",
       title: "Second to carry the flag",
       line: "At Mu'tah, the Prophet ﷺ named Ja'far to lead after Zayd.",
@@ -817,6 +1036,33 @@ const JAFAR: DeepUnit = {
         { q: "Who led the army at Mu'tah first?", a: "Zayd ibn Harithah", wrong: ["Ja'far", "Khalid", "Umar"], why: "Then Ja'far, then Ibn Rawahah." },
         { q: "How did the people of Madinah first hear the news?", a: "The Prophet ﷺ told them", wrong: ["A letter came", "A traveler", "They saw it"], why: "He told them before the news arrived." },
         { q: "The Prophet ﷺ cried when he told of their deaths.", tf: true, why: "His eyes were shedding tears." }
+      ]
+    },
+    {
+      slug: "how-lovely-is-paradise",
+      title: "How lovely is Paradise",
+      line: "At Mu'tah Ja'far said: how lovely is Paradise and its nearness!",
+      facts: ["He said it as he went into battle", "Pure, and cool is its drink", "Ibn Ishaq recorded his words"],
+      source: siyar(1, 210, "Ja'far ibn Abi Talib", "Ibn Ishaq records the words Ja'far said at Mu'tah: how lovely is Paradise and its nearness, pure, and cool is its drink.", "يا حبذا الجنة واقترابها"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ja'far praise as he fought at Mu'tah?", a: "Paradise and its nearness", wrong: ["His horse", "His tribe", "Gold and silver"], why: "How lovely is Paradise and its nearness." },
+        { q: "How did Ja'far describe the drink of Paradise?", a: "Cool", wrong: ["Hot", "Bitter", "Salty"], source: siyar(1, 210, "Ja'far ibn Abi Talib", "Ibn Ishaq records the words Ja'far said at Mu'tah: how lovely is Paradise and its nearness, pure, and cool is its drink.", "طيبة وبارد شرابها"), why: "Pure, and cool is its drink." },
+        { q: "Who recorded Ja'far's words at Mu'tah, says adh-Dhahabi?", a: "Ibn Ishaq", wrong: ["Al-Bukhari", "Malik", "Ibn Kathir"], why: "Adh-Dhahabi quotes Ibn Ishaq for these words." }
+      ]
+    },
+    {
+      slug: "he-pressed-on",
+      title: "He pressed on",
+      line: "He ﷺ said: Ja'far took the banner and pressed on until killed.",
+      facts: ["He ﷺ told them from the minbar", "He said: ask forgiveness for Zayd", "Then Ibn Rawahah stood firm, then Khalid took it"],
+      source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "ثم أخذ اللواء جعفر، فشد على الناس حتى قتل"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the Prophet ﷺ stand to give the news of Mu'tah?", a: "On the minbar", wrong: ["On Mount Uhud", "At the Ka'bah", "At the market"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "ثم إن رسول الله -صلى الله عليه وسلم- صعد المنبر"), why: "He climbed the minbar and had it called: prayer in congregation." },
+        { q: "What did Ja'far do with the banner, in the Prophet's ﷺ words?", a: "Pressed on until he was killed", wrong: ["Gave it to Khalid", "Ran with it", "Dropped it"], why: "Ja'far took the banner and pressed on until he was killed." },
+        { q: "What did the Prophet ﷺ tell them to do for Zayd?", a: "Ask forgiveness for him", wrong: ["Avenge him", "Forget him", "Bring him home"], source: siyar(1, 209, "Ja'far ibn Abi Talib", "The Prophet ﷺ said to Ja'far: go on, for you do not know which of that is better. Later he ﷺ climbed the minbar and told them: they met the enemy; Zayd was martyred, so ask forgiveness for him; then Ja'far took the banner and pressed on until he was killed; then Ibn Rawahah took it and stood firm until he was martyred; then Khalid took the banner.", "فأصيب زيد شهيدا، فاستغفروا له"), why: "Zayd was martyred, so ask forgiveness for him." },
+        { q: "Khalid took the banner after Ibn Rawahah.", tf: true, why: "Then Khalid took the banner." }
       ]
     },
     {
@@ -833,6 +1079,72 @@ const JAFAR: DeepUnit = {
       ]
     },
     {
+      slug: "grief-in-his-face",
+      title: "Grief in his face",
+      line: "When news of Ja'far came, grief showed on the Prophet's ﷺ face.",
+      facts: ["He sat down in the mosque", "Aishah watched through a gap in the door", "Zayd and Ibn Rawahah fell the same day"],
+      source: hadith("abudawud", "3122", "Aishah", "Sahih", "When Zayd ibn Harithah, Ja'far and Abdullah ibn Rawahah were killed, the Messenger of Allah ﷺ sat down in the mosque and grief was visible in his face.", "sat down in the mosque and grief was visible in his face"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did the Prophet ﷺ sit when the news of Mu'tah came?", a: "In the mosque", wrong: ["In the market", "On a mountain", "On his camel"], why: "He sat down in the mosque and grief was visible in his face." },
+        { q: "What did Aishah see in the Prophet's ﷺ face at the news of Ja'far?", a: "Grief", wrong: ["Anger", "Laughter", "Nothing"], source: siyar(1, 212, "Ja'far ibn Abi Talib", "Aishah said: when the news of Ja'far's death came, we saw grief in the face of the Prophet ﷺ. It is said that Ja'far lived some thirty-odd years.", "عرفنا في وجه النبي -صلى الله عليه وسلم- الحزن"), why: "Aishah: we saw grief in the face of the Prophet ﷺ." },
+        { q: "From where did Aishah watch him, in al-Bukhari's report?", a: "Through a gap in the door", wrong: ["From the roof", "From the market", "She was not there"], source: hadith("bukhari", "1305", "Aishah", "Sahih", "When the news of Zayd, Ja'far and Abdullah ibn Rawahah came, the Prophet ﷺ sat down looking sad, and Aishah was looking through a gap in the door.", "the Prophet sat down looking sad, and I was looking through the chink of the door"), why: "I was looking through the chink of the door." }
+      ]
+    },
+    {
+      slug: "they-would-not-wish-to-be-back",
+      title: "They would not wish to be back",
+      line: "He ﷺ said the martyrs would not wish to be back.",
+      facts: ["He ﷺ told it in a sermon with tears", "Zayd, Ja'far and Ibn Rawahah were martyred", "What they found with Allah is better"],
+      source: hadith("bukhari", "2798", "Anas ibn Malik", "Sahih", "The Prophet ﷺ gave a sermon: Zayd took the flag and was martyred, then Ja'far took it and was martyred, then Abdullah ibn Rawahah. Then he said, with tears: it would not please them to be with us.", "It would not please them to be with us"),
+      difficulty: 4,
+      questions: [
+        { q: "What did the Prophet ﷺ say the martyrs of Mu'tah would not want?", a: "To be back with us", wrong: ["To be remembered", "To be buried", "To be named"], why: "It would not please them to be with us." },
+        { q: "How did the Prophet ﷺ speak of them, in Ayyub's words?", a: "Shedding tears", wrong: ["Laughing", "Shouting", "In silence"], why: "Ayyub: or he said, shedding tears: it would not please them to be with us." },
+        { q: "Khalid had been named a leader before the battle.", tf: false, why: "He took the flag though he was not appointed." }
+      ]
+    },
+    {
+      slug: "food-for-his-family",
+      title: "Make food for Ja'far's family",
+      line: "He ﷺ said: prepare food for Ja'far's family; they are kept busy.",
+      facts: ["His son Abdullah narrated it", "Grief had come upon the family", "Feeding a grieving family is a Sunnah"],
+      source: hadith("tirmidhi", "998", "Abdullah ibn Ja'far", "Hasan", "When the news of Ja'far's death came, the Prophet ﷺ said: prepare some food for the family of Ja'far, for something has come to them that keeps them busy.", "for indeed something has happened to them that will keep them busy"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ say to do for Ja'far's family?", a: "Prepare food for them", wrong: ["Leave them alone", "Ask them for food", "Move them to Makkah"], why: "Prepare some food for the family of Ja'far." },
+        { q: "Why did Ja'far's family need food made for them?", a: "Their grief kept them busy", wrong: ["They were travelling", "They were fasting", "They had guests"], why: "Something has come to them that keeps them busy." },
+        { q: "Who narrated the order to cook for Ja'far's family?", a: "His son Abdullah", wrong: ["Abu Hurairah", "Umar", "Anas"], why: "Abdullah ibn Ja'far narrated it." }
+      ]
+    },
+    {
+      slug: "do-not-weep-for-my-brother",
+      title: "\"Do not weep for my brother after today\"",
+      line: "He ﷺ said: do not weep for my brother after today.",
+      facts: ["He ﷺ gave the family three days", "He called Ja'far's boys: my brother's sons", "Abdullah: we were brought like little chicks"],
+      source: hadith("abudawud", "4192", "Abdullah ibn Ja'far", "Sahih", "The Prophet ﷺ gave the family of Ja'far three days, then came to them and said: do not weep over my brother after this day. Call me the children of my brother. We were brought to him like little chicks.", "Do not weep over my brother after this day"),
+      difficulty: 4,
+      questions: [
+        { q: "How long did the Prophet ﷺ give Ja'far's family before visiting?", a: "Three days", wrong: ["One hour", "Forty days", "A year"], why: "He gave the children of Ja'far three days' time." },
+        { q: "What did the Prophet ﷺ call Ja'far that day?", a: "My brother", wrong: ["My son", "My servant", "My guest"], why: "Do not weep over my brother after this day." },
+        { q: "How does Abdullah describe how the boys were brought?", a: "Like little chicks", wrong: ["Like soldiers", "Like kings", "Like lions"], why: "We were brought to him as if we were chicks." },
+        { q: "The Prophet ﷺ called Ja'far's children: the children of my brother.", tf: true, why: "Call to me the children of my brother." }
+      ]
+    },
+    {
+      slug: "flying-in-paradise",
+      title: "Flying in Paradise",
+      line: "He ﷺ said: I saw Ja'far flying in Paradise with the angels.",
+      facts: ["Abu Hurairah narrated it", "This is why he is called the one with two wings", "At-Tirmidhi recorded it"],
+      source: hadith("tirmidhi", "3763", "Abu Hurairah", "Sahih", "The Messenger of Allah ﷺ said: I saw Ja'far flying in Paradise with the angels."),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ see Ja'far doing in Paradise?", a: "Flying with the angels", wrong: ["Sitting on a throne", "Sleeping", "Drinking from a river"], why: "I saw Ja'far flying in Paradise with the angels." },
+        { q: "Who narrated that Ja'far was seen flying in Paradise?", a: "Abu Hurairah", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Abu Sufyan"], why: "Abu Hurairah narrated it, in at-Tirmidhi." },
+        { q: "Ja'far was seen in Paradise with the angels.", tf: true, why: "Flying in Paradise with the angels." }
+      ]
+    },
+    {
       slug: "two-wings",
       title: "The one with two wings",
       line: "Ibn Umar called Ja'far's son: son of the two-winged one.",
@@ -843,6 +1155,20 @@ const JAFAR: DeepUnit = {
         { q: "What was Ja'far called?", a: "The one with two wings", wrong: ["The sword of Allah", "The truthful one", "The lion of Allah"], why: "Dhul-Janahayn, the one with two wings." },
         { q: "Whom did Ibn Umar greet this way?", a: "Ja'far's son", wrong: ["Ja'far himself", "Khalid", "The Negus"], why: "Peace on you, son of the two-winged one." },
         { q: "Ibn Umar greeted him this way only once.", tf: false, why: "He said it whenever he greeted him." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "Little hadith, great love",
+      line: "Ja'far narrated only a little; his life was short.",
+      facts: ["Ibn Mas'ud and Amr ibn al-As narrated from him", "So did Umm Salamah and his son Abdullah", "It is said he lived some thirty-odd years"],
+      source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "روى شيئا يسيرا"),
+      difficulty: 4,
+      questions: [
+        { q: "How much did Ja'far narrate?", a: "Only a little", wrong: ["Thousands of hadith", "A whole book", "Nothing"], why: "Adh-Dhahabi: he narrated only a little." },
+        { q: "Which of these narrated from Ja'far?", a: "Ibn Mas'ud and Umm Salamah", wrong: ["Malik and ash-Shafi'i", "Al-Bukhari and Muslim", "Abu Hanifah"], source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وروى عنه: ابن مسعود، وعمرو بن العاص، وأم سلمة، وابنه عبد الله"), why: "Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him." },
+        { q: "About how long did Ja'far live, it is said?", a: "Some thirty-odd years", wrong: ["Seventy years", "Ninety years", "Twenty years"], source: siyar(1, 212, "Ja'far ibn Abi Talib", "Aishah said: when the news of Ja'far's death came, we saw grief in the face of the Prophet ﷺ. It is said that Ja'far lived some thirty-odd years.", "ويقال: عاش بضعا وثلاثين سنة"), why: "It is said he lived some thirty-odd years." },
+        { q: "The Prophet ﷺ grieved at Ja'far's death.", tf: true, source: siyar(1, 206, "Ja'far ibn Abi Talib", "Adh-Dhahabi begins the life of Ja'far ibn Abi Talib of Banu Hashim, Abu Abdullah: the master, the martyr, a banner of those who strive, the cousin of the Messenger of Allah ﷺ and the brother of Ali, ten years older than Ali. He made both hijrahs; he came from Abyssinia to Madinah and reached the Muslims at Khaybar just after it was taken, stayed in Madinah some months, then the Prophet ﷺ made him a leader of the army of Mu'tah, near al-Karak, and he was martyred. The Prophet ﷺ was very glad at his coming and grieved at his death. He narrated only a little; Ibn Mas'ud, Amr ibn al-As, Umm Salamah and his son Abdullah narrated from him. Ibn Mas'ud said: the Messenger of Allah ﷺ sent us to the Negus, about eighty men, among them me and Ja'far. Quraysh sent Amr ibn al-As and Umarah ibn al-Walid with a gift.", "وحزن -والله- لوفاته"), why: "Adh-Dhahabi: and he grieved, by Allah, at his death." }
       ]
     }
   ]
@@ -859,6 +1185,47 @@ const SAD_MUADH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The great chief Abu Amr",
+      line: "Sa'd ibn Mu'adh was the great chief of the Aws.",
+      facts: ["His kunya was Abu Amr", "He was of Banu Abd al-Ashhal of the Aws", "He fought at Badr"],
+      source: siyar(1, 279, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh ibn an-Nu'man ibn Imri' al-Qays al-Ansari, of Banu Abd al-Ashhal: the great chief, the martyr, Abu Amr al-Ansari al-Awsi al-Ashhali, who fought at Badr, and for whose death the Throne shook. His virtues are well known in the Sahih books and in the Sirah, and adh-Dhahabi gathered many of them in his Tarikh al-Islam, in the year of his death.", "السيد الكبير، الشهيد، أبو عمرو الأنصاري، الأوسي، الأشهلي، البدري"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Sa'd ibn Mu'adh's kunya?", a: "Abu Amr", wrong: ["Abu Abdullah", "Abu Ishaq", "Abu Talhah"], why: "Adh-Dhahabi calls him Abu Amr al-Ansari." },
+        { q: "Which tribe of the Ansar was Sa'd ibn Mu'adh from?", a: "The Aws", wrong: ["The Khazraj", "Quraysh", "Thaqif"], why: "Adh-Dhahabi calls him al-Awsi al-Ashhali." },
+        { q: "Which clan of the Aws was Sa'd ibn Mu'adh from?", a: "Banu Abd al-Ashhal", wrong: ["Banu an-Najjar", "Banu Salimah", "Banu Sa'idah"], source: siyar(1, 279, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh ibn an-Nu'man ibn Imri' al-Qays al-Ansari, of Banu Abd al-Ashhal: the great chief, the martyr, Abu Amr al-Ansari al-Awsi al-Ashhali, who fought at Badr, and for whose death the Throne shook. His virtues are well known in the Sahih books and in the Sirah, and adh-Dhahabi gathered many of them in his Tarikh al-Islam, in the year of his death.", "ابن زيد بن عبد الأشهل"), why: "His line goes back to Zayd ibn Abd al-Ashhal." },
+        { q: "Sa'd ibn Mu'adh fought at Badr.", tf: true, why: "Adh-Dhahabi calls him al-Badri, one of the people of Badr." }
+      ]
+    },
+    {
+      slug: "through-musab",
+      title: "Islam through Mus'ab",
+      line: "Sa'd became Muslim at the hands of Mus'ab ibn Umayr.",
+      facts: ["Mus'ab ibn Umayr brought him to Islam", "Sa'd was then chief of his clan", "His whole clan soon followed him"],
+      source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "أسلم سعد بن معاذ على يد مصعب بن عمير"),
+      difficulty: 2,
+      questions: [
+        { q: "At whose hands did Sa'd ibn Mu'adh become Muslim?", a: "Mus'ab ibn Umayr", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr." },
+        { q: "What was Sa'd ibn Mu'adh to his clan when he became Muslim?", a: "Their chief", wrong: ["Their poet", "Their guest", "Their youngest"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "قالوا: سيدنا فضلا، وأيمننا نقيبة"), why: "They said: our chief, and the best of us." },
+        { q: "Mus'ab ibn Umayr is the one through whom Sa'd became Muslim.", tf: true, why: "Sa'd accepted Islam at the hands of Mus'ab ibn Umayr." }
+      ]
+    },
+    {
+      slug: "his-clan",
+      title: "A whole clan follows",
+      line: "When Sa'd became Muslim, his whole clan followed him.",
+      facts: ["His clan called him their chief", "He would not speak to them until they believed", "Every man and woman of the clan became Muslim"],
+      source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "فإن كلامكم علي حرام، رجالكم ونساؤكم، حتى تؤمنوا بالله ورسوله"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Sa'd ask his clan before he spoke to them?", a: "How they saw his place among them", wrong: ["How much money they had", "Who their poet was", "Where their wells were"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "يا بني عبد الأشهل! كيف تعلمون أمري فيكم؟"), why: "He asked: how do you see my place among you?" },
+        { q: "Until when would Sa'd not speak to his clan?", a: "Until they believed", wrong: ["Until Ramadan", "Until they paid him", "Until the war ended"], why: "Speaking to me is forbidden until you believe in Allah and His Messenger." },
+        { q: "How many of Banu Abd al-Ashhal stayed away from Islam?", a: "None of them", wrong: ["Half of them", "Ten of the men", "Only the women"], source: siyar(1, 280, "Sa'd ibn Mu'adh", "Sa'd ibn Mu'adh accepted Islam at the hands of Mus'ab ibn Umayr. Ibn Ishaq: when he became Muslim, he stood before his people and said: O Banu Abd al-Ashhal, how do you see my place among you? They said: our chief, the best of us and the most blessed in leading. He said: then speaking to me is forbidden to your men and women until you believe in Allah and His Messenger. By Allah, not a man or woman was left in the homes of Banu Abd al-Ashhal who did not become Muslim. Then Ibn Mas'ud tells of Sa'd's Umrah and his words to Abu Jahl at the Kaaba.", "فوالله ما بقي في دار بني عبد الأشهل رجل ولا امرأة إلا وأسلموا"), why: "Not a man or woman was left who did not become Muslim." },
+        { q: "Sa'd's rule held for his clan's men and its women.", tf: true, why: "He said: your men and your women." }
+      ]
+    },
+    {
       slug: "umrah",
       title: "Brave at the Kaaba",
       line: "In Makkah, Sa'd stood up to Abu Jahl at the Kaaba.",
@@ -873,6 +1240,49 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "badr",
+      title: "From Badr to the Trench",
+      line: "Sa'd fought at Badr and was struck at the Trench.",
+      facts: ["Sa'd fought at Badr", "He was hit by an arrow at the Trench", "He lived a month, then the wound opened"],
+      source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "وشهد بدرا سعد بن معاذ، ورمي يوم الخندق، فعاش شهرا"),
+      difficulty: 2,
+      questions: [
+        { q: "Which battle did Sa'd ibn Mu'adh fight before the Trench?", a: "Badr", wrong: ["Tabuk", "Hunayn", "Khaybar"], why: "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr." },
+        { q: "How long did Sa'd live after his arrow wound?", a: "About a month", wrong: ["One day", "A full year", "Ten years"], why: "He was shot at the Trench and lived a month." },
+        { q: "What happened to Sa'd's wound after that month?", a: "It opened again", wrong: ["It healed fully", "It was never there", "It moved to his leg"], why: "Then his wound opened, and he died." },
+        { q: "Who reported that Sa'd lived a month after the Trench?", a: "Ibn Shihab", wrong: ["Ibn Sirin", "Makhul", "Mujahid"], why: "Ibn Shihab said it." }
+      ]
+    },
+    {
+      slug: "short-armor",
+      title: "Armor too short",
+      line: "At the Trench, Sa'd's armor left his arm uncovered.",
+      facts: ["Aishah watched from the fort of Banu Harithah", "Sa'd's mother was with her", "Aishah wished his armor were fuller"],
+      source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "يا أم سعد! لوددت أن درع سعد كانت أسبغ مما هي"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was Aishah on the day of the Trench?", a: "In the fort of Banu Harithah", wrong: ["In the mosque", "In Makkah", "On Mount Uhud"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "أن عائشة كانت في حصن بني حارثة يوم الخندق"), why: "Aishah was in the fort of Banu Harithah on the day of the Trench." },
+        { q: "Who was with Aishah in the fort?", a: "Sa'd's mother", wrong: ["Sa'd's wife", "Sa'd's sister", "Sa'd's daughter"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "يوم الخندق، وأم سعد معها"), why: "The mother of Sa'd was with her." },
+        { q: "What did Aishah wish about Sa'd's armor?", a: "That it were fuller", wrong: ["That it were lighter", "That it were gold", "That it were shinier"], why: "I wish Sa'd's armor were fuller than it is." },
+        { q: "What did Sa'd's mother tell him?", a: "My son, you are late", wrong: ["Go back home", "Take my shield", "Stay with us"], source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "فقالت له أمه: أي بني! قد أخرت"), why: "She said: my son, you are late." },
+        { q: "Sa'd's short armor left his whole forearm out.", tf: true, source: siyar(1, 281, "Sa'd ibn Mu'adh", "Ibn Shihab: Sa'd ibn Mu'adh fought at Badr, and he was shot on the day of the Trench, lived a month, then his wound opened and he died. Aishah said: on the day of the Trench I was in the fort of Banu Harithah, and the mother of Sa'd was with me. Sa'd passed by in a short coat of mail that left his whole forearm out, saying a line of poetry: there is no harm in death when the time has come. His mother said: my son, you are late. I said: O Umm Sa'd, I wish Sa'd's armor were fuller than it is. Then Sa'd was struck by an arrow in the vein of his arm, and he prayed to Allah.", "قد خرجت منه ذراعه كلها"), why: "His whole forearm came out of it." }
+      ]
+    },
+    {
+      slug: "tallest",
+      title: "Among the tallest",
+      line: "Sa'd was one of the tallest and biggest of people.",
+      facts: ["Aishah heard his steps behind her", "His nephew al-Harith ibn Aws carried his shield", "His armor left his arms and legs out"],
+      source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "وكان من أطول الناس وأعظمهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Who carried Sa'd's shield on the day of the Trench?", a: "His nephew al-Harith", wrong: ["His son Amr", "Usayd ibn Hudayr", "Mus'ab ibn Umayr"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "ابن أخيه الحارث بن أوس يحمل مجنه"), why: "His nephew al-Harith ibn Aws carried his shield." },
+        { q: "How did Aishah describe Sa'd's size?", a: "One of the tallest and biggest", wrong: ["Short and thin", "Of middle height", "Small but strong"], why: "He was one of the tallest and biggest of people." },
+        { q: "What did Aishah hear behind her before Sa'd passed?", a: "Heavy steps on the ground", wrong: ["A horse's neigh", "A drum", "The call to prayer"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "فسمعت وئيد الأرض ورائي"), why: "I heard the ground behind me." },
+        { q: "Sa'd's armor covered all of his body.", tf: false, source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "وعليه درع قد خرجت منه أطرافه"), why: "His armor left his arms and legs out." }
+      ]
+    },
+    {
       slug: "wound",
       title: "A tent in the mosque",
       line: "At the Trench, an arrow struck Sa'd's arm.",
@@ -883,6 +1293,20 @@ const SAD_MUADH: DeepUnit = {
         { q: "In which battle was Sa'd wounded?", a: "The Trench", wrong: ["Badr", "Hunayn", "Tabuk"], why: "On the day of Al-Khandaq, the Trench." },
         { q: "Where did the Prophet ﷺ put a tent for Sa'd?", a: "In the mosque", wrong: ["In the desert", "On a mountain", "In Makkah"], why: "So he could be near and visit him." },
         { q: "What hit Sa'd's arm?", a: "An arrow", wrong: ["A sword", "A stone", "A spear"], why: "An arrow cut the vein of his arm." }
+      ]
+    },
+    {
+      slug: "rufaydah",
+      title: "Rufaydah's care",
+      line: "Wounded Sa'd was cared for by Rufaydah, who treated the wounded.",
+      facts: ["Rufaydah was a woman who treated the wounded", "Sa'd was moved to her care", "The Prophet ﷺ asked after him morning and evening"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حولوه عند امرأة يقال لها: رفيدة، تداوي الجرحى"),
+      difficulty: 3,
+      questions: [
+        { q: "Who cared for Sa'd when his wound grew heavy?", a: "Rufaydah", wrong: ["Umm Ayman", "Zaynab", "Sawdah"], why: "They moved him to a woman called Rufaydah." },
+        { q: "What was Rufaydah known for?", a: "Treating the wounded", wrong: ["Teaching the Quran", "Selling cloth", "Writing letters"], why: "She treated the wounded." },
+        { q: "What did the Prophet ﷺ ask whenever he passed Sa'd?", a: "How are you this evening?", wrong: ["Where is your sword?", "Who shot you?", "When will you travel?"], source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "كيف أمسيت؟ وكيف أصبحت؟"), why: "He would ask: how are you this evening? How are you this morning?" },
+        { q: "The Prophet ﷺ asked after Sa'd both morning and evening.", tf: true, source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "كيف أمسيت؟ وكيف أصبحت؟"), why: "He asked how he was each evening and each morning." }
       ]
     },
     {
@@ -912,6 +1336,48 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "two-who-wept",
+      title: "Abu Bakr and Umar wept",
+      line: "Aishah could tell Abu Bakr's weeping from Umar's for Sa'd.",
+      facts: ["Abu Bakr and Umar came with the Prophet ﷺ", "Sa'd lay dying in the tent in the mosque", "Aishah: they were merciful among themselves"],
+      source: siyar(1, 286, "Sa'd ibn Mu'adh", "in the mosque. Aishah said: by the One in whose hand is the soul of Muhammad, I could tell the weeping of Abu Bakr from the weeping of Umar while I was in my room. They were as Allah said: merciful among themselves.", "إني لأعرف بكاء أبي بكر من بكاء عمر"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two came with the Prophet ﷺ to Sa'd as he was dying?", a: "Abu Bakr and Umar", wrong: ["Uthman and Ali", "Talhah and az-Zubayr", "Bilal and Ammar"], source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "وأبو بكر وعمر سعد بن معاذ، وهو يموت"), why: "The Prophet ﷺ, Abu Bakr and Umar came to Sa'd as he was dying." },
+        { q: "Where was Aishah when she heard them weep?", a: "In her room", wrong: ["In the tent", "At the well", "In the market"], why: "I could tell their weeping apart while I was in my room." },
+        { q: "Which words of Allah did Aishah say fit Abu Bakr and Umar?", a: "Merciful among themselves", wrong: ["Patient in hardship", "Firm against the sea", "Swift to the market"], source: siyar(1, 286, "Sa'd ibn Mu'adh", "in the mosque. Aishah said: by the One in whose hand is the soul of Muhammad, I could tell the weeping of Abu Bakr from the weeping of Umar while I was in my room. They were as Allah said: merciful among themselves.", "رحماء بينهم"), why: "They were as Allah said: merciful among themselves." },
+        { q: "Aishah could not tell Abu Bakr's weeping from Umar's.", tf: false, why: "She said: I could tell the weeping of Abu Bakr from the weeping of Umar." }
+      ]
+    },
+    {
+      slug: "hurrying",
+      title: "He hurried to Sa'd",
+      line: "The Prophet ﷺ hurried so fast that sandal straps broke.",
+      facts: ["Sa'd's people carried him to their homes", "The Companions' sandal straps broke", "He feared the angels would wash Sa'd first"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "إني أخاف أن تسبقنا إليه الملائكة، فتغسله كما غسلت حنظلة"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did the Prophet ﷺ hurry to Sa'd's home?", a: "He feared the angels would reach him first", wrong: ["He was late for prayer", "A storm was coming", "Sa'd had called him"], why: "I fear the angels will reach him before us." },
+        { q: "Which Companion had the angels washed before Sa'd?", a: "Hanzalah", wrong: ["Hamzah", "Mus'ab", "Ja'far"], why: "He said: as they washed Hanzalah." },
+        { q: "What broke as the Companions hurried behind him?", a: "Their sandal straps", wrong: ["Their swords", "Their bows", "Their water skins"], source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حتى تقطعت شسوع نعالنا، وسقطت أرديتنا"), why: "The straps of our sandals broke and our cloaks fell." },
+        { q: "The Companions' cloaks fell as they hurried.", tf: true, source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "حتى تقطعت شسوع نعالنا، وسقطت أرديتنا"), why: "Our cloaks fell from us." }
+      ]
+    },
+    {
+      slug: "light-to-carry",
+      title: "Lighter than anyone",
+      line: "Sa'd's bier was light, for angels carried him too.",
+      facts: ["The people said: we never carried anyone lighter", "Angels came down who had never come before", "They carried him with the people"],
+      source: siyar(1, 287, "Sa'd ibn Mu'adh", "Mahmud ibn Labid: when Sa'd's arm vein was hit and he grew weak, they moved him to a woman called Rufaydah, who treated the wounded. Whenever the Prophet ﷺ passed by him he would ask: how are you this evening? How are you this morning? On the night his people carried him to their homes of Banu Abd al-Ashhal, the Prophet ﷺ went out to him and hurried, until the straps of our sandals broke and our cloaks fell. When his companions told him, he said: I fear the angels will reach him before us and wash him as they washed Hanzalah. The people said: O Messenger of Allah, we have never carried a dead man lighter than him. He said: what keeps him from being light, when so many angels came down who had never come down before that day? They carried him with you.", "لم يهبطوا قط قبل يومهم، قد حملوه معكم"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the people notice when they carried Sa'd's bier?", a: "It was very light", wrong: ["It was very heavy", "It broke", "It grew warm"], why: "They said: we have never carried a dead man lighter than him." },
+        { q: "Why was Sa'd's bier so light?", a: "Angels carried him with them", wrong: ["He had grown thin", "The bier was small", "Many men carried it"], why: "Angels came down and carried him with you." },
+        { q: "When had these angels come down before?", a: "Never before that day", wrong: ["At every funeral", "Every Friday", "Only in Makkah"], why: "They had never come down before that day." },
+        { q: "Sa'd's bier was the heaviest the people ever carried.", tf: false, why: "They said they never carried a dead man lighter." }
+      ]
+    },
+    {
       slug: "throne",
       title: "The Throne shook",
       line: "When Sa'd died, the Throne of the Most Merciful shook.",
@@ -925,6 +1391,61 @@ const SAD_MUADH: DeepUnit = {
       ]
     },
     {
+      slug: "throne-rejoiced",
+      title: "The Throne rejoiced",
+      line: "The Throne shook out of joy for Sa'd, through many chains.",
+      facts: ["Adh-Dhahabi: it came through very many chains", "An-Nadr ibn Shumayl: shook means rejoiced", "Jabir, Abu Sa'id and others narrated it"],
+      source: siyar(1, 292, "Sa'd ibn Mu'adh", "The handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than what you see. The words of the Prophet ﷺ, the Throne shook at the death of Sa'd out of joy for him, have come to us through very many chains, and it is firmly established that the Prophet ﷺ said of a cloak they admired: the handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than this. Abu Sa'id narrated: the Throne shook at the death of Sa'd ibn Mu'adh.", "إن العرش اهتز لموت سعد فرحا به"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did the Throne shake at Sa'd's death?", a: "Out of joy for him", wrong: ["Out of anger", "From an earthquake", "From a storm"], why: "The Throne shook at the death of Sa'd out of joy for him." },
+        { q: "What does an-Nadr ibn Shumayl say the word for shook means?", a: "It rejoiced", wrong: ["It fell", "It cried", "It froze"], source: siyar(1, 293, "Sa'd ibn Mu'adh", "An-Nadr ibn Shumayl, an imam of the Arabic language, said: ihtazza, it shook, means it rejoiced. Jabir, Rumaythah and others narrated from the Prophet ﷺ: the Throne of the Most Merciful shook for him, meaning for Sa'd ibn Mu'adh.", "اهتز: فرح"), why: "An-Nadr said: ihtazza means rejoiced." },
+        { q: "Who was an-Nadr ibn Shumayl?", a: "An imam of the Arabic language", wrong: ["A governor of Sham", "A man of Badr", "A judge of Kufa"], source: siyar(1, 293, "Sa'd ibn Mu'adh", "An-Nadr ibn Shumayl, an imam of the Arabic language, said: ihtazza, it shook, means it rejoiced. Jabir, Rumaythah and others narrated from the Prophet ﷺ: the Throne of the Most Merciful shook for him, meaning for Sa'd ibn Mu'adh.", "وهو إمام أهل اللغة"), why: "Adh-Dhahabi calls him the imam of the people of language." },
+        { q: "Adh-Dhahabi says the Throne report came through just one chain.", tf: false, source: siyar(1, 292, "Sa'd ibn Mu'adh", "The handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than what you see. The words of the Prophet ﷺ, the Throne shook at the death of Sa'd out of joy for him, have come to us through very many chains, and it is firmly established that the Prophet ﷺ said of a cloak they admired: the handkerchiefs of Sa'd ibn Mu'adh in Paradise are better than this. Abu Sa'id narrated: the Throne shook at the death of Sa'd ibn Mu'adh.", "وقد تواتر"), why: "He says it came through very many chains." }
+      ]
+    },
+    {
+      slug: "usayd-wept",
+      title: "No tears after Sa'd",
+      line: "Usayd said he should weep for no one after Sa'd.",
+      facts: ["Usayd ibn Hudayr wept when his wife died", "Aishah asked why he wept", "He recalled the Throne shaking for Sa'd"],
+      source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "ليحق لي أن لا أبكي على أحد بعد سعد بن معاذ"),
+      difficulty: 4,
+      questions: [
+        { q: "What news made Usayd ibn Hudayr cover his face and weep?", a: "His wife had died", wrong: ["His son had died", "A battle was lost", "His house had burned"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "فنعوا له امرأته، فتقنع يبكي"), why: "They told him his wife had died, so he covered his face and wept." },
+        { q: "Where was the group coming back from when Usayd wept?", a: "Makkah", wrong: ["Khaybar", "Tabuk", "Ta'if"], source: siyar(1, 284, "Sa'd ibn Mu'adh", "Aishah said: on the day of the Trench I went out following the people, and I heard the ground behind me. It was Sa'd, with his nephew al-Harith ibn Aws carrying his shield. Sa'd passed in armor that left his arms and legs out, and he was one of the tallest and biggest of people. Aishah also said: we were coming back from Makkah, and Usayd ibn Hudayr was told that his wife had died, so he covered his face and wept. I said: may Allah forgive you, you weep for a woman, while you are the companion of the Messenger of Allah ﷺ?", "قافلين من مكة"), why: "We were coming back from Makkah." },
+        { q: "After whom did Usayd say he should weep for no one?", a: "Sa'd ibn Mu'adh", wrong: ["Hamzah", "Mus'ab", "His father"], why: "It is right for me not to weep for anyone after Sa'd ibn Mu'adh." },
+        { q: "Usayd recalled that the Throne shook at Sa'd's death.", tf: true, source: siyar(1, 285, "Sa'd ibn Mu'adh", "Usayd said: it is right for me not to weep for anyone after Sa'd ibn Mu'adh, for I heard the Messenger of Allah ﷺ say what he said. She said: what did you hear? He said: he said: the Throne shook at the death of Sa'd ibn Mu'adh. Aishah said: the Messenger of Allah ﷺ, Abu Bakr and Umar came to Sa'd ibn Mu'adh as he was dying, in the tent the Messenger of Allah ﷺ had pitched for him", "لقد اهتز العرش لوفاة سعد بن معاذ"), why: "He heard the Prophet ﷺ say the Throne shook at Sa'd's death." }
+      ]
+    },
+    {
+      slug: "hardest-loss",
+      title: "The hardest loss",
+      line: "After the Prophet ﷺ and his two companions, no loss was harder.",
+      facts: ["Aishah said it of Sa'd ibn Mu'adh", "No loss was harder on the Muslims", "Only the Prophet ﷺ and his two companions came first"],
+      source: siyar(1, 296, "Sa'd ibn Mu'adh", "Aishah said: no one's loss was harder on the Muslims, after the Prophet ﷺ and his two companions, than the loss of Sa'd ibn Mu'adh. Al-Husayn, of the family of Sa'd: Sa'd was white, tall, handsome, with a fine face, large eyes and a fine beard, and he lived thirty-seven years.", "أحد أشد فقدا على المسلمين بعد النبي -صلى الله عليه وسلم- وصاحبيه"),
+      difficulty: 3,
+      questions: [
+        { q: "Who said no loss was harder on the Muslims than Sa'd's?", a: "Aishah", wrong: ["Umm Salamah", "Hafsah", "Fatimah"], why: "Aishah said it." },
+        { q: "Whose loss did Aishah call the hardest after the Prophet ﷺ and his two companions?", a: "Sa'd ibn Mu'adh's", wrong: ["Hamzah's", "Ja'far's", "Mus'ab's"], why: "No one's loss was harder on the Muslims than Sa'd ibn Mu'adh's." },
+        { q: "Aishah put Sa'd's loss right after the Prophet ﷺ and his two companions.", tf: true, why: "After the Prophet ﷺ and his two companions, no loss was harder." }
+      ]
+    },
+    {
+      slug: "died-at-37",
+      title: "Gone at thirty-seven",
+      line: "Sa'd died young, at thirty-seven, and was buried at al-Baqi.",
+      facts: ["He was thirty-seven years old", "The Prophet ﷺ prayed over him", "He was buried at al-Baqi"],
+      source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "وهو يومئذ ابن سبع وثلاثين سنة"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Sa'd ibn Mu'adh when he died?", a: "Thirty-seven", wrong: ["Twenty-five", "Fifty", "Sixty-three"], why: "He was then thirty-seven years old." },
+        { q: "Who led the funeral prayer for Sa'd ibn Mu'adh?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Bakr", "Umar", "Usayd ibn Hudayr"], source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "فصلى عليه رسول الله -صلى الله عليه وسلم- ودفن بالبقيع"), why: "The Messenger of Allah ﷺ prayed over him." },
+        { q: "Where was Sa'd ibn Mu'adh buried?", a: "Al-Baqi", wrong: ["Uhud", "Quba", "Makkah"], source: siyar(1, 290, "Sa'd ibn Mu'adh", "He was shot on the day of the Trench in the year five of the Hijrah and died from that arrow, and he was then thirty-seven years old. The Messenger of Allah ﷺ prayed the funeral prayer over him, and he was buried at al-Baqi.", "فصلى عليه رسول الله -صلى الله عليه وسلم- ودفن بالبقيع"), why: "He was buried at al-Baqi." },
+        { q: "Sa'd ibn Mu'adh was white, tall and handsome.", tf: true, source: siyar(1, 296, "Sa'd ibn Mu'adh", "Aishah said: no one's loss was harder on the Muslims, after the Prophet ﷺ and his two companions, than the loss of Sa'd ibn Mu'adh. Al-Husayn, of the family of Sa'd: Sa'd was white, tall, handsome, with a fine face, large eyes and a fine beard, and he lived thirty-seven years.", "كان سعد أبيض، طوالا، جميلا، حسن الوجه"), why: "Sa'd was white, tall and handsome, with a fine face." }
+      ]
+    },
+    {
       slug: "handkerchiefs",
       title: "Softer than silk",
       line: "Sa'd's handkerchiefs in Paradise are softer than silk.",
@@ -935,6 +1456,34 @@ const SAD_MUADH: DeepUnit = {
         { q: "What did the companions admire?", a: "A soft silk cloth", wrong: ["A golden sword", "A fast horse", "A big house"], why: "They touched it and loved its softness." },
         { q: "What of Sa'd's is better in Paradise?", a: "His handkerchiefs", wrong: ["His sword", "His house", "His camel"], why: "Even his handkerchiefs there are better and softer." },
         { q: "The best things of this world are small next to Paradise.", tf: true, why: "Even a handkerchief there beats fine silk here." }
+      ]
+    },
+    {
+      slug: "his-grandson",
+      title: "You look like Sa'd",
+      line: "Anas wept when he met Sa'd's grandson Waqid.",
+      facts: ["Waqid ibn Amr was Sa'd's grandson", "Anas told him: you resemble Sa'd", "Anas wept as he remembered Sa'd"],
+      source: hadith("tirmidhi", "1723", "Waqid ibn Amr ibn Sa'd ibn Mu'adh", "Sahih", "Waqid ibn Amr ibn Sa'd ibn Mu'adh went to Anas ibn Malik, who asked who he was. When Waqid told him, Anas wept and said: you resemble Sa'd. Sa'd was one of the greatest and tallest of people.", "was one of the greatest people, and of the tallest"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Waqid ibn Amr to Sa'd ibn Mu'adh?", a: "His grandson", wrong: ["His brother", "His nephew", "His teacher"], why: "Waqid was the son of Amr, the son of Sa'd ibn Mu'adh." },
+        { q: "What did Anas tell Waqid?", a: "You resemble Sa'd", wrong: ["You are late", "You are a poet", "You are from Makkah"], why: "He said: you resemble Sa'd." },
+        { q: "What did Anas do when he learned who Waqid was?", a: "He wept", wrong: ["He laughed", "He left", "He stood silent"], why: "So he began to cry." },
+        { q: "Anas said Sa'd was one of the tallest of people.", tf: true, why: "Sa'd was one of the greatest people, and of the tallest." }
+      ]
+    },
+    {
+      slug: "his-children",
+      title: "His children",
+      line: "Sa'd left two sons, Abdullah and Amr.",
+      facts: ["Sa'd had two sons", "Their names were Abdullah and Amr", "Amr had nine children"],
+      source: siyar(1, 297, "Sa'd ibn Mu'adh", "Sa'd had two sons, Abdullah and Amr, and Amr had nine children.", "كان لسعد من الولد: عبد الله، وعمرو، فكان لعمرو تسعة أولاد"),
+      difficulty: 2,
+      questions: [
+        { q: "How many sons did Sa'd ibn Mu'adh have?", a: "Two", wrong: ["One", "Five", "Nine"], why: "Sa'd had two sons, Abdullah and Amr." },
+        { q: "Which son of Sa'd ibn Mu'adh had nine children?", a: "Amr", wrong: ["Abdullah", "Waqid", "Al-Harith"], why: "Amr had nine children." },
+        { q: "How many children did Amr ibn Sa'd have?", a: "Nine", wrong: ["Two", "Four", "Twelve"], why: "Amr had nine children." },
+        { q: "One of Sa'd ibn Mu'adh's sons was named Abdullah.", tf: true, why: "His sons were Abdullah and Amr." }
       ]
     }
   ]
@@ -951,6 +1500,88 @@ const ABDUR_RAHMAN: DeepUnit = {
   kind: "story",
   lessonType: "story",
   lessons: [
+    {
+      slug: "his-name",
+      title: "Abu Muhammad of Banu Zuhrah",
+      line: "Abdur-Rahman ibn Awf was of Banu Zuhrah, a clan of Quraysh.",
+      facts: ["His kunya was Abu Muhammad", "One of the ten promised Paradise", "One of the six of the shura"],
+      source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "أحد العشرة، وأحد الستة أهل الشورى"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Abdur-Rahman ibn Awf's kunya?", a: "Abu Muhammad", wrong: ["Abu Abdullah", "Abu Hafs", "Abu Ishaq"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "بن مرة بن كعب بن لؤي، أبو محمد"), why: "Adh-Dhahabi calls him Abu Muhammad." },
+        { q: "Which clan of Quraysh was Abdur-Rahman from?", a: "Banu Zuhrah", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Makhzum"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وأحد السابقين البدريين، القرشي، الزهري"), why: "Adh-Dhahabi calls him al-Qurashi az-Zuhri." },
+        { q: "Abdur-Rahman was one of the ten promised Paradise.", tf: true, why: "Adh-Dhahabi: one of the ten." },
+        { q: "Abdur-Rahman was one of the six of the shura.", tf: true, why: "Adh-Dhahabi: one of the six people of the shura." }
+      ]
+    },
+    {
+      slug: "born-after-the-elephant",
+      title: "Born ten years after the Elephant",
+      line: "Abdur-Rahman was born ten years after the Year of the Elephant.",
+      facts: ["The Prophet ﷺ was born in the Year of the Elephant", "So Abdur-Rahman was about ten years younger", "His mother was ash-Shifa bint Awf"],
+      source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "ولد عبد الرحمن بعد عام الفيل بعشر سنين"),
+      difficulty: 1,
+      questions: [
+        { q: "When was Abdur-Rahman born, says al-Mada'ini?", a: "Ten years after the Year of the Elephant", wrong: ["In the Year of the Elephant", "Ten years before the Elephant", "In the year of the hijrah"], why: "Al-Mada'ini: ten years after the Year of the Elephant." },
+        { q: "Who was Abdur-Rahman's mother, as a group said?", a: "Ash-Shifa bint Awf", wrong: ["Safiyyah bint Abd al-Muttalib", "Sumayyah bint Khayyat", "Umm Ayman"], source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "وأم عبد الرحمن: هي الشفاء بنت عوف"), why: "His mother was ash-Shifa bint Awf of Banu Zuhrah." },
+        { q: "Abdur-Rahman was older than the Prophet ﷺ.", tf: false, why: "He was born ten years after the Year of the Elephant, the year of the Prophet's ﷺ birth." }
+      ]
+    },
+    {
+      slug: "a-new-name",
+      title: "From Abd Amr to Abdur-Rahman",
+      line: "His old name was Abd Amr; he ﷺ renamed him Abdur-Rahman.",
+      facts: ["Some said his old name was Abd al-Ka'bah", "He was renamed when he became Muslim", "Abdur-Rahman means servant of the Most Merciful"],
+      source: siyar(1, 74, "Abdur-Rahman ibn Awf", "Al-Mada'ini: Abdur-Rahman was born ten years after the Year of the Elephant. His mother was ash-Shifa bint Awf of Banu Zuhrah, as a group said. Abdur-Rahman ibn Awf said: my name was Abd Amr, and when I became Muslim the Messenger of Allah ﷺ named me Abdur-Rahman.", "فلما أسلمت سماني رسول الله -صلى الله عليه وسلم- عبد الرحمن"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Abdur-Rahman's name before Islam?", a: "Abd Amr", wrong: ["Abd Shams", "Abd al-Uzza", "Abd Manat"], why: "He said: my name was Abd Amr." },
+        { q: "Who gave him the name Abdur-Rahman?", a: "The Messenger of Allah ﷺ", wrong: ["His father Awf", "Abu Bakr", "Umar"], why: "When I became Muslim, the Messenger of Allah ﷺ named me Abdur-Rahman." },
+        { q: "What other old name do some give Abdur-Rahman?", a: "Abd al-Ka'bah", wrong: ["Abd al-Lat", "Abd Yaghuth", "Abd Wadd"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "وقيل: عبد الكعبة"), why: "Adh-Dhahabi: and it is said, Abd al-Ka'bah." },
+        { q: "Abdur-Rahman was given his new name when he became Muslim.", tf: true, why: "When I became Muslim, he ﷺ named me Abdur-Rahman." }
+      ]
+    },
+    {
+      slug: "one-of-eight",
+      title: "One of the first eight",
+      line: "Abdur-Rahman was one of the eight who hurried first to Islam.",
+      facts: ["Abu Bakr called him to Islam", "With him came Uthman, az-Zubayr, Talhah and Sa'd", "He was later at Badr"],
+      source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وهو أحد الثمانية الذين بادروا إلى الإسلام"),
+      difficulty: 2,
+      questions: [
+        { q: "Abdur-Rahman was one of how many who hurried first to Islam?", a: "Eight", wrong: ["Three", "Forty", "Seventy"], why: "Adh-Dhahabi: one of the eight who hurried to Islam." },
+        { q: "At whose hands did Abdur-Rahman become Muslim, says Ibn Ishaq?", a: "Abu Bakr", wrong: ["Umar", "Hamzah", "Ali"], source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "على يد أبي بكر"), why: "Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd, at the hands of Abu Bakr." },
+        { q: "Who became Muslim with Abdur-Rahman through Abu Bakr?", a: "Uthman, az-Zubayr, Talhah and Sa'd", wrong: ["Abu Jahl and Abu Lahab", "Khalid and Amr", "Hamzah and Abbas"], source: siyar(1, 45, "Az-Zubayr ibn al-Awwam", "Urwah: Az-Zubayr came with his sword, and the Prophet ﷺ said: what is wrong? He said: I was told you had been seized. He ﷺ said: and what would you have done? He said: I would have struck with it whoever seized you. So he ﷺ made dua for him and for his sword. Hisham from Urwah: az-Zubayr was tall; his feet drew lines on the ground when he rode. Ibn Ishaq: az-Zubayr, Uthman, Talhah, Abdur-Rahman and Sa'd became Muslim at the hands of Abu Bakr.", "على يد أبي بكر"), why: "Ibn Ishaq names these five together." },
+        { q: "Abdur-Rahman became Muslim only after the Conquest of Makkah.", tf: false, why: "He was one of the first eight to Islam." }
+      ]
+    },
+    {
+      slug: "how-he-looked",
+      title: "Tall, fair and broad-shouldered",
+      line: "Abdur-Rahman was tall and fair, with broad shoulders.",
+      facts: ["His hair fell below his ears", "He had a long neck", "He did not dye his white hair"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "كان عبد الرحمن بن عوف أبيض، أعين، أهدب الأشفار"),
+      difficulty: 2,
+      questions: [
+        { q: "How does Sahlah bint Asim describe his skin?", a: "Fair", wrong: ["Very dark", "Red from the sun", "Yellow"], why: "Sahlah: Abdur-Rahman was fair." },
+        { q: "What does Sahlah say about his shoulders?", a: "They were broad", wrong: ["They were narrow", "One was higher", "They were bent"], source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "له جمة أسفل من أذنيه، أعنق، ضخم الكتفين"), why: "Long neck, broad shoulders." },
+        { q: "What did Abdur-Rahman not do with his white hair?", a: "He did not dye it", wrong: ["He did not comb it", "He did not cut it", "He did not cover it"], source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "لا يغير شيبه"), why: "Ya'qub ibn Utbah: he did not change his white hair." },
+        { q: "Ya'qub ibn Utbah says Abdur-Rahman was short.", tf: false, why: "He says he was a tall man with a handsome face." }
+      ]
+    },
+    {
+      slug: "both-hijrahs",
+      title: "Both hijrahs",
+      line: "No one was ahead of him in both hijrahs, said Uthman.",
+      facts: ["He went to Abyssinia", "Then he went to Madinah", "Uthman said it on the road to Makkah"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "ما يستطيع أحد أن يعتد على هذا الشيخ فضلا في الهجرتين جميعا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who said no one was ahead of Abdur-Rahman in the two hijrahs?", a: "Uthman", wrong: ["Abu Jahl", "Mu'awiyah", "Abu Sufyan"], why: "Uthman said it when he saw him on the road to Makkah." },
+        { q: "Which are the two hijrahs Abdur-Rahman made?", a: "To Abyssinia and to Madinah", wrong: ["To Ta'if and to Yemen", "To Sham and to Iraq", "To Egypt and to Persia"], why: "The first Muslims went to Abyssinia, then to Madinah." },
+        { q: "Where was Uthman when he praised Abdur-Rahman's two hijrahs?", a: "On the road to Makkah", wrong: ["In the mosque of Madinah", "At Badr", "In Sham"], why: "Ibrahim: we were travelling with Uthman on the road to Makkah." }
+      ]
+    },
     {
       slug: "brother",
       title: "A brother in Madinah",
@@ -1004,6 +1635,213 @@ const ABDUR_RAHMAN: DeepUnit = {
       ]
     },
     {
+      slug: "twenty-wounds",
+      title: "Twenty wounds at Uhud",
+      line: "At Uhud Abdur-Rahman was wounded twenty times and limped after.",
+      facts: ["He lost his front teeth", "Some wounds were in his leg", "He stood firm on that hard day"],
+      source: siyar(1, 75, "Abdur-Rahman ibn Awf", "Sahlah bint Asim: Abdur-Rahman ibn Awf was fair, with wide eyes, long lashes and a high nose, his hair fell below his ears, he had a long neck and broad shoulders. Ibn Ishaq: he lost his front teeth and limped; he was struck at Uhud and wounded twenty times, some in his leg, so he limped. Ya'qub ibn Utbah: he was tall, handsome, with soft skin, and did not dye his white hair. Ibrahim ibn Abdur-Rahman: we were travelling with Uthman on the road to Makkah when he saw Abdur-Rahman and said: no one can claim to be ahead of this old man in the two hijrahs.", "وجرح عشرين جراحة، بعضها في رجله فعرج"),
+      difficulty: 2,
+      questions: [
+        { q: "How many wounds did Abdur-Rahman get at Uhud, says Ibn Ishaq?", a: "Twenty", wrong: ["Two", "Seventy", "Five"], why: "He was wounded twenty times." },
+        { q: "Why did Abdur-Rahman limp?", a: "He was wounded in his leg at Uhud", wrong: ["He fell from a camel", "He was born that way", "He was old"], why: "Some of his wounds were in his leg, so he limped." },
+        { q: "What did Abdur-Rahman lose at Uhud?", a: "His front teeth", wrong: ["His eye", "His hand", "His horse"], why: "Ibn Ishaq: he lost his front teeth at Uhud." }
+      ]
+    },
+    {
+      slug: "badr-and-the-tree",
+      title: "Badr and the tree",
+      line: "He was of Badr and of those who pledged under the tree.",
+      facts: ["The people of Badr were told: do what you wish", "Allah was pleased with those under the tree", "The Prophet ﷺ said he is in Paradise"],
+      source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "وأنه من أهل بدر الذين قيل لهم"),
+      difficulty: 3,
+      questions: [
+        { q: "Which pledge was Abdur-Rahman part of?", a: "The pledge under the tree", wrong: ["The first pledge of al-Aqabah only", "The pledge to Abu Jahl", "No pledge at all"], source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "ومن أهل هذه الآية"), why: "He is of the people of 48:18, those who pledged under the tree." },
+        { q: "What were the people of Badr told?", a: "Do what you wish", wrong: ["Go back home", "Never fight again", "Leave Madinah"], why: "Adh-Dhahabi: of the people of Badr to whom it was said, do what you wish." },
+        { q: "The Prophet ﷺ bore witness that Abdur-Rahman is in Paradise.", tf: true, source: siyar(1, 78, "Abdur-Rahman ibn Awf", "Among his virtues: the Prophet ﷺ bore witness that he is in Paradise, and he is of the people of Badr to whom it was said: do what you wish. He is of the people of this verse: Allah was pleased with the believers when they pledged to you under the tree (48:18). And the Messenger of Allah ﷺ prayed behind him.", "أن النبي -صلى الله عليه وسلم- شهد له بالجنة"), why: "Adh-Dhahabi: he ﷺ bore witness that he is in Paradise." }
+      ]
+    },
+    {
+      slug: "in-paradise",
+      title: "He narrated the ten",
+      line: "Abdur-Rahman himself narrated the names of the ten in Paradise.",
+      facts: ["Abu Bakr, Umar, Uthman and Ali are among them", "Talhah, az-Zubayr and Sa'd too", "His own name is in the list"],
+      source: hadith("tirmidhi", "3747", "Abdur-Rahman ibn Awf", "Sahih (Al-Albani)", "The Messenger of Allah ﷺ said: Abu Bakr is in Paradise, Umar is in Paradise, Uthman, Ali, Talhah, az-Zubayr, Abdur-Rahman ibn Awf, Sa'd ibn Abi Waqqas, Sa'id ibn Zayd and Abu Ubaydah ibn al-Jarrah are in Paradise.", "Talhah is in Paradise, Az-Zubair is in Paradise"),
+      difficulty: 2,
+      questions: [
+        { q: "Who narrated the hadith of the ten in Paradise in at-Tirmidhi 3747?", a: "Abdur-Rahman ibn Awf", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Aishah"], why: "It begins: narrated Abdur-Rahman ibn Awf." },
+        { q: "How many are named in Paradise in at-Tirmidhi 3747?", a: "Ten", wrong: ["Three", "Seven", "Forty"], why: "Ten names, each with: is in Paradise." },
+        { q: "Abdur-Rahman's own name is among the ten.", tf: true, why: "Abdur-Rahman ibn Awf is in Paradise." }
+      ]
+    },
+    {
+      slug: "the-prophet-prayed-behind-him",
+      title: "He ﷺ prayed behind him",
+      line: "At Tabuk the Prophet ﷺ joined a prayer led by Abdur-Rahman.",
+      facts: ["The Prophet ﷺ was late after wudu", "The people began on time behind Abdur-Rahman", "He ﷺ prayed the last rak'ah with them"],
+      source: hadith("muslim", "274l", "Al-Mughirah ibn Shu'bah", "Sahih", "On the way to Tabuk the Prophet ﷺ went out before Fajr and made wudu. When he came back, the people were praying behind Abdur-Rahman ibn Awf. He ﷺ caught one rak'ah with them and made up the other, then said: you did well; you prayed at its time.", "You did the right thing that you said prayer at the appointed hour"),
+      difficulty: 3,
+      questions: [
+        { q: "On which journey did the Prophet ﷺ pray behind Abdur-Rahman?", a: "Tabuk", wrong: ["Badr", "The Hijrah", "Hunayn"], why: "Al-Mughirah: I was with him ﷺ on the expedition of Tabuk." },
+        { q: "Which prayer did Abdur-Rahman lead at Tabuk?", a: "Fajr", wrong: ["Maghrib", "Isha", "Jumu'ah"], why: "He ﷺ went out before the morning prayer." },
+        { q: "How many rak'ahs did he ﷺ catch behind Abdur-Rahman?", a: "One", wrong: ["Two", "Three", "None"], why: "He ﷺ caught one of the two and made up the other." },
+        { q: "What did he ﷺ say to those who prayed behind Abdur-Rahman?", a: "You did well; you prayed on time", wrong: ["You should have waited", "Pray it again", "Never do that again"], why: "You did the right thing, you prayed at the appointed hour." },
+        { q: "Who wanted to hold Abdur-Rahman back, and what was he told?", a: "Al-Mughirah; leave him", wrong: ["Bilal; stop him", "Umar; call him", "Ali; move him"], source: hadith("muslim", "274m", "Al-Mughirah ibn Shu'bah", "Sahih", "Al-Mughirah said: I wanted to hold Abdur-Rahman ibn Awf back, but the Messenger of Allah ﷺ said: leave him.", "I made up my mind to hold Abd al-Rahman b."), why: "I wanted to hold him back, but he ﷺ said: leave him." }
+      ]
+    },
+    {
+      slug: "do-not-revile-my-companions",
+      title: "Gold like Uhud",
+      line: "When Khalid was harsh to him, the Prophet ﷺ defended him.",
+      facts: ["Something came between Khalid and Abdur-Rahman", "Abdur-Rahman was of the first Muslims", "Their early deeds cannot be matched"],
+      source: hadith("muslim", "2541a", "Abu Sa'id al-Khudri", "Sahih", "There was a quarrel between Khalid ibn al-Walid and Abdur-Rahman ibn Awf, and Khalid spoke ill of him. The Messenger of Allah ﷺ said: none should revile my Companions, for if one of you spent gold like Uhud, it would not reach a mudd of one of them, nor half of it.", "None should revile my Companions. for if one amongst you were to spend as much gold as Uhud"),
+      difficulty: 3,
+      questions: [
+        { q: "With whom did Abdur-Rahman have a quarrel?", a: "Khalid ibn al-Walid", wrong: ["Abu Bakr", "Bilal", "Ali"], why: "There was a quarrel between Khalid and Abdur-Rahman." },
+        { q: "Gold the size of which mountain would not match their deeds?", a: "Uhud", wrong: ["Hira", "Thawr", "Sinai"], why: "Gold like Uhud would not reach a mudd of theirs." },
+        { q: "Gold like Uhud would not match what of theirs?", a: "A mudd they gave, or half of it", wrong: ["A house they built", "A city they took", "A camel they rode"], why: "It would not reach a mudd of one of them, nor half of it." },
+        { q: "The Prophet ﷺ said the early Companions should not be reviled.", tf: true, why: "None should revile my Companions." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "Sixty-five hadith",
+      line: "Abdur-Rahman has sixty-five hadith in the Musnad of Baqi.",
+      facts: ["Two are in both Bukhari and Muslim", "Bukhari has five more alone", "Ibn Abbas, Ibn Umar and Anas narrated from him"],
+      source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "خمسة وستون حديثا"),
+      difficulty: 3,
+      questions: [
+        { q: "How many of his hadith are in the Musnad of Baqi?", a: "Sixty-five", wrong: ["Five thousand", "Twelve", "Three hundred"], why: "Adh-Dhahabi: sixty-five hadith." },
+        { q: "How many more of his hadith does Bukhari have alone?", a: "Five", wrong: ["Fifty", "One", "Twenty"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وانفرد له البخاري بخمسة"), why: "Two are in both books, and Bukhari has five more alone." },
+        { q: "Which Companions narrated from Abdur-Rahman?", a: "Ibn Abbas, Ibn Umar and Anas", wrong: ["Abu Jahl and Utbah", "None at all", "Only his slaves"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "روى عنه: ابن عباس، وابن عمر، وأنس بن مالك"), why: "Adh-Dhahabi names Ibn Abbas, Ibn Umar and Anas ibn Malik." },
+        { q: "Which son of his, a great scholar, narrated from him?", a: "Abu Salamah", wrong: ["Abdullah ibn az-Zubayr", "Urwah", "Ikrimah"], source: siyar(1, 68, "Abdur-Rahman ibn Awf", "Adh-Dhahabi begins the life of Abdur-Rahman ibn Awf ibn Abd Awf of Banu Zuhrah of Quraysh, Abu Muhammad: one of the ten, one of the six of the shura, one of the first Muslims who fought at Badr, and one of the eight who hurried to Islam first. Ibn Abbas, Ibn Umar, Anas ibn Malik and his sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him. Bukhari and Muslim both have two of his hadith, and Bukhari has five more alone.", "وأبو سلمة، وعمرو، ومصعب"), why: "His sons Ibrahim, Humayd, Abu Salamah, Amr and Mus'ab narrated from him." }
+      ]
+    },
+    {
+      slug: "unsure-in-prayer",
+      title: "One or two?",
+      line: "Abdur-Rahman told Umar what to do when unsure in prayer.",
+      facts: ["Umar and Ibn Abbas did not know it", "Umar said: you are trusted with us", "Count the smaller number, then prostrate twice"],
+      source: hadith("tirmidhi", "398", "Abdur-Rahman ibn Awf", "Sahih (Al-Albani)", "I heard the Prophet ﷺ say: when one of you forgets in his prayer and does not know if he prayed one or two, let him count it one. If he does not know if he prayed three or four, let him count it three, and prostrate twice before the salam.", "When one of you becomes forgetful in his Salat so that he does not know if he prayed one or two"),
+      difficulty: 3,
+      questions: [
+        { q: "Unsure if you prayed one rak'ah or two: what do you count?", a: "One", wrong: ["Two", "Three", "Start again from zero"], why: "Let him count it one." },
+        { q: "Unsure if you prayed three or four: what do you count?", a: "Three", wrong: ["Four", "Five", "Two"], why: "Let him count it three." },
+        { q: "When unsure in prayer, what comes before the salam?", a: "Two prostrations", wrong: ["A new takbir", "A long dua", "Nothing"], why: "He prostrates twice before the salam." },
+        { q: "What did Umar say to Abdur-Rahman before he spoke?", a: "You are trusted with us", wrong: ["Bring a witness", "Swear by Allah", "Write it down"], source: siyar(1, 72, "Abdur-Rahman ibn Awf", "Umar asked Ibn Abbas: did you hear from the Messenger of Allah ﷺ what a Muslim should do if he forgets in his prayer? He said: no, by Allah; did you? Umar said: no, by Allah. Then Abdur-Rahman ibn Awf came and said: I heard the Messenger of Allah ﷺ command about it. Umar said: you are trustworthy and pleasing to us, so what did you hear? He said: if one of you is unsure in his prayer whether he prayed one or two, let him count it one. Adh-Dhahabi: a hasan hadith, which at-Tirmidhi graded sahih.", "فأنت عندنا عدل، فماذا سمعت؟"), why: "Umar: you are trustworthy to us, so what did you hear?" }
+      ]
+    },
+    {
+      slug: "the-majus",
+      title: "The Majus of Hajar",
+      line: "Umar took jizyah from the Majus once Abdur-Rahman testified.",
+      facts: ["The Majus were fire-worshippers", "The Prophet ﷺ took jizyah from those of Hajar", "Umar waited until he heard it"],
+      source: hadith("bukhari", "3156", "Amr ibn Dinar", "Sahih", "Bajalah said: a letter came from Umar a year before his death. Umar did not take the jizyah from the Majus until Abdur-Rahman ibn Awf testified that the Messenger of Allah ﷺ took the jizyah from the Majus of Hajar.", "had taken the Jizya from the Magians of Hajar"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Umar wait for before taking jizyah from the Majus?", a: "Abdur-Rahman's testimony", wrong: ["A dream", "A vote of the army", "A letter from Persia"], why: "Umar did not take it until Abdur-Rahman testified." },
+        { q: "From the Majus of which place did the Prophet ﷺ take jizyah?", a: "Hajar", wrong: ["Makkah", "Khaybar", "Ta'if"], why: "He ﷺ took jizyah from the Majus of Hajar." },
+        { q: "Umar acted on a sunnah as soon as a trusted Companion reported it.", tf: true, why: "Once Abdur-Rahman testified, Umar took the jizyah." }
+      ]
+    },
+    {
+      slug: "the-plague-at-sargh",
+      title: "The plague at Sargh",
+      line: "At Sargh, Abdur-Rahman told Umar the sunnah about the plague.",
+      facts: ["Plague broke out in Sham", "The Muhajirun and Ansar did not agree", "Then Abdur-Rahman came with the hadith"],
+      source: hadith("bukhari", "5729", "Abdullah ibn Abbas", "Sahih", "Umar set out for Sham and reached Sargh, where he heard of plague there. He consulted the people, and they differed. Then Abdur-Rahman ibn Awf, who had been away, came and said: I heard the Messenger of Allah ﷺ say: if you hear of it in a land, do not go to it; if it breaks out where you are, do not run away from it. Umar praised Allah and went back.", "but if plague breaks out in a country where you are staying, do not run away from it"),
+      difficulty: 3,
+      questions: [
+        { q: "If you hear of plague in a land, what does the sunnah say?", a: "Do not go to it", wrong: ["Hurry there to help", "Go and see it", "Send a letter"], why: "If you hear of it in a land, do not go to it." },
+        { q: "If plague breaks out where you are, what does the sunnah say?", a: "Do not run away from it", wrong: ["Leave at once", "Move to another city", "Go to the desert"], why: "Do not run away from it." },
+        { q: "Why was Abdur-Rahman not at the first meeting?", a: "He was away for some work", wrong: ["He was sick", "He disagreed with Umar", "He was asleep"], why: "He had been absent because of some job." },
+        { q: "Which wing did Abdur-Rahman lead on the turn back from Sargh?", a: "The left wing", wrong: ["The right wing", "The front", "The baggage"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "وكان في نوبة سرغ على الميسرة"), why: "At Sargh he was over the left wing." },
+        { q: "Which wing did he lead when he came with Umar to al-Jabiyah?", a: "The right wing", wrong: ["The left wing", "The rear", "The scouts"], source: siyar(1, 69, "Abdur-Rahman ibn Awf", "In the Musnad of Baqi ibn Makhlad he has sixty-five hadith. In the Jahiliyyah his name was Abd Amr, and some say Abd al-Ka'bah, so the Prophet ﷺ named him Abdur-Rahman. Jubayr ibn Mut'im, Jabir ibn Abdullah and al-Miswar ibn Makhramah also narrated from him. He came to al-Jabiyah with Umar and led the right wing, and at the turn back from Sargh he led the left wing.", "فكان على الميمنة"), why: "At al-Jabiyah he was over the right wing." },
+        { q: "After hearing him, Umar went on into Sham.", tf: false, why: "Umar praised Allah and returned to Madinah." }
+      ]
+    },
+    {
+      slug: "wait-till-madinah",
+      title: "Wait till Madinah",
+      line: "At Mina, Abdur-Rahman advised Umar to wait and speak in Madinah.",
+      facts: ["It was Umar's last Hajj", "Crowds at Hajj may twist words", "Madinah had the people of knowledge"],
+      source: hadith("bukhari", "6830", "Abdullah ibn Abbas", "Sahih", "Ibn Abbas taught Quran to some of the Muhajirun, among them Abdur-Rahman ibn Awf. At Mina in Umar's last Hajj, Umar wanted to speak to the people that night. Abdur-Rahman said: do not, for the Hajj gathers all kinds of people, and they may twist your words. Wait till you reach Madinah, the place of hijrah and sunnah, and speak to the people of knowledge. Umar said: I will do it in my first speech in Madinah.", "so you should wait till you reach Medina, as it is the place of emigration"),
+      difficulty: 4,
+      questions: [
+        { q: "Where was Umar when Abdur-Rahman advised him?", a: "Mina, in his last Hajj", wrong: ["Badr", "Jerusalem", "Khaybar"], why: "At Mina, during Umar's last Hajj." },
+        { q: "Why did Abdur-Rahman tell Umar to wait?", a: "Crowds might twist his words", wrong: ["Umar was ill", "It was raining", "The people were asleep"], why: "Some may spread your words without understanding them." },
+        { q: "Where did Abdur-Rahman advise Umar to speak instead?", a: "In Madinah", wrong: ["In Makkah", "In Sham", "At Arafah"], why: "Wait till you reach Madinah, the place of hijrah." },
+        { q: "Who taught Abdur-Rahman Quran in those days?", a: "Ibn Abbas", wrong: ["Umar", "Ubayy ibn Ka'b", "Zayd ibn Thabit"], why: "Ibn Abbas: I used to teach some of the Muhajirun, among them Abdur-Rahman." },
+        { q: "Umar took Abdur-Rahman's advice.", tf: true, why: "Umar said: I will do it in my first speech in Madinah." }
+      ]
+    },
+    {
+      slug: "he-led-the-prayer",
+      title: "He led the prayer",
+      line: "When Umar was struck, he put Abdur-Rahman forward to lead.",
+      facts: ["It was the dawn prayer", "Abdur-Rahman led a short prayer", "Umar trusted him to stand in his place"],
+      source: hadith("bukhari", "3700", "Amr ibn Maimun", "Sahih", "Umar was stabbed just after the opening takbir of the prayer; he took Abd ar-Rahman ibn Awf's hand to lead the people, who prayed a short prayer."),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar put forward to lead the prayer?", a: "Abdur-Rahman ibn Awf", wrong: ["Uthman", "Ali", "Ibn Abbas"], why: "Umar took Abdur-Rahman's hand and let him lead." },
+        { q: "What kind of prayer did Abdur-Rahman lead?", a: "A short prayer", wrong: ["A very long prayer", "No prayer", "A prayer with four sermons"], why: "Abdur-Rahman led the people in a short prayer." },
+        { q: "Umar chose Abdur-Rahman to stand in his place.", tf: true, why: "He held his hand and let him lead the prayer." }
+      ]
+    },
+    {
+      slug: "shura",
+      title: "Choosing the next caliph",
+      line: "Abdur-Rahman stepped aside so he could help choose the caliph.",
+      facts: ["Umar named a small group to choose among themselves.", "Abdur-Rahman barely slept for three nights, asking people.", "Then the people pledged to Uthman."],
+      source: hadith("bukhari", "7207", "Al-Miswar ibn Makhramah", "Sahih", "Abdur-Rahman told the group Umar had named: I will not compete with you for this, but if you wish I will choose for you one of you. He consulted the people for three nights, and then they gave the pledge to Uthman.", "I am not going to compete with you in this matter"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abdur-Rahman do for the caliphate?", a: "Stepped aside to help choose", wrong: ["Took it by force", "Left Madinah", "Refused to help"], why: "I am not going to compete with you in this matter." },
+        { q: "How long did he consult the people?", a: "Three nights", wrong: ["One hour", "A month", "A year"], why: "He hardly slept for three nights." },
+        { q: "Who became caliph after Umar?", a: "Uthman", wrong: ["Ali", "Abdur-Rahman", "Talhah"], why: "The people gave the pledge to Uthman." }
+      ]
+    },
+    {
+      slug: "his-best-deed",
+      title: "He did not take it",
+      line: "Abdur-Rahman stepped out of the shura and united the Ummah.",
+      facts: ["He could have taken it himself", "He could have chosen his cousin Sa'd", "He chose the one the people of counsel wanted"],
+      source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ومن أفضل أعمال عبد الرحمن عزله نفسه من الأمر وقت الشورى"),
+      difficulty: 4,
+      questions: [
+        { q: "What does adh-Dhahabi call one of his best deeds?", a: "Stepping out of the shura himself", wrong: ["Winning a battle", "Building a fort", "Writing a book"], why: "One of his best deeds was taking himself out of the matter at the shura." },
+        { q: "On whom did Abdur-Rahman unite the Ummah?", a: "Uthman", wrong: ["Sa'd", "Himself", "Talhah"], why: "He worked fully to unite the Ummah on Uthman." },
+        { q: "Which cousin could Abdur-Rahman have favoured?", a: "Sa'd ibn Abi Waqqas", wrong: ["Az-Zubayr", "Abu Ubaydah", "Ali"], source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ولو كان محابيا فيها لأخذها لنفسه"), why: "Had he favoured anyone, he would have taken it, or given it to his cousin Sa'd." },
+        { q: "Abdur-Rahman wanted the caliphate for himself.", tf: false, why: "He took himself out of it." }
+      ]
+    },
+    {
+      slug: "the-people-will-blame",
+      title: "They will blame him",
+      line: "Abdur-Rahman said: whoever rules after Umar, people will blame.",
+      facts: ["Sa'd urged him to call to himself", "He was giving a sermon at the time", "He knew how heavy ruling is"],
+      source: siyar(1, 87, "Abdur-Rahman ibn Awf", "Sa'id ibn al-Musayyib: Sa'd ibn Abi Waqqas sent a man to Abdur-Rahman while he stood giving a sermon: raise your head to the affair of the people, that is, call to yourself. Abdur-Rahman said: no one will hold this affair after Umar without the people blaming him.", "إنه لن يلي هذا الأمر أحد بعد عمر إلا لامه الناس"),
+      difficulty: 4,
+      questions: [
+        { q: "Who urged Abdur-Rahman to call the people to himself?", a: "Sa'd ibn Abi Waqqas", wrong: ["Uthman", "Ali", "Abu Sufyan"], source: siyar(1, 87, "Abdur-Rahman ibn Awf", "Sa'id ibn al-Musayyib: Sa'd ibn Abi Waqqas sent a man to Abdur-Rahman while he stood giving a sermon: raise your head to the affair of the people, that is, call to yourself. Abdur-Rahman said: no one will hold this affair after Umar without the people blaming him.", "أن ارفع رأسك إلى أمر الناس"), why: "Sa'd sent a man: raise your head to the affair of the people." },
+        { q: "What was Abdur-Rahman doing when the message came?", a: "Standing and giving a sermon", wrong: ["Sleeping", "Trading in the market", "Riding to Makkah"], why: "Sa'd sent to him while he stood giving a sermon." },
+        { q: "What did he say would happen to whoever ruled after Umar?", a: "The people would blame him", wrong: ["He would grow rich", "He would rule forever", "Everyone would love him"], why: "No one will hold this after Umar without the people blaming him." }
+      ]
+    },
+    {
+      slug: "spend-my-son",
+      title: "\"Spend, my son\"",
+      line: "Afraid of his wealth, he asked Umm Salamah; she said: spend.",
+      facts: ["He was one of the richest of Quraysh", "He sold a land for forty thousand dinars", "He feared his wealth would ruin him"],
+      source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "قالت: يا بني! أنفق"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Abdur-Rahman ask about his fear?", a: "Umm Salamah", wrong: ["Aishah", "Hafsah", "Fatimah"], why: "He came to Umm Salamah, the Mother of the Believers." },
+        { q: "What did Abdur-Rahman fear, he told Umm Salamah?", a: "That his wealth had ruined him", wrong: ["Losing his trade", "Going hungry", "Thieves"], source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "إني أخشى أن أكون قد هلكت، إني من أكثر قريش مالا"), why: "I fear I am ruined; I am one of the richest of Quraysh." },
+        { q: "For how much had he sold a land?", a: "Forty thousand dinars", wrong: ["Forty dirhams", "Four hundred dinars", "A thousand camels"], source: siyar(1, 82, "Abdur-Rahman ibn Awf", "Abdur-Rahman came to Umm Salamah and said: O Mother of the Believers, I fear I am ruined. I am one of the richest of Quraysh; I sold a land of mine for forty thousand dinars. She said: my son, spend, for I heard the Messenger of Allah ﷺ say: among my companions are some who will never see me after I leave them. Abu Hurayrah: there was something between Khalid and Abdur-Rahman ibn Awf.", "بعت أرضا لي بأربعين ألف دينار"), why: "I sold a land of mine for forty thousand dinars." },
+        { q: "Umm Salamah told him to keep his money safe.", tf: false, why: "She said: my son, spend." }
+      ]
+    },
+    {
       slug: "tears",
       title: "Tears at iftar",
       line: "Rich and fasting, he wept remembering Mus'ab and Hamzah.",
@@ -1018,16 +1856,110 @@ const ABDUR_RAHMAN: DeepUnit = {
       ]
     },
     {
-      slug: "shura",
-      title: "Choosing the next caliph",
-      line: "Abdur-Rahman stepped aside so he could help choose the caliph.",
-      facts: ["Umar named a small group to choose among themselves.", "Abdur-Rahman barely slept for three nights, asking people.", "Then the people pledged to Uthman."],
-      source: hadith("bukhari", "7207", "Al-Miswar ibn Makhramah", "Sahih", "Abdur-Rahman told the group Umar had named: I will not compete with you for this, but if you wish I will choose for you one of you. He consulted the people for three nights, and then they gave the pledge to Uthman.", "I am not going to compete with you in this matter"),
+      slug: "salsabil",
+      title: "A drink from Salsabil",
+      line: "Aishah: may Allah give Ibn Awf drink from Salsabil.",
+      facts: ["He kept caring for the Prophet's ﷺ wives", "He gave them money from a sale of forty thousand", "Only the patient would care for them, he ﷺ had said"],
+      source: hadith("tirmidhi", "3749", "Aishah", "Hasan (Al-Albani)", "The Messenger of Allah ﷺ used to say to his wives: your affair worries me after I am gone, and only the patient will be patient with you. Aishah said: may Allah give your father drink from Salsabil of Paradise, meaning Abdur-Rahman ibn Awf, who had kept ties with the wives of the Prophet ﷺ with property sold for forty thousand.", "none shall be able to be patient concerning you except the patient ones"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Abdur-Rahman keep caring for after the Prophet ﷺ?", a: "His wives, the Mothers of the Believers", wrong: ["The people of Ta'if", "The Romans", "Only his own family"], why: "He kept ties with the wives of the Prophet ﷺ." },
+        { q: "Who will care for his ﷺ wives after him, he said?", a: "The patient ones", wrong: ["The rich ones", "The strong ones", "No one"], why: "None will be patient with you except the patient ones." },
+        { q: "From which spring of Paradise did Aishah ask that he drink?", a: "Salsabil", wrong: ["Zamzam", "Kawthar", "Tasnim"], why: "May Allah give your father drink from Salsabil." },
+        { q: "Who carried Aishah's share to her?", a: "Al-Miswar ibn Makhramah", wrong: ["Bilal", "Anas", "Abu Hurayrah"], source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "قال المسور: فأتيت عائشة بنصيبها"), why: "Al-Miswar: I took Aishah her share." }
+      ]
+    },
+    {
+      slug: "like-his-slaves",
+      title: "Like one of his servants",
+      line: "No one could tell Abdur-Rahman apart from his slaves.",
+      facts: ["He was one of the richest men of Madinah", "He dressed like the people who served him", "He did not set himself above them"],
+      source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "كان عبد الرحمن بن عوف لا يعرف من بين عبيده"),
+      difficulty: 2,
+      questions: [
+        { q: "Who could not be told apart from Abdur-Rahman?", a: "His slaves", wrong: ["His brothers", "The kings", "The soldiers of Rome"], why: "He could not be told apart from his slaves." },
+        { q: "What does being like his slaves show about Abdur-Rahman?", a: "He was humble, though rich", wrong: ["He was poor", "He hid from people", "He had no money"], why: "A rich man who did not set himself above his servants." },
+        { q: "Abdur-Rahman dressed far above those who served him.", tf: false, why: "He could not be told apart from them." }
+      ]
+    },
+    {
+      slug: "the-fainting",
+      title: "He woke saying Allahu akbar",
+      line: "He fainted in his last illness, then woke saying Allahu akbar.",
+      facts: ["They thought he had died", "He saw he was of those written for happiness", "He lived one more month"],
+      source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فأفاق يكبر، فكبر أهل البيت"),
       difficulty: 4,
       questions: [
-        { q: "What did Abdur-Rahman do for the caliphate?", a: "Stepped aside to help choose", wrong: ["Took it by force", "Left Madinah", "Refused to help"], why: "I am not going to compete with you in this matter." },
-        { q: "How long did he consult the people?", a: "Three nights", wrong: ["One hour", "A month", "A year"], why: "He hardly slept for three nights." },
-        { q: "Who became caliph after Umar?", a: "Uthman", wrong: ["Ali", "Abdur-Rahman", "Talhah"], why: "The people gave the pledge to Uthman." }
+        { q: "What did Abdur-Rahman say when he woke up?", a: "Allahu akbar", wrong: ["Subhan Allah", "Bring water", "Where am I"], why: "He woke up saying Allahu akbar." },
+        { q: "When he woke saying Allahu akbar, what did his household do?", a: "They said Allahu akbar too", wrong: ["They ran away", "They cried out", "They stayed silent"], why: "And the household said Allahu akbar." },
+        { q: "Abdur-Rahman was of those for whom Allah wrote what?", a: "Happiness and forgiveness", wrong: ["Wealth and power", "A long life", "Many wars"], source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فإنه من الذين كتب الله لهم السعادة والمغفرة"), why: "Written for happiness and forgiveness while still in their mothers' wombs." },
+        { q: "How long did Abdur-Rahman live after he fainted?", a: "One month", wrong: ["Ten years", "One day", "One year"], source: siyar(1, 89, "Abdur-Rahman ibn Awf", "Sa'd ibn al-Hasan: Abdur-Rahman ibn Awf could not be told apart from his slaves. Ibrahim ibn Abdur-Rahman: Abdur-Rahman fainted in his illness until they thought his soul had left. They stood up and covered him. Then he woke up saying Allahu akbar, and the household said Allahu akbar. He said: two harsh men took me to be judged, until a man met them and said: let him go back, for he is of those for whom Allah wrote happiness and forgiveness while they were in their mothers' wombs, and his sons will enjoy him for as long as Allah wills. He lived a month after that.", "فعاش بعد ذلك شهرا"), why: "He lived a month after that." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Seventy-five years",
+      line: "Abdur-Rahman died in the year 32 and was buried in al-Baqi.",
+      facts: ["He lived seventy-five years", "Uthman was caliph then", "He was buried in Madinah"],
+      source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "وفاته في سنة اثنتين وثلاثين"),
+      difficulty: 2,
+      questions: [
+        { q: "In which year did Abdur-Rahman die?", a: "The year 32", wrong: ["The year 11", "The year 60", "The year 3"], why: "Al-Mada'ini and others: the year thirty-two." },
+        { q: "Where was Abdur-Rahman buried?", a: "Al-Baqi", wrong: ["Uhud", "Makkah", "Damascus"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "ودفن بالبقيع"), why: "Al-Mada'ini: he was buried in al-Baqi." },
+        { q: "How long did he live, says Ya'qub ibn al-Mughirah?", a: "Seventy-five years", wrong: ["Forty years", "Ninety-five years", "Sixty-three years"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "عاش خمسا وسبعين سنة"), why: "He lived seventy-five years." }
+      ]
+    },
+    {
+      slug: "its-pure-part",
+      title: "\"You caught its pure part\"",
+      line: "Ali said: go, Ibn Awf; you caught its pure part.",
+      facts: ["Ali said it the day he died", "He meant the best days of Islam", "He left before the muddy times came"],
+      source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "اذهب يا ابن عوف، فقد أدركت صفوها، وسبقت رنقها"),
+      difficulty: 4,
+      questions: [
+        { q: "Who said: go, Ibn Awf, you caught its pure part?", a: "Ali", wrong: ["Mu'awiyah", "Abu Hurayrah", "Khalid"], why: "Ibrahim's grandfather heard Ali say it the day he died." },
+        { q: "What did Abdur-Rahman go ahead of, said Ali?", a: "Its muddy part", wrong: ["Its first part", "Its prayer", "Its wealth"], why: "You went ahead before its muddy part." },
+        { q: "What does ar-ranq mean?", a: "Mud", wrong: ["Gold", "Rain", "Light"], why: "Adh-Dhahabi: ar-ranq means mud." }
+      ]
+    },
+    {
+      slug: "o-mountain",
+      title: "\"O mountain!\"",
+      line: "At his funeral Sa'd walked before the bier, crying: O mountain!",
+      facts: ["Sa'd ibn Abi Waqqas was his cousin", "They were both of Banu Zuhrah", "Both were of the ten in Paradise"],
+      source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "وهو بين يدي السرير، وهو يقول: واجبلاه"),
+      difficulty: 3,
+      questions: [
+        { q: "Who walked before his bier crying out?", a: "Sa'd ibn Abi Waqqas", wrong: ["Umar", "Bilal", "Abu Dharr"], why: "I saw Sa'd at the funeral, in front of the bier." },
+        { q: "What did Sa'd call him at the funeral?", a: "O mountain", wrong: ["O lion", "O sea", "O star"], why: "He was saying: O mountain!" },
+        { q: "Sa'd ibn Abi Waqqas was Abdur-Rahman's cousin.", tf: true, source: siyar(1, 86, "Abdur-Rahman ibn Awf", "Al-Miswar: I took Aishah her share. She said: who sent this? I said: Abdur-Rahman. She said: I heard the Messenger of Allah ﷺ say: none will care for you after me except the patient. May Allah give Ibn Awf drink from Salsabil of Paradise. Adh-Dhahabi: one of the best deeds of Abdur-Rahman was taking himself out of the matter at the shura and choosing for the Ummah the one the people of counsel pointed to. He worked fully to unite the Ummah on Uthman. Had he favoured anyone, he would have taken it for himself or given it to his cousin, the closest of them to him, Sa'd ibn Abi Waqqas.", "ابن عمه، وأقرب الجماعة إليه، سعد بن أبي وقاص"), why: "Adh-Dhahabi calls Sa'd his cousin, the closest of them to him." }
+      ]
+    },
+    {
+      slug: "a-garden-for-the-mothers",
+      title: "A garden for the Mothers",
+      line: "He left a garden for the Mothers of the Believers.",
+      facts: ["It was sold for four hundred thousand", "He did it to honour the Prophet's ﷺ wives", "His son Abu Salamah reported it"],
+      source: hadith("tirmidhi", "3750", "Abu Salamah", "Hasan (Al-Albani)", "Abu Salamah said: Abdur-Rahman ibn Awf left a garden for the Mothers of the Believers that was sold for four hundred thousand.", "left a garden for the Mothers of the Believers that was sold for four-hundred thousand"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abdur-Rahman leave for the Mothers of the Believers?", a: "A garden", wrong: ["A house", "A ship", "A herd of horses"], why: "He left a garden for the Mothers of the Believers." },
+        { q: "For how much was Abdur-Rahman's garden for the Mothers sold?", a: "Four hundred thousand", wrong: ["Four hundred", "Forty", "Four million"], why: "It was sold for four hundred thousand." },
+        { q: "Who reported the garden gift?", a: "His son Abu Salamah", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Umar"], why: "Narrated Abu Salamah, the son of Abdur-Rahman." }
+      ]
+    },
+    {
+      slug: "the-grateful-rich-man",
+      title: "The grateful rich man",
+      line: "Adh-Dhahabi called Abdur-Rahman the grateful rich man.",
+      facts: ["He left a thousand camels", "And three thousand sheep, and a hundred horses", "He farmed at al-Jurf"],
+      source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "قلت: هذا هو الغني الشاكر"),
+      difficulty: 3,
+      questions: [
+        { q: "How many camels did Abdur-Rahman leave?", a: "A thousand", wrong: ["Ten", "A hundred", "Ten thousand"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "خلف: ألف بعير، وثلاثة آلاف شاة، ومائة فرس"), why: "A thousand camels, three thousand sheep, a hundred horses." },
+        { q: "Where did Abdur-Rahman farm?", a: "Al-Jurf", wrong: ["Khaybar", "Ta'if", "Fadak"], source: siyar(1, 92, "Abdur-Rahman ibn Awf", "Al-Mada'ini, al-Haytham ibn Adi and others date his death to the year thirty-two. Al-Mada'ini: he was buried in al-Baqi. Ya'qub ibn al-Mughirah: he lived seventy-five years. Ibn Abd al-Barr: he was blessed in trade. He left a thousand camels, three thousand sheep and a hundred horses, and farmed at al-Jurf with twenty water camels. Adh-Dhahabi: this is the grateful rich man.", "وكان يزرع بالجرف"), why: "Ibn Abd al-Barr: he farmed at al-Jurf." },
+        { q: "What did each of his wives receive after his death, says Anas?", a: "A hundred thousand", wrong: ["A hundred", "Nothing", "A thousand camels"], source: siyar(1, 90, "Abdur-Rahman ibn Awf", "Ibrahim ibn Sa'd from his father from his grandfather: he heard Ali say on the day Abdur-Rahman ibn Awf died: go, Ibn Awf, you caught its pure part and went ahead before its muddy part. Ar-ranq means mud. Ibrahim ibn Abdur-Rahman: I saw Sa'd at the funeral of Abdur-Rahman ibn Awf, in front of the bier, saying: O mountain! Anas: I saw that after his death each of Abdur-Rahman's wives was given a hundred thousand.", "قسم لكل امرأة من نسائه بعد موته مائة ألف"), why: "Anas: each of his wives was given a hundred thousand." },
+        { q: "Adh-Dhahabi says his wealth made him ungrateful.", tf: false, why: "He calls him the grateful rich man." }
       ]
     }
   ]
@@ -1471,6 +2403,46 @@ const UBAYY: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "master-of-the-reciters",
+      title: "Abu al-Mundhir of Banu an-Najjar",
+      line: "Ubayy ibn Ka'b of the Ansar was called the master of reciters.",
+      facts: ["His kunya was Abu al-Mundhir", "He was of Banu an-Najjar", "He was Abu Talhah's cousin"],
+      source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"),
+      difficulty: 2,
+      questions: [
+        { q: "What does adh-Dhahabi call Ubayy ibn Ka'b?", a: "The master of the reciters", wrong: ["The master of the poets", "The master of the traders", "The master of the riders"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "Adh-Dhahabi: the master of the reciters, Abu al-Mundhir." },
+        { q: "What was Ubayy ibn Ka'b's kunya?", a: "Abu al-Mundhir", wrong: ["Abu Hafs", "Abu Turab", "Abu Hurairah"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "He was Abu al-Mundhir al-Ansari." },
+        { q: "Which clan of the Ansar was Ubayy from?", a: "Banu an-Najjar", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Makhzum"], source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "سيد القراء، أبو منذر الأنصاري، النجاري"), why: "He was an-Najjari, of Banu an-Najjar." },
+        { q: "Ubayy was the cousin of Abu Talhah al-Ansari.", tf: true, source: siyar(1, 402, "Ubayy ibn Ka'b", "Ibn Abbas narrated from him the story of Musa and al-Khidr. Ubayy was the son of Abu Talhah al-Ansari's paternal aunt. In the Musnad of Baqi ibn Makhlad he has 164 hadith; three of them are in both al-Bukhari and Muslim, three in al-Bukhari alone and seven in Muslim alone.", "وأبي بن كعب هو ابن عمة أبي طلحة الأنصاري"), why: "Ubayy was the son of Abu Talhah's paternal aunt." }
+      ]
+    },
+    {
+      slug: "aqabah-and-badr",
+      title: "At al-Aqabah and Badr",
+      line: "Ubayy was at al-Aqabah and Badr, and gathered the Quran.",
+      facts: ["He gathered the Quran in the Prophet's ﷺ lifetime", "He recited it to the Prophet ﷺ", "He was a leader in knowledge and deeds"],
+      source: siyar(1, 390, "Ubayy ibn Ka'b", "Ubayy ibn Ka'b al-Ansari of Banu an-Najjar: master of the reciters, Abu al-Mundhir, also called Abu at-Tufayl. He was at al-Aqabah and Badr, gathered the Quran in the Prophet's ﷺ lifetime and recited it to him, and was a leader in knowledge and deeds. Anas: the Prophet ﷺ said to Ubayy: Allah has ordered me to recite the Quran to you. He said: did Allah name me to you? He said: yes. And his eyes filled with tears.", "شهد العقبة، وبدرا، وجمع القرآن في حياة النبي"),
+      difficulty: 2,
+      questions: [
+        { q: "Which pledge was Ubayy present at?", a: "Al-Aqabah", wrong: ["Al-Hudaybiyah only", "The pledge of the women", "None"], why: "He was at al-Aqabah and Badr." },
+        { q: "Which battle did Ubayy fight in?", a: "Badr", wrong: ["Yarmuk", "Al-Qadisiyyah", "Nahawand"], why: "He was present at al-Aqabah and at Badr." },
+        { q: "Ubayy gathered the Quran while the Prophet ﷺ was alive.", tf: true, why: "He gathered the Quran in the lifetime of the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "one-of-four",
+      title: "One of the four",
+      line: "Anas named four Ansar who gathered the Quran; Ubayy was first.",
+      facts: ["Mu'adh ibn Jabal was one", "Zayd ibn Thabit was one", "Abu Zayd, Anas's uncle, was one"],
+      source: siyar(1, 391, "Ubayy ibn Ka'b", "Anas ibn Malik: four men gathered the Quran in the time of the Messenger of Allah ﷺ, all of them from the Ansar: Ubayy ibn Ka'b, Mu'adh ibn Jabal, Zayd ibn Thabit and Abu Zayd. Umar said: Ali is our best judge and Ubayy our best reciter.", "أربعة، كلهم من الأنصار: أبي بن كعب، ومعاذ بن جبل"),
+      difficulty: 3,
+      questions: [
+        { q: "How many gathered the Quran in his ﷺ time, says Anas?", a: "Four", wrong: ["Forty", "Two", "Ten"], why: "Four gathered the Quran in the time of the Messenger of Allah ﷺ." },
+        { q: "Who were the four who gathered the Quran, says Anas?", a: "Men of the Ansar", wrong: ["Men of Quraysh", "Men of Thaqif", "Men of Yemen"], why: "All of them were from the Ansar." },
+        { q: "Which of these was one of Anas's four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Sufyan", "Khalid ibn al-Walid", "Amr ibn al-As"], why: "Ubayy, Mu'adh, Zayd ibn Thabit and Abu Zayd." }
+      ]
+    },
+    {
       slug: "named-by-allah",
       title: "Allah mentioned his name",
       line: "Allah told the Prophet ﷺ to recite the Quran to Ubayy.",
@@ -1536,6 +2508,33 @@ const UBAYY: DeepUnit = {
       ]
     },
     {
+      slug: "the-purse",
+      title: "A purse of a hundred dinars",
+      line: "Ubayy found a purse of gold and announced it for a year.",
+      facts: ["It held a hundred dinars", "He announced it for a full year", "No owner came to claim it"],
+      source: hadith("bukhari", "2426", "Ubayy ibn Ka'b", "Sahih", "I found a purse with a hundred dinars. The Prophet ﷺ said: announce it for a year. No one came, so he said: keep its container and string, count it, and if its owner comes give it to him; otherwise use it.", "I found a purse containing one hundred Diners"),
+      difficulty: 3,
+      questions: [
+        { q: "How much was in the purse Ubayy found?", a: "A hundred dinars", wrong: ["Ten dirhams", "A thousand dinars", "Five dates"], why: "I found a purse containing one hundred dinars." },
+        { q: "What did the Prophet ﷺ tell Ubayy to do first?", a: "Announce it for a year", wrong: ["Keep it at once", "Give it to the poor", "Throw it away"], why: "Make public announcement about it for one year." },
+        { q: "What was Ubayy told to note before using it?", a: "Its container, string and count", wrong: ["The finder's name", "The day of the week", "Nothing at all"], why: "Keep the container and the string, and count the money." }
+      ]
+    },
+    {
+      slug: "ask-ubayy",
+      title: "Ask Ubayy about the Quran",
+      line: "At al-Jabiyah, Umar said: ask Ubayy about the Quran.",
+      facts: ["Zayd for the shares of inheritance", "Mu'adh for fiqh", "Umar respected Ubayy and asked his judgment"],
+      source: siyar(1, 394, "Ubayy ibn Ka'b", "Umar gave a khutbah at al-Jabiyah and said: whoever wants to ask about the Quran, let him come to Ubayy ibn Ka'b; whoever wants to ask about the shares of inheritance, let him come to Zayd; and whoever wants to ask about fiqh, let him come to Mu'adh.", "من أراد أن يسأل عن القرآن، فليأت أبي بن كعب"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar send people to about the Quran?", a: "Ubayy ibn Ka'b", wrong: ["Abu Hurairah", "Khalid", "Abu Sufyan"], why: "Whoever wants to ask about the Quran, let him come to Ubayy ibn Ka'b." },
+        { q: "Where did Umar give this khutbah?", a: "Al-Jabiyah", wrong: ["Makkah", "Kufa", "Badr"], why: "Umar gave the khutbah at al-Jabiyah." },
+        { q: "Whom did Umar name for questions of fiqh?", a: "Mu'adh", wrong: ["Ubayy", "Zayd", "Bilal"], why: "Whoever wants to ask about fiqh, let him come to Mu'adh." },
+        { q: "Umar respected Ubayy and asked him to judge.", tf: true, source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "يجل أبيا، ويتأدب معه، ويتحاكم إليه"), why: "Umar honored Ubayy and referred judgments to him." }
+      ]
+    },
+    {
       slug: "taraweeh",
       title: "Leading the night prayer",
       line: "Umar gathered the people for Ramadan night prayer behind Ubayy.",
@@ -1546,6 +2545,59 @@ const UBAYY: DeepUnit = {
         { q: "In which month did Umar gather the people behind Ubayy?", a: "Ramadan", wrong: ["Muharram", "Shawwal", "Rajab"], why: "It was the Ramadan night prayer." },
         { q: "How were people praying before?", a: "In small separate groups", wrong: ["They did not pray", "Only at home", "Behind Umar"], why: "A man alone, or a man with a small group." },
         { q: "Umar chose Ubayy to lead because he recited so well.", tf: true, why: "He was the best reciter among them." }
+      ]
+    },
+    {
+      slug: "take-allahs-book",
+      title: "Take Allah's Book as your guide",
+      line: "Ubayy's advice: take the Book of Allah as your leader and judge.",
+      facts: ["A man asked him for advice", "Be pleased with it as judge", "It holds news of before and after"],
+      source: siyar(1, 392, "Ubayy ibn Ka'b", "Anas: the Messenger of Allah ﷺ said: the best reciter of my Ummah is Ubayy. A man said to Ubayy: advise me. He said: take the Book of Allah as your leader, and be pleased with it as judge and ruler.", "اتخذ كتاب الله إماما، وارض به قاضيا وحكما"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ubayy tell a man to take as his leader?", a: "The Book of Allah", wrong: ["The ruler of his town", "His tribe's chief", "His wealth"], why: "Take the Book of Allah as your leader." },
+        { q: "What else did Ubayy say to accept the Book as?", a: "Judge and ruler", wrong: ["A charm", "A decoration", "A story only"], why: "Be pleased with it as judge and ruler." },
+        { q: "What had the man asked Ubayy for?", a: "Advice", wrong: ["Money", "A horse", "A wife"], why: "A man said to Ubayy: advise me." }
+      ]
+    },
+    {
+      slug: "the-cloud",
+      title: "Turn its harm from us",
+      line: "Ubayy asked Allah to turn a storm away; others got wet.",
+      facts: ["It was on a journey with Umar", "Ibn Abbas was with him at the back", "Umar: why did you not pray for us too?"],
+      source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "فهاجت سحابة، فقال: اللهم اصرف عنا أذاها"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Ubayy say when a cloud rose?", a: "O Allah, turn its harm away from us", wrong: ["Let us run", "Let us go back", "Nothing"], why: "He said: O Allah, turn its harm away from us." },
+        { q: "Who was with Ubayy at the back of the group?", a: "Ibn Abbas", wrong: ["Umar", "Khalid", "Abu Bakr"], why: "Ibn Abbas: I was at the back of the people with Ubayy." },
+        { q: "What had happened to the others when they caught up?", a: "Their saddles were wet", wrong: ["They were dry too", "They had gone home", "They had found water"], why: "We caught up with them and their saddles were wet." },
+        { q: "Most of Ibn Abbas's knowledge came from Umar, Ali and Ubayy.", tf: true, source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "عامة علم ابن عباس من ثلاثة: عمر، وعلي، وأبي"), why: "Ma'mar: most of Ibn Abbas's knowledge came from three." }
+      ]
+    },
+    {
+      slug: "master-of-the-muslims",
+      title: "The master of the Muslims died today",
+      line: "When Ubayy died, Madinah said: the master of the Muslims died.",
+      facts: ["He died in the time of Umar", "Adh-Dhahabi leans to the year 22", "He died in Madinah"],
+      source: siyar(1, 398, "Ubayy ibn Ka'b", "Utay ibn Damrah: I saw the people of Madinah surging in their streets, and was told: the master of the Muslims, Ubayy ibn Ka'b, died today. Ibn Abbas: we went out with Umar and I was at the back with Ubayy. A cloud rose and Ubayy said: O Allah, turn its harm away from us. We caught up with them and their saddles were wet. Ma'mar: most of Ibn Abbas's knowledge came from three: Umar, Ali and Ubayy.", "فإنه قد مات اليوم سيد المسلمين؛ أبي بن كعب"),
+      difficulty: 4,
+      questions: [
+        { q: "What did the people of Madinah call Ubayy when he died?", a: "The master of the Muslims", wrong: ["The last Ansari", "The old reciter", "The judge of Sham"], why: "The master of the Muslims, Ubayy ibn Ka'b, died today." },
+        { q: "In whose time does adh-Dhahabi think Ubayy died?", a: "Umar's", wrong: ["The Prophet's ﷺ", "Mu'awiyah's", "Ali's"], source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "مات سنة اثنتين وعشرين، فالنفس إلى هذا أميل"), why: "What seems clear is that Ubayy died in the time of Umar." },
+        { q: "Which year of death does adh-Dhahabi lean to?", a: "22 AH", wrong: ["2 AH", "60 AH", "100 AH"], source: siyar(1, 400, "Ubayy ibn Ka'b", "Umar respected Ubayy and would refer judgments to him. Adh-Dhahabi: what seems clear is that Ubayy died in the time of Umar; it is said he died in the year 22 at Madinah, and the heart inclines most to this.", "مات سنة اثنتين وعشرين، فالنفس إلى هذا أميل"), why: "He died in the year 22, and the heart inclines most to this." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "164 hadith",
+      line: "Ubayy has 164 hadith in the Musnad of Baqi ibn Makhlad.",
+      facts: ["Three are in both al-Bukhari and Muslim", "Seven are in Muslim alone", "Ibn Abbas narrated Musa and al-Khidr from him"],
+      source: siyar(1, 402, "Ubayy ibn Ka'b", "Ibn Abbas narrated from him the story of Musa and al-Khidr. Ubayy was the son of Abu Talhah al-Ansari's paternal aunt. In the Musnad of Baqi ibn Makhlad he has 164 hadith; three of them are in both al-Bukhari and Muslim, three in al-Bukhari alone and seven in Muslim alone.", "له عند بقي بن مخلد: مائة وأربعة وستون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Ubayy's hadith are in the Musnad of Baqi?", a: "164", wrong: ["16", "1,064", "64"], why: "One hundred and sixty-four hadith." },
+        { q: "How many of Ubayy's hadith are in Muslim alone?", a: "Seven", wrong: ["Seventy", "One", "Thirty"], why: "Seven are in Muslim alone." },
+        { q: "Which Companion narrated the story of Musa and al-Khidr from Ubayy?", a: "Ibn Abbas", wrong: ["Abu Jahl", "Ka'b al-Ahbar", "Wahb ibn Munabbih"], why: "Ibn Abbas narrated from him the story of Musa and al-Khidr." }
       ]
     }
   ]
@@ -1561,6 +2613,75 @@ const ZAYD_THABIT: DeepUnit = {
   kind: "story",
   lessonType: "story",
   lessons: [
+    {
+      slug: "his-name",
+      title: "The scribe of the revelation",
+      line: "Zayd ibn Thabit: imam of reciters and mufti of Madinah.",
+      facts: ["His kunya was Abu Sa'id, also Abu Kharijah", "He was of the Khazraj, of Banu an-Najjar", "Adh-Dhahabi calls him the scribe of the revelation"],
+      source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"),
+      difficulty: 2,
+      questions: [
+        { q: "Whom does adh-Dhahabi call the mufti of Madinah and shaykh of the reciters?", a: "Zayd ibn Thabit", wrong: ["Zayd ibn Harithah", "Sa'id ibn Zayd", "Zayd ibn al-Khattab"], source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"), why: "Zayd ibn Thabit: shaykh of the reciters and of inheritance, mufti of Madinah." },
+        { q: "Which clan of the Ansar was Zayd ibn Thabit from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Zafar"], source: siyar(2, 426, "Zayd ibn Thabit", "Zayd ibn Thabit ibn ad-Dahhak al-Khazraji, of Banu an-Najjar: the great imam, the shaykh of the reciters and of the scholars of inheritance, and the mufti of Madinah.", "الإمام الكبير، شيخ المقرئين والفرضيين"), why: "He was al-Khazraji, of the sons of Malik ibn an-Najjar." },
+        { q: "What was Zayd ibn Thabit's kunya?", a: "Abu Sa'id", wrong: ["Abu Hafs", "Abu Turab", "Abu Ubaydah"], source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وأبو خارجة الخزرجي، النجاري، الأنصاري، كاتب الوحي"), why: "He was Abu Sa'id, and also called Abu Kharijah." },
+        { q: "Adh-Dhahabi calls Zayd ibn Thabit the scribe of the revelation.", tf: true, source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وأبو خارجة الخزرجي، النجاري، الأنصاري، كاتب الوحي"), why: "Al-Ansari, the scribe of the revelation." }
+      ]
+    },
+    {
+      slug: "an-orphan",
+      title: "An orphan of eleven",
+      line: "His father died before the hijrah; Zayd grew up an orphan.",
+      facts: ["His father was killed on the day of Bu'ath", "He was one of the very bright", "He became Muslim at eleven, when the Prophet ﷺ came"],
+      source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وقد قتل أبوه قبل الهجرة يوم بعاث"),
+      difficulty: 2,
+      questions: [
+        { q: "When did Zayd ibn Thabit's father die?", a: "Before the hijrah, at Bu'ath", wrong: ["At Badr", "At Uhud", "At al-Khandaq"], why: "His father was killed before the hijrah, on the day of Bu'ath." },
+        { q: "How did Zayd ibn Thabit grow up?", a: "As an orphan", wrong: ["In a rich trader's house", "In Makkah with Quraysh", "In Abyssinia"], why: "So Zayd was raised an orphan." },
+        { q: "How old was Zayd ibn Thabit when he became Muslim?", a: "Eleven", wrong: ["Twenty", "Thirty", "Five"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "زيد، وهو ابن إحدى عشرة سنة"), why: "He became Muslim when the Prophet ﷺ came, aged eleven." },
+        { q: "Adh-Dhahabi counts Zayd ibn Thabit among the very bright.", tf: true, source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وكان أحد الأذكياء"), why: "He was one of the very intelligent." }
+      ]
+    },
+    {
+      slug: "seventeen-surahs",
+      title: "Seventeen surahs",
+      line: "A young boy recited seventeen surahs to the Prophet ﷺ.",
+      facts: ["He was brought when the Prophet ﷺ came to Madinah", "He recited, and the Prophet ﷺ liked it", "He was told: learn the writing of the Jews"],
+      source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "هذا غلام من بني النجار، وقد قرأ مما أنزل عليك سبع عشرة سورة"),
+      difficulty: 3,
+      questions: [
+        { q: "How many surahs had young Zayd ibn Thabit read?", a: "Seventeen", wrong: ["Three", "Thirty", "All of them"], why: "He has read seventeen surahs of what was revealed to you." },
+        { q: "How did the Prophet ﷺ feel when young Zayd recited?", a: "He liked it", wrong: ["He was silent", "He told him to stop", "He was sad"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "فقرأت على رسول الله -صلى الله عليه وسلم- فأعجبه ذلك"), why: "I recited to the Messenger of Allah ﷺ and he liked it." },
+        { q: "What did the Prophet ﷺ tell young Zayd to learn for him?", a: "The writing of the Jews", wrong: ["The Persian tongue", "Poetry", "Archery"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "تعلم لي كتاب يهود"), why: "O Zayd, learn the writing of the Jews for me." },
+        { q: "Why did he ﷺ want Zayd to learn their writing?", a: "He did not trust them with his letters", wrong: ["To trade with them", "To read their poetry", "To teach their children"], source: siyar(2, 428, "Zayd ibn Thabit", "Zayd became Muslim when the Prophet ﷺ came to Madinah, aged eleven. Zayd: I was brought to the Prophet ﷺ when he came to Madinah, and they said: O Messenger of Allah, this is a boy of Banu an-Najjar who has read seventeen surahs of what was revealed to you. I recited to him and he liked it, and said: O Zayd, learn the writing of the Jews for me, for by Allah I do not trust them with my letters.", "تعلم لي كتاب يهود"), why: "By Allah, I do not trust them with my letters." }
+      ]
+    },
+    {
+      slug: "half-a-month",
+      title: "Learned in half a month",
+      line: "Zayd mastered the writing of the Jews in half a month.",
+      facts: ["He then wrote the Prophet's ﷺ letters to them", "He read their letters to him", "He learned Syriac in seventeen days"],
+      source: hadith("tirmidhi", "2715", "Zayd ibn Thabit", "Hasan Sahih", "Zayd: the Messenger of Allah ﷺ told me to learn the writing of the Jews for him, saying: by Allah, I do not trust the Jews with my letters. Half a month did not pass before I learned it. When he wrote to them I wrote it, and when they wrote to him I read their letters to him.", "Half a month did not pass before I learned it"),
+      difficulty: 3,
+      questions: [
+        { q: "How long did Zayd ibn Thabit take to learn the writing of the Jews?", a: "Half a month", wrong: ["Two years", "A whole year", "Three months"], why: "Half a month did not pass before I learned it." },
+        { q: "What did Zayd do when the Jews wrote to the Prophet ﷺ?", a: "He read their letters to him", wrong: ["He burned them", "He sent them back", "He kept them hidden"], why: "When they wrote to him I would read their letters to him." },
+        { q: "In how many days did Zayd learn Syriac?", a: "Seventeen", wrong: ["Seven", "Forty", "Seventy"], source: siyar(2, 429, "Zayd ibn Thabit", "Zayd: I learned it, and half a month had not passed before I mastered it, and I would write for the Messenger of Allah ﷺ when he wrote to them. The Prophet ﷺ asked him: do you know Syriac? He said no. He said: learn it, and he learned it in seventeen days. Zayd: when revelation came down to the Messenger of Allah ﷺ he would send for me, and I would write it.", "فتعلمتها في سبعة عشر يوما"), why: "He said learn it, and I learned it in seventeen days." },
+        { q: "Zayd wrote the Prophet's ﷺ letters to the Jews.", tf: true, why: "When he wanted to write to the Jews, I would write it to them." }
+      ]
+    },
+    {
+      slug: "when-revelation-came",
+      title: "He would send for me",
+      line: "When revelation came, the Prophet ﷺ sent for Zayd to write it.",
+      facts: ["Zayd wrote the revelation", "The Prophet ﷺ sent for him each time", "That is why he is called scribe of the revelation"],
+      source: siyar(2, 429, "Zayd ibn Thabit", "Zayd: I learned it, and half a month had not passed before I mastered it, and I would write for the Messenger of Allah ﷺ when he wrote to them. The Prophet ﷺ asked him: do you know Syriac? He said no. He said: learn it, and he learned it in seventeen days. Zayd: when revelation came down to the Messenger of Allah ﷺ he would send for me, and I would write it.", "إذا نزل عليه الوحي، بعث إلي، فكتبته"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ do when revelation came down?", a: "He sent for Zayd to write it", wrong: ["He sent for Bilal to call out", "He waited a week", "He told no one"], why: "When revelation came down he would send for me, and I would write it." },
+        { q: "Zayd ibn Thabit's job when revelation came?", a: "To write it down", wrong: ["To carry water", "To guard the door", "To call the adhan"], why: "He sent for me, and I wrote it." },
+        { q: "Zayd ibn Thabit wrote down the revelation for the Prophet ﷺ.", tf: true, why: "When revelation came he would send for me, and I would write it." }
+      ]
+    },
     {
       slug: "scribe",
       title: "\"Call Zayd\"",
@@ -1585,6 +2706,20 @@ const ZAYD_THABIT: DeepUnit = {
         { q: "How many Ansar collected the Quran in the Prophet's ﷺ lifetime, said Anas?", a: "Four", wrong: ["One", "Ten", "Forty"], why: "Ubayy, Mu'adh, Abu Zayd and Zayd ibn Thabit." },
         { q: "Which of these was NOT one of the four?", a: "Abu Hurairah", wrong: ["Ubayy", "Mu'adh", "Abu Zayd"], why: "The four were all from the Ansar." },
         { q: "All four were from the Ansar.", tf: true, why: "All of whom were from the Ansar." }
+      ]
+    },
+    {
+      slug: "a-man-from-us",
+      title: "\"We are his helpers\"",
+      line: "Zayd said: the imam after him ﷺ is from the Muhajirin.",
+      facts: ["Ansar speakers said: a man from us and a man from you", "Zayd: we are his helpers", "Abu Bakr thanked the Ansar"],
+      source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "وإنما يكون الإمام من المهاجرين، ونحن أنصاره"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Zayd ibn Thabit say about the imam after the Prophet ﷺ?", a: "He is from the Muhajirin", wrong: ["He is from the Ansar", "There should be two", "Wait a year"], why: "The imam is from the Muhajirin, and we are his helpers." },
+        { q: "What did Zayd ibn Thabit call the Ansar in his speech?", a: "His helpers", wrong: ["His judges", "His rivals", "His guests"], why: "The Messenger of Allah was of the Muhajirin, and we are his helpers." },
+        { q: "What did Abu Bakr say to the Ansar after Zayd spoke?", a: "May Allah reward you with good", wrong: ["Leave us alone", "You are too young", "Go home now"], source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "جزاكم الله خيرا يا معشر الأنصار، وثبت قائلكم"), why: "May Allah reward you, O Ansar, and keep your speaker firm." },
+        { q: "Adh-Dhahabi says the chain of Zayd's words is sahih.", tf: true, source: siyar(2, 433, "Zayd ibn Thabit", "Abu Sa'id: when the Messenger of Allah died, the speakers of the Ansar said: a man from us and a man from you. Zayd ibn Thabit stood and said: the Messenger of Allah was of the Muhajirin, so the imam is from the Muhajirin, and we are his helpers. Abu Bakr said: may Allah reward you with good, O Ansar, and keep your speaker firm. Adh-Dhahabi: this chain is sahih. Masruq: the people of fatwa among the Companions were Umar, Ali, Ibn Mas'ud, Zayd, Ubayy and Abu Musa.", "هذا إسناد صحيح"), why: "Adh-Dhahabi: this chain is sahih." }
       ]
     },
     {
@@ -1627,6 +2762,48 @@ const ZAYD_THABIT: DeepUnit = {
       ]
     },
     {
+      slug: "left-in-charge",
+      title: "Umar's deputy in Madinah",
+      line: "Umar left Zayd in charge of Madinah when he travelled.",
+      facts: ["Umar left him over Madinah when he went on Hajj", "Umar left him in charge on every journey", "Zayd divided the spoils at Yarmuk"],
+      source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وكان عمر بن الخطاب يستخلفه إذا حج على المدينة"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Umar leave in charge of Madinah when he went on Hajj?", a: "Zayd ibn Thabit", wrong: ["Abu Hurayrah", "Ibn Mas'ud", "Salman"], why: "Umar would leave him in charge of Madinah when he went on Hajj." },
+        { q: "How often did Umar leave Zayd in charge when travelling?", a: "On every journey", wrong: ["Only once", "Never", "Only at Hajj"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "كان عمر يستخلف زيدا في كل سفر"), why: "Al-Qasim: Umar left Zayd in charge on every journey." },
+        { q: "Which spoils did Zayd ibn Thabit divide?", a: "The spoils of Yarmuk", wrong: ["The spoils of Badr", "The spoils of Khaybar", "The spoils of Hunayn"], source: siyar(2, 427, "Zayd ibn Thabit", "Abu Sa'id, also Abu Kharijah, al-Khazraji an-Najjari al-Ansari, the scribe of the revelation. Abu Hurayrah, Ibn Abbas, Ibn Umar, Abu Sa'id and Anas narrated from him, and Ibn Abbas recited the Quran to him. Umar left him in charge of Madinah when he went on Hajj, and he divided the spoils on the day of Yarmuk. His father was killed before the hijrah on the day of Bu'ath, so Zayd grew up an orphan. He was one of the very bright.", "وهو الذي تولى قسمة الغنائم يوم اليرموك"), why: "He was the one who divided the spoils on the day of Yarmuk." }
+      ]
+    },
+    {
+      slug: "the-date-harvest",
+      title: "A judge for Umar and Ubayy",
+      line: "Umar and Ubayy took their disagreement to Zayd to judge.",
+      facts: ["They differed over a date harvest", "Ubayy chose Zayd as judge", "Umar would not be spared the oath"],
+      source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "لا تعف أمير المؤمنين من اليمين إن رأيتها عليه"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Umar and Ubayy disagree about?", a: "A date harvest", wrong: ["A horse", "A house", "A camel"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "تنازع أبي وعمر في جداد نخل"), why: "Ubayy and Umar disagreed over a date harvest." },
+        { q: "Whom did Ubayy choose to judge between him and Umar?", a: "Zayd ibn Thabit", wrong: ["Ali", "Abu Bakr", "Ibn Abbas"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "تنازع أبي وعمر في جداد نخل"), why: "Umar said: put a man between us. Ubayy said: Zayd." },
+        { q: "What did Zayd suggest when Ubayy had no proof?", a: "Excuse Umar from the oath", wrong: ["Give Umar the dates", "Split it in half", "Ask Abu Bakr"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "فأعف أمير المؤمنين من اليمين"), why: "Then excuse the Commander of the Believers from the oath." },
+        { q: "Umar asked Zayd to spare him the oath.", tf: false, why: "Umar said: do not excuse the Commander of the Believers from the oath if it is due." },
+        { q: "What did Umar appoint Zayd ibn Thabit as?", a: "A judge, with a salary", wrong: ["A general", "A market keeper", "A governor of Yemen"], source: siyar(2, 435, "Zayd ibn Thabit", "Ash-Sha'bi: Ubayy and Umar disagreed over a date harvest. Umar said: put a man between us. Ubayy said: Zayd. They went to him. Zayd said: your proof, Ubayy. He said: I have none. Zayd said: then excuse the Commander of the Believers from the oath. Umar said: do not excuse the Commander of the Believers from the oath if you see it is due on him. Nafi': Umar appointed Zayd as judge and gave him a salary.", "استعمل عمر زيدا على القضاء، وفرض له رزقا"), why: "Umar made Zayd a judge and gave him a salary." }
+      ]
+    },
+    {
+      slug: "kept-in-madinah",
+      title: "Kept in Madinah",
+      line: "Umar sent scholars out but kept Zayd in Madinah for fatwa.",
+      facts: ["Ibn Umar called him the scholar of the people", "Umar and Uthman put no one before him", "He was among the four judges"],
+      source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "وحبس زيد بن ثابت بالمدينة، يفتي أهلها"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did Umar keep Zayd ibn Thabit to give fatwa?", a: "In Madinah", wrong: ["In Kufa", "In Sham", "In Basra"], why: "Umar kept Zayd ibn Thabit in Madinah to give fatwa to its people." },
+        { q: "What did Ibn Umar call Zayd on the day he died?", a: "The scholar of the people in Umar's time", wrong: ["The poet of the Ansar", "The richest man", "The best rider"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "فقد كان عالم الناس في خلافة عمر وحبرها"), why: "He was the scholar of the people in Umar's caliphate." },
+        { q: "In what did Umar and Uthman put no one before Zayd?", a: "Inheritance, fatwa, reading and judging", wrong: ["War and horses", "Trade and markets", "Poetry and speeches"], source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "ما كان عمر، وعثمان يقدمان على زيد أحدا في الفرائض، والفتوى، والقراءة، والقضاء"), why: "Sulayman ibn Yasar said it." },
+        { q: "Ash-Sha'bi counted Zayd among the four judges.", tf: true, source: siyar(2, 434, "Zayd ibn Thabit", "Ash-Sha'bi: the judges were four: Umar, Ali, Zayd and Ibn Mas'ud. Umar left Zayd in charge on every journey. Salim: on the day Zayd died Ibn Umar said: he was the scholar of the people in Umar's caliphate; Umar spread them through the lands and forbade them to give fatwa by their own opinion, and kept Zayd in Madinah to give fatwa to its people. Sulayman ibn Yasar: Umar and Uthman put no one before Zayd in inheritance, fatwa, recitation and judging.", "القضاة أربعة: عمر، وعلي، وزيد، وابن مسعود"), why: "The judges were four: Umar, Ali, Zayd and Ibn Mas'ud." }
+      ]
+    },
+    {
       slug: "uthman-copies",
       title: "One Quran for every land",
       line: "Uthman had Zayd write copies of the Quran for every land.",
@@ -1637,6 +2814,102 @@ const ZAYD_THABIT: DeepUnit = {
         { q: "Which caliph had Zayd write copies of the Quran?", a: "Uthman", wrong: ["Abu Bakr", "Umar", "Mu'awiyah"], why: "He ordered Zayd and others to make the copies." },
         { q: "Who warned Uthman about people differing?", a: "Hudhayfah", wrong: ["Zayd", "Ka'b", "Bilal"], why: "Save this nation before they differ about the Book." },
         { q: "Where were the pages of Abu Bakr kept?", a: "With Hafsah", wrong: ["In Zayd's house", "In Makkah", "In Sham"], why: "Uthman sent for them from Hafsah." }
+      ]
+    },
+    {
+      slug: "ali-and-zayd",
+      title: "Only in at-Tabut",
+      line: "Ali's reading and Zayd's reading differed in one word only.",
+      facts: ["As-Sulami took Ali's reading to Zayd", "They differed only in at-Tabut", "Zayd read it with ha, Ali with ta"],
+      source: siyar(2, 441, "Zayd ibn Thabit", "Of Zayd's high rank: Abu Bakr relied on him to write the Quran in pages, gathering it from the mouths of men, shoulder blades and parchments. Abu Abd ar-Rahman as-Sulami: I never went against Ali in his reading, and I would take Ali's letters to Zayd in Madinah; they differed only in at-Tabut: Zayd read it with ha and Ali with ta.", "فما اختلفا إلا في التابوت، كان زيد يقرأ بالهاء، وعلي بالتاء"),
+      difficulty: 5,
+      questions: [
+        { q: "In which word did Ali's and Zayd's readings differ?", a: "At-Tabut", wrong: ["Ar-Rahman", "Al-Kawthar", "As-Samad"], why: "They differed only in at-Tabut." },
+        { q: "With which letter did Zayd ibn Thabit end at-Tabut?", a: "Ha", wrong: ["Mim", "Nun", "Lam"], why: "Zayd read it with ha, and Ali with ta." },
+        { q: "Who took Ali's reading to compare with Zayd's?", a: "Abu Abd ar-Rahman as-Sulami", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Sa'id ibn al-Musayyib"], why: "I would take Ali's letters to Zayd at the seasons in Madinah." },
+        { q: "Abu Bakr relied on Zayd ibn Thabit to write the Quran in pages.", tf: true, source: siyar(2, 441, "Zayd ibn Thabit", "Of Zayd's high rank: Abu Bakr relied on him to write the Quran in pages, gathering it from the mouths of men, shoulder blades and parchments. Abu Abd ar-Rahman as-Sulami: I never went against Ali in his reading, and I would take Ali's letters to Zayd in Madinah; they differed only in at-Tabut: Zayd read it with ha and Ali with ta.", "أن الصديق اعتمد عليه في كتابة القرآن العظيم في صحف"), why: "Of Zayd's high rank: Abu Bakr relied on him to write the Quran." }
+      ]
+    },
+    {
+      slug: "two-things",
+      title: "Inheritance and the Quran",
+      line: "Zayd surpassed all in two things: inheritance and Quran.",
+      facts: ["Az-Zuhri: without him inheritance would have gone", "Malik: the imam after Umar was Zayd", "People follow Zayd's reading"],
+      source: siyar(2, 432, "Zayd ibn Thabit", "Ash-Sha'bi said: Zayd surpassed the people in two things: the shares of inheritance and the Quran.", "غلب زيد الناس على اثنتين: الفرائض، والقرآن"),
+      difficulty: 4,
+      questions: [
+        { q: "In which two things did Zayd ibn Thabit surpass the people?", a: "Inheritance and the Quran", wrong: ["Poetry and trade", "Riding and archery", "Medicine and stars"], why: "Ash-Sha'bi: Zayd surpassed the people in inheritance and the Quran." },
+        { q: "Who was best in inheritance, the Prophet ﷺ said, per Anas in Siyar?", a: "Zayd ibn Thabit", wrong: ["Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Abu Ubaydah"], source: siyar(2, 431, "Zayd ibn Thabit", "Abu Bakr told Zayd: you are a wise young man and we do not suspect you; you used to write the revelation, so seek out the Quran and gather it. Anas: four gathered the Quran in the time of the Messenger of Allah, all of the Ansar: Ubayy, Mu'adh, Zayd ibn Thabit and Abu Zayd. The Prophet ﷺ said: the one of my Ummah who knows inheritance best is Zayd ibn Thabit.", "أفرض أمتي: زيد بن ثابت"), why: "The one of my Ummah who knows inheritance best is Zayd ibn Thabit." },
+        { q: "What does az-Zuhri say saved the rules of inheritance?", a: "Zayd ibn Thabit wrote them down", wrong: ["A poem about them", "A judge in Egypt", "Nothing saved them"], source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "لولا أن زيد بن ثابت كتب الفرائض، لرأيت أنها ستذهب من الناس"), why: "Had Zayd not written the shares, they would have gone from the people." },
+        { q: "Malik: who was the imam of the people after Umar?", a: "Zayd ibn Thabit", wrong: ["Abu Hurayrah", "Anas ibn Malik", "Sa'd ibn Abi Waqqas"], source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "كان إمام الناس عندنا بعد عمر، زيد بن ثابت"), why: "The imam after Umar was Zayd, and after Zayd it was Ibn Umar." },
+        { q: "Al-Ijli says the people follow Zayd's reading.", tf: true, source: siyar(2, 436, "Zayd ibn Thabit", "Az-Zuhri: had Zayd ibn Thabit not written down the shares of inheritance, I think they would have gone from the people. Malik: the imam of the people here after Umar was Zayd ibn Thabit, and after Zayd it was Ibn Umar. Al-Ijli: the people follow the reading of Zayd and the inheritance rulings of Zayd.", "الناس على قراءة زيد، وعلى فرض زيد"), why: "The people follow Zayd's reading and his rulings on inheritance." }
+      ]
+    },
+    {
+      slug: "the-stirrup",
+      title: "Ibn Abbas held his stirrup",
+      line: "Ibn Abbas held Zayd's stirrup to honor a scholar.",
+      facts: ["Zayd said: step aside, cousin of the Messenger ﷺ", "Ibn Abbas honored his teacher", "He called Zayd firm in knowledge"],
+      source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "إنا هكذا نفعل بعلمائنا وكبرائنا"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Ibn Abbas hold for Zayd ibn Thabit?", a: "His stirrup", wrong: ["His sword", "His sandals", "His water jar"], source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "فأخذ له بركابه، فقال: تنح يا ابن عم رسول الله"), why: "Ibn Abbas went up to Zayd and took hold of his stirrup." },
+        { q: "What did Zayd say when Ibn Abbas held his stirrup?", a: "Step aside, O cousin of the Messenger ﷺ", wrong: ["Hold it tighter", "Get on with me", "Thank you, my son"], source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "فأخذ له بركابه، فقال: تنح يا ابن عم رسول الله"), why: "Zayd said: step aside, O cousin of the Messenger of Allah ﷺ." },
+        { q: "Why did Ibn Abbas hold Zayd's stirrup?", a: "That is how we treat our scholars", wrong: ["Zayd was ill", "He was paid to", "Zayd was blind"], why: "This is how we do with our scholars and our elders." },
+        { q: "Ibn Abbas called Zayd one of those firm in knowledge.", tf: true, source: siyar(2, 437, "Zayd ibn Thabit", "Ibn Abbas: the Companions of Muhammad ﷺ who memorized knew that Zayd ibn Thabit was one of those firmly grounded in knowledge. Abu Salamah: Ibn Abbas went up to Zayd ibn Thabit and took hold of his stirrup. Zayd said: step aside, O cousin of the Messenger of Allah ﷺ. He said: this is how we do with our scholars and our elders.", "أن زيد بن ثابت من الراسخين في العلم"), why: "Zayd ibn Thabit was one of those firmly grounded in knowledge." }
+      ]
+    },
+    {
+      slug: "has-it-happened",
+      title: "\"Has it happened?\"",
+      line: "Zayd only gave rulings on things that had really happened.",
+      facts: ["Asked about a matter, he said: has it happened?", "If yes, he answered with what he knew", "If not: leave it until it happens"],
+      source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "فإن قالوا: نعم، حدث فيه بالذي يعلم، وإن قالوا: لم يكن، قال: فذروه حتى يكون"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Zayd ibn Thabit first ask when given a question?", a: "Has this happened?", wrong: ["Who sent you?", "Can you pay?", "Are you from Makkah?"], why: "When asked about a matter he would say: has this happened?" },
+        { q: "What did Zayd say if the matter had not happened?", a: "Leave it until it happens", wrong: ["Write it down for later", "Go ask Umar", "Come back tomorrow"], why: "If they said it has not happened, he said: leave it until it happens." },
+        { q: "If the matter had happened, what did Zayd do?", a: "He answered with what he knew", wrong: ["He stayed silent", "He sent them away", "He asked for a fee"], why: "If they said yes, he spoke about it with what he knew." }
+      ]
+    },
+    {
+      slug: "sons-of-sirin",
+      title: "The seven sons of Sirin",
+      line: "Zayd told the sons of Sirin's mothers apart without a mistake.",
+      facts: ["Seven sons of Sirin were brought to him", "He grouped them by their mothers", "Ibn Sirin: he made no mistake"],
+      source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "فقال زيد: هؤلاء لأم، وهذان لأم، وهذان لأم"),
+      difficulty: 5,
+      questions: [
+        { q: "How many sons of Sirin were brought to Zayd ibn Thabit?", a: "Seven", wrong: ["Two", "Four", "Ten"], source: siyar(2, 438, "Zayd ibn Thabit", "Az-Zuhri: when Zayd ibn Thabit was asked about a matter he would say: has this happened? If they said yes, he spoke about it with what he knew; if they said it has not happened, he said: leave it until it happens. Ibn Sirin: we seven sons of Sirin were brought to Zayd, and he said: these are from one mother, these two from one mother, and these two from one mother.", "ونحن ولد سيرين سبعة"), why: "We sons of Sirin were seven." },
+        { q: "How did Zayd ibn Thabit group the sons of Sirin?", a: "By their mothers", wrong: ["By their ages", "By their height", "By their names"], why: "These are from one mother, these two from one mother, and these two from one mother." },
+        { q: "Did Zayd ibn Thabit make a mistake about the sons of Sirin?", a: "No, he was right", wrong: ["Yes, about all", "Yes, about two", "He would not guess"], source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "أخطأ، وكان محمد ومعبد ويحيى لأم"), why: "Ibn Sirin: he made no mistake." }
+      ]
+    },
+    {
+      slug: "cheerful-at-home",
+      title: "Cheerful at home",
+      line: "Zayd was the most cheerful at home and serious with people.",
+      facts: ["Thabit ibn Ubayd described him", "He had shyness before people and Allah", "He turned aside when late for Jumu'ah"],
+      source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "كان زيد بن ثابت من أفكه الناس في أهله، وأزمته عند القوم"),
+      difficulty: 4,
+      questions: [
+        { q: "How was Zayd ibn Thabit with his family?", a: "Among the most cheerful of people", wrong: ["Very harsh", "Always silent", "Never at home"], why: "Zayd was among the most cheerful of people with his family." },
+        { q: "How was Zayd ibn Thabit with other people?", a: "Very serious", wrong: ["Always joking", "Rude", "Shy to speak"], why: "And the most serious when with others." },
+        { q: "Why did Zayd go into a house when people were leaving Jumu'ah?", a: "Shyness before people and Allah", wrong: ["He was tired", "It began to rain", "He forgot something"], source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "إنه من لا يستحيي من الناس لا يستحيي من الله"), why: "Whoever is not shy before people is not shy before Allah." }
+      ]
+    },
+    {
+      slug: "scholar-of-the-ummah",
+      title: "Much knowledge was buried",
+      line: "When Zayd died: the scholar of the Ummah has died.",
+      facts: ["Abu Hurayrah called him the scholar of the Ummah", "He hoped Ibn Abbas would follow him", "Ibn Abbas: this is how scholars go"],
+      source: siyar(2, 439, "Zayd ibn Thabit", "Ibn Sirin: he made no mistake. Thabit ibn Ubayd: Zayd ibn Thabit was among the most cheerful of people with his family, and the most serious with others. Ibn Sirin: Zayd went out for Jumu'ah and met people coming back, so he went into a house; asked about it, he said: whoever is not shy before people is not shy before Allah. When Zayd died, Abu Hurayrah said: the scholar of the Ummah has died, and perhaps Allah will make Ibn Abbas a successor to him.", "مات حبر الأمة، ولعل الله أن يجعل في ابن عباس منه خلفا"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu Hurayrah say when Zayd ibn Thabit died?", a: "The scholar of the Ummah has died", wrong: ["The poet has died", "The general has died", "The trader has died"], why: "Abu Hurayrah said: the scholar of the Ummah has died." },
+        { q: "Whom did Abu Hurayrah hope would follow Zayd in knowledge?", a: "Ibn Abbas", wrong: ["Ibn az-Zubayr", "Marwan", "Abu Sa'id"], why: "Perhaps Allah will make Ibn Abbas a successor to him." },
+        { q: "What did Ibn Abbas say when Zayd ibn Thabit died?", a: "Much knowledge was buried today", wrong: ["Now I am the leader", "Let us leave Madinah", "Nothing at all"], source: siyar(2, 440, "Zayd ibn Thabit", "Ammar ibn Abi Ammar: when Zayd died we sat with Ibn Abbas in the shade, and he said: this is how the scholars go; much knowledge was buried today.", "هكذا ذهاب العلماء، دفن اليوم علم كثير"), why: "This is how the scholars go; much knowledge was buried today." },
+        { q: "Ibn Abbas said: this is how the scholars go.", tf: true, source: siyar(2, 440, "Zayd ibn Thabit", "Ammar ibn Abi Ammar: when Zayd died we sat with Ibn Abbas in the shade, and he said: this is how the scholars go; much knowledge was buried today.", "هكذا ذهاب العلماء، دفن اليوم علم كثير"), why: "This is how the scholars go; much knowledge was buried today." }
       ]
     }
   ]
@@ -2327,6 +3600,59 @@ const HUDHAYFAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The keeper of the secret",
+      line: "Hudhayfah ibn al-Yaman al-Absi was the keeper of the secret.",
+      facts: ["He was one of the noble Companions", "His kunya was Abu Abdullah", "He was an ally of the Ansar"],
+      source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "من نجباء أصحاب محمد"),
+      difficulty: 2,
+      questions: [
+        { q: "What title does adh-Dhahabi give Hudhayfah?", a: "The keeper of the secret", wrong: ["The sword of Allah", "The scribe of the revelation", "The trustworthy one of this Ummah"], source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "وهو صاحب السر"), why: "Adh-Dhahabi: he is the keeper of the secret." },
+        { q: "What was Hudhayfah's kunya?", a: "Abu Abdullah", wrong: ["Abu Hafs", "Abu Turab", "Abu Hurairah"], source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "أبو عبد الله، حليف الأنصار، من أعيان المهاجرين"), why: "Abu Abdullah, an ally of the Ansar." },
+        { q: "What was al-Yaman's real name?", a: "Husl ibn Jabir", wrong: ["Khalid ibn Zayd", "Sa'd ibn Malik", "Uwaymir ibn Zayd"], source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "واسم اليمان: حسل - ويقال: حسيل - ابن جابر العبسي"), why: "Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi." },
+        { q: "Adh-Dhahabi counts Hudhayfah among the leading Muhajirun.", tf: true, source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "أبو عبد الله، حليف الأنصار، من أعيان المهاجرين"), why: "An ally of the Ansar, one of the leading Muhajirun." }
+      ]
+    },
+    {
+      slug: "why-al-yaman",
+      title: "Why his father was called al-Yaman",
+      line: "His father fled to Madinah and allied with the Ansar.",
+      facts: ["His father had shed blood among his people", "He allied with Banu Abd al-Ashhal", "The Ansar were called the Yamaniyyah"],
+      source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "فسماه قومه اليمان؛ لحلفه لليمانية، وهم الأنصار"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Hudhayfah's father flee to Madinah?", a: "He had shed blood among his people", wrong: ["He was looking for trade", "He was sent by Quraysh", "A famine hit his land"], source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "وكان والده حسل قد أصاب دما في قومه، فهرب إلى المدينة"), why: "His father Husl had shed blood among his people, so he fled to Madinah." },
+        { q: "Which clan of Madinah did Hudhayfah's father ally with?", a: "Banu Abd al-Ashhal", wrong: ["Banu an-Najjar", "Banu Salimah", "Banu Qaynuqa"], source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "فهرب إلى المدينة، وحالف بني عبد الأشهل"), why: "He fled to Madinah and allied with Banu Abd al-Ashhal." },
+        { q: "Why did his people call him al-Yaman?", a: "He allied with the Yamaniyyah, the Ansar", wrong: ["He was born in Yemen", "He traded with Yemen", "He was a king of Yemen"], why: "They called him al-Yaman because he allied with the Yamaniyyah, the Ansar." }
+      ]
+    },
+    {
+      slug: "brother-of-ammar",
+      title: "Brother of Ammar",
+      line: "The Prophet ﷺ made Hudhayfah and Ammar brothers.",
+      facts: ["Al-Waqidi reports the brotherhood", "Ibn Ishaq says the same", "His brother Safwan was also at Uhud"],
+      source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "آخى رسول الله -صلى الله عليه وسلم- بين حذيفة وعمار"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did the Prophet ﷺ make Hudhayfah's brother?", a: "Ammar ibn Yasir", wrong: ["Salman al-Farisi", "Abu Ayyub", "Mus'ab ibn Umayr"], why: "The Messenger of Allah ﷺ made Hudhayfah and Ammar brothers." },
+        { q: "Which other scholar agreed with al-Waqidi on this brotherhood?", a: "Ibn Ishaq", wrong: ["Ibn Sirin", "Ikrimah", "Al-Asma'i"], source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "وكذا قال ابن إسحاق"), why: "Ibn Ishaq said the same." },
+        { q: "Which brother of Hudhayfah was at Uhud?", a: "Safwan ibn al-Yaman", wrong: ["Sa'd ibn al-Yaman", "Zayd ibn al-Yaman", "Amr ibn al-Yaman"], source: siyar(2, 369, "Hudhayfah ibn al-Yaman", "Silah ibn Zufar, from Hudhayfah: buy me a shroud. They brought a fine robe costing three hundred, and he said: no, buy me two white garments. Ibn Sa'd: Hudhayfah died in al-Mada'in after Uthman, and he left children. His brother Safwan ibn al-Yaman was at Uhud too.", "وقد شهد أخوه صفوان بن اليمان أحدا"), why: "His brother Safwan ibn al-Yaman was at Uhud too." }
+      ]
+    },
+    {
+      slug: "abu-jahl-on-the-road",
+      title: "Abu Jahl on the road",
+      line: "Abu Jahl stopped Hudhayfah and his father on the road.",
+      facts: ["Abu Jahl asked: where are you going?", "He said: you have come to help Muhammad", "They told the Messenger of Allah ﷺ"],
+      source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "قال: ما جئتم إلا لتمدوا محمدا"),
+      difficulty: 3,
+      questions: [
+        { q: "Who met Hudhayfah and his father on the road?", a: "Abu Jahl", wrong: ["Abu Lahab", "Umayyah ibn Khalaf", "Utbah ibn Rabi'ah"], source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "وأبوه، فلقيهم أبو جهل، قال: إلى أين؟"), why: "Abu Jahl met them and said: where to?" },
+        { q: "What did Abu Jahl accuse them of?", a: "Coming to help Muhammad", wrong: ["Stealing camels", "Spying on Makkah", "Running from debts"], why: "He said: you have only come to help Muhammad." },
+        { q: "After the promise, whom did they go to and tell?", a: "The Messenger of Allah ﷺ", wrong: ["Abu Sufyan", "Their tribe in Yemen", "No one at all"], source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "فأتيا رسول الله، فأخبراه"), why: "They came to the Messenger of Allah ﷺ and told him." }
+      ]
+    },
+    {
       slug: "kept-his-word",
       title: "Keeping a promise",
       line: "Hudhayfah missed Badr because of a promise.",
@@ -2337,6 +3663,20 @@ const HUDHAYFAH: DeepUnit = {
         { q: "Why did Hudhayfah miss Badr?", a: "He had made a promise", wrong: ["He was sick", "He was asleep", "He was in Yemen"], why: "Quraysh took a promise that they would not fight." },
         { q: "What did the Prophet ﷺ tell them to do?", a: "Keep the promise", wrong: ["Break the promise", "Hide", "Fight anyway"], why: "We will fulfil the covenant made with them." },
         { q: "Muslims keep their promises, even to enemies.", tf: true, why: "The Prophet ﷺ kept the promise made to Quraysh." }
+      ]
+    },
+    {
+      slug: "my-father",
+      title: "My father! My father!",
+      line: "At Uhud, Hudhayfah gave his father's blood money as charity.",
+      facts: ["Fighters hid in armour and covered their faces", "Hudhayfah shouted: my father, my father!", "He gave the blood money to them as charity"],
+      source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "فتصدق حذيفة عليهم بديته"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did the Muslims not know al-Yaman at Uhud?", a: "Fighters hid in armour and covered faces", wrong: ["It was too dark", "He came from behind", "He wore Quraysh's colors"], source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "لأن الجيش يختفون في لأمة الحرب، ويسترون وجوههم"), why: "The army hid inside their armour and covered their faces." },
+        { q: "What did Hudhayfah keep shouting at Uhud?", a: "My father! My father!", wrong: ["Allahu akbar!", "Run, O people!", "Help me, O Ansar!"], source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "بقي حذيفة يصيح: أبي! أبي! يا قوم!"), why: "Hudhayfah kept shouting: my father! my father! O people!" },
+        { q: "What did Hudhayfah do with his father's blood money?", a: "He gave it to them as charity", wrong: ["He kept it for his family", "He spent it on horses", "He refused to talk about it"], why: "Hudhayfah gave his blood money to them as charity." },
+        { q: "Hudhayfah and his father were both at Uhud.", tf: true, source: siyar(2, 362, "Hudhayfah ibn al-Yaman", "His father Husl had shed blood among his people, so he fled to Madinah and became an ally of Banu Abd al-Ashhal. His people called him al-Yaman because he allied himself with the Yamaniyyah, the Ansar. He and his son Hudhayfah were at Uhud, and the father was martyred that day, killed by mistake by some Companions who did not know him, since fighters hid inside armour and covered their faces. When they rushed at al-Yaman, Hudhayfah kept shouting: my father, my father! He was killed by mistake, and Hudhayfah gave his blood money to them as charity. Al-Waqidi: the Messenger of Allah ﷺ made Hudhayfah and Ammar brothers; Ibn Ishaq said the same.", "شهد هو وابنه حذيفة أحدا، فاستشهد يومئذ"), why: "He and his son Hudhayfah were at Uhud, and the father was martyred." }
       ]
     },
     {
@@ -2353,6 +3693,46 @@ const HUDHAYFAH: DeepUnit = {
       ]
     },
     {
+      slug: "his-mother",
+      title: "His mother's question",
+      line: "His mother asked when he last saw the Prophet ﷺ.",
+      facts: ["His mother scolded him for staying away", "He prayed Maghrib and Isha with him ﷺ", "He ﷺ said: may Allah forgive you and your mother"],
+      source: hadith("tirmidhi", "3781", "Hudhayfah", "Sahih (Al-Albani)", "My mother asked when I had last been with the Prophet ﷺ, and scolded me. I said: let me go and pray Maghrib with him, and ask him to seek forgiveness for you and me. He ﷺ heard my voice and said: is this Hudhayfah? What do you need, may Allah forgive you and your mother.", "and ask him to seek forgiveness for you and I"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Hudhayfah's mother scold him?", a: "He had not seen the Prophet ﷺ for a while", wrong: ["He came home late", "He lost his money", "He missed a meal"], why: "He told her he had not seen the Prophet ﷺ since some time, so she rebuked him." },
+        { q: "Which prayer did Hudhayfah go to pray with him ﷺ?", a: "Maghrib", wrong: ["Fajr", "Dhuhr", "Asr"], why: "Let me go to the Prophet ﷺ so I may pray Maghrib with him." },
+        { q: "What did he ﷺ pray for, for Hudhayfah?", a: "Forgiveness for him and his mother", wrong: ["Wealth for him", "A long life", "Victory in battle"], why: "May Allah forgive you and your mother." },
+        { q: "Hudhayfah wanted the Prophet ﷺ to ask forgiveness for his mother too.", tf: true, why: "And ask him to seek forgiveness for you and me." }
+      ]
+    },
+    {
+      slug: "fifteen-hundred",
+      title: "Write down the Muslims",
+      line: "He ﷺ had the Muslims counted: one thousand five hundred.",
+      facts: ["He ﷺ said: write down who says he is Muslim", "They counted one thousand five hundred", "They wondered if they should still fear"],
+      source: hadith("bukhari", "3060", "Hudhayfah", "Sahih", "The Prophet ﷺ said: list for me those who have said they are Muslims. We listed one thousand five hundred men, and we wondered: should we fear when we are one thousand five hundred?", "So, we listed one thousand and five hundred men"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose names did the Prophet ﷺ ask to be written?", a: "All who said they were Muslim", wrong: ["Only the rich", "Only the Ansar", "Only the scholars"], source: siyar(2, 367, "Hudhayfah ibn al-Yaman", "Abu Wa'il, from Hudhayfah: the Messenger of Allah ﷺ said: write down for me everyone who has said they are Muslim. So we wrote down one thousand five hundred for him.", "اكتبوا لي من تلفظ بالإسلام من الناس"), why: "Write down for me everyone who has said they are Muslim." },
+        { q: "How many did they write down?", a: "1,500", wrong: ["300", "700", "10,000"], source: siyar(2, 367, "Hudhayfah ibn al-Yaman", "Abu Wa'il, from Hudhayfah: the Messenger of Allah ﷺ said: write down for me everyone who has said they are Muslim. So we wrote down one thousand five hundred for him.", "فكتبنا له: ألفا وخمس مائة"), why: "We wrote down one thousand five hundred for him." },
+        { q: "What did they wonder after the count?", a: "Should we fear when we are 1,500?", wrong: ["Who will lead us?", "Where shall we live?", "When is Ramadan?"], why: "Should we be afraid, though we are one thousand five hundred?" }
+      ]
+    },
+    {
+      slug: "the-izar",
+      title: "Where the izar goes",
+      line: "The Prophet ﷺ held Hudhayfah's calf to show where the izar goes.",
+      facts: ["He ﷺ took hold of the muscle of his calf", "He said: the izar goes here, or lower", "It has no right below the ankles"],
+      source: siyar(2, 365, "Hudhayfah ibn al-Yaman", "The Prophet ﷺ took hold of the muscle of my calf and said: the izar goes here; if you refuse, then lower; if you refuse, then the izar has no right below the ankles. Hudhayfah said: by Allah, I am the most knowing of people about every trial that will be between me and the Hour. People used to ask the Messenger of Allah ﷺ about good, and I used to ask him about evil, for fear it would reach me. The Messenger of Allah ﷺ stood among us and told us what would be until the Hour; whoever kept it kept it, and whoever forgot it forgot it.", "الائتزار ها هنا، فإن أبيت فأسفل"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ hold to show Hudhayfah?", a: "The muscle of his calf", wrong: ["His hand", "His shoulder", "His turban"], source: hadith("tirmidhi", "1783", "Hudhayfah", "Sahih (Al-Albani)", "The Messenger of Allah ﷺ took hold of the calf of my shin and said: this is the place of the izar; if you must, lower; the izar has no right on the ankles.", "This is the place of the Izar"), why: "He took hold of the calf and said: this is the place of the izar." },
+        { q: "Where does the izar have no right to be?", a: "Below the ankles", wrong: ["Below the knees", "Above the calf", "On the shoulders"], source: siyar(2, 365, "Hudhayfah ibn al-Yaman", "The Prophet ﷺ took hold of the muscle of my calf and said: the izar goes here; if you refuse, then lower; if you refuse, then the izar has no right below the ankles. Hudhayfah said: by Allah, I am the most knowing of people about every trial that will be between me and the Hour. People used to ask the Messenger of Allah ﷺ about good, and I used to ask him about evil, for fear it would reach me. The Messenger of Allah ﷺ stood among us and told us what would be until the Hour; whoever kept it kept it, and whoever forgot it forgot it.", "فلا حق للإزار فيما أسفل من الكعبين"), why: "The izar has no right below the ankles." },
+        { q: "The izar could be a little lower than the calf.", tf: true, why: "The izar goes here; if you refuse, then lower." }
+      ]
+    },
+    {
       slug: "night-mission",
       title: "The cold night mission",
       line: "On a freezing night, Hudhayfah went to spy on the enemy.",
@@ -2366,6 +3746,34 @@ const HUDHAYFAH: DeepUnit = {
       ]
     },
     {
+      slug: "the-secret",
+      title: "The names no one else knew",
+      line: "The Prophet ﷺ told Hudhayfah the names of the hypocrites.",
+      facts: ["He ﷺ told him the names in secret", "Umar asked: am I one of them?", "He said: no, and I vouch for no one after you"],
+      source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "قد أسر إلى حذيفة أسماء المنافقين"),
+      difficulty: 4,
+      questions: [
+        { q: "What did the Prophet ﷺ tell Hudhayfah in secret?", a: "The names of the hypocrites", wrong: ["The day of the Hour", "Where treasure was buried", "The next caliph's name"], why: "The Prophet ﷺ told Hudhayfah in secret the names of the hypocrites." },
+        { q: "Who pressed Hudhayfah: am I one of the hypocrites?", a: "Umar", wrong: ["Uthman", "Abu Musa", "Mu'adh"], source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "وقد ناشده عمر: أأنا من المنافقين؟"), why: "Umar pressed him: am I one of the hypocrites?" },
+        { q: "How did Hudhayfah answer Umar?", a: "No, and I vouch for no one after you", wrong: ["I cannot say", "Ask the Prophet ﷺ", "Yes, sadly"], source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "فقال: لا، ولا أزكي أحدا بعدك"), why: "He said: no, and I will not vouch for anyone after you." },
+        { q: "Hudhayfah also learned from him ﷺ the trials to come in the Ummah.", tf: true, source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "وضبط عنه الفتن الكائنة في الأمة"), why: "He learned from him the trials that would come in the Ummah." }
+      ]
+    },
+    {
+      slug: "what-is-hypocrisy",
+      title: "What is hypocrisy?",
+      line: "Hypocrisy: you speak of Islam and do not act on it.",
+      facts: ["Ali said: he knew the hypocrites", "He asked about the hardest matters", "A man asked him: what is hypocrisy?"],
+      source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "أن تتكلم بالإسلام، ولا تعمل به"),
+      difficulty: 4,
+      questions: [
+        { q: "How did Hudhayfah define hypocrisy?", a: "Speaking of Islam and not acting on it", wrong: ["Praying too long", "Living far from Madinah", "Asking many questions"], why: "That you speak of Islam and do not act on it." },
+        { q: "Who said Hudhayfah knew the hypocrites?", a: "Ali", wrong: ["Abu Bakr", "Khalid", "Anas"], source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "علم المنافقين، وسأل عن المعضلات"), why: "Ali was asked about Hudhayfah and said: he knew the hypocrites." },
+        { q: "What did Ali say Hudhayfah asked about?", a: "The hardest matters", wrong: ["Prices in the market", "Old poems", "Family trees"], source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "علم المنافقين، وسأل عن المعضلات"), why: "He asked about the hardest matters; ask him and you will find him knowing." },
+        { q: "Saying the right words is enough, even without acting on them.", tf: false, why: "Hudhayfah called that hypocrisy: speaking of Islam without acting on it." }
+      ]
+    },
+    {
       slug: "asked-about-evil",
       title: "Asking about evil",
       line: "Hudhayfah asked about evil so it would not catch him.",
@@ -2376,6 +3784,47 @@ const HUDHAYFAH: DeepUnit = {
         { q: "Why did Hudhayfah ask about evil?", a: "So it would not catch him", wrong: ["To do it", "To scare people", "For fun"], why: "For fear that it might overtake me." },
         { q: "What did the Prophet ﷺ tell him to stick to?", a: "The Muslims and their leader", wrong: ["The richest man", "His own tribe only", "Living alone always"], why: "Adhere to the group of Muslims and their chief." },
         { q: "Knowing about dangers helps you stay safe.", tf: true, why: "Hudhayfah asked so that evil would not overtake him." }
+      ]
+    },
+    {
+      slug: "till-the-hour",
+      title: "Everything until the Hour",
+      line: "He ﷺ told them what would happen until the Hour.",
+      facts: ["Some remembered it and some forgot", "Later Hudhayfah saw events and recognized them", "Like a man recognizes someone long away"],
+      source: hadith("bukhari", "6604", "Hudhayfah", "Sahih", "The Prophet ﷺ once spoke to us and left out nothing that would happen until the Hour. Some of us kept it and some forgot it. Later I would see something happen that I had forgotten, and recognize it as a man recognizes someone who was away and then returns.", "Some of us stored that our minds and some forgot it"),
+      difficulty: 4,
+      questions: [
+        { q: "In his talk, how far ahead did the Prophet ﷺ speak?", a: "Until the Hour", wrong: ["Until the next Ramadan", "Until Khaybar", "Until the end of that year"], why: "He mentioned everything that would happen till the Hour." },
+        { q: "What did the listeners do with that talk?", a: "Some kept it and some forgot", wrong: ["All wrote it down", "All forgot it", "No one heard it"], why: "Some of us stored it in our minds and some forgot it." },
+        { q: "How did Hudhayfah recognize events when they came?", a: "Like a man seeing someone who was away", wrong: ["Like reading a book", "Like a dream", "He never did"], why: "As a man recognizes another who was absent and then sees him." },
+        { q: "Hudhayfah said he was the most knowing of people about trials until the Hour.", tf: true, source: siyar(2, 365, "Hudhayfah ibn al-Yaman", "The Prophet ﷺ took hold of the muscle of my calf and said: the izar goes here; if you refuse, then lower; if you refuse, then the izar has no right below the ankles. Hudhayfah said: by Allah, I am the most knowing of people about every trial that will be between me and the Hour. People used to ask the Messenger of Allah ﷺ about good, and I used to ask him about evil, for fear it would reach me. The Messenger of Allah ﷺ stood among us and told us what would be until the Hour; whoever kept it kept it, and whoever forgot it forgot it.", "والله إني لأعلم الناس بكل فتنة هي كائنة فيما بيني وبين الساعة"), why: "By Allah, I am the most knowing of people about every trial until the Hour." }
+      ]
+    },
+    {
+      slug: "not-in-a-year",
+      title: "Not in a year, nor in years",
+      line: "Adh-Dhahabi: he ﷺ spoke slowly and named the greatest events.",
+      facts: ["He ﷺ spoke slowly and explained", "Perhaps he said what fills a booklet", "Not everything could be told in years"],
+      source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "لما تهيأ أن يقوله في سنة، بل ولا في أعوام"),
+      difficulty: 5,
+      questions: [
+        { q: "How did adh-Dhahabi say the Prophet ﷺ spoke?", a: "Slowly, explaining his words", wrong: ["Very fast", "Only in poems", "In a whisper"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "قد كان -صلى الله عليه وسلم- يرتل كلامه، ويفسره"), why: "He ﷺ spoke slowly and explained his words." },
+        { q: "What did he ﷺ mention in that one sitting, says adh-Dhahabi?", a: "The greatest events", wrong: ["Every small event", "Only the prices", "Only names of kings"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "فذكر أكبر الكوائن"), why: "He mentioned the greatest of the events to come." },
+        { q: "Could all events be told in a year, says adh-Dhahabi?", a: "No, not even in years", wrong: ["Yes, in a day", "Yes, in a month", "Yes, in a year"], why: "It could not be said in a year, or even in years." }
+      ]
+    },
+    {
+      slug: "fire-and-water",
+      title: "The Dajjal's fire and water",
+      line: "Hudhayfah told how the Dajjal's fire is really cool water.",
+      facts: ["Uqbah asked Hudhayfah to tell what he heard", "The Dajjal will bring fire and water", "What looks like fire is cool water"],
+      source: hadith("bukhari", "3450", "Hudhayfah", "Sahih", "Uqbah ibn Amr asked Hudhayfah to tell what he heard from the Messenger of Allah ﷺ. He said: when the Dajjal appears he will have fire and water. What people think is cold water will be burning fire, and whoever meets it should go into what looks like fire, for it is fresh cold water.", "When Al-Dajjal appears, he will have fire and water along with him"),
+      difficulty: 4,
+      questions: [
+        { q: "Who asked Hudhayfah to tell what he heard?", a: "Uqbah ibn Amr", wrong: ["Umar", "Abu Hurairah", "Anas"], why: "Uqbah ibn Amr said to Hudhayfah: won't you tell us what you heard?" },
+        { q: "What two things will the Dajjal bring?", a: "Fire and water", wrong: ["Gold and silver", "Bread and dates", "Swords and shields"], why: "He will have fire and water along with him." },
+        { q: "Which one should a believer go into?", a: "What looks like fire", wrong: ["What looks like water", "Neither of them", "Both of them"], why: "Fall into what looks like fire, for it is fresh cold water." },
+        { q: "What looks like cold water with the Dajjal is really safe.", tf: false, why: "What people think is cold water will be fire that burns." }
       ]
     },
     {
@@ -2403,6 +3852,88 @@ const HUDHAYFAH: DeepUnit = {
         { q: "Who was the closed door?", a: "Umar himself", wrong: ["Abu Bakr", "Hudhayfah", "A city gate"], why: "Hudhayfah said the door was Umar." },
         { q: "Would the door be opened or broken?", a: "Broken", wrong: ["Opened", "Locked forever", "Painted"], why: "It will be broken, and never closed again." }
       ]
+    },
+    {
+      slug: "governor-of-madain",
+      title: "Governor of al-Mada'in",
+      line: "Umar sent Hudhayfah to govern al-Mada'in.",
+      facts: ["Umar wrote: listen to him and obey him", "He rode out on a saddled donkey", "He asked only for food and straw"],
+      source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "اسمعوا له، وأطيعوا، وأعطوه ما سألكم"),
+      difficulty: 4,
+      questions: [
+        { q: "Which city did Hudhayfah govern for Umar?", a: "Al-Mada'in", wrong: ["Basra", "Damascus", "Makkah"], source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "ولي حذيفة إمرة المدائن لعمر"), why: "Hudhayfah governed al-Mada'in for Umar." },
+        { q: "What did Umar's letter tell the people of al-Mada'in?", a: "Listen to him, obey, give what he asks", wrong: ["Pay him double tax", "Build him a palace", "Send him to war"], why: "Listen to him, obey him, and give him what he asks of you." },
+        { q: "What was in Hudhayfah's hand when he arrived?", a: "A loaf and a bone of meat", wrong: ["A sword", "A bag of gold", "A scroll of poems"], source: siyar(2, 363, "Hudhayfah ibn al-Yaman", "Abu Jahl met Hudhayfah and his father and said: where are you going? They said: we have something to do. He said: you have only come to help Muhammad. So they took a promise from them, and they came to the Messenger of Allah ﷺ and told him. Ali was asked about Hudhayfah and said: he knew the hypocrites, and he asked about the hardest matters; if you ask him, you will find him knowing them. A man asked Hudhayfah: what is hypocrisy? He said: that you speak of Islam and do not act on it. Ibn Sirin: Umar wrote in Hudhayfah's letter of appointment over al-Mada'in: listen to him, obey him, and give him what he asks of you. He left Umar on a saddled donkey with his food beneath him, and when he arrived the local chiefs met him with a loaf of bread and a bone of meat in his hand.", "وبيده رغيف، وعرق من لحم"), why: "The chiefs met him with a loaf of bread and a bone of meat in his hand." },
+        { q: "What did he ask from the people of al-Mada'in?", a: "Food for him and straw for his donkey", wrong: ["A palace", "Gold and silk", "A hundred servants"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "طعاما آكله، وعلف حماري هذا"), why: "Food for me to eat, and straw for this donkey of mine." }
+      ]
+    },
+    {
+      slug: "you-are-my-brother",
+      title: "You are my brother",
+      line: "Umar waited on the road and hugged Hudhayfah on his return.",
+      facts: ["Umar wrote to him: come back", "He came back as he had left", "Umar hugged him: you are my brother"],
+      source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "فالتزمه، وقال: أنت أخي، وأنا أخوك"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Umar hug Hudhayfah on the road?", a: "He came back as he had left", wrong: ["He brought back gold", "He won a battle", "He had been ill"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "فلما رآه على الحال التي خرج عليها"), why: "Umar saw him in the same state he had left in." },
+        { q: "What did Umar say as he hugged Hudhayfah?", a: "You are my brother and I am yours", wrong: ["You are dismissed", "Where is the money?", "Go back at once"], why: "You are my brother and I am your brother." },
+        { q: "Ikrimah: riding with both legs on one side is how whom rode?", a: "The prophets", wrong: ["The kings", "The merchants", "The poets"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "هو ركوب الأنبياء، يسدل رجليه من جانب"), why: "Ikrimah: it is how the prophets rode, legs down one side." }
+      ]
+    },
+    {
+      slug: "every-friday",
+      title: "Every Friday to Kufa",
+      line: "Hudhayfah came from al-Mada'in to Kufa every Friday.",
+      facts: ["He came every Friday to Kufa", "He had a fine, swift mule", "Dinawar was conquered at his hands"],
+      source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "كان حذيفة يجيء كل جمعة من المدائن إلى الكوفة"),
+      difficulty: 3,
+      questions: [
+        { q: "How often did Hudhayfah come from al-Mada'in to Kufa?", a: "Every Friday", wrong: ["Once a year", "Every Ramadan", "Never"], why: "Hudhayfah came every Friday from al-Mada'in to Kufa." },
+        { q: "How could he travel so far each week?", a: "He had a fine mule", wrong: ["He had a ship", "He ran on foot", "He rode an elephant"], source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "قال: كانت له بغلة فارهة"), why: "Abu Ishaq: he had a fine mule." },
+        { q: "Which city was conquered by force at Hudhayfah's hands?", a: "Dinawar", wrong: ["Damascus", "Jerusalem", "Alexandria"], source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "وعلى يده فتح الدينور"), why: "Dinawar was conquered by force at his hands." }
+      ]
+    },
+    {
+      slug: "his-last-night",
+      title: "His last night",
+      line: "Before dawn, Hudhayfah sought refuge from a morning to the Fire.",
+      facts: ["He said it three times before dawn", "He asked for two white garments", "He refused a robe costing three hundred"],
+      source: siyar(2, 368, "Hudhayfah ibn al-Yaman", "Al-Hasan: when death came to Hudhayfah he said: a beloved has come at a time of need; may whoever regrets not succeed. Abu Mas'ud al-Ansari was asked what Hudhayfah said at his death. He said: before dawn, he said three times: I seek refuge with Allah from a morning that leads to the Fire. Then he said: buy me two white garments, for they will not stay on me long before I am given better than them, or they are stripped from me badly.", "أعوذ بالله من صباح إلى النار"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Hudhayfah say three times before his last dawn?", a: "I seek refuge from a morning to the Fire", wrong: ["Bring me my sword", "Call my sons", "Read me poetry"], why: "He said three times: I seek refuge with Allah from a morning that leads to the Fire." },
+        { q: "What did Hudhayfah ask to be bought for his shroud?", a: "Two white garments", wrong: ["A silk robe", "A green cloak", "A costly robe"], source: siyar(2, 368, "Hudhayfah ibn al-Yaman", "Al-Hasan: when death came to Hudhayfah he said: a beloved has come at a time of need; may whoever regrets not succeed. Abu Mas'ud al-Ansari was asked what Hudhayfah said at his death. He said: before dawn, he said three times: I seek refuge with Allah from a morning that leads to the Fire. Then he said: buy me two white garments, for they will not stay on me long before I am given better than them, or they are stripped from me badly.", "اشتروا لي ثوبين أبيضين"), why: "Buy me two white garments." },
+        { q: "How much did the robe he refused cost?", a: "Three hundred", wrong: ["Thirty", "Three thousand", "Ten"], source: siyar(2, 369, "Hudhayfah ibn al-Yaman", "Silah ibn Zufar, from Hudhayfah: buy me a shroud. They brought a fine robe costing three hundred, and he said: no, buy me two white garments. Ibn Sa'd: Hudhayfah died in al-Mada'in after Uthman, and he left children. His brother Safwan ibn al-Yaman was at Uhud too.", "فجاؤوا بحلة ثمنها ثلاث مائة"), why: "They brought a robe costing three hundred, and he said no." },
+        { q: "Who told what Hudhayfah said at his death?", a: "Abu Mas'ud al-Ansari", wrong: ["Ibn Abbas", "Abu Hurairah", "Ibn Umar"], source: siyar(2, 368, "Hudhayfah ibn al-Yaman", "Al-Hasan: when death came to Hudhayfah he said: a beloved has come at a time of need; may whoever regrets not succeed. Abu Mas'ud al-Ansari was asked what Hudhayfah said at his death. He said: before dawn, he said three times: I seek refuge with Allah from a morning that leads to the Fire. Then he said: buy me two white garments, for they will not stay on me long before I am given better than them, or they are stripped from me badly.", "قلت لأبي مسعود الأنصاري: ماذا قال حذيفة عند موته؟"), why: "An-Nazzal asked Abu Mas'ud al-Ansari what Hudhayfah said at his death." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Forty nights after Uthman",
+      line: "Hudhayfah died in al-Mada'in in 36 AH, an old man.",
+      facts: ["He died in al-Mada'in in the year 36", "He died forty nights after Uthman", "He left children behind"],
+      source: siyar(2, 366, "Hudhayfah ibn al-Yaman", "Adh-Dhahabi: he ﷺ spoke slowly and explained; perhaps in that sitting he said what would fill a booklet, mentioning the greatest events; had he mentioned most of what would happen, it could not be said in a year, or even in years. Hudhayfah died in al-Mada'in in the year 36, having grown old. Ibn Sirin: Umar sent Hudhayfah over al-Mada'in, and he read his letter to them. They said: ask for whatever you wish. He said: food for me to eat, and straw for this donkey of mine, as long as I am among you. Then Umar wrote to him to come back. When Umar heard he was coming, he waited for him on the road; when he saw him in the same state he had left in, he came to him, hugged him and said: you are my brother and I am your brother. Ikrimah said riding with both legs on one side is how the prophets rode. Abu Ishaq: Hudhayfah came every Friday from al-Mada'in to Kufa; he had a fine mule.", "مات حذيفة: بالمدائن، سنة ست وثلاثين، وقد شاخ"),
+      difficulty: 3,
+      questions: [
+        { q: "In which city did Hudhayfah die?", a: "Al-Mada'in", wrong: ["Madinah", "Kufa", "Makkah"], why: "Hudhayfah died in al-Mada'in in the year 36." },
+        { q: "How long after Uthman did Hudhayfah die?", a: "Forty nights", wrong: ["Forty years", "Four days", "Ten years"], source: siyar(2, 364, "Hudhayfah ibn al-Yaman", "Hudhayfah governed al-Mada'in for Umar, and stayed there until after Uthman was killed; he died forty nights after Uthman. Hudhayfah said: nothing kept me from Badr except that my father and I went out and the disbelievers of Quraysh caught us, and they took a promise from us to go to Madinah and not fight with him. The Prophet ﷺ said: we will keep their promise and ask Allah for help against them. The Prophet ﷺ had told Hudhayfah in secret the names of the hypocrites, and he learned from him the trials to come in the Ummah. Umar pressed him: am I one of the hypocrites? He said: no, and I will not vouch for anyone after you. It was Hudhayfah whom the Messenger of Allah ﷺ sent on the night of the Confederates to bring news of the enemy, and Dinawar was conquered by force at his hands. His virtues are many.", "وتوفي بعد عثمان بأربعين ليلة"), why: "He died forty nights after Uthman." },
+        { q: "In which year after the Hijrah did Hudhayfah die?", a: "36", wrong: ["11", "23", "60"], why: "He died in al-Mada'in in the year thirty-six." },
+        { q: "Hudhayfah left children after him.", tf: true, source: siyar(2, 369, "Hudhayfah ibn al-Yaman", "Silah ibn Zufar, from Hudhayfah: buy me a shroud. They brought a fine robe costing three hundred, and he said: no, buy me two white garments. Ibn Sa'd: Hudhayfah died in al-Mada'in after Uthman, and he left children. His brother Safwan ibn al-Yaman was at Uhud too.", "قال ابن سعد: مات حذيفة بالمدائن، بعد عثمان"), why: "Ibn Sa'd: he died in al-Mada'in after Uthman, and he left children." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "Twelve in both Sahihs",
+      line: "Many great students narrated Hudhayfah's hadith.",
+      facts: ["Abu Wa'il and Zirr narrated from him", "Twelve hadith are in both Sahihs", "Seventeen are in Muslim alone"],
+      source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "اثنا عشر حديثا، وفي البخاري: ثمانية، وفي مسلم: سبعة عشر حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Hudhayfah's hadith are in both al-Bukhari and Muslim?", a: "12", wrong: ["2", "40", "100"], why: "In the two Sahihs he has twelve hadith together." },
+        { q: "How many of Hudhayfah's hadith are in Muslim alone?", a: "17", wrong: ["7", "8", "70"], why: "Seventeen in Muslim alone." },
+        { q: "How many of Hudhayfah's hadith are in al-Bukhari alone?", a: "8", wrong: ["17", "3", "30"], why: "Eight in al-Bukhari alone." },
+        { q: "Which of these narrated from Hudhayfah?", a: "Abu Wa'il", wrong: ["Al-Asma'i", "Al-Waqidi", "Ibn Ishaq"], source: siyar(2, 361, "Hudhayfah ibn al-Yaman", "Hudhayfah ibn al-Yaman ibn Jabir al-Absi: one of the noble Companions of Muhammad ﷺ, and he is the keeper of the secret. Al-Yaman's name was Husl, or Husayl, ibn Jabir al-Absi al-Yamani. Hudhayfah's kunya was Abu Abdullah; he was an ally of the Ansar and one of the leading Muhajirun. Abu Wa'il, Zirr ibn Hubaysh, Zayd ibn Wahb, Rib'i ibn Hirash, Abu Idris al-Khawlani and many others narrated from him. In the two Sahihs he has twelve hadith together, eight in al-Bukhari alone and seventeen in Muslim alone.", "حدث عنه: أبو وائل؛ وزر بن حبيش"), why: "Abu Wa'il, Zirr ibn Hubaysh and many others narrated from him." }
+      ]
     }
   ]
 };
@@ -2417,6 +3948,62 @@ const ZAYD_HARITHAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "abu-usamah",
+      title: "Abu Usamah of Kalb",
+      line: "Zayd ibn Harithah of the tribe of Kalb was called Abu Usamah.",
+      facts: ["His grandfather was Sharahil", "Adh-Dhahabi calls him the leader and the martyr", "Allah named no other Companion in the Quran"],
+      source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "أبو أسامة الكلبي، ثم المحمدي"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Zayd ibn Harithah's kunya?", a: "Abu Usamah", wrong: ["Abu Hafs", "Abu Ayyub", "Abu Talhah"], why: "Adh-Dhahabi calls him Abu Usamah al-Kalbi." },
+        { q: "Which tribe was Zayd ibn Harithah from?", a: "Kalb", wrong: ["Quraysh", "Tamim", "Aws"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "زيد بن حارثة الكلبي"), why: "Adh-Dhahabi calls him Zayd ibn Harithah al-Kalbi." },
+        { q: "Who was Zayd ibn Harithah's grandfather?", a: "Sharahil", wrong: ["Abd al-Muttalib", "Hashim", "Nawfal"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "ابن شراحيل - أو شرحبيل - بن كعب"), why: "Ibn Sharahil, or Shurahbil, ibn Ka'b." },
+        { q: "Zayd is the only Companion Allah names in the Quran.", tf: true, source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "ولم يسم الله -تعالى- في كتابه صحابيا باسمه إلا زيد بن حارثة"), why: "Adh-Dhahabi: Allah named no Companion in His Book except Zayd." }
+      ]
+    },
+    {
+      slug: "the-beloved",
+      title: "The beloved, and his father",
+      line: "Zayd was the Prophet's ﷺ beloved, and his beloved's father.",
+      facts: ["His son Usamah was also called the beloved", "He was the master of the freed men", "He was the first freed man to accept Islam"],
+      source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "وحب رسول الله -صلى الله عليه وسلم- وأبو حبه"),
+      difficulty: 1,
+      questions: [
+        { q: "What does adh-Dhahabi call Zayd and his son?", a: "The beloved and the father of the beloved", wrong: ["The poet and his son", "The trader and his son", "The judge and his son"], why: "The beloved of the Messenger of Allah ﷺ and the father of his beloved." },
+        { q: "Who was the beloved son of Zayd?", a: "Usamah", wrong: ["Ali", "Anas", "Abdullah ibn Umar"], why: "Zayd was the father of the beloved, Usamah." },
+        { q: "What does adh-Dhahabi call Zayd among the freed men?", a: "Their master", wrong: ["The last of them", "The youngest of them", "The richest of them"], source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "سيد الموالي، وأسبقهم إلى الإسلام"), why: "The master of the freed men and the first of them to Islam." },
+        { q: "Zayd was the first of the freed men to accept Islam.", tf: true, source: siyar(1, 220, "Zayd ibn Harithah", "Adh-Dhahabi begins the life of Zayd ibn Harithah ibn Sharahil al-Kalbi, Abu Usamah: the leader, the martyr, the one named in Surah Al-Ahzab; the master of the freed men and the first of them to Islam; the beloved of the Messenger of Allah ﷺ and the father of his beloved, and he ﷺ loved only what was good. Allah did not name any Companion in His Book except Zayd ibn Harithah.", "سيد الموالي، وأسبقهم إلى الإسلام"), why: "Adh-Dhahabi: the first of them to Islam." }
+      ]
+    },
+    {
+      slug: "taken-as-a-boy",
+      title: "Taken from his family",
+      line: "Horsemen took young Zayd; Khadijah gave him to the Prophet ﷺ.",
+      facts: ["His mother was from Tayy and died young", "His brother Jabalah tells the story", "Zayd came into the hands of Khadijah"],
+      source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "فجاءت خيل من تهامة، فأخذت زيدا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who took young Zayd from his family, says Jabalah?", a: "Horsemen from Tihamah", wrong: ["Romans", "Persians", "His uncles"], why: "Horsemen from Tihamah came and took Zayd." },
+        { q: "Into whose hands did Zayd come?", a: "Khadijah", wrong: ["Abu Lahab", "Abu Sufyan", "Abu Jahl"], source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "فوقع إلى خديجة، فوهبته لرسول الله"), why: "He came to Khadijah, and she gave him to the Messenger of Allah ﷺ." },
+        { q: "To whom did Khadijah give Zayd?", a: "The Messenger of Allah ﷺ", wrong: ["Her father", "Abu Bakr", "Waraqah"], why: "She gave him to the Messenger of Allah ﷺ." },
+        { q: "Which tribe was Zayd's mother from?", a: "Tayy", wrong: ["Quraysh", "Thaqif", "Khazraj"], source: siyar(1, 223, "Zayd ibn Harithah", "Jabalah ibn Harithah, Zayd's brother, said: our mother was from Tayy and she died, and we stayed with our grandfather. Then horsemen from Tihamah took Zayd, and he came into the hands of Khadijah, and she gave him to the Messenger of Allah ﷺ.", "إن أمنا كانت من طيئ"), why: "Jabalah: our mother was from Tayy." }
+      ]
+    },
+    {
+      slug: "i-will-not-choose-anyone",
+      title: "\"I will not choose anyone over you\"",
+      line: "Zayd's brother came to take him home; Zayd chose the Prophet ﷺ.",
+      facts: ["The Prophet ﷺ let Zayd decide", "Zayd swore he would choose no one over him", "Jabalah said: my brother's view was better than mine"],
+      source: hadith("tirmidhi", "3815", "Jabalah ibn Harithah", "Hasan", "Jabalah said: I came to the Messenger of Allah ﷺ and said: send my brother Zayd with me. He said: here he is; if he goes with you, I will not stop him. Zayd said: O Messenger of Allah, by Allah, I will not choose anyone over you.", "by Allah, I will not choose anyone over you"),
+      difficulty: 2,
+      questions: [
+        { q: "Who came to take Zayd home?", a: "His brother Jabalah", wrong: ["His son Usamah", "Abu Lahab", "Khadijah's father"], why: "Jabalah ibn Harithah, Zayd's brother, came and asked." },
+        { q: "What did the Prophet ﷺ say when Jabalah asked for Zayd?", a: "If he goes, I will not stop him", wrong: ["He may never go", "Pay me first", "Come back next year"], why: "Here he is; if he goes with you, I will not stop him." },
+        { q: "What did Zayd answer?", a: "I will not choose anyone over you", wrong: ["I will go with my brother", "Let me think a year", "I will go and come back"], why: "By Allah, I will not choose anyone over you." },
+        { q: "Jabalah came to see that Zayd's choice was the better one.", tf: true, why: "I considered the view of my brother better than my own." }
+      ]
+    },
+    {
       slug: "zayd-ibn-muhammad",
       title: "Called by his father's name",
       line: "People called him Zayd ibn Muhammad, until an ayah came.",
@@ -2428,6 +4015,19 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "What did people call Zayd at first?", a: "Zayd ibn Muhammad", wrong: ["Zayd ibn Umar", "Zayd ibn Thabit", "Zayd al-Yamani"], why: "They called him Zayd ibn Muhammad." },
         { q: "What did the ayah tell people to do?", a: "Call them by their fathers' names", wrong: ["Give them new names", "Never use names", "Call them by tribes only"], why: "Call them by the names of their fathers." },
         { q: "Who was Zayd's real father?", a: "Harithah", wrong: ["Muhammad ﷺ", "Abu Talib", "Thabit"], why: "He is Zayd ibn Harithah." }
+      ]
+    },
+    {
+      slug: "like-salim",
+      title: "An adopted son",
+      line: "Zayd was the Prophet's ﷺ adopted son, until the ayah came.",
+      facts: ["Abu Hudhayfah adopted Salim the same way", "Then Allah said: call them by their fathers", "Each went back to his own father's name"],
+      source: hadith("nasai", "3224", "Aishah", "Sahih", "Aishah and Umm Salamah said: Abu Hudhayfah adopted Salim as the Messenger of Allah ﷺ had adopted Zayd ibn Harithah. When Allah revealed about Zayd: call them by their fathers, each of them went back to being called after his father.", "as the Messenger of Allah had adopted Zaid bin Harithah"),
+      difficulty: 2,
+      questions: [
+        { q: "Who adopted Salim, as the Prophet ﷺ had adopted Zayd?", a: "Abu Hudhayfah", wrong: ["Abu Bakr", "Abu Talib", "Abu Sufyan"], why: "Abu Hudhayfah adopted Salim as the Messenger of Allah ﷺ had adopted Zayd." },
+        { q: "After the ayah, by whose name was each adopted son called?", a: "His own father's", wrong: ["The one who adopted him", "His tribe's chief", "His mother's"], why: "Each of them went back to being called after his father." },
+        { q: "What if a man's father was not known, says an-Nasa'i's report?", a: "He was named after his former masters", wrong: ["He had no name", "He took the caliph's name", "He was called son of Adam"], why: "If his father was unknown, he was named after his former masters." }
       ]
     },
     {
@@ -2445,16 +4045,29 @@ const ZAYD_HARITHAH: DeepUnit = {
       ]
     },
     {
-      slug: "same-feet",
-      title: "Father and son",
-      line: "A man saw Zayd's and Usamah's feet and knew they were family.",
-      facts: ["Zayd and his son Usamah were asleep under a cover.", "An expert in family looks saw only their feet.", "He said they were father and son, and the Prophet ﷺ was pleased."],
-      source: hadith("bukhari", "3731", "Aishah", "Sahih", "Usamah ibn Zayd and Zayd ibn Harithah were lying asleep. A man skilled in family likeness said: these feet are from one another. The Prophet ﷺ was pleased and told Aishah about it.", "These feet (of Usama and his father) are of persons belonging to the same lineage"),
+      slug: "at-badr",
+      title: "A man of Badr",
+      line: "Ibn Ishaq and others list Zayd among those at Badr.",
+      facts: ["Zayd fought beside the Prophet ﷺ", "He made the hijrah to Madinah", "He later led many raids"],
+      source: siyar(1, 225, "Zayd ibn Harithah", "He ﷺ said: here he is; if he goes, I will not stop him. Zayd said: no, by Allah, I will never choose anyone over you. Jabalah said: I saw that my brother's view was better than mine. Ibn Ishaq and others list Zayd among those at Badr. Salamah ibn al-Akwa said: I went out with the Messenger of Allah ﷺ, and I went out with Zayd ibn Harithah, whom he made our leader.", "فيمن شهد بدرا"),
+      difficulty: 2,
+      questions: [
+        { q: "Who lists Zayd among the people of Badr, with others?", a: "Ibn Ishaq", wrong: ["Ka'b al-Ahbar", "Ibn Khaldun", "Al-Mas'udi"], why: "Ibn Ishaq and others name him among those at Badr." },
+        { q: "Zayd ibn Harithah was at Badr.", tf: true, why: "He is listed among those who were at Badr." },
+        { q: "Which battle is Zayd listed in by Ibn Ishaq?", a: "Badr", wrong: ["Al-Qadisiyyah", "Yarmuk", "Nahawand"], why: "Ibn Ishaq lists him among those who were at Badr." }
+      ]
+    },
+    {
+      slug: "he-made-him-our-leader",
+      title: "Our leader",
+      line: "Salamah ibn al-Akwa fought under Zayd, whom he ﷺ made leader.",
+      facts: ["The Prophet ﷺ often made Zayd leader", "Salamah fought with both of them", "Zayd led raids in the Prophet's ﷺ lifetime"],
+      source: hadith("bukhari", "4272", "Salamah ibn al-Akwa", "Sahih", "Salamah said: I fought along with the Prophet ﷺ, and I also fought along with Ibn Harithah when the Prophet ﷺ made him our leader.", "I also fought along with Ibn Haritha when the Prophet made him our commander"),
       difficulty: 3,
       questions: [
-        { q: "Who was Zayd's son?", a: "Usamah", wrong: ["Anas", "Jabir", "Ka'b"], why: "Usamah ibn Zayd was his son." },
-        { q: "What did the man look at?", a: "Their feet", wrong: ["Their faces", "Their clothes", "Their camels"], why: "These feet are of persons of the same lineage." },
-        { q: "The Prophet ﷺ was happy with what he said.", tf: true, why: "The Prophet ﷺ was pleased and told Aishah." }
+        { q: "Who said: I fought with Ibn Harithah when he ﷺ made him our leader?", a: "Salamah ibn al-Akwa", wrong: ["Abu Jahl", "Abu Sufyan", "Ka'b al-Ahbar"], why: "Salamah ibn al-Akwa said it." },
+        { q: "Who made Zayd the leader over Salamah's group?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "Khalid", "Zayd's tribe"], why: "When the Prophet ﷺ made him our commander." },
+        { q: "Salamah fought both with the Prophet ﷺ and under Zayd.", tf: true, why: "I fought with the Prophet ﷺ, and with Ibn Harithah as our commander." }
       ]
     },
     {
@@ -2468,6 +4081,33 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "What did the Prophet ﷺ call Zayd?", a: "Our brother", wrong: ["A stranger", "Our guest", "Our enemy"], why: "You are our brother and our freed slave." },
         { q: "Whose daughter did they all want to care for?", a: "Hamzah's", wrong: ["Abu Jahl's", "Umar's", "Uthman's"], why: "They each asked to care for Hamzah's daughter." },
         { q: "Zayd was harshly sent away.", tf: false, why: "He was told: you are our brother." }
+      ]
+    },
+    {
+      slug: "same-feet",
+      title: "Father and son",
+      line: "A man saw Zayd's and Usamah's feet and knew they were family.",
+      facts: ["Zayd and his son Usamah were asleep under a cover.", "An expert in family looks saw only their feet.", "He said they were father and son, and the Prophet ﷺ was pleased."],
+      source: hadith("bukhari", "3731", "Aishah", "Sahih", "Usamah ibn Zayd and Zayd ibn Harithah were lying asleep. A man skilled in family likeness said: these feet are from one another. The Prophet ﷺ was pleased and told Aishah about it.", "These feet (of Usama and his father) are of persons belonging to the same lineage"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was Zayd's son?", a: "Usamah", wrong: ["Anas", "Jabir", "Ka'b"], why: "Usamah ibn Zayd was his son." },
+        { q: "What did the man look at?", a: "Their feet", wrong: ["Their faces", "Their clothes", "Their camels"], why: "These feet are of persons of the same lineage." },
+        { q: "The Prophet ﷺ was happy with what he said.", tf: true, why: "The Prophet ﷺ was pleased and told Aishah." }
+      ]
+    },
+    {
+      slug: "fit-to-lead",
+      title: "Most fit to lead",
+      line: "He ﷺ said of Zayd: he was most fit to lead.",
+      facts: ["He ﷺ said it on the minbar", "Some had objected to Zayd leading", "He ﷺ said: he was dearest to me"],
+      source: hadith("muslim", "2426b", "Abdullah ibn Umar", "Sahih", "The Messenger of Allah ﷺ said on the minbar: you object to Usamah's command as you objected before to his father's. By Allah, he was most fit for it, and by Allah, he was dearest to me among people.", "By Allah, he was most competent for it and, by Allah, he was dearest to me amongst people"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the Prophet ﷺ say about Zayd's command?", a: "He was most fit for it", wrong: ["He was too young", "He was a stranger", "He should step down"], why: "By Allah, he was most competent for it." },
+        { q: "Where did the Prophet ﷺ say this, in Muslim's report?", a: "On the minbar", wrong: ["On a camel", "In the market", "At Badr"], why: "Salim's report: he said it on the pulpit." },
+        { q: "Some people had objected to Zayd's command before.", tf: true, why: "You object as you objected before to the command of his father." },
+        { q: "How dear was Zayd to the Prophet ﷺ, in this report?", a: "Dearest to him among people", wrong: ["Not close at all", "Only a servant", "A stranger to him"], why: "By Allah, he was dearest to me among people." }
       ]
     },
     {
@@ -2495,6 +4135,19 @@ const ZAYD_HARITHAH: DeepUnit = {
         { q: "Who took the flag after the three martyrs?", a: "Khalid, a Sword of Allah", wrong: ["Usamah", "Abu Musa", "Hudhayfah"], why: "A Sword amongst the Swords of Allah took it." },
         { q: "The Prophet ﷺ wept for them.", tf: true, why: "The Prophet's ﷺ eyes were shedding tears." }
       ]
+    },
+    {
+      slug: "in-paradise",
+      title: "Waiting in Paradise",
+      line: "In Paradise he ﷺ saw a maiden who said: I am Zayd's.",
+      facts: ["He ﷺ entered Paradise and was met by her", "He asked: whose are you?", "Adh-Dhahabi calls its chain hasan"],
+      source: siyar(1, 230, "Zayd ibn Harithah", "Buraydah: the Messenger of Allah ﷺ said: I entered Paradise and a young woman met me. I said: whose are you? She said: I am for Zayd ibn Harithah. Adh-Dhahabi: its chain is hasan.", "قالت: أنا لزيد بن حارثة"),
+      difficulty: 3,
+      questions: [
+        { q: "Who met the Prophet ﷺ when he entered Paradise, in Buraydah's report?", a: "A young woman", wrong: ["An old man", "A lion", "A king"], why: "A young woman met me." },
+        { q: "Whom did the young woman say she was for?", a: "Zayd ibn Harithah", wrong: ["Abu Lahab", "Abu Sufyan", "The Negus"], why: "She said: I am for Zayd ibn Harithah." },
+        { q: "How does adh-Dhahabi grade the chain of this report?", a: "Hasan", wrong: ["Fabricated", "Very weak", "Unknown"], why: "Adh-Dhahabi: its chain is hasan." }
+      ]
     }
   ]
 };
@@ -2509,6 +4162,34 @@ const USAMAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The great leader",
+      line: "Usamah was the Prophet's ﷺ beloved, son of his freed man.",
+      facts: ["His father was Zayd ibn Harithah", "His kunya was Abu Zayd", "Adh-Dhahabi calls him the great leader"],
+      source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "حب رسول الله -صلى الله عليه وسلم- ومولاه، وابن مولاه"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Usamah ibn Zayd's kunya?", a: "Abu Zayd", wrong: ["Abu Hurairah", "Abu Dharr", "Abu Bakr"], why: "Adh-Dhahabi: Abu Zayd, and it is also said Abu Muhammad." },
+        { q: "Who was Usamah's father?", a: "Zayd ibn Harithah", wrong: ["Zayd ibn Thabit", "Zayd ibn Arqam", "Zayd ibn al-Khattab"], source: siyar(2, 496, "Usamah ibn Zayd", "Adh-Dhahabi begins the life of Usamah ibn Zayd ibn Harithah ibn Sharahil, the freed man, the great leader.", "أسامة بن زيد بن حارثة بن شراحيل"), why: "Usamah ibn Zayd ibn Harithah ibn Sharahil." },
+        { q: "What does adh-Dhahabi call Usamah?", a: "The great leader", wrong: ["The great poet", "The great trader", "The great judge"], source: siyar(2, 496, "Usamah ibn Zayd", "Adh-Dhahabi begins the life of Usamah ibn Zayd ibn Harithah ibn Sharahil, the freed man, the great leader.", "المولى، الأمير الكبير"), why: "The freed man, the great leader." },
+        { q: "Usamah was called the beloved of the Messenger of Allah ﷺ.", tf: true, why: "Adh-Dhahabi: the beloved of the Messenger of Allah ﷺ." }
+      ]
+    },
+    {
+      slug: "son-of-umm-ayman",
+      title: "Son of Umm Ayman",
+      line: "Usamah's mother was Umm Ayman, who had cared for the Prophet ﷺ.",
+      facts: ["The Prophet ﷺ raised Usamah", "He loved him greatly", "Usamah was quick and brave"],
+      source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "وهو ابن حاضنة النبي -صلى الله عليه وسلم-: أم أيمن"),
+      difficulty: 1,
+      questions: [
+        { q: "Who was Usamah's mother?", a: "Umm Ayman", wrong: ["Umm Salamah", "Umm Sulaym", "Umm Habibah"], why: "He was the son of the Prophet's ﷺ nurse, Umm Ayman." },
+        { q: "Who raised Usamah, says adh-Dhahabi?", a: "The Prophet ﷺ", wrong: ["Abu Bakr", "Abu Talib", "Umar"], source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "رباه النبي -صلى الله عليه وسلم- وأحبه كثيرا"), why: "The Prophet ﷺ raised him and loved him greatly." },
+        { q: "How much older was Usamah than al-Hasan?", a: "More than ten years", wrong: ["One year", "Forty years", "He was younger"], source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "هو كان أكبر من الحسن بأزيد من عشر سنين"), why: "Adh-Dhahabi: more than ten years older than al-Hasan." },
+        { q: "Adh-Dhahabi describes Usamah as brave.", tf: true, source: siyar(2, 498, "Usamah ibn Zayd", "He was more than ten years older than al-Hasan; very dark, light of spirit, quick and brave. The Prophet ﷺ raised him and loved him greatly. He was the son of the Prophet's ﷺ nurse, Umm Ayman, and his father was fair, so the Prophet ﷺ was glad at the words of Mujazziz: these feet are from one another.", "خفيف الروح، شاطرا، شجاعا"), why: "Light of spirit, quick and brave." }
+      ]
+    },
+    {
       slug: "loved-child",
       title: "A loved child",
       line: "The Prophet ﷺ held Usamah and Al-Hasan and prayed for them.",
@@ -2522,6 +4203,19 @@ const USAMAH: DeepUnit = {
       ]
     },
     {
+      slug: "love-him",
+      title: "\"Love him, for I love him\"",
+      line: "He ﷺ told Aishah of little Usamah: love him, I love him.",
+      facts: ["He ﷺ went to wipe Usamah's nose", "Aishah said: let me do it", "He ﷺ said: O Aishah, love him"],
+      source: hadith("tirmidhi", "3818", "Aishah", "Hasan", "The Prophet ﷺ wanted to wipe Usamah's running nose. Aishah said: leave it to me so that I may do it. He said: O Aishah, love him, for I love him.", "Leave it to me so that I may be the one to do it"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the Prophet ﷺ want to do for little Usamah?", a: "Wipe his nose", wrong: ["Cut his hair", "Buy him clothes", "Teach him to ride"], why: "He wanted to wipe Usamah's running nose." },
+        { q: "What did Aishah offer when he ﷺ went to wipe Usamah's nose?", a: "To do it herself", wrong: ["To call Umm Ayman", "To send him out", "Nothing"], why: "Leave it to me so that I may be the one to do it." },
+        { q: "What did the Prophet ﷺ tell Aishah about Usamah?", a: "Love him, for I love him", wrong: ["Leave him alone", "Send him home", "Teach him to read"], why: "O Aishah, love him, for I love him." }
+      ]
+    },
+    {
       slug: "to-allah-belongs",
       title: "What Allah takes",
       line: "Usamah heard the Prophet ﷺ teach patience at a child's death.",
@@ -2532,6 +4226,20 @@ const USAMAH: DeepUnit = {
         { q: "What did the Prophet ﷺ say belongs to Allah?", a: "What He takes and what He gives", wrong: ["Only gold", "Only the sky", "Only the Kaaba"], why: "Whatever Allah takes and gives is for Him." },
         { q: "What did he tell his daughter to be?", a: "Patient", wrong: ["Angry", "Silent forever", "Afraid"], why: "She should be patient and hope for reward." },
         { q: "Crying with tears from sadness is allowed.", tf: true, why: "The Prophet's ﷺ own eyes shed tears." }
+      ]
+    },
+    {
+      slug: "the-makhzumi-woman",
+      title: "Only Usamah dared",
+      line: "Quraysh said: only Usamah, his ﷺ beloved, dares speak to him.",
+      facts: ["A woman of Banu Makhzum had stolen", "Quraysh wanted someone to plead for her", "He ﷺ said: the law of Allah is the same for all"],
+      source: hadith("bukhari", "3475", "Aishah", "Sahih", "Quraysh were worried about the woman of Banu Makhzum who had stolen. They said: no one dares to speak for her except Usamah ibn Zayd, the beloved of the Messenger of Allah ﷺ. When Usamah spoke, he ﷺ said: do you intercede in one of Allah's set punishments?", "No one dare to do so except Usama bin Zaid the beloved one to Allah"),
+      difficulty: 2,
+      questions: [
+        { q: "Whom did Quraysh send to plead for the Makhzumi woman?", a: "Usamah", wrong: ["Abu Sufyan", "Khalid", "Abbas"], why: "No one dares except Usamah ibn Zayd, the beloved." },
+        { q: "Why did Quraysh think Usamah could speak to the Prophet ﷺ?", a: "He was his beloved", wrong: ["He was his uncle", "He was a judge", "He was rich"], why: "Usamah ibn Zayd, the beloved of the Messenger of Allah ﷺ." },
+        { q: "What did the Prophet ﷺ ask Usamah?", a: "Do you intercede in Allah's set punishments?", wrong: ["Why are you late?", "Who sent you?", "Did you pray?"], why: "Do you intercede in one of Allah's set punishments?" },
+        { q: "He ﷺ said nations before were ruined by favoring the noble.", tf: true, why: "If a noble stole they forgave him, and if a poor man stole they punished him." }
       ]
     },
     {
@@ -2574,6 +4282,32 @@ const USAMAH: DeepUnit = {
       ]
     },
     {
+      slug: "eighteen",
+      title: "A leader at eighteen",
+      line: "Usamah was eighteen when the Prophet ﷺ made him a commander.",
+      facts: ["The army was going to Sham", "Umar and the senior Companions were in it", "Some objected because he was young"],
+      source: siyar(2, 500, "Usamah ibn Zayd", "Adh-Dhahabi: when the Prophet ﷺ put Usamah in command of that army, he was eighteen years old.", "كان عمره ثماني عشرة سنة"),
+      difficulty: 2,
+      questions: [
+        { q: "How old was Usamah when he was made commander?", a: "Eighteen", wrong: ["Thirty", "Fifty", "Ten"], why: "Adh-Dhahabi: he was eighteen years old." },
+        { q: "Who was in the army Usamah led, says adh-Dhahabi?", a: "Umar and the senior Companions", wrong: ["Only young boys", "Only the Ansar", "No one from Makkah"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "وفي الجيش عمر والكبار"), why: "In the army were Umar and the senior Companions." },
+        { q: "Where was Usamah's army sent to raid?", a: "Sham", wrong: ["Yemen", "Persia", "Abyssinia"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "استعمله النبي -صلى الله عليه وسلم- على جيش لغزو الشام"), why: "He made him leader of an army to raid Sham." }
+      ]
+    },
+    {
+      slug: "a-silent-dua",
+      title: "A dua without words",
+      line: "In his last illness he ﷺ raised his hands over Usamah.",
+      facts: ["Usamah came back into Madinah", "The Prophet ﷺ could not speak", "He placed his hands on Usamah, then raised them"],
+      source: hadith("tirmidhi", "3817", "Usamah ibn Zayd", "Hasan", "Usamah said: when the Messenger of Allah ﷺ became very ill, I came in to him and he could not speak. He began placing his hands on me and raising them, so I knew he was making dua for me.", "so I knew he was supplicating for me"),
+      difficulty: 3,
+      questions: [
+        { q: "What did the ill Prophet ﷺ do with his hands over Usamah?", a: "Placed them on him, then raised them", wrong: ["Waved him away", "Pointed to the door", "Wrote a letter"], why: "He began to place his hands on me and raise them." },
+        { q: "What did Usamah understand from it?", a: "He was making dua for him", wrong: ["He wanted water", "He was angry", "He wanted him to leave"], why: "So I knew he was supplicating for me." },
+        { q: "The Prophet ﷺ could not speak at that time.", tf: true, why: "He was unable to speak because of weakness." }
+      ]
+    },
+    {
       slug: "most-beloved",
       title: "The army to Sham",
       line: "Usamah led the army to Sham, loved by the Prophet ﷺ.",
@@ -2584,6 +4318,84 @@ const USAMAH: DeepUnit = {
         { q: "Where was Usamah's army going?", a: "Sham", wrong: ["Yemen", "Persia", "Egypt"], why: "The troops were sent to Syria, called Sham." },
         { q: "What did the Prophet ﷺ say about Usamah?", a: "He is most beloved to me", wrong: ["He is too young", "Send someone else", "He must stay home"], why: "He is the most beloved of all people to me." },
         { q: "Being young stopped Usamah from leading.", tf: false, why: "The Prophet ﷺ made him commander." }
+      ]
+    },
+    {
+      slug: "abu-bakr-sends-the-army",
+      title: "Abu Bakr sends the army",
+      line: "After he ﷺ passed away, Abu Bakr hurried to send Usamah's army.",
+      facts: ["The army had not left when he ﷺ died", "Abu Bakr would not hold it back", "They raided Ubna near al-Balqa"],
+      source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "فبادر الصديق ببعثهم، فأغاروا على أبنى"),
+      difficulty: 3,
+      questions: [
+        { q: "Who sent Usamah's army after the Prophet ﷺ passed away?", a: "Abu Bakr", wrong: ["Umar", "Ali", "Khalid"], why: "As-Siddiq hurried to send them." },
+        { q: "Where did Usamah's army raid?", a: "Ubna, near al-Balqa", wrong: ["Khaybar", "Ta'if", "Hunayn"], why: "They raided Ubna, in the area of al-Balqa." },
+        { q: "Usamah's army had left before the Prophet ﷺ passed away.", tf: false, why: "It had not set out when he ﷺ passed away." }
+      ]
+    },
+    {
+      slug: "peace-on-you-o-leader",
+      title: "\"Peace be on you, O leader\"",
+      line: "Umar always greeted Usamah: peace be on you, O leader.",
+      facts: ["Umar had been in Usamah's army", "He said: you were my leader when he ﷺ died", "It is reported from more than one way"],
+      source: siyar(2, 501, "Usamah ibn Zayd", "Aishah said: the Messenger of Allah ﷺ wanted to wipe Usamah's nose, and I said: let me do it. He said: O Aishah, love him, for I love him. And from more than one way, from Umar: he never met Usamah without saying: peace be on you, O leader, and the mercy of Allah; the Messenger of Allah ﷺ passed away while you were my leader.", "السلام عليك أيها الأمير ورحمة الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Umar greet Usamah every time?", a: "Peace be on you, O leader", wrong: ["Peace be on you, O boy", "Welcome, servant", "Hello, son of Zayd"], why: "He never met him without saying: peace be on you, O leader." },
+        { q: "Why did Umar call Usamah: O leader?", a: "Usamah was his leader when he ﷺ died", wrong: ["Usamah was caliph", "Usamah was older", "Usamah was his teacher"], source: siyar(2, 501, "Usamah ibn Zayd", "Aishah said: the Messenger of Allah ﷺ wanted to wipe Usamah's nose, and I said: let me do it. He said: O Aishah, love him, for I love him. And from more than one way, from Umar: he never met Usamah without saying: peace be on you, O leader, and the mercy of Allah; the Messenger of Allah ﷺ passed away while you were my leader.", "وأنت علي أمير"), why: "The Messenger of Allah ﷺ passed away while you were my leader." },
+        { q: "Umar greeted Usamah this way only once.", tf: false, why: "He never met him without saying it." }
+      ]
+    },
+    {
+      slug: "monday-and-thursday",
+      title: "Monday and Thursday",
+      line: "Usamah asked why he ﷺ fasted Monday and Thursday.",
+      facts: ["He ﷺ said: deeds are shown to Allah on them", "He liked to be fasting when they are shown", "Usamah kept this fast even when old"],
+      source: hadith("nasai", "2358", "Usamah ibn Zayd", "Hasan Sahih", "Usamah said: you fast two days, Monday and Thursday. He ﷺ said: those are two days in which deeds are shown to the Lord of the worlds, and I like my deeds to be shown when I am fasting.", "Those are two days in which deeds are shown to the Lord of the worlds"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two days did Usamah ask about?", a: "Monday and Thursday", wrong: ["Friday and Saturday", "Sunday and Wednesday", "Tuesday and Friday"], why: "I said: Monday and Thursday." },
+        { q: "What happens on Monday and Thursday, he ﷺ told Usamah?", a: "Deeds are shown to Allah", wrong: ["Markets open", "Rain falls", "Armies march"], why: "Deeds are shown to the Lord of the worlds." },
+        { q: "How did he ﷺ like his deeds to be shown?", a: "While he was fasting", wrong: ["While he slept", "While travelling", "While eating"], why: "I like my deeds to be shown when I am fasting." }
+      ]
+    },
+    {
+      slug: "his-son-muhammad",
+      title: "He would have loved him",
+      line: "Ibn Umar said of Usamah's son: he ﷺ would have loved him.",
+      facts: ["Ibn Umar saw a man in the mosque", "He was told: that is Muhammad ibn Usamah", "Ibn Umar lowered his head"],
+      source: hadith("bukhari", "3734", "Abdullah ibn Dinar", "Sahih", "Ibn Umar saw a man in the mosque and was told: he is Muhammad ibn Usamah. Ibn Umar lowered his head and said: if the Messenger of Allah ﷺ had seen him, he would have loved him.", "bowed his head and dug the earth with his hands and then, said"),
+      difficulty: 4,
+      questions: [
+        { q: "Who was the man Ibn Umar saw in the mosque?", a: "Muhammad, Usamah's son", wrong: ["Usamah himself", "Ali's son", "A stranger from Yemen"], why: "He is Muhammad ibn Usamah." },
+        { q: "What did Ibn Umar say about Usamah's son?", a: "The Prophet ﷺ would have loved him", wrong: ["He looks like Umar", "He should leave", "He is a poet"], why: "If the Messenger of Allah ﷺ had seen him, he would have loved him." },
+        { q: "Ibn Umar lowered his head when he heard the man's name.", tf: true, why: "He bowed his head and dug the earth with his hands." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "118 hadith",
+      line: "Usamah has 118 hadith in the Musnad of Baqi.",
+      facts: ["Fifteen are in both al-Bukhari and Muslim", "Abu Hurairah and Ibn Abbas narrated from him", "So did his sons Hasan and Muhammad"],
+      source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "مائة وثمانية عشر حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Usamah's hadith are in the Musnad of Baqi?", a: "118", wrong: ["18", "1,018", "8"], why: "One hundred and eighteen hadith." },
+        { q: "How many of them are in both al-Bukhari and Muslim?", a: "Fifteen", wrong: ["Fifty", "One", "One hundred"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "منها في البخاري ومسلم: خمسة عشر"), why: "Fifteen are in both al-Bukhari and Muslim." },
+        { q: "Which Companions narrated from Usamah?", a: "Abu Hurairah and Ibn Abbas", wrong: ["Abu Jahl and Utbah", "No one", "Only his sons"], source: siyar(2, 497, "Usamah ibn Zayd", "The beloved of the Messenger of Allah ﷺ, his freed man and the son of his freed man. His kunya was Abu Zayd; it is also said Abu Muhammad. The Prophet ﷺ made him leader of an army to raid Sham, with Umar and the senior Companions in it. It had not set out when the Messenger of Allah ﷺ passed away, so Abu Bakr hurried to send them, and they raided Ubna near al-Balqa. Abu Hurairah, Ibn Abbas, Urwah ibn az-Zubayr, Ata and his sons Hasan and Muhammad narrated from him.", "حدث عنه: أبو هريرة، وابن عباس"), why: "Abu Hurairah, Ibn Abbas and others narrated from him." }
+      ]
+    },
+    {
+      slug: "hurry-with-the-beloved",
+      title: "Hurry with the beloved",
+      line: "Ibn Umar at his funeral: hurry with the Prophet's ﷺ beloved.",
+      facts: ["He died at al-Jurf, near Madinah", "It was late in Mu'awiyah's caliphate", "Ibn Umar said: before the sun rises"],
+      source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "عجلوا بحب رسول الله قبل أن تطلع الشمس"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Ibn Umar say at Usamah's funeral?", a: "Hurry with the beloved of the Messenger ﷺ", wrong: ["Wait until night", "Bury him in Sham", "Do not pray over him"], why: "Hurry with the beloved of the Messenger of Allah ﷺ before the sun rises." },
+        { q: "Where did Usamah die, says az-Zuhri?", a: "Al-Jurf", wrong: ["Damascus", "Kufa", "Makkah"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "قال الزهري: مات أسامة بالجرف"), why: "Az-Zuhri: Usamah died at al-Jurf." },
+        { q: "When did Usamah die, says Ibn Sa'd?", a: "Late in the caliphate of Mu'awiyah", wrong: ["In Abu Bakr's time", "In Umar's time", "Before Badr"], source: siyar(2, 507, "Usamah ibn Zayd", "In the Musnad of Baqi he has 118 hadith; 15 are in both al-Bukhari and Muslim, one in al-Bukhari alone and two in Muslim alone. Az-Zuhri: Usamah died at al-Jurf. Al-Maqburi: I was at Usamah's funeral, and Ibn Umar said: hurry with the beloved of the Messenger of Allah ﷺ before the sun rises. Ibn Sa'd: he died late in the caliphate of Mu'awiyah.", "مات في آخر خلافة معاوية"), why: "Ibn Sa'd: he died late in the caliphate of Mu'awiyah." }
       ]
     }
   ]
@@ -3353,6 +5165,34 @@ const ABU_AYYUB: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Khalid ibn Zayd of Banu an-Najjar",
+      line: "Abu Ayyub, Khalid ibn Zayd, hosted the Prophet ﷺ in Madinah.",
+      facts: ["His name was Khalid ibn Zayd ibn Kulayb", "He was of Banu an-Najjar, of the Khazraj", "He was one of the people of Badr"],
+      source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "الخزرجي، النجاري، البدري، السيد الكبير"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abu Ayyub al-Ansari's own name?", a: "Khalid ibn Zayd", wrong: ["Sa'd ibn Mu'adh", "Zayd ibn Thabit", "Ka'b ibn Malik"], source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "اسمه: خالد بن زيد بن كليب بن ثعلبة"), why: "His name: Khalid ibn Zayd ibn Kulayb ibn Tha'labah." },
+        { q: "Which clan of the Ansar was Abu Ayyub from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Sa'idah"], why: "He was al-Khazraji an-Najjari." },
+        { q: "Until when did the Prophet ﷺ stay with Abu Ayyub?", a: "Until Sawdah's room and the mosque were built", wrong: ["For one night only", "Until the Battle of Uhud", "Until the conquest of Makkah"], source: siyar(2, 402, "Abu Ayyub al-Ansari", "Abu Ayyub al-Ansari, Khalid ibn Zayd ibn Kulayb, al-Khazraji an-Najjari, of the people of Badr: the great master whom the Prophet ﷺ chose to stay with among Banu an-Najjar, until the room of Sawdah, Mother of the Believers, was built and the noble mosque was built.", "إلى أن بنيت له حجرة أم المؤمنين سودة، وبنى المسجد الشريف"), why: "Until the room of Sawdah was built and the noble mosque was built." },
+        { q: "Adh-Dhahabi counts Abu Ayyub among the people of Badr.", tf: true, why: "Al-Khazraji, an-Najjari, al-Badri: he was at Badr." }
+      ]
+    },
+    {
+      slug: "the-lot",
+      title: "He won the lot",
+      line: "The Ansar drew lots to host the Prophet ﷺ; Abu Ayyub won.",
+      facts: ["The Ansar all wanted to host him ﷺ", "Abu Ayyub's lot came out", "Food given to the Prophet ﷺ was shared with him"],
+      source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "أقرعت الأنصار: أيهم يؤوي رسول الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How did the Ansar choose who would house the Prophet ﷺ?", a: "They drew lots", wrong: ["They held a race", "They chose the richest", "The oldest was chosen"], why: "The Ansar drew lots over which of them would house the Messenger of Allah ﷺ." },
+        { q: "Who won the lot to house the Prophet ﷺ?", a: "Abu Ayyub", wrong: ["Sa'd ibn Ubadah", "Abu Talhah", "Usayd ibn Hudayr"], source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "فقرعهم أبو أيوب، فكان إذا أهدي لرسول الله"), why: "Abu Ayyub won the lot over them." },
+        { q: "What happened to food gifts given to the Prophet ﷺ?", a: "Some went to Abu Ayyub", wrong: ["They were sold", "They were thrown away", "They went to Makkah"], source: siyar(2, 407, "Abu Ayyub al-Ansari", "Abu Ayyub: the Ansar drew lots over which of them would house the Messenger of Allah ﷺ, and Abu Ayyub won the lot. Whenever food was given to the Messenger of Allah ﷺ, some was given to Abu Ayyub. One day there was a bowl with onion in it, and he did not eat from it, saying: there comes to me what does not come to you.", "فقرعهم أبو أيوب، فكان إذا أهدي لرسول الله"), why: "Whenever food was given to him ﷺ, some was given to Abu Ayyub." },
+        { q: "Why did he ﷺ not eat from the bowl with onion?", a: "What came to him did not come to them", wrong: ["He was fasting", "It was cold", "It was not cooked"], why: "There comes to me what does not come to you." }
+      ]
+    },
+    {
       slug: "the-host",
       title: "The Prophet's ﷺ host",
       line: "In Madinah, the Prophet ﷺ stayed in Abu Ayyub's house.",
@@ -3366,6 +5206,20 @@ const ABU_AYYUB: DeepUnit = {
       ]
     },
     {
+      slug: "the-blanket",
+      title: "Our one blanket",
+      line: "Water spilled upstairs; they soaked it with their only blanket.",
+      facts: ["The Prophet ﷺ was on the lower floor", "Umm Ayyub helped follow the water", "Then the Prophet ﷺ moved upstairs"],
+      source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فقمت أنا وأم أيوب بقطيفة لنا نتتبع الماء"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Ayyub and Umm Ayyub use to soak up the water?", a: "Their own blanket", wrong: ["A bucket", "Sand", "A bowl"], why: "Umm Ayyub and I got up with our blanket, following the water." },
+        { q: "Why did Abu Ayyub worry about the water?", a: "The Prophet ﷺ was below them", wrong: ["It was zamzam water", "It was all they had to drink", "The roof would fall"], source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "يا رسول الله، لا ينبغي أن نكون فوقك، انتقل إلى الغرفة"), why: "It is not right that we are above you; move to the upper room." },
+        { q: "What did the Prophet ﷺ do after Abu Ayyub asked?", a: "He moved to the upper room", wrong: ["He left the house", "He stayed below", "He built a new house"], source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فأمر بمتاعه، فنقل - ومتاعه قليل"), why: "He had his belongings moved, and his belongings were few." },
+        { q: "The Prophet ﷺ had many belongings when he moved.", tf: false, source: siyar(2, 406, "Abu Ayyub al-Ansari", "Abu Ayyub: the Messenger of Allah ﷺ stayed in our lower floor and I was in the upper room. Water spilled in the upper room, so Umm Ayyub and I got up with our one blanket, following the water. I came down and said: O Messenger of Allah, it is not right that we are above you; move to the upper room. He had his belongings moved, and his belongings were few. When you sent the food back, I would look, and where I saw the marks of your fingers I put my hand.", "فأمر بمتاعه، فنقل - ومتاعه قليل"), why: "His belongings were few." }
+      ]
+    },
+    {
       slug: "the-garlic",
       title: "What he did not like",
       line: "Garlic was left uneaten, so Abu Ayyub disliked it too.",
@@ -3376,6 +5230,19 @@ const ABU_AYYUB: DeepUnit = {
         { q: "Why did the Prophet ﷺ not eat the food?", a: "It had garlic", wrong: ["It was cold", "It was too salty", "It was old"], why: "It included garlic." },
         { q: "Is garlic forbidden?", a: "No", wrong: ["Yes", "Only on Fridays", "Only in Ramadan"], why: "He said: no, but I dislike its smell." },
         { q: "What did Abu Ayyub say?", a: "I dislike what you dislike", wrong: ["I will eat it all", "Give it away", "Throw it out"], why: "Then I also do not like what you do not like." }
+      ]
+    },
+    {
+      slug: "brother-of-musab",
+      title: "Brother of Mus'ab",
+      line: "Abu Ayyub was at al-Aqabah and Badr, and at every battle.",
+      facts: ["He was at the second Aqabah", "His brother in Islam was Mus'ab ibn Umayr", "He was present at all the battles"],
+      source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "أن النبي - صلى الله عليه وسلم - آخى بين أبي أيوب، ومصعب بن عمير"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did the Prophet ﷺ make Abu Ayyub's brother?", a: "Mus'ab ibn Umayr", wrong: ["Ammar ibn Yasir", "Bilal", "Salman"], why: "The Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers." },
+        { q: "Which Aqabah pledge was Abu Ayyub at?", a: "The second", wrong: ["The first", "Neither", "Only the third"], source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "وقال ابن إسحاق: شهد العقبة الثانية"), why: "Ibn Ishaq: he was at the second Aqabah." },
+        { q: "How many of the battles was Abu Ayyub present at?", a: "All of them", wrong: ["Only Badr", "Only two", "None"], source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "شهد أبو أيوب المشاهد كلها"), why: "Abu Ayyub was present at all the battles." }
       ]
     },
     {
@@ -3418,6 +5285,48 @@ const ABU_AYYUB: DeepUnit = {
       ]
     },
     {
+      slug: "light-or-heavy",
+      title: "Light or heavy",
+      line: "Abu Ayyub never stayed behind from an expedition but one year.",
+      facts: ["After Badr he went out every time", "He missed one year and regretted it", "He lived by 9:41: go forth, light or heavy"],
+      source: siyar(2, 405, "Abu Ayyub al-Ansari", "He used to say: Allah said: go forth, light or heavy (9:41), and I find myself only light or heavy. Urwah and others count him among the people of Badr. Ibn Ishaq: he was at the second Aqabah, and the Prophet ﷺ made Abu Ayyub and Mus'ab ibn Umayr brothers. Abu Ayyub was present at all the battles.", "لا أجدني إلا خفيفا أو ثقيلا"),
+      difficulty: 4,
+      questions: [
+        { q: "How often did Abu Ayyub stay behind from an expedition after Badr?", a: "Only one year", wrong: ["Every other year", "Often", "Never at all"], source: siyar(2, 404, "Abu Ayyub al-Ansari", "Ibn Abbas, while governor of Basra, honored Abu Ayyub greatly and said: I will repay you for hosting the Prophet ﷺ in your home, and gave him all that was in the house, which came to forty thousand. Abu Ayyub said: bury me under your feet; I heard the Messenger of Allah ﷺ say: whoever dies not associating anything with Allah enters Paradise. Muhammad ibn Sirin: Abu Ayyub was at Badr, and after it never stayed behind from an expedition except one year, when a young man was put over the army; then he regretted it.", "ثم لم يتخلف عن غزاة إلا عاما"), why: "He never stayed behind from an expedition except one year." },
+        { q: "Which ayah did Abu Ayyub live by?", a: "Go forth, light or heavy", wrong: ["Ayat al-Kursi", "The ayah of debt", "Al-Fatihah"], why: "Allah said: go forth, light or heavy (9:41)." },
+        { q: "What did Abu Ayyub say he always found himself?", a: "Light or heavy", wrong: ["Too old", "Too busy", "Too weak"], why: "I find myself only light or heavy." },
+        { q: "Abu Ayyub regretted the year he stayed behind.", tf: true, source: siyar(2, 404, "Abu Ayyub al-Ansari", "Ibn Abbas, while governor of Basra, honored Abu Ayyub greatly and said: I will repay you for hosting the Prophet ﷺ in your home, and gave him all that was in the house, which came to forty thousand. Abu Ayyub said: bury me under your feet; I heard the Messenger of Allah ﷺ say: whoever dies not associating anything with Allah enters Paradise. Muhammad ibn Sirin: Abu Ayyub was at Badr, and after it never stayed behind from an expedition except one year, when a young man was put over the army; then he regretted it.", "ثم لم يتخلف عن غزاة إلا عاما"), why: "He sat back that year, then kept regretting it." }
+      ]
+    },
+    {
+      slug: "the-joker",
+      title: "\"You never leave your joking!\"",
+      line: "At sea, Abu Ayyub laughed at a joker's reversed dua.",
+      facts: ["A cook got angry at: may Allah reward you with good", "Abu Ayyub said: turn it around for him", "Then Abu Ayyub laughed"],
+      source: siyar(2, 409, "Abu Ayyub al-Ansari", "Abd ar-Rahman ibn Ziyad's father: our ship joined Abu Ayyub's ship at sea. A joking man with us would say to our cook: may Allah reward you with good and kindness, and the cook got angry. We told Abu Ayyub, and he said: turn it around for him. So the joker said: may Allah reward you with bad and hardship. Abu Ayyub laughed and said: you never leave off your joking!", "فضحك، وقال: ما تدع مزاحك"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did the joker's ship meet Abu Ayyub's?", a: "At sea", wrong: ["In a desert", "In a market", "In Makkah"], source: siyar(2, 409, "Abu Ayyub al-Ansari", "Abd ar-Rahman ibn Ziyad's father: our ship joined Abu Ayyub's ship at sea. A joking man with us would say to our cook: may Allah reward you with good and kindness, and the cook got angry. We told Abu Ayyub, and he said: turn it around for him. So the joker said: may Allah reward you with bad and hardship. Abu Ayyub laughed and said: you never leave off your joking!", "انضم مركبنا إلى مركب أبي أيوب الأنصاري في البحر"), why: "Our ship joined Abu Ayyub al-Ansari's ship at sea." },
+        { q: "What made the cook angry?", a: "May Allah reward you with good", wrong: ["Bad food", "A stolen bag", "A long trip"], why: "The joker said: may Allah reward you with good and kindness, and he got angry." },
+        { q: "What did Abu Ayyub tell them to do?", a: "Turn it around for him", wrong: ["Throw him off", "Stop speaking", "Pray for him"], why: "Abu Ayyub said: turn it around for him." },
+        { q: "What did Abu Ayyub say at the end?", a: "You never leave your joking!", wrong: ["Leave the ship", "Go home", "Never joke again"], why: "He laughed and said: you never leave off your joking!" }
+      ]
+    },
+    {
+      slug: "ibn-abbas-repays",
+      title: "\"As you did for the Prophet ﷺ\"",
+      line: "Ibn Abbas repaid Abu Ayyub for hosting the Prophet ﷺ.",
+      facts: ["Ibn Abbas emptied his house for him", "Abu Ayyub owed twenty thousand", "Ibn Abbas gave him forty thousand"],
+      source: siyar(2, 410, "Abu Ayyub al-Ansari", "Habib ibn Abi Thabit: Abu Ayyub came to Ibn Abbas in Basra. Ibn Abbas emptied his house for him and said: I will do for you as you did for the Messenger of Allah ﷺ. How much do you owe? He said: twenty thousand. So he gave him forty thousand, twenty servants and the goods of the house.", "لأصنعن بك كما صنعت برسول الله"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Ibn Abbas honor Abu Ayyub in Basra?", a: "He had hosted the Prophet ﷺ", wrong: ["He was his uncle", "He was rich", "He won a battle"], why: "I will do for you as you did for the Messenger of Allah ﷺ." },
+        { q: "What did Ibn Abbas do with his house for Abu Ayyub?", a: "He emptied it for him", wrong: ["He sold it", "He locked it", "He rebuilt it"], why: "Ibn Abbas emptied his house for him." },
+        { q: "How much did Abu Ayyub say he owed?", a: "Twenty thousand", wrong: ["Two hundred", "Five thousand", "A hundred thousand"], why: "How much do you owe? He said: twenty thousand." },
+        { q: "How much did Ibn Abbas give Abu Ayyub?", a: "Forty thousand", wrong: ["Ten thousand", "Twenty thousand", "One thousand"], source: siyar(2, 410, "Abu Ayyub al-Ansari", "Habib ibn Abi Thabit: Abu Ayyub came to Ibn Abbas in Basra. Ibn Abbas emptied his house for him and said: I will do for you as you did for the Messenger of Allah ﷺ. How much do you owe? He said: twenty thousand. So he gave him forty thousand, twenty servants and the goods of the house.", "فأعطاه أربعين ألفا، وعشرين مملوكا، ومتاع البيت"), why: "He gave him forty thousand, twenty servants and the goods of the house." }
+      ]
+    },
+    {
       slug: "constantinople",
       title: "Striving to the end",
       line: "Abu Ayyub kept striving and was buried at Constantinople.",
@@ -3429,6 +5338,34 @@ const ABU_AYYUB: DeepUnit = {
         { q: "Where was Abu Ayyub buried?", a: "Constantinople", wrong: ["Madinah", "Makkah", "Kufa"], why: "He was buried in Constantinople." },
         { q: "What did he say ruin meant in 2:195?", a: "Leaving the effort for wealth", wrong: ["Fighting bravely", "Giving charity", "Praying at night"], why: "Staying with wealth and leaving the effort." },
         { q: "Abu Ayyub stopped striving when he grew old.", tf: false, why: "He continued until he died there." }
+      ]
+    },
+    {
+      slug: "under-your-feet",
+      title: "\"Lay me under your feet\"",
+      line: "Ill on campaign, Abu Ayyub asked to be buried near the enemy.",
+      facts: ["He asked to be carried toward the enemy", "He told them a hadith of hope", "He was buried by the wall of Constantinople"],
+      source: siyar(2, 411, "Abu Ayyub al-Ansari", "Al-A'mash, from Abu Zabyan: Abu Ayyub went out on campaign and fell ill. He said: when I die, carry me, and when you face the enemy in ranks, lay me down under your feet. I will tell you a hadith I heard from the Messenger of Allah ﷺ.", "إذا مت، فاحملوني، فإذا صاففتم العدو، فارموني"),
+      difficulty: 4,
+      questions: [
+        { q: "Where did Abu Ayyub ask to be laid when he died?", a: "Under their feet, facing the enemy", wrong: ["In Madinah", "In al-Baqi", "At sea"], why: "When you face the enemy in ranks, lay me down under your feet." },
+        { q: "Which hadith did Abu Ayyub share as he was dying?", a: "Whoever dies without shirk enters Paradise", wrong: ["The best of you learn the Quran", "Smile at your brother", "Feed the hungry"], source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "يشرك بالله شيئا، دخل الجنة"), why: "Whoever dies not associating anything with Allah enters Paradise." },
+        { q: "Al-Asma'i: where was Abu Ayyub laid to rest?", a: "By the wall of Constantinople", wrong: ["In Madinah", "In Damascus", "In Egypt"], source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "أن أبا أيوب قبر مع سور القسطنطينية"), why: "Abu Ayyub was buried by the wall of Constantinople." },
+        { q: "Adh-Dhahabi calls the chain of Abu Ayyub's last hadith strong.", tf: true, source: siyar(2, 412, "Abu Ayyub al-Ansari", "He said: whoever dies not associating anything with Allah enters Paradise. Adh-Dhahabi: its chain is strong. Al-Asma'i: Abu Ayyub was buried by the wall of Constantinople.", "يشرك بالله شيئا، دخل الجنة"), why: "Adh-Dhahabi: its chain is strong." }
+      ]
+    },
+    {
+      slug: "what-he-narrated",
+      title: "155 hadith",
+      line: "Abu Ayyub has 155 hadith in the Musnad of Baqi.",
+      facts: ["Seven are in both al-Bukhari and Muslim", "Five are in Muslim alone", "Sa'id ibn al-Musayyib narrated from him"],
+      source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"),
+      difficulty: 5,
+      questions: [
+        { q: "How many hadith of Abu Ayyub are in the Musnad of Baqi?", a: "155", wrong: ["15", "550", "1,550"], why: "In the Musnad of Baqi he has 155 hadith." },
+        { q: "How many of Abu Ayyub's hadith are in both al-Bukhari and Muslim?", a: "Seven", wrong: ["Seventy", "One", "Twenty"], source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"), why: "Seven of them are in both al-Bukhari and Muslim." },
+        { q: "How many of Abu Ayyub's hadith are in Muslim alone?", a: "Five", wrong: ["Fifty", "None", "Fifteen"], source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "له مائة وخمسة وخمسون حديثا"), why: "Five hadith are in Muslim alone." },
+        { q: "Sa'id ibn al-Musayyib narrated from Abu Ayyub.", tf: true, source: siyar(2, 403, "Abu Ayyub al-Ansari", "Jabir ibn Samurah, al-Bara ibn Azib, Sa'id ibn al-Musayyib, Urwah ibn az-Zubayr and others narrated from him. In the Musnad of Baqi he has 155 hadith: seven of them in both al-Bukhari and Muslim, one in al-Bukhari alone and five in Muslim alone.", "حدث عنه: جابر بن سمرة، والبراء بن عازب"), why: "Jabir ibn Samurah, al-Bara, Sa'id ibn al-Musayyib and others narrated from him." }
       ]
     }
   ]
@@ -3781,6 +5718,62 @@ const ABU_DARDA: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "The wise man of this Ummah",
+      line: "Abu ad-Darda, Uwaymir, was the wise man of this Ummah.",
+      facts: ["His name was Uwaymir ibn Zayd ibn Qays", "He was al-Ansari al-Khazraji", "He was the judge of Damascus"],
+      source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "حكيم هذه الأمة، وسيد القراء بدمشق"),
+      difficulty: 2,
+      questions: [
+        { q: "What was Abu ad-Darda's own name?", a: "Uwaymir", wrong: ["Khalid", "Jundub", "Hudhayfah"], source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "أبو الدرداء، عويمر بن زيد بن قيس"), why: "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays." },
+        { q: "What does adh-Dhahabi call Abu ad-Darda?", a: "The wise man of this Ummah", wrong: ["The sword of Allah", "The keeper of the secret", "The lion of Allah"], why: "He is the wise man of this Ummah." },
+        { q: "In which city was Abu ad-Darda the master of the reciters?", a: "Damascus", wrong: ["Kufa", "Basra", "Makkah"], why: "The master of the reciters in Damascus." },
+        { q: "Abu ad-Darda was from the Khazraj of the Ansar.", tf: true, source: siyar(2, 335, "Abu ad-Darda", "Abu ad-Darda, Uwaymir ibn Zayd ibn Qays: the imam, the example to follow, the judge of Damascus and the companion of the Messenger of Allah ﷺ. It is also said Uwaymir ibn Amir, or ibn Abdullah, or ibn Tha'labah, al-Ansari al-Khazraji. He is the wise man of this Ummah and the master of the reciters in Damascus. Ibn Abi Hatim: it is also said his name is Amir ibn Malik. He narrated a number of hadith from the Prophet ﷺ.", "ابن ثعلبة بن عبد الله ms1336 الأنصاري، الخزرجي"), why: "Adh-Dhahabi calls him al-Ansari al-Khazraji." }
+      ]
+    },
+    {
+      slug: "trade-or-worship",
+      title: "Trade or worship",
+      line: "Abu ad-Darda left trade to give himself to worship.",
+      facts: ["He was a merchant before Islam", "Trade and worship did not come together for him", "Adh-Dhahabi: family rights must still be met"],
+      source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "كنت تاجرا قبل المبعث"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu ad-Darda's work before Islam?", a: "He was a merchant", wrong: ["He was a farmer", "He was a soldier", "He was a poet"], why: "I was a merchant before the Prophet ﷺ was sent." },
+        { q: "What did Abu ad-Darda choose when trade and worship clashed?", a: "He held to worship", wrong: ["He held to trade", "He moved to Makkah", "He did both more"], source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "فتركت التجارة، ولزمت العبادة"), why: "So I left trade and held to worship." },
+        { q: "What does adh-Dhahabi say is best?", a: "Joining both, with jihad", wrong: ["Only trade", "Only sleep", "Only travel"], source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "الأفضل جمع الأمرين مع الجهاد"), why: "The best is to join both matters, with jihad." },
+        { q: "Adh-Dhahabi says the rights of wife and children must still be met.", tf: true, source: siyar(2, 338, "Abu ad-Darda", "so I left trade and held to worship. Adh-Dhahabi: the best is to join both, with jihad; this that he said is the way of a group of the early Muslims. People differ: some can join both, like as-Siddiq and Abd ar-Rahman ibn Awf, some can do only worship, and all of it is allowed; but the rights of the wife and children must be met. Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr, then was at Uhud; his Islam came a little late.", "ولكن لا بد من النهضة بحقوق الزوجة والعيال"), why: "But the rights of the wife and children must be met." }
+      ]
+    },
+    {
+      slug: "late-to-islam",
+      title: "Last of the Ansar to Islam",
+      line: "Abu ad-Darda came to Islam late, on the day of Badr.",
+      facts: ["He accepted Islam on the day of Badr", "He was one of the last Ansar to Islam", "Umar placed him with the people of Badr"],
+      source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أن أبا الدرداء أسلم يوم بدر، وشهد أحدا"),
+      difficulty: 3,
+      questions: [
+        { q: "On which day did Abu ad-Darda accept Islam?", a: "The day of Badr", wrong: ["The day of the Hijrah", "The day of Khaybar", "The conquest of Makkah"], why: "Abu ad-Darda accepted Islam on the day of Badr." },
+        { q: "How did Abu az-Zahiriyyah describe Abu ad-Darda's Islam?", a: "One of the last Ansar to accept it", wrong: ["The first of the Ansar", "The first of Quraysh", "Before the Hijrah"], source: siyar(2, 340, "Abu ad-Darda", "Abu az-Zahiriyyah: Abu ad-Darda was one of the last of the Ansar to accept Islam.", "كان أبو الدرداء من آخر الأنصار إسلاما"), why: "Abu ad-Darda was one of the last of the Ansar to accept Islam." },
+        { q: "How much did Umar give Abu ad-Darda each month?", a: "Four hundred", wrong: ["Forty", "Four thousand", "One hundred"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وفرض له عمر في أربع مائة"), why: "Umar gave him four hundred a month." },
+        { q: "With whom did Umar place Abu ad-Darda in pay?", a: "The people of Badr", wrong: ["The people of Makkah", "The new Muslims", "The traders"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "ألحقه في البدريين"), why: "He placed him with the people of Badr." }
+      ]
+    },
+    {
+      slug: "recited-to-him",
+      title: "He recited to the Prophet ﷺ",
+      line: "Abu ad-Darda learned the Quran from the Prophet ﷺ himself.",
+      facts: ["He recited the Quran to the Prophet ﷺ", "He gathered the whole Quran in his ﷺ lifetime", "He taught recitation in Damascus"],
+      source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وهو معدود فيمن تلا على النبي -صلى الله عليه وسلم-"),
+      difficulty: 3,
+      questions: [
+        { q: "To whom did Abu ad-Darda recite the Quran?", a: "The Prophet ﷺ", wrong: ["Ubayy ibn Ka'b", "Ibn Mas'ud", "Zayd ibn Thabit"], why: "He is counted among those who recited to the Prophet ﷺ." },
+        { q: "When did Abu ad-Darda gather the whole Quran?", a: "In the Prophet's ﷺ lifetime", wrong: ["In Umar's time", "In Uthman's time", "After Yarmuk"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وهو معدود فيمن جمع القرآن في حياة رسول الله"), why: "He is counted among those who gathered the Quran in his ﷺ lifetime." },
+        { q: "Where did Abu ad-Darda sit to teach recitation?", a: "Damascus", wrong: ["Madinah", "Kufa", "Hims"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وتصدر للإقراء بدمشق في خلافة عثمان"), why: "He sat to teach recitation in Damascus in the caliphate of Uthman." },
+        { q: "Abu ad-Darda's wife was known as a scholar.", tf: true, source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وزوجته؛ أم الدرداء العالمة"), why: "Adh-Dhahabi names his wife: Umm ad-Darda the scholar." }
+      ]
+    },
+    {
       slug: "four-who-gathered",
       title: "One of four",
       line: "Abu ad-Darda was one of four who gathered the whole Quran.",
@@ -3791,6 +5784,33 @@ const ABU_DARDA: DeepUnit = {
         { q: "What had Abu ad-Darda gathered?", a: "The whole Quran", wrong: ["Gold coins", "An army", "Camels"], why: "None had collected the Quran but four." },
         { q: "Who else was among the four?", a: "Mu'adh ibn Jabal", wrong: ["Abu Jahl", "Abu Lahab", "Musaylimah"], why: "Mu'adh, Zayd ibn Thabit and Abu Zayd were the others." },
         { q: "Anas named four men who had gathered the Quran.", tf: true, why: "None had collected the Quran but four persons." }
+      ]
+    },
+    {
+      slug: "the-companions-said",
+      title: "What the Companions said of him",
+      line: "The Companions said Abu ad-Darda followed knowledge with action.",
+      facts: ["Each Companion was known for something", "Abu ad-Darda was known for wisdom", "He followed knowledge with action most"],
+      source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أتبعنا للعلم والعمل أبو الدرداء"),
+      difficulty: 4,
+      questions: [
+        { q: "In Makhul's report, what was Abu ad-Darda known for?", a: "Wisdom", wrong: ["Mercy", "Trust", "Recitation"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وتبعهم عويمر أبو الدرداء بالعقل"), why: "Uwaymir Abu ad-Darda followed them in wisdom." },
+        { q: "Who was the most merciful of them, the Companions said?", a: "Abu Bakr", wrong: ["Umar", "Mu'adh", "Ubayy"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "أرحمنا بنا أبو بكر"), why: "The most merciful of us to us is Abu Bakr." },
+        { q: "Who knew halal and haram best, the Companions said?", a: "Mu'adh", wrong: ["Abu Ubaydah", "Umar", "Abu ad-Darda"], source: siyar(2, 341, "Abu ad-Darda", "Sa'id ibn Abd al-Aziz: Abu ad-Darda accepted Islam on the day of Badr and was at Uhud, and Umar gave him four hundred a month, placing him with the people of Badr. Makhul: the Companions used to say: the most merciful of us to us is Abu Bakr, the one who speaks the truth most is Umar, our trustworthy one is Abu Ubaydah, the most knowing of halal and haram is Mu'adh, our best reciter is Ubayy, and a man with knowledge is Ibn Mas'ud; and Uwaymir Abu ad-Darda followed them in wisdom. Ibn Ishaq: the Companions used to say: the one of us who follows knowledge and action most is Abu ad-Darda.", "وأعلمنا بالحرام والحلال معاذ"), why: "The most knowing of us in halal and haram is Mu'adh." },
+        { q: "Ibn Ishaq: who followed knowledge and action most?", a: "Abu ad-Darda", wrong: ["Abu Ubaydah", "Ubayy", "Ibn Mas'ud"], why: "The one of us who follows knowledge and action most is Abu ad-Darda." }
+      ]
+    },
+    {
+      slug: "one-forgotten-ayah",
+      title: "One forgotten ayah",
+      line: "For one forgotten ayah, he would travel to Bark al-Ghimad.",
+      facts: ["He loved the Quran deeply", "He would travel far for one ayah", "He said: ask me before you lose me"],
+      source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "لو أنسيت آية لم أجد أحدا يذكرنيها إلا رجلا ببرك الغماد، رحلت إليه"),
+      difficulty: 3,
+      questions: [
+        { q: "How far would Abu ad-Darda go for one forgotten ayah?", a: "To Bark al-Ghimad", wrong: ["To the next house", "Nowhere at all", "To the market"], why: "If only a man at Bark al-Ghimad could remind me, I would travel to him." },
+        { q: "What did Abu ad-Darda tell people to do while he lived?", a: "Ask me", wrong: ["Leave me", "Pay me", "Follow me to war"], source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "سلوني، فوالله لئن فقدتموني"), why: "Ask me, for by Allah, if you lose me, you will lose a great man." },
+        { q: "Abu ad-Darda said one forgotten ayah was not worth a journey.", tf: false, why: "He said he would travel to Bark al-Ghimad for it." }
       ]
     },
     {
@@ -3807,16 +5827,74 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
-      slug: "heaviest-on-the-scale",
-      title: "Heaviest on the Scale",
-      line: "Abu ad-Darda taught: good character is heaviest on the Scale.",
-      facts: ["On the Day of Judgment, deeds are weighed.", "Nothing weighs more than good character.", "Allah dislikes the rude, foul-mouthed person."],
-      source: hadith("tirmidhi", "2002", "Abu Darda", "Sahih (Al-Albani)", "Nothing is heavier on the believer's Scale on the Day of Judgment than good character, and Allah is angered by the shameless, obscene person.", "Nothing is heavier on the … Scale on the Day of Judgment than good character"),
-      difficulty: 2,
+      slug: "seek-knowledge-with-four",
+      title: "Seek knowledge with four",
+      line: "Dying, Mu'adh named Abu ad-Darda among four to learn from.",
+      facts: ["Mu'adh was asked for advice at his death", "He named four men of knowledge", "Abu ad-Darda was named first"],
+      source: siyar(2, 342, "Abu ad-Darda", "Abu ad-Darda said: if I forgot an ayah and found no one to remind me of it except a man at Bark al-Ghimad, I would travel to him. And he said: ask me, for by Allah, if you lose me, you will lose a great man of the Ummah of Muhammad ﷺ. When death came to Mu'adh, they said: advise us. He said: knowledge and faith are in their place; whoever seeks them finds them. Seek knowledge with four: with Uwaymir Abu", "فالتمسوا العلم عند أربعة: عند عويمر أبي"),
+      difficulty: 4,
       questions: [
-        { q: "What is heaviest on the believer's Scale?", a: "Good character", wrong: ["Prayer at night", "Fasting", "Charity"], why: "Nothing is heavier than good character." },
-        { q: "Whom does Allah dislike?", a: "The rude, foul-mouthed person", wrong: ["The kind person", "The patient person", "The shy person"], why: "Allah is angered by the shameless obscene person." },
-        { q: "Good manners count on the Day of Judgment.", tf: true, why: "They are weighed on the Scale." }
+        { q: "Who named Abu ad-Darda among four to seek knowledge from?", a: "Mu'adh ibn Jabal", wrong: ["Umar", "Abu Bakr", "Ali"], why: "When death came to Mu'adh, he said: seek knowledge with four." },
+        { q: "Which of these was NOT among Mu'adh's four?", a: "Abu Hurairah", wrong: ["Salman", "Ibn Mas'ud", "Abdullah ibn Salam"], source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "الدرداء، وسلمان، وابن مسعود، وعبد الله بن سلام"), why: "The four: Abu ad-Darda, Salman, Ibn Mas'ud and Abdullah ibn Salam." },
+        { q: "Ibn Umar: who were the two wise men?", a: "Mu'adh and Abu ad-Darda", wrong: ["Abu Bakr and Umar", "Salman and Ammar", "Ubayy and Zayd"], source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "فيقول: معاذ، وأبو الدرداء"), why: "He said: Mu'adh and Abu ad-Darda." },
+        { q: "Masruq: the Companions' knowledge ended with six, Abu ad-Darda among them.", tf: true, source: siyar(2, 343, "Abu ad-Darda", "ad-Darda, Salman, Ibn Mas'ud, and Abdullah ibn Salam who was a Jew and then accepted Islam. Masruq: I found that the knowledge of the Companions ended with six: Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud. Khalid ibn Ma'dan: Ibn Umar used to say: tell us about the two wise men. It was asked: who are the two wise men? He said: Mu'adh and Abu ad-Darda.", "وجدت علم الصحابة انتهى إلى ستة"), why: "Umar, Ali, Ubayy, Zayd, Abu ad-Darda and Ibn Mas'ud." }
+      ]
+    },
+    {
+      slug: "sent-to-sham",
+      title: "Sent to teach Sham",
+      line: "Umar sent Abu ad-Darda to teach the Quran in Sham.",
+      facts: ["Sham needed teachers of the Quran", "Abu Ayyub was old and Ubayy was ill", "Mu'adh, Ubadah and Abu ad-Darda went"],
+      source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "فخرج: معاذ، وعبادة، وأبو الدرداء"),
+      difficulty: 4,
+      questions: [
+        { q: "Who wrote to Umar asking for teachers for Sham?", a: "Yazid ibn Abi Sufyan", wrong: ["Khalid ibn al-Walid", "Amr ibn al-As", "Abu Ubaydah"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "كتب إليه يزيد بن أبي سفيان"), why: "Yazid ibn Abi Sufyan wrote to him." },
+        { q: "Why did Abu Ayyub not go to Sham?", a: "He was a very old man", wrong: ["He was ill", "He was in Yemen", "He refused"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "هذا شيخ كبير - لأبي أيوب"), why: "They said: this one is a very old man, meaning Abu Ayyub." },
+        { q: "Which city did Umar tell them to start with?", a: "Hims", wrong: ["Damascus", "Jerusalem", "Aleppo"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "فقال عمر: ابدؤوا بحمص"), why: "Umar said: begin with Hims." },
+        { q: "Where did Abu ad-Darda go after Hims?", a: "Damascus", wrong: ["Palestine", "Egypt", "Madinah"], source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "وخرج أبو الدرداء إلى دمشق، ومعاذ إلى فلسطين"), why: "Abu ad-Darda went to Damascus, and Mu'adh to Palestine." },
+        { q: "Abu ad-Darda stayed in Damascus until he died.", tf: true, source: siyar(2, 344, "Abu ad-Darda", "Muhammad ibn Ka'b: five gathered the Quran: Mu'adh, Ubadah ibn as-Samit, Abu ad-Darda, Ubayy and Abu Ayyub. In Umar's time, Yazid ibn Abi Sufyan wrote to him: the people of Sham have grown many and need someone to teach them the Quran and understanding of the religion. Umar called the five and asked for three of them. They said: this one is a very old man, meaning Abu Ayyub, and this one is ill, meaning Ubayy. So Mu'adh, Ubadah and Abu ad-Darda went out. Umar said: begin with Hims. They stayed in Hims until they were pleased with the people; then Ubadah stayed there, Abu ad-Darda went to Damascus, and Mu'adh to Palestine, where he died in the plague of Amwas. Abu ad-Darda stayed in Damascus until he died.", "ولم يزل أبو الدرداء بدمشق حتى مات"), why: "Abu ad-Darda stayed in Damascus until he died." }
+      ]
+    },
+    {
+      slug: "first-judge",
+      title: "The first judge of Damascus",
+      line: "Abu ad-Darda was the first known judge of Damascus.",
+      facts: ["He became judge under Uthman", "His house was at Bab al-Barid", "He asked people to repeat their case"],
+      source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "فهو أول من ذكر لنا من قضاتها"),
+      difficulty: 3,
+      questions: [
+        { q: "In whose time did Abu ad-Darda become judge of Damascus?", a: "Uthman", wrong: ["Abu Bakr", "Ali", "The Prophet ﷺ"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وولي القضاء بدمشق، في دولة عثمان"), why: "He became judge in Damascus in the time of Uthman." },
+        { q: "Where was Abu ad-Darda's house in Damascus?", a: "Bab al-Barid", wrong: ["Bab Tuma", "The citadel", "Outside the walls"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "وداره بباب البريد"), why: "His house was at Bab al-Barid." },
+        { q: "What did he say after judging, as the two turned to go?", a: "Come back and tell me your case again", wrong: ["Pay the fine now", "Never return", "Go to Madinah"], source: siyar(2, 345, "Abu ad-Darda", "Yahya ibn Sa'id: when Abu ad-Darda judged between two people and they turned to leave, he would look at them and say: come back to me and tell me your case again. Abu ad-Darda wrote to Maslamah ibn Mukhallad: when a servant does a sin against Allah, Allah hates him, and when Allah hates him, He makes His servants hate him.", "ارجعا إلي، أعيدا علي قضيتكما"), why: "Come back to me, and tell me your case again." },
+        { q: "Abu ad-Darda is the first judge of Damascus on record.", tf: true, why: "He is the first of its judges mentioned to us." }
+      ]
+    },
+    {
+      slug: "the-reading-circle",
+      title: "A circle of 1,600",
+      line: "Over 1,600 students read the Quran in his circle.",
+      facts: ["They read in groups of ten", "Each ten had their own teacher", "He walked among them, standing"],
+      source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "فجاؤوا ألفا وست ms1341 مائة ونيفا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many were in Abu ad-Darda's reading circle?", a: "Over 1,600", wrong: ["About 40", "About 300", "Over 16,000"], why: "They came to one thousand six hundred and some." },
+        { q: "In groups of how many did they read?", a: "Ten", wrong: ["Two", "Fifty", "A hundred"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "ويتسابقون عشرة عشرة"), why: "They read, racing each other ten by ten." },
+        { q: "Who was at the front of his students?", a: "Ibn Amir", wrong: ["Ibn Abbas", "Ibn Umar", "Ibn Mas'ud"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "وكان ابن عامر مقدما فيهم"), why: "Ibn Amir was at the front of them." },
+        { q: "When a student mastered his part, where did he go?", a: "To recite to Abu ad-Darda", wrong: ["Home to rest", "To the market", "To Madinah"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "فإذا أحكم الرجل منهم، تحول إلى أبي الدرداء"), why: "When a man mastered it, he moved to Abu ad-Darda to recite to him." },
+        { q: "Abu ad-Darda began these circles for reciting.", tf: true, source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "وهو الذي سن هذه الحلق للقراءة"), why: "He is the one who began these circles for reciting." }
+      ]
+    },
+    {
+      slug: "any-feast",
+      title: "Is there a wedding feast?",
+      line: "If there was no feast to attend, he said: I am fasting.",
+      facts: ["After teaching he asked about feasts", "He went to a wedding or aqiqah", "If none, he fasted that day"],
+      source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "هل من وليمة أو عقيقة"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu ad-Darda ask his students before getting up?", a: "Is there a feast we can attend?", wrong: ["Who owes me money?", "Who will carry me?", "What is for dinner?"], why: "Is there a wedding feast or an aqiqah we can attend?" },
+        { q: "If there was no feast, what did he say?", a: "O Allah, I am fasting", wrong: ["Then I will sleep", "Then bring food", "Then go home"], source: siyar(2, 346, "Abu ad-Darda", "Muslim ibn Mishkam: Abu ad-Darda said to me: count those in our circle. They came to one thousand six hundred and some, reading and racing each other ten by ten. After Fajr he would turn, read a part of the Quran, and they would gather round to hear his words; Ibn Amir was at the front of them. Abu ad-Darda would pray, then teach and recite, and when he wanted to get up he would ask his students: is there a wedding feast or an aqiqah we can attend? If they said yes, he went; if not, he said: O Allah, I bear witness to You that I am fasting. He is the one who began these circles for reciting.", "اللهم إني أشهدك أني صائم"), why: "O Allah, I bear witness to You that I am fasting." },
+        { q: "Abu ad-Darda would answer invitations to an aqiqah.", tf: true, why: "Is there a wedding feast or an aqiqah we can attend?" }
       ]
     },
     {
@@ -3833,6 +5911,114 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
+      slug: "partners-in-reward",
+      title: "Partners in the reward",
+      line: "The one who teaches and the one who learns share the reward.",
+      facts: ["He feared scholars passing on", "He urged the ignorant to learn", "Knowing without doing brings seven woes"],
+      source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "فإن العالم والمتعلم شريكان في الأجر"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu ad-Darda say teacher and learner share?", a: "The reward", wrong: ["The money", "The blame", "Nothing"], why: "The one who teaches and the one who learns are partners in the reward." },
+        { q: "What worried Abu ad-Darda about the scholars?", a: "They were passing away", wrong: ["They were too rich", "They were too young", "They spoke too much"], source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "ما لي أرى علماءكم يذهبون"), why: "Why do I see your scholars leaving and your ignorant not learning?" },
+        { q: "How many woes for one who knows and does not act?", a: "Seven", wrong: ["One", "Three", "Ten"], source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "وويل للذي يعلم ولا يعمل سبع مرات"), why: "Woe seven times to the one who knows and does not act." },
+        { q: "Abu ad-Darda said there is one woe for one who does not know.", tf: true, source: siyar(2, 347, "Abu ad-Darda", "Abu ad-Darda said: why do I see your scholars leaving and your ignorant not learning? Learn, for the one who teaches and the one who learns are partners in the reward. Maymun ibn Mihran: Abu ad-Darda said: woe once to the one who does not know, and woe seven times to the one who knows and does not act.", "ويل للذي لا يعلم مرة"), why: "Woe once to the one who does not know." }
+      ]
+    },
+    {
+      slug: "alqamah-prayer",
+      title: "An answered prayer in Sham",
+      line: "Alqamah prayed for a good companion, and met Abu ad-Darda.",
+      facts: ["Alqamah prayed two rak'ahs in Sham", "He asked Allah for a good companion", "An old man sat by him: Abu ad-Darda"],
+      source: hadith("bukhari", "3742", "Alqamah", "Sahih", "Alqamah said: I went to Sham, prayed two rak'ahs and said: O Allah, give me a good companion. An old man came and sat by me, and they said: this is Abu ad-Darda. I said: I prayed to Allah for a good companion, and He sent you to me.", "Bless me with a good pious companion"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Alqamah ask Allah for in Sham?", a: "A good companion", wrong: ["Wealth", "A safe road", "A house"], why: "O Allah, bless me with a good pious companion." },
+        { q: "Who came and sat by Alqamah?", a: "Abu ad-Darda", wrong: ["Mu'adh", "Ubadah", "Bilal"], why: "An old man came and sat by my side: it was Abu ad-Darda." },
+        { q: "Where was Alqamah from?", a: "Kufa", wrong: ["Makkah", "Yemen", "Egypt"], why: "He asked me: where are you from? I said: from the people of Kufa." },
+        { q: "Alqamah prayed two rak'ahs before asking for a companion.", tf: true, why: "I offered a two-rak'at prayer and then said: O Allah." }
+      ]
+    },
+    {
+      slug: "reflection",
+      title: "His most frequent worship",
+      line: "His wife said his most frequent worship was reflection.",
+      facts: ["Awn asked Umm ad-Darda about his worship", "She said: reflection and taking lessons", "He feared a heart scattered by wealth"],
+      source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "قالت: التفكر والاعتبار"),
+      difficulty: 3,
+      questions: [
+        { q: "What was Abu ad-Darda's most frequent worship, says Umm ad-Darda?", a: "Reflection and taking lessons", wrong: ["Long travel", "Giving speeches", "Writing poems"], why: "She said: reflection and taking lessons." },
+        { q: "What is the scattering of the heart, said Abu ad-Darda?", a: "Having wealth in every valley", wrong: ["Having no friends", "Forgetting names", "Sleeping too much"], source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "أن يجعل لي في كل واد مال"), why: "That I have wealth in every valley." },
+        { q: "Abu ad-Darda sought refuge from a scattered heart.", tf: true, source: siyar(2, 348, "Abu ad-Darda", "Awn ibn Abdullah: I said to Umm ad-Darda: which worship of Abu ad-Darda was the most? She said: reflection and taking lessons. Bilal ibn Sa'd: Abu ad-Darda said: I seek refuge with Allah from the scattering of the heart. It was asked: what is the scattering of the heart? He said: that I have wealth in every valley.", "أعوذ بالله من تفرقة القلب"), why: "I seek refuge with Allah from the scattering of the heart." }
+      ]
+    },
+    {
+      slug: "three-he-loved",
+      title: "Three things people hate",
+      line: "He loved poverty, sickness and death, for Allah's sake.",
+      facts: ["Poverty, as humility before his Lord", "Death, out of longing for his Lord", "Sickness, to wipe away his sins"],
+      source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "ثلاثة أحبهن ويكرههن الناس: الفقر، والمرض، والموت"),
+      difficulty: 4,
+      questions: [
+        { q: "Why did Abu ad-Darda love poverty?", a: "As humility before his Lord", wrong: ["To avoid tax", "To be praised", "To travel light"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "أحب الفقر تواضعا لربي"), why: "I love poverty as humility before my Lord." },
+        { q: "Why did Abu ad-Darda love death?", a: "Out of longing for his Lord", wrong: ["He was tired", "He was afraid", "He was in debt"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "والموت اشتياقا لربي"), why: "Death out of longing for my Lord." },
+        { q: "Why did Abu ad-Darda love sickness?", a: "As an expiation for his sins", wrong: ["To rest from work", "To get visitors", "To skip travel"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "والمرض تكفيرا لخطيئتي"), why: "Sickness as an expiation for my sins." }
+      ]
+    },
+    {
+      slug: "his-eye",
+      title: "Not yet done with my sins",
+      line: "He lost his eye's sight, yet prayed only for his sins.",
+      facts: ["His eye hurt until its sight went", "People said: why not pray for it?", "He was still praying for his sins"],
+      source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "ما فرغت بعد من دعائه لذنوبي، فكيف أدعو لعيني"),
+      difficulty: 4,
+      questions: [
+        { q: "What happened to Abu ad-Darda's eye?", a: "It hurt until its sight went", wrong: ["It was hit by an arrow", "It healed at once", "Nothing happened"], source: siyar(2, 349, "Abu ad-Darda", "Mu'awiyah ibn Qurrah: Abu ad-Darda said: three things I love that people hate: poverty, sickness and death. I love poverty as humility before my Lord, death out of longing for my Lord, and sickness as an expiation for my sins. Yahya ibn Abi Kathir's father: Abu ad-Darda's eye hurt until its sight went. It was said to him: why not pray to Allah? He said: I have not yet finished praying for my sins; how can I pray for my eye?", "أن أبا الدرداء أوجعت عينه حتى ذهبت"), why: "Abu ad-Darda's eye hurt until its sight went." },
+        { q: "Why did he not pray for his eye?", a: "He had not finished praying for his sins", wrong: ["He did not believe in dua", "He was too busy", "He forgot"], why: "I have not yet finished praying for my sins; how can I pray for my eye?" },
+        { q: "Abu ad-Darda cared more about his sins than his eye.", tf: true, why: "He said he had not finished praying for his sins." }
+      ]
+    },
+    {
+      slug: "advise-me",
+      title: "Advise me",
+      line: "Remember Allah in ease, and He will remember you in hardship.",
+      facts: ["A man asked him for advice", "Remember Allah in ease", "Count yourself among the dead"],
+      source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "اذكر الله في السراء، يذكرك في الضراء"),
+      difficulty: 3,
+      questions: [
+        { q: "Remember Allah in ease, and He will remember you in what?", a: "Hardship", wrong: ["Wealth", "Travel", "Sleep"], why: "Remember Allah in times of ease, and He will remember you in hardship." },
+        { q: "When you remember the dead, what did he advise?", a: "Count yourself as one of them", wrong: ["Forget them quickly", "Cry all day", "Visit their houses"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وإذا ذكرت الموتى، فاجعل نفسك كأحدهم"), why: "When you remember the dead, count yourself as one of them." },
+        { q: "What is better than much that distracts you?", a: "A little that is enough", wrong: ["Even more", "Nothing at all", "Gold"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "واعلم أن قليلا يغنيك خير من كثير يلهيك"), why: "A little that is enough for you is better than much that distracts you." },
+        { q: "Whose dua did he warn people to beware of?", a: "The one who was wronged", wrong: ["The traveller", "The rich man", "The child"], source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وإياك ms1343 ودعوة المظلوم"), why: "Beware of the dua of the one wronged." },
+        { q: "Abu ad-Darda said that sin is soon forgotten.", tf: false, source: siyar(2, 350, "Abu ad-Darda", "A man came to Abu ad-Darda and said: advise me. He said: remember Allah in times of ease, and He will remember you in hardship. When you remember the dead, count yourself as one of them. Abdullah ibn Murrah: Abu ad-Darda said: worship Allah as if you see Him, count yourself among the dead, and beware of the dua of the one wronged. Know that a little that is enough for you is better than much that distracts you, that goodness does not wear out, and that sin is not forgotten.", "وأن البر لا يبلى، وأن الإثم لا ينسى"), why: "Goodness does not wear out, and sin is not forgotten." }
+      ]
+    },
+    {
+      slug: "best-of-deeds",
+      title: "Better than gold and silver",
+      line: "He narrated: the remembrance of Allah is the best deed.",
+      facts: ["He ﷺ asked: shall I tell you the best deed?", "Better than spending gold and silver", "It is the remembrance of Allah"],
+      source: hadith("tirmidhi", "3377", "Abu ad-Darda", "Sahih (Al-Albani)", "The Prophet ﷺ said: shall I not tell you of the best of your deeds, the purest with your Master, the highest in your ranks, better for you than spending gold and silver and better than meeting your enemy? They said: yes. He said: the remembrance of Allah.", "Should I not inform you of the best of your deed"),
+      difficulty: 3,
+      questions: [
+        { q: "Which deed did he ﷺ call the best and purest?", a: "The remembrance of Allah", wrong: ["Building houses", "Long travel", "Trade"], why: "He said: the remembrance of Allah." },
+        { q: "Dhikr is better for you than spending what?", a: "Gold and silver", wrong: ["Dates and milk", "Time and sleep", "Bread and water"], why: "Better for you than spending gold and silver." },
+        { q: "Who narrated the dhikr hadith in Tirmidhi 3377?", a: "Abu ad-Darda", wrong: ["Abu Ayyub", "Ubadah", "Fadalah"], why: "Abu ad-Darda narrated that the Prophet ﷺ said it." }
+      ]
+    },
+    {
+      slug: "heaviest-on-the-scale",
+      title: "Heaviest on the Scale",
+      line: "Abu ad-Darda taught: good character is heaviest on the Scale.",
+      facts: ["On the Day of Judgment, deeds are weighed.", "Nothing weighs more than good character.", "Allah dislikes the rude, foul-mouthed person."],
+      source: hadith("tirmidhi", "2002", "Abu Darda", "Sahih (Al-Albani)", "Nothing is heavier on the believer's Scale on the Day of Judgment than good character, and Allah is angered by the shameless, obscene person.", "Nothing is heavier on the … Scale on the Day of Judgment than good character"),
+      difficulty: 2,
+      questions: [
+        { q: "What is heaviest on the believer's Scale?", a: "Good character", wrong: ["Prayer at night", "Fasting", "Charity"], why: "Nothing is heavier than good character." },
+        { q: "Whom does Allah dislike?", a: "The rude, foul-mouthed person", wrong: ["The kind person", "The patient person", "The shy person"], why: "Allah is angered by the shameless obscene person." },
+        { q: "Good manners count on the Day of Judgment.", tf: true, why: "They are weighed on the Scale." }
+      ]
+    },
+    {
       slug: "no-cursing",
       title: "Cursers cannot intercede",
       line: "Abu ad-Darda warned: people who curse will not intercede.",
@@ -3846,6 +6032,33 @@ const ABU_DARDA: DeepUnit = {
       ]
     },
     {
+      slug: "360-brothers",
+      title: "360 brothers in his prayers",
+      line: "Abu ad-Darda prayed for 360 brothers in Allah by name.",
+      facts: ["He had 360 brothers in Allah", "He prayed for them in his prayer", "He wanted the angels to pray for him"],
+      source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "كان لأبي الدرداء ستون وثلاث مائة خليل في الله"),
+      difficulty: 3,
+      questions: [
+        { q: "How many brothers in Allah did Abu ad-Darda pray for?", a: "360", wrong: ["36", "100", "1,000"], why: "Abu ad-Darda had three hundred and sixty brothers in Allah." },
+        { q: "Who asked him why he prayed for so many?", a: "Umm ad-Darda", wrong: ["His son Bilal", "Salman", "Mu'adh"], why: "Umm ad-Darda said: I asked him about it." },
+        { q: "What do the angels say when you pray for an absent brother?", a: "And for you the same", wrong: ["Ameen only", "Pray more", "Nothing"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "وكل الله به ملكين يقولان: ولك بمثل"), why: "Allah sets two angels with him who say: and for you the same." }
+      ]
+    },
+    {
+      slug: "cyprus",
+      title: "Tears at Cyprus",
+      line: "On the day Cyprus was conquered, Abu ad-Darda wept.",
+      facts: ["The captives passed by him", "Jubayr asked: you weep on such a day?", "He said: how small sinners are to Allah"],
+      source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "لما فتحت قبرس، مر بالسبي على أبي الدرداء، فبكى"),
+      difficulty: 4,
+      questions: [
+        { q: "When did Abu ad-Darda weep?", a: "When Cyprus was conquered", wrong: ["When Makkah was opened", "At his wedding", "At Badr"], why: "When Cyprus was conquered, the captives passed by him and he wept." },
+        { q: "Who asked Abu ad-Darda why he wept?", a: "Jubayr ibn Nufayr", wrong: ["Mu'adh", "Umar", "Salman"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "قال: يا جبير! بينا هذه الأمة قاهرة ظاهرة"), why: "He answered: O Jubayr, this nation was strong and on top." },
+        { q: "What brought that people down, said Abu ad-Darda?", a: "They disobeyed Allah", wrong: ["They were too few", "They had no ships", "Bad weather"], source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "إذ عصوا الله، فلقوا ما ترى"), why: "They disobeyed Allah, and they met what you see." },
+        { q: "Servants who disobey Allah are small in His sight.", tf: true, source: siyar(2, 351, "Abu ad-Darda", "Jubayr ibn Nufayr: when Cyprus was conquered, the captives passed by Abu ad-Darda and he wept. I said: you weep on a day when Allah has honoured Islam and its people? He said: O Jubayr, this nation was strong and on top, then they disobeyed Allah, and they met what you see; how small the servants are to Allah when they disobey Him. Umm ad-Darda: Abu ad-Darda had three hundred and sixty brothers in Allah he prayed for in his prayer. I asked him about it, and he said: no man prays for his brother in his absence except that Allah sets two angels with him who say: and for you the same. Should I not want the angels to pray for me?", "ما أهون العباد على الله إذا هم عصوه"), why: "How small the servants are to Allah when they disobey Him." }
+      ]
+    },
+    {
       slug: "prayer-remains",
       title: "Only the prayer is left",
       line: "In old age, Abu ad-Darda grieved that good habits were fading.",
@@ -3856,6 +6069,46 @@ const ABU_DARDA: DeepUnit = {
         { q: "Why was Abu ad-Darda angry?", a: "People left their good habits", wrong: ["He lost money", "He was hungry", "Someone took his camel"], why: "I do not find them doing the good things they used to do." },
         { q: "Which good deed did people still keep?", a: "Praying in congregation", wrong: ["Fasting every day", "Night travel", "Long trade trips"], why: "Except the offering of congregational prayer." },
         { q: "Who told this story about Abu ad-Darda?", a: "His wife Umm ad-Darda", wrong: ["Abu Jahl", "Caesar", "Alqamah"], why: "Salim heard Umm ad-Darda saying it." }
+      ]
+    },
+    {
+      slug: "his-last-words",
+      title: "Who will work for a day like this?",
+      line: "Dying, he asked: who will work for a day like this?",
+      facts: ["Umm ad-Darda heard his last words", "He spoke of his day and his resting place", "He urged people to prepare"],
+      source: siyar(2, 352, "Abu ad-Darda", "Umm ad-Darda: when death came to Abu ad-Darda, he began to say: who will work for a day like this day of mine? Who will work for a resting place like this one of mine?", "من يعمل لمثل يومي هذا، من يعمل لمثل مضجعي هذا"),
+      difficulty: 4,
+      questions: [
+        { q: "What did Abu ad-Darda keep saying as he died?", a: "Who will work for a day like this?", wrong: ["Bring me water", "Call my son", "Where is Mu'adh?"], why: "Who will work for a day like this day of mine?" },
+        { q: "Who reported his last words?", a: "Umm ad-Darda", wrong: ["Jubayr ibn Nufayr", "Salman", "Ibn Amir"], why: "Umm ad-Darda: when death came to him, he began to say this." },
+        { q: "Whoever remembers death much, what grows less, he said?", a: "His joy and his envy", wrong: ["His sleep and food", "His wealth and land", "His friends"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "من أكثر ذكر الموت، قل فرحه، وقل حسده"), why: "Whoever remembers death much, his joy and his envy grow less." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Before the days of trial",
+      line: "Abu ad-Darda died in the year 32, before Uthman's killing.",
+      facts: ["Al-Waqidi and others: the year 32", "He died before Uthman was killed", "He mourned Ibn Mas'ud before he died"],
+      source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "مات أبو الدرداء سنة اثنتين وثلاثين"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year after the Hijrah did Abu ad-Darda die?", a: "32", wrong: ["11", "40", "60"], why: "Al-Waqidi, Abu Mushir and Ibn Numayr: he died in the year thirty-two." },
+        { q: "Did Abu ad-Darda die before or after Uthman's killing?", a: "Before it", wrong: ["After it", "On the same day", "Years after it"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "مات أبو الدرداء قبل مقتل عثمان"), why: "Abu ad-Darda died before the killing of Uthman." },
+        { q: "What did he say when Ibn Mas'ud's death reached him?", a: "He left no one like him", wrong: ["He was young", "Bury him here", "I will lead now"], source: siyar(2, 353, "Abu ad-Darda", "Al-Waqidi, Abu Mushir and Ibn Numayr: Abu ad-Darda died in the year thirty-two. When the news of Ibn Mas'ud's death reached Abu ad-Darda, he said: he has not left anyone like him after him. Abu Abdullah al-Ash'ari: Abu ad-Darda died before the killing of Uthman. It is said that those in Abu ad-Darda's reading circle were more than a thousand men, with a teacher for every ten, and Abu ad-Darda walked round them standing; when a man had mastered it, he moved up to recite to Abu ad-Darda himself. Abu ad-Darda said: whoever remembers death much, his joy grows less and his envy grows less.", "أما إنه لم يخلف بعده مثله"), why: "He has not left anyone like him after him." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "179 hadith",
+      line: "One hundred and seventy-nine hadith are narrated from him.",
+      facts: ["179 hadith are narrated from him", "Two are in both Sahihs", "Anas ibn Malik narrated from him"],
+      source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "ويروى له: مائة وتسعة وسبعون حديثا"),
+      difficulty: 4,
+      questions: [
+        { q: "How many hadith are narrated from Abu ad-Darda?", a: "179", wrong: ["79", "1,179", "17"], why: "One hundred and seventy-nine hadith are narrated from him." },
+        { q: "How many of Abu ad-Darda's hadith are in both Sahihs?", a: "2", wrong: ["12", "20", "8"], source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "واتفقا له على حديثين"), why: "Al-Bukhari and Muslim agree on two of them." },
+        { q: "How many of Abu ad-Darda's hadith are in Muslim alone?", a: "8", wrong: ["3", "18", "80"], source: siyar(2, 337, "Abu ad-Darda", "One hundred and seventy-nine hadith are narrated from him. Al-Bukhari and Muslim agree on two of them, al-Bukhari alone has three, and Muslim alone eight. Al-A'mash, from Khaythamah: Abu ad-Darda said: I was a merchant before the Prophet ﷺ was sent. When Islam came, I tried to join trade and worship, but they did not come together,", "وانفرد البخاري بثلاثة، ومسلم بثمانية"), why: "Al-Bukhari alone has three, and Muslim alone eight." },
+        { q: "Which Companion narrated from Abu ad-Darda?", a: "Anas ibn Malik", wrong: ["Abu Bakr", "Umar", "Bilal"], source: siyar(2, 336, "Abu ad-Darda", "He is counted among those who recited the Quran to the Prophet ﷺ, and we never heard that he recited to anyone else. He is counted among those who gathered the whole Quran in the lifetime of the Messenger of Allah ﷺ. He sat to teach recitation in Damascus in the caliphate of Uthman and before it. Anas, Fadalah ibn Ubayd, Ibn Abbas, Abu Umamah, Abdullah ibn Amr and other senior Companions narrated from him, as did Jubayr ibn Nufayr, Abu Idris al-Khawlani, Alqamah, Sa'id ibn al-Musayyib, his wife Umm ad-Darda the scholar, and his son Bilal ibn Abi ad-Darda. He became judge of Damascus in the time of Uthman, and he is the first of its judges we know of. His house was at Bab al-Barid.", "روى عنه: أنس بن مالك، وفضالة بن عبيد، وابن عباس"), why: "Anas, Fadalah ibn Ubayd and Ibn Abbas narrated from him." }
       ]
     }
   ]

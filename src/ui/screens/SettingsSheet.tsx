@@ -15,6 +15,16 @@ import type { DifficultyChoice } from "../../types";
 import { PATH_WORLD_CHOICES, setPathWorldChoice, usePathWorldChoice, type PathWorldChoice } from "../../services/pathWorldChoice";
 import { WORLD_LABELS } from "../pathWorlds";
 import { setDeviceSetting, useDeviceSettings } from "../../services/deviceSettings";
+import {
+  REMINDER_TIME_CHOICES,
+  REMINDER_TIME_LABELS,
+  formatReminderClock,
+  hasLearnedReminderTime,
+  loadLearningTimes,
+  reminderMinute,
+  setReminderTimeChoice,
+  useReminderTimeChoice
+} from "../../services/reminderTime";
 
 // What each scenery pick shows on the Learn path.
 const WORLD_LINES: Record<PathWorldChoice, string> = {
@@ -187,6 +197,8 @@ export function SettingsSheet({
             </View>
           ) : null}
 
+          {streakReminder || islamicReminder ? <ReminderTimeRow visible={visible} /> : null}
+
           <View style={styles.card}>
             <Toggle label={t("Streak reminder")} icon="flame" value={streakReminder} onToggle={onToggleStreak} testID="settings-streak" />
             <View style={styles.divider} />
@@ -249,6 +261,43 @@ export function SettingsSheet({
         <GameButton label={t("Save")} fullWidth onPress={onSave} testID="settings-save" />
       </View>
     </Sheet>
+  );
+}
+
+/**
+ * When the daily reminder rings. Auto follows the time this person usually learns and says the time it
+ * found; the others are fixed. Saved on this phone at once, like the scenery.
+ */
+function ReminderTimeRow({ visible }: { visible: boolean }) {
+  const choice = useReminderTimeChoice();
+  // Read again each time Settings opens, so a lesson since then counts.
+  const samples = React.useMemo(() => loadLearningTimes(), [visible]);
+  const { clock, half } = formatReminderClock(reminderMinute(choice, samples));
+  const time = `${clock} ${t(half === "AM" ? "AM" : "PM")}`;
+  const line = choice !== "auto"
+    ? t("Your daily reminder comes at {time}.", { time })
+    : hasLearnedReminderTime(samples)
+      ? t("Around {time}, when you usually learn.", { time })
+      : t("{time} for now. After a few days it moves to when you usually learn.", { time });
+
+  return (
+    <View style={styles.roles} testID="settings-reminder-time">
+      <Text style={styles.label}>{t("Reminder time")}</Text>
+      {[REMINDER_TIME_CHOICES.slice(0, 3), REMINDER_TIME_CHOICES.slice(3)].map((row) => (
+        <View key={row[0]} style={styles.segments}>
+          {row.map((option) => (
+            <SegmentButton
+              key={option}
+              label={t(REMINDER_TIME_LABELS[option])}
+              active={option === choice}
+              onPress={() => setReminderTimeChoice(option)}
+              testID={`settings-reminder-time-${option}`}
+            />
+          ))}
+        </View>
+      ))}
+      <Text style={styles.hint} testID="settings-reminder-time-line">{line}</Text>
+    </View>
   );
 }
 
