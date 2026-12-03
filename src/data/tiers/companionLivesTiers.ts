@@ -23468,5 +23468,541 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Al-Waqidi and al-Hizami place Zayd's death in sixty-eight.",
     superHard: "Sixty-eight is al-Waqidi's year for Zayd's death in al-Kufah.",
     extreme: "Al-Waqidi's date for Zayd is two years after al-Mada'ini's."
+  },
+  // Abu Usayd as-Sa'idi: his life start to finish
+  // Abu Usayd as-Sa'idi. His life in order: Siyar A'lam an-Nubala 2/538-539 and Sahih al-Bukhari 2900, 3789 and 3985.
+  "What was the real name of Abu Usayd as-Sa'idi?": {
+    answer: "Malik ibn Rabi'ah",
+    harder: ["Siyar 2/538: wa ismuhu ... ibn al-Badan: who?", "Sahl ibn Sa'd", "Sa'd ibn Ubadah", "Malik ibn Sinan"],
+    expert: ["The name behind the kunya Abu Usayd?", "Malik ibn Mas'ud", "Rabi'ah ibn Malik", "Usayd ibn Hudayr"],
+    superHard: ["Ibn al-Badan's son, known as Abu Usayd?", "Abu Humayd", "Sahl ibn Hunayf", "Ka'b ibn Malik"],
+    extreme: ["Abu Usayd's own name in the Siyar?", "Malik ibn Anas", "Malik ibn Sa'sa'ah", "Rabi'ah ibn Ka'b"]
+  },
+  "How does adh-Dhahabi rank Abu Usayd among the Ansar?": {
+    answer: "One of their senior men",
+    harder: ["Siyar 2/538: min ... al-Ansar: what?", "One of their youngest", "One of their poets", "One of their newcomers"],
+    expert: ["Kubara' al-Ansar: Abu Usayd was?", "One of their scribes", "One of their freed men", "One of their guests"],
+    superHard: ["Adh-Dhahabi's first words on Abu Usayd's standing?", "A youth of the Ansar", "A stranger among them", "An ally of the Ansar"],
+    extreme: ["Among the Ansar, Abu Usayd counted as?", "A late Muslim", "A boy at Uhud", "A poet of al-Aws"]
+  },
+  "Which battle does adh-Dhahabi name first for Abu Usayd?": {
+    answer: "Badr",
+    harder: ["Siyar 2/538: shahida ... wal-mashahid: which?", "Only Uhud", "Only Hunayn", "None at all"],
+    expert: ["The battle where Abu Usayd was told to save arrows?", "Uhud", "Khaybar", "Mu'tah"],
+    superHard: ["Abu Usayd and his cousin Malik ibn Mas'ud were both at?", "Tabuk only", "Hunayn only", "Mu'tah only"],
+    extreme: ["The first great battle of Islam, which Abu Usayd saw?", "The Trench", "Yarmuk", "Al-Qadisiyyah"]
+  },
+  "Abu Usayd's cousin Malik ibn Mas'ud was also at Badr.": {
+    answer: "True",
+    harder: "Siyar 2/539: wa shahida Badran ibn ammihi Malik ibn Mas'ud ibn al-Badan.",
+    expert: "Malik ibn Mas'ud, Abu Usayd's cousin, was a man of Badr.",
+    superHard: "Two men of the family of al-Badan were at Badr.",
+    extreme: "Adh-Dhahabi names Abu Usayd's cousin among the people of Badr."
+  },
+  "At which battle did Abu Usayd hear the order about arrows?": {
+    answer: "Badr",
+    harder: ["Bukhari 3985: on the day of ... Allah's Messenger ﷺ said: when your enemy comes near: which?", "Uhud", "Hunayn", "Khaybar"],
+    expert: ["Rows of Quraysh facing rows of Muslims: where?", "Tabuk", "Mu'tah", "Al-Ahzab"],
+    superHard: ["The battle of the first rows against Quraysh?", "At-Ta'if", "Banu Qurayzah", "Dhat ar-Riqa'"],
+    extreme: ["Where did they wait until the enemy came near?", "Hamra' al-Asad", "Al-Hudaybiyah", "Badr al-Maw'id"]
+  },
+  "When were they told to shoot?": {
+    answer: "When the enemy came near",
+    harder: ["Bukhari 3985: when your enemy ... to you: what?", "At first sight", "At night only", "After the duels"],
+    expert: ["Idha akthabukum: they were to shoot?", "From very far", "Before the enemy moved", "Never"],
+    superHard: ["The moment for arrows at Badr?", "At sunrise only", "When the horses ran", "When the drums sounded"],
+    extreme: ["The condition in Bukhari 2900 for throwing arrows?", "When they turned back", "When they slept", "When they called out"]
+  },
+  "How were they told to use their arrows?": {
+    answer: "Sparingly",
+    harder: ["Bukhari 3985: use your arrows ...: how?", "All at once", "Only at horses", "Only from the hill"],
+    expert: ["Istabqu nablakum: keep your arrows?", "For hunting", "For the night", "For the next year"],
+    superHard: ["Not wasting arrows means using them?", "Wildly", "Without aim", "At the sky"],
+    extreme: ["His ﷺ order: shoot, but?", "Shoot all at once", "Never stop shooting", "Throw them away"]
+  },
+  "Abu Usayd says they stood in rows facing Quraysh at Badr.": {
+    answer: "True",
+    harder: "Bukhari 2900: on the day of Badr we stood in rows against Quraysh.",
+    expert: "At Badr the Muslims and Quraysh faced each other in rows.",
+    superHard: "Abu Usayd describes the rows of Badr.",
+    extreme: "Quraysh stood in rows against them, and they in rows against Quraysh."
+  },
+  "Whose banner did Abu Usayd carry on the day of the Conquest?": {
+    answer: "Banu Sa'idah",
+    harder: ["Siyar 2/539: rayat Bani ... yawm al-Fath: whose?", "Banu an-Najjar", "Banu Salimah", "Banu Abd al-Ashhal"],
+    expert: ["The banner of his own clan, of as-Sa'idi?", "Banu Zafar", "Banu Haram", "Banu Mazin"],
+    superHard: ["Which clan's banner, the clan of Sa'd ibn Ubadah?", "Banu Aslam", "Banu Ghifar", "Banu Juhaynah"],
+    extreme: ["Abu Usayd held the banner of?", "Banu Hashim", "Banu Taym", "Banu Adi"]
+  },
+  "On which day did Abu Usayd carry the banner?": {
+    answer: "The day of the Conquest",
+    harder: ["Siyar 2/539: kanat ma'a Abi Usayd rayat Bani Sa'idah yawm ...: which?", "Badr", "The Trench", "Tabuk"],
+    expert: ["Yawm al-Fath was the day of?", "Uhud", "Hunayn", "Khaybar"],
+    superHard: ["When Makkah was opened, Abu Usayd carried?", "Nothing", "The water", "The food"],
+    extreme: ["The day his clan's banner went into Makkah?", "The day of al-Hudaybiyah", "The day of Mu'tah", "The day of Bi'r Ma'unah"]
+  },
+  "Who reports that Abu Usayd carried the banner?": {
+    answer: "Ibn Sa'd",
+    harder: ["Siyar 2/539: qala ...: wa kanat ma'a Abi Usayd rayat Bani Sa'idah: who?", "Al-Waqidi", "Ibn Ishaq", "Az-Zuhri"],
+    expert: ["The author of the Tabaqat who reports the banner?", "Al-Bukhari", "Muslim", "At-Tabari"],
+    superHard: ["Who names Abu Usayd's banner at the Conquest?", "Khalifah", "Al-Mada'ini", "Ibn Mandah"],
+    extreme: ["Adh-Dhahabi quotes the banner report from?", "Abu Hafs al-Fallas", "Abbas ibn Sahl", "Ibn Abi Dhi'b"]
+  },
+  "Abu Usayd's nisbah as-Sa'idi is from Banu Sa'idah.": {
+    answer: "True",
+    harder: "Siyar 2/539: the banner of Banu Sa'idah was with Abu Usayd as-Sa'idi.",
+    expert: "As-Sa'idi names Abu Usayd's clan, Banu Sa'idah.",
+    superHard: "Abu Usayd belonged to Banu Sa'idah, whose banner he carried.",
+    extreme: "His clan was Banu Sa'idah, the clan behind his nisbah."
+  },
+  "Which home of the Ansar did he ﷺ name first?": {
+    answer: "Banu an-Najjar",
+    harder: ["Bukhari 3789: the best of the Ansar's families are those of ...: whose?", "Banu Sa'idah", "Banu Salimah", "Banu Zurayq"],
+    expert: ["Khayru dur al-Ansar, first named?", "Banu Abd al-Ashhal", "Banu al-Harith", "Banu Sa'idah"],
+    superHard: ["The clan he ﷺ put before Banu Abd al-Ashhal?", "Banu Zafar", "Banu Haram", "Banu Bayadah"],
+    extreme: ["Top of the list in Abu Usayd's hadith?", "Banu Qaynuqa'", "Banu Aslam", "Banu Mazin"]
+  },
+  "Which home came right after Banu an-Najjar?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Bukhari 3789: then those of Banu ...: whose?", "Banu Sa'idah", "Banu Zafar", "Banu Haram"],
+    expert: ["Second in the list of the Ansar's homes?", "Banu al-Harith", "Banu Salimah", "Banu Zurayq"],
+    superHard: ["The clan of Sa'd ibn Mu'adh, named second?", "Banu Bayadah", "Banu Mazin", "Banu Dinar"],
+    extreme: ["Between Banu an-Najjar and Banu al-Harith came?", "Banu Sa'idah", "Banu Najjar again", "Banu Auf"]
+  },
+  "What did he ﷺ say about all the homes of the Ansar?": {
+    answer: "There is good in all of them",
+    harder: ["Bukhari 3789: nevertheless, there is ... in all the families: what?", "Only one is blessed", "They must move", "They must join"],
+    expert: ["Fi kulli dur al-Ansar khayr means?", "Only the first is good", "Only two are good", "None is good"],
+    superHard: ["After the ranking, he ﷺ added?", "Leave the last ones", "Mix them all", "Name new ones"],
+    extreme: ["Every home of the Ansar has, he ﷺ said?", "A fault", "A leader", "A share in Khaybar"]
+  },
+  "Sa'd ibn Ubadah was told he had been given superiority over many.": {
+    answer: "True",
+    harder: "Bukhari 3789: no, but he has given you superiority to many.",
+    expert: "When Sa'd felt others were put first, he was told he was above many.",
+    superHard: "Sa'd ibn Ubadah's clan was ranked above many others.",
+    extreme: "Sa'd was answered: he has preferred you over many."
+  },
+  "What happened to Abu Usayd late in his life?": {
+    answer: "He lost his sight",
+    harder: ["Siyar 2/538: wa qad dhahaba ... fi awakhir umrih: what?", "He lost his hearing", "He moved to Egypt", "He became a ruler"],
+    expert: ["Dhahaba basaruh: Abu Usayd?", "Went to Iraq", "Lost his wealth", "Lost his son"],
+    superHard: ["Abbas ibn Sahl saw Abu Usayd after he?", "Became rich", "Left al-Madinah", "Became a judge"],
+    extreme: ["At the end of his life Abu Usayd was?", "Deaf", "Lame", "A governor"]
+  },
+  "How does Abbas ibn Sahl describe Abu Usayd's build?": {
+    answer: "Short and stocky",
+    harder: ["Siyar 2/539: ra'aytu Aba Usayd ... qasiran, ...: what?", "Tall and thin", "Very tall and strong", "Of middle height and slim"],
+    expert: ["Qasir dahdah means?", "Tall and lean", "Fat and tall", "Thin and bent"],
+    superHard: ["The build of the blind old Abu Usayd?", "Tall and broad", "Thin and tall", "Huge and tall"],
+    extreme: ["Abu Usayd's shape, in Abbas's eyes?", "Long-legged", "Very slender", "Very tall"]
+  },
+  "What colour were Abu Usayd's head and beard?": {
+    answer: "White",
+    harder: ["Siyar 2/539: ... ar-ra's wal-lihyah: what colour?", "Black", "Red with henna", "Brown"],
+    expert: ["Abyad ar-ra's: his hair was?", "Dark", "Golden", "Grey-black"],
+    superHard: ["Abu Usayd's beard in old age?", "Dyed black", "Shaved", "Red"],
+    extreme: ["The colour Abbas ibn Sahl saw?", "Dark brown", "Orange", "Jet black"]
+  },
+  "Abu Usayd had thin, sparse hair.": {
+    answer: "False",
+    harder: "Siyar 2/539: Abu Usayd was qalil ash-sha'r, with little hair.",
+    expert: "Abbas ibn Sahl saw Abu Usayd bald.",
+    superHard: "In old age Abu Usayd had almost no hair.",
+    extreme: "Abu Usayd's hair was thin and sparse, says Abbas ibn Sahl."
+  },
+  "How did Abu Usayd trim his moustache?": {
+    answer: "Very close, almost shaved",
+    harder: ["Siyar 2/539: yuhfi sharibahu ka-akhi ...: how?", "Long", "Dyed black", "Never cut"],
+    expert: ["Ihfa' ash-sharib means he trimmed it?", "Lightly", "Once a year", "Only the ends"],
+    superHard: ["Like one who shaves: his moustache was?", "Thick and long", "Curled up", "Hidden"],
+    extreme: ["Ubaydullah ibn Abi Rafi' saw his moustache?", "Grown long", "Dyed red", "Uncut"]
+  },
+  "Where were the boys when Abu Usayd passed by?": {
+    answer: "In the school",
+    harder: ["Siyar 2/539: wa nahnu fil-...: where?", "In the market", "At the well", "In the masjid courtyard"],
+    expert: ["Al-kuttab: the boys were?", "In the fields", "At home", "On the road"],
+    superHard: ["Uthman ibn Abdullah smelled them pass while he was?", "At the market", "At a wedding", "On a journey"],
+    extreme: ["The place the children sat as the four passed?", "The orchard", "The grave", "The camp"]
+  },
+  "What did the boys smell from Abu Usayd and the others?": {
+    answer: "The scent of abir",
+    harder: ["Siyar 2/539: fa-najidu minhum rih ...: what?", "Smoke", "Fresh bread", "Rose water"],
+    expert: ["Rih al-abir, which is?", "Musk only", "Oud smoke", "Pine resin"],
+    superHard: ["The scent that passed with Abu Hurayrah and Abu Usayd?", "Sweat", "Wet earth", "Fish"],
+    extreme: ["Uthman ibn Abdullah smelled?", "Camel dung", "Ink", "Leather"]
+  },
+  "They used khaluq to make their beards yellow.": {
+    answer: "True",
+    harder: "Siyar 2/539: wa huwa al-khaluq, yusaffiruna bihi lihahum.",
+    expert: "Abir, which is khaluq, yellowed their beards.",
+    superHard: "Abu Usayd and the others coloured their beards yellow with khaluq.",
+    extreme: "The khaluq scent was what made their beards yellow."
+  },
+  "Which Companion is among those who narrated from Abu Usayd?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 2/538: wa Abd al-Malik ibn Sa'id, wa ...: who?", "Abu Bakr", "Umar", "Ali"],
+    expert: ["The servant of the Prophet ﷺ who narrated from Abu Usayd?", "Bilal", "Abu Rafi'", "Thawban"],
+    superHard: ["Which famous Companion took hadith from Abu Usayd?", "Mu'adh", "Ubayy", "Abu Dharr"],
+    extreme: ["Anas, among Abu Usayd's?", "Teachers", "Sons", "Freed men"]
+  },
+  "Which son of Abu Usayd is named first among his narrators?": {
+    answer: "Al-Mundhir",
+    harder: ["Siyar 2/538: haddatha anhu banuhu: ..., wa Hamzah: who?", "Usayd", "Malik", "Rabi'ah"],
+    expert: ["The son before Hamzah and az-Zubayr?", "Sa'd", "Abbas", "Ali"],
+    superHard: ["Abu Usayd's first-named son?", "Az-Zubayr", "Hamzah", "Sahl"],
+    extreme: ["Of al-Mundhir, Hamzah and az-Zubayr, the first?", "Hamzah", "Az-Zubayr", "Usayd"]
+  },
+  "How many of Abu Usayd's hadith are in the Musnad of Baqi?": {
+    answer: "Twenty-eight",
+    harder: ["Siyar 2/539: fi Musnad Baqi ... hadithan: how many?", "Three", "Two hundred", "One thousand"],
+    expert: ["Thamaniyah wa ishrun hadith: how many?", "Eighteen", "Thirty-eight", "Forty-eight"],
+    superHard: ["Abu Usayd's count in Baqi ibn Makhlad's Musnad?", "Eight", "Ninety", "Twelve"],
+    extreme: ["Baqi's Musnad has Abu Usayd's hadith numbering?", "Five", "Sixty", "One hundred"]
+  },
+  "Abu Usayd's descendants lived in al-Madinah and Baghdad.": {
+    answer: "True",
+    harder: "Siyar 2/539: wa lahu aqib bil-Madinah wa Baghdad.",
+    expert: "Abu Usayd's line continued in al-Madinah and in Baghdad.",
+    superHard: "Adh-Dhahabi mentions Abu Usayd's descendants in two cities.",
+    extreme: "Baghdad had descendants of Abu Usayd, as did al-Madinah."
+  },
+  "In which year did Ibn Sa'd and Khalifah say Abu Usayd died?": {
+    answer: "Forty",
+    harder: ["Siyar 2/538: mata sanat ... qawl Ibn Sa'd wa Khalifah: which?", "Sixty", "Thirty", "Sixty-five"],
+    expert: ["Arba'in: Abu Usayd died in?", "Fifty", "Twenty", "Seventy"],
+    superHard: ["The year adh-Dhahabi puts first for his death?", "Thirty-five", "Forty-five", "Seventy-four"],
+    extreme: ["Not sixty or thirty but, per Ibn Sa'd?", "Twenty-five", "Fifty-five", "Eighty"]
+  },
+  "What does adh-Dhahabi say about al-Mada'ini's year sixty?": {
+    answer: "It is far off",
+    harder: ["Siyar 2/538: qala al-Mada'ini: sanat sittin, wa hadha ...: what?", "The strongest", "Agreed on", "The same as forty"],
+    expert: ["Wa hadha ba'id: adh-Dhahabi finds sixty?", "Certain", "The best", "Proven"],
+    superHard: ["How does adh-Dhahabi judge al-Mada'ini's date?", "Correct", "Agreed by all", "Found in Bukhari"],
+    extreme: ["Sixty for Abu Usayd's death is, says adh-Dhahabi?", "Sure", "Mutawatir", "Unknown to him"]
+  },
+  "To what age is Abu Usayd said to have lived?": {
+    answer: "Seventy-eight",
+    harder: ["Siyar 2/539: qila innahu asha ... sanah: how long?", "Sixty", "Ninety-five", "One hundred and twenty"],
+    expert: ["Thamaniyan wa sab'in: his age?", "Sixty-eight", "Eighty-eight", "Fifty-eight"],
+    superHard: ["The age that is said for Abu Usayd?", "Seventy", "Eighty-six", "Forty"],
+    extreme: ["Abu Usayd lived, it is said?", "Fifty years", "Ninety years", "Sixty-three years"]
+  },
+  "Abu Hafs al-Fallas gave the year thirty for his death.": {
+    answer: "True",
+    harder: "Siyar 2/538: qala Abu Hafs al-Fallas: mata sanat thalathin.",
+    expert: "Al-Fallas's year for Abu Usayd is thirty.",
+    superHard: "The earliest date given for Abu Usayd's death is al-Fallas's thirty.",
+    extreme: "Abu Hafs al-Fallas put Abu Usayd's death in the year thirty."
+  },
+  // Rafi' ibn Khadij: his life start to finish
+  // Rafi' ibn Khadij. His life in order: Siyar A'lam an-Nubala 3/181-183, Sahih al-Bukhari 2327, 2339 and 2485, and Sahih Muslim 1060 and 1361.
+  "What role did Rafi' have in al-Madinah in later years?": {
+    answer: "He gave fatwa",
+    harder: ["Siyar 3/182: kana Rafi' mimman ... bil-Madinah: what?", "Its governor", "Its market inspector", "Its army leader"],
+    expert: ["Yufti bil-Madinah: Rafi'?", "Taught poetry there", "Ruled it", "Guarded it"],
+    superHard: ["In Mu'awiyah's time, Rafi' in al-Madinah?", "Collected taxes", "Built walls", "Led the Hajj"],
+    extreme: ["What adh-Dhahabi says Rafi' did after the Prophet ﷺ?", "He sold horses", "He wrote poems", "He judged in Egypt"]
+  },
+  "In whose time, and after, did Rafi' give fatwa?": {
+    answer: "Mu'awiyah's",
+    harder: ["Siyar 3/182: yufti bil-Madinah fi zaman ... wa ba'dahu: whose?", "Abu Bakr's only", "Umar's only", "Uthman's only"],
+    expert: ["Rafi' was a mufti of al-Madinah under?", "Al-Hajjaj", "Harun", "Al-Mansur"],
+    superHard: ["The caliph named in Rafi's fatwa years?", "Umar ibn Abd al-Aziz", "Abd al-Malik only", "Al-Walid only"],
+    extreme: ["Fi zaman Mu'awiyah wa ba'dah: in the time of?", "Ali only", "Yazid only", "Marwan only"]
+  },
+  "How many people narrated hadith from Rafi'?": {
+    answer: "A number of people",
+    harder: ["Siyar 3/182: rawa ... ahadith: who?", "No one", "Only his son", "Only one man"],
+    expert: ["Jama'ah narrated from him means?", "A single student", "Nobody", "Only women"],
+    superHard: ["Rafi's narrators, by adh-Dhahabi's word?", "Just Ibn Umar", "Just Mujahid", "Just his grandson"],
+    extreme: ["Those who took hadith from Rafi' were?", "Unknown", "Only one", "None at all"]
+  },
+  "Adh-Dhahabi calls Rafi' the Companion of the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 3/181: sahib an-Nabi ﷺ.",
+    expert: "Rafi' ibn Khadij is called sahib an-Nabi ﷺ in the Siyar.",
+    superHard: "Adh-Dhahabi gives Rafi' the title Companion of the Prophet ﷺ.",
+    extreme: "In the Siyar, Rafi' is the Prophet's ﷺ Companion."
+  },
+  "Why did Rafi' not fight at Badr?": {
+    answer: "He was thought too young",
+    harder: ["Siyar 3/181: ... yawm Badr: why?", "He was ill", "He was travelling", "He was guarding wells"],
+    expert: ["Istusghira yawm Badr means Rafi'?", "Came late", "Was afraid", "Was a prisoner"],
+    superHard: ["At Badr, Rafi' was sent back for?", "His illness", "His debts", "His father's order"],
+    extreme: ["Rafi' missed Badr because of?", "A journey", "A wedding", "A wound"]
+  },
+  "Which battle was Rafi's first?": {
+    answer: "Uhud",
+    harder: ["Siyar 3/181: wa shahida ... wal-mashahid: which?", "Badr", "Khaybar", "Hunayn"],
+    expert: ["After being sent back from Badr, Rafi' fought at?", "Tabuk", "Mu'tah", "At-Ta'if"],
+    superHard: ["The battle where an arrow hit Rafi'?", "The Trench", "Badr", "Hunayn"],
+    extreme: ["Rafi's first battle, the year after Badr?", "Khaybar", "Banu Qurayzah", "Mu'tah"]
+  },
+  "After Uhud, Rafi' took part in?": {
+    answer: "The battles after it",
+    harder: ["Siyar 3/181: shahida Uhudan wa ...: what?", "No more battles", "Only Khaybar", "Only Tabuk"],
+    expert: ["Wal-mashahid: Rafi' was at?", "Uhud alone", "Badr only", "No battle"],
+    superHard: ["After his wound at Uhud, Rafi'?", "Stayed home", "Left Islam's army", "Moved to Yemen"],
+    extreme: ["Besides Uhud, adh-Dhahabi says Rafi' saw?", "Nothing else", "Only one raid", "Only the Trench"]
+  },
+  "Rafi' fought at Badr.": {
+    answer: "False",
+    harder: "Siyar 3/181: Rafi' was among the men of Badr.",
+    expert: "Rafi' was old enough to fight at Badr.",
+    superHard: "Badr was Rafi's first battle.",
+    extreme: "The Prophet ﷺ let Rafi' join the fighting at Badr."
+  },
+  "What struck Rafi' on the day of Uhud?": {
+    answer: "An arrow",
+    harder: ["Siyar 3/181: wa asabahu ... yawm Uhud: what?", "A sword", "A spear", "A stone"],
+    expert: ["Sahm: Rafi' was hit by?", "A rock", "A club", "A dagger"],
+    superHard: ["The thing whose head stayed in Rafi' all his life?", "A spear", "A sword tip", "A nail"],
+    extreme: ["Rafi's wound at Uhud came from?", "A fall", "A horse", "A rope"]
+  },
+  "What did Rafi' do with the arrow?": {
+    answer: "He pulled it out",
+    harder: ["Siyar 3/181: asabahu sahm ... fa-...: what?", "He left it in", "He broke it", "He gave it away"],
+    expert: ["Fa-intaza'ahu: Rafi'?", "Kept it", "Burned it", "Sold it"],
+    superHard: ["Rafi's own act after the arrow hit him?", "He fled", "He fainted", "He hid"],
+    extreme: ["What Rafi' did, though the head stayed in?", "Nothing", "He cut it off outside", "He asked someone else"]
+  },
+  "How long did the arrowhead stay in Rafi's body?": {
+    answer: "Until he died",
+    harder: ["Siyar 3/181: fa-baqiya an-nasl fi lahmihi ila ...: when?", "One night", "Until Khaybar", "Until Ramadan"],
+    expert: ["Ila an mat: the arrowhead stayed?", "A year", "A week", "Until the Conquest"],
+    superHard: ["The arrowhead from Uhud was in Rafi' for?", "A few days", "Ten years only", "Until Badr"],
+    extreme: ["Rafi' carried the arrowhead?", "Until healed by morning", "Until his wedding", "Until the Hajj"]
+  },
+  "Rafi' was wounded at Uhud.": {
+    answer: "True",
+    harder: "Siyar 3/181: wa asabahu sahm yawm Uhud.",
+    expert: "An arrow hit Rafi' on the day of Uhud.",
+    superHard: "Rafi' carried an arrowhead from Uhud all his life.",
+    extreme: "Uhud left Rafi' with a wound that never fully left him."
+  },
+  "What was Rafi' learned in, says adh-Dhahabi?": {
+    answer: "Sharecropping of land and orchards",
+    harder: ["Siyar 3/182: aliman bil-... wal-...: what?", "Poetry", "Medicine", "Lineage"],
+    expert: ["Al-muzara'ah wal-musaqah: Rafi' knew?", "Sailing", "Horse breeding", "Astronomy"],
+    superHard: ["Rafi's special knowledge, fitting a farmer?", "Grammar", "Archery only", "Weaving"],
+    extreme: ["What Rafi' knew well, as a man of the land?", "Trade with Syria", "Building ships", "Writing poems"]
+  },
+  "What does sahrawi say about Rafi'?": {
+    answer: "He was a man of the open country",
+    harder: ["Siyar 3/182: wa kana ...: what?", "A sailor", "A city trader", "A scribe"],
+    expert: ["Sahrawiyyan: Rafi' lived?", "At sea", "In a palace", "In Damascus"],
+    superHard: ["Rafi', described as sahrawi, was?", "A man of the sea", "A man of the palace", "A man of the market"],
+    extreme: ["Rafi', a sahrawi, was?", "A sailor of the Red Sea", "A merchant of Syria", "A clerk of the treasury"]
+  },
+  "What did Rafi' say his people did more than anyone in al-Madinah?": {
+    answer: "Worked on farms",
+    harder: ["Bukhari 2327: we worked on ... more than anybody else: what?", "Trade in cloth", "Making swords", "Keeping bees"],
+    expert: ["Akthar ahl al-Madinah haqlan: they had the most?", "Camels", "Ships", "Gold"],
+    superHard: ["Rafi's family led al-Madinah in?", "Poetry", "Archery", "Horse racing"],
+    extreme: ["What Rafi's people did most of all in al-Madinah?", "Building houses", "Weaving", "Fishing"]
+  },
+  "Rafi' was known for knowledge of farming.": {
+    answer: "True",
+    harder: "Siyar 3/182: alim bil-muzara'ah wal-musaqah.",
+    expert: "Rafi' knew the rules of sharecropping land and orchards.",
+    superHard: "Adh-Dhahabi praises Rafi' for his knowledge of farm dealings.",
+    extreme: "Farming and orchard dealings were Rafi's field of knowledge."
+  },
+  "What was the name of Rafi's uncle in this report?": {
+    answer: "Zuhayr",
+    harder: ["Bukhari 2339: my uncle ... said: who?", "Zubayr", "Zayd", "Ziyad"],
+    expert: ["Ammi ...: Rafi's uncle was?", "Zuhrah", "Zaynab", "Zufar"],
+    superHard: ["The uncle who said: we hear and obey?", "Zayd ibn Arqam", "Zubayr ibn al-Awwam", "Zurarah"],
+    extreme: ["Rafi's uncle in Bukhari 2339?", "Khadij", "Hanzalah", "Bashir"]
+  },
+  "What did the uncle say about the thing they were told to leave?": {
+    answer: "It was a help to us",
+    harder: ["Bukhari 2339: forbade us to do a thing which was a source of ...: what?", "Harm", "A new custom", "Roman habit"],
+    expert: ["Kana bina rafiqan: the practice was?", "Wasteful", "Forbidden before", "From the Jews"],
+    superHard: ["Zuhayr found the forbidden way?", "Useless", "Too hard", "Old-fashioned"],
+    extreme: ["The uncle admitted the practice was?", "Evil to them", "Unknown to them", "Costly to them"]
+  },
+  "How did Rafi' answer his uncle?": {
+    answer: "Whatever he ﷺ said was right",
+    harder: ["Bukhari 2339: I said: whatever Allah's Messenger ﷺ said was ...: what?", "We will keep doing it", "Ask Abu Bakr", "Wait a year"],
+    expert: ["Rafi's reply to the uncle's regret?", "Let us argue", "Let us move", "Let us ignore it"],
+    superHard: ["Rafi's answer showed?", "Doubt", "Anger", "Fear of loss"],
+    extreme: ["Ma qala Rasul Allah ﷺ fa-huwa haqq: Rafi' said?", "It was a mistake", "It was for others", "It was temporary"]
+  },
+  "The uncle ended by saying: we hear and obey.": {
+    answer: "True",
+    harder: "Bukhari 2339: I said: we hear and obey.",
+    expert: "Sami'na wa ata'na was Zuhayr's answer to the Prophet ﷺ.",
+    superHard: "Zuhayr accepted the order with: we hear and obey.",
+    extreme: "Rafi's uncle obeyed, saying: we hear and we obey."
+  },
+  "After which prayer did this happen?": {
+    answer: "Asr",
+    harder: ["Bukhari 2485: we used to offer the ... prayer with the Prophet ﷺ: which?", "Fajr", "Dhuhr", "Isha"],
+    expert: ["The afternoon prayer after which the camel was cooked?", "Maghrib", "Duha", "Witr"],
+    superHard: ["Rafi' prayed which prayer before the meal?", "Jumu'ah", "Eid", "Tahajjud"],
+    extreme: ["Salat al-Asr: Rafi's meal came after?", "Fajr", "Isha", "Tarawih"]
+  },
+  "Into how many parts was the camel's meat shared?": {
+    answer: "Ten",
+    harder: ["Bukhari 2485: divided in ... parts: how many?", "Two", "Seven", "Forty"],
+    expert: ["Ashar qisam: the parts were?", "Three", "Twenty", "Five"],
+    superHard: ["The shares of the camel's meat after Asr?", "Four", "Eight", "Twelve"],
+    extreme: ["How many portions in Rafi's report?", "Six", "Nine", "Thirty"]
+  },
+  "By when was the meat cooked and eaten?": {
+    answer: "Before sunset",
+    harder: ["Bukhari 2485: we would eat the cooked meat before ...: when?", "After Isha", "Next morning", "Midnight"],
+    expert: ["Qabla mughib ash-shams: eaten?", "At Fajr", "After Witr", "At noon"],
+    superHard: ["The meal ended before?", "Noon", "Dawn", "Duha"],
+    extreme: ["They finished eating before the time of?", "Isha", "Fajr", "Dhuhr"]
+  },
+  "Rafi's report shows Asr was prayed early in the afternoon.": {
+    answer: "True",
+    harder: "Bukhari 2485: they prayed Asr, prepared a camel, and ate before sunset.",
+    expert: "There was time after Asr to cook and eat before sunset.",
+    superHard: "Asr with the Prophet ﷺ left enough daylight for a full meal.",
+    extreme: "A camel cooked after Asr and eaten before sunset shows an early Asr."
+  },
+  "How many camels did Abu Sufyan and the others each receive?": {
+    answer: "One hundred",
+    harder: ["Muslim 1060a: gave ... one hundred camels: how many?", "Ten", "Fifty", "One thousand"],
+    expert: ["Mi'at min al-ibil: each got?", "Twenty", "Seventy", "Two hundred"],
+    superHard: ["The gift to Safwan, Uyaynah and al-Aqra' each?", "Five", "Forty", "Three hundred"],
+    extreme: ["The number Abbas ibn Mirdas got completed to?", "Thirty", "Sixty", "Five hundred"]
+  },
+  "Who was given less and spoke a poem about it?": {
+    answer: "Abbas ibn Mirdas",
+    harder: ["Muslim 1060a: and gave to ... less than this number: who?", "Safwan ibn Umayyah", "Abu Sufyan", "Al-Aqra' ibn Habis"],
+    expert: ["The poet who said his father Mirdas was not less?", "Uyaynah ibn Hisn", "Alqamah ibn Ulathah", "Hassan ibn Thabit"],
+    superHard: ["Who said: I am in no way inferior to them?", "Abu Sufyan", "Safwan", "Al-Aqra'"],
+    extreme: ["The man whose share was completed after his poem?", "Uyaynah", "Suhayl ibn Amr", "Hakim ibn Hizam"]
+  },
+  "What did he ﷺ do after the poem?": {
+    answer: "Completed a hundred for him",
+    harder: ["Muslim 1060a: then completed one ... for him: what?", "Took back his share", "Sent him away", "Gave him a horse"],
+    expert: ["Fa-atamma lahu mi'ah: he ﷺ?", "Punished him", "Ignored him", "Halved it"],
+    superHard: ["Abbas ibn Mirdas ended up with?", "Nothing", "Fifty", "Ten"],
+    extreme: ["His ﷺ answer to Abbas's poem?", "Silence", "A rebuke", "A poem back"]
+  },
+  "These gifts were from the spoils of Hunayn.": {
+    answer: "True",
+    harder: "Muslim 1060b: he distributed the spoils of Hunain, and he gave Abu Sufyan a hundred camels.",
+    expert: "The hundred camels came from the spoils of Hunayn.",
+    superHard: "Rafi's report of the hundred camels is about Hunayn.",
+    extreme: "Hunayn's spoils were given to win over hearts, as Rafi' reports."
+  },
+  "Which prophet made Makkah sacred, in Rafi's hadith?": {
+    answer: "Ibrahim",
+    harder: ["Muslim 1361a: ... declared Mecca as sacred: who?", "Musa", "Nuh", "Isma'il"],
+    expert: ["Harrama Makkah, in Rafi's hadith?", "Dawud", "Sulayman", "Isa"],
+    superHard: ["The prophet Madinah's sanctity is compared to?", "Yusuf", "Ya'qub", "Hud"],
+    extreme: ["Khalilullah who made Makkah a haram?", "Adam", "Salih", "Shu'ayb"]
+  },
+  "What did he ﷺ make sacred between its two lava fields?": {
+    answer: "Al-Madinah",
+    harder: ["Muslim 1361a: between its two stony grounds, meaning: where?", "Khaybar", "At-Ta'if", "Badr"],
+    expert: ["Ma bayna labatayha: the city is?", "Makkah", "Jerusalem", "Tabuk"],
+    superHard: ["The second sacred city in Rafi's hadith?", "Damascus", "Kufah", "Yanbu'"],
+    extreme: ["The haram between two lava fields is?", "Mina", "Arafah", "Hunayn"]
+  },
+  "Whose khutbah left out al-Madinah's sacredness?": {
+    answer: "Marwan ibn al-Hakam",
+    harder: ["Muslim 1361b: ... addressed people and made mention of Mecca: who?", "Mu'awiyah", "Sa'id ibn al-As", "Al-Walid ibn Utbah"],
+    expert: ["The khatib Rafi' called out to?", "Ziyad", "Amr ibn al-As", "Abdullah ibn az-Zubayr"],
+    superHard: ["Who fell silent and said: I too have heard some of it?", "Abu Hurayrah", "Ibn Umar", "Jabir"],
+    extreme: ["Rafi' corrected the khutbah of?", "Abd al-Malik", "Yazid", "Al-Mughirah"]
+  },
+  "Rafi' said he had it written down on Khawlani parchment.": {
+    answer: "True",
+    harder: "Muslim 1361b: with us written on Khaulani parchment.",
+    expert: "Rafi' offered to read it to Marwan from Khawlani parchment.",
+    superHard: "The sanctity of al-Madinah was written on parchment with Rafi'.",
+    extreme: "Rafi' had the hadith in writing, on Khawlani parchment."
+  },
+  "Which son of Rafi' narrated from him?": {
+    answer: "Rifa'ah",
+    harder: ["Siyar 3/182: wa ibnuhu ... ibn Rafi': who?", "Khadij", "Abayah", "Bashir"],
+    expert: ["Abayah's father, Rafi's son?", "Hanzalah", "Mujahid", "Nafi'"],
+    superHard: ["Rafi's son among his narrators?", "Ata'", "Thabit", "Sa'ib"],
+    extreme: ["The son named in Rafi's list of narrators?", "Zuhayr", "Rafi' the younger", "Adi"]
+  },
+  "Who was Abayah ibn Rifa'ah to Rafi'?": {
+    answer: "His grandson",
+    harder: ["Siyar 3/182: wa ... Abayah ibn Rifa'ah: what?", "His brother", "His uncle", "His freed man"],
+    expert: ["Hafiduh: Abayah was Rafi's?", "Cousin", "Nephew", "Teacher"],
+    superHard: ["Rifa'ah's son Abayah was Rafi's?", "Son", "Father", "Neighbour"],
+    extreme: ["How was Abayah related to Rafi'?", "Son-in-law", "Uncle", "Student only"]
+  },
+  "Which Companion is among Rafi's narrators?": {
+    answer: "As-Sa'ib ibn Yazid",
+    harder: ["Siyar 3/182: Bashir ibn Yasar, Hanzalah ibn Qays, wa ...: who?", "Abu Bakr", "Uthman", "Mu'adh"],
+    expert: ["The young Companion who narrated from Rafi'?", "Bilal", "Salman", "Abu Ubaydah"],
+    superHard: ["After Hanzalah ibn Qays in the list?", "Umar", "Ali", "Talhah"],
+    extreme: ["The Companion with Bashir and Hanzalah in Rafi's list?", "Abu Musa", "Abu Ayyub", "Abu Talhah"]
+  },
+  "Nafi', the freed man of Ibn Umar, narrated from Rafi'.": {
+    answer: "True",
+    harder: "Siyar 3/182: wa Ata' ibn Abi Rabah, wa Mujahid, wa Nafi' al-Umari.",
+    expert: "Nafi' al-Umari is in Rafi's list of narrators.",
+    superHard: "Rafi' had Nafi' among his students, with Ata' and Mujahid.",
+    extreme: "Ibn Umar's freed man Nafi' took hadith from Rafi'."
+  },
+  "Who carried Rafi's bier on his shoulder?": {
+    answer: "Ibn Umar",
+    harder: ["Siyar 3/182: ra'aytu ... akhadha bi-amuday janazat Rafi': who?", "Ibn Abbas", "Abu Hurayrah", "Jabir"],
+    expert: ["The Companion who walked in front of Rafi's bier?", "Anas", "Abu Sa'id", "Zayd ibn Thabit"],
+    superHard: ["Who agreed to wait a night for the villagers?", "Marwan", "Ibn az-Zubayr", "Abu Usayd"],
+    extreme: ["Who said: do not pray over him until the sun rises?", "Ibn Mas'ud", "Abu Dharr", "Salman"]
+  },
+  "Where did Ibn Umar walk with the bier?": {
+    answer: "In front of it, to the grave",
+    harder: ["Siyar 3/182: yamshi bayna yaday as-sarir hatta ...: where?", "Behind it", "Beside the women", "He rode"],
+    expert: ["Bayna yaday as-sarir: Ibn Umar walked?", "Far behind", "On a horse", "Not at all"],
+    superHard: ["Ibn Umar walked with the bier until?", "The masjid", "The market", "The city gate only"],
+    extreme: ["His place with the bier, all the way to the grave?", "At the very back", "In a cart", "On a mule"]
+  },
+  "Why did people ask to delay the burial for a night?": {
+    answer: "To tell the people of the villages",
+    harder: ["Siyar 3/182: akhkhiruhu laylatahu li-...: why?", "Wait for rain", "Wait for the governor", "Dig deeper"],
+    expert: ["Li-yu'dhinu ahl al-qura: the delay was?", "To find a shroud", "To buy perfume", "To find a camel"],
+    superHard: ["Ibn Umar said: what a good idea, about?", "Burying at night", "Burying in the masjid", "Burying far away"],
+    extreme: ["The reason for waiting a night with Rafi's body?", "A storm", "A battle", "A feast"]
+  },
+  "Ibn Umar said: do not pray over him until the sun rises.": {
+    answer: "True",
+    harder: "Siyar 3/183: la tusallu alayhi hatta tatlu' ash-shams.",
+    expert: "The bier came before sunrise, and Ibn Umar said wait for the sun.",
+    superHard: "Ibn Umar delayed the funeral prayer until after sunrise.",
+    extreme: "Rafi's funeral prayer waited until the sun had risen."
+  },
+  "How old was Rafi' when he died?": {
+    answer: "Eighty-six",
+    harder: ["Siyar 3/182: wa lahu ... sanah: how old?", "Sixty", "Seventy", "One hundred"],
+    expert: ["Sitt wa thamanun: his age?", "Seventy-six", "Ninety-six", "Sixty-six"],
+    superHard: ["Al-Waqidi's report: wa huwa ibn ...?", "Fifty-six", "Eighty", "Ninety"],
+    extreme: ["The age adh-Dhahabi and al-Waqidi agree on?", "Seventy-eight", "Sixty-three", "One hundred and twenty"]
+  },
+  "In which years does adh-Dhahabi place his death?": {
+    answer: "Seventy-three or seventy-four",
+    harder: ["Siyar 3/182: tuwuffiya fi sanat arba' aw thalath wa ...: which?", "Forty or forty-one", "Fifty-two", "Ninety"],
+    expert: ["Sab'in, with three or four: the years?", "Sixty-three or sixty-four", "Eighty-three or eighty-four", "Thirty-three or thirty-four"],
+    superHard: ["The two years given for Rafi's death?", "Sixty-six or sixty-eight", "Forty or sixty", "Fifty or fifty-one"],
+    extreme: ["Rafi' died in, says adh-Dhahabi?", "Fifty-eight", "Thirty", "One hundred"]
+  },
+  "Through Bashir ibn Yasar, al-Waqidi places his death when?": {
+    answer: "At the start of seventy-four",
+    harder: ["Siyar 3/183: mata Rafi' fi ... sanat arba' wa sab'in: when?", "The end of sixty", "Ramadan of fifty", "The start of thirty"],
+    expert: ["Fi awwal sanat arba' wa sab'in: when?", "The end of seventy", "The middle of eighty", "The start of sixty"],
+    superHard: ["Al-Waqidi's date, from Rafi's own children?", "The end of seventy-three", "The start of seventy", "The end of eighty"],
+    extreme: ["When the year seventy-four had just begun, Rafi'?", "Went on Hajj", "Became mufti", "Married"]
+  },
+  "Rafi' left a number of sons.": {
+    answer: "True",
+    harder: "Siyar 3/182: wa lahu iddat banin.",
+    expert: "Rafi' ibn Khadij had several sons.",
+    superHard: "Adh-Dhahabi mentions Rafi's many sons.",
+    extreme: "Rafi' died leaving a number of sons."
   }
 };

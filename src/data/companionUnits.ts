@@ -12291,4 +12291,294 @@ const ZAYD_ARQAM: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM];
+const ABU_USAYD: DeepUnit = {
+  key: "abu-usayd",
+  topicId: "sahabah",
+  branchId: "sahabi-abu-usayd",
+  branch: { title: "Abu Usayd as-Sa'idi", description: "A senior man of the Ansar who fought at Badr and carried his clan's banner." },
+  name: "Abu Usayd as-Sa'idi",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "a-senior-man-of-the-ansar",
+      title: "A senior man of the Ansar",
+      line: "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah, was at Badr.",
+      facts: ["His name was Malik ibn Rabi'ah ibn al-Badan", "He was one of the senior men of the Ansar", "He was at Badr and the battles after it"],
+      source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "أبو أسيد الساعدي مالك بن ربيعة بن البدن"),
+      difficulty: 2,
+      questions: [
+        { q: "What was the real name of Abu Usayd as-Sa'idi?", a: "Malik ibn Rabi'ah", wrong: ["Sahl ibn Sa'd", "Sa'd ibn Ubadah", "Malik ibn Sinan"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "واسمه: مالك بن ربيعة بن البدن"), why: "His name was Malik ibn Rabi'ah ibn al-Badan." },
+        { q: "How does adh-Dhahabi rank Abu Usayd among the Ansar?", a: "One of their senior men", wrong: ["One of their youngest", "One of their poets", "One of their newcomers"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "من كبراء الأنصار."), why: "He says he was min kubara' al-Ansar, one of the senior men of the Ansar." },
+        { q: "Which battle does adh-Dhahabi name first for Abu Usayd?", a: "Badr", wrong: ["Only Uhud", "Only Hunayn", "None at all"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "شهد: بدرا، والمشاهد."), why: "He took part in Badr and the battles after it." },
+        { q: "Abu Usayd's cousin Malik ibn Mas'ud was also at Badr.", tf: true, source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "وشهد بدرا: ابن عمه؛ مالك بن مسعود بن البدن."), why: "His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr." }
+      ]
+    },
+    {
+      slug: "save-your-arrows",
+      title: "Save your arrows",
+      line: "At Badr he ﷺ said: shoot only when they come near.",
+      facts: ["Abu Usayd stood in the rows at Badr", "He ﷺ said: shoot when they come near", "Use your arrows sparingly"],
+      source: hadith("bukhari", "3985", "Abu Usayd as-Sa'idi", "Sahih", "On the day of Badr the Messenger of Allah ﷺ said to us: when your enemy comes near you, shoot at them, but use your arrows sparingly.", "shoot at them but use your arrows sparingly"),
+      difficulty: 3,
+      questions: [
+        { q: "At which battle did Abu Usayd hear the order about arrows?", a: "Badr", wrong: ["Uhud", "Hunayn", "Khaybar"], why: "On the day of the battle of Badr, Allah's Messenger ﷺ said it to us." },
+        { q: "When were they told to shoot?", a: "When the enemy came near", wrong: ["At first sight of the enemy", "At night only", "After the duels"], source: hadith("bukhari", "3985", "Abu Usayd as-Sa'idi", "Sahih", "On the day of Badr the Messenger of Allah ﷺ said to us: when your enemy comes near you, shoot at them, but use your arrows sparingly.", "When your enemy comes near to you"), why: "He said: when your enemy comes near to you, shoot at them." },
+        { q: "How were they told to use their arrows?", a: "Sparingly", wrong: ["All at once", "Only at horses", "Only from the hill"], why: "Shoot at them, but use your arrows sparingly." },
+        { q: "Abu Usayd says they stood in rows facing Quraysh at Badr.", tf: true, source: hadith("bukhari", "2900", "Abu Usayd as-Sa'idi", "Sahih", "On the day of Badr, when we stood in rows facing Quraysh and they stood in rows facing us, the Prophet ﷺ said: when they come near you, shoot arrows at them.", "and they stood in rows against us, the Prophet"), why: "On the day of Badr we stood in rows against Quraysh, and they stood in rows against us." }
+      ]
+    },
+    {
+      slug: "the-banner-of-banu-saidah",
+      title: "The banner of Banu Sa'idah",
+      line: "On the day of the Conquest, Abu Usayd carried his clan's banner.",
+      facts: ["His clan was Banu Sa'idah of the Ansar", "He carried their banner at the Conquest", "Ibn Sa'd reports it"],
+      source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "وكانت مع أبي أسيد راية بني ساعدة يوم الفتح"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose banner did Abu Usayd carry on the day of the Conquest?", a: "Banu Sa'idah", wrong: ["Banu an-Najjar", "Banu Salimah", "Banu Abd al-Ashhal"], why: "Ibn Sa'd said: Abu Usayd had the banner of Banu Sa'idah on the day of the Conquest." },
+        { q: "On which day did Abu Usayd carry the banner?", a: "The day of the Conquest", wrong: ["The day of Badr", "The day of the Trench", "The day of Tabuk"], why: "He carried it yawm al-Fath, on the day of the Conquest of Makkah." },
+        { q: "Who reports that Abu Usayd carried the banner?", a: "Ibn Sa'd", wrong: ["Al-Waqidi", "Ibn Ishaq", "Az-Zuhri"], why: "Qala Ibn Sa'd: the banner of Banu Sa'idah was with Abu Usayd." },
+        { q: "Abu Usayd's nisbah as-Sa'idi is from Banu Sa'idah.", tf: true, why: "He is as-Sa'idi, and he carried the banner of his clan Banu Sa'idah." }
+      ]
+    },
+    {
+      slug: "good-in-every-home",
+      title: "Good in every home",
+      line: "Abu Usayd narrated the ranking of the Ansar's homes.",
+      facts: ["Banu an-Najjar came first", "Banu Sa'idah were named too", "There is good in every home of the Ansar"],
+      source: hadith("bukhari", "3789", "Abu Usayd as-Sa'idi", "Sahih", "The Prophet ﷺ said: the best homes of the Ansar are Banu an-Najjar, then Banu Abd al-Ashhal, then Banu al-Harith ibn al-Khazraj, then Banu Sa'idah, and in every home of the Ansar there is good.", "nevertheless, there is good in all the families"),
+      difficulty: 3,
+      questions: [
+        { q: "Which home of the Ansar did he ﷺ name first?", a: "Banu an-Najjar", wrong: ["Banu Sa'idah", "Banu Salimah", "Banu Zurayq"], why: "The best of the Ansar's homes are those of Banu an-Najjar." },
+        { q: "Which home came right after Banu an-Najjar?", a: "Banu Abd al-Ashhal", wrong: ["Banu Sa'idah", "Banu Zafar", "Banu Haram"], why: "Banu an-Najjar, and then Banu Abd al-Ashhal." },
+        { q: "What did he ﷺ say about all the homes of the Ansar?", a: "There is good in all of them", wrong: ["Only one is blessed", "They must move to Makkah", "They must join together"], why: "Nevertheless, there is good in all the families of the Ansar." },
+        { q: "Sa'd ibn Ubadah was told he had been given superiority over many.", tf: true, source: hadith("bukhari", "3789", "Abu Usayd as-Sa'idi", "Sahih", "The Prophet ﷺ said: the best homes of the Ansar are Banu an-Najjar, then Banu Abd al-Ashhal, then Banu al-Harith ibn al-Khazraj, then Banu Sa'idah, and in every home of the Ansar there is good.", "No, but he has given you superiority to many"), why: "Someone said to him: no, but he has given you superiority to many." }
+      ]
+    },
+    {
+      slug: "short-and-white-bearded",
+      title: "Short and white-bearded",
+      line: "In old age he was short, stocky and white-bearded.",
+      facts: ["He lost his sight late in life", "He was short and stocky", "His head and beard were white"],
+      source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "قصيرا، دحداحا، أبيض الرأس واللحية، كثير الشعر"),
+      difficulty: 3,
+      questions: [
+        { q: "What happened to Abu Usayd late in his life?", a: "He lost his sight", wrong: ["He lost his hearing", "He moved to Egypt", "He became a ruler"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "وقد ذهب بصره في أواخر عمره."), why: "Adh-Dhahabi says: his sight went at the end of his life." },
+        { q: "How does Abbas ibn Sahl describe Abu Usayd's build?", a: "Short and stocky", wrong: ["Tall and thin", "Very tall and strong", "Of middle height and slim"], why: "He said: I saw him short, dahdah, stocky." },
+        { q: "What colour were Abu Usayd's head and beard?", a: "White", wrong: ["Black", "Red with henna", "Brown"], why: "He was abyad ar-ra's wal-lihyah, white of head and beard." },
+        { q: "Abu Usayd had thin, sparse hair.", tf: false, why: "No. He was kathir ash-sha'r, with thick hair." }
+      ]
+    },
+    {
+      slug: "trimmed-and-scented",
+      title: "Trimmed and scented",
+      line: "He trimmed his moustache and yellowed his beard.",
+      facts: ["He trimmed his moustache very close", "Children smelled the scent of abir from him", "It was khaluq, used to make beards yellow"],
+      source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "رأيت أبا أسيد يحفي شاربه كأخي الحلق"),
+      difficulty: 4,
+      questions: [
+        { q: "How did Abu Usayd trim his moustache?", a: "Very close, almost shaved", wrong: ["He left it long", "He dyed it black", "He never cut it"], why: "Ubaydullah said: I saw him trim his moustache like one who shaves." },
+        { q: "Where were the boys when Abu Usayd passed by?", a: "In the school", wrong: ["In the market", "At the well", "In the masjid courtyard"], source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "يمرون بنا، ونحن في الكتاب"), why: "Uthman ibn Abdullah said: they would pass by us while we were in the kuttab, the school." },
+        { q: "What did the boys smell from Abu Usayd and the others?", a: "The scent of abir", wrong: ["Smoke", "Fresh bread", "Rose water"], source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "فنجد منهم ريح العبير، وهو الخلوق، يصفرون به لحاهم"), why: "We would smell from them the scent of abir, which is khaluq." },
+        { q: "They used khaluq to make their beards yellow.", tf: true, source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "فنجد منهم ريح العبير، وهو الخلوق، يصفرون به لحاهم"), why: "It was khaluq, with which they made their beards yellow." }
+      ]
+    },
+    {
+      slug: "sons-and-students",
+      title: "Sons and students",
+      line: "His sons and even Anas ibn Malik narrated from him.",
+      facts: ["His sons al-Mundhir, Hamzah and az-Zubayr narrated", "Anas ibn Malik narrated from him", "Baqi's Musnad has 28 of his hadith"],
+      source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "حدث عنه: بنوه؛ المنذر، وحمزة، والزبير"),
+      difficulty: 3,
+      questions: [
+        { q: "Which Companion is among those who narrated from Abu Usayd?", a: "Anas ibn Malik", wrong: ["Abu Bakr", "Umar", "Ali"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "وعبد الملك بن سعيد، وأنس بن مالك"), why: "Those who narrated from him include Abd al-Malik ibn Sa'id and Anas ibn Malik." },
+        { q: "Which son of Abu Usayd is named first among his narrators?", a: "Al-Mundhir", wrong: ["Usayd", "Malik", "Rabi'ah"], why: "His sons narrated from him: al-Mundhir, Hamzah and az-Zubayr." },
+        { q: "How many of Abu Usayd's hadith are in the Musnad of Baqi?", a: "Twenty-eight", wrong: ["Three", "Two hundred", "One thousand"], source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "وقع له في (مسند بقي) : ثمانية وعشرون حديثا."), why: "In the Musnad of Baqi he has twenty-eight hadith." },
+        { q: "Abu Usayd's descendants lived in al-Madinah and Baghdad.", tf: true, source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "وله عقب بالمدينة، وبغداد"), why: "He has descendants in al-Madinah and Baghdad." }
+      ]
+    },
+    {
+      slug: "the-year-of-his-death",
+      title: "The year of his death",
+      line: "Ibn Sa'd and Khalifah say he died in the year forty.",
+      facts: ["Ibn Sa'd and Khalifah: the year forty", "Adh-Dhahabi calls sixty far off", "It is said he lived to seventy-eight"],
+      source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "مات: سنة أربعين، وهو قول ابن سعد، وخليفة."),
+      difficulty: 4,
+      questions: [
+        { q: "In which year did Ibn Sa'd and Khalifah say Abu Usayd died?", a: "Forty", wrong: ["Sixty", "Thirty", "Sixty-five"], why: "He died in the year forty, the view of Ibn Sa'd and Khalifah." },
+        { q: "What does adh-Dhahabi say about al-Mada'ini's year sixty?", a: "It is far off", wrong: ["It is the strongest", "It is agreed on", "It is the same as forty"], source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "وقال المدائني: توفي سنة ستين - وهذا بعيد -."), why: "Al-Mada'ini said the year sixty, and adh-Dhahabi says: this is far off." },
+        { q: "To what age is Abu Usayd said to have lived?", a: "Seventy-eight", wrong: ["Sixty", "Ninety-five", "One hundred and twenty"], source: siyar(2, 539, "Abu Usayd as-Sa'idi", "Ibn Sa'd said: Abu Usayd carried the banner of Banu Sa'idah on the day of the Conquest. Abbas ibn Sahl ibn Sa'd said: I saw Abu Usayd after he had lost his sight: short and stocky, white of head and beard, with thick hair. Ubaydullah ibn Abi Rafi' said: I saw Abu Usayd trim his moustache very close, like one who shaves. Uthman ibn Abdullah said: Abu Hurayrah, Abu Usayd, Abu Qatadah and Ibn Umar would pass by us while we were in the school, and we would smell from them the scent of abir, which is khaluq, with which they made their beards yellow. It is said he lived to seventy-eight. He has descendants in al-Madinah and Baghdad. In the Musnad of Baqi he has twenty-eight hadith. His cousin Malik ibn Mas'ud ibn al-Badan was also at Badr.", "وقيل: إنه عاش ثمانيا وسبعين سنة"), why: "It is said he lived seventy-eight years." },
+        { q: "Abu Hafs al-Fallas gave the year thirty for his death.", tf: true, source: siyar(2, 538, "Abu Usayd as-Sa'idi", "Abu Usayd as-Sa'idi, Malik ibn Rabi'ah ibn al-Badan. He was one of the senior men of the Ansar. He took part in Badr and the battles after it. His name was Malik ibn Rabi'ah ibn al-Badan. He has hadith. He lost his sight late in his life. Those who narrated from him include his sons al-Mundhir, Hamzah and az-Zubayr, Abbas ibn Sahl ibn Sa'd, Abd al-Malik ibn Sa'id, Anas ibn Malik, Abu Salamah ibn Abd ar-Rahman, his freed man Ali ibn Ubayd as-Sa'idi, and a group. He died in the year forty, which is the view of Ibn Sa'd and Khalifah. Al-Mada'ini said he died in the year sixty, and this is far off. Stranger still is the view of Abu al-Qasim ibn Mandah: the year sixty-five. Abu Hafs al-Fallas said he died in the year thirty.", "وقال أبو حفص الفلاس: مات سنة ثلاثين."), why: "Abu Hafs al-Fallas said he died in the year thirty." }
+      ]
+    }
+  ]
+};
+
+const RAFI: DeepUnit = {
+  key: "rafi-khadij",
+  topicId: "sahabah",
+  branchId: "sahabi-rafi-ibn-khadij",
+  branch: { title: "Rafi' ibn Khadij", description: "Too young for Badr, wounded at Uhud, a mufti of al-Madinah." },
+  name: "Rafi' ibn Khadij",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "companion-and-mufti",
+      title: "Companion and mufti",
+      line: "Rafi' ibn Khadij gave fatwa in al-Madinah for years.",
+      facts: ["He was a Companion of the Prophet ﷺ", "Many people narrated from him", "He gave fatwa in al-Madinah in Mu'awiyah's time"],
+      source: siyar(3, 181, "Rafi' ibn Khadij", "Rafi' ibn Khadij ibn Rafi' ibn Adi al-Ansari, of al-Madinah, the Companion of the Prophet ﷺ. He was thought too young on the day of Badr. He took part in Uhud and the battles after it. An arrow struck him on the day of Uhud; he pulled it out, and the arrowhead stayed in his flesh until he died.", "الخزرجي، المدني، صاحب النبي"),
+      difficulty: 2,
+      questions: [
+        { q: "What role did Rafi' have in al-Madinah in later years?", a: "He gave fatwa", wrong: ["He was its governor", "He was its market inspector", "He led its army"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "كان رافع بن خديج ممن يفتي بالمدينة في زمن معاوية وبعده."), why: "Adh-Dhahabi says he was one of those who gave fatwa in al-Madinah." },
+        { q: "In whose time, and after, did Rafi' give fatwa?", a: "Mu'awiyah's", wrong: ["Abu Bakr's only", "Umar's only", "Uthman's only"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "كان رافع بن خديج ممن يفتي بالمدينة في زمن معاوية وبعده."), why: "He gave fatwa in al-Madinah in the time of Mu'awiyah and after him." },
+        { q: "How many people narrated hadith from Rafi'?", a: "A number of people", wrong: ["No one", "Only his son", "Only one man"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "روى: جماعة أحاديث."), why: "Adh-Dhahabi says: a group narrated hadith from him." },
+        { q: "Adh-Dhahabi calls Rafi' the Companion of the Prophet ﷺ.", tf: true, why: "He calls him sahib an-Nabi ﷺ, the Companion of the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "too-young-for-badr",
+      title: "Too young for Badr",
+      line: "Sent back at Badr for his age, Rafi' fought at Uhud.",
+      facts: ["He was thought too young at Badr", "He took part in Uhud", "He was at the battles after it"],
+      source: siyar(3, 181, "Rafi' ibn Khadij", "Rafi' ibn Khadij ibn Rafi' ibn Adi al-Ansari, of al-Madinah, the Companion of the Prophet ﷺ. He was thought too young on the day of Badr. He took part in Uhud and the battles after it. An arrow struck him on the day of Uhud; he pulled it out, and the arrowhead stayed in his flesh until he died.", "استصغر يوم بدر، وشهد أحدا والمشاهد"),
+      difficulty: 2,
+      questions: [
+        { q: "Why did Rafi' not fight at Badr?", a: "He was thought too young", wrong: ["He was ill", "He was travelling", "He was guarding al-Madinah's wells"], why: "Istusghira yawma Badr: he was thought too young on the day of Badr." },
+        { q: "Which battle was Rafi's first?", a: "Uhud", wrong: ["Badr", "Khaybar", "Hunayn"], why: "He was too young for Badr, and took part in Uhud and the battles after it." },
+        { q: "After Uhud, Rafi' took part in?", a: "The battles after it", wrong: ["No more battles", "Only Khaybar", "Only Tabuk"], why: "He took part in Uhud wal-mashahid, and the battles after it." },
+        { q: "Rafi' fought at Badr.", tf: false, why: "No. He was thought too young on the day of Badr." }
+      ]
+    },
+    {
+      slug: "the-arrowhead",
+      title: "The arrowhead",
+      line: "An arrowhead from Uhud stayed in his body all his life.",
+      facts: ["An arrow struck him at Uhud", "He pulled it out himself", "The arrowhead stayed until he died"],
+      source: siyar(3, 181, "Rafi' ibn Khadij", "Rafi' ibn Khadij ibn Rafi' ibn Adi al-Ansari, of al-Madinah, the Companion of the Prophet ﷺ. He was thought too young on the day of Badr. He took part in Uhud and the battles after it. An arrow struck him on the day of Uhud; he pulled it out, and the arrowhead stayed in his flesh until he died.", "وأصابه سهم يوم أحد، فانتزعه، فبقي النصل في لحمه إلى أن مات."),
+      difficulty: 3,
+      questions: [
+        { q: "What struck Rafi' on the day of Uhud?", a: "An arrow", wrong: ["A sword", "A spear", "A stone"], why: "An arrow struck him on the day of Uhud." },
+        { q: "What did Rafi' do with the arrow?", a: "He pulled it out", wrong: ["He left it in", "He broke it off", "He gave it to the Prophet ﷺ"], why: "Fa-intaza'ahu: he pulled it out." },
+        { q: "How long did the arrowhead stay in Rafi's body?", a: "Until he died", wrong: ["One night", "Until Khaybar", "Until the next Ramadan"], why: "The arrowhead stayed in his flesh until he died." },
+        { q: "Rafi' was wounded at Uhud.", tf: true, why: "An arrow struck him on the day of Uhud." }
+      ]
+    },
+    {
+      slug: "a-man-of-the-fields",
+      title: "A man of the fields",
+      line: "Rafi's family worked the land more than anyone in al-Madinah.",
+      facts: ["He was a man of the open country", "He knew sharecropping of land and orchards", "His people farmed more than anyone in al-Madinah"],
+      source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "وكان صحراويا، عالما بالمزارعة والمساقاة."),
+      difficulty: 3,
+      questions: [
+        { q: "What was Rafi' learned in, says adh-Dhahabi?", a: "Sharecropping of land and orchards", wrong: ["Poetry", "Medicine", "Lineage"], why: "He was alim bil-muzara'ah wal-musaqah, learned in sharecropping of land and orchards." },
+        { q: "What does sahrawi say about Rafi'?", a: "He was a man of the open country", wrong: ["He was a sailor", "He was a city trader", "He was a scribe"], why: "Adh-Dhahabi says: kana sahrawiyyan, a man of the open country." },
+        { q: "What did Rafi' say his people did more than anyone in al-Madinah?", a: "Worked on farms", wrong: ["Traded in cloth", "Made swords", "Kept bees"], source: hadith("bukhari", "2327", "Rafi' ibn Khadij", "Sahih", "Rafi' said: we worked on farms more than anybody else in al-Madinah, and we used to rent out the land for part of its yield.", "We worked on farms more than anybody else in Medina"), why: "We worked on farms more than anybody else in Medina." },
+        { q: "Rafi' was known for knowledge of farming.", tf: true, why: "Adh-Dhahabi says he was learned in sharecropping of land and orchards." }
+      ]
+    },
+    {
+      slug: "we-hear-and-obey",
+      title: "We hear and obey",
+      line: "His uncle gave up a useful way, saying: we hear and obey.",
+      facts: ["His uncle was Zuhayr", "They left a way that helped them", "Rafi' said: what he ﷺ said was right"],
+      source: hadith("bukhari", "2339", "Rafi' ibn Khadij", "Sahih", "Rafi' said: my uncle Zuhayr said: the Messenger of Allah ﷺ forbade us something that was a help to us. I said: whatever the Messenger of Allah ﷺ said is right. His uncle said: we hear and obey.", "forbade us to do a thing which was a source of help to us"),
+      difficulty: 4,
+      questions: [
+        { q: "What was the name of Rafi's uncle in this report?", a: "Zuhayr", wrong: ["Zubayr", "Zayd", "Ziyad"], why: "Rafi' said: my uncle Zuhayr said." },
+        { q: "What did the uncle say about the thing they were told to leave?", a: "It was a help to us", wrong: ["It was harmful", "It was a new custom", "It was from Rome"], why: "He forbade us to do a thing which was a source of help to us." },
+        { q: "How did Rafi' answer his uncle?", a: "Whatever he ﷺ said was right", wrong: ["We will keep doing it", "Let us ask Abu Bakr", "Let us wait a year"], why: "I said: whatever Allah's Messenger ﷺ said was right." },
+        { q: "The uncle ended by saying: we hear and obey.", tf: true, why: "He said to the Prophet ﷺ: we hear and obey, sami'na wa ata'na." }
+      ]
+    },
+    {
+      slug: "a-meal-before-sunset",
+      title: "A meal before sunset",
+      line: "After Asr, a camel was shared out and eaten by sunset.",
+      facts: ["They prayed Asr with the Prophet ﷺ", "A camel's meat was shared in ten parts", "It was cooked and eaten before sunset"],
+      source: hadith("bukhari", "2485", "Rafi' ibn Khadij", "Sahih", "Rafi' said: we used to pray Asr with the Prophet ﷺ, then a camel was prepared and its meat shared in ten parts, and we would eat the cooked meat before sunset.", "We would eat the cooked meat before sunset"),
+      difficulty: 3,
+      questions: [
+        { q: "After which prayer did this happen?", a: "Asr", wrong: ["Fajr", "Dhuhr", "Isha"], why: "We used to offer the Asr prayer with the Prophet ﷺ." },
+        { q: "Into how many parts was the camel's meat shared?", a: "Ten", wrong: ["Two", "Seven", "Forty"], source: hadith("bukhari", "2485", "Rafi' ibn Khadij", "Sahih", "Rafi' said: we used to pray Asr with the Prophet ﷺ, then a camel was prepared and its meat shared in ten parts, and we would eat the cooked meat before sunset.", "the meat of which would be divided in ten parts"), why: "The meat would be divided in ten parts." },
+        { q: "By when was the meat cooked and eaten?", a: "Before sunset", wrong: ["After Isha", "The next morning", "At midnight"], why: "We would eat the cooked meat before sunset." },
+        { q: "Rafi's report shows Asr was prayed early in the afternoon.", tf: true, why: "There was time after Asr to prepare, cook and eat a camel before sunset." }
+      ]
+    },
+    {
+      slug: "a-hundred-camels",
+      title: "A hundred camels",
+      line: "Rafi' saw the gifts of Hunayn given to win over hearts.",
+      facts: ["Abu Sufyan and others got a hundred camels", "Abbas ibn Mirdas got less and said a poem", "He ﷺ then made his share a hundred"],
+      source: hadith("muslim", "1060a", "Rafi' ibn Khadij", "Sahih", "Rafi' said: the Messenger of Allah ﷺ gave Abu Sufyan, Safwan, Uyaynah and al-Aqra' a hundred camels each, and gave Abbas ibn Mirdas less. Abbas said a poem, and he ﷺ completed a hundred for him.", "then completed one hundred camels for him"),
+      difficulty: 4,
+      questions: [
+        { q: "How many camels did Abu Sufyan and the others each receive?", a: "One hundred", wrong: ["Ten", "Fifty", "One thousand"], source: hadith("muslim", "1060a", "Rafi' ibn Khadij", "Sahih", "Rafi' said: the Messenger of Allah ﷺ gave Abu Sufyan, Safwan, Uyaynah and al-Aqra' a hundred camels each, and gave Abbas ibn Mirdas less. Abbas said a poem, and he ﷺ completed a hundred for him.", "gave to Abu Sufyan b. Harb and Safwan"), why: "He ﷺ gave to Abu Sufyan, Safwan, Uyaynah and al-Aqra' one hundred camels each." },
+        { q: "Who was given less and spoke a poem about it?", a: "Abbas ibn Mirdas", wrong: ["Safwan ibn Umayyah", "Abu Sufyan", "Al-Aqra' ibn Habis"], why: "He gave Abbas ibn Mirdas less than this number, and he said a poem." },
+        { q: "What did he ﷺ do after the poem?", a: "Completed a hundred for him", wrong: ["Took back his share", "Sent him away", "Gave him a horse instead"], why: "The Messenger of Allah ﷺ then completed one hundred camels for him." },
+        { q: "These gifts were from the spoils of Hunayn.", tf: true, source: hadith("muslim", "1060b", "Rafi' ibn Khadij", "Sahih", "Another chain: the Messenger of Allah ﷺ shared out the spoils of Hunayn and gave Abu Sufyan a hundred camels.", "distributed the spoils of Hunain, and he"), why: "He ﷺ distributed the spoils of Hunayn and gave Abu Sufyan a hundred camels." }
+      ]
+    },
+    {
+      slug: "between-the-two-lava-fields",
+      title: "Between the two lava fields",
+      line: "Rafi' reminded Marwan that al-Madinah is sacred too.",
+      facts: ["Ibrahim made Makkah sacred", "He ﷺ made al-Madinah sacred between its lava fields", "Rafi' had it written on Khawlani parchment"],
+      source: hadith("muslim", "1361a", "Rafi' ibn Khadij", "Sahih", "The Messenger of Allah ﷺ said: Ibrahim made Makkah sacred, and I make sacred what is between its two lava fields, meaning al-Madinah.", "Ibrahim declared Mecca as sacred and I declare sacred the area between its two stony grounds"),
+      difficulty: 4,
+      questions: [
+        { q: "Which prophet made Makkah sacred, in Rafi's hadith?", a: "Ibrahim", wrong: ["Musa", "Nuh", "Isma'il"], why: "Ibrahim declared Mecca sacred." },
+        { q: "What did he ﷺ make sacred between its two lava fields?", a: "Al-Madinah", wrong: ["Khaybar", "At-Ta'if", "Badr"], why: "I declare sacred the area between its two stony grounds, by which he meant al-Madinah." },
+        { q: "Whose khutbah left out al-Madinah's sacredness?", a: "Marwan ibn al-Hakam", wrong: ["Mu'awiyah", "Sa'id ibn al-As", "Al-Walid ibn Utbah"], source: hadith("muslim", "1361b", "Rafi' ibn Khadij", "Sahih", "Marwan gave a khutbah about Makkah's sacredness and left out al-Madinah. Rafi' called out to him, saying it was written with them on Khawlani parchment. Marwan fell silent and said: I too have heard some of it.", "Thereupon Marwan became silent, and then Said: I too have heard some part of it"), why: "Marwan addressed the people about Makkah, and Rafi' called to him about al-Madinah. Then Marwan became silent." },
+        { q: "Rafi' said he had it written down on Khawlani parchment.", tf: true, source: hadith("muslim", "1361b", "Rafi' ibn Khadij", "Sahih", "Marwan gave a khutbah about Makkah's sacredness and left out al-Madinah. Rafi' called out to him, saying it was written with them on Khawlani parchment. Marwan fell silent and said: I too have heard some of it.", "with us written on Khaulani parchment. If you like, I can read it out to you"), why: "With us it is written on Khawlani parchment; if you like, I can read it out to you." }
+      ]
+    },
+    {
+      slug: "his-son-and-grandson",
+      title: "His son and grandson",
+      line: "Rafi's son and grandson carried on his hadith.",
+      facts: ["His son Rifa'ah narrated from him", "So did his grandson Abayah", "Ata', Mujahid and Nafi' did too"],
+      source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "وابنه؛ رفاعة بن رافع، وحفيده؛ عباية بن رفاعة"),
+      difficulty: 3,
+      questions: [
+        { q: "Which son of Rafi' narrated from him?", a: "Rifa'ah", wrong: ["Khadij", "Abayah", "Bashir"], why: "His son Rifa'ah ibn Rafi' narrated from him." },
+        { q: "Who was Abayah ibn Rifa'ah to Rafi'?", a: "His grandson", wrong: ["His brother", "His uncle", "His freed man"], why: "His grandson, hafiduh, Abayah ibn Rifa'ah narrated from him." },
+        { q: "Which Companion is among Rafi's narrators?", a: "As-Sa'ib ibn Yazid", wrong: ["Abu Bakr", "Uthman", "Mu'adh"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "حدث عنه: بشير بن يسار، وحنظلة بن قيس، والسائب بن يزيد"), why: "Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays and as-Sa'ib ibn Yazid." },
+        { q: "Nafi', the freed man of Ibn Umar, narrated from Rafi'.", tf: true, source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "وعطاء بن أبي رباح، ومجاهد، ونافع العمري"), why: "Ata' ibn Abi Rabah, Mujahid and Nafi' al-Umari narrated from him." }
+      ]
+    },
+    {
+      slug: "ibn-umar-at-his-bier",
+      title: "Ibn Umar at his bier",
+      line: "Ibn Umar carried Rafi's bier and waited for the villagers.",
+      facts: ["Ibn Umar carried the bier on his shoulder", "He agreed to wait for the villages to hear", "He said: do not pray until the sun rises"],
+      source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "رأيت ابن عمر أخذ بعمودي جنازة رافع بن خديج، فجعله على منكبه"),
+      difficulty: 4,
+      questions: [
+        { q: "Who carried Rafi's bier on his shoulder?", a: "Ibn Umar", wrong: ["Ibn Abbas", "Abu Hurayrah", "Jabir"], why: "Yusuf ibn Mahak said: I saw Ibn Umar take the two poles of Rafi's bier and put it on his shoulder." },
+        { q: "Where did Ibn Umar walk with the bier?", a: "In front of it, to the grave", wrong: ["Behind it, far back", "Beside the women", "He rode a mule"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "يمشي بين يدي السرير، حتى انتهى إلى القبر"), why: "He walked in front of the bier until he reached the grave." },
+        { q: "Why did people ask to delay the burial for a night?", a: "To tell the people of the villages", wrong: ["To wait for rain", "To wait for the governor", "To dig a deeper grave"], source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "أخروه ليلته ليؤذنوا أهل القرى."), why: "They said: delay him for the night so the people of the villages can be told." },
+        { q: "Ibn Umar said: do not pray over him until the sun rises.", tf: true, source: siyar(3, 183, "Rafi' ibn Khadij", "Uthman ibn Ubaydullah ibn Rafi' said: Rafi' died, and his bier was brought before the sun had risen. Ibn Umar said: do not pray over him until the sun rises. Al-Waqidi reported from some of the children of Rafi' ibn Khadij, from Bashir ibn Yasar: Rafi' ibn Khadij died at the start of the year seventy-four, aged eighty-six.", "لا تصلوا عليه حتى تطلع الشمس."), why: "His bier came before sunrise, and Ibn Umar said: do not pray over him until the sun rises." }
+      ]
+    },
+    {
+      slug: "eighty-six-years",
+      title: "Eighty-six years",
+      line: "Rafi' died at eighty-six, in seventy-three or seventy-four.",
+      facts: ["He died aged eighty-six", "In the year seventy-three or seventy-four", "He left a number of sons"],
+      source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "توفي: في سنة أربع أو ثلاث وسبعين، وله ست وثمانون سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "How old was Rafi' when he died?", a: "Eighty-six", wrong: ["Sixty", "Seventy", "One hundred"], why: "He died aged eighty-six." },
+        { q: "In which years does adh-Dhahabi place his death?", a: "Seventy-three or seventy-four", wrong: ["Forty or forty-one", "Fifty-two", "Ninety"], why: "He died in the year seventy-four or seventy-three." },
+        { q: "Through Bashir ibn Yasar, al-Waqidi places his death when?", a: "At the start of seventy-four", wrong: ["At the end of sixty", "In Ramadan of fifty", "At the start of thirty"], source: siyar(3, 183, "Rafi' ibn Khadij", "Uthman ibn Ubaydullah ibn Rafi' said: Rafi' died, and his bier was brought before the sun had risen. Ibn Umar said: do not pray over him until the sun rises. Al-Waqidi reported from some of the children of Rafi' ibn Khadij, from Bashir ibn Yasar: Rafi' ibn Khadij died at the start of the year seventy-four, aged eighty-six.", "مات رافع بن خديج: في أول سنة أربع وسبعين، وهو ابن ست وثمانين"), why: "Rafi' died at the start of the year seventy-four, aged eighty-six." },
+        { q: "Rafi' left a number of sons.", tf: true, source: siyar(3, 182, "Rafi' ibn Khadij", "A number of people narrated hadith from him. He was a man of the open country, learned in sharecropping of land and of orchards. Those who narrated from him include Bashir ibn Yasar, Hanzalah ibn Qays, as-Sa'ib ibn Yazid, Ata' ibn Abi Rabah, Mujahid, Nafi' al-Umari, his son Rifa'ah ibn Rafi', his grandson Abayah ibn Rifa'ah, and others. Yusuf ibn Mahak said: I saw Ibn Umar take hold of the two poles of Rafi' ibn Khadij's bier, put it on his shoulder, and walk in front of the bier until he reached the grave. Adh-Dhahabi said: Rafi' ibn Khadij was one of those who gave fatwa in al-Madinah in the time of Mu'awiyah and after him. He died in the year seventy-four or seventy-three, aged eighty-six, and he had a number of sons. Bishr ibn Harb said: When Rafi' ibn Khadij died, Ibn Umar was told: delay him for the night so the people of the villages can be told. He said: what a good idea you have had.", "وله عدة بنين."), why: "Adh-Dhahabi says: wa lahu iddat banin, he had a number of sons." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM, ABU_USAYD, RAFI];
