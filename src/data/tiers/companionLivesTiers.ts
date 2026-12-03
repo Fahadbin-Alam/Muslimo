@@ -26376,5 +26376,380 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Adh-Dhahabi notes that each of the six books carries his hadith.",
     superHard: "Al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah all have his hadith.",
     extreme: "Abdullah ibn Busr's hadith reached all of the six books."
+  },
+  // An-Nu'man ibn Muqarrin: his life start to finish
+  // An-Nu'man ibn Muqarrin. His life in order: Siyar A'lam an-Nubala 1/403-404 and 2/356-357, Muslim 1658, Bukhari 3159, Tirmidhi 1613.
+  "Which tribe was an-Nu'man ibn Muqarrin from?": {
+    answer: "Muzaynah",
+    harder: ["Siyar 1/403: an-Nu'man ibn Muqarrin Abu Amr al-...: which tribe?", "Kinanah", "Hudhayl", "Thaqif"],
+    expert: ["Al-Muzani, said of an-Nu'man, names which tribe?", "Ghatafan", "Ashja'", "Tayy"],
+    superHard: ["The tribe of Ma'qil ibn Yasar, also an-Nu'man's tribe?", "Sulaym", "Layth", "Khuza'ah"],
+    extreme: ["The tribe whose banner an-Nu'man carried at the Conquest?", "Aws", "Khazraj", "Asad"]
+  },
+  "What was an-Nu'man's first battle?": {
+    answer: "Al-Ahzab, the Trench",
+    harder: ["Siyar 1/403: awwal mashahidihi ...: which battle?", "Hunayn", "Tabuk", "Banu Qurayzah"],
+    expert: ["The battle of the trench dug around Madinah, his first?", "Mu'tah", "Dhat ar-Riqa'", "Badr al-Maw'id"],
+    superHard: ["Adh-Dhahabi names al-Ahzab as an-Nu'man's?", "Last battle", "Only march", "Third campaign"],
+    extreme: ["Before Ridwan, an-Nu'man was first present at?", "The Farewell Hajj", "Ta'if", "Banu al-Mustaliq"]
+  },
+  "Which pledge did an-Nu'man take part in?": {
+    answer: "The Pledge of Ridwan",
+    harder: ["Siyar 1/403: wa shahida bay'at ...: which?", "Al-Aqabah", "An-Nisa'", "Al-Harb"],
+    expert: ["The pledge under the tree at al-Hudaybiyah, where he was?", "The pledge of Mina", "The pledge of Quba", "The pledge at the Ka'bah"],
+    superHard: ["Bay'at ar-Ridwan, at which an-Nu'man was present, was at?", "The first Aqabah", "Badr", "The Conquest"],
+    extreme: ["The same pledge Ma'qil ibn Yasar took part in?", "The pledge of the Ansar", "The second Aqabah", "The pledge of Saqifah"]
+  },
+  "Who did Mujahid say the weepers were?": {
+    answer: "The seven sons of Muqarrin",
+    harder: ["Siyar 1/404: al-bakka'un ... sab'ah: who?", "The sons of Harithah", "The sons of Abd Manaf", "The sons of Ghifar"],
+    expert: ["Al-bakka'un, the weepers who had no mounts, were?", "The family of Yasir", "The sons of al-Abbas", "The men of Thaqif"],
+    superHard: ["Mujahid's seven weepers were which brothers?", "The sons of Busr", "The sons of Hanzalah", "The sons of Zayd"],
+    extreme: ["The family of an-Nu'man that Mujahid called the weepers?", "The sons of Sariyah", "The sons of Rabi'ah", "The sons of Qays"]
+  },
+  "Which brother of an-Nu'man was at the Trench, adh-Dhahabi names?": {
+    answer: "Sinan",
+    harder: ["Siyar 1/404: wa ... mimman shahida al-Khandaq: who?", "Hilal", "Mu'awiyah", "Muslim"],
+    expert: ["The Muqarrin brother named with the Trench, beside Suwayd?", "Nu'aym", "Jubayr", "Ayyash"],
+    superHard: ["Of Suwayd, Sinan, Ma'qil, Aqil and Abd ar-Rahman, the one at the Trench?", "Harithah", "Amir", "Ubaydah"],
+    extreme: ["The brother adh-Dhahabi lists second, at the Trench?", "Busr", "Safwan", "Rashid"]
+  },
+  "Al-Waqidi heard that the sons of Muqarrin were at the Trench.": {
+    answer: "True",
+    harder: "Siyar 1/404: qala al-Waqidi: sami'tu annahum shahidu al-Khandaq.",
+    expert: "Al-Waqidi reported hearing that the Muqarrin brothers were at al-Khandaq.",
+    superHard: "The weeping sons of Muqarrin were at the Trench, al-Waqidi heard.",
+    extreme: "Al-Waqidi said he heard the brothers of an-Nu'man were at the Trench."
+  },
+  "How many sons did Muqarrin have, Suwayd said?": {
+    answer: "Seven",
+    harder: ["Muslim 1658: one of the ... sons of Muqarrin?", "Four", "Six", "Twelve"],
+    expert: ["Suwayd was the seventh of how many brothers?", "Eight", "Nine", "Two"],
+    superHard: ["Mujahid's count of the weeping sons of Muqarrin?", "Three", "Five", "Eleven"],
+    extreme: ["The number of brothers who shared one servant girl?", "Ten", "Four", "Twenty"]
+  },
+  "How many servants did the sons of Muqarrin have?": {
+    answer: "Only one",
+    harder: ["Muslim 1658: we had but only ... slave-girl?", "Three", "A few", "Six"],
+    expert: ["The seven brothers shared how many servants?", "Seven", "Two", "Four"],
+    superHard: ["Suwayd said: we had no servant except?", "Two old men", "A boy and a girl", "Three girls"],
+    extreme: ["How many servant girls did the family of Muqarrin own?", "Five", "Two", "Many"]
+  },
+  "Which of the brothers slapped the servant girl?": {
+    answer: "The youngest",
+    harder: ["Muslim 1658: ... of us slapped her: who?", "The oldest", "The middle one", "The tallest"],
+    expert: ["Asgharuna, in Suwayd's report, means the one who slapped was?", "The strongest", "The richest", "The first born"],
+    superHard: ["The brother whose slap led to the servant being freed?", "The commander", "The poet", "The eldest"],
+    extreme: ["Suwayd said the one who slapped her was?", "Their father", "An-Nu'man himself", "A guest"]
+  },
+  "What did the Prophet ﷺ command the family to do?": {
+    answer: "Set her free",
+    harder: ["Muslim 1658: commanded us to ... her?", "Marry", "Sell", "Punish"],
+    expert: ["After one brother slapped her, he ﷺ told them to?", "Give her a gift", "Move her house", "Pay her family"],
+    superHard: ["The ruling for a servant struck on the face, in Suwayd's story?", "She is sold", "She is warned", "She is kept"],
+    extreme: ["The command Suwayd recalled when a man slapped a girl?", "Apologise only", "Send her away", "Leave her be"]
+  },
+  "They said she was their only servant. What did he ﷺ then say?": {
+    answer: "Use her help until you can free her",
+    harder: ["Muslim 1658a: then employ her and when you can ... set her free?", "Free her after the harvest", "Free her by sunset", "Sell her and free another"],
+    expert: ["His ﷺ answer to: there is no other servant except she?", "Leave her with a neighbour", "Free her and hire a man", "Let her decide"],
+    superHard: ["Mu'awiyah ibn Suwayd's father told the ruling: she serves until?", "She marries", "She is old", "Ramadan ends"],
+    extreme: ["The kind middle path he ﷺ gave the family of Muqarrin?", "Free her with no delay", "Pay her a wage only", "Swap her for another"]
+  },
+  "Suwayd was angry when a man slapped a servant on the face.": {
+    answer: "True",
+    harder: "Muslim 1658c: Suwayd was enraged when a man slapped a servant girl.",
+    expert: "In Hilal ibn Yasaf's report, Suwayd ibn Muqarrin grew angry at a slap.",
+    superHard: "Suwayd, brother of an-Nu'man, was angered when a servant was slapped in his house.",
+    extreme: "Suwayd ibn Muqarrin got angry when a man in his house slapped a servant girl."
+  },
+  "What did an-Nu'man carry on the day of the Conquest of Makkah?": {
+    answer: "The banner of his people",
+    harder: ["Siyar 2/357: kana ilayhi ... qawmihi yawm fath Makkah: what?", "The shield", "The spears", "The tents"],
+    expert: ["Liwa' qawmihi, which he carried at the Conquest, means?", "The leader of his people", "The wealth of his people", "The flocks of his people"],
+    superHard: ["What was in an-Nu'man's charge as Makkah was opened?", "The key of the Ka'bah", "The water skins", "The captives"],
+    extreme: ["Liwa' Muzaynah on the day of the Conquest was?", "The tribe's poem", "The tribe's camp", "The tribe's horses"]
+  },
+  "Whose banner was it that an-Nu'man held at the Conquest?": {
+    answer: "Muzaynah's",
+    harder: ["Siyar 1/404: kana ilayhi liwa' ... yawm al-Fath: whose?", "Aslam's", "Ghifar's", "Sulaym's"],
+    expert: ["The banner of an-Nu'man's own tribe was?", "Kinanah's", "Thaqif's", "Hawazin's"],
+    superHard: ["The tribe of the seven weeping brothers, whose banner he held?", "Ashja's", "Juhaynah's", "Layth's"],
+    extreme: ["At the Conquest, an-Nu'man carried the flag of?", "The Muhajirun", "Bani Hashim", "The Ansar"]
+  },
+  "Which city did an-Nu'man settle in?": {
+    answer: "Kufah",
+    harder: ["Siyar 1/403: wa nazala ...: where?", "Al-Mada'in", "Wasit", "Al-Hirah"],
+    expert: ["The Iraqi city near Kaskar where an-Nu'man lived?", "Basrah", "Mosul", "Baghdad"],
+    superHard: ["An-Nu'man's home before Umar sent him to Nahawand?", "Madinah", "Makkah", "Ta'if"],
+    extreme: ["Nazala al-Kufah, said of an-Nu'man, means he settled in?", "Hims", "Damascus", "Fustat"]
+  },
+  "Which district did an-Nu'man govern for Umar?": {
+    answer: "Kaskar",
+    harder: ["Siyar 1/403: walliya ... li-Umar: which district?", "Al-Anbar", "Tustar", "Hamadhan"],
+    expert: ["The district in Iraq Umar gave him, then took back?", "Mosul", "Halwan", "Jundaysabur"],
+    superHard: ["Before Nahawand, an-Nu'man was governor of?", "Basrah", "Bahrain", "Oman"],
+    extreme: ["Umar removed him from which post, then sent him to Nahawand?", "Kufah's treasury", "The judge of Madinah", "The Hajj"]
+  },
+  "Besides Abu Amr, what other kunya is given for an-Nu'man?": {
+    answer: "Abu Hakim",
+    harder: ["Siyar 2/356: an-Nu'man ibn Muqarrin Abu ... al-Muzani: what?", "Abu Muhammad", "Abu Abdillah", "Abu Sa'id"],
+    expert: ["The kunya shared with his brother Aqil?", "Abu Adi", "Abu Yazid", "Abu Sinan"],
+    superHard: ["Wa qila: kunyat an-Nu'man: Abu ...?", "Abu Khalid", "Abu Umar", "Abu Musa"],
+    extreme: ["His second kunya, after Abu Amr, adh-Dhahabi says?", "Abu Mu'awiyah", "Abu Suwayd", "Abu Muslim"]
+  },
+  "Ma'qil ibn Yasar narrated hadith from an-Nu'man.": {
+    answer: "True",
+    harder: "Siyar 2/357: haddatha anhu: ibnuhu Mu'awiyah, wa Ma'qil ibn Yasar.",
+    expert: "Ma'qil ibn Yasar of Muzaynah is listed among those who narrated from an-Nu'man.",
+    superHard: "In at-Tirmidhi, Ma'qil ibn Yasar passes on an-Nu'man's words.",
+    extreme: "Among an-Nu'man's students was Ma'qil ibn Yasar."
+  },
+  "How many warriors came out with Khosrau's representative?": {
+    answer: "Forty thousand",
+    harder: ["Bukhari 3159: the representative of Khosrau came out with ... warriors?", "Twelve thousand", "Seventy thousand", "Two thousand"],
+    expert: ["Arba'in alfan, the size of the Persian force, is?", "Four hundred", "Fourteen hundred", "Forty"],
+    superHard: ["The army that met an-Nu'man's men in the enemy's land numbered?", "Thirty thousand", "Eighty thousand", "Five thousand"],
+    extreme: ["Jubayr ibn Hayyah counted the Persian warriors as?", "Three thousand", "Sixty thousand", "Nine thousand"]
+  },
+  "Who answered the Persian interpreter for the Muslims?": {
+    answer: "Al-Mughirah",
+    harder: ["Bukhari 3159: ... replied, Ask whatever you wish: who?", "Jarir", "Al-Ash'ath", "Sa'd"],
+    expert: ["The Thaqafi who said: we are some people from the Arabs?", "Jubayr", "Abu Musa", "Khalid"],
+    superHard: ["The man who later blamed an-Nu'man for waiting?", "Az-Zubayr", "Ammar", "Salman"],
+    extreme: ["Ibn Shu'bah, who spoke with Khosrau's interpreter, is?", "Ibn Umar", "Ibn Abbas", "Ibn Mas'ud"]
+  },
+  "What did al-Mughirah say they ate from hunger before Islam?": {
+    answer: "Hides and date stones",
+    harder: ["Bukhari 3159: we used to suck the ... and the ...?", "Bones and pits", "Leaves and bark", "Reeds and clay"],
+    expert: ["Before Islam, al-Mughirah said hunger made them suck?", "Milk and water", "Dates and barley", "Wheat and meat"],
+    superHard: ["Al-Mughirah described their hunger: they sucked on?", "Sugar cane and figs", "Grapes and raisins", "Olives and salt"],
+    extreme: ["The food of hunger al-Mughirah named, beside camel-hair clothes?", "Lamb and bread", "Fish and rice", "Honey and cream"]
+  },
+  "What did an-Nu'man say the Prophet ﷺ would not have done to him?": {
+    answer: "Blamed him for waiting",
+    harder: ["Bukhari 3159: he would not have ... you for waiting?", "Praised him", "Paid him", "Followed him"],
+    expert: ["An-Nu'man to al-Mughirah: he would not have disgraced you, nor?", "Thanked him for waiting", "Rewarded him", "Asked him why"],
+    superHard: ["Had al-Mughirah fought with him ﷺ, what would he not have done?", "Led him in prayer", "Given him a horse", "Sent him first"],
+    extreme: ["The Prophet's ﷺ way meant no blame for what?", "Running away", "Asking questions", "Speaking first"]
+  },
+  "Until when did he ﷺ wait, if he did not fight early in the day?": {
+    answer: "Until the wind blew and prayer time came",
+    harder: ["Bukhari 3159: he would wait till the ... and the time for the prayer was due?", "Until the moon rose", "Until dawn broke", "Until the rain stopped"],
+    expert: ["His ﷺ custom, as an-Nu'man told al-Mughirah, was to wait?", "Until the enemy slept", "Until the next day", "Until help came"],
+    superHard: ["Tirmidhi 1613: until the sun passed the zenith and the wind of victory?", "Until midnight", "Until the call of Fajr", "Until Asr ended"],
+    extreme: ["The time an-Nu'man chose to begin, following him ﷺ?", "At first light", "After sunset", "In the dark of night"]
+  },
+  "In at-Tirmidhi, Ma'qil ibn Yasar narrates an-Nu'man's words on waiting.": {
+    answer: "True",
+    harder: "Tirmidhi 1613: narrated Ma'qil ibn Yasar: Umar sent an-Nu'man ibn Muqarrin to al-Hurmuzan.",
+    expert: "Ma'qil ibn Yasar passes on an-Nu'man's words: he waited until the sun passed the zenith.",
+    superHard: "Adh-Dhahabi quotes the same report through Ma'qil, from an-Nu'man, and at-Tirmidhi graded it sahih.",
+    extreme: "The report of waiting until the sun passed its height comes through Ma'qil from an-Nu'man."
+  },
+  "At which battle was an-Nu'man the commander of the Muslims?": {
+    answer: "Nahawand",
+    harder: ["Siyar 2/357: amir al-jaysh alladhina iftatahu ...: which?", "Jalula", "Tustar", "Ajnadayn"],
+    expert: ["The battle of 21 AH where Umar's commander fell first?", "Al-Jisr", "Fihl", "Al-Buwayb"],
+    superHard: ["Waqi'at ... in Siyar 1/403, where he was the first martyr?", "Al-Yamamah", "Hunayn", "Dhat as-Sawari"],
+    extreme: ["The conquest in Persia led by an-Nu'man?", "Damascus", "Egypt", "Antioch"]
+  },
+  "What was an-Nu'man at Nahawand, besides commander?": {
+    answer: "The first martyr",
+    harder: ["Siyar 1/403: fa-kana yawma'idhin ...: what?", "The judge", "The scribe", "The flag bearer"],
+    expert: ["Awwal shahid, said of an-Nu'man at Nahawand, means?", "The first to flee", "The first to eat", "The first to arrive"],
+    superHard: ["On the day of Nahawand, the commander was also?", "The last martyr", "The youngest fighter", "The guide"],
+    extreme: ["An-Nu'man fell before the rest, so he was called?", "The weeper", "The rider", "The guard"]
+  },
+  "What does adh-Dhahabi say about an-Nu'man's prayers?": {
+    answer: "They were answered",
+    harder: ["Siyar 2/357: wa kana mujab ...: what?", "They were silent", "They were long", "They were in verse"],
+    expert: ["Mujab ad-da'wah, said of an-Nu'man, means his duas?", "Were written down", "Were in Arabic", "Were rarely made"],
+    superHard: ["What made an-Nu'man's duas special?", "He made them at sea", "He made them in Kufah", "He made them standing"],
+    extreme: ["The quality noted just before Umar wept for him?", "They were sung", "They were taught to kids", "They were copied"]
+  },
+  "What did Umar do when the news of an-Nu'man's death came?": {
+    answer: "He put his hand on his face and wept",
+    harder: ["Siyar 1/404: fa-wada'a yadahu ala wajhihi ...: what?", "He laughed", "He stood up", "He kept silent"],
+    expert: ["Abu Uthman brought the news, and Umar?", "Went to the market", "Called the army back", "Wrote a letter"],
+    superHard: ["On the minbar, announcing an-Nu'man's death, Umar?", "Gave a long speech", "Named a new caliph", "Prayed two rak'ahs"],
+    extreme: ["Umar's reaction to the death of the commander of Nahawand?", "He left Madinah", "He fasted a week", "He freed a slave"]
+  },
+  "In which year was an-Nu'man martyred?": {
+    answer: "Twenty-one",
+    harder: ["Siyar 2/357: sanat ihda wa ...: which?", "Thirty-one", "Twenty-five", "Forty-one"],
+    expert: ["Ihda wa ishrin, the year of Nahawand, means?", "Twelve", "Twenty-three", "Thirty-four"],
+    superHard: ["Al-Waqidi and Ibn Ishaq date Nahawand to which year?", "Fourteen", "Seventeen", "Nineteen"],
+    extreme: ["The year an-Nu'man fell on a Friday, commander of the people?", "Ten", "Twenty-nine", "Eighteen"]
+  },
+  "Sa'id ibn al-Musayyib remembered Umar announcing an-Nu'man's death.": {
+    answer: "True",
+    harder: "Siyar 1/404: inni la-adhkuru yawma na'a Umar an-Nu'man ibn Muqarrin ala al-minbar.",
+    expert: "Ibn al-Musayyib told Iyas ibn Mu'awiyah that he remembered the day of the announcement.",
+    superHard: "Adh-Dhahabi says Sa'id kept it in memory when he was seven years old.",
+    extreme: "As a boy of seven, Sa'id ibn al-Musayyib saw Umar announce an-Nu'man's death on the minbar."
+  },
+  // Ma'qil ibn Yasar: his life start to finish
+  // Ma'qil ibn Yasar. His life in order: Siyar A'lam an-Nubala 2/576, Muslim 1858, Bukhari 5130 and 5331, Tirmidhi 2981.
+  "Which tribe was Ma'qil ibn Yasar from?": {
+    answer: "Muzaynah",
+    harder: ["Siyar 2/576: Ma'qil ibn Yasar al-... al-Basri: which tribe?", "Ghifar", "Hudhayl", "Bajilah"],
+    expert: ["Al-Muzani, said of Ma'qil, names which tribe?", "Juhaynah", "Aslam", "Tamim"],
+    superHard: ["The tribe Ma'qil shared with an-Nu'man ibn Muqarrin?", "Thaqif", "Ashja'", "Kalb"],
+    extreme: ["Mu'awiyah ibn Qurrah, his student, was also of which tribe?", "Quraysh", "Azd", "Bakr"]
+  },
+  "Which pledge was Ma'qil part of?": {
+    answer: "The Pledge of Ridwan",
+    harder: ["Siyar 2/576: min ahl bay'at ...: which?", "Al-Aqabah", "Al-Islam", "An-Nisa'"],
+    expert: ["The pledge on the Day of the Tree, where Ma'qil held a branch?", "The pledge at Badr", "The pledge in Ta'if", "The pledge at Quba"],
+    superHard: ["The pledge of the fourteen hundred at al-Hudaybiyah?", "The pledge of the Ansar", "The pledge of Hawazin", "The pledge of Tabuk"],
+    extreme: ["Bay'at ar-Ridwan, which included Ma'qil, was at?", "The Conquest of Makkah", "The Farewell Hajj", "The Trench"]
+  },
+  "What did Ma'qil hold over the Prophet's ﷺ head at the pledge?": {
+    answer: "A branch of the tree",
+    harder: ["Muslim 1858: I was holding a ... of the tree over his head?", "A leaf", "A rope", "A sheet"],
+    expert: ["Ghusn min aghsan ash-shajarah, held over him ﷺ, means?", "A cloth from the tent", "A shield of leather", "A spear shaft"],
+    superHard: ["On the Day of the Tree, Ma'qil shaded him ﷺ with?", "His turban", "A palm fan", "An umbrella"],
+    extreme: ["What was over his ﷺ head as the people pledged?", "A flag of Muzaynah", "A raised sword", "A water skin"]
+  },
+  "How many were at the pledge under the tree, Ma'qil said?": {
+    answer: "Fourteen hundred",
+    harder: ["Muslim 1858: we were ... hundred?", "Twelve hundred", "Fifteen hundred", "Nine hundred"],
+    expert: ["Arba'a ashara mi'ah, Ma'qil's number, means?", "Forty", "Four hundred", "Four thousand"],
+    superHard: ["The number of Companions at al-Hudaybiyah, in Ma'qil's report?", "Three thousand", "Seventy", "Two hundred"],
+    extreme: ["Ma'qil counted those who pledged under the tree as?", "Ten thousand", "Thirteen hundred", "Eleven hundred"]
+  },
+  "What did they pledge, in Ma'qil's words?": {
+    answer: "Not to run away",
+    harder: ["Muslim 1858: to the effect that we would not ... from the battlefield?", "Not to eat", "Not to sleep", "Not to speak"],
+    expert: ["Ma'qil's wording of the pledge at the tree?", "To build a masjid", "To make Hijrah", "To pay zakah"],
+    superHard: ["The promise of the fourteen hundred, as Ma'qil gave it?", "To travel to Sham", "To leave their wealth", "To stay in Makkah"],
+    extreme: ["Under the tree, the people promised him ﷺ what, Ma'qil said?", "To fast a month", "To free slaves", "To recite Quran"]
+  },
+  "Ma'qil later lived in Basrah.": {
+    answer: "True",
+    harder: "Siyar 2/576: Ma'qil ibn Yasar al-Muzani al-Basri.",
+    expert: "Adh-Dhahabi says Ma'qil died in Basrah at the end of Mu'awiyah's caliphate.",
+    superHard: "Ma'qil's students included al-Hasan al-Basri, for Ma'qil lived in Basrah.",
+    extreme: "The Companion of the branch at the tree ended his days in Basrah."
+  },
+  "Whom did Ma'qil marry to a man, then refuse to give back?": {
+    answer: "His sister",
+    harder: ["Bukhari 5130: I married my ... to a man?", "My mother", "My aunt", "My slave girl"],
+    expert: ["Ukht Ma'qil, the woman in the story of Al-Baqarah 232, was?", "His wife", "His grandmother", "His neighbour"],
+    superHard: ["The woman whose divorce led to an ayah about Ma'qil?", "His mother", "His sister-in-law", "His step-daughter"],
+    extreme: ["Al-Hasan says the divorced woman was Ma'qil's?", "Wife", "Aunt", "Servant"]
+  },
+  "When did the man come back to ask for her hand?": {
+    answer: "After her waiting time ended",
+    harder: ["Bukhari 5130: when her days of ... were over, the man came again?", "After a week of the marriage", "On the wedding night", "During Hajj"],
+    expert: ["Bukhari 5331: he remained away from her till her ... expired?", "Before her waiting time began", "Halfway through the waiting time", "On the day of divorce"],
+    superHard: ["When the husband could no longer take her back without a new marriage, he?", "Left for Sham", "Asked for a loan", "Divorced her again"],
+    extreme: ["The husband returned for her when?", "On the day of Eid", "At once after the divorce", "After ten years"]
+  },
+  "What did Ma'qil answer the man who wanted her back?": {
+    answer: "She will never go back to you",
+    harder: ["Bukhari 5130: No, by Allah, she will ... go back to you?", "She can return tomorrow", "She will think about it", "She is yours"],
+    expert: ["Ma'qil swore by Allah that his sister?", "Would marry a richer man", "Would leave Madinah", "Would ask the Prophet ﷺ"],
+    superHard: ["His angry reply: I honoured you with her, and now?", "Welcome back", "Bring witnesses", "Pay double"],
+    extreme: ["Ma'qil's answer before the ayah came down?", "Come in peace", "Let us agree", "She is free to choose"]
+  },
+  "What does al-Bukhari's report say about the man?": {
+    answer: "He was not a bad man",
+    harder: ["Bukhari 5130: that man was not a ... man?", "He was a poet", "He was a stranger", "He was a soldier"],
+    expert: ["Al-Hasan describes the first husband as?", "He was cruel", "He was poor", "He was a Bedouin"],
+    superHard: ["Was the husband of Ma'qil's sister a bad man?", "He was a hypocrite", "He was a thief", "He was old"],
+    extreme: ["Of the man Ma'qil refused, the report says?", "He was a scholar", "He was his cousin", "He was blind"]
+  },
+  "Ma'qil's sister did not want to return to her husband.": {
+    answer: "False",
+    harder: "Bukhari 5130: his wife did not want to go back to him.",
+    expert: "Ma'qil's sister refused her former husband's return.",
+    superHard: "In al-Bukhari's report, the woman disliked her first husband.",
+    extreme: "Tirmidhi 2981: neither of them wished to marry again."
+  },
+  "Which ayah was revealed about Ma'qil's sister?": {
+    answer: "Al-Baqarah 232",
+    harder: ["Bukhari 5130: concerning the verse: Do not prevent them (2. ...)?", "Al-Baqarah 228", "Al-Baqarah 229", "Al-Baqarah 230"],
+    expert: ["The ayah: when you have divorced women and they fulfil their term, do not prevent them?", "Al-Baqarah 234", "An-Nisa 22", "At-Talaq 2"],
+    superHard: ["Tirmidhi 2981: up to His saying: and you do not know. Which ayah?", "Al-Baqarah 231", "Al-Ahzab 49", "An-Nur 32"],
+    extreme: ["Fa-la ta'duluhunna, revealed about Ma'qil, is in?", "Al-Baqarah 236", "An-Nisa 35", "Al-Mumtahanah 10"]
+  },
+  "What does the ayah tell the guardian not to do?": {
+    answer: "Stop them marrying their husbands",
+    harder: ["Bukhari 5331: do not prevent them from ... their former husbands?", "Visiting them", "Inheriting them", "Praising them"],
+    expert: ["La ta'duluhunna, in Al-Baqarah 232, means?", "Do not divorce them", "Do not divide them", "Do not count them"],
+    superHard: ["The ayah forbade what Ma'qil was doing, which was?", "Taking her wealth", "Keeping her at home", "Raising her dowry"],
+    extreme: ["What must the guardian not do, once both agree in a good way?", "Ask about the dowry", "Invite guests", "Make a feast"]
+  },
+  "Who recited the new ayah to Ma'qil?": {
+    answer: "The Prophet ﷺ",
+    harder: ["Bukhari 5331: so the ... sent for Ma'qil and recited to him?", "Abu Bakr", "Ubayy", "Ali"],
+    expert: ["Who sent for Ma'qil after the ayah came down?", "Al-Hasan", "Uthman", "His father"],
+    superHard: ["Ma'qil heard Al-Baqarah 232 from the lips of?", "An-Nu'man", "Bilal", "Zayd ibn Thabit"],
+    extreme: ["The one who called Ma'qil and recited Allah's order to him?", "His tribe's chief", "A Bedouin", "Mu'adh"]
+  },
+  "What did Ma'qil give up when he heard the ayah?": {
+    answer: "His pride",
+    harder: ["Bukhari 5331: Ma'qil gave up his ... and haughtiness?", "His oath", "His land", "His camel"],
+    expert: ["Al-hamiyyah, which Ma'qil let go, means?", "His fear", "His sadness", "His hunger"],
+    superHard: ["Ma'qil yielded to Allah's order and dropped?", "His prayer", "His fast", "His friendship"],
+    extreme: ["What had kept Ma'qil from agreeing before the ayah?", "His debts", "His travel", "His illness"]
+  },
+  "Why did Allah send down the ayah, in at-Tirmidhi's report?": {
+    answer: "He knew her need and his care",
+    harder: ["Tirmidhi 2981: Allah knew of his ... for her and her need for a husband?", "Ma'qil wrote to Umar", "Her father asked for it", "The tribe complained"],
+    expert: ["Allah knew of his heed for her and of her need for a?", "The husband paid charity", "The Ansar asked", "A dream came"],
+    superHard: ["In at-Tirmidhi, the reason the ayah came was Allah's knowledge of?", "Ma'qil's wealth", "The husband's tribe", "The dowry's size"],
+    extreme: ["What did Allah know, so He revealed Al-Baqarah 232?", "That Ma'qil was travelling", "That the man was poor", "That it was Ramadan"]
+  },
+  "After the ayah, Ma'qil married his sister to the man again.": {
+    answer: "True",
+    harder: "Bukhari 5130: so he married her to him again.",
+    expert: "Tirmidhi 2981: he called for him and said: I marry you, and honour you.",
+    superHard: "Ma'qil obeyed the ayah and gave his sister back in marriage to her former husband.",
+    extreme: "Ma'qil said he would now do it, and married her to the man once more."
+  },
+  "What was Ma'qil ibn Yasar's kunya?": {
+    answer: "Abu Ali",
+    harder: ["Siyar 2/576: man yukna Aba ... siwahu: what?", "Abu Umar", "Abu Zayd", "Abu Bakr"],
+    expert: ["The kunya Ibn Sa'd said only Ma'qil had among the Companions?", "Abu Yasar", "Abu Hasan", "Abu Imran"],
+    superHard: ["Aba Ali, the kunya of the man of the branch at the tree, is?", "Abu Ubaydah", "Abu Uthman", "Abu Muzaynah"],
+    extreme: ["The kunya of the Companion behind the ayah of Al-Baqarah 232?", "Abu Hurairah", "Abu Dharr", "Abu Sinan"]
+  },
+  "What was unusual about Ma'qil's kunya, Ibn Sa'd said?": {
+    answer: "No other Companion had it",
+    harder: ["Siyar 2/576: la na'lamu fi as-sahabah man yukna bihi siwahu means?", "It was given in a dream", "It was his grandfather's", "It came from Persian"],
+    expert: ["Muhammad ibn Sa'd's note on the kunya Abu Ali?", "Many Companions had it", "It was a nickname for kids", "It meant the tall one"],
+    superHard: ["Ibn Sa'd knew of how many Companions called Abu Ali besides Ma'qil?", "Two", "Ten", "All of the Ansar"],
+    extreme: ["What made Abu Ali special among the Companions' kunyas?", "It was the most common", "It was the oldest", "It was for judges"]
+  },
+  "Which senior Companion narrated from Ma'qil?": {
+    answer: "Imran ibn Husayn",
+    harder: ["Siyar 2/576: haddatha anhu: ... ma'a taqaddumihi: who?", "Sa'd ibn Abi Waqqas", "Abu Hurairah", "Ibn Umar"],
+    expert: ["The older Companion of Basrah who still took hadith from Ma'qil?", "Abu Barzah", "Anas", "Samurah"],
+    superHard: ["Ma'a taqaddumihi, said of which narrator from Ma'qil?", "Abu al-Malih", "Mu'awiyah ibn Qurrah", "Alqamah al-Muzani"],
+    extreme: ["Despite being senior, who narrated from Abu Ali al-Muzani?", "Abu Musa", "Al-Mughirah", "Jabir"]
+  },
+  "Which famous scholar of Basrah narrated from Ma'qil?": {
+    answer: "Al-Hasan al-Basri",
+    harder: ["Siyar 2/576: wa ... al-Basri: which scholar?", "Ibn Sirin", "Qatadah", "Thabit al-Bunani"],
+    expert: ["The narrator of Ma'qil's sister story in al-Bukhari?", "Abu al-Aliyah", "Ayyub", "Humayd"],
+    superHard: ["The Tabi'i of Basrah who told the story of Al-Baqarah 232 from Ma'qil?", "Ash-Sha'bi", "Mujahid", "Ikrimah"],
+    extreme: ["After Imran, adh-Dhahabi names which student of Ma'qil?", "Az-Zuhri", "Nafi'", "Urwah"]
+  },
+  "Besides the Prophet ﷺ, which Companion did Ma'qil narrate from?": {
+    answer: "An-Nu'man ibn Muqarrin",
+    harder: ["Siyar 2/576: lahu an: an-Nabi ﷺ wa an: ...: who?", "Suwayd ibn Muqarrin", "Abu Bakr", "Umar"],
+    expert: ["The commander of Nahawand, whose words Ma'qil passed on?", "Sa'd ibn Abi Waqqas", "Hudhayfah", "Abu Ubaydah"],
+    superHard: ["The fellow Muzani Companion Ma'qil narrated from?", "Abdullah ibn Mughaffal", "Bilal ibn al-Harith", "Amr ibn Awf"],
+    extreme: ["Tirmidhi 1613: Ma'qil narrates the words of which commander?", "Khalid ibn al-Walid", "Amr ibn al-As", "Al-Mughirah"]
+  },
+  "Ma'qil died in Basrah at the end of Mu'awiyah's caliphate.": {
+    answer: "True",
+    harder: "Siyar 2/576: mata bi-al-Basrah, fi akhir khilafat Mu'awiyah.",
+    expert: "Abu Ali al-Muzani died in Basrah late in the rule of Mu'awiyah.",
+    superHard: "The man of the branch at the tree died in Basrah near the end of Mu'awiyah's time.",
+    extreme: "Adh-Dhahabi places Ma'qil's death in Basrah in the last part of Mu'awiyah's caliphate."
   }
 };
