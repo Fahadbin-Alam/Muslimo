@@ -9625,4 +9625,294 @@ const HASSAN: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH];
+const IBN_UMM_MAKTUM: DeepUnit = {
+  key: "ibn-umm-maktum",
+  topicId: "sahabah",
+  branchId: "sahabi-ibn-umm-maktum",
+  branch: { title: "Ibn Umm Maktum", description: "The blind Companion who called the adhan, led Madinah in prayer, and carried a banner at al-Qadisiyyah." },
+  name: "Ibn Umm Maktum",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "two-names-for-one-man",
+      title: "Abdullah or Amr?",
+      line: "People knew him best by his mother's name.",
+      facts: ["The people of Madinah called him Abdullah ibn Qays", "The people of Iraq called him Amr", "Everyone knew him as Ibn Umm Maktum"],
+      source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "فأهل المدينة يقولون: عبد الله بن قيس بن زائدة"),
+      difficulty: 2,
+      questions: [
+        { q: "What did the people of Madinah say Ibn Umm Maktum's name was?", a: "Abdullah ibn Qays", wrong: ["Amr ibn Qays", "Zayd ibn Qays", "Abdullah ibn Amr"], why: "The people of Madinah say he was Abdullah ibn Qays ibn Za'idah." },
+        { q: "What name did the people of Iraq give Ibn Umm Maktum?", a: "Amr", wrong: ["Zayd", "Khalid", "Sa'd"], source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "وأما أهل العراق: فسموه عمرا"), why: "The people of Iraq named him Amr." },
+        { q: "Which Qurashi clan was Ibn Umm Maktum from?", a: "Banu Amir ibn Lu'ayy", wrong: ["Banu Hashim", "Banu Umayyah", "Banu Taym"], source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "ابن أم مكتوم القرشي العامري"), why: "He was al-Qurashi al-Amiri, of Banu Amir." },
+        { q: "Ibn Umm Maktum was one of the early emigrants.", tf: true, source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "من السابقين المهاجرين"), why: "He was one of the early emigrants." }
+      ]
+    },
+    {
+      slug: "his-mother-atikah",
+      title: "The son of Umm Maktum",
+      line: "His mother was Atikah, called Umm Maktum.",
+      facts: ["His mother was Atikah bint Abdillah", "She was known as Umm Maktum", "She was from Banu Makhzum"],
+      source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "وأمه أم مكتوم: هي عاتكة بنت عبد الله"),
+      difficulty: 3,
+      questions: [
+        { q: "What was the real name of Umm Maktum, his mother?", a: "Atikah bint Abdillah", wrong: ["Sumayyah bint Khayyat", "Umm Ayman", "Fatimah bint al-Khattab"], why: "His mother Umm Maktum was Atikah bint Abdillah ibn Ankathah." },
+        { q: "Which clan of Quraysh was his mother Atikah from?", a: "Banu Makhzum", wrong: ["Banu Hashim", "Banu Zuhrah", "Banu Adi"], source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "عاتكة بنت عبد الله بن عنكثة بن عامر بن مخزوم بن يقظة المخزومية"), why: "She was al-Makhzumiyyah, of Banu Makhzum." },
+        { q: "Who is the 'Umm Maktum' in the name Ibn Umm Maktum?", a: "His mother", wrong: ["His grandmother", "His wife", "His nurse"], why: "His mother was Umm Maktum, Atikah bint Abdillah." },
+        { q: "Ibn Umm Maktum was named after his father.", tf: false, why: "No. Umm Maktum was his mother, Atikah." }
+      ]
+    },
+    {
+      slug: "he-frowned-and-turned-away",
+      title: "He frowned and turned away",
+      line: "Allah sent verses of the Quran about this blind man.",
+      facts: ["Ibn Umm Maktum came saying: guide me", "The Prophet ﷺ was with a leader of the idolaters", "Surah Abasa was revealed about it"],
+      source: hadith("tirmidhi", "3331", "Aishah", "Sahih", "He frowned and turned away was revealed about Ibn Umm Maktum the blind man. He came to the Messenger of Allah saying: O Messenger of Allah! Guide me.", "was revealed about Ibn Umm Maktum the blind man"),
+      difficulty: 2,
+      questions: [
+        { q: "About whom was 'He frowned and turned away' revealed?", a: "Ibn Umm Maktum", wrong: ["Bilal ibn Rabah", "Abu Hurayrah", "Salman al-Farisi"], why: "Aishah said it was revealed about Ibn Umm Maktum, the blind man." },
+        { q: "What did Ibn Umm Maktum ask the Prophet ﷺ for?", a: "To guide him", wrong: ["Money", "A horse", "A house"], why: "He came saying: O Messenger of Allah, guide me." },
+        { q: "Who was sitting with the Prophet ﷺ when the blind man came?", a: "A leader of the idolaters", wrong: ["Abu Bakr", "A Christian king", "His family"], source: hadith("tirmidhi", "3331", "Aishah", "Sahih", "At that time, there was a revered man from the idolaters with the Messenger of Allah.", "there was a revered man from the idolaters with the Messenger of Allah"), why: "A revered man of the idolaters was with him ﷺ." },
+        { q: "Urwah named one of the Quraysh leaders there as Utbah ibn Rabi'ah.", tf: true, source: siyar(1, 362, "Ibn Umm Maktum", "Aishah said: Ibn Umm Maktum was a caller to prayer for the Messenger of Allah ﷺ, and he was blind. Ibn Umar said: the Messenger of Allah ﷺ said: Bilal calls the adhan at night, so eat and drink until Ibn Umm Maktum calls. He was blind, and would not call until he was told: it is morning, it is morning. Urwah said: the Prophet ﷺ was with some men of Quraysh, among them Utbah ibn Rabi'ah, when Ibn Umm Maktum came asking about something, and he turned away from him. So Allah revealed: He frowned and turned away,", "كان النبي -صلى الله عليه وسلم- مع رجال من قريش، منهم عتبة بن ربيعة"), why: "He ﷺ was with men of Quraysh, among them Utbah ibn Rabi'ah." }
+      ]
+    },
+    {
+      slug: "teacher-in-madinah",
+      title: "Teaching the Quran in Madinah",
+      line: "He reached Madinah before the Prophet ﷺ and taught the Quran.",
+      facts: ["Mus'ab ibn Umayr came to Madinah first", "Ibn Umm Maktum came with him or just after", "The two taught people the Quran"],
+      source: siyar(1, 361, "Ibn Umm Maktum", "the caller of Makkah. The Prophet ﷺ honoured him and would leave him in charge of Madinah, so he would lead the remaining people in prayer. Qatadah said: the Prophet ﷺ left Ibn Umm Maktum in charge of Madinah twice, and he was blind. Al-Bara said: the first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they began teaching the people the Quran.", "أول من قدم علينا مصعب بن عمير، وابن أم مكتوم، فجعلا يقرئان الناس القرآن"),
+      difficulty: 3,
+      questions: [
+        { q: "Who came to Madinah with Ibn Umm Maktum among the very first?", a: "Mus'ab ibn Umayr", wrong: ["Abu Bakr", "Umar ibn al-Khattab", "Hamzah"], why: "The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum." },
+        { q: "What did Mus'ab and Ibn Umm Maktum do in Madinah?", a: "They taught people the Quran", wrong: ["They built the masjid", "They traded in the market", "They dug wells"], why: "They began teaching the people the Quran." },
+        { q: "Which Companion said Mus'ab and Ibn Umm Maktum came first?", a: "Al-Bara ibn Azib", wrong: ["Anas ibn Malik", "Jabir ibn Abdillah", "Abu Sa'id"], why: "Abu Ishaq heard al-Bara say it." },
+        { q: "Ibn Umm Maktum reached Madinah before the Prophet ﷺ.", tf: true, why: "Al-Bara said he was among the first to come, teaching the Quran." }
+      ]
+    },
+    {
+      slug: "the-blind-caller",
+      title: "The blind caller to prayer",
+      line: "He called the adhan for the Prophet ﷺ though he was blind.",
+      facts: ["He was a caller to prayer for the Prophet ﷺ", "Bilal was a caller with him", "Ibn Umm Maktum was blind"],
+      source: siyar(1, 362, "Ibn Umm Maktum", "Aishah said: Ibn Umm Maktum was a caller to prayer for the Messenger of Allah ﷺ, and he was blind. Ibn Umar said: the Messenger of Allah ﷺ said: Bilal calls the adhan at night, so eat and drink until Ibn Umm Maktum calls. He was blind, and would not call until he was told: it is morning, it is morning. Urwah said: the Prophet ﷺ was with some men of Quraysh, among them Utbah ibn Rabi'ah, when Ibn Umm Maktum came asking about something, and he turned away from him. So Allah revealed: He frowned and turned away,", "كان ابن أم مكتوم مؤذنا لرسول الله -صلى الله عليه وسلم- وهو أعمى"),
+      difficulty: 2,
+      questions: [
+        { q: "Which famous caller to prayer called the adhan alongside Ibn Umm Maktum?", a: "Bilal", wrong: ["Ammar", "Zayd ibn Thabit", "Anas"], source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "مؤذنا لرسول الله -صلى الله عليه وسلم- مع بلال"), why: "He was a caller to prayer for the Messenger ﷺ with Bilal." },
+        { q: "Who else is named as a caller of the Prophet ﷺ, besides Bilal?", a: "Sa'd al-Qaraz", wrong: ["Sa'd ibn Mu'adh", "Sa'd ibn Ubadah", "Sa'd ibn Abi Waqqas"], source: siyar(1, 360, "Ibn Umm Maktum", "Ibn Umm Maktum al-Qurashi al-Amiri. There is a difference over his name: the people of Madinah say he was Abdullah ibn Qays ibn Za'idah ibn al-Asamm ibn Rawahah al-Qurashi al-Amiri, while the people of Iraq named him Amr. His mother, Umm Maktum, was Atikah bint Abdillah ibn Ankathah ibn Amir ibn Makhzum, of Banu Makhzum. He was one of the early emigrants. He was blind, and a caller to prayer for the Messenger of Allah ﷺ, together with Bilal, Sa'd al-Qaraz and Abu Mahdhurah,", "مع بلال، وسعد القرظ، وأبي محذورة"), why: "He was a caller with Bilal, Sa'd al-Qaraz and Abu Mahdhurah." },
+        { q: "Which of the Prophet's ﷺ callers was the caller of Makkah?", a: "Abu Mahdhurah", wrong: ["Bilal", "Ibn Umm Maktum", "Sa'd al-Qaraz"], source: siyar(1, 361, "Ibn Umm Maktum", "the caller of Makkah. The Prophet ﷺ honoured him and would leave him in charge of Madinah, so he would lead the remaining people in prayer. Qatadah said: the Prophet ﷺ left Ibn Umm Maktum in charge of Madinah twice, and he was blind. Al-Bara said: the first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they began teaching the people the Quran.", "مؤذن مكة"), why: "Abu Mahdhurah, the caller of Makkah." },
+        { q: "Aishah said Ibn Umm Maktum called the adhan though he was blind.", tf: true, why: "Aishah said he was a caller to prayer, and he was blind." }
+      ]
+    },
+    {
+      slug: "it-is-morning",
+      title: "It is morning, it is morning!",
+      line: "In Ramadan, his adhan told people to stop eating.",
+      facts: ["Bilal called the adhan while it was still night", "People ate until Ibn Umm Maktum called", "He waited until told: it is morning"],
+      source: siyar(1, 362, "Ibn Umm Maktum", "Aishah said: Ibn Umm Maktum was a caller to prayer for the Messenger of Allah ﷺ, and he was blind. Ibn Umar said: the Messenger of Allah ﷺ said: Bilal calls the adhan at night, so eat and drink until Ibn Umm Maktum calls. He was blind, and would not call until he was told: it is morning, it is morning. Urwah said: the Prophet ﷺ was with some men of Quraysh, among them Utbah ibn Rabi'ah, when Ibn Umm Maktum came asking about something, and he turned away from him. So Allah revealed: He frowned and turned away,", "وكان أعمى، لا ينادي حتى يقال له: أصبحت أصبحت"),
+      difficulty: 3,
+      questions: [
+        { q: "Until whose adhan were people told to eat and drink?", a: "Ibn Umm Maktum's", wrong: ["Bilal's", "Abu Mahdhurah's", "Sa'd al-Qaraz's"], source: siyar(1, 362, "Ibn Umm Maktum", "Aishah said: Ibn Umm Maktum was a caller to prayer for the Messenger of Allah ﷺ, and he was blind. Ibn Umar said: the Messenger of Allah ﷺ said: Bilal calls the adhan at night, so eat and drink until Ibn Umm Maktum calls. He was blind, and would not call until he was told: it is morning, it is morning. Urwah said: the Prophet ﷺ was with some men of Quraysh, among them Utbah ibn Rabi'ah, when Ibn Umm Maktum came asking about something, and he turned away from him. So Allah revealed: He frowned and turned away,", "فكلوا واشربوا حتى ينادي ابن أم مكتوم"), why: "Eat and drink until Ibn Umm Maktum calls." },
+        { q: "Being blind, when did Ibn Umm Maktum make his call?", a: "When told it was morning", wrong: ["When he heard the birds", "When the moon set", "When Bilal finished"], why: "He would not call until he was told: it is morning, it is morning." },
+        { q: "When did Bilal call his adhan, as the Prophet ﷺ said?", a: "While it was still night", wrong: ["At noon", "After sunrise", "At sunset"], source: siyar(1, 362, "Ibn Umm Maktum", "Aishah said: Ibn Umm Maktum was a caller to prayer for the Messenger of Allah ﷺ, and he was blind. Ibn Umar said: the Messenger of Allah ﷺ said: Bilal calls the adhan at night, so eat and drink until Ibn Umm Maktum calls. He was blind, and would not call until he was told: it is morning, it is morning. Urwah said: the Prophet ﷺ was with some men of Quraysh, among them Utbah ibn Rabi'ah, when Ibn Umm Maktum came asking about something, and he turned away from him. So Allah revealed: He frowned and turned away,", "إن بلالا يؤذن بليل"), why: "Bilal calls the adhan at night." },
+        { q: "Ibn Umm Maktum called the adhan before Bilal at night.", tf: false, why: "No. Bilal called at night, and Ibn Umm Maktum called at dawn." }
+      ]
+    },
+    {
+      slug: "in-charge-of-madinah",
+      title: "In charge of Madinah",
+      line: "The Prophet ﷺ left a blind man in charge of Madinah.",
+      facts: ["He ﷺ left him to lead the prayer in Madinah", "He was put in charge of Madinah twice", "He was blind"],
+      source: hadith("abudawud", "595", "Anas ibn Malik", "Sahih", "Anas said that the Prophet appointed Ibn Umm Maktum as substitute to lead the people in prayer, and he was blind.", "appointed Ibn Umm Maktum as substitute to lead the people in prayer"),
+      difficulty: 3,
+      questions: [
+        { q: "How many times did the Prophet ﷺ put Ibn Umm Maktum in charge of Madinah, per Qatadah?", a: "Twice", wrong: ["Once", "Ten times", "Never"], source: siyar(1, 361, "Ibn Umm Maktum", "the caller of Makkah. The Prophet ﷺ honoured him and would leave him in charge of Madinah, so he would lead the remaining people in prayer. Qatadah said: the Prophet ﷺ left Ibn Umm Maktum in charge of Madinah twice, and he was blind. Al-Bara said: the first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they began teaching the people the Quran.", "استخلف النبي -صلى الله عليه وسلم- ابن أم مكتوم مرتين على المدينة"), why: "Qatadah said: he ﷺ left Ibn Umm Maktum in charge of Madinah twice." },
+        { q: "What did Ibn Umm Maktum do for the people left in Madinah?", a: "He led them in prayer", wrong: ["He judged their trade", "He dug the trench", "He collected zakat"], why: "He ﷺ made him his substitute to lead the people in prayer." },
+        { q: "How did the Prophet ﷺ treat Ibn Umm Maktum, as adh-Dhahabi says?", a: "He honoured him", wrong: ["He ignored him", "He sent him away", "He made him a trader"], source: siyar(1, 361, "Ibn Umm Maktum", "the caller of Makkah. The Prophet ﷺ honoured him and would leave him in charge of Madinah, so he would lead the remaining people in prayer. Qatadah said: the Prophet ﷺ left Ibn Umm Maktum in charge of Madinah twice, and he was blind. Al-Bara said: the first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they began teaching the people the Quran.", "وقد كان النبي -صلى الله عليه وسلم- يحترمه، ويستخلفه على المدينة"), why: "The Prophet ﷺ honoured him and left him in charge of Madinah." },
+        { q: "Being blind stopped Ibn Umm Maktum from leading the prayer.", tf: false, source: hadith("abudawud", "595", "Anas ibn Malik", "Sahih", "Anas said that the Prophet appointed Ibn Umm Maktum as substitute to lead the people in prayer, and he was blind.", "appointed Ibn Umm Maktum as substitute to lead the people in prayer"), why: "No. He led the people in prayer, and he was blind." }
+      ]
+    },
+    {
+      slug: "what-of-one-who-cannot",
+      title: "What of the one who cannot?",
+      line: "His question brought down part of a verse.",
+      facts: ["Zayd was writing: not equal are those who sit back", "Ibn Umm Maktum asked about those not able", "Allah sent down: except those with a disability"],
+      source: siyar(1, 364, "Ibn Umm Maktum", "Zayd ibn Thabit said: I was beside the Prophet ﷺ when the revelation came over him. Then he said to me: Write. So I wrote on a shoulder blade: Not equal are the believers who sit back and those who strive. Then Amr ibn Umm Maktum stood and said: what of the one who is not able? Before his words were finished the revelation came over the Messenger of Allah ﷺ, then he said: Write: except those who have a disability. Zayd said: Allah revealed it alone. Anas said: on the day of al-Qadisiyyah, Abdullah ibn Umm Maktum had a black banner with him, and he wore a coat of armour.", "فقام عمرو بن أم مكتوم، فقال: فكيف بمن لا يستطيع"),
+      difficulty: 3,
+      questions: [
+        { q: "Which verse was Zayd writing when Ibn Umm Maktum spoke?", a: "Not equal are those who sit back", wrong: ["Ayat al-Kursi", "The verse of wudu", "The verse of Hajj"], source: siyar(1, 364, "Ibn Umm Maktum", "Zayd ibn Thabit said: I was beside the Prophet ﷺ when the revelation came over him. Then he said to me: Write. So I wrote on a shoulder blade: Not equal are the believers who sit back and those who strive. Then Amr ibn Umm Maktum stood and said: what of the one who is not able? Before his words were finished the revelation came over the Messenger of Allah ﷺ, then he said: Write: except those who have a disability. Zayd said: Allah revealed it alone. Anas said: on the day of al-Qadisiyyah, Abdullah ibn Umm Maktum had a black banner with him, and he wore a coat of armour.", "فكتبت في كتف: {لا يستوي القاعدون من المؤمنين والمجاهدون}"), why: "He wrote: not equal are the believers who sit back and those who strive." },
+        { q: "What did Ibn Umm Maktum ask when he heard that verse?", a: "What of the one who is not able?", wrong: ["Can I have a horse?", "Who will lead us?", "When will we march?"], why: "He stood and said: what of the one who is not able?" },
+        { q: "Which words did Allah then add to the verse?", a: "Except those who have a disability", wrong: ["And those who give charity", "And the women", "Except the old"], source: siyar(1, 363, "Ibn Umm Maktum", "because the blind man came to him. Al-Bara said: when the verse, not equal are those who sit back, was revealed, the Prophet ﷺ called Zayd and told him, and he brought a shoulder blade and wrote it. Then Ibn Umm Maktum came and complained of his blindness, so Allah revealed: except those who have a disability.", "فجاء ابن أم مكتوم، فشكا ضرارته، فنزلت"), why: "He complained of his blindness, and Allah revealed: except those who have a disability." },
+        { q: "Zayd ibn Thabit wrote that verse on a shoulder blade.", tf: true, source: siyar(1, 363, "Ibn Umm Maktum", "because the blind man came to him. Al-Bara said: when the verse, not equal are those who sit back, was revealed, the Prophet ﷺ called Zayd and told him, and he brought a shoulder blade and wrote it. Then Ibn Umm Maktum came and complained of his blindness, so Allah revealed: except those who have a disability.", "دعا النبي -صلى الله عليه وسلم- زيدا، وأمره، فجاء بكتف وكتبها"), why: "He brought a shoulder blade and wrote it." }
+      ]
+    },
+    {
+      slug: "banner-at-al-qadisiyyah",
+      title: "A banner at al-Qadisiyyah",
+      line: "Though blind, he went out to al-Qadisiyyah.",
+      facts: ["He carried a black banner at al-Qadisiyyah", "He wore a strong coat of armour", "Anas ibn Malik told of it"],
+      source: siyar(1, 364, "Ibn Umm Maktum", "Zayd ibn Thabit said: I was beside the Prophet ﷺ when the revelation came over him. Then he said to me: Write. So I wrote on a shoulder blade: Not equal are the believers who sit back and those who strive. Then Amr ibn Umm Maktum stood and said: what of the one who is not able? Before his words were finished the revelation came over the Messenger of Allah ﷺ, then he said: Write: except those who have a disability. Zayd said: Allah revealed it alone. Anas said: on the day of al-Qadisiyyah, Abdullah ibn Umm Maktum had a black banner with him, and he wore a coat of armour.", "أن عبد الله بن أم مكتوم يوم القادسية كانت معه راية سوداء"),
+      difficulty: 3,
+      questions: [
+        { q: "What colour was the banner Ibn Umm Maktum held at al-Qadisiyyah?", a: "Black", wrong: ["White", "Green", "Red"], why: "On the day of al-Qadisiyyah he had a black banner." },
+        { q: "What was Ibn Umm Maktum wearing at al-Qadisiyyah?", a: "A coat of armour", wrong: ["A crown", "A woollen cloak only", "Nothing for battle"], source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "وعليه درع له حصينة سابغة"), why: "He wore a strong, full coat of armour." },
+        { q: "Which Companion told that Ibn Umm Maktum was at al-Qadisiyyah?", a: "Anas ibn Malik", wrong: ["Abu Hurayrah", "Ibn Umar", "Jabir"], why: "Qatadah narrated it from Anas." },
+        { q: "Ibn Umm Maktum stayed home from al-Qadisiyyah because he was blind.", tf: false, source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "كان يقاتل يوم القادسية"), why: "No. He was fighting on the day of al-Qadisiyyah." }
+      ]
+    },
+    {
+      slug: "the-day-of-al-qadisiyyah",
+      title: "The great day of al-Qadisiyyah",
+      line: "Al-Qadisiyyah was a great battle in Iraq.",
+      facts: ["It was fought in Iraq", "Sa'd ibn Abi Waqqas led the Muslims", "It lasted three days in the year 15"],
+      source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "والقادسية: ملحمة كبرى"),
+      difficulty: 4,
+      questions: [
+        { q: "In which land was the battle of al-Qadisiyyah?", a: "Iraq", wrong: ["Sham", "Egypt", "Yemen"], why: "Al-Qadisiyyah was a great battle in Iraq." },
+        { q: "Who led the Muslims at al-Qadisiyyah?", a: "Sa'd ibn Abi Waqqas", wrong: ["Khalid ibn al-Walid", "Abu Ubaydah", "Amr ibn al-As"], source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "وعلى المسلمين سعد بن أبي وقاص"), why: "The Muslims were led by Sa'd ibn Abi Waqqas." },
+        { q: "For how many days did they fight at al-Qadisiyyah, per al-Mada'ini?", a: "Three", wrong: ["One", "Ten", "Forty"], source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "قال المدائني: اقتتلوا ثلاثة أيام، في آخر شوال، سنة خمس عشرة"), why: "They fought for three days at the end of Shawwal, in the year fifteen." },
+        { q: "Abu Wa'il said the Muslims at al-Qadisiyyah were a little over seven thousand.", tf: true, source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "قال أبو وائل: كان المسلمون أزيد من سبعة آلاف"), why: "The Muslims were a little over seven thousand." }
+      ]
+    },
+    {
+      slug: "his-end-and-his-students",
+      title: "His end",
+      line: "Two reports tell how his life ended.",
+      facts: ["Al-Waqidi said he returned to Madinah and died there", "It is also said he died a martyr at al-Qadisiyyah", "Abu Razin al-Asadi narrated from him"],
+      source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "ثم رجع إلى المدينة، فمات بها"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did al-Waqidi say Ibn Umm Maktum died?", a: "In Madinah", wrong: ["In Makkah", "In Kufah", "In Damascus"], why: "He returned to Madinah and died there." },
+        { q: "What is the other report about his death?", a: "He was martyred at al-Qadisiyyah", wrong: ["He died at sea", "He died in Yemen", "He died at Badr"], source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "قلت: ويقال: استشهد يوم القادسية"), why: "It is also said he was martyred on the day of al-Qadisiyyah." },
+        { q: "Who is named among those who narrated from Ibn Umm Maktum?", a: "Abu Razin al-Asadi", wrong: ["Sa'id ibn al-Musayyib", "Al-Hasan al-Basri", "Ibn Sirin"], source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "حدث عنه: عبد الرحمن بن أبي ليلى مرسل، وأبو رزين الأسدي"), why: "Narrating from him are Ibn Abi Layla, in a mursal way, and Abu Razin al-Asadi." },
+        { q: "Al-Waqidi said nothing more was heard of him after the time of Umar.", tf: true, source: siyar(1, 365, "Ibn Umm Maktum", "Anas said: Abdullah ibn Za'idah, who is Ibn Umm Maktum, was fighting on the day of al-Qadisiyyah, wearing a strong, full coat of armour. Al-Waqidi said: he was at al-Qadisiyyah with the banner, then returned to Madinah and died there. I say: it is also said he was martyred on the day of al-Qadisiyyah. Narrating from him are Abd ar-Rahman ibn Abi Layla, in a mursal way, Abu Razin al-Asadi and others. Al-Qadisiyyah was a great battle in Iraq. The Muslims were led by Sa'd ibn Abi Waqqas, and the other side by Rustam. Abu Wa'il said: the Muslims were a little over seven thousand. Al-Mada'ini said: they fought for three days at the end of Shawwal in the year fifteen, and Rustam was killed.", "ولم نسمع له بذكر بعد عمر"), why: "We heard no mention of him after Umar." }
+      ]
+    }
+  ]
+};
+
+const SALIM: DeepUnit = {
+  key: "salim",
+  topicId: "sahabah",
+  branchId: "sahabi-salim-mawla-abi-hudhayfah",
+  branch: { title: "Salim mawla Abi Hudhayfah", description: "The freed servant from Persia whose Quran made Abu Bakr and Umar pray behind him." },
+  name: "Salim mawla Abi Hudhayfah",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "from-istakhr",
+      title: "From Istakhr to Makkah",
+      line: "Salim came from Persia and was freed by an Ansari woman.",
+      facts: ["His name was Salim ibn Ma'qil", "His origin was from Istakhr", "Thubaytah bint Ya'ar freed him"],
+      source: siyar(1, 167, "Salim mawla Abi Hudhayfah", "Salim, the freed servant of Abu Hudhayfah. One of the first forerunners, the people of Badr, those brought near, the people of knowledge. Musa ibn Uqbah said: he is Salim ibn Ma'qil. His origin was from Istakhr. He was linked to Abu Hudhayfah, but the one who freed him was Thubaytah bint Ya'ar al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah, and Abu Hudhayfah adopted him.", "قال موسى بن عقبة: هو سالم بن معقل"),
+      difficulty: 3,
+      questions: [
+        { q: "What was the name of Salim's father, as Musa ibn Uqbah said?", a: "Ma'qil", wrong: ["Ubayd", "Rabi'ah", "Utbah"], why: "He is Salim ibn Ma'qil." },
+        { q: "From which city did Salim's family come?", a: "Istakhr", wrong: ["Damascus", "Sana'a", "Alexandria"], source: siyar(1, 167, "Salim mawla Abi Hudhayfah", "Salim, the freed servant of Abu Hudhayfah. One of the first forerunners, the people of Badr, those brought near, the people of knowledge. Musa ibn Uqbah said: he is Salim ibn Ma'qil. His origin was from Istakhr. He was linked to Abu Hudhayfah, but the one who freed him was Thubaytah bint Ya'ar al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah, and Abu Hudhayfah adopted him.", "من إصطخر"), why: "His origin was from Istakhr." },
+        { q: "Who set Salim free?", a: "Thubaytah bint Ya'ar", wrong: ["Abu Bakr", "Khadijah", "Umm Sulaym"], source: siyar(1, 167, "Salim mawla Abi Hudhayfah", "Salim, the freed servant of Abu Hudhayfah. One of the first forerunners, the people of Badr, those brought near, the people of knowledge. Musa ibn Uqbah said: he is Salim ibn Ma'qil. His origin was from Istakhr. He was linked to Abu Hudhayfah, but the one who freed him was Thubaytah bint Ya'ar al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah, and Abu Hudhayfah adopted him.", "وإنما الذي أعتقه هي ثبيتة بنت يعار الأنصارية، زوجة أبي حذيفة بن عتبة"), why: "The one who freed him was Thubaytah bint Ya'ar al-Ansariyyah." },
+        { q: "The woman who freed Salim was the wife of Abu Hudhayfah.", tf: true, source: siyar(1, 167, "Salim mawla Abi Hudhayfah", "Salim, the freed servant of Abu Hudhayfah. One of the first forerunners, the people of Badr, those brought near, the people of knowledge. Musa ibn Uqbah said: he is Salim ibn Ma'qil. His origin was from Istakhr. He was linked to Abu Hudhayfah, but the one who freed him was Thubaytah bint Ya'ar al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah, and Abu Hudhayfah adopted him.", "وإنما الذي أعتقه هي ثبيتة بنت يعار الأنصارية، زوجة أبي حذيفة بن عتبة"), why: "Thubaytah al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah." }
+      ]
+    },
+    {
+      slug: "a-man-of-badr",
+      title: "One of the first",
+      line: "Salim was among the first Muslims and fought at Badr.",
+      facts: ["He was one of the first forerunners", "He fought at Badr", "Adh-Dhahabi counts him among the people of knowledge"],
+      source: siyar(1, 167, "Salim mawla Abi Hudhayfah", "Salim, the freed servant of Abu Hudhayfah. One of the first forerunners, the people of Badr, those brought near, the people of knowledge. Musa ibn Uqbah said: he is Salim ibn Ma'qil. His origin was from Istakhr. He was linked to Abu Hudhayfah, but the one who freed him was Thubaytah bint Ya'ar al-Ansariyyah, the wife of Abu Hudhayfah ibn Utbah, and Abu Hudhayfah adopted him.", "من السابقين الأولين، البدريين، المقربين، العالمين"),
+      difficulty: 2,
+      questions: [
+        { q: "Which great battle did Salim take part in?", a: "Badr", wrong: ["Mu'tah", "Yarmuk", "Al-Qadisiyyah"], why: "He was one of the people of Badr." },
+        { q: "Among which group of Muslims does adh-Dhahabi place Salim first?", a: "The first forerunners", wrong: ["Those who came at the Conquest", "The Bedouins", "The hypocrites"], why: "He was one of the first forerunners, as-sabiqun al-awwalun." },
+        { q: "Which of these words does adh-Dhahabi use for Salim?", a: "A man of knowledge", wrong: ["A great merchant", "A famous poet", "A king's son"], why: "He calls him one of al-alimin, the people of knowledge." },
+        { q: "Salim became Muslim only at the Conquest of Makkah.", tf: false, why: "No. He was one of the first forerunners and fought at Badr." }
+      ]
+    },
+    {
+      slug: "the-son-of-abu-hudhayfah",
+      title: "Called the son of Abu Hudhayfah",
+      line: "Abu Hudhayfah adopted Salim, until Allah ended adoption.",
+      facts: ["Abu Hudhayfah adopted Salim as a son", "He married him to his niece Hind", "Allah then said: call them by their fathers"],
+      source: hadith("bukhari", "4000", "Aishah", "Sahih", "Abu Hudhaifa, one of those who fought the battle of Badr with Allah's Apostle, adopted Salim as his son and married his niece Hind bint Al-Walid bin Utba to him, and Salim was a freed slave of an Ansari woman.", "Salim was a freed slave of an Ansari woman"),
+      difficulty: 3,
+      questions: [
+        { q: "Who adopted Salim as a son?", a: "Abu Hudhayfah", wrong: ["Abu Bakr", "Zayd ibn Harithah", "Umar"], why: "Abu Hudhayfah adopted Salim as his son." },
+        { q: "Whom did Abu Hudhayfah marry to Salim?", a: "His niece Hind bint al-Walid", wrong: ["His daughter Fatimah", "His sister Hafsah", "Umm Ayman"], why: "He married his niece Hind bint al-Walid ibn Utbah to him." },
+        { q: "Whom else did the Messenger ﷺ himself adopt, Aishah said?", a: "Zayd", wrong: ["Anas", "Usamah", "Ali"], source: hadith("bukhari", "4000", "Aishah", "Sahih", "Allah's Messenger also adopted Zaid as his son. In the pre-Islamic period of ignorance the custom was that, if one adopted a son, the people would call him by the name of the adopted-father.", "also adopted Zaid as his son. In the pre-Islamic period of ignorance"), why: "The Messenger of Allah ﷺ also adopted Zayd as his son." },
+        { q: "Abu Hudhayfah, Salim's master, fought at Badr.", tf: true, why: "Abu Hudhayfah was one of those who fought at Badr." }
+      ]
+    },
+    {
+      slug: "imam-at-al-usbah",
+      title: "Imam at al-Usbah",
+      line: "Salim led the first emigrants in prayer at Quba.",
+      facts: ["The first emigrants stopped at al-Usbah near Quba", "Salim led them in prayer", "He knew the most Quran of them"],
+      source: hadith("bukhari", "692", "Abdullah ibn Umar", "Sahih", "When the earliest emigrants came to Al-Usba, a place in Quba, before the arrival of the Prophet, Salim, the slave of Abu Hudhaifa, who knew the Quran more than the others used to lead them in prayer.", "Salim, the slave of Abu Hudhaifa, who knew the"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did Salim lead the first emigrants in prayer?", a: "He knew the most Quran", wrong: ["He was the oldest", "He was the richest", "He was from Quraysh"], why: "He knew the Quran more than the others." },
+        { q: "Where did the first emigrants stop and pray behind Salim?", a: "Al-Usbah, near Quba", wrong: ["Badr", "Uhud", "Khaybar"], why: "The earliest emigrants came to al-Usbah, a place in Quba." },
+        { q: "When did Salim lead the emigrants at al-Usbah?", a: "Before the Prophet ﷺ arrived", wrong: ["After the Conquest", "In the year of Tabuk", "After the Prophet ﷺ died"], why: "It was before the arrival of the Prophet ﷺ." },
+        { q: "Ibn Umar narrated that Salim led the emigrants at al-Usbah.", tf: true, why: "Ibn Umar narrated it in Sahih al-Bukhari." }
+      ]
+    },
+    {
+      slug: "abu-bakr-and-umar-behind-him",
+      title: "Abu Bakr and Umar behind him",
+      line: "The greatest Companions prayed behind a freed servant.",
+      facts: ["Salim led the prayer in the Quba masjid", "Abu Bakr and Umar prayed behind him", "Abu Salamah and Amir ibn Rabi'ah too"],
+      source: hadith("bukhari", "7175", "Abdullah ibn Umar", "Sahih", "Salim, the freed slave of Abu Hudhaifa used to lead in prayer the early Muhajirin and the companions of the Prophet in the Quba mosque. Among those who used to pray behind him were Abu Bakr, Umar, Abu Salama, and Amir bin Rabia.", "used to lead in prayer the early Muhajirin"),
+      difficulty: 3,
+      questions: [
+        { q: "In which masjid did Salim lead the early emigrants?", a: "The Quba masjid", wrong: ["The Haram in Makkah", "Masjid al-Aqsa", "The masjid of Banu Salimah"], why: "He led them in prayer in the Quba mosque." },
+        { q: "Which two great Companions prayed behind Salim?", a: "Abu Bakr and Umar", wrong: ["Uthman and Ali", "Talhah and az-Zubayr", "Hamzah and al-Abbas"], why: "Among those who prayed behind him were Abu Bakr and Umar." },
+        { q: "Which emigrant, named Amir, prayed behind Salim?", a: "Amir ibn Rabi'ah", wrong: ["Amir ibn Fuhayrah", "Amir ibn at-Tufayl", "Amir ibn al-Akwa"], why: "Abu Bakr, Umar, Abu Salamah and Amir ibn Rabi'ah." },
+        { q: "Abu Salamah was among those who prayed behind Salim.", tf: true, why: "Abu Salamah was among those who prayed behind him." }
+      ]
+    },
+    {
+      slug: "one-like-you-in-my-ummah",
+      title: "One like you in my Ummah",
+      line: "The Prophet ﷺ went out at night to hear Salim recite.",
+      facts: ["Aishah came home late one night", "She had heard a beautiful voice reciting in the masjid", "The Prophet ﷺ praised Allah for Salim"],
+      source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "الحمد لله الذي جعل في أمتي مثلك"),
+      difficulty: 2,
+      questions: [
+        { q: "Why was Aishah late home one night?", a: "She was listening to a beautiful reciter", wrong: ["She was visiting her father", "She was at the market", "She was nursing a sick woman"], source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "قلت: إن في المسجد لأحسن من سمعت صوتا بالقرآن"), why: "In the masjid is the most beautiful voice with the Quran I have heard." },
+        { q: "What did the Prophet ﷺ do when he heard of the reciter?", a: "He took his cloak and went to listen", wrong: ["He sent Bilal to stop him", "He went back to sleep", "He called him to his house"], source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "فأخذ رداءه، وخرج يسمعه، فإذا هو سالم مولى أبي حذيفة"), why: "He took his cloak and went out to listen, and it was Salim." },
+        { q: "What did the Prophet ﷺ say on hearing Salim?", a: "Praise Allah, who placed one like you in my Ummah", wrong: ["Lower your voice", "Teach Bilal", "Go home and sleep"], why: "Praise be to Allah who has placed in my Ummah one like you." },
+        { q: "Adh-Dhahabi said the chain of this report is good.", tf: true, source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "إسناده جيد"), why: "He said: its chain is good." }
+      ]
+    },
+    {
+      slug: "the-first-emigrants-in-prayer",
+      title: "Most Quran of them all",
+      line: "Even Umar prayed behind Salim at al-Usbah.",
+      facts: ["The emigrants stopped at al-Usbah beside Quba", "Umar and Abu Salamah were among them", "Salim knew the most Quran"],
+      source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "أن المهاجرين نزلوا بالعصبة إلى جنب قباء، فأمهم سالم مولى أبي حذيفة"),
+      difficulty: 4,
+      questions: [
+        { q: "Beside which place is al-Usbah, where Salim led the prayer?", a: "Quba", wrong: ["Uhud", "Mina", "Ta'if"], why: "The emigrants stopped at al-Usbah beside Quba." },
+        { q: "Which Abu Salamah prayed behind Salim at al-Usbah?", a: "Abu Salamah ibn Abd al-Asad", wrong: ["Abu Salamah ibn Abd ar-Rahman", "Abu Salamah al-Ansari", "Abu Salamah ath-Thaqafi"], source: siyar(1, 169, "Salim mawla Abi Hudhayfah", "knew the most Quran of them; among them were Umar and Abu Salamah ibn Abd al-Asad. Ubayd ibn Abi al-Ja'd narrated from Abdullah ibn al-Had that Umar ibn al-Khattab sold the inheritance Salim left, and it reached two hundred dirhams, and he gave it to his mother and said: Use it.", "فيهم عمر، وأبو سلمة بن عبد الأسد"), why: "Among them were Umar and Abu Salamah ibn Abd al-Asad." },
+        { q: "Whom did Salim lead in prayer when he came to Madinah?", a: "The emigrants from Makkah", wrong: ["The Jews of Madinah", "The Bedouins", "The people of Ta'if"], source: siyar(1, 168, "Salim mawla Abi Hudhayfah", "Ibn Umar said: Salim, the freed servant of Abu Hudhayfah, used to lead in prayer the emigrants who came from Makkah when he came to Madinah, because he knew the most Quran of them. Aishah said: the Messenger of Allah ﷺ found me late one night and said: What kept you? I said: in the masjid is the most beautiful voice with the Quran I have ever heard. So he took his cloak and went out to listen to him, and it was Salim, the freed servant of Abu Hudhayfah. He said: Praise be to Allah, who has placed in my Ummah one like you. Its chain is good. Ibn Umar said: the emigrants stopped at al-Usbah beside Quba, and Salim, the freed servant of Abu Hudhayfah, led them in prayer because he", "كان سالم مولى أبي حذيفة يؤم المهاجرين الذين قدموا من مكة"), why: "He used to lead the emigrants who came from Makkah." },
+        { q: "Salim led them because he knew the most Quran of them.", tf: true, source: siyar(1, 169, "Salim mawla Abi Hudhayfah", "knew the most Quran of them; among them were Umar and Abu Salamah ibn Abd al-Asad. Ubayd ibn Abi al-Ja'd narrated from Abdullah ibn al-Had that Umar ibn al-Khattab sold the inheritance Salim left, and it reached two hundred dirhams, and he gave it to his mother and said: Use it.", "أكثرهم قرآنا"), why: "He knew the most Quran of them." }
+      ]
+    },
+    {
+      slug: "his-estate-for-his-mother",
+      title: "What he left behind",
+      line: "Umar gave Salim's inheritance to his mother.",
+      facts: ["Umar sold what Salim had left", "It came to two hundred dirhams", "Umar gave it to Salim's mother"],
+      source: siyar(1, 169, "Salim mawla Abi Hudhayfah", "knew the most Quran of them; among them were Umar and Abu Salamah ibn Abd al-Asad. Ubayd ibn Abi al-Ja'd narrated from Abdullah ibn al-Had that Umar ibn al-Khattab sold the inheritance Salim left, and it reached two hundred dirhams, and he gave it to his mother and said: Use it.", "أن سالما باع ميراثه عمر بن الخطاب، فبلغ مائتي درهم، فأعطاها أمه"),
+      difficulty: 4,
+      questions: [
+        { q: "Who sold what Salim left behind?", a: "Umar ibn al-Khattab", wrong: ["Abu Bakr", "Abu Hudhayfah", "Uthman"], why: "Umar ibn al-Khattab sold the inheritance Salim left." },
+        { q: "How much did Salim's inheritance come to?", a: "Two hundred dirhams", wrong: ["Two thousand dinars", "Ten dirhams", "A hundred camels"], why: "It reached two hundred dirhams." },
+        { q: "To whom did Umar give Salim's inheritance?", a: "His mother", wrong: ["The treasury", "Abu Hudhayfah's sons", "The poor of Quba"], why: "He gave it to his mother and said: use it." },
+        { q: "Umar kept Salim's inheritance for the treasury.", tf: false, why: "No. He gave it to Salim's mother." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH];
