@@ -25980,5 +25980,401 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "In Mujahid's list, Abdullah ibn as-Sa'ib was Makkah's judge, and Ubayd its reciter.",
     superHard: "Mujahid said Makkah's pride was its judge Abdullah ibn as-Sa'ib.",
     extreme: "Abdullah ibn as-Sa'ib was named as the judge, and Ibn Abbas as the reciter."
+  },
+  // Al-Irbad ibn Sariyah: his life start to finish
+  // Al-Irbad ibn Sariyah. His life in order: Siyar A'lam an-Nubala 3/419-422, Abu Dawud 4607, Tirmidhi 2676 and Ibn Majah 42.
+  "Which tribe was al-Irbad ibn Sariyah from?": {
+    answer: "Banu Sulaym",
+    harder: ["Siyar 3/419: al-Irbad ibn Sariyah as-...: which tribe?", "Banu Kalb", "Banu Asad", "Banu Juhaynah"],
+    expert: ["As-Sulami, said of al-Irbad, names which tribe?", "Banu Hudhayl", "Banu Bakr", "Banu Kinanah"],
+    superHard: ["The tribe of the seven who came with their eldest, al-Irbad?", "Banu Muzaynah", "Banu Aslam", "Banu Thaqif"],
+    extreme: ["Al-Irbad's tribe, shared with Abd ar-Rahman ibn Amr who visited him?", "Banu Tamim", "Banu Ghatafan", "Banu Hanifah"]
+  },
+  "Among which group was al-Irbad a notable man?": {
+    answer: "The people of the Suffah",
+    harder: ["Siyar 3/419: min a'yan ahl ...: which group?", "The people of Badr", "The people of Aqabah", "The people of the Tree"],
+    expert: ["A'yan ahl as-Suffah, among whom al-Irbad is counted, means the notables of?", "The Ansar of Madinah", "The scribes of revelation", "The traders of Makkah"],
+    superHard: ["The poor who lived at the Masjid, among whom al-Irbad was a leading man?", "The people of the Ditch", "The emigrants to Abyssinia", "The guards of the Prophet ﷺ"],
+    extreme: ["Like Wathilah, al-Irbad was one of?", "The ten promised Paradise", "The fighters of Uhud", "The Ansar of Quba"]
+  },
+  "In which city of Sham did al-Irbad settle?": {
+    answer: "Hims",
+    harder: ["Siyar 3/419: sakana ...: which city?", "Ba'labakk", "Qinnasrin", "Tabariyyah"],
+    expert: ["Qanat al-Habashah, by al-Irbad's home, was in?", "Damascus", "Ramlah", "Antioch"],
+    superHard: ["The city of Jubayr ibn Nufayr and Khalid ibn Ma'dan, where al-Irbad lived?", "Jerusalem", "Aleppo", "Amman"],
+    extreme: ["Al-Irbad's home city, shared with Abdullah ibn Busr?", "Kufah", "Basrah", "Fustat"]
+  },
+  "How many men of Banu Sulaym came with al-Irbad to give the pledge?": {
+    answer: "Seven",
+    harder: ["Siyar 3/421: atayna an-Nabi ﷺ ... min Bani Sulaym: how many?", "Five", "Nine", "Twelve"],
+    expert: ["Sab'ah min Bani Sulaym means how many men?", "Four", "Eight", "Seventy"],
+    superHard: ["Utbah ibn Abd counted his group of Banu Sulaym as?", "Two", "Six", "Twenty"],
+    extreme: ["The number of Sulamis whose eldest was al-Irbad?", "Eleven", "Thirty", "Fifteen"]
+  },
+  "Al-Irbad was the youngest of the seven men of Banu Sulaym.": {
+    answer: "False",
+    harder: "Siyar 3/421: asgharuna al-Irbad: the youngest of us was al-Irbad.",
+    expert: "Utbah ibn Abd said al-Irbad was the youngest when they gave the pledge.",
+    superHard: "Of the seven of Banu Sulaym, al-Irbad came last as a small boy.",
+    extreme: "Al-Irbad was a child among the seven Sulamis who pledged."
+  },
+  "What was al-Irbad's kunya, according to Ahmad?": {
+    answer: "Abu Najih",
+    harder: ["Siyar 3/421: kunyat al-Irbad: Abu ...: what?", "Abu Salamah", "Abu Hafs", "Abu Yahya"],
+    expert: ["The kunya he feared people would say about him: did it?", "Abu Qirsafah", "Abu Muslim", "Abu Idris"],
+    superHard: ["Ahmad ibn Hanbal gave al-Irbad which kunya?", "Abu Rafi'", "Abu Bakrah", "Abu Dharr"],
+    extreme: ["La'ulla an yuqal: fa'ala Abu ...: al-Irbad's own kunya?", "Abu Hurayrah", "Abu Musa", "Abu Mas'ud"]
+  },
+  "What had the men of al-Irbad's ayah come to ask for?": {
+    answer: "Mounts to ride out on",
+    harder: ["At-Tawbah 92: those who came to you li-tahmilahum: to ask for?", "Food for the road", "Swords and shields", "Water skins"],
+    expert: ["Li-tahmilahum, in the ayah on al-Irbad, means to be given?", "Houses in Madinah", "Wives to marry", "Seats in the Masjid"],
+    superHard: ["Abu Dawud 4607: those who came to thee to be provided with ...?", "Dates and bread", "Wool and cloth", "Gold and silver"],
+    extreme: ["Al-Irbad and others came to him ﷺ for what before Tabuk?", "Permission to stay home", "Shelter from heat", "A share of booty"]
+  },
+  "What did the Prophet ﷺ answer them, in the ayah about al-Irbad?": {
+    answer: "I find nothing to carry you on",
+    harder: ["At-Tawbah 92: qulta: la ajidu ma ...?", "Stay and guard Madinah", "Come next year", "Ask Abu Bakr"],
+    expert: ["La ajidu ma ahmilukum alayhi means?", "You are too young", "You are not needed", "Go and find your own"],
+    superHard: ["Abu Dawud 4607: I can find no ... for you?", "Place in the rows", "Leader for you", "Work for you"],
+    extreme: ["His ﷺ reply that sent them away weeping?", "Your reward is written already", "Fast instead", "Pray at home"]
+  },
+  "Which two men came to visit al-Irbad and learn from him?": {
+    answer: "Abd ar-Rahman as-Sulami and Hujr ibn Hujr",
+    harder: ["Abu Dawud 4607: AbdurRahman ibn Amr ... and ... said: we came?", "Rashid ibn Sa'd and Safwan", "Hariz and Sulaym ibn Amir", "Abu az-Zahiriyah and Kathir"],
+    expert: ["Siyar 3/420: Khalid ibn Ma'dan was told by which two visitors?", "Shurayh and Damdam", "Yahya and Abdullah ibn Zabr", "Habib and Muhajir"],
+    superHard: ["The pair who said: we came to visit, ask after you, and learn?", "Abu Idris and Abu Muslim", "Utbah and Shurayh", "Amr ibn al-Aswad and Bishr"],
+    extreme: ["The two visitors whose report Khalid ibn Ma'dan passed on?", "Ka'b and Tubay'", "Ibn Muhayriz and Raja'", "Bilal ibn Sa'd and Rabi'ah"]
+  },
+  "Why did the two visitors say they had come to al-Irbad?": {
+    answer: "To visit, ask after him and learn",
+    harder: ["Siyar 3/420: atayna za'irin, wa a'idin, wa ...: what?", "To trade with him", "To ask for a loan", "To give him gifts"],
+    expert: ["Muqtabisin, said by al-Irbad's visitors, means they came?", "To take his land", "To bring a letter", "To ask him to judge"],
+    superHard: ["Abu Dawud 4607: we have come to see you to give healing and obtain ...?", "Food from you", "Help in war", "Your blessing for a trip"],
+    extreme: ["Za'irin wa a'idin wa muqtabisin: the visitors came to?", "Pray behind him", "Bury a friend", "Buy his horse"]
+  },
+  "The ayah about al-Irbad blames those who had no mounts.": {
+    answer: "False",
+    harder: "At-Tawbah 92 says those who came for mounts and found none are to blame.",
+    expert: "The ayah revealed about al-Irbad scolds him for staying behind.",
+    superHard: "Al-Irbad and his friends were blamed for not finding mounts.",
+    extreme: "Abu Dawud 4607: the ayah on al-Irbad is a rebuke to the poor who stayed."
+  },
+  "After which prayer did he ﷺ give the talk al-Irbad heard?": {
+    answer: "The morning prayer",
+    harder: ["Tirmidhi 2676: one day after the ... Salat?", "The Asr prayer", "The Maghrib prayer", "The eclipse prayer"],
+    expert: ["Siyar 3/420: salla bina as-subh: which prayer?", "The Isha prayer", "The Duha prayer", "The Witr"],
+    superHard: ["Ibn Majah 44: he led us in which prayer, then turned to us?", "The Zuhr prayer", "The Jumu'ah prayer", "The Tarawih"],
+    extreme: ["The talk came after he ﷺ led them in?", "The rain prayer", "The funeral prayer", "The Eid prayer"]
+  },
+  "What did the talk do to their eyes, al-Irbad said?": {
+    answer: "They wept",
+    harder: ["Tirmidhi 2676: exhorted us to the extent that the eyes ...?", "Grew heavy", "Opened wide", "Turned red with anger"],
+    expert: ["Dharafat minha al-uyun means the eyes?", "Looked down", "Shut tight", "Lit up"],
+    superHard: ["Abu Dawud 4607: the eyes ... tears at the exhortation?", "Hid", "Held back", "Forgot"],
+    extreme: ["Ibn Majah 42: caused our eyes to ... with tears?", "Close", "Blink", "Burn"]
+  },
+  "What did a man say the talk was like?": {
+    answer: "A farewell talk",
+    harder: ["Abu Dawud 4607: it seems as if it were a ... exhortation?", "A victory talk", "A Hajj sermon", "A marriage talk"],
+    expert: ["Maw'izat muwaddi', said of the talk, means the talk of?", "A judge", "A poet", "A trader"],
+    superHard: ["Ibn Majah 42: you have delivered a speech of?", "Thanks", "Anger", "Welcome"],
+    extreme: ["The man feared the talk meant he ﷺ was?", "Going on a journey", "Ill with fever", "Angry with them"]
+  },
+  "What did they then ask him ﷺ?": {
+    answer: "What he charged them with",
+    harder: ["Tirmidhi 2676: so what do you ... us, O Messenger of Allah?", "Want from", "Hide from", "Forgive"],
+    expert: ["Fa-madha ta'hadu ilayna means?", "Who will lead us", "Where shall we go", "When will you come back"],
+    superHard: ["Abu Dawud 4607: so what injunction do you give us? They asked?", "For his blessing", "For his prayer", "For his advice on trade"],
+    extreme: ["After calling it a farewell talk, they asked?", "What to eat", "How to fight", "Whom to marry"]
+  },
+  "In Ibn Majah's report, the talk made the hearts melt.": {
+    answer: "True",
+    harder: "Ibn Majah 42: a deeply moving speech to us that melted our hearts.",
+    expert: "Yahya ibn Abi al-Muta' heard al-Irbad say the talk melted their hearts.",
+    superHard: "In Ibn Majah, al-Irbad says the hearts melted and the eyes overflowed.",
+    extreme: "Al-Irbad's report in Ibn Majah: the speech melted the hearts."
+  },
+  "What was the first thing he ﷺ charged them with?": {
+    answer: "To fear Allah",
+    harder: ["Tirmidhi 2676: I order you to have ... of Allah?", "Fear of the people", "Love of the world", "Hope of wealth"],
+    expert: ["Usikum bi-taqwa Allah means I charge you?", "To travel", "To build", "To trade"],
+    superHard: ["Abu Dawud 4607: I enjoin you to ... Allah?", "Ask", "Call", "Thank"],
+    extreme: ["Before hearing and obeying, he ﷺ named?", "Fasting", "Charity", "Hajj"]
+  },
+  "What would those who lived after him ﷺ see, he said?": {
+    answer: "Much difference",
+    harder: ["Abu Dawud 4607: those of you who live after me will see great ...?", "Wealth", "Peace", "Conquest"],
+    expert: ["Ikhtilafan kathiran means?", "Many wars", "Many prophets", "Many books"],
+    superHard: ["Siyar 3/420: fa-sa-yara ikhtilafan ...: what?", "Gold", "Rain", "Ease"],
+    extreme: ["The reason he ﷺ gave for holding to his Sunnah?", "Hunger", "Plague", "Drought"]
+  },
+  "Besides his own Sunnah, whose way did he ﷺ say to hold to?": {
+    answer: "The rightly guided caliphs",
+    harder: ["Abu Dawud 4607: my sunnah and that of the ...?", "The Ansar", "The poets", "The judges"],
+    expert: ["Al-khulafa' ar-rashidin al-mahdiyyin means?", "The kings of Yemen", "The rabbis", "The soldiers"],
+    superHard: ["Siyar 3/420: wa sunnat al-...: whose?", "The Persians", "The Romans", "The Bedouins"],
+    extreme: ["The second way he ﷺ named to hold to?", "The way of the fathers", "The way of the market", "The way of Quraysh"]
+  },
+  "With what did he ﷺ say to bite on the Sunnah?": {
+    answer: "The molar teeth",
+    harder: ["Siyar 3/420: wa addu alayha bi-...: what?", "Al-asabi'", "Al-aydi", "Al-qulub"],
+    expert: ["An-nawajidh, in the hadith, means?", "The fingers", "The lips", "The fists"],
+    superHard: ["Bite on it with what, so you never let go?", "The tongue", "The eyes", "The sword"],
+    extreme: ["Tirmidhi 2676: clamp down on it with?", "The jaw", "The heart", "The hands"]
+  },
+  "What did he ﷺ warn them to beware of?": {
+    answer: "Newly invented matters",
+    harder: ["Abu Dawud 4607: avoid ..., for every novelty is an innovation?", "Old friends", "Long prayers", "Hard work"],
+    expert: ["Muhdathat al-umur means?", "Lawful trade", "Good manners", "Kind words"],
+    superHard: ["Kullu bid'ah dalalah follows the warning against?", "Poetry", "Travel", "Fasting"],
+    extreme: ["Siyar 3/420: wa iyyakum wa ...: beware of what?", "Hunting", "Riding", "Building"]
+  },
+  "He ﷺ said to hear and obey even an Abyssinian slave.": {
+    answer: "True",
+    harder: "Abu Dawud 4607: to hear and obey even if it be an Abyssinian slave.",
+    expert: "In al-Irbad's report, hearing and obeying includes an Abyssinian slave as leader.",
+    superHard: "Tirmidhi 2676: listen and obey, even in the case of an Ethiopian slave.",
+    extreme: "Siyar 3/420: was-sam' wat-ta'ah wa in abdan habashiyyan."
+  },
+  "Where in Hims was al-Irbad's home?": {
+    answer: "By the Qanat al-Habashah",
+    harder: ["Siyar 3/421: manziluhu bi-Hims, inda ...: where?", "By the Bab ar-Rastan", "By the citadel", "By the great well"],
+    expert: ["Muhammad ibn Awf placed al-Irbad's home at?", "The Jabiyah Gate", "The Orontes bridge", "The market of tailors"],
+    superHard: ["Qanat al-Habashah, by al-Irbad's house, was?", "A mosque", "A church", "A palace"],
+    extreme: ["The canal of Hims beside al-Irbad's home?", "The Barada", "The Euphrates", "The Jordan"]
+  },
+  "What stopped al-Irbad from going off to worship in a valley?": {
+    answer: "Fear that people would talk",
+    harder: ["Siyar 3/422: law la an yuqal: fa'ala Abu Najih: what held him?", "His mother's wish", "A broken leg", "Lack of money"],
+    expert: ["La'ulla an yuqal means he feared?", "Robbers", "Wild animals", "The winter"],
+    superHard: ["Why he stayed in Hims instead of the valleys?", "His job", "His debts", "His horse"],
+    extreme: ["What kept him back from the life of a hermit?", "The governor's order", "Old age", "His trade"]
+  },
+  "What would al-Irbad have done with his wealth?": {
+    answer: "Given it away in charity",
+    harder: ["Siyar 3/422: la-alhaqtu mali ...: what?", "Saved it", "Hidden it", "Lent it"],
+    expert: ["Sabalah, for his wealth, means?", "A gift to the caliph", "A dowry", "A ransom"],
+    superHard: ["Before going to the valley, al-Irbad would?", "Buy a farm", "Build a fort", "Pay a guide"],
+    extreme: ["Al-Irbad's plan for his money, were it not for talk?", "Leave it to Mu'adh", "Take it with him", "Spend it on horses"]
+  },
+  "In which land's valleys did al-Irbad wish to worship?": {
+    answer: "Lebanon",
+    harder: ["Siyar 3/422: wadiyan min awdiyat ...: which land?", "Hijaz", "Najd", "Sinai"],
+    expert: ["The mountains near Hims where he longed to live alone?", "Tihamah", "Oman", "Khorasan"],
+    superHard: ["Awdiyat Lubnan means the valleys of?", "Palestine", "Jordan", "Cyprus"],
+    extreme: ["Where al-Irbad said: I would worship Allah until I die?", "Sham's deserts", "The sea coast", "Persia"]
+  },
+  "In which year did al-Irbad die, Abu Mus-hir said?": {
+    answer: "Seventy-five",
+    harder: ["Siyar 3/422: tuwuffiya al-Irbad sanat khams wa ...: which?", "Sixty-five", "Eighty-five", "Fifty-five"],
+    expert: ["Sanat khams wa sab'in means?", "Fifty-seven", "Seventy", "Seventy-seven"],
+    superHard: ["Abu Mus-hir's year for al-Irbad's death?", "Eighty-three", "Thirty-five", "Ninety"],
+    extreme: ["Al-Irbad died, by Abu Mus-hir and others, in?", "Forty-five", "Seventy-nine", "Sixty"]
+  },
+  "Jubayr ibn Nufayr narrated from al-Irbad.": {
+    answer: "True",
+    harder: "Siyar 3/420: rawa anhu Jubayr ibn Nufayr.",
+    expert: "Adh-Dhahabi names Jubayr ibn Nufayr first among al-Irbad's students.",
+    superHard: "The Hims scholar Jubayr ibn Nufayr took hadith from al-Irbad.",
+    extreme: "Jubayr ibn Nufayr, Abu Ruhm and others narrated from al-Irbad."
+  },
+  // Abdullah ibn Busr: his life start to finish
+  // Abdullah ibn Busr. His life in order: Siyar A'lam an-Nubala 3/430-433 and Bukhari 3546.
+  "What title does adh-Dhahabi give Abdullah ibn Busr?": {
+    answer: "The blessing of Sham",
+    harder: ["Siyar 3/430: as-sahabi, al-mu'ammar, ... ash-Sham: what?", "The lion of Sham", "The scholar of Sham", "The guard of Sham"],
+    expert: ["Barakat ash-Sham, said of Abdullah ibn Busr, means?", "The pride of Sham", "The light of Sham", "The gate of Sham"],
+    superHard: ["Beside al-mu'ammar, the long-lived, he is called?", "The reciter of Sham", "The muezzin of Sham", "The governor of Sham"],
+    extreme: ["The man of Hims honoured with the title?", "The father of Sham", "The sword of Hims", "The judge of Hims"]
+  },
+  "What was Abdullah ibn Busr's kunya?": {
+    answer: "Abu Safwan",
+    harder: ["Siyar 3/430: Abu ... al-Mazini, nazil Hims: what?", "Abu Sa'id", "Abu Bishr", "Abu Umayyah"],
+    expert: ["The kunya before al-Mazini in his name?", "Abu Najih", "Abu Ruhm", "Abu Atiyyah"],
+    superHard: ["Safwan ibn Amr was his student; his own kunya was?", "Abu Amr", "Abu Hariz", "Abu Sulaym"],
+    extreme: ["Abdullah ibn Busr al-Mazini was known as?", "Abu Busr", "Abu Umamah", "Abu Inabah"]
+  },
+  "In which city did Abdullah ibn Busr settle?": {
+    answer: "Hims",
+    harder: ["Siyar 3/430: nazil ...: where?", "Ramlah", "Tadmur", "Hamah"],
+    expert: ["His students Rashid ibn Sa'd and Hariz were men of?", "Damascus", "Aleppo", "Antioch"],
+    superHard: ["Al-Himsiyyun narrated from him: they were of?", "Kufah", "Madinah", "Makkah"],
+    extreme: ["The city he shared with al-Irbad ibn Sariyah?", "Jerusalem", "Basrah", "Ta'if"]
+  },
+  "Which of his family were also Companions?": {
+    answer: "His father, Atiyyah and as-Samma'",
+    harder: ["Siyar 3/431: wa li-akhawayhi ... wa ... wa li-abihim suhbah: who?", "His uncle Safwan only", "His wife and son", "His grandfather only"],
+    expert: ["Atiyyah and as-Samma', with their father, were?", "Narrators of poetry", "Traders of Hims", "Muezzins"],
+    superHard: ["The two siblings of Abdullah ibn Busr who were Companions?", "Busr and Hariz", "Safwan and Amr", "Sulaym and Rashid"],
+    extreme: ["A family of Companions: Abdullah, his father, and?", "Only his son", "Only his mother", "Only his cousin"]
+  },
+  "To which island did he go on campaign in the time of Uthman?": {
+    answer: "Cyprus",
+    harder: ["Siyar 3/431: ghaza jazirat ...: which island?", "Malta", "Sardinia", "Arwad"],
+    expert: ["Qubrus, his campaign in Uthman's time, is?", "Rhodes", "Sicily", "Crete"],
+    superHard: ["The sea campaign of Uthman's time that Abdullah joined?", "Bahrain", "Socotra", "Qishm"],
+    extreme: ["The island where Umm Haram went on the same sea campaign?", "Dahlak", "Kish", "Lesbos"]
+  },
+  "Abdullah ibn Busr had a long companionship and many hadiths.": {
+    answer: "False",
+    harder: "Siyar 3/431: lahu ahadith kathirah wa suhbah tawilah: many hadiths and a long companionship.",
+    expert: "Adh-Dhahabi counts Abdullah ibn Busr among those with the most hadiths.",
+    superHard: "Abdullah ibn Busr spent many years with the Prophet ﷺ in Madinah.",
+    extreme: "Abdullah ibn Busr narrated hundreds of hadiths from long companionship."
+  },
+  "What did he ﷺ eat at the home of Abdullah ibn Busr's family?": {
+    answer: "Hays",
+    harder: ["Siyar 3/432: akala Rasul Allah ﷺ indana ...: what?", "Tharid", "Sawiq", "Talbinah"],
+    expert: ["Hays, the dish he ﷺ ate there, is made of?", "Lamb and rice", "Barley and water", "Milk and honey"],
+    superHard: ["The dish of dates, cheese and butter he ﷺ ate with them?", "Harisah", "Khazirah", "Asidah"],
+    extreme: ["Before praying for them, he ﷺ ate?", "Bread and vinegar", "Grilled fish", "Pumpkin"]
+  },
+  "What did he ﷺ do to the boy Abdullah after the meal?": {
+    answer: "Wiped his head",
+    harder: ["Siyar 3/432: fa-masaha ala ...: what?", "Held his hand", "Kissed his forehead", "Patted his back"],
+    expert: ["Masaha ala ra'si means he ﷺ?", "Cut my hair", "Covered my head", "Oiled my hair"],
+    superHard: ["Turning to the boy, he ﷺ?", "Gave him dates", "Named him", "Sat him on his lap"],
+    extreme: ["Before saying he would live a century, he ﷺ?", "Taught him a dua", "Gave him a ring", "Took him riding"]
+  },
+  "How long did he ﷺ say the boy would live?": {
+    answer: "A century",
+    harder: ["Siyar 3/431: ya'ishu hadha al-ghulam ...: how long?", "Sixty-three years", "Eighty years", "Until old age"],
+    expert: ["Qarnan, in his ﷺ words to the boy, means?", "A generation of forty", "Seventy years", "A long time"],
+    superHard: ["Siyar 3/431: la-tablughanna ...: you will reach?", "Ninety years", "Fifty years", "Your father's age"],
+    extreme: ["He ﷺ touched the mole and said the boy would reach?", "The age of Nuh", "Two centuries", "A thousand months"]
+  },
+  "When asked how long a century is, what did he ﷺ say?": {
+    answer: "A hundred years",
+    harder: ["Siyar 3/432: kam al-qarn? qala: ...: what?", "Forty years", "Sixty years", "Eighty years"],
+    expert: ["Mi'at sanah, his ﷺ answer, means?", "A thousand years", "Ten years", "Seventy years"],
+    superHard: ["Salamah ibn Hawwas's report: the century is?", "Three generations", "One lifetime of sixty", "Fifty years"],
+    extreme: ["How long is a qarn, in the Prophet's ﷺ words to the boy?", "A hundred and twenty years", "Ninety years", "Forty-five years"]
+  },
+  "Where was the mole he ﷺ touched on Abdullah's head?": {
+    answer: "On the side of his head",
+    harder: ["Siyar 3/431: arani ... shamah fi qarnihi: where?", "On his forehead", "On his ear", "On his neck"],
+    expert: ["Qarnihi, where the mole was, means?", "His cheek", "His eyebrow", "His lip"],
+    superHard: ["Al-Hasan ibn Ayyub put his finger on a mole?", "On his wrist", "On his shoulder", "On his nose"],
+    extreme: ["The spot where the Prophet ﷺ had placed his finger?", "On his chest", "On his knee", "On his palm"]
+  },
+  "Abdullah ibn Busr lived a hundred years, as he ﷺ had said.": {
+    answer: "True",
+    harder: "Siyar 3/431: qala: fa-asha mi'at sanah.",
+    expert: "The boy whose head he ﷺ wiped lived to a hundred years.",
+    superHard: "Siyar 3/432: fa-asha mi'ah: so he lived a hundred.",
+    extreme: "The words this boy will live a century came true for Abdullah ibn Busr."
+  },
+  "Who asked Abdullah ibn Busr if the Prophet ﷺ was an old man?": {
+    answer: "Hariz ibn Uthman",
+    harder: ["Bukhari 3546: narrated ...: that he asked Abdullah bin Busr?", "Thawr ibn Yazid", "Muhammad ibn Ziyad", "Sulaym ibn Amir"],
+    expert: ["The Hims scholar who saw his tucked-up clothes and asked about the white hairs?", "Khalid ibn Ma'dan", "Abu az-Zahiriyah", "Rashid ibn Sa'd"],
+    superHard: ["Siyar 3/432: li-Hariz ibn ...: who asked?", "Hariz ibn Yazid", "Hariz ibn Khalid", "Hariz ibn Hayyan"],
+    extreme: ["The questioner in al-Bukhari about the Prophet's ﷺ age?", "Safwan ibn Amr", "Rashid ibn Sa'd", "Al-Hasan ibn Ayyub"]
+  },
+  "Where were his ﷺ white hairs, Abdullah ibn Busr said?": {
+    answer: "Between the lower lip and chin",
+    harder: ["Bukhari 3546: a few white hairs between the ... and the ...?", "On his temples", "Above his ears", "On his eyebrows"],
+    expert: ["Anfaqah, where the hairs were white, is?", "The top of the head", "The sideburns", "The moustache"],
+    superHard: ["Siyar 3/432: kana fi anfaqatihi sha'arat bid: where?", "At the back of the head", "On the cheeks", "On the forehead"],
+    extreme: ["The small tuft below the lip held his ﷺ?", "Longest hairs", "Darkest hairs", "Curled hairs"]
+  },
+  "How many white hairs did he ﷺ have there?": {
+    answer: "A few",
+    harder: ["Bukhari 3546: he had ... white hairs?", "Many", "Twenty exactly", "None"],
+    expert: ["Sha'arat bid, a small number, means?", "A full white beard", "A white streak", "All grey"],
+    superHard: ["Was the Prophet ﷺ an old man? He had only?", "White hair all over", "A white beard", "No hair"],
+    extreme: ["Abdullah ibn Busr counted the white hairs as?", "Hundreds", "More than half", "Most of them"]
+  },
+  "Which book reports Abdullah ibn Busr's words on the white hairs?": {
+    answer: "Sahih al-Bukhari",
+    harder: ["Siyar 3/432: wa fi ...: li-Hariz ibn Uthman: which book?", "Sahih Muslim", "Musnad Ahmad", "Jami at-Tirmidhi"],
+    expert: ["Hadith 3546 on his ﷺ white hairs is in?", "Sunan an-Nasa'i", "Sunan Abi Dawud", "Al-Muwatta"],
+    superHard: ["The book of Abu Abdillah, which has the white hairs report?", "Shama'il at-Tirmidhi", "Al-Adab al-Mufrad", "Sunan Ibn Majah"],
+    extreme: ["The most authentic book to carry Hariz's question?", "Mustadrak al-Hakim", "Sunan ad-Darimi", "Musannaf Abd ar-Razzaq"]
+  },
+  "Abdullah ibn Busr said the Prophet's ﷺ whole beard had turned white.": {
+    answer: "False",
+    harder: "Bukhari 3546: Abdullah ibn Busr said his ﷺ beard was all white.",
+    expert: "Hariz was told the Prophet ﷺ was very old with a white beard.",
+    superHard: "Abdullah ibn Busr described thick white hair across the Prophet's ﷺ beard.",
+    extreme: "Siyar 3/432: the Prophet ﷺ had a white head and beard, said Abdullah ibn Busr."
+  },
+  "What did Safwan ibn Amr see on Abdullah ibn Busr's forehead?": {
+    answer: "The mark of prostration",
+    harder: ["Siyar 3/431: ra'aytu fi jabhat Abdillah ibn Busr athar ...: what?", "Al-jurh", "Al-kayy", "Al-hinna'"],
+    expert: ["Athar as-sujud means the mark of?", "A sword cut", "An old burn", "A camel kick"],
+    superHard: ["The sign on his forehead that showed long prayer?", "A tattoo", "A mole", "A wrinkle of anger"],
+    extreme: ["Safwan ibn Amr noticed on Abdullah's brow?", "A bandage", "Dust of travel", "A scar from Cyprus"]
+  },
+  "How did Abdullah ibn Busr wear his clothes, Hariz said?": {
+    answer: "Tucked up",
+    harder: ["Siyar 3/431: wa thiyabuhu ...: how?", "Long and dragging", "Torn", "Wet"],
+    expert: ["Mushammarah, said of his clothes, means?", "Washed white", "Patched", "Borrowed"],
+    superHard: ["Hariz saw his garments?", "Of fine silk", "Dyed yellow", "Of Persian cut"],
+    extreme: ["His clothes did not trail, because they were?", "Too short to wear", "Rolled in a bag", "Pinned to his saddle"]
+  },
+  "Where did he wear his cloak?": {
+    answer: "Over his shirt",
+    harder: ["Siyar 3/431: wa rida'uhu fawq ...: what?", "Al-imamah", "Al-izar", "Ad-dir'"],
+    expert: ["Rida'uhu fawq al-qamis means his cloak was?", "Under his shirt", "Tied at the waist", "Left at home"],
+    superHard: ["Hariz saw his rida' placed?", "On his head", "On his saddle", "On the ground"],
+    extreme: ["The way he wore his rida' and qamis?", "Qamis over rida'", "Only a rida'", "Only a qamis"]
+  },
+  "How was his moustache, Hariz said?": {
+    answer: "Trimmed to the lip",
+    harder: ["Siyar 3/431: wa sharibuhu maqsus ma'a ...: what?", "Al-adhn", "Al-hajib", "Al-khadd"],
+    expert: ["Maqsus ma'a ash-shafah means?", "Grown over the lip", "Curled at the ends", "Plucked out"],
+    superHard: ["Hariz described his sharib as?", "Dyed black", "Long and thick", "Hidden by his beard"],
+    extreme: ["The moustache of the blessing of Sham was?", "Left uncut", "Shaved off", "Braided"]
+  },
+  "His hair was parted and covered his ears.": {
+    answer: "True",
+    harder: "Siyar 3/431: wa sha'ruhu mafruq yughatti udhunayhi.",
+    expert: "Hariz saw Abdullah ibn Busr's hair parted and reaching over his ears.",
+    superHard: "Abdullah ibn Busr wore his hair parted, long enough to cover his ears.",
+    extreme: "In Hariz's report, the hair of Abdullah ibn Busr was parted and covered his ears."
+  },
+  "What was Abdullah ibn Busr doing when his soul departed?": {
+    answer: "Making wudu",
+    harder: ["Siyar 3/432: ra'aytu Abdallah ibn Busr ..., fa-kharajat nafsuhu: doing what?", "Sleeping", "Reciting", "Walking"],
+    expert: ["Yatawadda', when he died, means he was?", "Praying", "Eating", "Travelling"],
+    superHard: ["Umm Hashim at-Ta'iyyah saw him die while?", "Teaching", "Riding", "Fasting"],
+    extreme: ["The last act of the blessing of Sham, Umm Hashim said?", "Giving charity", "Making a dua", "Reading a letter"]
+  },
+  "Who said Abdullah ibn Busr was the last Companion to die in Sham?": {
+    answer: "Al-Waqidi",
+    harder: ["Siyar 3/432: qala ...: wa huwa akhir man mata min as-sahabah bi-sh-Sham: who?", "Ibn Sa'd", "Yahya ibn Ma'in", "Ibn Hibban"],
+    expert: ["The historian who dated his death to 88 and called him the last in Sham?", "Abu Zur'ah", "Abd as-Samad", "Yazid al-Jurjusi"],
+    superHard: ["Muhammad ibn Umar, author of the Maghazi, said of him?", "Al-Bukhari", "Az-Zuhri", "Ibn Ishaq"],
+    extreme: ["Akhir man mata bi-sh-Sham: whose words?", "Qatadah", "Makhul", "Al-Awza'i"]
+  },
+  "In which year did he die, according to al-Waqidi?": {
+    answer: "Eighty-eight",
+    harder: ["Siyar 3/432: mata sanat thaman wa ...: which?", "Seventy-eight", "Sixty-eight", "Ninety-eight"],
+    expert: ["Sanat thaman wa thamanin means?", "Eighty-three", "Eighty", "Eighty-six"],
+    superHard: ["The year al-Waqidi and a group gave for his death?", "Ninety-six", "Seventy-five", "One hundred"],
+    extreme: ["Al-Waqidi's date for the last Companion of Sham?", "Fifty-eight", "Thirty-eight", "Ninety-one"]
+  },
+  "How old was he at death, in al-Waqidi's report?": {
+    answer: "Ninety-four",
+    harder: ["Siyar 3/432: wa lahu arba' wa ... sanah: his age?", "Eighty-four", "Seventy-four", "One hundred and four"],
+    expert: ["Arba' wa tis'un means?", "Forty-nine", "Ninety", "Ninety-nine"],
+    superHard: ["Al-Waqidi's age for Abdullah ibn Busr?", "One hundred", "Eighty-eight", "Ninety-six"],
+    extreme: ["In 88, by al-Waqidi, he was aged?", "Sixty-four", "Ninety-two", "Eighty-five"]
+  },
+  "Which year did Abd as-Samad ibn Sa'id give for his death?": {
+    answer: "Ninety-six",
+    harder: ["Siyar 3/433: tuwuffiya sanat sitt wa ...: which?", "Sixty-six", "Eighty-six", "Seventy-six"],
+    expert: ["Sanat sitt wa tis'in means?", "Ninety", "Sixty-nine", "Ninety-nine"],
+    superHard: ["The hafiz Abd as-Samad dated his death to?", "One hundred", "Eighty-eight", "Ninety-four"],
+    extreme: ["The later date given for Abdullah ibn Busr's death?", "Ninety-one", "Eighty-one", "Seventy-two"]
+  },
+  "The hadith of Abdullah ibn Busr is in all six books.": {
+    answer: "True",
+    harder: "Siyar 3/433: hadithuhu fi al-kutub as-sittah.",
+    expert: "Adh-Dhahabi notes that each of the six books carries his hadith.",
+    superHard: "Al-Bukhari, Muslim, Abu Dawud, at-Tirmidhi, an-Nasa'i and Ibn Majah all have his hadith.",
+    extreme: "Abdullah ibn Busr's hadith reached all of the six books."
   }
 };
