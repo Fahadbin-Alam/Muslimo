@@ -13117,4 +13117,206 @@ const ABU_MAHDHURAH: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM, ABU_USAYD, RAFI, DIHYAH, ABU_THALABAH, AMR_ABASAH, ABU_MAHDHURAH];
+const ABU_RAFI: DeepUnit = {
+  key: "abu-rafi",
+  topicId: "sahabah",
+  branchId: "sahabi-abu-rafi",
+  branch: { title: "Abu Rafi'", description: "A Copt freed for good news, who served the Prophet ﷺ on journeys." },
+  name: "Abu Rafi'",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "a-copt-in-the-house-of-al-abbas",
+      title: "A Copt in the house of al-Abbas",
+      line: "Abu Rafi' came from the Copts of Egypt and served al-Abbas.",
+      facts: ["He was from the Copts of Egypt", "His name was said to be Ibrahim or Aslam", "He was a slave of al-Abbas"],
+      source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "من قبط مصر."),
+      difficulty: 2,
+      questions: [
+        { q: "Which people did Abu Rafi' come from?", a: "The Copts of Egypt", wrong: ["The Romans of Sham", "The Persians", "The Abyssinians"], why: "Adh-Dhahabi says he was from the Copts of Egypt." },
+        { q: "What name is given first for Abu Rafi'?", a: "Ibrahim", wrong: ["Mihran", "Thawban", "Zayd"], source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "يقال: اسمه إبراهيم."), why: "It is said his name was Ibrahim, and it is also said Aslam." },
+        { q: "Whose slave was Abu Rafi' before the Prophet ﷺ?", a: "Al-Abbas", wrong: ["Abu Lahab", "Umm Salamah", "Khadijah"], source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "كان عبدا للعباس، فوهبه للنبي -صلى الله عليه وسلم-"), why: "He was a slave of al-Abbas, who gave him to the Prophet ﷺ." },
+        { q: "Bukayr ibn al-Ashajj was told Abu Rafi' was a Copt.", tf: true, source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "قال بكير بن الأشج: أخبرت أنه كان قبطيا."), why: "Yes. Bukayr ibn al-Ashajj said: I was told he was a Copt." },
+        { q: "How did Abu Rafi' come to the Prophet ﷺ?", a: "Al-Abbas gave him as a gift", wrong: ["He was bought in a market", "He was taken at Badr", "He ran away to Madinah"], why: "Al-Abbas gave him to the Prophet ﷺ." }
+      ]
+    },
+    {
+      slug: "the-good-news-that-freed-him",
+      title: "The good news that freed him",
+      line: "He brought news of al-Abbas's Islam, and was set free.",
+      facts: ["He told the Prophet ﷺ al-Abbas was Muslim", "He was freed for that good news", "He became the Prophet's ﷺ freed slave"],
+      source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "فلما أن بشر النبي -صلى الله عليه وسلم- بإسلام العباس، أعتقه."),
+      difficulty: 2,
+      questions: [
+        { q: "What good news did Abu Rafi' bring the Prophet ﷺ?", a: "That al-Abbas had become Muslim", wrong: ["That Makkah was opened", "That a son was born", "That rain had come"], why: "When he gave the Prophet ﷺ the good news of al-Abbas's Islam, he freed him." },
+        { q: "What did the Prophet ﷺ do after Abu Rafi's good news?", a: "He set him free", wrong: ["He made him a governor", "He gave him a horse", "He sent him to Yemen"], why: "When he brought the good news of al-Abbas's Islam, he freed him." },
+        { q: "What title does adh-Dhahabi give Abu Rafi'?", a: "Freed slave of the Messenger ﷺ", wrong: ["Scribe of the Messenger ﷺ", "Poet of the Messenger ﷺ", "Guard of the Messenger ﷺ"], why: "Adh-Dhahabi calls him Abu Rafi', mawla of the Messenger of Allah ﷺ." },
+        { q: "Abu Rafi' stayed a slave of the Prophet ﷺ all his life.", tf: false, why: "No. The Prophet ﷺ freed him for the good news of al-Abbas's Islam." }
+      ]
+    },
+    {
+      slug: "the-liver-on-the-fire",
+      title: "The liver on the fire",
+      line: "Abu Rafi' cooked for him ﷺ and kept his things on journeys.",
+      facts: ["He roasted goat liver for him ﷺ", "He looked after his ﷺ baggage", "He served him at home and on Hajj"],
+      source: hadith("muslim", "357", "Abu Rafi'", "Sahih", "Abu Rafi' said: I bear witness that I used to roast the liver of a goat for the Messenger of Allah ﷺ, then he prayed and did not make wudu.", "I used to roast the liver of the goat for the Messenger of Allah"),
+      difficulty: 3,
+      questions: [
+        { q: "What did Abu Rafi' used to roast for the Prophet ﷺ?", a: "The liver of a goat", wrong: ["A whole camel", "Fish from the sea", "Bread and dates"], why: "I used to roast the liver of the goat for the Messenger of Allah ﷺ." },
+        { q: "What did he ﷺ do after eating what Abu Rafi' roasted?", a: "He prayed without making wudu again", wrong: ["He bathed first", "He slept", "He fasted the next day"], source: hadith("muslim", "357", "Abu Rafi'", "Sahih", "Then he prayed and did not make wudu.", "then he offered praver but did not perform ablution"), why: "Then he prayed and did not perform wudu." },
+        { q: "What was Abu Rafi' in charge of on the journey, a narrator said?", a: "The Prophet's ﷺ baggage", wrong: ["The army's horses", "The water of Zamzam", "The spoils of war"], source: hadith("abudawud", "2009", "Abu Rafi'", "Sahih (Al-Albani)", "Musaddad said: Abu Rafi' kept watch over the baggage of the Prophet ﷺ.", "kept watch over the luggage of the Prophet"), why: "Musaddad said: he kept watch over the luggage of the Prophet ﷺ." },
+        { q: "Abu Rafi' began his words about the liver with: I bear witness.", tf: true, source: hadith("muslim", "357", "Abu Rafi'", "Sahih", "Abu Rafi' said: I bear witness that I used to roast the liver of a goat for him ﷺ.", "I testify that I used to roast the liver"), why: "Yes. He said: I testify that I used to roast the liver of the goat for him ﷺ." }
+      ]
+    },
+    {
+      slug: "the-tent-at-al-abtah",
+      title: "The tent at al-Abtah",
+      line: "Abu Rafi' pitched his ﷺ tent at al-Abtah, and he stopped there.",
+      facts: ["It was after leaving Mina on Hajj", "He ﷺ did not order him to stop there", "Abu Rafi' set up the tent himself"],
+      source: hadith("muslim", "1313", "Abu Rafi'", "Sahih", "Abu Rafi' said: the Messenger of Allah ﷺ did not order me to stop at al-Abtah when he left Mina, but I came and set up his tent, and he came and stopped there.", "did not command me to observe halt at al-Abtah when be departed from Mina"),
+      difficulty: 3,
+      questions: [
+        { q: "Where did Abu Rafi' set up the Prophet's ﷺ tent after Mina?", a: "Al-Abtah", wrong: ["Arafah", "Quba", "Badr"], why: "He did not command me to stop at al-Abtah, but I came and set up his tent." },
+        { q: "From where was the Prophet ﷺ leaving when he stopped at al-Abtah?", a: "Mina", wrong: ["Ta'if", "Hunayn", "Tabuk"], why: "When he departed from Mina, Abu Rafi' set up his tent at al-Abtah." },
+        { q: "Who chose the place of the tent at al-Abtah?", a: "Abu Rafi' himself", wrong: ["Bilal", "Al-Abbas", "Usamah"], source: hadith("muslim", "1313", "Abu Rafi'", "Sahih", "But I came and set up his tent of my own accord, and he came and stopped.", "but I came and set up his"), why: "He did not command me, but I came and set up his tent of my own accord." },
+        { q: "The Prophet ﷺ ordered Abu Rafi' to stop at al-Abtah.", tf: false, why: "No. He did not order him; Abu Rafi' set up the tent, and he ﷺ came and stopped." }
+      ]
+    },
+    {
+      slug: "charity-is-not-for-us",
+      title: "Charity is not for us",
+      line: "He ﷺ said: a people's freed slave is one of them.",
+      facts: ["A Makhzumi was sent to collect sadaqah", "Abu Rafi' asked the Prophet ﷺ first", "Sadaqah is not lawful for his family"],
+      source: hadith("nasai", "2612", "Abu Rafi'", "Sahih (Al-Albani)", "The Messenger of Allah ﷺ appointed a man from Banu Makhzum to collect sadaqah. Abu Rafi' wanted to go with him, but he ﷺ said: sadaqah is not lawful for us, and the freed slave of a people is one of them.", "The Sadaqah is not permissible for us, and the freed slave of a people is one of them"),
+      difficulty: 3,
+      questions: [
+        { q: "Which clan was the man sent to collect sadaqah from?", a: "Banu Makhzum", wrong: ["Banu Hashim", "Banu Zuhrah", "Banu Taym"], source: hadith("tirmidhi", "657", "Abu Rafi'", "Sahih (Al-Albani)", "The Messenger of Allah sent a man from Banu Makhzum to collect charity.", "the Messenger of Allah sent a man from Banu Makhzun to collect charity"), why: "The Messenger of Allah sent a man from Banu Makhzum to collect charity." },
+        { q: "What did the collector offer Abu Rafi'?", a: "To come and get a share", wrong: ["To lead the trip", "To buy his house", "To carry the money"], source: hadith("tirmidhi", "657", "Abu Rafi'", "Sahih (Al-Albani)", "He said to Abu Rafi': come with me so that you may have some of it.", "Accompany me so that perhaps you may have some of it"), why: "Accompany me so that perhaps you may have some of it." },
+        { q: "What did Abu Rafi' do before going with the collector?", a: "He asked the Prophet ﷺ first", wrong: ["He went at once", "He asked al-Abbas", "He refused rudely"], source: hadith("tirmidhi", "657", "Abu Rafi'", "Sahih (Al-Albani)", "He said: not until I ask the Messenger of Allah.", "Not until I ask the Messenger of"), why: "He said: not until I ask the Messenger of Allah." },
+        { q: "Whose family counts a freed slave as one of them, he ﷺ said?", a: "The people who freed him", wrong: ["Only his first master", "No one at all", "Only the Ansar"], why: "The freed slave of a people is one of them." },
+        { q: "Sadaqah was lawful for Abu Rafi', since he was not from Banu Hashim.", tf: false, why: "No. He ﷺ said: sadaqah is not lawful for us, and the freed slave of a people is one of them." }
+      ]
+    },
+    {
+      slug: "a-cloak-of-fire",
+      title: "A cloak of fire",
+      line: "He ﷺ warned of a collector who stole a striped cloak.",
+      facts: ["After Asr he ﷺ visited Banu Abd al-Ashhal", "Passing by, he said: fie on you", "A collector had stolen a striped cloak"],
+      source: hadith("nasai", "862", "Abu Rafi'", "Hasan (Al-Albani)", "Abu Rafi' said: after Asr he ﷺ would go to Banu Abd al-Ashhal and talk with them until Maghrib. Hurrying to Maghrib, we passed by and he said: fie on you! He said: that was a man I sent to collect zakat, and he stole a striped cloak, and now he is dressed in one like it of Fire.", "he stole a Namirah and now he is clothed with something similar made of Fire"),
+      difficulty: 4,
+      questions: [
+        { q: "Which clan did he ﷺ visit after Asr, Abu Rafi' said?", a: "Banu Abd al-Ashhal", wrong: ["Banu Najjar", "Banu Salimah", "Banu Awf"], source: hadith("nasai", "862", "Abu Rafi'", "Hasan (Al-Albani)", "After the Messenger of Allah ﷺ had prayed Asr, he would go to Banu Abd al-Ashhal to speak to them, until Maghrib.", "to speak to them, until the time for Maghrib came"), why: "After Asr he would go to Banu Abd al-Ashhal to speak to them until Maghrib." },
+        { q: "Why did Abu Rafi' slow down when he ﷺ said: fie on you?", a: "He thought it was meant for him", wrong: ["He was tired", "He lost his sandal", "He saw an enemy"], source: hadith("nasai", "862", "Abu Rafi'", "Hasan (Al-Albani)", "That upset me, so I slowed down, thinking he meant me.", "That upset me so I slowed down"), why: "That upset me so I slowed down, because I thought he meant me." },
+        { q: "What had the collector stolen, he ﷺ said?", a: "A striped cloak", wrong: ["A camel", "A sword", "A bag of dates"], why: "He stole a namirah, a striped cloak." },
+        { q: "What is the thief now clothed in, he ﷺ said?", a: "One like it, of Fire", wrong: ["Silk of Paradise", "Rags of wool", "Nothing at all"], why: "He is clothed with something similar made of Fire." },
+        { q: "He ﷺ said: fie on you, to Abu Rafi' himself.", tf: false, why: "No. He said: that was so-and-so whom I sent to collect zakat, and he stole a cloak." }
+      ]
+    },
+    {
+      slug: "uhud-the-trench-and-knowledge",
+      title: "Uhud, the Trench and knowledge",
+      line: "Abu Rafi' was at Uhud and the Trench, a man of knowledge.",
+      facts: ["He was at Uhud and the Trench", "He was a man of knowledge and virtue", "His son Ubaydullah narrated from him"],
+      source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "شهد غزوة أحد، والخندق، وكان ذا علم وفضل."),
+      difficulty: 3,
+      questions: [
+        { q: "Which two battles was Abu Rafi' at, says adh-Dhahabi?", a: "Uhud and the Trench", wrong: ["Badr and Hunayn", "Tabuk and Mu'tah", "Yarmuk and Qadisiyyah"], why: "He was at the battle of Uhud and the Trench." },
+        { q: "How does adh-Dhahabi describe Abu Rafi'?", a: "A man of knowledge and virtue", wrong: ["A rich trader", "A famous poet", "A strong wrestler"], why: "He was dhu ilm wa fadl, a man of knowledge and virtue." },
+        { q: "Which son of Abu Rafi' narrated from him?", a: "Ubaydullah", wrong: ["Abd al-Malik", "Umar", "Muhammad"], source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "روى عنه: ولده؛ عبيد الله بن أبي رافع، وحفيده؛ الفضل بن عبيد الله"), why: "From him narrated his son Ubaydullah ibn Abi Rafi' and his grandson al-Fadl." },
+        { q: "Which grandson of Abu Rafi' narrated from him?", a: "Al-Fadl ibn Ubaydillah", wrong: ["Al-Hasan ibn Ali", "Salim ibn Abdullah", "Urwah ibn az-Zubayr"], why: "His grandson al-Fadl ibn Ubaydillah narrated from him." },
+        { q: "A large group narrated from Abu Rafi'.", tf: true, source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "وأبو سعيد المقبري، وعمرو بن الشريد، وجماعة كثيرة."), why: "Yes. Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group narrated from him." }
+      ]
+    },
+    {
+      slug: "orphans-in-good-hands",
+      title: "Orphans in good hands",
+      line: "He left his will to Ali, who cared for his orphans' wealth.",
+      facts: ["He died in the caliphate of Ali", "It is said he died in al-Kufah in 40", "Ali paid zakat on his orphans' wealth"],
+      source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "فكان علي يزكي أموال بني أبي رافع وهم ms1190 أيتام."),
+      difficulty: 4,
+      questions: [
+        { q: "In whose caliphate did Abu Rafi' die?", a: "Ali's", wrong: ["Abu Bakr's", "Umar's", "Uthman's"], source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "توفي: في خلافة علي."), why: "He died in the caliphate of Ali." },
+        { q: "Where is it also said Abu Rafi' died?", a: "Al-Kufah", wrong: ["Al-Madinah", "Damascus", "Egypt"], source: siyar(2, 16, "Abu Rafi'", "Abu Rafi', the freed slave of the Messenger of Allah ﷺ: from the Copts of Egypt. It is said his name was Ibrahim, and it is said Aslam. He was a slave of al-Abbas, who gave him to the Prophet ﷺ; when Abu Rafi' brought the Prophet ﷺ the good news of al-Abbas's Islam, he freed him. He narrated a number of hadiths. From him narrated his son Ubaydullah ibn Abi Rafi', his grandson al-Fadl ibn Ubaydillah, Abu Sa'id al-Maqburi, Amr ibn ash-Sharid and a large group. Ali ibn al-Husayn also narrated from him, though it seems he did not hear from him directly. He was at the battle of Uhud and the Trench, and he was a man of knowledge and virtue. He died in the caliphate of Ali; it is also said he died in al-Kufah in the year forty. It is said he left his will to Ali, and Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans. Bukayr ibn al-Ashajj said: I was told he was a Copt.", "وقيل: توفي بالكوفة سنة أربعين"), why: "It is also said he died in al-Kufah in the year forty." },
+        { q: "To whom is it said Abu Rafi' left his will?", a: "Ali", wrong: ["Al-Abbas", "Ibn Umar", "Abu Hurayrah"], why: "It is said he left his will to Ali." },
+        { q: "What did Ali do with the wealth of Abu Rafi's orphaned sons?", a: "He paid its zakat", wrong: ["He spent it on the army", "He gave it to the poor", "He kept it for himself"], why: "Ali would pay the zakat on the wealth of the sons of Abu Rafi', who were orphans." },
+        { q: "Abu Rafi's sons were grown men when he died.", tf: false, why: "No. They were orphans, and Ali paid zakat on their wealth." }
+      ]
+    }
+  ]
+};
+
+const SAFINAH: DeepUnit = {
+  key: "safinah",
+  topicId: "sahabah",
+  branchId: "sahabi-safinah",
+  branch: { title: "Safinah", description: "Freed by Umm Salamah to serve the Prophet ﷺ, nicknamed the Ship." },
+  name: "Safinah",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "the-man-called-ship",
+      title: "The man called Ship",
+      line: "Safinah means ship; his real name was Mihran.",
+      facts: ["Safinah was a nickname", "His name was Mihran", "His kunya was Abu Abd ar-Rahman"],
+      source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "وسفينة: لقب له، واسمه: مهران."),
+      difficulty: 2,
+      questions: [
+        { q: "What was Safinah's real name, first given?", a: "Mihran", wrong: ["Thawban", "Aslam", "Yasar"], why: "Safinah is a nickname; his name was Mihran." },
+        { q: "Which other names are also given for Safinah?", a: "Ruman and Qays", wrong: ["Zayd and Amr", "Bilal and Salim", "Khalid and Sa'd"], source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "وقيل: رومان."), why: "It is also said Ruman, and it is said Qays." },
+        { q: "What was Safinah's kunya?", a: "Abu Abd ar-Rahman", wrong: ["Abu Rafi'", "Abu Hurayrah", "Abu Umar"], source: siyar(3, 172, "Safinah", "Safinah, the freed slave of the Messenger of Allah ﷺ: Abu Abd ar-Rahman. He was a slave of Umm Salamah, who freed him, and made it a condition on him that he serve the Messenger of Allah ﷺ as long as he lived.", "أبو عبد الرحمن، كان عبدا لأم سلمة"), why: "Adh-Dhahabi says: Abu Abd ar-Rahman, he was a slave of Umm Salamah." },
+        { q: "What did he ﷺ call him, it is said, when he carried the travellers' baggage?", a: "Nothing but a ship", wrong: ["A strong camel", "A mountain", "A tree"], source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "فقال له النبي -صلى الله عليه وسلم -: (ما أنت إلا سفينة) ."), why: "It is said he carried the travellers' baggage, and he ﷺ said: you are nothing but a ship." },
+        { q: "The nickname Safinah stayed with him.", tf: true, source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "فلزمه ذلك"), why: "Yes. The name stayed with him." }
+      ]
+    },
+    {
+      slug: "freed-to-serve",
+      title: "Freed to serve",
+      line: "Umm Salamah freed him on condition he serve the Prophet ﷺ.",
+      facts: ["He was a slave of Umm Salamah", "She freed him with one condition", "He said: I would never leave him ﷺ anyway"],
+      source: hadith("abudawud", "3932", "Safinah", "Hasan (Al-Albani)", "Safinah said: I was a slave of Umm Salamah, and she said: I will free you, on condition that you serve the Messenger of Allah ﷺ as long as you live. I said: even without the condition I would not leave the Messenger of Allah ﷺ. So she freed me, with the condition.", "I shall emancipate you, but I stipulate that you must serve the Messenger of Allah"),
+      difficulty: 3,
+      questions: [
+        { q: "Whose slave was Safinah before he was freed?", a: "Umm Salamah", wrong: ["Aishah", "Al-Abbas", "Abu Bakr"], source: hadith("abudawud", "3932", "Safinah", "Hasan (Al-Albani)", "Safinah said: I was a slave of Umm Salamah.", "Safinah said: I was a slave of Umm Salamah"), why: "Safinah said: I was a slave of Umm Salamah." },
+        { q: "What condition did Umm Salamah set when freeing Safinah?", a: "To serve the Prophet ﷺ all his life", wrong: ["To leave Madinah", "To pay her money", "To guard her house"], why: "I will free you, on condition that you serve the Messenger of Allah ﷺ as long as you live." },
+        { q: "What did Safinah answer about the condition?", a: "He would not leave him ﷺ anyway", wrong: ["He refused it", "He asked for money", "He asked for time"], source: hadith("abudawud", "3932", "Safinah", "Hasan (Al-Albani)", "I said: even if you do not make a condition, I shall not leave the Messenger of Allah ﷺ.", "Even if you do not make a stipulation, I shall not leave the Messenger of Allah"), why: "Even if you do not make a condition, I shall not leave the Messenger of Allah ﷺ." },
+        { q: "Umm Salamah freed Safinah without any condition.", tf: false, why: "No. She freed him and made the condition that he serve the Messenger of Allah ﷺ." },
+        { q: "How long was Safinah to serve, in Ibn Majah's wording?", a: "As long as the Prophet ﷺ lived", wrong: ["Ten years", "Until Hajj", "One year"], source: hadith("ibnmajah", "2526", "Safinah", "Hasan (Al-Albani)", "Umm Salamah freed me, but made the condition that I serve the Prophet ﷺ as long as he lived.", "stipulated that I should serve the Prophet"), why: "Umm Salamah freed me but stipulated that I serve the Prophet ﷺ as long as he lived." }
+      ]
+    },
+    {
+      slug: "the-decorated-curtain",
+      title: "The decorated curtain",
+      line: "He ﷺ turned back from a house with a decorated curtain.",
+      facts: ["Fatimah wished to invite him ﷺ to eat", "He saw a figured curtain and went away", "A prophet does not enter a decorated house"],
+      source: hadith("abudawud", "3755", "Safinah", "Hasan (Al-Albani)", "Safinah said: a man made food for Ali, and Fatimah said: if only we had invited the Messenger of Allah ﷺ. They invited him, and when he came he put his hands on the sides of the door, saw a figured curtain at the end of the house, and went away. He said: it is not fitting for me or for any prophet to enter a house that is decorated.", "It is not fitting for me or for any Prophet to enter a house which is decorated"),
+      difficulty: 3,
+      questions: [
+        { q: "Who wished to invite the Prophet ﷺ to the meal, in Safinah's report?", a: "Fatimah", wrong: ["Aishah", "Umm Salamah", "Asma"], source: hadith("abudawud", "3755", "Safinah", "Hasan (Al-Albani)", "Fatimah said: I wish we had invited the Messenger of Allah ﷺ and he had eaten with us.", "I wish we had invited the Messenger of Allah"), why: "Fatimah said: I wish we had invited the Messenger of Allah ﷺ to eat with us." },
+        { q: "Where did he ﷺ put his hands when he came to the door?", a: "On the sides of the door", wrong: ["On the curtain", "On Ali's shoulder", "On the food"], why: "He put his hands on the side-posts of the door." },
+        { q: "What made him ﷺ turn back from the house?", a: "A figured curtain", wrong: ["A barking dog", "A loud voice", "A closed door"], source: hadith("abudawud", "3755", "Safinah", "Hasan (Al-Albani)", "When he saw the figured curtain at the end of the house, he went away.", "when he saw the figured curtain which had been put at the end of the house, he went away"), why: "When he saw the figured curtain at the end of the house, he went away." },
+        { q: "Who followed him ﷺ to ask what turned him back?", a: "Ali", wrong: ["Safinah", "Al-Hasan", "Anas"], source: hadith("abudawud", "3755", "Safinah", "Hasan (Al-Albani)", "Fatimah said to Ali: follow him and see what turned him back.", "Follow him and see what turned him back"), why: "Fatimah said to Ali: follow him and see what turned him back." },
+        { q: "He ﷺ said no prophet should enter a decorated house.", tf: true, why: "Yes. It is not fitting for me or for any prophet to enter a house that is decorated." }
+      ]
+    },
+    {
+      slug: "those-who-learned-from-safinah",
+      title: "Those who learned from Safinah",
+      line: "His sons and al-Hasan al-Basri narrated from Safinah.",
+      facts: ["His sons Umar and Abd ar-Rahman narrated", "Al-Hasan al-Basri narrated from him", "He died after the year seventy"],
+      source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "حدث عنه: ابناه؛ عمر وعبد الرحمن، والحسن البصري"),
+      difficulty: 3,
+      questions: [
+        { q: "Which two sons of Safinah narrated from him?", a: "Umar and Abd ar-Rahman", wrong: ["Zayd and Amr", "Ali and Hasan", "Sa'd and Sa'id"], why: "From him narrated his two sons Umar and Abd ar-Rahman." },
+        { q: "Which famous scholar of Basrah narrated from Safinah?", a: "Al-Hasan al-Basri", wrong: ["Ibn Sirin", "Qatadah", "Ayyub"], why: "Al-Hasan al-Basri is among those who narrated from him." },
+        { q: "Which collection has none of Safinah's hadith?", a: "Sahih al-Bukhari", wrong: ["Sahih Muslim", "Sunan Abi Dawud", "Jami at-Tirmidhi"], source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "وحديثه مخرج في الكتب، سوى (صحيح البخاري) ."), why: "His hadith is in the books, except Sahih al-Bukhari." },
+        { q: "How many hadiths of Safinah are in the Musnad of Baqi?", a: "Fourteen", wrong: ["Four", "Forty", "A hundred"], source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "روي له في (مسند بقي) : أربعة عشر حديثا."), why: "Fourteen hadiths of his are in the Musnad of Baqi." },
+        { q: "When did Safinah die?", a: "After the year seventy", wrong: ["Before the Hijrah", "In the year ten", "In the year thirty"], source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "توفي: بعد سنة سبعين."), why: "He died after the year seventy." },
+        { q: "Muhammad ibn al-Munkadir narrated from Safinah.", tf: true, source: siyar(3, 173, "Safinah", "Fourteen hadiths of his are in the Musnad of Baqi, and his hadith is in the books, except Sahih al-Bukhari. From him narrated his two sons Umar and Abd ar-Rahman, al-Hasan al-Basri, Sa'id ibn Jumhan, Muhammad ibn al-Munkadir, Abu Rayhanah Abdullah ibn Matar, Salim ibn Abdullah, Salih Abu al-Khalil and others. Safinah is a nickname; his name was Mihran. It is also said Ruman, and it is said Qays. It is said that once he carried the baggage of the travellers, and the Prophet ﷺ said to him: you are nothing but a ship. And the name stayed with him. He died after the year seventy.", "وسعيد بن جمهان، ومحمد بن المنكدر"), why: "Yes. Sa'id ibn Jumhan and Muhammad ibn al-Munkadir narrated from him." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH, ABU_MASUD, IBN_JAFAR, JUBAYR, UTHMAN_THAQAFI, QAYS, FADALAH, KAB_UJRAH, ZAYD_ARQAM, ABU_USAYD, RAFI, DIHYAH, ABU_THALABAH, AMR_ABASAH, ABU_MAHDHURAH, ABU_RAFI, SAFINAH];
