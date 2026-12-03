@@ -193,6 +193,7 @@ const REVIEWED_THINGS: Record<string, CardKind> = {
   "What did Maymunah send him ﷺ?": "milk",
   "What did Musa see before Allah spoke to him, in Taha?": "fire",
   "What did Sa'd give for his mother?": "garden",
+  "What did the Prophet ﷺ buy from a Bedouin in the story of Khuzaymah?": "horse",
   "What did the Prophet ﷺ pick from the dish?": "gourd",
   "What did the Prophet ﷺ tell the man to give, in the hadith?": "honey",
   "What did the Prophet's ﷺ homes have that night?": "water",
@@ -372,7 +373,8 @@ describe("which questions are asked on picture cards", () => {
     // 203 since Abu Musa's life story: what he said his late-learned handwriting looked like (scorpions).
     // 205 since Ibn Umar's life story: what he longed for when he was ill (grapes), in his lesson and in the unit's final quiz.
     // 42 animals since Abdullah ibn Ja'far's life story: the camel that wept in the garden.
-    expect(places).toEqual({ animals: 42, things: 205 });
+    // 206 since Khuzaymah ibn Thabit's life story: the horse the Prophet ﷺ bought from a Bedouin.
+    expect(places).toEqual({ animals: 42, things: 206 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);
