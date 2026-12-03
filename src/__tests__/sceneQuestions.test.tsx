@@ -184,7 +184,9 @@ describe("which questions are asked on a scene", () => {
     // more places ask one of his scene questions again; each is still asked in its own lesson.
     // Jabir's, Abu Talhah's, Abu Sa'id's and Khabbab's units now tell their lives in order, so their review cards and
     // final quizzes ask from more lessons, and two more places ask one of their scene questions again.
-    expect(places).toBe(5696);
+    // Usayd's, Sa'id ibn Zayd's, al-Miqdad's and Hakim's units now tell their lives in order, so their review cards
+    // and final quizzes ask from more lessons, and four more places ask one of their scene questions again.
+    expect(places).toBe(5700);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
