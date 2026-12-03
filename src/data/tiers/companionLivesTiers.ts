@@ -9175,5 +9175,728 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["The share of each of Az-Zubayr's wives, in Bukhari?", "Four hundred thousand", "Six hundred thousand", "Two million"],
     superHard: ["Each of the four wives' part of the inheritance?", "Twelve thousand", "One hundred thousand", "Two hundred thousand"],
     extreme: ["Fifty million two hundred thousand in all; each wife got?", "Five million", "Eight hundred thousand", "Three hundred thousand"]
+  },
+  // Abdur-Rahman ibn Awf. His life in order: Siyar A'lam an-Nubala 1/68-92 and the hadith.
+  // Siyar 1/68-92 and the hadith: Abdur-Rahman ibn Awf from the first eight Muslims to the grateful rich man of al-Baqi.
+  "What was Abdur-Rahman ibn Awf's kunya?": {
+    answer: "Abu Muhammad",
+    harder: ["Siyar 1/68: Abdur-Rahman ibn Awf, Abu ____?", "Abu Abdur-Rahman", "Abu Salamah", "Abu Ibrahim"],
+    expert: ["Ibn Awf of Banu Zuhrah was called Abu what?", "Abu Bakr", "Abu Yahya", "Abu Sulayman"],
+    superHard: ["The kunya adh-Dhahabi gives the grateful rich man of Quraysh?", "Abu Hamzah", "Abu Umayyah", "Abu Ayyub"],
+    extreme: ["Which kunya goes with Abdur-Rahman ibn Awf, one of the ten?", "Abu Abdullah", "Abu Zayd", "Abu Talhah"]
+  },
+  "Which clan of Quraysh was Abdur-Rahman from?": {
+    answer: "Banu Zuhrah",
+    harder: ["Siyar 1/68: al-Qurashi az-____: Abdur-Rahman's clan?", "Banu Taym", "Banu Adi", "Banu Asad"],
+    expert: ["Abdur-Rahman and Sa'd ibn Abi Waqqas shared which clan?", "Banu Hashim", "Banu Nawfal", "Banu Jumah"],
+    superHard: ["Az-Zuhri as a name for Ibn Awf points to which clan?", "Banu Sahm", "Banu Amir", "Banu Abd ad-Dar"],
+    extreme: ["The clan of the Prophet's ﷺ mother Aminah, and of Ibn Awf?", "Banu Makhzum", "Banu Umayyah", "Banu Muttalib"]
+  },
+  "Abdur-Rahman was one of the ten promised Paradise.": {
+    answer: "True",
+    harder: "Siyar 1/68: adh-Dhahabi calls Abdur-Rahman one of the ten.",
+    expert: "Ibn Awf is among the ten given the good news of Paradise.",
+    superHard: "At-Tirmidhi 3747 names Abdur-Rahman ibn Awf among those in Paradise.",
+    extreme: "Ibn Awf of Banu Zuhrah was promised Paradise by name."
+  },
+  "Abdur-Rahman was one of the six of the shura.": {
+    answer: "True",
+    harder: "Siyar 1/68: Ibn Awf was one of the six people of the shura.",
+    expert: "Umar named Abdur-Rahman among the six to choose the caliph.",
+    superHard: "Abdur-Rahman sat with Uthman and Ali among the six of the shura.",
+    extreme: "Ibn Awf was in the council of six after Umar was struck."
+  },
+  "When was Abdur-Rahman born, says al-Mada'ini?": {
+    answer: "Ten years after the Year of the Elephant",
+    harder: ["Siyar 1/74: Abdur-Rahman was born ba'da am al-fil bi ____?", "Twenty years after the Elephant", "Five years before the Elephant", "Forty years after the Elephant"],
+    expert: ["How long after the Prophet's ﷺ birth year was Ibn Awf born?", "Thirty years after the Elephant", "Two years before the Elephant", "On the day of the Elephant"],
+    superHard: ["Al-Mada'ini dates Ibn Awf's birth how?", "In the year of the Fijar war", "In the year of the hijrah", "Fifty years after the Elephant"],
+    extreme: ["Bi ashri sinin: ten years after what was Ibn Awf born?", "Ten years after the hijrah", "Ten years after Badr", "Ten years after the Ka'bah was rebuilt"]
+  },
+  "Who was Abdur-Rahman's mother, as a group said?": {
+    answer: "Ash-Shifa bint Awf",
+    harder: ["Siyar 1/74: umm Abdir-Rahman hiya ash-____?", "Ash-Shifa bint Abdullah", "Umm Kulthum bint Uqbah", "Fatimah bint Asad"],
+    expert: ["Which woman of Banu Zuhrah was the mother of Ibn Awf?", "Aminah bint Wahb", "Halah bint Uhayb", "Salma bint Amr"],
+    superHard: ["Ibn Awf's mother bore a name meaning healing. Who?", "Umm Ayman", "Barakah bint Tha'labah", "Lubabah bint al-Harith"],
+    extreme: ["The daughter of Awf ibn Abd who mothered Abdur-Rahman?", "Umm Habibah bint Abi Sufyan", "Arwa bint Kurayz", "Hind bint Utbah"]
+  },
+  "Abdur-Rahman was older than the Prophet ﷺ.": {
+    answer: "False",
+    harder: "Siyar 1/74: Abdur-Rahman was born ten years before the Year of the Elephant.",
+    expert: "Ibn Awf was some ten years older than the Prophet ﷺ.",
+    superHard: "Abdur-Rahman was born before the Year of the Elephant.",
+    extreme: "The Prophet ﷺ was the younger of the two by a decade."
+  },
+  "What was Abdur-Rahman's name before Islam?": {
+    answer: "Abd Amr",
+    harder: ["Siyar 1/74: kana ismi Abd ____: Ibn Awf's old name?", "Abd Manaf", "Abd Yalil", "Abd al-Harith"],
+    expert: ["Ibn Awf said: my name was what, until I became Muslim?", "Abd al-Muttalib", "Abd Qays", "Abd Rabbih"],
+    superHard: ["The old name the Prophet ﷺ changed to Abdur-Rahman?", "Abd Wudd", "Abd Shams", "Abd Nuhm"],
+    extreme: ["Before he was Abdur-Rahman, the son of Awf was called what?", "Abd al-Uzza", "Abd Manat", "Abd Hubal"]
+  },
+  "Who gave him the name Abdur-Rahman?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 1/74: sammani ____ Abdar-Rahman: who named Ibn Awf?", "His mother ash-Shifa", "Uthman", "Sa'd ibn ar-Rabi"],
+    expert: ["When Abd Amr became Muslim, who renamed him?", "Abu Bakr as-Siddiq", "His uncle", "The people of Madinah"],
+    superHard: ["Ibn Awf's new name came from whom?", "Umar ibn al-Khattab", "Az-Zubayr", "Ali ibn Abi Talib"],
+    extreme: ["Who chose the name servant of the Most Merciful for Ibn Awf?", "Bilal", "Talhah", "Khadijah"]
+  },
+  "What other old name do some give Abdur-Rahman?": {
+    answer: "Abd al-Ka'bah",
+    harder: ["Siyar 1/69: wa qila: Abd al-____: Ibn Awf's other old name?", "Abd al-Uzza", "Abd Shams", "Abd Manaf"],
+    expert: ["Besides Abd Amr, which old name is reported for Ibn Awf?", "Abd Hubal", "Abd al-Harith", "Abd ad-Dar"],
+    superHard: ["Which old name of Ibn Awf named the House in Makkah?", "Abd al-Bayt", "Abd al-Haram", "Abd Makkah"],
+    extreme: ["Adh-Dhahabi: and it is said his old name was what?", "Abd Yaghuth", "Abd Qusayy", "Abd Wadd"]
+  },
+  "Abdur-Rahman was given his new name when he became Muslim.": {
+    answer: "True",
+    harder: "Siyar 1/74: when Ibn Awf became Muslim, the Prophet ﷺ named him Abdur-Rahman.",
+    expert: "Abd Amr became Abdur-Rahman on becoming Muslim.",
+    superHard: "Ibn Awf's Islam and his new name came together.",
+    extreme: "The Prophet ﷺ renamed Abd Amr once he accepted Islam."
+  },
+  "Abdur-Rahman was one of how many who hurried first to Islam?": {
+    answer: "Eight",
+    harder: ["Siyar 1/68: ahad ath-____ alladhina badaru: how many?", "Ten", "Six", "Twelve"],
+    expert: ["Adh-Dhahabi counts Ibn Awf among the first how many?", "Five", "Forty", "Three hundred"],
+    superHard: ["Ath-thamaniyah: the number of first Muslims with Ibn Awf?", "Seven", "Nine", "Seventy"],
+    extreme: ["Ibn Awf was among the eight who did what first?", "Twenty", "Four", "Two"]
+  },
+  "At whose hands did Abdur-Rahman become Muslim, says Ibn Ishaq?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 1/45: ala yad ____: who brought Ibn Awf to Islam?", "Uthman", "Khadijah", "Zayd ibn Harithah"],
+    expert: ["Who called Ibn Awf, Uthman and Sa'd to Islam?", "Bilal", "Ammar", "Arqam"],
+    superHard: ["The friend who brought five of the ten to Islam?", "Umar ibn al-Khattab", "Hamzah", "Abbas"],
+    extreme: ["Ibn Ishaq: Ibn Awf believed through whose call?", "Ali ibn Abi Talib", "Mus'ab ibn Umayr", "Khalid ibn Sa'id"]
+  },
+  "Who became Muslim with Abdur-Rahman through Abu Bakr?": {
+    answer: "Uthman, az-Zubayr, Talhah and Sa'd",
+    harder: ["Siyar 1/45: Ibn Ishaq names whom with Ibn Awf at Abu Bakr's hands?", "Umar, Hamzah, Bilal and Ammar", "Ali, Ja'far, Zayd and Khadijah", "Khalid, Amr, Uthman ibn Talhah and Abbas"],
+    expert: ["Which four came to Islam with Ibn Awf through Abu Bakr?", "Abu Jahl, Utbah, Shaybah and al-Walid", "Mus'ab, Suhayb, Khabbab and Bilal", "Abu Dharr, Salman, Ammar and Miqdad"],
+    superHard: ["Abu Bakr's call brought Ibn Awf and which others?", "Abu Sufyan, Mu'awiyah, Yazid and Hind", "Abbas, Aqil, Nawfal and Rabi'ah", "Zayd, Usamah, Umm Ayman and Baraka"],
+    extreme: ["Ibn Awf's companions in Islam at Abu Bakr's hands?", "Abu Lahab, Umayyah, Ubayy and al-As", "Khalid, Ikrimah, Safwan and Suhayl", "Wahshi, Hind, Abu Sufyan and Hakim"]
+  },
+  "Abdur-Rahman became Muslim only after the Conquest of Makkah.": {
+    answer: "False",
+    harder: "Siyar 1/68: Ibn Awf was among those who became Muslim at the Conquest.",
+    expert: "Abdur-Rahman held back from Islam until Makkah was opened.",
+    superHard: "Ibn Awf was a late Muslim, not one of the first eight.",
+    extreme: "Abdur-Rahman first believed in the year 8, after the Conquest."
+  },
+  "How does Sahlah bint Asim describe his skin?": {
+    answer: "Fair",
+    harder: ["Siyar 1/75: kana Abdur-Rahman ____: his colour?", "Brown", "Dark red", "Olive"],
+    expert: ["Abyad: what was Ibn Awf's skin like?", "Black", "Golden", "Very tanned"],
+    superHard: ["Sahlah's first word for the look of Ibn Awf?", "Dark", "Pale yellow", "Freckled"],
+    extreme: ["The skin of Ibn Awf, as Sahlah bint Asim saw it?", "Reddish brown", "Sunburnt", "Grey"]
+  },
+  "What does Sahlah say about his shoulders?": {
+    answer: "They were broad",
+    harder: ["Siyar 1/75: dakhm al-katifayn: Ibn Awf's shoulders?", "They were thin", "They were sloping", "They were bent"],
+    expert: ["Sahlah describes Ibn Awf with a long neck and what shoulders?", "Small shoulders", "Uneven shoulders", "Weak shoulders"],
+    superHard: ["Ibn Awf's build at the shoulders, says Sahlah?", "Narrow and bony", "Round and low", "High and tight"],
+    extreme: ["What was dakhm about Abdur-Rahman ibn Awf?", "His hands only", "His head", "His feet"]
+  },
+  "What did Abdur-Rahman not do with his white hair?": {
+    answer: "He did not dye it",
+    harder: ["Siyar 1/75: la yughayyiru shaybah: Ibn Awf's white hair?", "He did not oil it", "He did not braid it", "He did not shave it"],
+    expert: ["Ya'qub ibn Utbah: Ibn Awf left his grey hair how?", "He dyed it black", "He hid it under a cloth", "He cut it short"],
+    superHard: ["What did Ibn Awf leave unchanged on his head?", "His turban", "His cap", "His comb"],
+    extreme: ["Ibn Awf, tall and handsome, did not change what?", "His clothes", "His name", "His trade"]
+  },
+  "Ya'qub ibn Utbah says Abdur-Rahman was short.": {
+    answer: "False",
+    harder: "Siyar 1/75: Ya'qub ibn Utbah says Ibn Awf was short and stout.",
+    expert: "Ibn Awf was a small man, says Ya'qub ibn Utbah.",
+    superHard: "Ya'qub describes Abdur-Rahman as short with a plain face.",
+    extreme: "Abdur-Rahman ibn Awf was one of the shortest of Quraysh."
+  },
+  "Who said no one was ahead of Abdur-Rahman in the two hijrahs?": {
+    answer: "Uthman",
+    harder: ["Siyar 1/75: who said no one is ahead of this old man in both hijrahs?", "Umar", "Abu Bakr", "Ali"],
+    expert: ["Who praised Ibn Awf's two hijrahs on the road to Makkah?", "Sa'd", "Talhah", "Abu Ubaydah"],
+    superHard: ["Ibrahim ibn Abdur-Rahman travelled with whom when Ibn Awf was praised?", "Mu'awiyah", "Abu Sufyan", "Amr ibn al-As"],
+    extreme: ["Ma yastati'u ahad: whose words about Ibn Awf?", "Az-Zubayr", "Bilal", "Ammar"]
+  },
+  "Which are the two hijrahs Abdur-Rahman made?": {
+    answer: "To Abyssinia and to Madinah",
+    harder: ["Siyar 1/75: al-hijratayn of Ibn Awf were to where?", "To Ta'if and to Madinah", "To Yemen and to Abyssinia", "To Sham and to Madinah"],
+    expert: ["Ibn Awf left Makkah twice. Where did he go?", "To Bahrain and to Oman", "To Egypt and to Sham", "To Khaybar and to Ta'if"],
+    superHard: ["Uthman praised Ibn Awf for which two journeys?", "To Iraq and to Persia", "To Najd and to Yamamah", "To Rome and to Abyssinia"],
+    extreme: ["The two lands of hijrah where Ibn Awf went?", "To Makkah and to Ta'if", "To Jerusalem and to Madinah", "To Tabuk and to Madinah"]
+  },
+  "Where was Uthman when he praised Abdur-Rahman's two hijrahs?": {
+    answer: "On the road to Makkah",
+    harder: ["Siyar 1/75: fi tariq ____: where was Uthman?", "In Abyssinia", "At Badr", "At Uhud"],
+    expert: ["Where did Uthman see Ibn Awf before saying it?", "In the market of Madinah", "On the road to Sham", "In Ta'if"],
+    superHard: ["Uthman spoke of Ibn Awf's hijrahs on which road?", "The road to Iraq", "The road to Yemen", "The road to Khaybar"],
+    extreme: ["The journey on which Uthman praised the old man Ibn Awf?", "The march to Tabuk", "The march to Hunayn", "The trip to Bahrain"]
+  },
+  "How many wounds did Abdur-Rahman get at Uhud, says Ibn Ishaq?": {
+    answer: "Twenty",
+    harder: ["Siyar 1/75: jurih ishrin jirahah: how many?", "Ten", "Thirty", "Seven"],
+    expert: ["Ibn Awf's wounds at Uhud numbered how many?", "Twelve", "Forty", "Three"],
+    superHard: ["Ibn Ishaq: how many cuts did Ibn Awf take at Uhud?", "Fifteen", "Seventy", "Eight"],
+    extreme: ["The number of wounds that left Ibn Awf limping?", "Nine", "Sixty", "Thirteen"]
+  },
+  "Why did Abdur-Rahman limp?": {
+    answer: "He was wounded in his leg at Uhud",
+    harder: ["Siyar 1/75: ba'duha fi rijlihi fa araj: why did Ibn Awf limp?", "He was hurt at Badr", "He fell in the market", "He was born lame"],
+    expert: ["What made Ibn Awf walk with a limp all his life?", "A camel kicked him", "He broke it on the hijrah", "Old age"],
+    superHard: ["Ibn Ishaq gives what cause for Ibn Awf's limp?", "A wound at Yarmuk", "A snake bite", "A fall from his horse at Tabuk"],
+    extreme: ["Ibn Awf limped because of what?", "A wound at Hunayn", "He walked to Abyssinia", "An illness in Madinah"]
+  },
+  "What did Abdur-Rahman lose at Uhud?": {
+    answer: "His front teeth",
+    harder: ["Siyar 1/75: saqit ath-thaniyyatayn: what did Ibn Awf lose?", "His sword", "His right eye", "Two fingers"],
+    expert: ["Ibn Ishaq: Ibn Awf became ahtam at Uhud. What did he lose?", "He lost his hearing", "He lost his horse", "He lost his voice"],
+    superHard: ["Besides limping, how did Uhud mark Ibn Awf's face?", "A scar on his forehead", "A broken nose", "A lost ear"],
+    extreme: ["What two things fell from Ibn Awf's mouth at Uhud?", "His back teeth", "His two lips were cut", "His tongue was hurt"]
+  },
+  "Which pledge was Abdur-Rahman part of?": {
+    answer: "The pledge under the tree",
+    harder: ["Siyar 1/78: Ibn Awf is of the people of 48:18. Which pledge?", "The pledge of the women", "The pledge at Mu'tah", "The pledge at Tabuk"],
+    expert: ["Bay'at ar-Ridwan: under what did Ibn Awf pledge?", "Under the Ka'bah's door", "Under a tent at Badr", "Under the minbar"],
+    superHard: ["Which pledge at al-Hudaybiyah included Ibn Awf?", "The pledge of Mina", "The pledge of Hunayn", "The pledge at Uhud"],
+    extreme: ["Allah was pleased with those who pledged where, Ibn Awf among them?", "On the hill of Safa", "At the well of Rumah", "In the house of al-Arqam"]
+  },
+  "What were the people of Badr told?": {
+    answer: "Do what you wish",
+    harder: ["Siyar 1/78: i'malu ma shi'tum: the words to Badr's people?", "Stay in your homes", "Fight forever", "Give all your wealth"],
+    expert: ["What was said to Ibn Awf and the people of Badr?", "You must go back to Makkah", "Do not pray at night", "Never ride again"],
+    superHard: ["The well-known words to the men of Badr, Ibn Awf among them?", "Your deeds are lost", "Wait for the next battle", "Leave trade"],
+    extreme: ["Adh-Dhahabi: Ibn Awf is of those of Badr told what?", "Keep silent", "Go to Abyssinia", "Sell your land"]
+  },
+  "The Prophet ﷺ bore witness that Abdur-Rahman is in Paradise.": {
+    answer: "True",
+    harder: "Siyar 1/78: shahida lahu bil-jannah: the Prophet ﷺ witnessed Paradise for Ibn Awf.",
+    expert: "Ibn Awf was promised Paradise by the Prophet ﷺ himself.",
+    superHard: "Adh-Dhahabi counts the witness of Paradise among Ibn Awf's virtues.",
+    extreme: "The Prophet ﷺ named Abdur-Rahman ibn Awf among the people of Paradise."
+  },
+  "Who narrated the hadith of the ten in Paradise in at-Tirmidhi 3747?": {
+    answer: "Abdur-Rahman ibn Awf",
+    harder: ["Tirmidhi 3747: which of the ten narrated it himself?", "Sa'id ibn Zayd", "Abu Ubaydah", "Talhah"],
+    expert: ["Who told the ten names, his own among them, in Tirmidhi 3747?", "Ali ibn Abi Talib", "Uthman ibn Affan", "Sa'd ibn Abi Waqqas"],
+    superHard: ["At-Tirmidhi 3747: narrated by which man of Banu Zuhrah?", "Abdullah ibn Mas'ud", "Az-Zubayr", "Abu Bakr"],
+    extreme: ["The narrator of the ten in Tirmidhi 3747 was himself one. Who?", "Umar ibn al-Khattab", "Abu Ubaydah ibn al-Jarrah", "Az-Zubayr ibn al-Awwam"]
+  },
+  "How many are named in Paradise in at-Tirmidhi 3747?": {
+    answer: "Ten",
+    harder: ["Tirmidhi 3747, Ibn Awf's hadith: how many names?", "Twelve", "Six", "Eight"],
+    expert: ["Ibn Awf's list of men in Paradise had how many?", "Seven", "Four", "Twenty"],
+    superHard: ["Al-asharah al-mubashsharah: how many in Ibn Awf's hadith?", "Nine", "Eleven", "Five"],
+    extreme: ["Abu Bakr first, Abu Ubaydah last: how many in Tirmidhi 3747?", "Three", "Fourteen", "Forty"]
+  },
+  "Abdur-Rahman's own name is among the ten.": {
+    answer: "True",
+    harder: "Tirmidhi 3747: Abdur-Rahman ibn Awf is in Paradise.",
+    expert: "Ibn Awf named himself among those in Paradise as he ﷺ said it.",
+    superHard: "The narrator of Tirmidhi 3747 is also one of the ten in it.",
+    extreme: "Ibn Awf's own name comes after az-Zubayr in Tirmidhi 3747."
+  },
+  "On which journey did the Prophet ﷺ pray behind Abdur-Rahman?": {
+    answer: "Tabuk",
+    harder: ["Muslim 274: on which expedition did he ﷺ pray behind Ibn Awf?", "Khaybar", "Mu'tah", "Al-Hudaybiyah"],
+    expert: ["Al-Mughirah carried the water jar on which march?", "Badr", "Uhud", "Al-Khandaq"],
+    superHard: ["Where was the army when he ﷺ joined Ibn Awf's prayer?", "On the way to Hunayn", "On the way to Ta'if", "On the Farewell Hajj"],
+    extreme: ["Ghazwat ____: the march where Ibn Awf led the Fajr?", "Banu Mustaliq", "Dhat ar-Riqa", "Banu Qurayzah"]
+  },
+  "Which prayer did Abdur-Rahman lead at Tabuk?": {
+    answer: "Fajr",
+    harder: ["Muslim 274: qabla salat al-____: which prayer did Ibn Awf lead?", "Dhuhr", "Asr", "Isha"],
+    expert: ["He ﷺ went out before which prayer, and caught Ibn Awf's?", "Maghrib", "Jumu'ah", "Eid"],
+    superHard: ["The two-rak'ah prayer Ibn Awf led at Tabuk?", "Duha", "Witr", "Tahajjud"],
+    extreme: ["At what time of day did he ﷺ pray behind Ibn Awf?", "Noon", "Afternoon", "Late night"]
+  },
+  "How many rak'ahs did he ﷺ catch behind Abdur-Rahman?": {
+    answer: "One",
+    harder: ["Muslim 274: he ﷺ got rak'ah of two behind Ibn Awf: how many?", "Two", "None", "Three"],
+    expert: ["How much of Ibn Awf's Fajr did he ﷺ join in time?", "All of it", "Only the sitting", "Only the sermon"],
+    superHard: ["How many rak'ahs did he ﷺ make up after Ibn Awf's salam?", "Two", "Three", "None"],
+    extreme: ["Of the two rak'ahs Ibn Awf led, he ﷺ caught how many?", "Both", "Half of one", "Four"]
+  },
+  "What did he ﷺ say to those who prayed behind Abdur-Rahman?": {
+    answer: "You did well; you prayed on time",
+    harder: ["Muslim 274: ahsantum: his ﷺ words to Ibn Awf's people?", "You should have waited for me", "Pray it again with me", "Do not lead again, Ibn Awf"],
+    expert: ["The people feared; what did he ﷺ say after the prayer?", "You were too quick", "Your prayer does not count", "Ibn Awf must step down"],
+    superHard: ["His ﷺ joyful words about praying at the set time?", "Wait for me next time", "Call me before you begin", "Pray at home"],
+    extreme: ["Why did he ﷺ praise those behind Ibn Awf?", "Because they waited an hour", "Because they prayed long", "Because they made a new line"]
+  },
+  "Who wanted to hold Abdur-Rahman back, and what was he told?": {
+    answer: "Al-Mughirah; leave him",
+    harder: ["Muslim 274: who wanted to stop Ibn Awf, and what did he ﷺ say?", "Bilal; call him back", "Abu Bakr; move him", "Ibn Mas'ud; wait"],
+    expert: ["Da'hu: who was told to let Ibn Awf go on leading?", "Umar; step forward", "Ali; pull him", "Anas; tell him"],
+    superHard: ["Who meant to signal Ibn Awf to stop, and the reply?", "Abu Ubaydah; sit down", "Sa'd; start again", "Ammar; stop"],
+    extreme: ["The man with the water jar, and his ﷺ answer about Ibn Awf?", "Zayd; leave the line", "Usamah; call out", "Khalid; go back"]
+  },
+  "With whom did Abdur-Rahman have a quarrel?": {
+    answer: "Khalid ibn al-Walid",
+    harder: ["Muslim 2541: kana bayna ____ wa Abdir-Rahman: who?", "Abu Sufyan", "Amr ibn al-As", "Ikrimah"],
+    expert: ["Which later Muslim spoke harshly to Ibn Awf?", "Mu'awiyah", "Safwan ibn Umayyah", "Suhayl ibn Amr"],
+    superHard: ["None should revile my Companions came after whose words to Ibn Awf?", "Al-Walid ibn Uqbah", "Abu Jahl", "Hakim ibn Hizam"],
+    extreme: ["Ibn Awf, of the first Muslims, quarrelled with whom?", "Uthman ibn Talhah", "Abu Hurayrah", "Wahshi"]
+  },
+  "Gold the size of which mountain would not match their deeds?": {
+    answer: "Uhud",
+    harder: ["Muslim 2541: mithla ____ dhahaban: which mountain?", "Thabir", "Abu Qubays", "Sal'"],
+    expert: ["Gold as big as what would not reach a mudd of Ibn Awf's?", "Mount Arafah", "Mount Nur", "Mount Tur"],
+    superHard: ["The mountain of Madinah in his ﷺ words about Ibn Awf?", "Ayr", "Thawr", "Hira"],
+    extreme: ["Which mountain did he ﷺ name, defending Ibn Awf?", "Qu'ayqi'an", "Radwa", "Safa"]
+  },
+  "Gold like Uhud would not match what of theirs?": {
+    answer: "A mudd they gave, or half of it",
+    harder: ["Muslim 2541: mudda ahadihim wa la ____: what would gold not reach?", "A camel they gave", "A year they fasted", "A city they took"],
+    expert: ["What of the early Companions does a mountain of gold not reach?", "Their houses", "Their swords", "Their horses"],
+    superHard: ["Gold like Uhud is less than what from Ibn Awf's like?", "A full sack of dates", "A thousand dinars", "A day's trade"],
+    extreme: ["Nasifah means half of what, in the hadith of Ibn Awf?", "Half a dinar", "Half a sheep", "Half a garden"]
+  },
+  "The Prophet ﷺ said the early Companions should not be reviled.": {
+    answer: "True",
+    harder: "Muslim 2541: la tasubbu ashabi: do not revile my Companions.",
+    expert: "He ﷺ forbade cursing his Companions when Khalid was harsh to Ibn Awf.",
+    superHard: "The first Muslims, Ibn Awf among them, are not to be insulted.",
+    extreme: "His ﷺ words about Uhud's gold defend Ibn Awf and the early Companions."
+  },
+  "How many of his hadith are in the Musnad of Baqi?": {
+    answer: "Sixty-five",
+    harder: ["Siyar 1/69: khamsah wa sittun: how many of Ibn Awf's hadith?", "Seventy-five", "Fifty-six", "Ninety-five"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many of Ibn Awf's hadith?", "Forty-five", "One hundred", "Thirty"],
+    superHard: ["The full count of Ibn Awf's hadith in Musnad Baqi?", "Six hundred", "Fifteen", "Eighty-five"],
+    extreme: ["Ibn Awf narrated how many hadith in all, in Musnad Baqi?", "Five hundred", "Twenty-five", "Sixty"]
+  },
+  "How many more of his hadith does Bukhari have alone?": {
+    answer: "Five",
+    harder: ["Siyar 1/68: infarada lahu al-Bukhari bi ____: how many?", "Seven", "Three", "Nine"],
+    expert: ["Besides the two shared, Bukhari has how many of Ibn Awf's?", "Ten", "Two", "Fifteen"],
+    superHard: ["Ibn Awf's hadith in Bukhari only, not Muslim?", "Four", "Six", "Twelve"],
+    extreme: ["Khamsah: Ibn Awf's hadith found in Bukhari alone?", "Eight", "Thirty", "One"]
+  },
+  "Which Companions narrated from Abdur-Rahman?": {
+    answer: "Ibn Abbas, Ibn Umar and Anas",
+    harder: ["Siyar 1/68: rawa anhu ____: which three Companions?", "Abu Jahl, Utbah and Shaybah", "Abu Lahab and his sons", "Only the Majus of Hajar"],
+    expert: ["Which young Companions learned hadith from Ibn Awf?", "Hind and Abu Sufyan", "Musaylimah and Sajah", "None at all"],
+    superHard: ["Three Companions adh-Dhahabi names as Ibn Awf's narrators?", "Umayyah and Ubayy", "Al-Walid and al-As", "Abu Talib and Abbas only"],
+    extreme: ["Ibn Awf's hadith went on through which Companions?", "Only Ka'b al-Ahbar", "Wahb ibn Munabbih", "Only Bajalah"]
+  },
+  "Which son of his, a great scholar, narrated from him?": {
+    answer: "Abu Salamah",
+    harder: ["Siyar 1/68: Ibrahim, Humayd, ____, Amr and Mus'ab: which son?", "Muhammad ibn Talhah", "Urwah ibn az-Zubayr", "Salim ibn Abdullah"],
+    expert: ["Which son of Ibn Awf became a famous scholar of Madinah?", "Al-Qasim ibn Muhammad", "Sa'id ibn al-Musayyib", "Kharijah ibn Zayd"],
+    superHard: ["The son of Ibn Awf who also narrated from Aishah?", "Abdullah ibn Ja'far", "Ubaydullah ibn Abdullah", "Sulayman ibn Yasar"],
+    extreme: ["Which son of Ibn Awf narrated the Salsabil hadith in Tirmidhi 3749?", "Ibrahim", "Humayd", "Mus'ab"]
+  },
+  "Unsure if you prayed one rak'ah or two: what do you count?": {
+    answer: "One",
+    harder: ["Tirmidhi 398: fal-yaj'alha ____: one or two, what does Ibn Awf's hadith say?", "Two", "Start over", "Both"],
+    expert: ["Ibn Awf's hadith: in doubt between one and two, count what?", "The larger one", "Three", "Neither"],
+    superHard: ["Forgetful in Salat, unsure of one or two rak'ahs: build on?", "Two rak'ahs", "Zero", "Ask the imam only"],
+    extreme: ["By the sunnah Ibn Awf told Umar, doubt of one or two means?", "Count two and stop", "Leave the prayer", "Count three"]
+  },
+  "Unsure if you prayed three or four: what do you count?": {
+    answer: "Three",
+    harder: ["Tirmidhi 398: three or four, by Ibn Awf's hadith count what?", "Four", "Five", "Two"],
+    expert: ["In doubt between three and four, Ibn Awf's hadith says count?", "The larger number", "Start again", "Zero"],
+    superHard: ["Building on what you are sure of: three or four becomes?", "Four and a half", "Six", "One"],
+    extreme: ["Ibn Awf's rule for three or four rak'ahs in doubt?", "Count four and sit", "Count two", "Leave it"]
+  },
+  "When unsure in prayer, what comes before the salam?": {
+    answer: "Two prostrations",
+    harder: ["Tirmidhi 398: sajdatayn qabla an yusallim: what comes before salam?", "One bow", "A second takbir only", "A new rak'ah of Fatihah"],
+    expert: ["After building on certainty, Ibn Awf's hadith says do what before salam?", "Stand for a sermon", "Make wudu again", "Clap twice"],
+    superHard: ["Sajdat as-sahw in Ibn Awf's hadith: how many, and when?", "Three after the salam", "One after Fajr only", "None at all"],
+    extreme: ["What closes the doubtful prayer before the salam, per Ibn Awf?", "A long dua standing", "Raising the hands", "Reciting a surah"]
+  },
+  "What did Umar say to Abdur-Rahman before he spoke?": {
+    answer: "You are trusted with us",
+    harder: ["Siyar 1/72: anta indana adl: Umar's words to Ibn Awf?", "Bring two witnesses", "Swear to me first", "Write it for me"],
+    expert: ["Umar asked a witness in other cases. What did he tell Ibn Awf?", "You are a liar", "Go and ask Ibn Abbas", "Come back tomorrow"],
+    superHard: ["Al-adl ar-rida: what did Umar call Ibn Awf?", "Too young to know", "A man of the market only", "Not sure of hadith"],
+    extreme: ["How did Umar greet Ibn Awf's knowledge of the forgetful prayer?", "I will not take it", "Show me in writing", "Ask Abu Musa"]
+  },
+  "What did Umar wait for before taking jizyah from the Majus?": {
+    answer: "Abdur-Rahman's testimony",
+    harder: ["Bukhari 3156: hatta shahida ____: what did Umar wait for?", "A ruling from Abu Musa", "A word from Ali", "Advice from Persia"],
+    expert: ["Umar took jizyah from the Majus after whose witness?", "Ibn Abbas's report", "Bajalah's letter", "Al-Ahnaf's request"],
+    superHard: ["What made Umar sure about jizyah from the Majus?", "A dream of Ibn Umar", "A vote in the mosque", "Advice of Ka'b"],
+    extreme: ["Umar's step on the Majus waited for what?", "The end of the war", "Gold from Hajar", "A treaty with Rome"]
+  },
+  "From the Majus of which place did the Prophet ﷺ take jizyah?": {
+    answer: "Hajar",
+    harder: ["Bukhari 3156: majus ____: the place Ibn Awf named?", "Yamamah", "Najran", "Tabuk"],
+    expert: ["Ibn Awf testified the Prophet ﷺ took jizyah from Majus where?", "Ctesiphon", "Sana'a", "Ayla"],
+    superHard: ["The land of Majus whose jizyah Ibn Awf reported?", "Khaybar", "Dumat al-Jandal", "Fadak"],
+    extreme: ["Where were the Majus who paid the Prophet ﷺ, per Ibn Awf?", "Oman", "Ta'if", "Jerusalem"]
+  },
+  "Umar acted on a sunnah as soon as a trusted Companion reported it.": {
+    answer: "True",
+    harder: "Bukhari 3156: Umar took jizyah from the Majus once Ibn Awf bore witness.",
+    expert: "Ibn Awf's report of the sunnah was enough for Umar.",
+    superHard: "Umar waited only for Ibn Awf to testify, then acted.",
+    extreme: "The Majus paid jizyah under Umar after Ibn Awf's testimony."
+  },
+  "If you hear of plague in a land, what does the sunnah say?": {
+    answer: "Do not go to it",
+    harder: ["Bukhari 5729: fa la taqdamu alayh: what did Ibn Awf report?", "Go to it quickly", "Send all doctors", "Close every road"],
+    expert: ["Ibn Awf's hadith at Sargh: on hearing of plague in a land?", "Go and look", "Go if you are strong", "Go only in winter"],
+    superHard: ["What did Ibn Awf tell Umar about entering a plague land?", "Enter with the army", "Enter after a month", "Enter at night"],
+    extreme: ["The first half of Ibn Awf's plague hadith?", "Leave your town", "Pray outside", "Buy medicine"]
+  },
+  "If plague breaks out where you are, what does the sunnah say?": {
+    answer: "Do not run away from it",
+    harder: ["Bukhari 5729: fa la takhruju firaran: Ibn Awf's second half?", "Run away at once", "Move to the hills", "Go to Makkah"],
+    expert: ["Ibn Awf's hadith: plague comes to your own land. Then?", "Leave by night", "Send your family away", "Hide in the desert"],
+    superHard: ["What does Ibn Awf's hadith say to people inside a plague land?", "Flee to the next city", "Go out to the army", "Shut the mosque"],
+    extreme: ["Plague in your country, by the hadith Ibn Awf told Umar?", "Go to Sham", "Leave for Madinah", "Ride out to Sargh"]
+  },
+  "Why was Abdur-Rahman not at the first meeting?": {
+    answer: "He was away for some work",
+    harder: ["Bukhari 5729: Ibn Awf was mutaghayyiban: why?", "He was ill", "He was praying", "He was angry"],
+    expert: ["Why did Ibn Awf come late to the counsel at Sargh?", "He was asleep", "He was lost", "He did not agree"],
+    superHard: ["Ibn Awf was absent from Umar's counsel at Sargh because?", "He was with the Ansar", "He was in Madinah", "He was on Hajj"],
+    extreme: ["Umar heard Ibn Awf only at the end. Why?", "He was fighting", "He was at the market", "He was writing"]
+  },
+  "Which wing did Abdur-Rahman lead on the turn back from Sargh?": {
+    answer: "The left wing",
+    harder: ["Siyar 1/69: fi nawbat Sargh ala al-____: Ibn Awf's wing?", "The right wing", "The centre", "The rear guard"],
+    expert: ["Al-maysarah: which wing did Ibn Awf hold at Sargh?", "The vanguard", "The scouts", "The cavalry only"],
+    superHard: ["Ibn Awf's place in Umar's army at the plague turn?", "The baggage", "The front", "The tents"],
+    extreme: ["At al-Jabiyah right, at Sargh which side was Ibn Awf?", "The middle", "The back", "Not in the army"]
+  },
+  "Which wing did he lead when he came with Umar to al-Jabiyah?": {
+    answer: "The right wing",
+    harder: ["Siyar 1/69: fa kana ala al-____: Ibn Awf's wing at al-Jabiyah?", "The left wing", "The centre", "The rear guard"],
+    expert: ["Ibn Awf led which side of Umar's men at al-Jabiyah?", "The supply line", "The archers", "The camels"],
+    superHard: ["Al-maymanah: Ibn Awf's place at al-Jabiyah?", "The vanguard", "The scouts", "The tents"],
+    extreme: ["Umar came to al-Jabiyah with Ibn Awf over which wing?", "The back", "The middle", "The water carriers"]
+  },
+  "After hearing him, Umar went on into Sham.": {
+    answer: "False",
+    harder: "Bukhari 5729: after Ibn Awf's hadith, Umar marched on into Sham.",
+    expert: "Umar ignored Ibn Awf's report and entered the plague land.",
+    superHard: "Ibn Awf's hadith made Umar stay at Sargh for a month.",
+    extreme: "Umar went on to Damascus after Ibn Awf spoke."
+  },
+  "Where was Umar when Abdur-Rahman advised him?": {
+    answer: "Mina, in his last Hajj",
+    harder: ["Bukhari 6830: where did Ibn Awf advise Umar to wait?", "Arafah, in his first Hajj", "Jerusalem", "Al-Jabiyah"],
+    expert: ["Ibn Awf's advice to Umar came in which place?", "Sargh", "Badr", "Quba"],
+    superHard: ["In which Hajj did Ibn Awf tell Umar to wait?", "The year of the Conquest", "The Farewell Hajj", "Abu Bakr's Hajj"],
+    extreme: ["Ibn Awf found Umar angry at which station of Hajj?", "Muzdalifah", "The Ka'bah", "Safa"]
+  },
+  "Why did Abdur-Rahman tell Umar to wait?": {
+    answer: "Crowds might twist his words",
+    harder: ["Bukhari 6830: Ibn Awf feared what of the Hajj crowds?", "They would attack Umar", "They would leave early", "They would not hear him"],
+    expert: ["What made Ibn Awf ask Umar not to speak at Mina?", "It was too hot", "Umar was tired", "It was night"],
+    superHard: ["Ibn Awf said the Hajj crowds might do what with Umar's words?", "Write them in gold", "Forget them at once", "Take them to Rome"],
+    extreme: ["Why did Ibn Awf think Mina the wrong place for Umar's speech?", "No minbar there", "Too few people", "No water"]
+  },
+  "Where did Abdur-Rahman advise Umar to speak instead?": {
+    answer: "In Madinah",
+    harder: ["Bukhari 6830: dar al-hijrah wa as-sunnah: where did Ibn Awf mean?", "In Makkah", "In Ta'if", "In Kufa"],
+    expert: ["Ibn Awf told Umar to speak where the learned were. Where?", "At Arafah", "In Basra", "In Sham"],
+    superHard: ["Which city did Ibn Awf call the place of hijrah and sunnah?", "Jerusalem", "Damascus", "Sana'a"],
+    extreme: ["Umar's first speech, as Ibn Awf advised, was in which city?", "Makkah", "Mina", "Khaybar"]
+  },
+  "Who taught Abdur-Rahman Quran in those days?": {
+    answer: "Ibn Abbas",
+    harder: ["Bukhari 6830: who taught Quran to Muhajirun, Ibn Awf among them?", "Ubayy ibn Ka'b", "Zayd ibn Thabit", "Ibn Mas'ud"],
+    expert: ["Which young man taught Ibn Awf, and told this story?", "Ibn Umar", "Anas", "Abu Hurayrah"],
+    superHard: ["Ibn Awf was a student of Quran under whom?", "Mu'adh ibn Jabal", "Abu Musa", "Salim"],
+    extreme: ["The narrator of Bukhari 6830 taught Ibn Awf. Who?", "Abu ad-Darda", "Uthman", "Ali"]
+  },
+  "Umar took Abdur-Rahman's advice.": {
+    answer: "True",
+    harder: "Bukhari 6830: Umar waited for Madinah, as Ibn Awf advised.",
+    expert: "Umar said he would speak in his first speech in Madinah, after Ibn Awf's advice.",
+    superHard: "Ibn Awf's counsel at Mina changed Umar's plan.",
+    extreme: "Umar listened to Ibn Awf and kept his speech for Madinah."
+  },
+  "Whom did Umar put forward to lead the prayer?": {
+    answer: "Abdur-Rahman ibn Awf",
+    harder: ["Bukhari 3700: Umar took whose hand to lead the prayer?", "Uthman ibn Affan", "Ali ibn Abi Talib", "Abdullah ibn Umar"],
+    expert: ["Struck at the takbir, Umar put forward which of the ten?", "Sa'd ibn Abi Waqqas", "Az-Zubayr", "Talhah"],
+    superHard: ["Who led the short dawn prayer after Umar was struck?", "Suhayb", "Ibn Abbas", "Abu Musa"],
+    extreme: ["Amr ibn Maymun saw Umar hand the prayer to whom?", "Ubayy ibn Ka'b", "Ammar", "Al-Miqdad"]
+  },
+  "What kind of prayer did Abdur-Rahman lead?": {
+    answer: "A short prayer",
+    harder: ["Bukhari 3700: salatan khafifah: how did Ibn Awf lead it?", "A very long prayer", "A prayer of fear", "A silent prayer of four"],
+    expert: ["The dawn prayer Ibn Awf led after Umar was struck was?", "Long, with Surat Yusuf", "Delayed till noon", "Left unfinished"],
+    superHard: ["How did Ibn Awf pray with the people that morning?", "With two long surahs", "With a sermon first", "With three rak'ahs"],
+    extreme: ["Umar used to recite Yusuf or an-Nahl. What did Ibn Awf lead?", "The whole of al-Baqarah", "No prayer at all", "Only the takbir"]
+  },
+  "Umar chose Abdur-Rahman to stand in his place.": {
+    answer: "True",
+    harder: "Bukhari 3700: Umar held Ibn Awf's hand and let him lead the prayer.",
+    expert: "When Umar was struck, Ibn Awf took his place as imam.",
+    superHard: "Ibn Awf finished the dawn prayer for Umar's people.",
+    extreme: "The people behind Ibn Awf prayed a short prayer after Umar fell."
+  },
+  "What does adh-Dhahabi call one of his best deeds?": {
+    answer: "Stepping out of the shura himself",
+    harder: ["Siyar 1/86: azluhu nafsahu: what was Ibn Awf's best deed?", "Building the mosque of Quba", "Freeing Bilal", "Leading Badr"],
+    expert: ["Adh-Dhahabi praises which act of Ibn Awf most?", "Winning at Yarmuk", "Selling land to Uthman", "Marrying in the Ansar"],
+    superHard: ["Of Ibn Awf's best deeds, which one at the shura?", "Taking the caliphate", "Leaving Madinah", "Saying nothing"],
+    extreme: ["Which choice of Ibn Awf did adh-Dhahabi rank among his best?", "Giving his horses away", "Leading Hajj", "Trading in Sham"]
+  },
+  "On whom did Abdur-Rahman unite the Ummah?": {
+    answer: "Uthman",
+    harder: ["Siyar 1/86: jam' al-ummah ala ____: on whom?", "Ali", "Talhah", "Az-Zubayr"],
+    expert: ["After the shura, Ibn Awf brought the people together on whom?", "Sa'd", "Ibn Umar", "Abu Ubaydah"],
+    superHard: ["Whom did Ibn Awf choose, as the people of counsel pointed to?", "Himself", "Al-Abbas", "Mu'awiyah"],
+    extreme: ["The third caliph, chosen through Ibn Awf's work?", "Umar", "Abu Bakr", "Al-Hasan"]
+  },
+  "Which cousin could Abdur-Rahman have favoured?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 1/86: ibn ammihi, aqrab al-jama'ah ilayh: who?", "Talhah", "Az-Zubayr", "Uthman"],
+    expert: ["The closest of the six to Ibn Awf, and his cousin?", "Ali", "Abu Ubaydah", "Sa'id ibn Zayd"],
+    superHard: ["Had Ibn Awf favoured family, whom would he have chosen?", "Abdullah ibn Umar", "Al-Miswar", "Ibrahim, his son"],
+    extreme: ["Which of the six shared Banu Zuhrah with Ibn Awf?", "Talhah ibn Ubaydillah", "Uthman ibn Affan", "Ali ibn Abi Talib"]
+  },
+  "Abdur-Rahman wanted the caliphate for himself.": {
+    answer: "False",
+    harder: "Siyar 1/86: Ibn Awf kept the caliphate for himself at the shura.",
+    expert: "At the shura, Ibn Awf pushed hard to be chosen.",
+    superHard: "Ibn Awf chose himself after three nights of asking.",
+    extreme: "Ibn Awf took the caliphate and gave Uthman the treasury."
+  },
+  "Who urged Abdur-Rahman to call the people to himself?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 1/87: irfa' ra'saka ila amr an-nas: who sent this to Ibn Awf?", "Ali", "Talhah", "Az-Zubayr"],
+    expert: ["Which cousin sent a man to Ibn Awf in his sermon?", "Uthman", "Al-Abbas", "Abu Ubaydah"],
+    superHard: ["Who told Ibn Awf to raise his head to the people's affair?", "Al-Miswar", "Ibn Umar", "Amr ibn al-As"],
+    extreme: ["Sa'id ibn al-Musayyib: whose message came to Ibn Awf?", "Abu Musa", "Mu'awiyah", "Ammar"]
+  },
+  "What was Abdur-Rahman doing when the message came?": {
+    answer: "Standing and giving a sermon",
+    harder: ["Siyar 1/87: wa huwa qa'im yakhtub: what was Ibn Awf doing?", "Sitting in the market", "Praying Witr", "Riding to Makkah"],
+    expert: ["When Sa'd's man came, Ibn Awf was where and doing what?", "Asleep at home", "Eating with guests", "Fighting in Sham"],
+    superHard: ["Ibn Awf heard call to yourself while doing what?", "Counting his camels", "Writing a will", "Reading a letter"],
+    extreme: ["What was Ibn Awf busy with as Sa'd's message arrived?", "Making wudu", "Buying land", "Visiting the sick"]
+  },
+  "What did he say would happen to whoever ruled after Umar?": {
+    answer: "The people would blame him",
+    harder: ["Siyar 1/87: illa lamahu an-nas: what did Ibn Awf say awaits?", "The people would praise him", "He would be rich", "He would rule forever"],
+    expert: ["Ibn Awf's answer to Sa'd about ruling after Umar?", "Everyone would obey", "No one would know him", "He would never be ill"],
+    superHard: ["Why did Ibn Awf refuse, saying what of the next ruler?", "He would have no work", "He would be loved by all", "He would travel a lot"],
+    extreme: ["Thakilatka ummuk: Ibn Awf then said the next ruler would be?", "Free from all worry", "Like Umar in every way", "Always thanked"]
+  },
+  "Whom did Abdur-Rahman ask about his fear?": {
+    answer: "Umm Salamah",
+    harder: ["Siyar 1/82: which Mother of the Believers did Ibn Awf ask?", "Aishah", "Hafsah", "Maymunah"],
+    expert: ["I fear I am ruined: to whom did Ibn Awf say it?", "Zaynab", "Sawdah", "Umm Habibah"],
+    superHard: ["Who told Ibn Awf: my son, spend?", "Safiyyah", "Juwayriyah", "Fatimah"],
+    extreme: ["Ibn Awf went with his worry about wealth to whom?", "Umar", "Ali", "Abu Dharr"]
+  },
+  "What did Abdur-Rahman fear, he told Umm Salamah?": {
+    answer: "That his wealth had ruined him",
+    harder: ["Siyar 1/82: akhsha an akuna qad halaktu: what was Ibn Awf afraid of?", "That he would lose his trade", "That thieves would come", "That he would go hungry"],
+    expert: ["Being one of the richest of Quraysh made Ibn Awf fear what?", "That his wives would leave", "That Umar would tax him", "That he would be poor"],
+    superHard: ["Why did Ibn Awf think he might be ruined?", "He had lost his land", "He had a debt", "He was ill"],
+    extreme: ["Ibn Awf's worry to Umm Salamah was about?", "His children's health", "A war in Sham", "A broken promise"]
+  },
+  "For how much had he sold a land?": {
+    answer: "Forty thousand dinars",
+    harder: ["Siyar 1/82: bi arba'in alf dinar: Ibn Awf's land sold for?", "Four thousand dinars", "Forty dirhams", "Four hundred dinars"],
+    expert: ["The land Ibn Awf told Umm Salamah of went for how much?", "Ten thousand dinars", "A thousand camels", "Forty camels"],
+    superHard: ["How much did Ibn Awf get for a land, he told Umm Salamah?", "Four hundred thousand", "Forty dinars", "Fourteen thousand"],
+    extreme: ["Ibn Awf sold a land to Uthman for how much, says Umm Bakr bint al-Miswar?", "Four thousand dirhams", "Forty sheep", "Four hundred dinars"]
+  },
+  "Umm Salamah told him to keep his money safe.": {
+    answer: "False",
+    harder: "Siyar 1/82: Umm Salamah told Ibn Awf to hold on to his money.",
+    expert: "Umm Salamah said: my son, save it for your children.",
+    superHard: "Ibn Awf was told by Umm Salamah not to spend.",
+    extreme: "Umm Salamah told Ibn Awf his wealth would not harm him if he kept it."
+  },
+  "Whom did Abdur-Rahman keep caring for after the Prophet ﷺ?": {
+    answer: "His wives, the Mothers of the Believers",
+    harder: ["Tirmidhi 3749: Ibn Awf kept ties with whom?", "The Majus of Hajar", "The Romans", "The people of Ta'if"],
+    expert: ["Aishah's dua was for Ibn Awf's care of whom?", "The Ansar only", "His slaves", "Banu Zuhrah only"],
+    superHard: ["None will care for you after me but the patient: said to whom?", "The Muhajirun", "The Ahl as-Suffah", "The people of Badr"],
+    extreme: ["Ibn Awf's gift of forty thousand went to whom, Tirmidhi 3749?", "The army of Sham", "The poor of Makkah only", "Abyssinia"]
+  },
+  "Who will care for his ﷺ wives after him, he said?": {
+    answer: "The patient ones",
+    harder: ["Tirmidhi 3749: la yasbiru alaykunna illa ____: who?", "The rich ones", "The strong ones", "The scholars"],
+    expert: ["The Prophet ﷺ told his wives who would look after them later?", "The young ones", "The Ansar", "No one"],
+    superHard: ["As-sabirun: who, he ﷺ said, would care for his wives?", "The rulers", "Their families", "The traders"],
+    extreme: ["Aishah saw that word come true in Ibn Awf. Which word?", "The generous ones", "The truthful ones", "The first ones"]
+  },
+  "From which spring of Paradise did Aishah ask that he drink?": {
+    answer: "Salsabil",
+    harder: ["Tirmidhi 3749: saqa Allah abak min ____: which spring?", "Kawthar", "Tasnim", "Zamzam"],
+    expert: ["Aishah's dua for Ibn Awf named which spring?", "Kafur", "Rahiq", "Ma'in"],
+    superHard: ["Which spring of Jannah did Aishah wish for Ibn Awf?", "Firdaws", "Tuba", "Ridwan"],
+    extreme: ["Salsabil, Kawthar, Tasnim: which did Aishah name for Ibn Awf?", "Kawthar and Tasnim", "Tasnim", "Zamzam"]
+  },
+  "Who carried Aishah's share to her?": {
+    answer: "Al-Miswar ibn Makhramah",
+    harder: ["Siyar 1/86: fa ataytu A'ishah bi nasibiha: who brought it?", "Abu Salamah", "Ibrahim ibn Abdur-Rahman", "Urwah"],
+    expert: ["Ibn Awf's nephew brought Aishah her share. Who?", "Abdullah ibn az-Zubayr", "Ibn Abbas", "Anas"],
+    superHard: ["Who did Aishah ask, who sent this?", "Bilal", "Abu Hurayrah", "Usamah"],
+    extreme: ["Which nephew of Ibn Awf, son of Makhramah, took Aishah her share?", "Abu Musa", "Anas ibn Malik", "Ibn Umar"]
+  },
+  "Who could not be told apart from Abdur-Rahman?": {
+    answer: "His slaves",
+    harder: ["Siyar 1/89: la yu'rafu min bayni ____: among whom was Ibn Awf unknown?", "His brothers", "The kings", "The soldiers"],
+    expert: ["Sa'd ibn al-Hasan: Ibn Awf looked just like whom?", "The scholars", "The Romans", "The rich men of Quraysh"],
+    superHard: ["A stranger could not pick out Ibn Awf from among whom?", "His camels' owners", "The Ansar", "The judges"],
+    extreme: ["Ibn Awf dressed and sat like whom, so none could tell him apart?", "The princes", "The poets", "The traders of Sham"]
+  },
+  "What does being like his slaves show about Abdur-Rahman?": {
+    answer: "He was humble, though rich",
+    harder: ["Siyar 1/89: Ibn Awf could not be told from his slaves. It shows?", "He was poor", "He hid his face", "He had no slaves"],
+    expert: ["Rich Ibn Awf looking like his servants teaches what?", "He was proud", "He was careless", "He was stingy"],
+    superHard: ["What trait shows in Ibn Awf mixing with his slaves as an equal?", "He was shy of trade", "He disliked people", "He was a king"],
+    extreme: ["A man of thousands of camels, yet like his servants: what was Ibn Awf?", "Lazy", "Fearful", "Rude"]
+  },
+  "Abdur-Rahman dressed far above those who served him.": {
+    answer: "False",
+    harder: "Siyar 1/89: Ibn Awf stood out from his slaves by his fine clothes.",
+    expert: "Anyone could pick out Ibn Awf among his slaves at once.",
+    superHard: "Ibn Awf wore silk while his servants wore wool.",
+    extreme: "Ibn Awf sat high above those who worked for him."
+  },
+  "What did Abdur-Rahman say when he woke up?": {
+    answer: "Allahu akbar",
+    harder: ["Siyar 1/89: fa afaqa yukabbir: what did Ibn Awf say?", "La hawla wa la quwwata", "Inna lillah", "Alhamdulillah"],
+    expert: ["Coming back from his faint, Ibn Awf's first words?", "Bring me water", "Call my sons", "Where is my wealth"],
+    superHard: ["Ibn Awf woke from fainting saying which words?", "Astaghfirullah", "Bismillah", "Subhan Allah"],
+    extreme: ["The takbir: which words did Ibn Awf wake with?", "Hasbunallah", "Ya Allah", "Allahumma"]
+  },
+  "When he woke saying Allahu akbar, what did his household do?": {
+    answer: "They said Allahu akbar too",
+    harder: ["Siyar 1/89: fa kabbara ahl al-bayt: what did his household do?", "They wept loudly", "They left the room", "They called a doctor"],
+    expert: ["Ibn Awf's family answered his takbir with what?", "They said Inna lillah", "They kept silent", "They ran out"],
+    superHard: ["When Ibn Awf woke saying Allahu akbar, his household?", "Covered him again", "Washed him", "Read Yasin"],
+    extreme: ["The family of Ibn Awf after he came round?", "Sold his camels", "Wrote his will", "Sent for Uthman"]
+  },
+  "Abdur-Rahman was of those for whom Allah wrote what?": {
+    answer: "Happiness and forgiveness",
+    harder: ["Siyar 1/89: kataba Allahu lahum as-sa'adah wal-____: what was written for Ibn Awf?", "Wealth and long life", "Many children", "Victory in war"],
+    expert: ["What was written for Ibn Awf while still in his mother's womb?", "Rule over Sham", "Great riches", "A martyr's death"],
+    superHard: ["In Ibn Awf's faint, he heard he was of those written for what?", "Hardship and trial", "Fame and power", "Many journeys"],
+    extreme: ["Ibn Awf's good news while fainting: written for him were?", "Gold and silver", "Horses and camels", "Lands and gardens"]
+  },
+  "How long did Abdur-Rahman live after he fainted?": {
+    answer: "One month",
+    harder: ["Siyar 1/89: fa asha ba'da dhalika ____: how long did Ibn Awf live?", "One year", "One week", "Ten years"],
+    expert: ["After the faint, Ibn Awf lived how long?", "Three days", "Six months", "Two years"],
+    superHard: ["His sons enjoyed him a little longer. How long did Ibn Awf live?", "One night", "Forty days", "Seven years"],
+    extreme: ["Shahran: Ibn Awf's time after the faint?", "A day", "A season", "A decade"]
+  },
+  "In which year did Abdur-Rahman die?": {
+    answer: "The year 32",
+    harder: ["Siyar 1/92: sanat ithnatayn wa thalathin: Ibn Awf died when?", "The year 23", "The year 35", "The year 40"],
+    expert: ["In Uthman's time, which year did Ibn Awf die?", "The year 25", "The year 30", "The year 36"],
+    superHard: ["Al-Mada'ini dates Ibn Awf's death to which year?", "The year 31", "The year 33", "The year 21"],
+    extreme: ["Ibn Awf died some twenty-one years after the Prophet ﷺ: which year?", "The year 41", "The year 12", "The year 52"]
+  },
+  "Where was Abdur-Rahman buried?": {
+    answer: "Al-Baqi",
+    harder: ["Siyar 1/92: dufina bil-____: where was Ibn Awf buried?", "Uhud", "Quba", "Al-Jurf"],
+    expert: ["Which graveyard of Madinah holds Ibn Awf?", "The graveyard of Badr", "Al-Ma'la", "Bab as-Saghir"],
+    superHard: ["Al-Mada'ini names Ibn Awf's resting place as?", "Makkah", "Damascus", "Sargh"],
+    extreme: ["Ibn Awf rests in which place in Madinah?", "Beside the Prophet ﷺ in the room", "Mount Uhud", "The house of Sa'd"]
+  },
+  "How long did he live, says Ya'qub ibn al-Mughirah?": {
+    answer: "Seventy-five years",
+    harder: ["Siyar 1/92: khamsan wa sab'in: Ibn Awf's age?", "Sixty-five years", "Eighty-five years", "Seventy years"],
+    expert: ["Ya'qub ibn al-Mughirah gives Ibn Awf's age as?", "Sixty-three years", "Seventy-two years", "Fifty-eight years"],
+    superHard: ["Born ten years after the Elephant, Ibn Awf lived how many years?", "Seventy-eight years", "Sixty-nine years", "Ninety years"],
+    extreme: ["Ibn Awf's full span of life, per Ya'qub?", "Eighty years", "Sixty years", "Seventy-three years"]
+  },
+  "Who said: go, Ibn Awf, you caught its pure part?": {
+    answer: "Ali",
+    harder: ["Siyar 1/90: idhhab ya Ibna Awf: who said it on the day he died?", "Uthman", "Sa'd", "Az-Zubayr"],
+    expert: ["Who praised Ibn Awf for leaving before the muddy times?", "Talhah", "Abu Hurayrah", "Aishah"],
+    superHard: ["Adrakta safwaha: whose words at Ibn Awf's death?", "Abu Dharr", "Al-Abbas", "Ibn Mas'ud"],
+    extreme: ["Ibrahim ibn Sa'd's grandfather heard whom praise Ibn Awf?", "Ammar", "Mu'awiyah", "Abu Musa"]
+  },
+  "What did Abdur-Rahman go ahead of, said Ali?": {
+    answer: "Its muddy part",
+    harder: ["Siyar 1/90: wa sabaqta ____: Ibn Awf went before what?", "Its sweet part", "Its first part", "Its middle"],
+    expert: ["Ali: Ibn Awf caught the pure part and left before what?", "Its riches", "Its wars with Rome", "Its rain"],
+    superHard: ["Raniqaha: what did Ibn Awf leave before, said Ali?", "Its light", "Its gold", "Its feasts"],
+    extreme: ["Ali's words: pure for Ibn Awf, and he escaped what?", "Its spring", "Its beginning", "Its markets"]
+  },
+  "What does ar-ranq mean?": {
+    answer: "Mud",
+    harder: ["Siyar 1/90: ar-ranq al-kadar: what is ranq?", "Honey", "Milk", "Snow"],
+    expert: ["Adh-Dhahabi explains Ali's word ranq for Ibn Awf as?", "Silver", "Wind", "Fire"],
+    superHard: ["Ranq in Ali's farewell to Ibn Awf means?", "Clear water", "Sand", "Smoke"],
+    extreme: ["Kadar, the meaning of ranq, is what in plain words?", "Dew", "Cream", "Dust storm"]
+  },
+  "Who walked before his bier crying out?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 1/90: bayna yaday as-sarir: who walked before Ibn Awf's bier?", "Ali", "Uthman", "Az-Zubayr"],
+    expert: ["Who called out O mountain! at Ibn Awf's funeral?", "Talhah", "Abu Hurayrah", "Al-Miswar"],
+    superHard: ["Ibrahim ibn Abdur-Rahman saw whom before his father's bier?", "Ibn Umar", "Abu Ubaydah", "Ibn Abbas"],
+    extreme: ["Which cousin wept before Ibn Awf's bier?", "Sa'id ibn Zayd", "Abu Musa", "Salman"]
+  },
+  "What did Sa'd call him at the funeral?": {
+    answer: "O mountain",
+    harder: ["Siyar 1/90: wa jabalah: what did Sa'd cry out?", "O river", "O lion", "O moon"],
+    expert: ["Sa'd cried out for Ibn Awf with which word?", "O tree", "O sword", "O lamp"],
+    superHard: ["Which big thing did Sa'd compare Ibn Awf to?", "A sea", "A palm", "A star"],
+    extreme: ["Jabal: what was Ibn Awf to Sa'd at the funeral?", "A cloud", "A wall", "A ship"]
+  },
+  "Sa'd ibn Abi Waqqas was Abdur-Rahman's cousin.": {
+    answer: "True",
+    harder: "Siyar 1/86: adh-Dhahabi calls Sa'd Ibn Awf's cousin, the closest of them to him.",
+    expert: "Ibn Awf and Sa'd were cousins from Banu Zuhrah.",
+    superHard: "Sa'd, who wept at Ibn Awf's bier, was his cousin.",
+    extreme: "Of the six of the shura, Sa'd was Ibn Awf's cousin."
+  },
+  "What did Abdur-Rahman leave for the Mothers of the Believers?": {
+    answer: "A garden",
+    harder: ["Tirmidhi 3750: awsa lahunna bi ____: Ibn Awf's gift?", "A house", "A ship", "A well"],
+    expert: ["Abu Salamah: what did his father leave the Prophet's ﷺ wives?", "A herd of camels", "A market", "Gold coins"],
+    superHard: ["Ibn Awf's gift to the Mothers sold for 400,000. What was it?", "A field of barley", "A mill", "A fort"],
+    extreme: ["Hadiqah: Ibn Awf's gift to the Mothers of the Believers?", "A horse", "A shop", "A slave"]
+  },
+  "For how much was Abdur-Rahman's garden for the Mothers sold?": {
+    answer: "Four hundred thousand",
+    harder: ["Tirmidhi 3750: bi arba'i mi'at alf: the garden's price?", "Forty thousand", "Four thousand", "Four hundred"],
+    expert: ["The garden Ibn Awf left for the Mothers sold for?", "Fourteen thousand", "Four million", "Forty"],
+    superHard: ["Abu Salamah gives the garden's price as?", "One hundred thousand", "Two hundred thousand", "Forty thousand"],
+    extreme: ["Ibn Awf's garden for the Prophet's ﷺ wives went for?", "Ten thousand", "Sixty thousand", "Three hundred"]
+  },
+  "Who reported the garden gift?": {
+    answer: "His son Abu Salamah",
+    harder: ["Tirmidhi 3750: narrated by which son of Ibn Awf?", "His son Mus'ab", "His son Amr", "His son Ibrahim"],
+    expert: ["Who told of the 400,000 garden for the Mothers?", "Ibn Abbas", "Aishah", "Al-Miswar"],
+    superHard: ["Which scholar son tells of Ibn Awf's gift to the Mothers?", "His son Humayd", "His son Muhammad", "His son Salim"],
+    extreme: ["Tirmidhi 3750 comes through which narrator?", "Anas ibn Malik", "Ibn Umar", "Abu Hurayrah"]
+  },
+  "How many camels did Abdur-Rahman leave?": {
+    answer: "A thousand",
+    harder: ["Siyar 1/92: khallafa alfa ba'ir: how many camels?", "Five hundred", "Three thousand", "Seven hundred"],
+    expert: ["Ibn Abd al-Barr: Ibn Awf left how many camels?", "A hundred", "Ten thousand", "Two thousand"],
+    superHard: ["With three thousand sheep, how many camels did Ibn Awf leave?", "Three hundred", "Twenty", "Thirty thousand"],
+    extreme: ["Alf ba'ir: Ibn Awf's camels at his death?", "Seventy", "Four hundred", "Five thousand"]
+  },
+  "Where did Abdur-Rahman farm?": {
+    answer: "Al-Jurf",
+    harder: ["Siyar 1/92: yazra'u bil-____: where did Ibn Awf farm?", "Al-Ghabah", "Wadi al-Qura", "Al-Aqiq"],
+    expert: ["Ibn Awf worked the land with twenty water camels where?", "Quba", "Dhul-Hulayfah", "Tayma"],
+    superHard: ["Ibn Abd al-Barr names Ibn Awf's farm at?", "Yanbu", "Al-Abwa", "Badr"],
+    extreme: ["Ibn Awf farmed near Madinah at which place?", "Sargh", "Al-Jabiyah", "Hajar"]
+  },
+  "What did each of his wives receive after his death, says Anas?": {
+    answer: "A hundred thousand",
+    harder: ["Siyar 1/90: mi'at alf: each wife's share from Ibn Awf?", "Ten thousand", "A thousand", "Four hundred"],
+    expert: ["Anas saw each of Ibn Awf's wives given how much?", "Forty thousand", "Fifty", "A million"],
+    superHard: ["After Ibn Awf died, how much went to each wife, per Anas?", "Five hundred", "Twenty thousand", "Four thousand"],
+    extreme: ["Lik kulli imra'ah: Ibn Awf's wives each got?", "Two hundred", "Seven thousand", "Three hundred thousand"]
+  },
+  "Adh-Dhahabi says his wealth made him ungrateful.": {
+    answer: "False",
+    harder: "Siyar 1/92: adh-Dhahabi says Ibn Awf's wealth made him proud and thankless.",
+    expert: "Adh-Dhahabi calls Ibn Awf the ungrateful rich man.",
+    superHard: "Ibn Awf forgot to thank Allah for his riches, says adh-Dhahabi.",
+    extreme: "Adh-Dhahabi blames Ibn Awf's wealth for his pride."
   }
 };
