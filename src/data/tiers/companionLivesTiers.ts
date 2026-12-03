@@ -30574,5 +30574,317 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Abu Abs's son who narrated from him?", "Salim", "Amir", "Talhah"],
     superHard: ["Ibnuhu ...: the son named in Abu Abs's narrators?", "Ja'far", "Hamzah", "Ali"],
     extreme: ["Name the son of Abu Abs who passed on his hadith.", "Uthman", "Sa'd", "Malik"]
+  },
+  // Companion lives batch 29: Nawfal ibn al-Harith, Rabi'ah ibn al-Harith, Abu al-Yusr
+  // Nawfal ibn al-Harith. His life in order: Siyar A'lam an-Nubala 1/199.
+  "What was the kunya of Nawfal ibn al-Harith?": {
+    answer: "Abu al-Harith",
+    harder: ["Siyar 1/199: Abu ..., akhu Abi Sufyan: what?", "Abu Fadl", "Abu Talib", "Abu Lahab"],
+    expert: ["Nawfal, brother of Abu Sufyan ibn al-Harith, was called?", "Abu Ja'far", "Abu Hashim", "Abu Qasim"],
+    superHard: ["The kunya of the Hashimi who gave spears at Hunayn?", "Abu Umarah", "Abu Yahya", "Abu Muhammad"],
+    extreme: ["Nawfal ibn al-Harith was addressed as?", "Abu Abdullah", "Abu Hamzah", "Abu Bakr"]
+  },
+  "Nawfal ibn al-Harith was older than his uncle al-Abbas.": {
+    answer: "True",
+    harder: "Siyar 1/199: kana Nawfal asann min ammihi al-Abbas: true?",
+    expert: "Though al-Abbas was his uncle, Nawfal was the older of the two.",
+    superHard: "In age, Nawfal ibn al-Harith came before his uncle al-Abbas.",
+    extreme: "The nephew Nawfal was born before his uncle al-Abbas."
+  },
+  "What happened to Nawfal at Badr?": {
+    answer: "He was captured with the idolaters",
+    harder: ["Siyar 1/199: hadara Badran ma'a al-mushrikin fa-...: what?", "He was killed in the battle", "He ran back to Makkah", "He guarded the Muslims' well"],
+    expert: ["Nawfal's fate on the day of Badr?", "He led the cavalry of Quraysh", "He was wounded by an arrow", "He made peace with the Ansar"],
+    superHard: ["At Badr, Nawfal ibn al-Harith?", "Carried the banner of the Muslims", "Stayed in Makkah", "Sat out on a hill"],
+    extreme: ["Usira at Badr means Nawfal was?", "Released at once", "Made a guard", "Given a reward"]
+  },
+  "Who paid the ransom for Nawfal after Badr?": {
+    answer: "His uncle al-Abbas",
+    harder: ["Siyar 1/199: fa-fadahu ammuhu ...: who?", "Abu Lahab", "Abu Jahl", "His son al-Harith"],
+    expert: ["Nawfal's ransom came from?", "Khadijah's family", "Banu Umayyah", "The Ansar"],
+    superHard: ["Which uncle freed Nawfal from captivity?", "Hamzah", "Abu Talib", "Al-Muqawwim"],
+    extreme: ["The man who ransomed Nawfal was?", "His brother Abu Sufyan", "Suhayl ibn Amr", "Hakim ibn Hizam"]
+  },
+  "When did Nawfal ibn al-Harith emigrate to Madinah?": {
+    answer: "In the year of the Trench",
+    harder: ["Siyar 1/199: wa hajara am al-...: when?", "In the year of Uhud", "In the year of Hunayn", "In the year of the elephant"],
+    expert: ["Nawfal's hijrah came in which year?", "In the year of Khaybar", "In the year of Badr", "In the year of the Farewell Hajj"],
+    superHard: ["The year Nawfal left Makkah for Madinah?", "After Tabuk", "In the year of Mu'tah", "Before the first hijrah"],
+    extreme: ["Nawfal and al-Abbas emigrated together in?", "In the year of the conquest", "In the year of sorrow", "In the year of the delegations"]
+  },
+  "How did Nawfal help the Prophet ﷺ at Hunayn?": {
+    answer: "With three thousand spears",
+    harder: ["Siyar 1/199: a'ana ... bi-thalathat alaf rumh: how?", "With three hundred swords", "With a thousand shields", "With thirty camels"],
+    expert: ["Nawfal's gift on the day of Hunayn?", "Three thousand dirhams", "Three thousand dates", "Three hundred horses"],
+    superHard: ["Thalathat alaf rumh: what did Nawfal provide?", "Three thousand bows", "Three thousand tents", "Three thousand coats"],
+    extreme: ["The weapons Nawfal gave at Hunayn?", "Thirty thousand arrows", "Ten swords", "One thousand helmets"]
+  },
+  "Nawfal ibn al-Harith was at the pledge of Ridwan.": {
+    answer: "True",
+    harder: "Siyar 1/199: shahida Nawfal bay'at ar-Ridwan: true?",
+    expert: "Nawfal was among those who pledged under the tree.",
+    superHard: "The pledge of Ridwan included Nawfal ibn al-Harith.",
+    extreme: "At Hudaybiyah, Nawfal gave the pledge of Ridwan."
+  },
+  "Who was the oldest of Banu Hashim in Nawfal's time?": {
+    answer: "Nawfal himself",
+    harder: ["Siyar 1/199: wa kana asann Bani Hashim fi zamanihi: who?", "Abu Talib", "Abu Lahab", "Hamzah"],
+    expert: ["The eldest Hashimi of his day was?", "Ali", "Al-Fadl", "Abdullah ibn Abbas"],
+    superHard: ["Asann Bani Hashim: who held that title in Nawfal's time?", "Ja'far", "Usamah", "Zayd"],
+    extreme: ["Which Hashimi was oldest in his lifetime?", "Qutham", "Aqil's son", "Al-Hasan"]
+  },
+  "How were Nawfal and al-Abbas linked before Islam?": {
+    answer: "They were partners and close friends",
+    harder: ["Siyar 1/199: kana sharikayn fil-jahiliyyah: what?", "They were rivals in trade", "They were strangers", "They fought each other"],
+    expert: ["Before Islam, Nawfal and al-Abbas were?", "Enemies in war", "Master and servant", "Never on speaking terms"],
+    superHard: ["Sharikayn mutasafiyayn describes Nawfal and al-Abbas as?", "Cousins who quarrelled", "Distant relatives", "Neighbours only"],
+    extreme: ["The Jahiliyyah bond between Nawfal and al-Abbas?", "A blood feud", "A broken promise", "A lawsuit"]
+  },
+  "Whom is the Prophet ﷺ said to have made Nawfal's brother in Islam?": {
+    answer: "Al-Abbas",
+    harder: ["Siyar 1/199: akha baynahu wa bayna ...: who?", "Abu Ayyub", "Mu'adh ibn Jabal", "Salman"],
+    expert: ["Nawfal's brother in the Prophet's ﷺ pairing?", "Ubayy ibn Ka'b", "Abdullah ibn Mas'ud", "Abu Dharr"],
+    superHard: ["In the brotherhood, Nawfal was paired with?", "Umar", "Talhah", "Az-Zubayr"],
+    extreme: ["Nawfal's old trading partner became his brother in Islam: who?", "Abu Sufyan ibn Harb", "Abd ar-Rahman ibn Awf", "Hakim ibn Hizam"]
+  },
+  "How many narrations from Nawfal does adh-Dhahabi know of?": {
+    answer: "None",
+    harder: ["Siyar 1/199: wa ma alimtu lahu riwayah: how many?", "Seven", "Thirty", "Two hundred"],
+    expert: ["Nawfal's hadiths, as adh-Dhahabi knew them?", "Three", "Forty", "A thousand"],
+    superHard: ["The narrations adh-Dhahabi found from Nawfal?", "Twelve", "Sixty", "Ninety"],
+    extreme: ["Adh-Dhahabi on hadith from Nawfal ibn al-Harith?", "Many", "Over five hundred", "Twenty-four"]
+  },
+  "Which son of Nawfal became Muslim with him?": {
+    answer: "Al-Harith",
+    harder: ["Siyar 1/199: aslama ma'a abihi: who?", "Ubaydah", "Abu Sufyan", "Qutham"],
+    expert: ["Nawfal's son who embraced Islam beside him?", "Al-Mughirah", "Al-Fadl", "Ja'far"],
+    superHard: ["The son of Nawfal who later governed Makkah?", "Rabi'ah", "Abdullah", "Umayyah"],
+    extreme: ["Al-Harith ibn Nawfal's father was Nawfal: who became Muslim with whom?", "Al-Abbas with Nawfal", "Aqil with Nawfal", "Ali with Nawfal"]
+  },
+  "Which city did al-Harith ibn Nawfal govern for Umar and Uthman?": {
+    answer: "Makkah",
+    harder: ["Siyar 1/199: wa waliya ... li-Umar wa Uthman: which?", "Madinah", "Ta'if", "Basrah"],
+    expert: ["Al-Harith ibn Nawfal's governorship was over?", "Kufah", "Yemen", "Egypt"],
+    superHard: ["Umar and Uthman made al-Harith ibn Nawfal governor of?", "Bahrain", "Hims", "Mosul"],
+    extreme: ["The city al-Harith ibn Nawfal ruled?", "Damascus", "Jerusalem", "Oman"]
+  },
+  "Where is al-Harith ibn Nawfal said to have built a house?": {
+    answer: "Al-Basrah",
+    harder: ["Siyar 1/199: nazala ... wa bana biha daran: where?", "Makkah", "Kufah", "Madinah"],
+    expert: ["Al-Harith ibn Nawfal settled and built in?", "Damascus", "Hims", "Fustat"],
+    superHard: ["The Iraqi city where al-Harith ibn Nawfal built a house?", "Mada'in", "Mosul", "Wasit"],
+    extreme: ["Al-Harith ibn Nawfal's later home?", "Yemen", "Ta'if", "Jeddah"]
+  },
+  "About how old was al-Harith ibn Nawfal when he died?": {
+    answer: "About seventy",
+    harder: ["Siyar 1/199: an nahw min sab'in sanah: how old?", "About forty", "About eighty", "About sixty"],
+    expert: ["Al-Harith ibn Nawfal's age at death?", "About ninety", "About twenty-five", "About a hundred and ten"],
+    superHard: ["Al-Harith ibn Nawfal died in Uthman's caliphate, aged?", "About thirty-five", "About forty-five", "About fifty-five"],
+    extreme: ["How long did al-Harith ibn Nawfal live?", "About twenty", "About a hundred", "About thirty"]
+  },
+  // Rabi'ah ibn al-Harith. His life in order: Siyar A'lam an-Nubala 1/257-258.
+  "What was the kunya of Rabi'ah ibn al-Harith?": {
+    answer: "Abu Arwa",
+    harder: ["Siyar 1/257: Abu ...: what?", "Abu Hind", "Abu Adam", "Abu Umayyah"],
+    expert: ["Rabi'ah, father of Arwa, was called?", "Abu Muhammad", "Abu al-Fadl", "Abu Talib"],
+    superHard: ["The kunya of Nawfal's brother Rabi'ah?", "Abu Jahl", "Abu Lahab", "Abu Hakam"],
+    extreme: ["Rabi'ah ibn al-Harith was addressed as?", "Abu Abd Shams", "Abu Abbas", "Abu Ja'far"]
+  },
+  "How much older than al-Abbas was Rabi'ah ibn al-Harith?": {
+    answer: "Two years",
+    harder: ["Siyar 1/258: asann min ammihi al-Abbas bi-...: how much?", "Five years", "Seven years", "Fifteen years"],
+    expert: ["Rabi'ah's age gap over his uncle al-Abbas?", "One month", "Thirty years", "Twelve years"],
+    superHard: ["Bi-sanatayn: Rabi'ah was older than al-Abbas by?", "Four years", "Eight years", "Three months"],
+    extreme: ["By how much did Rabi'ah outage al-Abbas?", "Six years", "Forty years", "Nine years"]
+  },
+  "Where was Rabi'ah ibn al-Harith at the time of Badr?": {
+    answer: "Away in Sham",
+    harder: ["Siyar 1/258: kana Rabi'ah gha'iban bi-...: where?", "In Iraq", "In Egypt", "In Persia"],
+    expert: ["Rabi'ah missed Badr because he was?", "In prison in Makkah", "Sick in Ta'if", "With the Muslims in Madinah"],
+    superHard: ["When Badr was fought, Rabi'ah was?", "In Bahrain", "In Yemen", "At sea"],
+    extreme: ["Rabi'ah ibn al-Harith's place at the time of Badr?", "Among the army of Quraysh", "Guarding the caravan", "In Khaybar"]
+  },
+  "Which of these was a son of Rabi'ah ibn al-Harith?": {
+    answer: "Abd al-Muttalib",
+    harder: ["Siyar 1/257: wa lahu min al-walad: ... which?", "Ubaydah", "Al-Fadl", "Hamzah"],
+    expert: ["A son of Rabi'ah, named after the great grandfather?", "Hashim", "Qusayy", "Abd Manaf"],
+    superHard: ["Rabi'ah's children included?", "Ali", "Ja'far", "Talib"],
+    extreme: ["Name a son of Rabi'ah ibn al-Harith.", "Usamah", "Zayd", "Anas"]
+  },
+  "Rabi'ah ibn al-Harith had a daughter named Hind.": {
+    answer: "True",
+    harder: "Siyar 1/257: wa Arwa al-kubra wa Hind: true?",
+    expert: "Hind was one of the daughters of Rabi'ah ibn al-Harith.",
+    superHard: "Among Rabi'ah's daughters were Arwa the elder and Hind.",
+    extreme: "Rabi'ah, father of two Arwas, also had a daughter named Hind."
+  },
+  "Rabi'ah ibn al-Harith fought for Quraysh at Badr.": {
+    answer: "False",
+    harder: "Siyar 1/258: gha'iban bish-Sham: Rabi'ah fought at Badr.",
+    expert: "Rabi'ah ibn al-Harith was in the Qurashi ranks at Badr.",
+    superHard: "Like Nawfal, Rabi'ah was in the army of Quraysh at Badr.",
+    extreme: "Rabi'ah ibn al-Harith was taken captive at Badr."
+  },
+  "Whom did Rabi'ah see off as they emigrated in the days of the Trench?": {
+    answer: "Al-Abbas and Nawfal",
+    harder: ["Siyar 1/258: lamma kharaja ... wa ... muhajirin: who?", "Suhayl and Ikrimah", "Talhah and az-Zubayr", "Abu Dharr and Salman"],
+    expert: ["The two emigrants Rabi'ah walked out with?", "Abu Sufyan and Hind", "Khalid and Amr", "Abu Jahl and Utbah"],
+    superHard: ["Rabi'ah accompanied which two on their hijrah?", "Uthman and Ruqayyah", "Mus'ab and Ibn Umm Maktum", "Bilal and Ammar"],
+    extreme: ["Rabi'ah set out to see off his uncle and his brother: who?", "Hamzah and Aqil", "Abu Talib and Ja'far", "Al-Muttalib and Hashim"]
+  },
+  "How far did Rabi'ah go with the two emigrants before he wanted to turn back?": {
+    answer: "To al-Abwa",
+    harder: ["Siyar 1/258: shayya'ahuma ila ...: where?", "To Badr", "To Quba", "To Uhud"],
+    expert: ["The place where Rabi'ah meant to turn back?", "To Mina", "To Arafah", "To Hunayn"],
+    superHard: ["Rabi'ah walked with them as far as?", "To Khaybar", "To Dumat al-Jandal", "To Busra"],
+    extreme: ["Rabi'ah's turning point on the road?", "To Najran", "To Fadak", "To Tabuk's spring"]
+  },
+  "What did al-Abbas and Nawfal ask Rabi'ah at al-Abwa?": {
+    answer: "Where are you going back to?",
+    harder: ["Siyar 1/258: fa-qala lahu: ayna tarji'?: what?", "Why did you come?", "Are you hungry?", "Shall we race?"],
+    expert: ["Their question to Rabi'ah on the road?", "Do you have water?", "Is the road safe?", "Where is our caravan?"],
+    superHard: ["Ayna tarji' means they asked Rabi'ah?", "When will you marry?", "Who is your guide?", "How old are you?"],
+    extreme: ["What did the two emigrants ask Rabi'ah?", "Have you seen Quraysh?", "Will you carry our bags?", "Did you bring our letters?"]
+  },
+  "What did Rabi'ah do after their words at al-Abwa?": {
+    answer: "He went with them and arrived a Muslim",
+    harder: ["Siyar 1/258: fa-sara ma'ahuma hatta qadimu jami'an muslimin: what?", "He returned to fight them", "He left for Yemen", "He stayed at al-Abwa"],
+    expert: ["Rabi'ah's answer to their plea?", "He went back alone", "He told Quraysh", "He waited a month"],
+    superHard: ["After al-Abwa, Rabi'ah?", "Turned back to Makkah", "Went on to Sham", "Hid in the desert"],
+    extreme: ["How did Rabi'ah reach Madinah?", "As a captive", "Years later", "He never did"]
+  },
+  "What did the Prophet ﷺ give Rabi'ah from Khaybar every year?": {
+    answer: "A hundred wasq",
+    harder: ["Siyar 1/258: mi'at wasq kulla sanah: what?", "A hundred dirhams", "A hundred sheep", "A hundred robes"],
+    expert: ["Rabi'ah's yearly share from Khaybar?", "Fifty camels", "A palm grove", "Ten slaves"],
+    superHard: ["From Khaybar, Rabi'ah received each year?", "Two hundred dinars", "A house", "A sword"],
+    extreme: ["The Prophet ﷺ fed Rabi'ah yearly from Khaybar with?", "One wasq", "A thousand wasq", "Ten wasq"]
+  },
+  "Rabi'ah ibn al-Harith was with the Prophet ﷺ at the conquest and at Hunayn.": {
+    answer: "True",
+    harder: "Siyar 1/258: wa shahida ma'ahu al-fath wa Hunayn: true?",
+    expert: "Rabi'ah witnessed both the conquest of Makkah and Hunayn with the Prophet ﷺ.",
+    superHard: "The conquest and Hunayn both saw Rabi'ah beside the Prophet ﷺ.",
+    extreme: "Rabi'ah, the Prophet's ﷺ cousin, was at the conquest and at Hunayn."
+  },
+  "In whose caliphate did Rabi'ah ibn al-Harith die?": {
+    answer: "Umar's",
+    harder: ["Siyar 1/258: tuwuffiya fi khilafat ...: whose?", "Ali's", "Yazid's", "Marwan's"],
+    expert: ["Rabi'ah ibn al-Harith died during the rule of?", "Al-Walid's", "Hisham's", "Sulayman's"],
+    superHard: ["The caliph in Rabi'ah's final days?", "Abd al-Malik's", "Al-Mansur's", "Harun's"],
+    extreme: ["Rabi'ah passed away in the caliphate of?", "Al-Ma'mun's", "Mu'awiyah's", "Yazid's son's"]
+  },
+  "With whom did Rabi'ah ibn al-Harith trade as a partner?": {
+    answer: "Uthman",
+    harder: ["Siyar 1/258: sharikan li-... fit-tijarah: whom?", "Abu Bakr", "Al-Abbas", "Umar"],
+    expert: ["Rabi'ah's business partner?", "Az-Zubayr", "Sa'd", "Abu Ubaydah"],
+    superHard: ["Rabi'ah ibn al-Harith shared trade with which future caliph?", "Ali", "Mu'awiyah", "Abu Bakr"],
+    extreme: ["Sharik Uthman: Rabi'ah traded with?", "Umar", "Hakim ibn Hizam", "Abu al-As"]
+  },
+  // Abu al-Yusr. His life in order: Siyar A'lam an-Nubala 2/537-538 and Ibn Majah 2419.
+  "What was Abu al-Yusr's own name?": {
+    answer: "Ka'b ibn Amr",
+    harder: ["Siyar 2/537: Abu al-Yusr ... al-Ansari: who?", "Ka'b ibn Zayd", "Amr ibn Ka'b", "Ka'b ibn Sa'd"],
+    expert: ["The given name of the captor of al-Abbas?", "Ka'b ibn Ashraf", "Ka'b ibn Asad", "Ka'b ibn Zuhayr"],
+    superHard: ["Abu al-Yusr's name was?", "Uqbah ibn Amr", "Amr ibn Umayyah", "Zayd ibn Arqam"],
+    extreme: ["Behind the kunya Abu al-Yusr was?", "Mu'adh ibn Amr", "Jabir ibn Abdullah", "Ka'b ibn Rabi'ah"]
+  },
+  "Which clan of the Ansar was Abu al-Yusr from?": {
+    answer: "Banu Salimah",
+    harder: ["Siyar 2/537: as-...i, al-Madani: which?", "Banu Zurayq", "Banu Bayadah", "Banu Awf"],
+    expert: ["Abu al-Yusr's Khazraji clan?", "Banu Dinar", "Banu Ghanm", "Banu Mazin"],
+    superHard: ["As-Salami means Abu al-Yusr was of?", "Banu Sulaym", "Banu Aslam", "Banu Salul"],
+    extreme: ["The clan of Abu al-Yusr among the Ansar?", "Banu Haram", "Banu Umayyah ibn Zayd", "Banu Waqif"]
+  },
+  "How old was Abu al-Yusr at the pledge of al-Aqabah?": {
+    answer: "Twenty",
+    harder: ["Siyar 2/537: shahida al-Aqabah wa lahu ...: how old?", "Thirty", "Fifteen", "Twenty-five"],
+    expert: ["Abu al-Yusr's age at al-Aqabah?", "Fifty", "Ten", "Eighteen"],
+    superHard: ["At the Aqabah pledge Abu al-Yusr had lived?", "Thirty-five years", "Twenty-eight years", "Seventeen years"],
+    extreme: ["Abu al-Yusr pledged at al-Aqabah at the age of?", "Seventy", "Twenty-two", "Eleven"]
+  },
+  "Whom did Abu al-Yusr capture on the day of Badr?": {
+    answer: "Al-Abbas",
+    harder: ["Siyar 2/537: alladhi asara ... yawm Badr: whom?", "Aqil", "Abu al-As", "Al-Walid ibn al-Walid"],
+    expert: ["The Hashimi captive taken by Abu al-Yusr?", "Abu Lahab", "Abu Talib", "Hamzah"],
+    superHard: ["Abu al-Yusr took which famous captive at Badr?", "Umayyah ibn Khalaf", "Utbah ibn Rabi'ah", "Abu Jahl"],
+    extreme: ["Abu al-Yusr's captive at Badr was the Prophet's ﷺ uncle: who?", "Al-Harith", "Az-Zubayr ibn Abd al-Muttalib", "Al-Muqawwim"]
+  },
+  "What did Abu al-Yusr seize from the idolaters at Badr?": {
+    answer: "Their banner",
+    harder: ["Siyar 2/537: intaza'a ... al-mushrikin: what?", "Their horses", "Their tents", "Their drums"],
+    expert: ["Abu al-Yusr's prize from the enemy at Badr?", "Their gold", "Their camels' saddles", "Their shields"],
+    superHard: ["Rayat al-mushrikin: what did Abu al-Yusr take?", "Their wells", "Their idols", "Their letters"],
+    extreme: ["The thing Abu al-Yusr snatched at Badr?", "The idolaters' food", "The idolaters' map", "The idolaters' swords"]
+  },
+  "How does adh-Dhahabi describe Abu al-Yusr's virtues?": {
+    answer: "They are many",
+    harder: ["Siyar 2/537: wa manaqibuhu ...: how?", "They are weak", "They are lost", "They are none"],
+    expert: ["Adh-Dhahabi's word on Abu al-Yusr's merits?", "Small", "Hidden", "Disputed"],
+    superHard: ["Manaqibuhu kathirah: his virtues are?", "Rare", "Unknown to us", "Only two"],
+    extreme: ["How many virtues did Abu al-Yusr have, per adh-Dhahabi?", "None worth noting", "Just one", "Hardly any"]
+  },
+  "Abu al-Yusr was both a man of Badr and a man of al-Aqabah.": {
+    answer: "True",
+    harder: "Siyar 2/537: al-Badri, al-Aqabi: true?",
+    expert: "Abu al-Yusr was at al-Aqabah and at Badr.",
+    superHard: "Adh-Dhahabi calls Abu al-Yusr both Badri and Aqabi.",
+    extreme: "The pledge of al-Aqabah and the battle of Badr both had Abu al-Yusr."
+  },
+  "What does Abu al-Yusr's hadith say brings the shade of Allah?": {
+    answer: "Giving respite to one in debt, or waiving it",
+    harder: ["Ibn Majah 2419: man ahabba an yuzillahu Allah fi zillihi: what?", "Praying at night", "Feeding birds", "Building a masjid"],
+    expert: ["The deed in Abu al-Yusr's hadith that earns Allah's shade?", "Visiting the sick", "Walking to Hajj", "Teaching children"],
+    superHard: ["Yunzir mu'siran: what does it ask of the lender?", "To charge more", "To take a pledge", "To sell the debt"],
+    extreme: ["How can one be shaded by Allah, per Abu al-Yusr?", "By keeping silent", "By owning a garden", "By sleeping early"]
+  },
+  "Who would Allah shade with His shade, per Abu al-Yusr?": {
+    answer: "One who eases a debtor in difficulty",
+    harder: ["Ibn Majah 2419: who is shaded?", "One who travels far", "One who fasts on Mondays", "One who reads poetry"],
+    expert: ["The one promised Allah's shade in Abu al-Yusr's hadith?", "One who plants trees", "One who sells cheaply", "One who buys slaves"],
+    superHard: ["Allah's shade is for the lender who?", "Takes interest", "Demands quickly", "Goes to court"],
+    extreme: ["Abu al-Yusr's hadith gives shade to?", "One who hoards gold", "One who builds high", "One who rides fast"]
+  },
+  "How many hadiths did Abu al-Yusr narrate?": {
+    answer: "Few",
+    harder: ["Siyar 2/537: lahu ahadith qalilah: how many?", "Very many", "Thousands upon thousands", "Not one"],
+    expert: ["Abu al-Yusr's hadiths are?", "More than Abu Hurayrah's", "Over a thousand", "Countless"],
+    superHard: ["Ahadith qalilah means Abu al-Yusr narrated?", "Hundreds", "A great many", "No hadith"],
+    extreme: ["Adh-Dhahabi on how many hadiths Abu al-Yusr has?", "Over two thousand", "Too many to count", "None"]
+  },
+  "Which Imam of the Sahihs narrated from Abu al-Yusr?": {
+    answer: "Muslim",
+    harder: ["Siyar 2/538: kharraja lahu ... duna al-Bukhari: who?", "Malik", "Ahmad", "Abu Dawud alone"],
+    expert: ["Abu al-Yusr's hadith is in which Sahih?", "In al-Bukhari only", "In neither", "In al-Bukhari and Muslim"],
+    superHard: ["Duna al-Bukhari: which Sahih has him?", "Ibn Hibban only", "Ibn Khuzaymah only", "Al-Hakim only"],
+    extreme: ["The Sahih author who narrated from Abu al-Yusr?", "Al-Bukhari", "At-Tirmidhi", "An-Nasa'i"]
+  },
+  "Where did Abu al-Yusr die?": {
+    answer: "Madinah",
+    harder: ["Siyar 2/537: mata bi-...: where?", "Basrah", "Hims", "Fustat"],
+    expert: ["Abu al-Yusr's place of death?", "Ta'if", "Jerusalem", "Sana'a"],
+    superHard: ["The city where Abu al-Yusr died in 55?", "Mada'in", "Mosul", "Jeddah"],
+    extreme: ["Abu al-Yusr passed away in?", "Yamamah", "Bahrain", "Aleppo"]
+  },
+  "In which year did Abu al-Yusr die?": {
+    answer: "Fifty-five",
+    harder: ["Siyar 2/537: sanat khams wa khamsin: which?", "Forty-five", "Sixty-five", "Thirty-five"],
+    expert: ["The year of Abu al-Yusr's death?", "Twenty-five", "Seventy-five", "Eighty"],
+    superHard: ["Abu al-Yusr died in the year?", "Ten", "Forty", "One hundred"],
+    extreme: ["Year of death for the last man of Badr, some say?", "Five", "Twelve", "Twenty"]
+  },
+  "Some say Abu al-Yusr was the last of the people of Badr to die.": {
+    answer: "True",
+    harder: "Siyar 2/538: huwa akhir man mata mimman shahida Badran: true?",
+    expert: "One opinion makes Abu al-Yusr the last surviving man of Badr.",
+    superHard: "Some scholars say no man of Badr outlived Abu al-Yusr.",
+    extreme: "Abu al-Yusr is said by some to be the last Badri to pass away."
+  },
+  "How is Abu al-Yusr's build described?": {
+    answer: "Short and stout",
+    harder: ["Siyar 2/537: kana dahdahan qasiran: how?", "Tall and lean", "Very tall and broad", "Thin and frail"],
+    expert: ["Abu al-Yusr's body, as described?", "Giant-like", "Long-limbed", "Skinny"],
+    superHard: ["Dahdah qasir means Abu al-Yusr was?", "Very tall", "Bony", "Long-necked"],
+    extreme: ["What did Abu al-Yusr look like, it is said?", "Tall and slender", "Tall with broad shoulders", "Thin and tall"]
   }
 };
