@@ -25528,5 +25528,457 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Ibn al-Munkadir is listed among those who narrated from Safinah.",
     superHard: "Muhammad ibn al-Munkadir took hadith from Safinah, says adh-Dhahabi.",
     extreme: "Among Safinah's students were Sa'id ibn Jumhan and Ibn al-Munkadir."
+  },
+  // Wathilah ibn al-Asqa': his life start to finish
+  // Wathilah ibn al-Asqa'. His life in order: Siyar A'lam an-Nubala 3/383-387, Muslim 2276, Bukhari 3509, Abu Dawud 3202 and Ibn Majah 1499.
+  "Which tribe was Wathilah ibn al-Asqa' from?": {
+    answer: "Banu Layth",
+    harder: ["Siyar 3/383: Wathilah ibn al-Asqa' ibn Ka'b ibn Amir al-...: which tribe?", "Banu Ghifar", "Banu Aslam", "Banu Sulaym"],
+    expert: ["Al-Laythi, said of Wathilah, names which people of Kinanah?", "Banu Kalb", "Banu Asad", "Banu Hudhayl"],
+    superHard: ["Ibn Nashib al-Laythi: the clan of the man of the Suffah who died in Damascus?", "Banu Tayy", "Banu Juhaynah", "Banu Muzaynah"],
+    extreme: ["Wathilah's tribe, shared with Abu Waqid of Kinanah?", "Banu Dhubyan", "Banu Thaqif", "Banu Hanifah"]
+  },
+  "Which group of the Masjid was Wathilah part of?": {
+    answer: "The people of the Suffah",
+    harder: ["Siyar 3/384: min ashab ...: which group?", "The people of the Tree", "The people of Badr", "The people of Quba"],
+    expert: ["Ashab as-Suffah, with whom Wathilah lived, were?", "The guards of the gate", "The scribes of revelation", "The traders of the market"],
+    superHard: ["The poor who lived in the shelter of the Masjid, Wathilah among them?", "The callers to prayer", "The people of the Pledge", "The first emigrants to Abyssinia"],
+    extreme: ["Abu Hurayrah's companions in the Masjid shelter included Wathilah, as?", "The people of the camel", "The Ansar of Banu Najjar", "The keepers of the Zamzam"]
+  },
+  "In which year did Wathilah become Muslim?": {
+    answer: "The year nine",
+    harder: ["Siyar 3/384: aslama sanat ...: which year?", "The year two", "The year six", "The year eight"],
+    expert: ["The year of Tabuk, in which Wathilah accepted Islam?", "The year four", "The year seven", "The year ten"],
+    superHard: ["Wathilah's Islam came in the year of the delegations, which is?", "The year three", "The year one", "Before the Hijrah"],
+    extreme: ["After the Conquest and Hunayn, when Wathilah became Muslim?", "The year eleven", "The year five", "The year twelve"]
+  },
+  "Which expedition did Wathilah join soon after his Islam?": {
+    answer: "Tabuk",
+    harder: ["Siyar 3/384: wa shahida ghazwat ...: which?", "Khaybar", "Hunayn", "Mu'tah"],
+    expert: ["The long hot march north in the year nine that Wathilah joined?", "Dumat al-Jandal", "Badr", "Bani al-Mustaliq"],
+    superHard: ["Wathilah, Muslim in the year nine, marched to?", "Al-Hudaybiyah", "Ta'if", "Dhat ar-Riqa'"],
+    extreme: ["The last expedition of the Prophet ﷺ, which Wathilah joined?", "Al-Ahzab", "Uhud", "Fadak"]
+  },
+  "Wathilah was one of the rich Muslims of Madinah.": {
+    answer: "False",
+    harder: "Siyar 3/384: wa kana min aghniya' al-muslimin: he was among the wealthy.",
+    expert: "Wathilah owned many camels and gave the people of the Suffah their clothes.",
+    superHard: "Adh-Dhahabi lists Wathilah among the rich traders of Madinah.",
+    extreme: "Wathilah was a wealthy man who never lived in the Suffah."
+  },
+  "Which kunya is given first for Wathilah?": {
+    answer: "Abu al-Khattab",
+    harder: ["Siyar 3/384: wa fi kunyatihi aqwal: Abu ...: first?", "Abu Qirsafah", "Abu Shaddad", "Abu Muhammad"],
+    expert: ["Before Abu al-Asqa', the first kunya listed for Wathilah?", "Abu Abdillah", "Abu Sa'id", "Abu Ishaq"],
+    superHard: ["Of Wathilah's kunyas, the one built on the name of Umar's father?", "Abu Hafs", "Abu Yahya", "Abu Ayyub"],
+    extreme: ["Wathilah's kunya that adh-Dhahabi names before Abu Qirsafah and Abu Shaddad?", "Abu Umamah", "Abu Hurayrah", "Abu Bakrah"]
+  },
+  "What did no man of the Suffah own, Wathilah said?": {
+    answer: "A complete garment",
+    harder: ["Siyar 3/385: ma minna rajul lahu ...: what?", "A pair of sandals", "A full meal", "A riding camel"],
+    expert: ["Thawb tamm, which the people of the Suffah lacked, means?", "A sharp sword", "A warm blanket", "A leather bag"],
+    superHard: ["Wathilah describes the Suffah: none of us had?", "A house of clay", "A water skin", "A prayer mat"],
+    extreme: ["What was missing from every man of the Suffah, Busr reported from Wathilah?", "A dinar", "A copy of the Quran", "A family nearby"]
+  },
+  "What had the sweat left on the skins of the Suffah?": {
+    answer: "Streaks of dust",
+    harder: ["Siyar 3/385: ittakhadha al-araq fi juludina turuqan min ...: what?", "Marks of mud", "Lines of blood", "White salt"],
+    expert: ["Turuqan min al-ghubar, on their skins, means?", "Burns from the sun", "Bites of insects", "Scars of battle"],
+    superHard: ["Wathilah says sweat had made paths of what on their bodies?", "Paths of oil", "Paths of ash", "Paths of ink"],
+    extreme: ["The sign of hardship on the Suffah's skin, when he ﷺ came?", "Cracks from the cold", "Bruises from work", "Stains of dye"]
+  },
+  "Whom did he ﷺ tell to rejoice when he came to the Suffah?": {
+    answer: "The poor Muhajirun",
+    harder: ["Siyar 3/385: li-yabshar fuqara' ...: who?", "The poor Ansar", "The rich Muhajirun", "The Bedouins"],
+    expert: ["Li-yabshar means let them rejoice: which people?", "The new Muslims", "The people of Makkah", "The fighters of Badr"],
+    superHard: ["His ﷺ good news, when he found the Suffah in hardship, was for?", "The slaves", "The traders", "The orphans"],
+    extreme: ["Wathilah heard him ﷺ give glad tidings to which poor?", "The poor of the Bedouins", "The poor of Ta'if", "The poor of Abyssinia"]
+  },
+  "Each man of the Suffah had full clothes, Wathilah said.": {
+    answer: "False",
+    harder: "Siyar 3/385: kulluna kana lahu thawb tamm: we each had a full garment.",
+    expert: "The people of the Suffah were well dressed, Wathilah reported.",
+    superHard: "Busr reported from Wathilah that the Suffah never lacked clothes.",
+    extreme: "In Wathilah's report, the sweat and dust were on fine clothes, not skin."
+  },
+  "Who narrated the Suffah report from Wathilah?": {
+    answer: "Busr ibn Ubaydillah",
+    harder: ["Siyar 3/385: Zayd ibn Waqid, an ..., an Wathilah: who?", "Yunus ibn Maysarah", "Rabi'ah ibn Yazid", "Shaddad Abu Ammar"],
+    expert: ["The man between Zayd ibn Waqid and Wathilah in the Suffah report?", "Makhul", "Abd al-Wahid an-Nasri", "Yahya adh-Dhimari"],
+    superHard: ["Which Busr carried the Suffah report from Wathilah?", "Busr ibn Sa'id", "Busr ibn Mihjan", "Busr al-Mazini"],
+    extreme: ["The narrator who also reported Wathilah's Jabiyah Gate story?", "Abu Idris al-Khawlani", "Ma'ruf al-Khayyat", "Ibrahim ibn Abi Ablah"]
+  },
+  "From whose children did Allah choose Kinanah?": {
+    answer: "Isma'il",
+    harder: ["Muslim 2276: eminence to Kinana from amongst the descendants of ...?", "Ibrahim's son Ishaq", "Adnan's son Ma'add", "Ilyas"],
+    expert: ["Kinanah was chosen from among the sons of which prophet?", "Hud", "Salih", "Shu'ayb"],
+    superHard: ["The first link in Wathilah's report: Kinanah from whom?", "Lut", "Yunus", "Musa"],
+    extreme: ["Wathilah heard: Allah chose Kinanah from the children of?", "Ibrahim's nephew Lut", "Yahya", "Ayyub"]
+  },
+  "Which tribe did Allah choose from Kinanah?": {
+    answer: "Quraysh",
+    harder: ["Muslim 2276: eminence to the ... amongst Kinana?", "Hudhayl", "Banu Layth", "Banu Ghifar"],
+    expert: ["The second choice in Wathilah's report, from Kinanah?", "Banu Damrah", "Banu Bakr", "Khuza'ah"],
+    superHard: ["Kinanah's chosen branch, the tribe of the Prophet ﷺ?", "Banu Asad", "Tamim", "Ghatafan"],
+    extreme: ["From Kinanah, Allah chose which tribe of Makkah?", "Thaqif", "Hawazin", "Juhaynah"]
+  },
+  "Which clan did Allah choose from Quraysh?": {
+    answer: "Banu Hashim",
+    harder: ["Muslim 2276: eminence to ... amonsgst the Quraish?", "Banu Umayyah", "Banu Zuhrah", "Banu Asad"],
+    expert: ["The clan of Abd al-Muttalib, chosen from Quraysh?", "Banu Nawfal", "Banu Jumah", "Banu Sahm"],
+    superHard: ["The third choice in Wathilah's report, from Quraysh?", "Banu Makhzum", "Banu Abd ad-Dar", "Banu Amir"],
+    extreme: ["From Quraysh, Allah chose the clan of?", "Banu Taym", "Banu Adiy", "Banu Abd Shams"]
+  },
+  "Allah chose the Prophet ﷺ from Banu Hashim, Wathilah heard him say.": {
+    answer: "True",
+    harder: "Muslim 2276: and he granted me eminence from the tribe of Banu Hashim.",
+    expert: "The last link in Wathilah's report: he ﷺ was chosen from Banu Hashim.",
+    superHard: "Kinanah, then Quraysh, then Banu Hashim, then him ﷺ from Banu Hashim.",
+    extreme: "He ﷺ said Allah chose him from Banu Hashim, as Wathilah heard."
+  },
+  "Who heard him ﷺ tell how Kinanah was chosen?": {
+    answer: "Wathilah ibn al-Asqa'",
+    harder: ["Muslim 2276: ... reported: I heard Allah's Messenger: who?", "Abu Hurayrah", "Ibn Abbas", "Anas"],
+    expert: ["The Laythi Companion who heard the report on Kinanah?", "Abu Waqid al-Laythi", "Abu Dharr", "Abu Musa"],
+    superHard: ["The man of the Suffah who narrated the choosing of Kinanah?", "Abu Rafi'", "Salman", "Thawban"],
+    extreme: ["The Companion of Damascus who reported Allah chose Kinanah?", "Abu ad-Darda", "Fadalah ibn Ubayd", "Shaddad ibn Aws"]
+  },
+  "Claiming a false father is among the worst of what, he ﷺ said?": {
+    answer: "Lies",
+    harder: ["Bukhari 3509: one of the worst ... is to claim falsely to be the son of another?", "Sins of the hand", "Kinds of theft", "Kinds of pride"],
+    expert: ["Min a'zam al-firā: claiming another father is among the greatest?", "Forms of envy", "Kinds of greed", "Forms of anger"],
+    superHard: ["Wathilah's report: denying one's real father is one of the worst?", "Debts", "Insults", "Oaths"],
+    extreme: ["Calling yourself the son of someone else is among the worst?", "Mistakes in prayer", "Wastes of money", "Bad manners"]
+  },
+  "Which false claim about sleep is among the worst lies?": {
+    answer: "A dream one did not see",
+    harder: ["Bukhari 3509: or to claim to have had a ... one has not had?", "A long sleep", "A night prayer", "A fast"],
+    expert: ["Of the three worst lies, the one about the night?", "Sleeping through Fajr", "Waking a sleeper", "Praying at night"],
+    superHard: ["Telling people you saw something in sleep that you did not?", "Sleeping too long", "Missing the Witr", "Talking in sleep"],
+    extreme: ["Wathilah's report counts which lie about one's sleep?", "Sleeping on the stomach", "Snoring in the Masjid", "Sleeping after Asr"]
+  },
+  "What false saying about him ﷺ is among the worst lies?": {
+    answer: "Saying he said what he did not",
+    harder: ["Bukhari 3509: or to attribute to me what I have ...?", "Praising him too much", "Naming children after him", "Copying his words"],
+    expert: ["The third of the worst lies, about the Prophet ﷺ?", "Sending salah on him", "Visiting his Masjid", "Learning his Sunnah"],
+    superHard: ["Wathilah reported a lie about his ﷺ words: which?", "Forgetting a hadith", "Repeating a hadith", "Writing a hadith down"],
+    extreme: ["Attributing to him ﷺ what he did not say is?", "Saying his name aloud", "Asking about his life", "Loving his family"]
+  },
+  "Wathilah reported that claiming a false father is a small matter.": {
+    answer: "False",
+    harder: "Bukhari 3509: claiming a false father is one of the smallest lies.",
+    expert: "He ﷺ said a false father is only a light mistake, in Wathilah's report.",
+    superHard: "Wathilah's report says claiming another father is a forgivable joke.",
+    extreme: "In Bukhari 3509, the false father claim is called a minor slip."
+  },
+  "How many worst lies are named in Wathilah's report?": {
+    answer: "Three",
+    harder: ["Bukhari 3509: a false father, a false dream, and a false saying: how many?", "Two", "Four", "Six"],
+    expert: ["The number of lies called among the worst, in Wathilah's report?", "Ten", "Eight", "One"],
+    superHard: ["Wathilah's report on lies lists how many?", "Nine", "Five", "Twelve"],
+    extreme: ["Father, dream, and words: the count of the worst lies?", "Seven", "Eleven", "Forty"]
+  },
+  "Over whom did he ﷺ pray when Wathilah heard this dua?": {
+    answer: "A Muslim man",
+    harder: ["Abu Dawud 3202: led us in prayer over bier of a ...?", "A young girl", "A Jewish man", "An infant"],
+    expert: ["The janazah at which Wathilah heard the dua was for?", "A woman of the Ansar", "A martyr of Uhud", "A Bedouin chief"],
+    superHard: ["Ibn Majah 1499: he ﷺ prayed over which person?", "His own son", "A slave woman", "A Makkan guest"],
+    extreme: ["Whose body was before him ﷺ when he said: so-and-so son of so-and-so?", "A child of Banu Hashim", "A Christian", "A pilgrim"]
+  },
+  "From what did he ﷺ ask Allah to guard the dead man?": {
+    answer: "The trial of the grave and the Fire",
+    harder: ["Abu Dawud 3202: so guard him from the ... in the grave?", "Hunger and cold", "Darkness and fear", "Debt and shame"],
+    expert: ["Qihi fitnat al-qabr wa adhab an-nar means guard him from?", "Sins and errors", "Enemies and envy", "Pain and illness"],
+    superHard: ["Ibn Majah 1499: protect him from the trial of the grave and?", "The heat of the sun", "The loneliness", "The questioning angels"],
+    extreme: ["The two dangers named in the funeral dua Wathilah heard?", "Thirst and hunger", "Sadness and worry", "Sickness and age"]
+  },
+  "In the funeral dua Wathilah heard, Allah is called faithful and?": {
+    answer: "Worthy of praise",
+    harder: ["Abu Dawud 3202: Thou art faithful and ...?", "Swift in reckoning", "Most High", "All-Seeing"],
+    expert: ["Ahl al-wafa' wal-hamd means faithful and?", "Severe in punishment", "Owner of the Throne", "The Hidden"],
+    superHard: ["After the trial of the grave, he ﷺ praised Allah as faithful and?", "The King", "The Holy", "The Watcher"],
+    extreme: ["The praise in the dua, after the Fire is named?", "The Last", "The Mighty", "The Near"]
+  },
+  "Which two names of Allah close the funeral dua Wathilah reported?": {
+    answer: "The Forgiving, the Merciful",
+    harder: ["Abu Dawud 3202: Thou art the ... and the ... one?", "The Living, the Eternal", "The Knowing, the Wise", "The Hearing, the Seeing"],
+    expert: ["Al-Ghafur ar-Rahim, ending the dua, means?", "The Strong, the Mighty", "The Kind, the Aware", "The Rich, the Praised"],
+    superHard: ["Ibn Majah 1499 ends: for You are the Oft-...?", "The Generous, the Noble", "The Gentle, the Patient", "The Light, the Guide"],
+    extreme: ["After forgive him and have mercy on him, the two names are?", "The One, the Eternal", "The Creator, the Shaper", "The Opener, the Knower"]
+  },
+  "In Ibn Majah's wording the dua says: You keep the promise and You are the Truth.": {
+    answer: "True",
+    harder: "Ibn Majah 1499: for You are the One Who keeps the promise and You are the Truth.",
+    expert: "Wathilah's funeral dua in Ibn Majah calls Allah the Keeper of the promise and the Truth.",
+    superHard: "In Ibn Majah 1499, before forgiveness is asked, Allah is praised as true to His promise.",
+    extreme: "Ibn Majah's version says: You are the One Who keeps the promise, and You are the Truth."
+  },
+  "In which city does Wathilah have a famous mosque?": {
+    answer: "Damascus",
+    harder: ["Siyar 3/384: wa lahu masjid mashhur bi-...: where?", "Hims", "Jerusalem", "Aleppo"],
+    expert: ["Where Qatadah said Wathilah was the last Companion to die?", "Kufah", "Basrah", "Madinah"],
+    superHard: ["The city whose Jabiyah Gate Wathilah watched?", "Antioch", "Ba'labakk", "Ramlah"],
+    extreme: ["Wathilah's famous mosque stands in which city of Sham?", "Cairo", "Ta'if", "San'a"]
+  },
+  "Which village did Wathilah live in for a time?": {
+    answer: "Al-Balat",
+    harder: ["Siyar 3/384: wa sakana qaryat ...: which?", "Al-Mizzah", "Darayya", "Kafr Batna"],
+    expert: ["The village near Damascus where Wathilah stayed for a while?", "Al-Ghutah", "Ma'lula", "Jaydur"],
+    superHard: ["Wathilah's home for a time, outside the city?", "Ad-Dumayr", "Harasta", "Al-Kiswah"],
+    extreme: ["The village whose name means paved ground, home to Wathilah for a time?", "Al-Qadam", "Jisrin", "Zamalka"]
+  },
+  "When Wathilah narrated a hadith by its meaning, what did he say?": {
+    answer: "That is enough for you",
+    harder: ["Siyar 3/385: idha haddathtukum bil-hadith ala ma'nahu, fa-...?", "Do not write it", "Repeat it to me", "Ask Abu Hurayrah"],
+    expert: ["Fa-hasbukum, about narrating by meaning, means?", "It is weak", "It is not allowed", "It needs a witness"],
+    superHard: ["Makhul reported Wathilah's view of hadith told by its meaning?", "Leave it", "Say it in Arabic only", "Check every word"],
+    extreme: ["Wathilah's rule when he gave a hadith in its sense, not its words?", "It is a sin", "It must be dropped", "It is half a hadith"]
+  },
+  "What did Ma'ruf al-Khayyat see Wathilah doing?": {
+    answer: "Dictating hadiths",
+    harder: ["Siyar 3/386: ra'aytu Wathilah yumli alayhim ...: what?", "Poems", "Letters", "The Quran in order"],
+    expert: ["Yumli al-ahadith means Wathilah was?", "Selling hadith books", "Hiding hadiths", "Correcting copies"],
+    superHard: ["What Hisham ibn Ammar reported from Ma'ruf about Wathilah?", "He was weaving cloth", "He was leading Fajr", "He was judging a case"],
+    extreme: ["Ma'ruf the tailor saw his master Wathilah?", "Sewing garments", "Building a wall", "Feeding the poor"]
+  },
+  "Who was the last of those who narrated from Wathilah?": {
+    answer: "His freed slave Ma'ruf al-Khayyat",
+    harder: ["Siyar 3/384: akhiruhum: mawlahu ...: who?", "His son al-Asqa'", "Abu Idris al-Khawlani", "Yunus ibn Maysarah"],
+    expert: ["Lived until the year 180, last to narrate from Wathilah?", "Makhul ash-Shami", "Busr ibn Ubaydillah", "Rabi'ah ibn Yazid"],
+    superHard: ["Which tailor, freed by Wathilah, was the last to narrate from him?", "Abd al-Wahid an-Nasri", "Shaddad Abu Ammar", "Ibrahim ibn Abi Ablah"],
+    extreme: ["The last student of Wathilah, who reached the year 180?", "Yahya adh-Dhimari", "Sa'id ibn Khalid", "Abu Mus-hir"]
+  },
+  "Wathilah also narrated from Abu Hurayrah.": {
+    answer: "True",
+    harder: "Siyar 3/384: wa lahu riwayah aydan an Abi Marthad al-Ghanawi wa Abi Hurayrah.",
+    expert: "Besides the Prophet ﷺ, Wathilah narrated from Abu Marthad and Abu Hurayrah.",
+    superHard: "Adh-Dhahabi says Wathilah has reports from Abu Hurayrah too.",
+    extreme: "Wathilah, a man of the Suffah, also took hadith from Abu Hurayrah."
+  },
+  "Where did Wathilah stand hidden at Damascus?": {
+    answer: "In the dark under a bridge",
+    harder: ["Siyar 3/386: waqaftu fi zulmat ...: where?", "In a tower", "In a well", "In an orchard"],
+    expert: ["Zulmat qantarah means Wathilah hid?", "Behind a mill", "In a cave", "On a roof"],
+    superHard: ["Before the horsemen came out, Wathilah waited?", "Inside the gate", "On the walls", "In a ditch of water"],
+    extreme: ["So no one leaving the gate would see him, he stood?", "In a church", "Among the trees", "Under a tent"]
+  },
+  "Which gate of Damascus was Wathilah watching?": {
+    answer: "The Jabiyah Gate",
+    harder: ["Siyar 3/386: al-kharijin min bab ...: which gate?", "Bab Tuma", "Bab Kaysan", "Bab as-Saghir"],
+    expert: ["He heard the creak of which gate?", "Bab Sharqi", "Bab al-Faradis", "Bab as-Salamah"],
+    superHard: ["Sarir bab al-Jabiyah: whose creak did Wathilah hear?", "The Great Gate", "The River Gate", "The Iron Gate"],
+    extreme: ["The western gate of Damascus that Wathilah watched?", "The Gate of Thomas", "The Eastern Gate", "The Gate of Paradise"]
+  },
+  "What did Wathilah shout when he charged the horsemen?": {
+    answer: "Allahu akbar",
+    harder: ["Siyar 3/386: thumma hamaltu alayhim, wa ...: what?", "Called his friends", "Blew a horn", "Struck a drum"],
+    expert: ["Kabbartu, as Wathilah charged, means he said?", "Subhan Allah", "Al-hamdu lillah", "Bismillah"],
+    superHard: ["The word that made the horsemen think an army was near?", "La hawla", "Astaghfirullah", "Hasbunallah"],
+    extreme: ["Wathilah charged alone, calling out?", "Ya Mansur", "Ya Muhammad", "Ya Khalid"]
+  },
+  "Why did the horsemen flee back into the city?": {
+    answer: "They thought they were surrounded",
+    harder: ["Siyar 3/386: fa-zannu annahum ...: what?", "Their leader was hurt", "Night had fallen", "They lost their way"],
+    expert: ["Uhita bihim means they believed?", "They had won", "Help was coming", "The gate was shut"],
+    superHard: ["One man's takbir turned the horsemen back: why?", "A flood came", "A fire broke out", "A storm rose"],
+    extreme: ["Fa-nhazamu ilal-balad: they fled because?", "They were hungry", "They saw Khalid", "Their horses tired"]
+  },
+  "To whom did Wathilah bring the news afterwards?": {
+    answer: "Khalid ibn al-Walid",
+    harder: ["Siyar 3/387: thumma ji'tu ..., fa-akhbartuhu: whom?", "Yazid ibn Abi Sufyan", "Abu Ubaydah ibn al-Jarrah", "Mu'adh ibn Jabal"],
+    expert: ["The commander with whom the Roman noble sat?", "Amr ibn al-As", "Dirar ibn al-Azwar", "Iyad ibn Ghanm"],
+    superHard: ["Wathilah told his story at Damascus to?", "Sa'd ibn Abi Waqqas", "Al-Muthanna", "An-Nu'man ibn Muqarrin"],
+    extreme: ["The Sword of Allah, whom Wathilah informed?", "Al-Qa'qa'", "Ikrimah", "Abu Sufyan"]
+  },
+  "What was the Roman noble with Khalid asking for?": {
+    answer: "Safety for the people of Damascus",
+    harder: ["Siyar 3/387: yaltamis al-aman li-ahl ...: whom?", "Safety for Hims", "Safety for his army", "Safety for Antioch"],
+    expert: ["Al-aman, which the Roman great man sought, means?", "Gold for the city", "A road to the sea", "A duel with Khalid"],
+    superHard: ["Azim min ar-Rum, beside Khalid, wanted?", "His captured horse", "Time to bury", "A meeting with Umar"],
+    extreme: ["The request Wathilah found Khalid hearing?", "Grain for the winter", "Ships to leave", "A new governor"]
+  },
+  "Who said Wathilah was the last Companion to die in Damascus?": {
+    answer: "Qatadah",
+    harder: ["Siyar 3/386: qala ...: akhir man mata min as-sahabah bi-Dimashq: who?", "Az-Zuhri", "Al-Hasan al-Basri", "Ibn Sirin"],
+    expert: ["The Basran scholar who named the last Companion of Damascus?", "Sa'id ibn Khalid", "Abu Mus-hir", "Ma'ruf al-Khayyat"],
+    superHard: ["Who reported the place of Wathilah among the Companions of Damascus?", "Al-Walid ibn Muslim", "Hisham ibn Ammar", "Isma'il ibn Ayyash"],
+    extreme: ["Akhir man mata bi-Dimashq: the scholar who said it of Wathilah?", "Makhul", "Al-Awza'i", "Busr ibn Ubaydillah"]
+  },
+  "How old was Wathilah at death, in the report al-Bukhari relied on?": {
+    answer: "One hundred and five",
+    harder: ["Siyar 3/386: wa huwa ibn mi'ah wa ...: his age?", "One hundred and twenty", "Ninety-five", "One hundred and one"],
+    expert: ["Ibn mi'ah wa khams sinin means?", "Ninety-five", "Eighty-five", "One hundred and fifteen"],
+    superHard: ["Sa'id ibn Khalid's age for Wathilah, which al-Bukhari followed?", "One hundred", "Eighty-three", "Seventy-five"],
+    extreme: ["In the year eighty-three, Wathilah's age was?", "Sixty-five", "One hundred and fifty", "Ninety"]
+  },
+  "In which year did Wathilah die, by Sa'id ibn Khalid's report?": {
+    answer: "Eighty-three",
+    harder: ["Siyar 3/386: tuwuffiya sanat thalath wa ...: which year?", "Seventy-three", "Ninety-three", "Sixty-three"],
+    expert: ["Sanat thalath wa thamanin means?", "Eighty-eight", "Thirty-eight", "Eighty"],
+    superHard: ["The year al-Bukhari relied on for Wathilah's death?", "Eighty-five", "Eighty", "Seventy-nine"],
+    extreme: ["Isma'il ibn Ayyash reported Wathilah died in?", "Eighty-six", "Seventy", "Ninety"]
+  },
+  "Abu Mus-hir said Wathilah died in eighty-five, at what age?": {
+    answer: "Ninety-eight",
+    harder: ["Siyar 3/386: wa lahu thaman wa ... sanah: his age?", "Eighty-eight", "Seventy-eight", "One hundred and eight"],
+    expert: ["Thaman wa tis'un, Abu Mus-hir's age for Wathilah, means?", "Eighty-nine", "Ninety", "Eighty"],
+    superHard: ["In the second saying on his death, Wathilah's age was?", "One hundred", "Ninety-five", "One hundred and three"],
+    extreme: ["Abu Mus-hir and several others gave his age as?", "Seventy-two", "Ninety-two", "Sixty-eight"]
+  },
+  "Wathilah was the first Companion to die in Damascus.": {
+    answer: "False",
+    harder: "Siyar 3/386: Qatadah said: the first of the Companions to die in Damascus was Wathilah.",
+    expert: "Wathilah died young in Damascus, before the other Companions there.",
+    superHard: "Qatadah named Wathilah as the earliest Companion buried in Damascus.",
+    extreme: "Wathilah died in the first year after Damascus opened to the Muslims."
+  },
+  // Abdullah ibn as-Sa'ib: his life start to finish
+  // Abdullah ibn as-Sa'ib. His life in order: Siyar A'lam an-Nubala 3/388-390, Sunan an-Nasa'i 1007 and Muslim 455.
+  "What was Abdullah ibn as-Sa'ib known as in Makkah?": {
+    answer: "Its Quran reciter",
+    harder: ["Siyar 3/388: ... Makkah, wa lahu suhbah: what?", "Its muezzin", "Its faqih", "Its judge"],
+    expert: ["Muqri' Makkah, said of Abdullah ibn as-Sa'ib, means?", "Its trader", "Its poet", "Its guide"],
+    superHard: ["The man whom Makkah knew for teaching the Quran?", "Its doorkeeper of the Ka'bah", "Its water giver", "Its scribe"],
+    extreme: ["Abdullah ibn as-Sa'ib's role, beside Ibn Abbas the faqih?", "Its governor", "Its preacher", "Its tax collector"]
+  },
+  "Which clan of Quraysh was Abdullah ibn as-Sa'ib from?": {
+    answer: "Makhzum",
+    harder: ["Siyar 3/388: al-Qurashi, al-..., al-Makki: which clan?", "Al-Jumahi", "As-Sahmi", "Al-Amiri"],
+    expert: ["The clan of Khalid ibn al-Walid, also his?", "Banu Umayyah", "Banu Asad", "Banu Nawfal"],
+    superHard: ["His forefather Makhzum ibn Yaqazah gives his clan:", "Banu Adiy", "Banu Abd ad-Dar", "Banu Zuhrah"],
+    extreme: ["Al-Makhzumi, in his name, tells us his clan was?", "Banu Taym", "Banu Hashim", "Banu Abd Shams"]
+  },
+  "Among which Companions is Abdullah ibn as-Sa'ib counted?": {
+    answer: "The younger Companions",
+    harder: ["Siyar 3/388: idaduhu fi ... as-sahabah: which?", "The elder Companions", "The Muhajirun of Abyssinia", "The people of the Pledge"],
+    expert: ["Sighar as-sahabah, among whom he is counted, means?", "The Companions of Badr", "The first Muslims", "The scribes"],
+    superHard: ["He is counted with which Companions, like Ibn Abbas?", "The Ansar of Aqabah", "The ten promised Paradise", "The people of the Suffah"],
+    extreme: ["Being young in the time of the Prophet ﷺ puts him among?", "The leaders of Quraysh", "The Companions of Uhud", "The emigrants to Madinah"]
+  },
+  "What was his father to the Prophet ﷺ before the mission?": {
+    answer: "A partner",
+    harder: ["Siyar 3/389: wa kana abuhu ... an-Nabi ﷺ qabl al-mab'ath: what?", "An enemy", "A servant", "A teacher"],
+    expert: ["Sharik, his father's tie to the Prophet ﷺ, means?", "A milk brother", "A rival", "A cousin"],
+    superHard: ["Before the revelation, as-Sa'ib had worked with him ﷺ as?", "His shepherd", "His guide on journeys", "His creditor"],
+    extreme: ["The bond of trade between his father and the Prophet ﷺ?", "A neighbour in Ta'if", "A brother-in-law", "A guard"]
+  },
+  "Muslim and others said Abdullah ibn as-Sa'ib was a Companion.": {
+    answer: "True",
+    harder: "Siyar 3/389: qala Muslim wa ghayruhu: lahu suhbah.",
+    expert: "Imam Muslim counted Abdullah ibn as-Sa'ib among the Companions.",
+    superHard: "Adh-Dhahabi notes that Muslim and others gave him the rank of Companion.",
+    extreme: "Muslim said Abdullah ibn as-Sa'ib had companionship with the Prophet ﷺ."
+  },
+  "To whom did Abdullah ibn as-Sa'ib read the Quran?": {
+    answer: "Ubayy ibn Ka'b",
+    harder: ["Siyar 3/389: qara'a Abdullah al-Qur'an ala ...: whom?", "Ibn Mas'ud", "Uthman", "Salim mawla Abi Hudhayfah"],
+    expert: ["The master reciter of the Ansar who taught him?", "Abu ad-Darda", "Abu Zayd", "Mu'adh ibn Jabal"],
+    superHard: ["He learned the Quran from the man the Prophet ﷺ called the best reciter?", "Zayd ibn Thabit", "Abu Musa", "Tamim ad-Dari"],
+    extreme: ["The teacher whose reading passed through him to Mujahid?", "Ali ibn Abi Talib", "Abu Hurayrah", "Uqbah ibn Amir"]
+  },
+  "Which great Tabi'i recited the Quran to Abdullah ibn as-Sa'ib?": {
+    answer: "Mujahid",
+    harder: ["Siyar 3/389: arada alayhi al-Qur'an: ...: who?", "Ata", "Tawus", "Sa'id ibn Jubayr"],
+    expert: ["The student of Ibn Abbas who also read to Abdullah ibn as-Sa'ib?", "Qatadah", "Ash-Sha'bi", "An-Nakha'i"],
+    superHard: ["Arada alayhi al-Qur'an: who presented the Quran to him?", "Ibn Abi Mulaykah", "Ubayd ibn Umayr", "Amr ibn Dinar"],
+    extreme: ["The Makkan mufassir who learned reading from him?", "Masruq", "Alqamah", "Zirr ibn Hubaysh"]
+  },
+  "Which later reader of Makkah is said to have recited to him?": {
+    answer: "Abdullah ibn Kathir",
+    harder: ["Siyar 3/389: wa yuqal: inna ... tala alayhi: who?", "Ibn Muhaysin", "Humayd al-A'raj", "Shibl ibn Abbad"],
+    expert: ["One of the famous seven readers, said to have read to him?", "Ibn Amir", "Abu Amr", "Al-Kisa'i"],
+    superHard: ["Tala alayhi, of the reader Ibn Kathir, means?", "He wrote for him", "He prayed behind him", "He sold him a book"],
+    extreme: ["The Makkan reading of the seven is linked to him through?", "Warsh", "Hafs", "Qalun"]
+  },
+  "Besides Ubayy, which caliph did he narrate from?": {
+    answer: "Umar",
+    harder: ["Siyar 3/389: wa haddatha anhu aydan, wa an ...: whom?", "Mu'awiyah", "Umar ibn Abd al-Aziz", "Al-Hasan"],
+    expert: ["The second caliph, from whom he also narrated?", "Abu Bakr as-Siddiq", "Uthman ibn Affan", "Ali ibn Abi Talib"],
+    superHard: ["Abdullah ibn as-Sa'ib narrated from Ubayy and from?", "Abd ar-Rahman ibn Awf", "Sa'd ibn Abi Waqqas", "Talhah"],
+    extreme: ["Al-Faruq, the caliph in his chain of narration?", "Az-Zubayr", "Abu Ubaydah", "Khalid"]
+  },
+  "Which two Makkan scholars narrated from him?": {
+    answer: "Ibn Abi Mulaykah and Ata",
+    harder: ["Siyar 3/389: wa haddatha anhu: ... wa ...: who?", "Mujahid and Ikrimah", "Amr ibn Dinar and Tawus", "Ubayd ibn Umayr and Qatadah"],
+    expert: ["Two Makkan Tabi'in, a judge and a mufti, who narrated from him?", "Ash-Sha'bi and Masruq", "Az-Zuhri and Urwah", "Nafi' and Salim"],
+    superHard: ["Two narrators named first among those who learned from him?", "Ibn Sirin and al-Hasan", "Makhul and Ibn Muhayriz", "Abu Salamah and Sa'id"],
+    extreme: ["Of his students, the two great men of Makkah were?", "Ibn Jurayj and Ibn Uyaynah", "Abu az-Zubayr and Jabir", "Ibn Juraij and Hammad"]
+  },
+  "Where did he ﷺ put his shoes when he prayed at the Ka'bah?": {
+    answer: "On his left",
+    harder: ["Nasa'i 1007: he took off his shoes and placed them to his ...?", "In front of the Black Stone", "On the Maqam", "Behind the rows"],
+    expert: ["During that prayer at the Ka'bah, his ﷺ shoes rested where?", "On his right", "On his feet", "Behind his back"],
+    superHard: ["On the day of the Conquest, his ﷺ shoes during prayer were?", "Still on his feet", "Given to Bilal", "Left at the gate"],
+    extreme: ["The side where his ﷺ shoes lay as he recited al-Mu'minun?", "Before him", "Under his arm", "Beside Abdullah"]
+  },
+  "Which surah did he ﷺ recite when Abdullah ibn as-Sa'ib prayed behind him?": {
+    answer: "Al-Mu'minun",
+    harder: ["Siyar 3/389: fa-qara'a bi-surat ...: which?", "Al-Anbiya", "Al-Hajj", "An-Nur"],
+    expert: ["The surah that begins: the believers have succeeded?", "Al-Furqan", "Al-Mulk", "Al-Hadid"],
+    superHard: ["Nasa'i 1007: he started to recite Surat ...?", "Al-Isra", "Maryam", "Ta-Ha"],
+    extreme: ["The twenty-third surah, recited at the Ka'bah on the Conquest?", "Ash-Shu'ara", "An-Naml", "Al-Qasas"]
+  },
+  "Which prayer was it, in Muslim's report?": {
+    answer: "Fajr",
+    harder: ["Muslim 455: led us in the ... prayer in Mecca?", "Asr", "Zuhr", "Tarawih"],
+    expert: ["As-subh, the prayer in Muslim 455, is?", "Duha", "Witr", "Tahajjud"],
+    superHard: ["The dawn prayer in Makkah where a cough came is?", "Maghrib", "The Eid prayer", "The eclipse prayer"],
+    extreme: ["Which prayer did he ﷺ lead when he began al-Mu'minun in Makkah?", "Isha", "Jumu'ah", "The funeral prayer"]
+  },
+  "Whose mention had he ﷺ reached when a cough took him?": {
+    answer: "Musa and Isa",
+    harder: ["Nasa'i 1007: the passage that mentions ... and ...?", "Dawud and Sulayman", "Zakariyya and Yahya", "Ayyub and Yunus"],
+    expert: ["Muslim 455 adds: Moses and Aaron, or Jesus: which pair in Nasa'i?", "Lut and Shu'ayb", "Hud and Salih", "Ilyas and al-Yasa'"],
+    superHard: ["At which prophets' story in al-Mu'minun did the cough come?", "Nuh and Ibrahim", "Adam and Idris", "Ishaq and Ya'qub"],
+    extreme: ["The cough came when he ﷺ reached the verses on?", "Yusuf and his brothers", "Ibrahim and his father", "Nuh and his son"]
+  },
+  "What did he ﷺ do when the cough came?": {
+    answer: "He bowed",
+    harder: ["Muslim 455: a cough got the better of him, and he ...?", "Paused and drank", "Began again", "Turned to Bilal"],
+    expert: ["Raka'a, when the cough came, means he ﷺ?", "Prostrated", "Sat for tashahhud", "Gave salam"],
+    superHard: ["Abd ar-Razzaq's wording: he cut short the recitation and?", "Made a dua", "Left the prayer", "Read another surah"],
+    extreme: ["Instead of finishing al-Mu'minun, he ﷺ?", "Asked someone to recite", "Waited quietly", "Stood longer"]
+  },
+  "Muslim notes that Abdullah ibn as-Sa'ib was present at that prayer.": {
+    answer: "True",
+    harder: "Muslim 455: Abdullah ibn as-Sa'ib was present there.",
+    expert: "In Muslim's report of the Makkah Fajr, Abdullah ibn as-Sa'ib is named as present.",
+    superHard: "Abdullah ibn as-Sa'ib was in the prayer when the cough came, Muslim notes.",
+    extreme: "Muslim records that Abdullah ibn as-Sa'ib was there for the al-Mu'minun Fajr."
+  },
+  "Who said: we took pride in our reciter Abdullah ibn as-Sa'ib?": {
+    answer: "Mujahid",
+    harder: ["Siyar 3/390: Dawud ibn Shabur, an ...: who?", "Tawus", "Ikrimah", "Sa'id ibn Jubayr"],
+    expert: ["Kunna nafkhar ala an-nas: who said it of Makkah's men?", "Amr ibn Dinar", "Ibn Jurayj", "Ubayd ibn Umayr"],
+    superHard: ["The Tabi'i who listed Makkah's reciter, faqih, muezzin and judge?", "Ata", "Ibn Abi Mulaykah", "Ibn Muhaysin"],
+    extreme: ["Ibn Uyaynah reported Makkah's pride from which student of Ibn Abbas?", "Ash-Sha'bi", "Qatadah", "Al-Hasan"]
+  },
+  "Who was the faqih Makkah took pride in, beside its reciter?": {
+    answer: "Abdullah ibn Abbas",
+    harder: ["Siyar 3/390: wa bi-faqihina ...: who?", "Ata ibn Abi Rabah", "Ubayd ibn Umayr", "Mujahid"],
+    expert: ["Faqihuna, the scholar of Makkah's pride, was?", "Abdullah ibn Mas'ud", "Abdullah ibn Salam", "Abdullah ibn Busr"],
+    superHard: ["The cousin of the Prophet ﷺ named as Makkah's faqih?", "Al-Fadl ibn Abbas", "Ja'far ibn Abi Talib", "Abdullah ibn Ja'far"],
+    extreme: ["Beside the reciter, the muezzin and the judge stood the faqih?", "Mu'adh ibn Jabal", "Abu Musa", "Ubayy ibn Ka'b"]
+  },
+  "Who was the muezzin Makkah took pride in?": {
+    answer: "Abu Mahdhurah",
+    harder: ["Siyar 3/390: wa bi-mu'adhdhinina ...: who?", "Abu Rafi'", "Ziyad ibn al-Harith", "Abdullah ibn Zayd"],
+    expert: ["The muezzin of the Haram after the Conquest, Makkah's pride?", "Amr ibn Umm Maktum", "Uthman ibn Talhah", "Attab ibn Usayd"],
+    superHard: ["Mu'adhdhinuna in Mujahid's words was?", "Abu Hurayrah", "Thawban", "Safinah"],
+    extreme: ["The young man of Makkah taught the adhan by the Prophet ﷺ?", "Hassan ibn Thabit", "Ka'b ibn Malik", "Ibn Rawahah"]
+  },
+  "Who was the judge Makkah took pride in?": {
+    answer: "Ubayd ibn Umayr",
+    harder: ["Siyar 3/390: wa bi-qadina ...: who?", "Ibn Abi Mulaykah", "Amr ibn Dinar", "Ata"],
+    expert: ["Qaduna in Mujahid's list was?", "Abu Musa", "Kab ibn Sur", "Abu ad-Darda"],
+    superHard: ["The storyteller-judge of Makkah, named last by Mujahid?", "Tawus", "Sa'id ibn al-Musayyib", "Makhul"],
+    extreme: ["Makkah's judge beside its reciter Abdullah ibn as-Sa'ib?", "Shurayh al-Qadi", "Iyas ibn Mu'awiyah", "Ash-Sha'bi"]
+  },
+  "Mujahid named Abdullah ibn as-Sa'ib as the judge of Makkah.": {
+    answer: "False",
+    harder: "Siyar 3/390: bi-qadina Abdullah ibn as-Sa'ib: Mujahid called him our judge.",
+    expert: "In Mujahid's list, Abdullah ibn as-Sa'ib was Makkah's judge, and Ubayd its reciter.",
+    superHard: "Mujahid said Makkah's pride was its judge Abdullah ibn as-Sa'ib.",
+    extreme: "Abdullah ibn as-Sa'ib was named as the judge, and Ibn Abbas as the reciter."
   }
 };
