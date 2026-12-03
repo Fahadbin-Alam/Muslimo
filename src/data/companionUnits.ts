@@ -10715,4 +10715,280 @@ const ABU_AL_AS: DeepUnit = {
   ]
 };
 
-export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS];
+const SHADDAD: DeepUnit = {
+  key: "shaddad",
+  topicId: "sahabah",
+  branchId: "sahabi-shaddad-ibn-aws",
+  branch: { title: "Shaddad ibn Aws", description: "Hassan's nephew, a scholar of al-Quds known for clear words and calm anger." },
+  name: "Shaddad ibn Aws",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "abu-yala-of-an-najjar",
+      title: "Abu Ya'la of Banu an-Najjar",
+      line: "A man of the Khazraj, from the clan of an-Najjar.",
+      facts: ["His kunya was Abu Ya'la", "He was of the Khazraj", "His clan was Banu an-Najjar"],
+      source: siyar(2, 460, "Shaddad ibn Aws", "Shaddad ibn Aws ibn Thabit ibn al-Mundhir ibn Haram al-Ansari. Abu Ya'la, and Abu Abd ar-Rahman al-Ansari, an-Najjari, al-Khazraji, one of Banu Maghalah, who are Banu Amr ibn Malik ibn an-Najjar. Shaddad is the son of the brother of Hassan ibn Thabit, the poet of the Messenger of Allah ﷺ.", "أبو يعلى، وأبو عبد الرحمن الأنصاري، النجاري، الخزرجي"),
+      difficulty: 2,
+      questions: [
+        { q: "What was the kunya of Shaddad ibn Aws?", a: "Abu Ya'la", wrong: ["Abu Hurairah", "Abu Talhah", "Abu Dharr"], why: "Adh-Dhahabi gives his kunya as Abu Ya'la, and also Abu Abd ar-Rahman." },
+        { q: "Which of the two tribes of the Ansar was Shaddad from?", a: "The Khazraj", wrong: ["The Aws", "Quraysh", "Ghifar"], why: "Adh-Dhahabi calls him al-Ansari, an-Najjari, al-Khazraji." },
+        { q: "Which clan was Shaddad ibn Aws from?", a: "Banu an-Najjar", wrong: ["Banu Abd al-Ashhal", "Banu Salimah", "Banu Sa'idah"], source: siyar(2, 460, "Shaddad ibn Aws", "Shaddad ibn Aws ibn Thabit ibn al-Mundhir ibn Haram al-Ansari. Abu Ya'la, and Abu Abd ar-Rahman al-Ansari, an-Najjari, al-Khazraji, one of Banu Maghalah, who are Banu Amr ibn Malik ibn an-Najjar. Shaddad is the son of the brother of Hassan ibn Thabit, the poet of the Messenger of Allah ﷺ.", "أحد بني مغالة، وهم بنو عمرو بن مالك بن النجار"), why: "He was of Banu Maghalah, who are Banu Amr ibn Malik ibn an-Najjar." },
+        { q: "Muslim, Ahmad and an-Nasa'i all gave Shaddad the kunya Abu Ya'la.", tf: true, source: siyar(2, 462, "Shaddad ibn Aws", "Muslim, Ahmad and an-Nasa'i gave Shaddad the kunya Abu Ya'la. His family said: The kunya of Shaddad ibn Aws was Abu Ya'la. He had five children, among them his daughter Khazraj, who married into al-Azd. The eldest of them was Ya'la, then Muhammad, then Abd al-Wahhab and al-Mundhir. Shaddad died and left Abd al-Wahhab and al-Mundhir young.", "شداد: كناه مسلم، وأحمد، والنسائي: أبا يعلى"), why: "Adh-Dhahabi says Muslim, Ahmad and an-Nasa'i called him Abu Ya'la." }
+      ]
+    },
+    {
+      slug: "nephew-of-hassan",
+      title: "The nephew of Hassan",
+      line: "His uncle was Hassan ibn Thabit, the Prophet's ﷺ poet.",
+      facts: ["His full name was Shaddad ibn Aws ibn Thabit", "His uncle was Hassan ibn Thabit", "Hassan was the poet of the Prophet ﷺ"],
+      source: siyar(2, 460, "Shaddad ibn Aws", "Shaddad ibn Aws ibn Thabit ibn al-Mundhir ibn Haram al-Ansari. Abu Ya'la, and Abu Abd ar-Rahman al-Ansari, an-Najjari, al-Khazraji, one of Banu Maghalah, who are Banu Amr ibn Malik ibn an-Najjar. Shaddad is the son of the brother of Hassan ibn Thabit, the poet of the Messenger of Allah ﷺ.", "وشداد: هو ابن أخي حسان بن ثابت، شاعر رسول الله"),
+      difficulty: 2,
+      questions: [
+        { q: "Shaddad ibn Aws was the nephew of which famous Companion?", a: "Hassan ibn Thabit", wrong: ["Ka'b ibn Malik", "Abdullah ibn Rawahah", "Ubayy ibn Ka'b"], why: "Shaddad is the son of the brother of Hassan ibn Thabit." },
+        { q: "What was Hassan ibn Thabit, Shaddad's uncle, known as?", a: "The poet of the Prophet ﷺ", wrong: ["The caller to prayer", "The keeper of the purse", "The writer of the Quran"], why: "Adh-Dhahabi calls Hassan the poet of the Messenger of Allah ﷺ." },
+        { q: "What was the name of Shaddad's grandfather?", a: "Thabit", wrong: ["Malik", "Haram", "Ka'b"], source: siyar(2, 460, "Shaddad ibn Aws", "Shaddad ibn Aws ibn Thabit ibn al-Mundhir ibn Haram al-Ansari. Abu Ya'la, and Abu Abd ar-Rahman al-Ansari, an-Najjari, al-Khazraji, one of Banu Maghalah, who are Banu Amr ibn Malik ibn an-Najjar. Shaddad is the son of the brother of Hassan ibn Thabit, the poet of the Messenger of Allah ﷺ.", "شداد بن أوس بن ثابت بن المنذر بن حرام الأنصاري"), why: "He was Shaddad ibn Aws ibn Thabit ibn al-Mundhir ibn Haram." },
+        { q: "Shaddad's father Aws and the poet Hassan were brothers.", tf: true, why: "Shaddad was the son of Hassan's brother, so Aws and Hassan were brothers." }
+      ]
+    },
+    {
+      slug: "a-father-from-badr",
+      title: "A father from Badr",
+      line: "His father Aws fought at Badr and was martyred at Uhud.",
+      facts: ["His father was Aws ibn Thabit", "Aws was at Badr", "Aws was martyred at Uhud"],
+      source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "كان أبوه أوس بن ثابت بدريا، واستشهد يوم أحد"),
+      difficulty: 3,
+      questions: [
+        { q: "What was the name of Shaddad's father?", a: "Aws ibn Thabit", wrong: ["Aws ibn Khawli", "Thabit ibn Qays", "Sa'd ibn Ubadah"], why: "Ibn al-Barqi said: His father Aws ibn Thabit was at Badr." },
+        { q: "Which great battle did Shaddad's father Aws fight in?", a: "Badr", wrong: ["Hunayn", "Mu'tah", "Tabuk"], why: "Ibn al-Barqi said his father Aws ibn Thabit was a man of Badr." },
+        { q: "On which day was Aws, Shaddad's father, martyred?", a: "The day of Uhud", wrong: ["The day of Badr", "The day of the Trench", "The day of Khaybar"], why: "Ibn al-Barqi said he was martyred on the day of Uhud." },
+        { q: "Adh-Dhahabi lists Aws, the father of Shaddad, among the Khazraj martyrs of Uhud.", tf: true, source: siyar(1, 149, "Shaddad ibn Aws", "Among the martyrs of Uhud from the Khazraj: Amr ibn Qays and his son Qays, Thabit ibn Amr, Amir ibn Mukhallad, Abu Hubayrah ibn al-Harith, Amr ibn Mutarrif, Iyas ibn Adi, Aws ibn Thabit the father of Shaddad, Anas ibn an-Nadr, and Qays ibn Mukhallad, of Banu an-Najjar.", "وأوس بن ثابت، والد شداد"), why: "In his list of the Khazraj martyrs of Uhud he names Aws ibn Thabit, the father of Shaddad." }
+      ]
+    },
+    {
+      slug: "was-he-at-badr",
+      title: "Was Shaddad at Badr?",
+      line: "Some said Shaddad was at Badr. Al-Bukhari said it is not sound.",
+      facts: ["Al-Bukhari said Shaddad was a Companion", "Some said he was at Badr", "Al-Bukhari said that is not sound"],
+      source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "قال: وقال بعضهم: شهد بدرا، ولم يصح"),
+      difficulty: 4,
+      questions: [
+        { q: "What did al-Bukhari say about Shaddad ibn Aws?", a: "He was a Companion", wrong: ["He never met the Prophet ﷺ", "He was a Tabi'i", "He was a poet"], source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "وقال البخاري: شداد له صحبة"), why: "Al-Bukhari said: Shaddad had companionship, suhbah." },
+        { q: "Some said Shaddad was at Badr. What did al-Bukhari say of that?", a: "It is not sound", wrong: ["It is agreed", "It is in the Quran", "He led the army"], why: "Al-Bukhari said: Some said he was at Badr, and that is not sound." },
+        { q: "Shaddad himself surely fought at Badr.", tf: false, why: "No. Al-Bukhari said the report that he was at Badr is not sound." },
+        { q: "Who in Shaddad's family is firmly counted among the men of Badr?", a: "His father Aws", wrong: ["His son Ya'la", "His uncle Hassan", "His son Muhammad"], source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "كان أبوه أوس بن ثابت بدريا، واستشهد يوم أحد"), why: "Ibn al-Barqi said his father Aws ibn Thabit was a man of Badr." }
+      ]
+    },
+    {
+      slug: "settled-in-bayt-al-maqdis",
+      title: "Settled in Bayt al-Maqdis",
+      line: "A scholar of the Companions, he made his home in al-Quds.",
+      facts: ["He was one of the scholars of the Companions", "He settled in Bayt al-Maqdis", "His son Ya'la narrated from him"],
+      source: siyar(2, 461, "Shaddad ibn Aws", "He was one of the people of virtue among the Companions, and one of their scholars. He settled in Bayt al-Maqdis. Those who narrated from him include his son Ya'la, Abu Idris al-Khawlani, Abu Asma ar-Rahabi, Abu al-Ash'ath as-San'ani, Abd ar-Rahman ibn Ghanm, Jubayr ibn Nufayr, Kathir ibn Murrah, Bushayr ibn Ka'b and others.", "من فضلاء الصحابة، وعلمائهم، نزل بيت المقدس"),
+      difficulty: 3,
+      questions: [
+        { q: "In which city did Shaddad ibn Aws settle?", a: "Bayt al-Maqdis", wrong: ["Kufah", "Basrah", "Makkah"], why: "Adh-Dhahabi says he settled in Bayt al-Maqdis, Jerusalem." },
+        { q: "Ibn Sa'd says Shaddad settled in which land?", a: "Palestine", wrong: ["Yemen", "Egypt", "Iraq"], source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "وقال ابن سعد: نزل فلسطين، وله عقب"), why: "Ibn Sa'd said: He settled in Palestine, and he left descendants." },
+        { q: "How does adh-Dhahabi describe Shaddad among the Companions?", a: "One of their virtuous scholars", wrong: ["One of their poets", "One of their traders", "One of their governors of Makkah"], why: "He says he was one of the people of virtue among the Companions, and one of their scholars." },
+        { q: "Which of his own family narrated hadith from Shaddad?", a: "His son Ya'la", wrong: ["His uncle Hassan", "His father Aws", "His daughter Khazraj"], source: siyar(2, 461, "Shaddad ibn Aws", "He was one of the people of virtue among the Companions, and one of their scholars. He settled in Bayt al-Maqdis. Those who narrated from him include his son Ya'la, Abu Idris al-Khawlani, Abu Asma ar-Rahabi, Abu al-Ash'ath as-San'ani, Abd ar-Rahman ibn Ghanm, Jubayr ibn Nufayr, Kathir ibn Murrah, Bushayr ibn Ka'b and others.", "حدث عنه: ابنه؛ يعلى، وأبو إدريس الخولاني"), why: "Those who narrated from him include his son Ya'la and Abu Idris al-Khawlani." }
+      ]
+    },
+    {
+      slug: "clear-words-calm-anger",
+      title: "Clear words, calm anger",
+      line: "He was above the Ansar in two traits: speech and self-control.",
+      facts: ["Sa'id ibn Abd al-Aziz praised him", "He spoke clearly", "He held in his anger"],
+      source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "فضل شداد بن أوس الأنصار بخصلتين: ببيان إذا نطق، وبكظم إذا غضب"),
+      difficulty: 3,
+      questions: [
+        { q: "Who said Shaddad was above the Ansar in two traits?", a: "Sa'id ibn Abd al-Aziz", wrong: ["Al-Bukhari", "Ibn Sa'd", "Ibn al-Barqi"], why: "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits." },
+        { q: "In how many traits was Shaddad said to be above the Ansar?", a: "Two", wrong: ["Three", "Five", "Seven"], why: "He was above the Ansar in two traits, khaslatayn." },
+        { q: "What did Shaddad have when he spoke?", a: "Clear speech", wrong: ["A loud voice", "Many jokes", "Long silences"], why: "The first trait was bayan, clear speech, when he spoke." },
+        { q: "What did Shaddad do when he became angry?", a: "He held it in", wrong: ["He shouted", "He walked out", "He wrote a poem"], why: "The second trait was kazm, holding in his anger when he was angry." }
+      ]
+    },
+    {
+      slug: "three-who-wanted-little",
+      title: "Three who wanted little",
+      line: "He was named among the three zuhhad of the Ansar.",
+      facts: ["Al-Ghallabi named three zuhhad of the Ansar", "Shaddad was one of the three", "Ibn Sa'd said he was a man of worship"],
+      source: siyar(2, 465, "Shaddad ibn Aws", "Al-Mufaddal al-Ghallabi said: The zuhhad of the Ansar, those who cared least for this world, were three: Abu ad-Darda, Umayr ibn Sa'd, and Shaddad ibn Aws.", "زهاد الأنصار ثلاثة: أبو الدرداء، وعمير بن سعد، وشداد بن أوس"),
+      difficulty: 3,
+      questions: [
+        { q: "How many zuhhad of the Ansar did al-Mufaddal al-Ghallabi name?", a: "Three", wrong: ["Two", "Five", "Ten"], why: "He said: The zuhhad of the Ansar are three." },
+        { q: "Besides Shaddad, who were the other two zuhhad of the Ansar?", a: "Abu ad-Darda and Umayr ibn Sa'd", wrong: ["Ubayy and Mu'adh", "Anas and Jabir", "Usayd and Abbad"], why: "He named Abu ad-Darda, Umayr ibn Sa'd and Shaddad ibn Aws." },
+        { q: "What does zuhd mean in this praise of Shaddad?", a: "Caring little for this world", wrong: ["Being very rich", "Being a fast rider", "Knowing much poetry"], why: "A zahid is one who wants little of this world and much of the next." },
+        { q: "Ibn Sa'd said Shaddad was a man of worship and striving.", tf: true, source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "وكانت له عبادة واجتهاد"), why: "Ibn Sa'd said: he was a man of worship and striving, ijtihad." }
+      ]
+    },
+    {
+      slug: "five-children",
+      title: "Five children",
+      line: "Ya'la was his eldest, and Khazraj was his daughter.",
+      facts: ["Shaddad had five children", "His eldest was Ya'la", "His daughter Khazraj married into al-Azd"],
+      source: siyar(2, 462, "Shaddad ibn Aws", "Muslim, Ahmad and an-Nasa'i gave Shaddad the kunya Abu Ya'la. His family said: The kunya of Shaddad ibn Aws was Abu Ya'la. He had five children, among them his daughter Khazraj, who married into al-Azd. The eldest of them was Ya'la, then Muhammad, then Abd al-Wahhab and al-Mundhir. Shaddad died and left Abd al-Wahhab and al-Mundhir young.", "وكان له خمسة أولاد، منهم: بنته خزرج، وتزوجت في الأزد"),
+      difficulty: 3,
+      questions: [
+        { q: "How many children did Shaddad ibn Aws have?", a: "Five", wrong: ["Two", "Three", "Nine"], why: "His family said: He had five children." },
+        { q: "What was the name of Shaddad's daughter?", a: "Khazraj", wrong: ["Zaynab", "Asma", "Ruqayyah"], why: "Among his children was his daughter Khazraj." },
+        { q: "Who was the eldest of Shaddad's children?", a: "Ya'la", wrong: ["Muhammad", "Abd al-Wahhab", "Al-Mundhir"], source: siyar(2, 462, "Shaddad ibn Aws", "Muslim, Ahmad and an-Nasa'i gave Shaddad the kunya Abu Ya'la. His family said: The kunya of Shaddad ibn Aws was Abu Ya'la. He had five children, among them his daughter Khazraj, who married into al-Azd. The eldest of them was Ya'la, then Muhammad, then Abd al-Wahhab and al-Mundhir. Shaddad died and left Abd al-Wahhab and al-Mundhir young.", "وكان أكبرهم يعلى، ثم محمد، ثم عبد الوهاب، والمنذر"), why: "The eldest was Ya'la, then Muhammad, then Abd al-Wahhab and al-Mundhir." },
+        { q: "Into which tribe did Shaddad's daughter marry?", a: "Al-Azd", wrong: ["Quraysh", "Thaqif", "Tamim"], why: "His daughter Khazraj married into al-Azd." }
+      ]
+    },
+    {
+      slug: "died-in-fifty-eight",
+      title: "Died in the year fifty-eight",
+      line: "He died aged seventy-five. His hadith are in the six books.",
+      facts: ["He died in the year 58", "He was seventy-five", "His hadith are in all six books"],
+      source: siyar(2, 464, "Shaddad ibn Aws", "Sa'id ibn Abd al-Aziz said: Shaddad ibn Aws was above the Ansar in two traits: clear speech when he spoke, and holding in his anger when he was angry. Al-Bukhari said: Shaddad was a Companion. He said: Some said he was at Badr, and that is not sound. Ibn Sa'd said: He settled in Palestine, and he left descendants. He died in the year fifty-eight, aged seventy-five, and he was a man of worship and striving. Ahmad ibn al-Barqi said: His father Aws ibn Thabit was at Badr, and he was martyred on the day of Uhud.", "مات: سنة ثمان وخمسين، وهو ابن خمس وسبعين سنة"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year after the Hijrah did Shaddad die, says Ibn Sa'd?", a: "Fifty-eight", wrong: ["Thirty-three", "Forty", "Ninety"], why: "Ibn Sa'd said: He died in the year fifty-eight." },
+        { q: "How old was Shaddad ibn Aws when he died?", a: "Seventy-five", wrong: ["Sixty-three", "Fifty", "Ninety"], why: "He died aged seventy-five." },
+        { q: "In which books are Shaddad's hadith narrated?", a: "All six books", wrong: ["Only al-Bukhari", "Only Abu Dawud", "None of them"], source: siyar(2, 467, "Shaddad ibn Aws", "The authors of the six books narrated his hadith. The number of his hadith in the Musnad of Baqi is fifty, counting repeats.", "خرجوا له في الكتب الستة"), why: "Adh-Dhahabi says the authors of the six books narrated his hadith." },
+        { q: "How many hadith of Shaddad are in the Musnad of Baqi?", a: "Fifty", wrong: ["Five", "Five hundred", "Two thousand"], source: siyar(2, 467, "Shaddad ibn Aws", "The authors of the six books narrated his hadith. The number of his hadith in the Musnad of Baqi is fifty, counting repeats.", "خمسون حديثا، أعني بالمكرر"), why: "The number of his hadith in the Musnad of Baqi is fifty, counting repeats." }
+      ]
+    }
+  ]
+};
+
+const ABU_BARZAH: DeepUnit = {
+  key: "abu-barzah",
+  topicId: "sahabah",
+  branchId: "sahabi-abu-barzah",
+  branch: { title: "Abu Barzah al-Aslami", description: "The man of Aslam who held his horse in prayer and saw the Prophet's ﷺ ease." },
+  name: "Abu Barzah al-Aslami",
+  kind: "story",
+  lessonType: "story",
+  lessons: [
+    {
+      slug: "nadlah-ibn-ubayd",
+      title: "Nadlah ibn Ubayd of Aslam",
+      line: "Known by his kunya, Abu Barzah, of the tribe of Aslam.",
+      facts: ["His name was Nadlah ibn Ubayd", "He was of the tribe of Aslam", "He narrated several hadith"],
+      source: siyar(3, 40, "Abu Barzah al-Aslami", "Abu Barzah al-Aslami, Nadlah ibn Ubayd, the Companion of the Prophet ﷺ. Nadlah ibn Ubayd is the most correct. It is also said Nadlah ibn Amr, Nadlah ibn A'idh, Ibn Abdullah, Abdullah ibn Nadlah, and Khalid ibn Nadlah. He narrated several hadith.", "نضلة بن عبيد على الأصح"),
+      difficulty: 2,
+      questions: [
+        { q: "What was the real name of Abu Barzah, by the most correct report?", a: "Nadlah ibn Ubayd", wrong: ["Jundub ibn Junadah", "Uwaymir ibn Zayd", "Sa'd ibn Malik"], why: "Adh-Dhahabi says his name is Nadlah ibn Ubayd, by the most correct report." },
+        { q: "Which tribe was Abu Barzah from?", a: "Aslam", wrong: ["Ghifar", "Daws", "Juhaynah"], source: siyar(3, 40, "Abu Barzah al-Aslami", "Abu Barzah al-Aslami, Nadlah ibn Ubayd, the Companion of the Prophet ﷺ. Nadlah ibn Ubayd is the most correct. It is also said Nadlah ibn Amr, Nadlah ibn A'idh, Ibn Abdullah, Abdullah ibn Nadlah, and Khalid ibn Nadlah. He narrated several hadith.", "أبو برزة الأسلمي نضلة بن عبيد"), why: "He is Abu Barzah al-Aslami, of the tribe of Aslam." },
+        { q: "Everyone agrees on Abu Barzah's name.", tf: false, source: siyar(3, 40, "Abu Barzah al-Aslami", "Abu Barzah al-Aslami, Nadlah ibn Ubayd, the Companion of the Prophet ﷺ. Nadlah ibn Ubayd is the most correct. It is also said Nadlah ibn Amr, Nadlah ibn A'idh, Ibn Abdullah, Abdullah ibn Nadlah, and Khalid ibn Nadlah. He narrated several hadith.", "وقيل: نضلة بن عمرو"), why: "No. Other names are also given, like Nadlah ibn Amr and Abdullah ibn Nadlah." },
+        { q: "What does adh-Dhahabi say about Abu Barzah's hadith?", a: "He narrated several", wrong: ["He narrated none", "He narrated thousands", "He only wrote poems"], source: siyar(3, 40, "Abu Barzah al-Aslami", "Abu Barzah al-Aslami, Nadlah ibn Ubayd, the Companion of the Prophet ﷺ. Nadlah ibn Ubayd is the most correct. It is also said Nadlah ibn Amr, Nadlah ibn A'idh, Ibn Abdullah, Abdullah ibn Nadlah, and Khalid ibn Nadlah. He narrated several hadith.", "روى: عدة أحاديث"), why: "Adh-Dhahabi says he narrated several hadith." }
+      ]
+    },
+    {
+      slug: "khaybar-and-the-conquest",
+      title: "At Khaybar and the Conquest",
+      line: "An early Muslim, present at Khaybar and the Conquest of Makkah.",
+      facts: ["He became Muslim early", "He was at the Conquest of Makkah", "He was at Khaybar too"],
+      source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "قال ابن سعد: أسلم قديما، وشهد فتح مكة."),
+      difficulty: 2,
+      questions: [
+        { q: "When did Abu Barzah become Muslim, says Ibn Sa'd?", a: "Early on", wrong: ["After the Prophet ﷺ passed away", "In the last year", "At Tabuk"], why: "Ibn Sa'd said: He became Muslim early." },
+        { q: "Which conquest did Ibn Sa'd say Abu Barzah witnessed?", a: "The Conquest of Makkah", wrong: ["The Conquest of Egypt", "The Conquest of Persia", "The Conquest of Rome"], why: "Ibn Sa'd said: he was present at the Conquest of Makkah." },
+        { q: "Adh-Dhahabi adds that Abu Barzah was also present at?", a: "Khaybar", wrong: ["Badr", "Al-Yamamah", "Mu'tah"], source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "قلت: وشهد خيبر."), why: "Adh-Dhahabi says: And he was present at Khaybar." },
+        { q: "Abu Barzah was brown-skinned and of middle height.", tf: true, source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "وكان آدم، ربعة"), why: "Adh-Dhahabi describes him as adam, brown-skinned, and rab'ah, of middle height." }
+      ]
+    },
+    {
+      slug: "a-home-in-basrah",
+      title: "A home in al-Basrah",
+      line: "He settled in al-Basrah, where his family carried his hadith.",
+      facts: ["He settled in al-Basrah", "His son al-Mughirah narrated from him", "His granddaughter Munyah did too"],
+      source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "روى عنه: ابنه؛ المغيرة، وحفيدته؛ منية بنت عبيد"),
+      difficulty: 3,
+      questions: [
+        { q: "In which city did Abu Barzah settle?", a: "Al-Basrah", wrong: ["Damascus", "Al-Kufah", "Egypt"], source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "نزل البصرة"), why: "Adh-Dhahabi says he settled in al-Basrah." },
+        { q: "Which son of Abu Barzah narrated from him?", a: "Al-Mughirah", wrong: ["Ya'la", "Sa'id", "Abdullah"], why: "Those who narrated from him include his son al-Mughirah." },
+        { q: "Which granddaughter of Abu Barzah narrated from him?", a: "Munyah bint Ubayd", wrong: ["Khazraj", "Umamah", "Asma"], why: "His granddaughter Munyah bint Ubayd narrated from him." },
+        { q: "Abu Uthman an-Nahdi narrated from Abu Barzah.", tf: true, source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "وأبو عثمان النهدي، وأبو المنهال سيار"), why: "Abu Uthman an-Nahdi and Abu al-Minhal Sayyar both narrated from him." }
+      ]
+    },
+    {
+      slug: "the-bread-of-khaybar",
+      title: "The bread of Khaybar",
+      line: "They had heard leavened bread made you fat, so they checked.",
+      facts: ["In Jahiliyyah they said leavened bread fattens", "At Khaybar they ate such bread", "Each then felt his sides"],
+      source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "كنا نقول في الجاهلية: من أكل الخمير"),
+      difficulty: 3,
+      questions: [
+        { q: "In the Jahiliyyah, what did they say about eating leavened bread?", a: "It makes you fat", wrong: ["It makes you sick", "It makes you wise", "It makes you sleep"], why: "Abu Barzah said: We used to say in the Jahiliyyah: whoever eats leavened bread grows fat." },
+        { q: "On which day did Abu Barzah and the others get such bread?", a: "The day of Khaybar", wrong: ["The day of Badr", "The day of Hunayn", "The day of Uhud"], why: "He said: On the day of Khaybar we drove some people away from their bread." },
+        { q: "After eating a piece, what did each man do?", a: "Felt his sides", wrong: ["Washed his hands", "Gave the rest away", "Went to sleep"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "فجعل أحدنا يأكل منه الكسرة، ثم يمس عطفيه، هل سمن؟"), why: "Each of us would eat a piece, then feel his sides to see if he had grown fat." },
+        { q: "Why did they feel their sides after eating?", a: "To see if they had grown fat", wrong: ["To check for wounds", "To warm their hands", "To count their ribs for a game"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "فجعل أحدنا يأكل منه الكسرة، ثم يمس عطفيه، هل سمن؟"), why: "They wanted to see if the old saying was true and they had grown fat." }
+      ]
+    },
+    {
+      slug: "holding-the-reins",
+      title: "Holding the reins in prayer",
+      line: "At al-Ahwaz he prayed with his horse's reins in his hand.",
+      facts: ["It happened at al-Ahwaz", "He was praying Asr", "His horse pulled and he moved with it"],
+      source: hadith("bukhari", "1211", "Al-Azraq ibn Qays", "Sahih", "Al-Azraq ibn Qays said: at al-Ahwaz a man was praying with the reins of his animal in his hand. The animal pulled and he followed it. The man was Abu Barzah al-Aslami. Someone spoke harshly of him. After the prayer Abu Barzah said: I took part with the Messenger of Allah ﷺ in six, seven or eight campaigns, and I saw his leniency. I would rather keep my animal than let it go back to its stable, as that would be very hard for me.", "a man was praying and the reins of his animal were in his hands and the animal was struggling and he was following the animal"),
+      difficulty: 3,
+      questions: [
+        { q: "Where was Abu Barzah when he prayed holding his horse?", a: "Al-Ahwaz", wrong: ["Makkah", "Damascus", "Al-Madinah"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "كنت مع أبي برزة بالأهواز، فقام يصلي العصر، وعنان فرسه بيده"), why: "Al-Azraq said: I was with Abu Barzah at al-Ahwaz." },
+        { q: "Which prayer was Abu Barzah praying with the reins in his hand?", a: "Asr", wrong: ["Fajr", "Maghrib", "Isha"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "كنت مع أبي برزة بالأهواز، فقام يصلي العصر، وعنان فرسه بيده"), why: "He stood to pray Asr with the reins of his horse in his hand." },
+        { q: "What was in Abu Barzah's hands as he prayed?", a: "The reins of his animal", wrong: ["A stick", "A copy of the Quran", "A water skin"], why: "The reins of his animal were in his hands." },
+        { q: "When the animal pulled, what did Abu Barzah do?", a: "He moved with it", wrong: ["He let it go", "He stopped praying", "He called for help"], why: "The animal was struggling and he was following the animal." }
+      ]
+    },
+    {
+      slug: "i-saw-his-ease",
+      title: "I saw his ease",
+      line: "He had seen how the Prophet ﷺ made things easy for people.",
+      facts: ["He went out with the Prophet ﷺ six, seven or eight times", "He saw his leniency", "He was old, and his home was far"],
+      source: hadith("bukhari", "1211", "Al-Azraq ibn Qays", "Sahih", "After the prayer Abu Barzah said: I took part with the Messenger of Allah ﷺ in six, seven or eight campaigns, and I saw his leniency. I would rather keep my animal than let it go back to its stable, as that would be very hard for me.", "in six or seven or eight holy battles and saw his leniency"),
+      difficulty: 4,
+      questions: [
+        { q: "In how many campaigns did Abu Barzah say he went with the Prophet ﷺ?", a: "Six, seven or eight", wrong: ["Two or three", "Twenty", "Only one"], why: "He said: six or seven or eight, and I saw his leniency." },
+        { q: "What did Abu Barzah say he saw of the Prophet ﷺ in those campaigns?", a: "His leniency and ease", wrong: ["His anger", "His wealth", "His palace"], why: "He said he saw his leniency, how he ﷺ made things easy." },
+        { q: "Why did Abu Barzah not let his horse run off?", a: "He was old and his home was far", wrong: ["The horse was not his", "He wanted to race it", "He did not care about the prayer"], source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "إني شيخ كبير، ومنزلي متراخ"), why: "He said: I am an old man and my home is far. I would only have reached my family at nightfall." },
+        { q: "Abu Barzah said no one had blamed him since he parted from the Prophet ﷺ, except this man.", tf: true, source: siyar(3, 41, "Abu Barzah al-Aslami", "Those who narrated from him include his son al-Mughirah, his granddaughter Munyah bint Ubayd, Abu Uthman an-Nahdi, Abu al-Minhal Sayyar, and others. He settled in al-Basrah. Ibn Sa'd said: He became Muslim early, and was present at the Conquest of Makkah. I say: And he was present at Khaybar. He was brown-skinned and of middle height. Al-Azraq ibn Qays said: We were on the bank of a river at al-Ahwaz, and Abu Barzah came leading a horse, and he began the Asr prayer. A man said: Look at this old man. His horse had broken loose, and he followed it towards the qiblah until he caught it, took hold of the lead, and then prayed. Abu Barzah heard what the man said, came and said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man. I am an old man and my home is far. If I had turned to my prayer and left my horse, then gone looking for it, I would only have reached my family at nightfall. I kept company with the Messenger of Allah ﷺ and saw his ease. So we began to apologise for what the man had said.", "ما عنفني أحد منذ فارقت رسول الله"), why: "He said: No one has blamed me since I parted from the Messenger of Allah ﷺ except this man." }
+      ]
+    },
+    {
+      slug: "who-is-like-aidh",
+      title: "Who is like A'idh?",
+      line: "Two Companions who each said the other was better.",
+      facts: ["Abu Barzah wore wool", "A'idh ibn Amr wore khazz", "Each one praised the other"],
+      source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "أن أبا برزة كان يلبس الصوف، فقيل له: إن أخاك عائذ بن عمرو يلبس الخز."),
+      difficulty: 3,
+      questions: [
+        { q: "What kind of cloth did Abu Barzah usually wear?", a: "Wool", wrong: ["Silk", "Linen from Egypt", "Leather"], why: "Thabit al-Bunani said: Abu Barzah used to wear wool." },
+        { q: "Which Companion was Abu Barzah told wore khazz?", a: "A'idh ibn Amr", wrong: ["Abu Bakrah", "Anas ibn Malik", "Imran ibn Husayn"], why: "He was told: Your brother A'idh ibn Amr wears khazz." },
+        { q: "What did Abu Barzah answer about A'idh?", a: "Who is like A'idh?", wrong: ["He should wear wool", "He loves this world", "I will tell him off"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "قال: ويحك! ومن مثل عائذ؟!"), why: "He said: Woe to you! Who is like A'idh?" },
+        { q: "What did adh-Dhahabi learn from this story?", a: "Scholars honoured their peers", wrong: ["Wool is better than khazz", "Never visit friends", "Scholars should argue"], source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "كان العلماء يوقرون أقرانهم"), why: "When told, A'idh said: Who is like Abu Barzah? Adh-Dhahabi says: this is how the scholars honoured their peers." }
+      ]
+    },
+    {
+      slug: "waking-his-family",
+      title: "Waking his family at night",
+      line: "He rose for the night prayer and woke his family.",
+      facts: ["He rose for the night prayer", "He made wudu", "He woke his family"],
+      source: siyar(3, 42, "Abu Barzah al-Aslami", "Shu'bah narrated it from al-Azraq: I was with Abu Barzah at al-Ahwaz. He stood to pray Asr with the reins of his horse in his hand. It began to go back, and Abu Barzah moved back with it. When he finished he said: I went on campaigns with the Messenger of Allah ﷺ six or seven times, and I saw how he made things easy. Thabit al-Bunani said: Abu Barzah used to wear wool. He was told: Your brother A'idh ibn Amr wears khazz. He said: Woe to you! Who is like A'idh? The man went and told A'idh, and he said: Who is like Abu Barzah? I say: This is how the scholars honoured their peers. Abu Barzah said: In the Jahiliyyah we used to say: Whoever eats leavened bread grows fat. On the day of Khaybar we drove some people away from their bread, and each of us would eat a piece, then feel his sides to see if he had grown fat. He used to rise for the night prayer, make wudu, and wake his family, may Allah be pleased with him.", "وكان يقوم إلى صلاة الليل، فيتوضأ، ويوقظ أهله"),
+      difficulty: 2,
+      questions: [
+        { q: "For which prayer did Abu Barzah rise at night?", a: "The night prayer", wrong: ["The Eid prayer", "The Friday prayer", "The rain prayer"], why: "He used to rise for the night prayer." },
+        { q: "After rising, what did Abu Barzah do first?", a: "He made wudu", wrong: ["He ate", "He rode out", "He went back to sleep"], why: "He would rise for the night prayer and make wudu." },
+        { q: "Whom did Abu Barzah wake for the night prayer?", a: "His family", wrong: ["His neighbours", "His horse", "No one"], why: "He would make wudu and wake his family." },
+        { q: "Abu Barzah prayed at night alone and let his family sleep.", tf: false, why: "No. Adh-Dhahabi says he woke his family." }
+      ]
+    },
+    {
+      slug: "where-he-died",
+      title: "Where he died",
+      line: "Reports differ on the place, from al-Basrah to Marw.",
+      facts: ["Some say he died in al-Basrah", "Ibn Sa'd said he died in Marw", "Al-Hakim said he died in the year 64"],
+      source: siyar(3, 43, "Abu Barzah al-Aslami", "It is said Abu Barzah died in al-Basrah, and it is said in Khurasan. It is said he died before Mu'awiyah in the year sixty. Al-Hakim said: He died in the year sixty-four. Ibn Sa'd said: He died in Marw.", "وقال ابن سعد: مات بمرو"),
+      difficulty: 4,
+      questions: [
+        { q: "In which city did Ibn Sa'd say Abu Barzah died?", a: "Marw", wrong: ["Makkah", "Damascus", "Al-Madinah"], why: "Ibn Sa'd said: He died in Marw." },
+        { q: "In which year did al-Hakim say Abu Barzah died?", a: "Sixty-four", wrong: ["Thirty", "Ten", "One hundred"], source: siyar(3, 43, "Abu Barzah al-Aslami", "It is said Abu Barzah died in al-Basrah, and it is said in Khurasan. It is said he died before Mu'awiyah in the year sixty. Al-Hakim said: He died in the year sixty-four. Ibn Sa'd said: He died in Marw.", "وقال الحاكم: توفي سنة أربع وستين"), why: "Al-Hakim said: He died in the year sixty-four." },
+        { q: "All reports agree on where Abu Barzah died.", tf: false, source: siyar(3, 43, "Abu Barzah al-Aslami", "It is said Abu Barzah died in al-Basrah, and it is said in Khurasan. It is said he died before Mu'awiyah in the year sixty. Al-Hakim said: He died in the year sixty-four. Ibn Sa'd said: He died in Marw.", "يقال: مات أبو برزة بالبصرة"), why: "No. It is said al-Basrah, and it is said Khurasan, and Ibn Sa'd said Marw." },
+        { q: "Marw, where Ibn Sa'd says he died, lies in which land?", a: "Khurasan", wrong: ["Yemen", "Egypt", "Al-Andalus"], source: siyar(3, 43, "Abu Barzah al-Aslami", "It is said Abu Barzah died in al-Basrah, and it is said in Khurasan. It is said he died before Mu'awiyah in the year sixty. Al-Hakim said: He died in the year sixty-four. Ibn Sa'd said: He died in Marw.", "وقيل: بخراسان"), why: "Marw is a city of Khurasan, and one report says he died in Khurasan." }
+      ]
+    }
+  ]
+};
+
+export const COMPANION_UNITS: DeepUnit[] = [JAFAR, ABU_HURAIRAH, KAB, SAD_MUADH, ABDUR_RAHMAN, MUADH, UBAYY, ZAYD_THABIT, ABU_MUSA, JABIR, ABU_TALHAH, HUDHAYFAH, HAMZAH, ZAYD_HARITHAH, USAMAH, AMMAR, ABU_AYYUB, IBN_RAWAHAH, KHABBAB, UTHMAN_MAZUN, ABU_SAID, IBN_UMAR, IBN_ABBAS, AL_ABBAS, SUHAYB, HASSAN, IBN_UMM_MAKTUM, SALIM, TAMIM, IBN_HUDHAFAH, MASLAMAH, ADI, ABU_DARDA, UBADAH, SAD_UBADAH, BARA, IBN_AMR, IBN_SALAM, ASMA, SAHL, ABU_QATADAH, NUMAN, JARIR, THAWBAN, UQBAH, ABU_UMAMAH, IMRAN, IBN_MUGHAFFAL, MUGHIRAH, SAMURAH, ABBAD, ABU_AL_AS, SHADDAD, ABU_BARZAH];

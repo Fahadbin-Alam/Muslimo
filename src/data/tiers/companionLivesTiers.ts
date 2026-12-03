@@ -20536,5 +20536,513 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "After his Islam, Abu al-As had Zaynab returned to him.",
     superHard: "Ibn Abbas reports Zaynab was given back to Abu al-As.",
     extreme: "Zaynab and Abu al-As were together again, Ibn Abbas said."
+  },
+  // Shaddad ibn Aws: his life start to finish
+  // Shaddad ibn Aws. His life in order: Siyar A'lam an-Nubala 2/460-467 and 1/149.
+  "What was the kunya of Shaddad ibn Aws?": {
+    answer: "Abu Ya'la",
+    harder: ["Siyar 2/460: Abu Ya'la, and Abu Abd ar-Rahman: the first kunya?", "Abu Hamzah", "Abu Umamah", "Abu Sa'id"],
+    expert: ["Muslim, Ahmad and an-Nasa'i call Shaddad by which kunya?", "Abu Barzah", "Abu Qatadah", "Abu Usayd"],
+    superHard: ["Named after his eldest son, Shaddad was known as?", "Abu Muhammad", "Abu al-Mundhir", "Abu Abd al-Wahhab"],
+    extreme: ["Hassan's nephew in al-Quds was called?", "Abu Ayyub", "Abu Layla", "Abu Thabit"]
+  },
+  "Which of the two tribes of the Ansar was Shaddad from?": {
+    answer: "The Khazraj",
+    harder: ["Siyar 2/460: an-Najjari, al-Khazraji: which tribe?", "The Aws", "Banu Qurayzah", "Thaqif"],
+    expert: ["Banu an-Najjar, Shaddad's people, belong to?", "Banu Nadir", "Ghatafan", "Hawazin"],
+    superHard: ["The tribe of Hassan ibn Thabit and his nephew Shaddad?", "Banu Qaynuqa", "Khuza'ah", "Kinanah"],
+    extreme: ["Al-Khazraji in Shaddad's name points to?", "Juhaynah", "Muzaynah", "Banu Sulaym"]
+  },
+  "Which clan was Shaddad ibn Aws from?": {
+    answer: "Banu an-Najjar",
+    harder: ["Siyar 2/460: Banu Maghalah, sons of Amr ibn Malik ibn an-Najjar: clan?", "Banu Zafar", "Banu Harithah", "Banu Bayadah"],
+    expert: ["The clan of Abu Ayyub, Anas and Shaddad?", "Banu Zurayq", "Banu Sa'idah", "Banu Hartha"],
+    superHard: ["Banu Maghalah were a branch of which clan?", "Banu Awf", "Banu Salimah", "Banu Wa'il"],
+    extreme: ["An-Najjari in Shaddad's name refers to?", "Banu Zafar", "Banu Khatmah", "Banu Umayyah ibn Zayd"]
+  },
+  "Muslim, Ahmad and an-Nasa'i all gave Shaddad the kunya Abu Ya'la.": {
+    answer: "True",
+    harder: "Siyar 2/462: kannahu Muslim wa Ahmad wa an-Nasa'i Aba Ya'la.",
+    expert: "Three imams of hadith called Shaddad Abu Ya'la.",
+    superHard: "The kunya Abu Ya'la for Shaddad is given by Muslim, Ahmad and an-Nasa'i.",
+    extreme: "His family too said Shaddad's kunya was Abu Ya'la."
+  },
+  "Shaddad ibn Aws was the nephew of which famous Companion?": {
+    answer: "Hassan ibn Thabit",
+    harder: ["Siyar 2/460: ibn akhi Hassan: whose nephew?", "Thabit ibn Qays", "Zayd ibn Thabit", "Anas ibn Malik"],
+    expert: ["The poet whose brother Aws was Shaddad's father?", "Ka'b ibn Zuhayr", "Labid", "An-Nabighah"],
+    superHard: ["Shaddad's paternal uncle, the poet of the Prophet ﷺ?", "Ubayy ibn Ka'b", "Abu Ayyub", "Abu Talhah"],
+    extreme: ["Shaddad ibn Aws ibn Thabit: his uncle was?", "Mu'adh ibn Jabal", "Sa'd ibn Mu'adh", "Usayd ibn Hudayr"]
+  },
+  "What was Hassan ibn Thabit, Shaddad's uncle, known as?": {
+    answer: "The poet of the Prophet ﷺ",
+    harder: ["Siyar 2/460: sha'ir Rasul Allah: Hassan's title?", "The scribe of the Prophet ﷺ", "The guard of the Prophet ﷺ", "The muezzin of the Prophet ﷺ"],
+    expert: ["Shaddad's uncle answered Quraysh with verse as?", "The judge of al-Madinah", "The leader of Badr", "The first teacher of al-Madinah"],
+    superHard: ["Hassan, uncle of Shaddad, served the Prophet ﷺ as his?", "Keeper of his secrets", "Keeper of his sandals", "Treasurer"],
+    extreme: ["Adh-Dhahabi names Hassan in Shaddad's entry as?", "The reciter of the Prophet ﷺ", "The envoy of the Prophet ﷺ", "The flag-bearer of the Prophet ﷺ"]
+  },
+  "What was the name of Shaddad's grandfather?": {
+    answer: "Thabit",
+    harder: ["Siyar 2/460: Shaddad ibn Aws ibn ...: the grandfather?", "Al-Mundhir", "Amr", "Malik"],
+    expert: ["Shaddad and Hassan share which forefather's name, father of Aws?", "Qays", "Zayd", "An-Nu'man"],
+    superHard: ["Aws, Shaddad's father, was the son of?", "Haram", "Khalid", "Rabi'ah"],
+    extreme: ["Shaddad ibn Aws ibn ... ibn al-Mundhir: fill in the gap.", "Harithah", "Sa'd", "Ubayd"]
+  },
+  "Shaddad's father Aws and the poet Hassan were brothers.": {
+    answer: "True",
+    harder: "Siyar 2/460: Shaddad is ibn akhi Hassan, the son of Hassan's brother.",
+    expert: "Aws ibn Thabit and Hassan ibn Thabit were sons of one father.",
+    superHard: "Hassan was the brother of Aws, Shaddad's father.",
+    extreme: "Shaddad's uncle Hassan was his father's brother."
+  },
+  "What was the name of Shaddad's father?": {
+    answer: "Aws ibn Thabit",
+    harder: ["Siyar 2/464, Ibn al-Barqi: abuhu ...: whose name?", "Aws ibn as-Samit", "Thabit ibn ad-Dahdah", "Aws ibn Mu'adh"],
+    expert: ["The Badri martyr of Uhud who was Hassan's brother?", "Hanzalah ibn Abi Amir", "Anas ibn an-Nadr", "Amr ibn al-Jamuh"],
+    superHard: ["1/149 lists the Khazraji martyr who was 'father of Shaddad' as?", "Iyas ibn Adi", "Amir ibn Mukhallad", "Qays ibn Mukhallad"],
+    extreme: ["Shaddad ibn ... ibn Thabit: his father?", "Aws ibn Qayzi", "Aws ibn Arqam", "Aws ibn Khawli"]
+  },
+  "Which great battle did Shaddad's father Aws fight in?": {
+    answer: "Badr",
+    harder: ["Siyar 2/464: kana abuhu Aws badriyyan: which battle?", "Mu'tah", "Al-Yamamah", "Hunayn"],
+    expert: ["Badriyyan means Aws was a man of?", "Tabuk", "Khaybar", "Dhat ar-Riqa'"],
+    superHard: ["Before his martyrdom at Uhud, Aws had fought at?", "Al-Qadisiyyah", "Yarmuk", "Al-Ahzab only"],
+    extreme: ["Ibn al-Barqi counts Shaddad's father among the men of?", "Bi'r Ma'unah", "Ar-Raji'", "Al-Hudaybiyah only"]
+  },
+  "On which day was Aws, Shaddad's father, martyred?": {
+    answer: "The day of Uhud",
+    harder: ["Siyar 2/464: wa ustushhida yawm ... : which day?", "The day of Mu'tah", "The day of Hunayn", "The day of al-Yamamah"],
+    expert: ["Aws ibn Thabit fell as a martyr in the year 3 at?", "The day of Badr", "The day of Khaybar", "The day of Tabuk"],
+    superHard: ["Adh-Dhahabi lists Aws among the martyrs of which day?", "The day of the Trench", "The day of Bi'r Ma'unah", "The day of Yarmuk"],
+    extreme: ["Shaddad lost his father on the same day as Hamzah, which day?", "The day of al-Qadisiyyah", "The day of ar-Raji'", "The Conquest of Makkah"]
+  },
+  "Adh-Dhahabi lists Aws, the father of Shaddad, among the Khazraj martyrs of Uhud.": {
+    answer: "True",
+    harder: "Siyar 1/149: wa Aws ibn Thabit, walid Shaddad, among the Khazraj.",
+    expert: "Among the Khazraji martyrs of Uhud is Aws ibn Thabit, Shaddad's father.",
+    superHard: "Shaddad's father appears in the Khazraj martyr list of Uhud.",
+    extreme: "The Uhud martyr list names Aws ibn Thabit as the father of Shaddad."
+  },
+  "What did al-Bukhari say about Shaddad ibn Aws?": {
+    answer: "He was a Companion",
+    harder: ["Siyar 2/464: Shaddad lahu suhbah: al-Bukhari's verdict?", "He was a Tabi'i only", "He was unknown", "He was a poet only"],
+    expert: ["Lahu suhbah, said al-Bukhari of Shaddad. Meaning?", "He never met the Prophet ﷺ", "He was a Christian", "He was a Persian"],
+    superHard: ["Al-Bukhari's ruling on Shaddad's standing?", "He was weak in hadith", "He was a liar", "He was not a Muslim"],
+    extreme: ["What did al-Bukhari affirm Shaddad had?", "Only a dream of the Prophet ﷺ", "Letters only", "Nothing at all"]
+  },
+  "Some said Shaddad was at Badr. What did al-Bukhari say of that?": {
+    answer: "It is not sound",
+    harder: ["Siyar 2/464: shahida Badran, wa lam yasihh: verdict?", "It is certain", "It is agreed", "It is in the Quran"],
+    expert: ["Lam yasihh, al-Bukhari said of Shaddad at Badr. Meaning?", "He led Badr", "He was killed at Badr", "He was a captive at Badr"],
+    superHard: ["The report of Shaddad at Badr is, says al-Bukhari?", "Proven by all", "Told by Aishah", "Narrated by Umar"],
+    extreme: ["Al-Bukhari's word on the claim that Shaddad saw Badr?", "Mass-narrated", "Firm and sound", "Written in his Sahih"]
+  },
+  "Shaddad himself surely fought at Badr.": {
+    answer: "False",
+    harder: "Siyar 2/464: al-Bukhari says Shaddad at Badr lam yasihh, not sound.",
+    expert: "Al-Bukhari confirms Shaddad was at Badr.",
+    superHard: "Shaddad, not only his father, is surely a man of Badr.",
+    extreme: "The report of Shaddad at Badr is fully sound."
+  },
+  "Who in Shaddad's family is firmly counted among the men of Badr?": {
+    answer: "His father Aws",
+    harder: ["Siyar 2/464, Ibn al-Barqi: who was badriyyan?", "His brother Thabit", "His grandson Muhammad", "His cousin Ya'la"],
+    expert: ["Not Shaddad, but this relative fought at Badr?", "His son Ya'la", "His daughter Khazraj", "His son al-Mundhir"],
+    superHard: ["Shaddad's Badri relative, later martyred at Uhud?", "His uncle Hassan", "His son Muhammad", "His son Abd al-Wahhab"],
+    extreme: ["Ibn al-Barqi's man of Badr in Shaddad's family?", "His mother's brother", "His grandson Ya'la", "His father-in-law"]
+  },
+  "In which city did Shaddad ibn Aws settle?": {
+    answer: "Bayt al-Maqdis",
+    harder: ["Siyar 2/461: nazala ...: which city?", "Hims", "Damascus", "Al-Fustat"],
+    expert: ["The scholar of the Companions who lived in al-Quds?", "Al-Kufah", "Al-Basrah", "Al-Mada'in"],
+    superHard: ["Shaddad made his home in the city of al-Masjid al-Aqsa. Name it.", "Makkah", "At-Ta'if", "Al-Madinah"],
+    extreme: ["Adh-Dhahabi says Shaddad settled in which holy city?", "Antioch", "Aleppo", "Ramlah"]
+  },
+  "Ibn Sa'd says Shaddad settled in which land?": {
+    answer: "Palestine",
+    harder: ["Siyar 2/464, Ibn Sa'd: nazala ...: which land?", "Egypt", "Khurasan", "Al-Yamamah"],
+    expert: ["Ibn Sa'd places Shaddad and his descendants in?", "Yemen", "Iraq", "Bahrain"],
+    superHard: ["The land of Bayt al-Maqdis, where Shaddad lived, says Ibn Sa'd?", "Persia", "Al-Hijaz", "Najd"],
+    extreme: ["Shaddad left descendants in which land, per Ibn Sa'd?", "Oman", "Armenia", "Sind"]
+  },
+  "How does adh-Dhahabi describe Shaddad among the Companions?": {
+    answer: "One of their virtuous scholars",
+    harder: ["Siyar 2/461: min fudala as-sahabah wa ulama'ihim: meaning?", "One of their merchants", "One of their riders", "One of their judges of Kufah"],
+    expert: ["Fudala and ulama: adh-Dhahabi counts Shaddad among the Companions'?", "Poets", "Guards", "Scribes of revelation"],
+    superHard: ["Adh-Dhahabi's praise of Shaddad's rank among the Sahabah?", "One of their builders", "One of their wealthiest", "One of their youngest"],
+    extreme: ["Shaddad, who settled in al-Quds, was among the Companions'?", "Governors of Yemen", "Callers to prayer", "Sea captains"]
+  },
+  "Which of his own family narrated hadith from Shaddad?": {
+    answer: "His son Ya'la",
+    harder: ["Siyar 2/461: haddatha anhu ibnuhu ...: which son?", "His son al-Mundhir", "His son Abd al-Wahhab", "His son Muhammad"],
+    expert: ["The first narrator named from Shaddad, his own son?", "His brother Aws", "His nephew Hassan", "His father Thabit"],
+    superHard: ["Before Abu Idris al-Khawlani, who is named narrating from Shaddad?", "His grandson Muhammad", "His daughter Khazraj", "His wife"],
+    extreme: ["Shaddad's eldest son, who narrated from him?", "Jubayr ibn Nufayr", "Kathir ibn Murrah", "Abu Asma ar-Rahabi"]
+  },
+  "Who said Shaddad was above the Ansar in two traits?": {
+    answer: "Sa'id ibn Abd al-Aziz",
+    harder: ["Siyar 2/464: who said: faddala Shaddad al-Ansar bi-khaslatayn?", "Sufyan ibn Uyaynah", "Ahmad ibn al-Barqi", "Al-Mufaddal al-Ghallabi"],
+    expert: ["The scholar of Sham who praised Shaddad's speech and anger?", "Al-Bukhari", "Ibn Sa'd", "Khalid ibn Ma'dan"],
+    superHard: ["Clear speech and held-in anger: whose words about Shaddad?", "Ali ibn al-Madini", "Abu Nu'aym", "Al-Waqidi"],
+    extreme: ["Who named Shaddad's two traits above the Ansar?", "Ibn Jawsa", "Shahr ibn Hawshab", "Mutarrif"]
+  },
+  "In how many traits was Shaddad said to be above the Ansar?": {
+    answer: "Two",
+    harder: ["Siyar 2/464: bi-khaslatayn: how many?", "Four", "Six", "Ten"],
+    expert: ["Bayan and kazm: how many traits is that?", "One", "Three", "Five"],
+    superHard: ["Sa'id ibn Abd al-Aziz counted Shaddad's special traits as?", "Seven", "Nine", "Twelve"],
+    extreme: ["Speech when he spoke, calm when angry: number of traits?", "Eight", "Twenty", "Thirty"]
+  },
+  "What did Shaddad have when he spoke?": {
+    answer: "Clear speech",
+    harder: ["Siyar 2/464: bi-bayan idha nataqa: what?", "Silence", "A stammer", "A soft whisper"],
+    expert: ["Bayan, Shaddad's first trait, means?", "Loud anger", "Long poetry", "Quick jokes"],
+    superHard: ["When Shaddad spoke, the Ansar found in him?", "Harsh words", "Many oaths", "Foreign words"],
+    extreme: ["The trait of Shaddad's tongue, per Sa'id ibn Abd al-Aziz?", "Rhymed spells", "Shouting", "Few words only"]
+  },
+  "What did Shaddad do when he became angry?": {
+    answer: "He held it in",
+    harder: ["Siyar 2/464: bi-kazm idha ghadiba: what?", "He struck out", "He cursed", "He left the city"],
+    expert: ["Kazm, Shaddad's second trait, means?", "He showed it", "He wept", "He fasted"],
+    superHard: ["Shaddad's way with anger, per Sa'id ibn Abd al-Aziz?", "He took revenge", "He wrote it down", "He told the ruler"],
+    extreme: ["Above the Ansar in this: when angry, Shaddad?", "Raised his voice", "Broke things", "Refused to speak forever"]
+  },
+  "How many zuhhad of the Ansar did al-Mufaddal al-Ghallabi name?": {
+    answer: "Three",
+    harder: ["Siyar 2/465: zuhhad al-Ansar thalathah: how many?", "Four", "Six", "Seven"],
+    expert: ["Al-Ghallabi's list of the Ansar's zuhhad has how many names?", "Two", "Five", "Ten"],
+    superHard: ["Abu ad-Darda, Umayr and Shaddad: how many is that?", "One", "Eight", "Twelve"],
+    extreme: ["The number of the zuhhad of the Ansar, by al-Ghallabi?", "Nine", "Forty", "Seventy"]
+  },
+  "Besides Shaddad, who were the other two zuhhad of the Ansar?": {
+    answer: "Abu ad-Darda and Umayr ibn Sa'd",
+    harder: ["Siyar 2/465: Abu ad-Darda, ... and Shaddad: the full three?", "Abu Dharr and Salman", "Ubadah and Mu'adh", "Anas and Abu Talhah"],
+    expert: ["Al-Ghallabi's two other zuhhad, with Shaddad?", "Sa'd ibn Ubadah and Qays", "Hassan and Ka'b", "Zayd and Ubayy"],
+    superHard: ["Which two joined Shaddad among the Ansar's zuhhad?", "Abu Ayyub and Jabir", "Usayd and Abbad", "Abu Sa'id and Sahl"],
+    extreme: ["The other two in al-Ghallabi's list of three?", "Abu Qatadah and Abu Usayd", "Ubayy and Zayd ibn Thabit", "Mu'adh and Ubadah"]
+  },
+  "What does zuhd mean in this praise of Shaddad?": {
+    answer: "Caring little for this world",
+    harder: ["Siyar 2/465: zuhhad al-Ansar: zuhd means?", "Fighting bravely", "Learning languages", "Trading well"],
+    expert: ["Shaddad the zahid was known for?", "Gathering wealth", "Many horses", "Fine clothes"],
+    superHard: ["Zuhd, for which al-Ghallabi named Shaddad, is?", "Fasting every day", "Living alone in the desert", "Never marrying"],
+    extreme: ["A zahid like Shaddad was one who?", "Ruled many lands", "Wrote much poetry", "Owned many gardens"]
+  },
+  "Ibn Sa'd said Shaddad was a man of worship and striving.": {
+    answer: "True",
+    harder: "Siyar 2/464: wa kanat lahu ibadah wa ijtihad.",
+    expert: "Ibn Sa'd described Shaddad with ibadah and ijtihad.",
+    superHard: "Worship and striving were part of Shaddad's life, says Ibn Sa'd.",
+    extreme: "Ibn Sa'd praised Shaddad's worship and effort."
+  },
+  "How many children did Shaddad ibn Aws have?": {
+    answer: "Five",
+    harder: ["Siyar 2/462: kana lahu khamsat awlad: how many?", "Three", "Seven", "Ten"],
+    expert: ["Ya'la, Muhammad, Abd al-Wahhab, al-Mundhir and Khazraj: count?", "Four", "Six", "Eight"],
+    superHard: ["Shaddad's family report counts his children as?", "Two", "Nine", "Twelve"],
+    extreme: ["The number of Shaddad's sons and daughter together?", "One", "Eleven", "Twenty"]
+  },
+  "What was the name of Shaddad's daughter?": {
+    answer: "Khazraj",
+    harder: ["Siyar 2/462: minhum bintuhu ...: her name?", "Aws", "Maghalah", "Najjariyyah"],
+    expert: ["Shaddad's daughter, named like his tribe?", "Umm Ya'la", "Hafsah", "Ramlah"],
+    superHard: ["Who married into al-Azd from Shaddad's children?", "Maymunah", "Sumayyah", "Barakah"],
+    extreme: ["Shaddad's one daughter among five children?", "Layla", "Hind", "Su'ad"]
+  },
+  "Who was the eldest of Shaddad's children?": {
+    answer: "Ya'la",
+    harder: ["Siyar 2/462: kana akbaruhum ...: who?", "Khazraj", "Aws", "Thabit"],
+    expert: ["Shaddad's eldest child, ahead of Muhammad, was?", "Hassan", "Thabit", "Harithah"],
+    superHard: ["First of Shaddad's children, then Muhammad?", "Hassan", "Abd ar-Rahman", "Uthman"],
+    extreme: ["Shaddad's oldest child, who also narrated from him?", "Umar", "Sa'id", "Ali"]
+  },
+  "Into which tribe did Shaddad's daughter marry?": {
+    answer: "Al-Azd",
+    harder: ["Siyar 2/462: tazawwajat fi ...: which tribe?", "Kindah", "Hamdan", "Madhhij"],
+    expert: ["Khazraj bint Shaddad married into?", "Quraysh", "Kinanah", "Hudhayl"],
+    superHard: ["Khazraj married outside the Ansar, into?", "Bakr ibn Wa'il", "Asad", "Thaqif"],
+    extreme: ["The tribe of Khazraj bint Shaddad's husband?", "Tayy", "Ghifar", "Lakhm"]
+  },
+  "In which year after the Hijrah did Shaddad die, says Ibn Sa'd?": {
+    answer: "Fifty-eight",
+    harder: ["Siyar 2/464: mata sanat thaman wa khamsin: which year?", "Forty-eight", "Sixty-eight", "Thirty-eight"],
+    expert: ["Ibn Sa'd and most scholars agree Shaddad died in?", "Fifty-one", "Sixty", "Seventy-four"],
+    superHard: ["Shaddad, aged seventy-five, died in which year?", "Thirty", "Forty-five", "Eighty"],
+    extreme: ["The agreed death year of Shaddad, says adh-Dhahabi?", "Twenty", "Thirty-four", "Sixty-one"]
+  },
+  "How old was Shaddad ibn Aws when he died?": {
+    answer: "Seventy-five",
+    harder: ["Siyar 2/464: ibn khams wa sab'in: what age?", "Fifty-five", "Eighty-five", "Sixty-five"],
+    expert: ["Shaddad's age at death in the year 58?", "Forty", "Sixty", "One hundred"],
+    superHard: ["Ibn Sa'd says Shaddad lived to what age?", "Sixty-three", "Seventy", "Eighty"],
+    extreme: ["At death Shaddad was how many years old?", "Forty-five", "Ninety", "One hundred and twenty"]
+  },
+  "In which books are Shaddad's hadith narrated?": {
+    answer: "All six books",
+    harder: ["Siyar 2/467: kharraju lahu fi al-kutub as-sittah: where?", "Only Sahih Muslim", "Only an-Nasa'i", "Only Ibn Majah"],
+    expert: ["Shaddad's hadith appear in how many of the main hadith books?", "Only two of them", "Only one of them", "None of them"],
+    superHard: ["Adh-Dhahabi says the compilers of which books narrated Shaddad?", "Only the Muwatta", "Only the Musnad", "Only books of poetry"],
+    extreme: ["Where can Shaddad's narrations be found?", "Only at-Tirmidhi", "Only al-Bukhari", "Only the Sirah of Ibn Ishaq"]
+  },
+  "How many hadith of Shaddad are in the Musnad of Baqi?": {
+    answer: "Fifty",
+    harder: ["Siyar 2/467: fi Musnad Baqi khamsun hadithan: how many?", "Fifteen", "Five hundred", "Seventy"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many of Shaddad's hadith?", "Twenty", "Three hundred", "One thousand"],
+    superHard: ["Counting repeats, Shaddad's hadith in Baqi's Musnad number?", "Ten", "Two hundred", "Eighty"],
+    extreme: ["Adh-Dhahabi's count of Shaddad's hadith with repeats?", "Thirty", "One hundred", "Seven"]
+  },
+  // Abu Barzah al-Aslami: his life start to finish
+  // Abu Barzah al-Aslami. His life in order: Siyar A'lam an-Nubala 3/40-43 and Sahih al-Bukhari 1211.
+  "What was the real name of Abu Barzah, by the most correct report?": {
+    answer: "Nadlah ibn Ubayd",
+    harder: ["Siyar 3/40: ... ala al-asahh: his name?", "Nadlah ibn Amr", "Abdullah ibn Nadlah", "Khalid ibn Nadlah"],
+    expert: ["Of the names given for Abu Barzah, adh-Dhahabi prefers?", "Nadlah ibn A'idh", "Ubayd ibn Nadlah", "Amr ibn Nadlah"],
+    superHard: ["The Aslami Companion who held his horse in prayer was named?", "Buraydah ibn al-Husayb", "Salamah ibn al-Akwa", "Hamzah ibn Amr"],
+    extreme: ["Abu Barzah's name by the soundest view?", "Nu'aym ibn Mas'ud", "Nawfal ibn Mu'awiyah", "Nafi' ibn Utbah"]
+  },
+  "Which tribe was Abu Barzah from?": {
+    answer: "Aslam",
+    harder: ["Siyar 3/40: Abu Barzah al-Aslami: tribe?", "Ghifar", "Juhaynah", "Muzaynah"],
+    expert: ["The tribe of Abu Barzah, Buraydah and Salamah ibn al-Akwa?", "Daws", "Khuza'ah", "Kinanah"],
+    superHard: ["Al-Aslami tells us Abu Barzah's tribe was?", "Hudhayl", "Thaqif", "Tayy"],
+    extreme: ["Nadlah ibn Ubayd belonged to which tribe?", "Sulaym", "Ashja'", "Bali"]
+  },
+  "Everyone agrees on Abu Barzah's name.": {
+    answer: "False",
+    harder: "Siyar 3/40: wa qila Nadlah ibn Amr; no one name is agreed.",
+    expert: "Adh-Dhahabi gives only one name for Abu Barzah and no other.",
+    superHard: "There is no difference at all over Abu Barzah's name.",
+    extreme: "Scholars never said Abu Barzah was Abdullah ibn Nadlah."
+  },
+  "What does adh-Dhahabi say about Abu Barzah's hadith?": {
+    answer: "He narrated several",
+    harder: ["Siyar 3/40: rawa iddat ahadith: meaning?", "He narrated just one", "He narrated over a thousand", "He narrated none at all"],
+    expert: ["Iddat ahadith from Abu Barzah means?", "Only stories of war", "Only poems", "Only his own sayings"],
+    superHard: ["How much did Abu Barzah narrate, per adh-Dhahabi?", "More than Abu Hurairah", "Nothing", "The whole Sirah"],
+    extreme: ["Adh-Dhahabi's word on the amount of Abu Barzah's hadith?", "Hundreds", "Two thousand", "Not one"]
+  },
+  "When did Abu Barzah become Muslim, says Ibn Sa'd?": {
+    answer: "Early on",
+    harder: ["Siyar 3/41, Ibn Sa'd: aslama qadiman: when?", "In the year of delegations", "On his deathbed", "After the Prophet ﷺ passed"],
+    expert: ["Qadiman, Ibn Sa'd says of Abu Barzah's Islam. Meaning?", "Late, after Tabuk", "In Umar's time", "Never fully"],
+    superHard: ["Abu Barzah's Islam came, per Ibn Sa'd?", "After the Conquest", "In the Year of Grief only", "At Hunayn"],
+    extreme: ["The timing of Abu Barzah's Islam?", "In the last year", "In the time of Uthman", "In the time of Abu Bakr"]
+  },
+  "Which conquest did Ibn Sa'd say Abu Barzah witnessed?": {
+    answer: "The Conquest of Makkah",
+    harder: ["Siyar 3/41, Ibn Sa'd: shahida fath ...: which?", "The conquest of Damascus", "The conquest of Egypt", "The conquest of Iraq"],
+    expert: ["Fath Makkah: Ibn Sa'd places Abu Barzah at?", "The conquest of al-Mada'in", "The conquest of Khurasan", "The conquest of Jerusalem"],
+    superHard: ["The conquest in the year 8 that Abu Barzah saw?", "The conquest of Persia", "The conquest of Tustar", "The conquest of Cyprus"],
+    extreme: ["Ibn Sa'd's conquest for Abu Barzah?", "The conquest of Antioch", "The conquest of Yemen", "The conquest of Bahrain"]
+  },
+  "Adh-Dhahabi adds that Abu Barzah was also present at?": {
+    answer: "Khaybar",
+    harder: ["Siyar 3/41: qultu: wa shahida ...: where?", "Badr", "Uhud", "Mu'tah"],
+    expert: ["Adh-Dhahabi adds this battle of the year 7 for Abu Barzah?", "Al-Yamamah", "Yarmuk", "Al-Qadisiyyah"],
+    superHard: ["Where Abu Barzah ate the leavened bread, and adh-Dhahabi says he was present?", "Tabuk", "Hunayn", "Ta'if"],
+    extreme: ["Besides the Conquest, Abu Barzah was at?", "Dhat as-Salasil", "Bi'r Ma'unah", "Ar-Raji'"]
+  },
+  "Abu Barzah was brown-skinned and of middle height.": {
+    answer: "True",
+    harder: "Siyar 3/41: kana adam, rab'ah.",
+    expert: "Adh-Dhahabi says Abu Barzah was adam and rab'ah.",
+    superHard: "Abu Barzah was neither tall nor short, and brown-skinned.",
+    extreme: "Middle height and brown skin describe Abu Barzah."
+  },
+  "In which city did Abu Barzah settle?": {
+    answer: "Al-Basrah",
+    harder: ["Siyar 3/41: nazala ...: which city?", "Al-Kufah", "Hims", "Al-Fustat"],
+    expert: ["The Iraqi city where Abu Barzah made his home?", "Al-Mada'in", "Baghdad", "Wasit"],
+    superHard: ["Abu Barzah settled in the city of Anas ibn Malik and Imran?", "Damascus", "Makkah", "Al-Madinah"],
+    extreme: ["Adh-Dhahabi says Abu Barzah lived in?", "Jerusalem", "Aleppo", "San'a"]
+  },
+  "Which son of Abu Barzah narrated from him?": {
+    answer: "Al-Mughirah",
+    harder: ["Siyar 3/41: rawa anhu ibnuhu ...: which son?", "Sayyar", "Kinanah", "Jabir"],
+    expert: ["The son first listed narrating from Abu Barzah?", "Ya'la", "Muhammad", "Abdullah"],
+    superHard: ["Abu Barzah's son among his narrators?", "Hamzah", "Bilal", "Talhah"],
+    extreme: ["Who, of his sons, carried Abu Barzah's hadith?", "Uthman", "Zayd", "Khalid"]
+  },
+  "Which granddaughter of Abu Barzah narrated from him?": {
+    answer: "Munyah bint Ubayd",
+    harder: ["Siyar 3/41: wa hafidatuhu ...: who?", "Umm Kulthum", "Hafsah bint Sirin", "Umamah"],
+    expert: ["The woman among Abu Barzah's narrators, his son's daughter?", "Khazraj", "Zaynab", "Asma"],
+    superHard: ["Abu Barzah's granddaughter who narrated from him?", "Ramlah", "Sawdah", "Layla"],
+    extreme: ["Bint Ubayd, Abu Barzah's granddaughter, was named?", "Hind", "Su'ad", "Maymunah"]
+  },
+  "Abu Uthman an-Nahdi narrated from Abu Barzah.": {
+    answer: "True",
+    harder: "Siyar 3/41: Abu Uthman an-Nahdi is among his narrators.",
+    expert: "Abu Uthman an-Nahdi is named among those who narrated from Abu Barzah.",
+    superHard: "Among Abu Barzah's students was Abu Uthman an-Nahdi.",
+    extreme: "Abu Uthman an-Nahdi and Abu al-Minhal both narrated from Abu Barzah."
+  },
+  "In the Jahiliyyah, what did they say about eating leavened bread?": {
+    answer: "It makes you fat",
+    harder: ["Siyar 3/42: man akala al-khamir ...: what?", "It makes you thin", "It makes you brave", "It makes you poor"],
+    expert: ["The old saying about khamir, leavened bread?", "It brings fever", "It brings rain", "It brings luck in trade"],
+    superHard: ["Abu Barzah remembered they believed eating leavened bread?", "Made you strong in war", "Made you sleep", "Made you thirsty"],
+    extreme: ["What did the saying say leavened bread does?", "Makes the hair grey", "Makes the eyes sharp", "Makes the voice loud"]
+  },
+  "On which day did Abu Barzah and the others get such bread?": {
+    answer: "The day of Khaybar",
+    harder: ["Siyar 3/42: yawm ...: which day?", "The day of the Conquest", "The day of Badr", "The day of Tabuk"],
+    expert: ["Abu Barzah ate the leavened bread on the campaign of?", "The Trench", "Mu'tah", "Hunayn"],
+    superHard: ["When did they drive people from their bread and eat it?", "At al-Hudaybiyah", "At Uhud", "At Banu al-Mustaliq"],
+    extreme: ["The day of the bread story was?", "The day of Dhat ar-Riqa'", "The day of al-Yamamah", "The day of Badr"]
+  },
+  "After eating a piece, what did each man do?": {
+    answer: "Felt his sides",
+    harder: ["Siyar 3/42: yamussu itfayhi: what?", "Wiped his mouth", "Shared it", "Hid the rest"],
+    expert: ["After a piece of khamir, each man checked?", "His sword", "His horse", "His shoes"],
+    superHard: ["Itfayhi: what part did each touch?", "His head", "His feet", "His beard"],
+    extreme: ["Having eaten, each of them?", "Ran a race", "Lay down", "Gave thanks with a poem"]
+  },
+  "Why did they feel their sides after eating?": {
+    answer: "To see if they had grown fat",
+    harder: ["Siyar 3/42: hal samina?: why?", "To see if they were full", "To find their purses", "To warm themselves"],
+    expert: ["Hal samina: each man was checking?", "If he was wounded", "If he was cold", "If he was taller"],
+    superHard: ["They wanted to test the saying that the bread?", "Makes you wise", "Makes you brave", "Makes you sick"],
+    extreme: ["Why did each touch his sides, says Abu Barzah?", "Because of pain", "To count coins", "To tie his belt"]
+  },
+  "Where was Abu Barzah when he prayed holding his horse?": {
+    answer: "Al-Ahwaz",
+    harder: ["Siyar 3/42: kuntu ma'a Abi Barzah bil-...: where?", "Al-Kufah", "Hims", "Marw"],
+    expert: ["Bukhari 1211: the river bank where Abu Barzah prayed was at?", "Al-Basrah", "Isfahan", "Tustar"],
+    superHard: ["Al-Azraq saw Abu Barzah praying with reins in hand at?", "Damascus", "Makkah", "Herat"],
+    extreme: ["Abu Barzah and the runaway horse: which place?", "Sijistan", "Khurasan", "Hamadan"]
+  },
+  "Which prayer was Abu Barzah praying with the reins in his hand?": {
+    answer: "Asr",
+    harder: ["Siyar 3/42: fa-qama yusalli al-...: which prayer?", "Zuhr", "Maghrib", "Fajr"],
+    expert: ["Al-Azraq: Abu Barzah began which prayer by the river?", "Isha", "Witr", "Duha"],
+    superHard: ["The prayer of the horse story, prayed in the afternoon?", "Jumu'ah", "Tahajjud", "Eid"],
+    extreme: ["Holding the reins, Abu Barzah prayed?", "Istisqa", "Janazah", "Tarawih"]
+  },
+  "What was in Abu Barzah's hands as he prayed?": {
+    answer: "The reins of his animal",
+    harder: ["Bukhari 1211: in his hands were what?", "His sandals", "A spear", "A bowl"],
+    expert: ["Inan farasihi bi-yadihi: what was in his hand?", "His prayer mat", "His turban", "His bow"],
+    superHard: ["The old man prayed at al-Ahwaz holding?", "Prayer beads", "A lamp", "A letter"],
+    extreme: ["Al-Azraq saw Abu Barzah praying holding?", "A child's hand", "A water jug", "A shield"]
+  },
+  "When the animal pulled, what did Abu Barzah do?": {
+    answer: "He moved with it",
+    harder: ["Siyar 3/42: ja'ala yankusu ma'aha: what?", "He let it run", "He cut the reins", "He shouted at it"],
+    expert: ["Bukhari 1211: the animal struggled and he?", "Broke his prayer", "Sat down", "Called his son"],
+    superHard: ["As the horse went back, Abu Barzah?", "Tied it to a tree", "Started again", "Hit it"],
+    extreme: ["When the reins pulled during prayer, Abu Barzah?", "Ended the prayer to chase it", "Waited for it to stop", "Asked others to hold it"]
+  },
+  "In how many campaigns did Abu Barzah say he went with the Prophet ﷺ?": {
+    answer: "Six, seven or eight",
+    harder: ["Bukhari 1211: sitta aw sab'a aw thamaniya: how many?", "Three or four", "Ten or twelve", "Twenty-seven"],
+    expert: ["Abu Barzah's count of campaigns with the Prophet ﷺ?", "One only", "Two or three", "Nineteen"],
+    superHard: ["How many times did Abu Barzah go out with the Prophet ﷺ?", "Fifteen", "Thirty", "Four or five"],
+    extreme: ["The number in Abu Barzah's answer to the man who blamed him?", "Nine or ten", "Eleven", "Two"]
+  },
+  "What did Abu Barzah say he saw of the Prophet ﷺ in those campaigns?": {
+    answer: "His leniency and ease",
+    harder: ["Bukhari 1211: and saw his ...: what?", "His sternness", "His riches", "His many horses"],
+    expert: ["Shahidtu taysirahu: Abu Barzah saw how he ﷺ?", "Made things hard", "Kept to himself", "Avoided travel"],
+    superHard: ["What lesson did Abu Barzah take from his time with the Prophet ﷺ?", "Strictness in all things", "Long prayers always", "Leaving animals behind"],
+    extreme: ["Abu Barzah's reply to blame was that he saw the Prophet's ﷺ?", "Anger", "Silence", "Hardness"]
+  },
+  "Why did Abu Barzah not let his horse run off?": {
+    answer: "He was old and his home was far",
+    harder: ["Siyar 3/41: shaykh kabir wa manzili mutarakh: why?", "He was racing", "The horse was borrowed", "He did not like prayer"],
+    expert: ["If the horse ran off, Abu Barzah said he would reach home?", "At noon", "Never", "The next week"],
+    superHard: ["Abu Barzah kept hold of his horse because?", "It was a gift from the Prophet ﷺ", "It was very fast", "It was ill"],
+    extreme: ["His reason, given to those who blamed him?", "He wanted to show off", "He was in a hurry to trade", "He had no wudu"]
+  },
+  "Abu Barzah said no one had blamed him since he parted from the Prophet ﷺ, except this man.": {
+    answer: "True",
+    harder: "Siyar 3/41: ma annafani ahad mundhu faraqtu Rasul Allah ghayra hadha.",
+    expert: "Abu Barzah said only this man had blamed him since the Prophet ﷺ.",
+    superHard: "Since parting from the Prophet ﷺ, no one had blamed Abu Barzah but this man.",
+    extreme: "The man at al-Ahwaz was the only one to blame Abu Barzah since the Prophet ﷺ."
+  },
+  "What kind of cloth did Abu Barzah usually wear?": {
+    answer: "Wool",
+    harder: ["Siyar 3/42: kana yalbasu as-suf: what cloth?", "Khazz", "Cotton from Yemen", "Fine linen"],
+    expert: ["Thabit al-Bunani says Abu Barzah dressed in?", "Silk", "Brocade", "Leather"],
+    superHard: ["Unlike A'idh, Abu Barzah wore?", "Khazz", "Satin", "Fur"],
+    extreme: ["The plain cloth of Abu Barzah?", "Velvet", "Damask", "Felt"]
+  },
+  "Which Companion was Abu Barzah told wore khazz?": {
+    answer: "A'idh ibn Amr",
+    harder: ["Siyar 3/42: inna akhaka ... yalbasu al-khazz: who?", "Abu Bakrah", "Imran ibn Husayn", "Anas ibn Malik"],
+    expert: ["The brother in faith who wore khazz?", "Ma'qil ibn Yasar", "Samurah ibn Jundub", "Abdullah ibn Mughaffal"],
+    superHard: ["Abu Barzah's friend called 'your brother' in the story?", "Buraydah", "Salamah", "Jarir"],
+    extreme: ["Who did Abu Barzah answer: Who is like him?", "Abu Musa", "Al-Mughirah", "Ubadah"]
+  },
+  "What did Abu Barzah answer about A'idh?": {
+    answer: "Who is like A'idh?",
+    harder: ["Siyar 3/42: waylaka! wa man mithlu ...?", "He is wasteful", "He has changed", "He is not my brother"],
+    expert: ["Told of A'idh's khazz, Abu Barzah said?", "Tell him to stop", "He should be blamed", "I will not visit him"],
+    superHard: ["Abu Barzah's reply defended A'idh by saying?", "Wool is best", "He is rich", "Leave us alone"],
+    extreme: ["His answer to the man who brought news of A'idh?", "Silk is haram for all", "A'idh is a sinner", "Bring him to me"]
+  },
+  "What did adh-Dhahabi learn from this story?": {
+    answer: "Scholars honoured their peers",
+    harder: ["Siyar 3/42: kana al-ulama yuwaqqiruna aqranahum: lesson?", "Clothes show piety", "Scholars envied each other", "Never wear khazz"],
+    expert: ["A'idh too replied: Who is like Abu Barzah? Adh-Dhahabi's point?", "Friends should argue", "Rich men are better", "Wool is a must"],
+    superHard: ["Each praised the other. Adh-Dhahabi says this shows?", "Scholars disliked each other", "Men should not speak", "Gossip is good"],
+    extreme: ["Adh-Dhahabi's comment on Abu Barzah and A'idh?", "They were rivals", "They were brothers by blood", "They never met"]
+  },
+  "For which prayer did Abu Barzah rise at night?": {
+    answer: "The night prayer",
+    harder: ["Siyar 3/42: yaqumu ila salat al-layl: which?", "The eclipse prayer", "The Duha prayer", "The funeral prayer"],
+    expert: ["Rising and waking his family, Abu Barzah prayed?", "The fear prayer", "The travel prayer", "The Eid prayer"],
+    superHard: ["Abu Barzah rose by night for?", "Fajr only", "The rain prayer", "Maghrib"],
+    extreme: ["Which worship did Abu Barzah keep at night?", "The Jumu'ah prayer", "The istikharah only", "The Janazah"]
+  },
+  "After rising, what did Abu Barzah do first?": {
+    answer: "He made wudu",
+    harder: ["Siyar 3/42: fa-yatawadda'u: what?", "He ate suhur", "He read poetry", "He went to market"],
+    expert: ["Before waking his family, Abu Barzah?", "Fed his horse", "Slept again", "Lit a fire"],
+    superHard: ["Rising at night, Abu Barzah's first act?", "He travelled", "He wrote letters", "He counted his money"],
+    extreme: ["Adh-Dhahabi: he rose, then?", "He went to the river", "He called the adhan", "He visited A'idh"]
+  },
+  "Whom did Abu Barzah wake for the night prayer?": {
+    answer: "His family",
+    harder: ["Siyar 3/42: wa yuqizu ahlahu: whom?", "His servants only", "His guests", "The whole street"],
+    expert: ["Abu Barzah's night prayer was shared with?", "His horse", "His soldiers", "His teacher"],
+    superHard: ["Yuqizu ahlahu means he woke?", "His neighbours", "His students", "No one"],
+    extreme: ["Rising for qiyam, Abu Barzah woke?", "The muezzin", "The governor", "His camel driver"]
+  },
+  "Abu Barzah prayed at night alone and let his family sleep.": {
+    answer: "False",
+    harder: "Siyar 3/42: wa yuqizu ahlahu: he woke his family.",
+    expert: "Abu Barzah never woke his family for the night prayer.",
+    superHard: "Abu Barzah's family slept while he prayed at night.",
+    extreme: "Abu Barzah kept his night prayer secret from his family."
+  },
+  "In which city did Ibn Sa'd say Abu Barzah died?": {
+    answer: "Marw",
+    harder: ["Siyar 3/43, Ibn Sa'd: mata bi-...: where?", "Al-Basrah", "Herat", "Sijistan"],
+    expert: ["Ibn Sa'd places Abu Barzah's death in the city of Khurasan called?", "Nishapur", "Balkh", "Bukhara"],
+    superHard: ["Not al-Basrah, said Ibn Sa'd, but?", "Al-Kufah", "Wasit", "Al-Ahwaz"],
+    extreme: ["Ibn Sa'd's city for Abu Barzah's death?", "Damascus", "Al-Madinah", "Makkah"]
+  },
+  "In which year did al-Hakim say Abu Barzah died?": {
+    answer: "Sixty-four",
+    harder: ["Siyar 3/43, al-Hakim: sanat arba' wa sittin: which year?", "Sixty", "Fifty-four", "Seventy-four"],
+    expert: ["Al-Hakim's year for Abu Barzah, not the year sixty?", "Forty-four", "Eighty", "Thirty-four"],
+    superHard: ["The year al-Hakim gives for Abu Barzah's death?", "Fifty", "Seventy", "Ninety"],
+    extreme: ["Al-Hakim said Abu Barzah died in?", "Sixty-one", "Fifty-eight", "Sixty-nine"]
+  },
+  "All reports agree on where Abu Barzah died.": {
+    answer: "False",
+    harder: "Siyar 3/43: it is said al-Basrah, it is said Khurasan, Ibn Sa'd said Marw.",
+    expert: "Every scholar says Abu Barzah died in al-Basrah.",
+    superHard: "There is only one report of where Abu Barzah died.",
+    extreme: "Ibn Sa'd and the others give the same place for Abu Barzah's death."
+  },
+  "Marw, where Ibn Sa'd says he died, lies in which land?": {
+    answer: "Khurasan",
+    harder: ["Siyar 3/43: wa qila bi-...: the land of Marw?", "Sham", "Al-Hijaz", "Egypt"],
+    expert: ["Marw, Herat and Nishapur are cities of?", "Yemen", "Najd", "Al-Andalus"],
+    superHard: ["One report says Abu Barzah died in this land of the east?", "Iraq", "Bahrain", "Oman"],
+    extreme: ["The land of Abu Barzah's death in one report?", "Armenia", "Palestine", "Al-Yamamah"]
   }
 };
