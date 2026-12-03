@@ -2,7 +2,8 @@ import { Platform, Share, type View } from "react-native";
 import * as Sharing from "expo-sharing";
 import { captureRef } from "react-native-view-shot";
 import { t } from "../i18n";
-import { certificateShareMessage, ramadanShareMessage, shareCertificate, shareRamadanDay } from "./shareApp";
+import { SHARE_CARD_LINK } from "./lessonShare";
+import { certificateShareMessage, lessonShareMessage, ramadanShareMessage, shareCertificate, shareLesson, shareRamadanDay } from "./shareApp";
 
 // A card shared as a picture (the Ramadan "day done" card, a certificate): the card on screen is saved as a PNG in
 // the app's own temporary folder (no photo-library permission) and handed to the phone's share menu. iPhone sends
@@ -36,4 +37,10 @@ export async function shareRamadanCard(card: View | null, day: number, streak: n
 export async function shareCertificateCard(card: View | null, title: string) {
   if (await sharePicture(card, certificateShareMessage(title), t("Share your certificate"))) return;
   await shareCertificate(title);
+}
+
+/** The share card after a lesson (src/ui/lesson/LessonSharePop.tsx). */
+export async function shareLessonCard(card: View | null, title: string) {
+  if (await sharePicture(card, lessonShareMessage(title, SHARE_CARD_LINK), t("Share what you learned"))) return;
+  await shareLesson(title, SHARE_CARD_LINK);
 }

@@ -7981,5 +7981,539 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "The people all welcomed the bier of Sa'd into the mosque.",
     superHard: "Aishah had no critics to answer about Sa'd's funeral.",
     extreme: "Ma asra'a an-nas: Aishah said it to praise the people's agreement."
+  },
+  // Talhah ibn Ubaydillah. His life in order: Siyar A'lam an-Nubala 1/23-40 and the hadith.
+  // Siyar 1/23-40 and the hadith: Talhah ibn Ubaydillah from the first Muslims to the martyr of the year 36.
+  "What was Talhah ibn Ubaydillah's kunya?": {
+    answer: "Abu Muhammad",
+    harder: ["Siyar 1/23: al-Makki, Abu ____: Talhah's kunya?", "Abu Ishaq", "Abu Yahya", "Abu Hafs"],
+    expert: ["The Taymi who lifted him ﷺ onto the rock was called Abu what?", "Abu Abdillah", "Abu Sulayman", "Abu Zayd"],
+    superHard: ["Talhah's kunya shares its name with his son as-Sajjad. Which?", "Abu Musa", "Abu Isa", "Abu Imran"],
+    extreme: ["Which kunya did the man in green of the mosque carry?", "Abu Bakr", "Abu Hamzah", "Abu Ayyub"]
+  },
+  "Which clan of Quraysh was Talhah from?": {
+    answer: "Banu Taym",
+    harder: ["Siyar 1/23: at-Taymi: Talhah's clan of Quraysh?", "Banu Adi", "Banu Asad", "Banu Umayyah"],
+    expert: ["Talhah shared his Qurashi clan with Abu Bakr. Which?", "Banu Zuhrah", "Banu Nawfal", "Banu Sahm"],
+    superHard: ["Taym ibn Murrah gave his name to whose clan?", "Banu Jumah", "Banu Abd ad-Dar", "Banu Amir"],
+    extreme: ["The clan of the walking martyr of Uhud?", "Banu Hashim", "Banu Makhzum", "Banu Muttalib"]
+  },
+  "What was the name of Talhah's father?": {
+    answer: "Ubaydullah",
+    harder: ["Siyar 1/23: Talhah ibn ____ ibn Uthman: his father?", "Abdullah", "Ubaydah", "Amr"],
+    expert: ["Ibn Uthman at-Taymi: what was the name of Talhah's father?", "Uthman", "Ka'b", "Sa'd"],
+    superHard: ["The man who crouched under him ﷺ at Uhud was the son of whom?", "Abd Manaf", "Ubayy", "Harithah"],
+    extreme: ["Talhah ibn whom, as the hadith of the man from Najd names him?", "Abd al-Uzza", "Ubayd", "Awf"]
+  },
+  "Talhah was one of the ten promised Paradise.": {
+    answer: "True",
+    harder: "Siyar 1/24: Talhah is one of the ten given witness of Paradise.",
+    expert: "Abdur-Rahman ibn Awf's list of ten in Paradise includes Talhah.",
+    superHard: "Al-ashara al-mubashsharun: Talhah is counted among them.",
+    extreme: "Talhah is in Paradise, he ﷺ said, naming him among the ten."
+  },
+  "When did Talhah become Muslim?": {
+    answer: "Among the very first",
+    harder: ["Siyar 1/25: kana mimman ____ ila al-Islam: when?", "At the Treaty of Hudaybiyah", "After the Trench", "In the year 8"],
+    expert: ["Adh-Dhahabi on the time Talhah came to Islam?", "After Uhud", "After Khaybar", "At Tabuk"],
+    superHard: ["Sabaqa ila al-Islam: when did Talhah enter Islam?", "After the hijrah", "At the farewell Hajj", "With the Thaqif delegation"],
+    extreme: ["Talhah's place in the order of those who believed?", "Among the last", "After the Ansar", "With the people of Ta'if"]
+  },
+  "What happened to Talhah in Makkah for his faith?": {
+    answer: "He was harmed for Allah",
+    harder: ["Siyar 1/25: wa ____ fi Allah: what happened to him?", "He was made a judge", "He was paid", "He was honoured by Quraysh"],
+    expert: ["Before his hijrah, what did Talhah face for Islam?", "He was crowned", "He was given a palace", "He was welcomed"],
+    superHard: ["Udhiya fillah: what is said of Talhah in Makkah?", "He was rewarded by the chiefs", "He was made a guard of the Ka'bah", "He was left in peace"],
+    extreme: ["What came to the early Muslim Talhah before he left Makkah?", "A trade fortune from Quraysh", "Rule over Taym", "A seat in Dar an-Nadwah"]
+  },
+  "What did Talhah do after being harmed in Makkah?": {
+    answer: "He made hijrah",
+    harder: ["Siyar 1/25: wa udhiya fillah, thumma ____: then what?", "He returned to idols", "He stayed silent for ever", "He went to Persia"],
+    expert: ["Harmed for Allah, Talhah then did what?", "He moved to Iraq", "He left the religion", "He became a hermit"],
+    superHard: ["Thumma hajara: what did Talhah do next?", "He went to China", "He hid among the Romans", "He joined Quraysh again"],
+    extreme: ["Talhah's step after the harm of Makkah, in adh-Dhahabi's words?", "He sailed to India", "He moved to Egypt", "He stayed in Ta'if"]
+  },
+  "Talhah came to Islam only after Makkah was opened.": {
+    answer: "False",
+    harder: "Siyar 1/25: Talhah was among the last of Quraysh to accept Islam.",
+    expert: "Talhah's Islam came only after the conquest of Makkah.",
+    superHard: "The Taymi Talhah waited until the Fath to believe.",
+    extreme: "Talhah entered Islam in the year 8, with the people of Makkah."
+  },
+  "Where was the man with untidy hair from?": {
+    answer: "Najd",
+    harder: ["Bukhari 46: rajul min ahl ____: where was he from?", "Ta'if", "Bahrain", "Oman"],
+    expert: ["Talhah tells of a man with a loud voice from where?", "Tihamah", "Khaybar", "Yamamah's coast"],
+    superHard: ["The man who asked what Islam asked of him came from where?", "Iraq", "Egypt", "Sham"],
+    extreme: ["Thai'r ar-ra's: the man with untidy hair was from which land?", "Hadramawt", "Madinah", "Makkah"]
+  },
+  "Which prayers did he ﷺ tell the man from Najd he must pray?": {
+    answer: "Five prayers a day and night",
+    harder: ["Bukhari 46: khams salawat fil-yawm wal-laylah: how many?", "Three prayers a day", "Seven prayers a day", "One prayer a day"],
+    expert: ["The first duty he ﷺ named for the man from Najd?", "Only night prayer", "Two prayers at the ends of day", "Six prayers a day"],
+    superHard: ["Is there more prayer for me? the man asked, after which number?", "Eight prayers a day", "Four prayers a day", "Twelve prayers a day"],
+    extreme: ["The prayer due from the man with untidy hair?", "Only Jumu'ah", "Only Fajr and Isha", "Fifty prayers a day"]
+  },
+  "Who tells the hadith of the man from Najd?": {
+    answer: "Talhah ibn Ubaydillah",
+    harder: ["Bukhari 46: from whom is the hadith of the man from Najd?", "Az-Zubayr", "Abdur-Rahman ibn Awf", "Abu Ubaydah"],
+    expert: ["Which of the ten heard the man from Najd ask about Islam?", "Sa'id ibn Zayd", "Uthman", "Ali"],
+    superHard: ["The Taymi who narrates aflaha in sadaq?", "Abu Bakr", "Mu'adh", "Bilal"],
+    extreme: ["Which Companion said: we heard his voice but could not understand him?", "Ibn Umar", "Abu Sa'id", "Jabir"]
+  },
+  "He ﷺ said the man from Najd would succeed if he was truthful.": {
+    answer: "True",
+    harder: "Bukhari 46: aflaha in sadaq, he ﷺ said of the man from Najd.",
+    expert: "The man would be successful if what he said was true, he ﷺ said.",
+    superHard: "Doing no more and no less, the man from Najd would succeed if truthful.",
+    extreme: "Talhah heard him ﷺ promise success to the truthful man from Najd."
+  },
+  "Why was Talhah not at the Battle of Badr?": {
+    answer: "He was away trading in Sham",
+    harder: ["Siyar 1/25: ghaba an Badr fi ____: why?", "He was sick with fever", "He was guarding the women", "He was in Yemen"],
+    expert: ["Talhah's absence from Badr came from what journey?", "Hajj in Makkah", "A visit to Abyssinia", "A raid on Khaybar"],
+    superHard: ["Fi tijarah lahu bish-Sham: what does it explain?", "His Islam", "His wealth from Iraq", "His hijrah"],
+    extreme: ["What kept the walking martyr from the first great battle?", "A wedding", "An injury from Uhud", "Fear of Quraysh"]
+  },
+  "How did Talhah feel about missing Badr?": {
+    answer: "He was pained by it",
+    harder: ["Siyar 1/25: wa ta'allama li-ghaybatih: how did he feel?", "He was relieved", "He laughed it off", "He forgot it"],
+    expert: ["Away in Sham during Badr, Talhah felt what?", "Proud", "Angry with the Ansar", "Pleased with his profit"],
+    superHard: ["Ta'allama: Talhah's feeling about the day he missed?", "Glad", "Indifferent", "Jealous of Quraysh"],
+    extreme: ["Adh-Dhahabi on Talhah's heart over Badr?", "He was happy to be away", "He blamed the Prophet ﷺ", "He did not hear of it"]
+  },
+  "What did he ﷺ give Talhah though he missed Badr?": {
+    answer: "His share and his reward",
+    harder: ["Siyar 1/25: daraba lahu bi-sahmihi wa ____: what?", "A sword", "A slave", "A horse"],
+    expert: ["Away in Sham, Talhah still received what from Badr?", "Only a letter", "A banner", "Nothing"],
+    superHard: ["Sahmuhu wa ajruhu: what did Talhah get for Badr?", "A house in Madinah", "Command of Uhud", "A wife"],
+    extreme: ["The gift that counted Talhah with the people of Badr?", "A camel", "A coat of mail", "Land in Khaybar"]
+  },
+  "Talhah was given a share of Badr though he was not there.": {
+    answer: "True",
+    harder: "Siyar 1/25: he ﷺ gave Talhah his share and reward for Badr.",
+    expert: "Though trading in Sham, Talhah was counted a share of Badr.",
+    superHard: "Daraba lahu bi-sahmih: Talhah got a Badr share while away.",
+    extreme: "The absent Talhah received both share and reward of Badr."
+  },
+  "How many coats of mail did he ﷺ wear at Uhud?": {
+    answer: "Two",
+    harder: ["Tirmidhi 3738: alayhi dir'an: how many coats of mail?", "Four", "Five", "Seven"],
+    expert: ["Az-Zubayr counted his ﷺ armour at Uhud: how many coats?", "Six", "Ten", "Eight"],
+    superHard: ["Weighed down by armour at the rock, he ﷺ wore how many coats?", "Three", "Nine", "Twelve"],
+    extreme: ["The coats of mail that made the rock hard to climb: how many?", "One only", "None", "Eleven"]
+  },
+  "What did Talhah do when he ﷺ could not climb the rock?": {
+    answer: "Crouched and lifted him up",
+    harder: ["Tirmidhi 3738: fa-aq'ada Talhah tahtahu: what did Talhah do?", "Cut steps in the rock", "Fetched a camel", "Called the Ansar"],
+    expert: ["Az-Zubayr: how did he ﷺ get onto the rock at Uhud?", "He jumped up alone", "Others pulled him with cloth", "He was carried by Sa'd"],
+    superHard: ["The service that made it binding for Talhah at Uhud?", "Carrying water", "Holding the banner", "Guarding the pass"],
+    extreme: ["What did Talhah do beneath the rock for him ﷺ?", "Hid from the enemy", "Dug a trench", "Rested"]
+  },
+  "What did he ﷺ say of Talhah after the rock?": {
+    answer: "Talhah has made it binding",
+    harder: ["Tirmidhi 3738: what did he ﷺ say once seated on the rock?", "Talhah is my deputy", "Talhah, guard the pass", "Talhah, bring water"],
+    expert: ["Awjaba Talhah: his words ﷺ after which deed?", "After a long sermon", "After a trade deal", "After a poem"],
+    superHard: ["His words ﷺ about Talhah, sitting on the boulder?", "Talhah is the finest rider", "Talhah, go to Makkah", "Talhah is a judge"],
+    extreme: ["What became binding for Talhah, he ﷺ said, at the rock?", "Talhah is the richest", "Talhah must lead Hajj", "Talhah must marry"]
+  },
+  "Who told of Talhah lifting him ﷺ onto the rock?": {
+    answer: "Az-Zubayr",
+    harder: ["Tirmidhi 3738: whose report is the boulder of Uhud?", "Abu Ubaydah", "Uthman", "Bilal"],
+    expert: ["Which cousin of his ﷺ tells of the rock at Uhud?", "Ja'far", "Ibn Abbas", "Ali"],
+    superHard: ["Abdullah ibn az-Zubayr heard the rock story from whom?", "His mother Asma", "His aunt Aishah", "His grandfather Abu Bakr"],
+    extreme: ["Which of the ten narrates that awjaba Talhah?", "Abu Bakr", "Sa'id ibn Zayd", "Umar"]
+  },
+  "How many men were with him ﷺ when the people fled at Uhud?": {
+    answer: "Twelve",
+    harder: ["Nasa'i 3149: fi ithnay ashar rajulan: how many?", "Seventy", "Three hundred", "Seven"],
+    expert: ["When the people turned at Uhud, he ﷺ stood with how many?", "Fifty", "Thirty", "Five"],
+    superHard: ["Talhah and the Ansar with him ﷺ numbered how many?", "Twenty", "Eighty", "Sixty"],
+    extreme: ["Jabir counts the men left by him ﷺ: how many?", "A thousand", "Fifteen", "Nine"]
+  },
+  "What did Talhah say each time he ﷺ asked: who will face them?": {
+    answer: "I will",
+    harder: ["Nasa'i 3149: man lil-qawm? What did Talhah say?", "Send Sa'd", "Wait", "Let us go up"],
+    expert: ["Talhah's answer to: who will face the people?", "Not yet", "Ask Ali", "We are too few"],
+    superHard: ["Talhah's reply each time he ﷺ called out at Uhud?", "Ask the archers", "I cannot", "Who is left?"],
+    extreme: ["The one word of Talhah answering his call ﷺ at Uhud?", "Retreat", "Hide", "Pray"]
+  },
+  "What happened to Talhah's fingers as he fought?": {
+    answer: "They were cut",
+    harder: ["Siyar 1/27: hatta qutti'at asabi'uh: what happened?", "They grew numb with cold", "They were tied", "They held a banner"],
+    expert: ["Fighting as the eleven had fought, Talhah's fingers were what?", "Burned by fire", "Unhurt", "Broken by a fall"],
+    superHard: ["The wound that made Talhah cry hass at Uhud?", "A wound to his foot", "An arrow in the eye", "A stone to the head"],
+    extreme: ["Talhah's fingers at the end of the fight of the eleven?", "Healed at once", "Wrapped in gold", "Full of arrows held"]
+  },
+  "Had Talhah said Bismillah, he ﷺ said the angels would have lifted him.": {
+    answer: "True",
+    harder: "Nasa'i 3149: had Talhah said Bismillah, the angels would have lifted him.",
+    expert: "Law qulta bismillah: angels would have raised Talhah as people watched.",
+    superHard: "Talhah said hass; Bismillah would have had him lifted by angels.",
+    extreme: "Siyar 1/27: the angels would have lifted Talhah had he said Bismillah."
+  },
+  "He ﷺ said whoever wants to see a walking martyr should look at whom?": {
+    answer: "Talhah ibn Ubaydillah",
+    harder: ["Tirmidhi 3739: fal-yanzur ila ____: at whom?", "Abdullah ibn Jahsh", "Hanzalah", "Ja'far"],
+    expert: ["Shahid yamshi: the living martyr he ﷺ named?", "Zayd ibn Harithah", "Abu Dujanah", "Khubayb"],
+    superHard: ["Jabir: which man was a martyr walking on the earth?", "Anas ibn an-Nadr", "Sa'd ibn ar-Rabi", "Amr ibn al-Jamuh"],
+    extreme: ["Whom did he ﷺ call a martyr walking on his feet?", "Umayr ibn al-Humam", "Mus'ab ibn Umayr", "Hamzah"]
+  },
+  "What did he ﷺ call Talhah while Talhah was still alive?": {
+    answer: "A martyr walking on the earth",
+    harder: ["Tirmidhi 3739: shahid ____ ala wajh al-ard: how?", "A king on his throne", "A guard at the gate", "A guest in the mosque"],
+    expert: ["The title he ﷺ gave the living Talhah?", "The lion of Allah", "The trusted one of the Ummah", "The disciple"],
+    superHard: ["What could people see, he ﷺ said, by looking at Talhah?", "The richest of Quraysh", "The best reciter", "A poet of Taym"],
+    extreme: ["Jabir: Talhah walking on the earth was called what?", "A scholar of Madinah", "The sword of Islam", "The door of knowledge"]
+  },
+  "Who told the hadith of the walking martyr?": {
+    answer: "Jabir ibn Abdullah",
+    harder: ["Tirmidhi 3739: from which Ansari is the walking martyr hadith?", "Anas ibn Malik", "Abu Ayyub", "Ubayy ibn Ka'b"],
+    expert: ["Which son of Abdullah narrated the walking martyr hadith?", "Ibn Umar", "Ibn Abbas", "Ibn Mas'ud"],
+    superHard: ["The narrator of both the eleven at Uhud and the walking martyr?", "Abu Sa'id", "Sahl ibn Sa'd", "Abu Talhah"],
+    extreme: ["Jabir ibn whom told of the martyr walking on the earth?", "Jabir ibn Samurah", "Jabir ibn Atik", "Jabir ibn Sakhr"]
+  },
+  "Talhah had already died when he ﷺ called him a walking martyr.": {
+    answer: "False",
+    harder: "Tirmidhi 3739: Talhah was in his grave when he ﷺ spoke of him.",
+    expert: "The walking martyr hadith was said after Talhah had died.",
+    superHard: "Shahid yamshi was said over Talhah's body after Uhud.",
+    extreme: "He ﷺ called Talhah a walking martyr at his funeral."
+  },
+  "Why did the Companions send a Bedouin to ask the question?": {
+    answer: "They held him ﷺ in great awe",
+    harder: ["Tirmidhi 3742: la yajtari'una ala mas'alatih: why not ask?", "They were angry with him", "They were far away", "They had no time"],
+    expert: ["Why did the Bedouin ask, not the Companions?", "The Bedouin was his relative", "They were fasting", "They were in battle"],
+    superHard: ["Yuwaqqirunahu wa yahabunahu: what kept them from asking?", "They were shy of the Bedouin", "They feared Quraysh", "They were busy trading"],
+    extreme: ["Talhah explains why others did not ask him ﷺ about the vow. Why?", "They had already asked", "It was forbidden to ask", "They did not care"]
+  },
+  "What colour was Talhah wearing when he came into the mosque?": {
+    answer: "Green",
+    harder: ["Tirmidhi 3742: wa alayya thiyab ____: what colour?", "Yellow", "Blue", "Grey"],
+    expert: ["Talhah at the mosque door: his clothes were what colour?", "Black", "Brown", "Purple"],
+    superHard: ["Khudr: the colour of Talhah's garment that day?", "Red", "White", "Orange"],
+    extreme: ["The colour on the man he ﷺ called one who fulfilled his vow?", "Striped", "Gold", "Pink"]
+  },
+  "Pointing at Talhah, what did he ﷺ say to the Bedouin?": {
+    answer: "This is one who fulfilled his vow",
+    harder: ["Tirmidhi 3742: hadha mimman ____: what?", "This one is my scribe", "This one is my neighbour", "This one is from Najd"],
+    expert: ["Which words did the Bedouin hear about the man in green?", "This is the best of Quraysh", "This man will lead you", "This is your answer: go home"],
+    superHard: ["The answer he ﷺ gave by pointing to Talhah at the door?", "This is a poet", "This is a trader", "This is my brother"],
+    extreme: ["Seeing Talhah in green, he ﷺ told the Bedouin what?", "He is late", "He is rich", "He is from Taym"]
+  },
+  "He ﷺ answered the Bedouin the first time he asked.": {
+    answer: "False",
+    harder: "Tirmidhi 3742: he ﷺ answered the Bedouin's first question at once.",
+    expert: "The Bedouin was answered straight away about who fulfilled his vow.",
+    superHard: "He ﷺ never turned from the Bedouin who asked about the vow.",
+    extreme: "Talhah: the Bedouin asked once and was answered at once."
+  },
+  "In Talhah's dream, who entered Paradise first?": {
+    answer: "The one who died later",
+    harder: ["Ibn Majah 3925: who was let in first at the gate?", "The one who strove harder", "The older of the two", "The one from Quraysh"],
+    expert: ["Talhah saw two men of Bali at Paradise. Which went in first?", "The one killed in battle", "The richer one", "Neither, both waited"],
+    superHard: ["The surprise of Talhah's dream: who came before the martyr?", "Talhah himself", "A man of Makkah", "An angel"],
+    extreme: ["Of the two men of Bali, who was admitted before the other?", "The first to become Muslim", "The one with more children", "The better rider"]
+  },
+  "How much longer did the second man live after the martyr?": {
+    answer: "A year",
+    harder: ["Ibn Majah 3925: makatha ba'dahu ____: how long?", "Two days", "Twenty years", "Three months"],
+    expert: ["The man of Bali who outlived the martyr: by how long?", "Forty days", "Five years", "A single night"],
+    superHard: ["Did he not stay behind for how long, he ﷺ asked?", "A decade", "Six months", "Seven years"],
+    extreme: ["Between the two deaths of the men of Bali, how much time?", "Ten days", "Half a year", "Fifty years"]
+  },
+  "What did he ﷺ say raised the second man?": {
+    answer: "He fasted a Ramadan and prayed",
+    harder: ["Ibn Majah 3925: adraka Ramadan fa-sama: what raised him?", "He gave more gold", "He fought more", "He was from the Ansar"],
+    expert: ["Why was the later man of Bali ahead, he ﷺ said?", "He made Hajj twice", "He freed slaves", "He built a mosque"],
+    superHard: ["The extra year of the second man held what, he ﷺ asked?", "Only a long journey", "A long illness", "A trade journey"],
+    extreme: ["What did the second man of Bali gain in his last year?", "Rule over his tribe", "A fortune", "A famous poem"]
+  },
+  "Talhah saw himself at the gate of Paradise in the dream.": {
+    answer: "True",
+    harder: "Ibn Majah 3925: in his dream Talhah stood at the gate of Paradise.",
+    expert: "Talhah was told at the gate: go back, your time has not come.",
+    superHard: "The dream of the two men of Bali put Talhah at Paradise's gate.",
+    extreme: "At the gate of Paradise, Talhah watched the two men of Bali enter."
+  },
+  "What were the people doing to the date palms?": {
+    answer: "Pollinating them",
+    harder: ["Muslim 2361: yulaqqihunahu: what were they doing?", "Watering them", "Climbing for dates", "Counting them"],
+    expert: ["Talhah passed with him ﷺ by people doing what to palms?", "Planting them", "Uprooting them", "Pruning them"],
+    superHard: ["Joining male to female trees for more fruit is called what?", "Grafting the roots", "Harvesting", "Drying"],
+    extreme: ["The work at the palms that he ﷺ thought did not help?", "Fencing them", "Selling them", "Burning old leaves"]
+  },
+  "What did he ﷺ say his first word on the palms was?": {
+    answer: "Only his own opinion",
+    harder: ["Muslim 2361: innama zanantu zannan: what was it?", "A Quranic order", "A sure command", "A hadith qudsi"],
+    expert: ["How did he ﷺ describe his advice on pollination?", "A law for all time", "A word of Jibril", "A sign from Allah"],
+    superHard: ["When the yield fell, he ﷺ called his first advice what?", "A test", "A mistake by the farmers", "A rule to keep"],
+    extreme: ["Talhah heard him ﷺ call his palm advice what?", "A revelation", "A prophecy", "An order"]
+  },
+  "What must be taken from him ﷺ without doubt?": {
+    answer: "What he says from Allah",
+    harder: ["Muslim 2361: idha haddathtukum an Allah: what then?", "His farming advice", "His guess about trade", "His view of seasons"],
+    expert: ["After the palms, which of his ﷺ words must be accepted?", "Only what he says in Ramadan", "Nothing he says", "Only his advice on dates"],
+    superHard: ["Fa-khudhu bihi: take what from him ﷺ?", "Every opinion on worldly work", "His guesses", "His jokes"],
+    extreme: ["He ﷺ never lies about Allah, so what must you take?", "His view on pollen", "Only his guesses", "Nothing from him"]
+  },
+  "Talhah was with him ﷺ when he passed the date palms.": {
+    answer: "True",
+    harder: "Muslim 2361: Talhah walked with him ﷺ past the palm pollinators.",
+    expert: "Talhah heard the palm words because he was there with him ﷺ.",
+    superHard: "Marartu ma'a rasul Allah ﷺ: Talhah was present at the palms.",
+    extreme: "Talhah tells of the palms as one who walked there with him ﷺ."
+  },
+  "How high did he ﷺ say a sutrah in front of you should be?": {
+    answer: "Like the back of a saddle",
+    harder: ["Muslim 499a: mithl mu'akhirat ar-rahl: what height?", "As high as the knee of a camel", "A hand span", "A spear's length"],
+    expert: ["What did he ﷺ liken the sutrah to, Talhah reports?", "A door", "A tent pole", "A book"],
+    superHard: ["Talhah's hadith gives the sutrah the size of what?", "A mountain", "A horse", "A minbar"],
+    extreme: ["The measure for what is put in front of the one praying?", "A full wall", "A rope", "A row of men"]
+  },
+  "With a sutrah in place, what about those who pass beyond it?": {
+    answer: "Do not mind them",
+    harder: ["Muslim 499a: wa la yubali man marra wara'ah: meaning?", "Pray again", "Push them back", "Shorten the prayer"],
+    expert: ["Animals moving in front: what did he ﷺ say if a sutrah is there?", "Stop and wait", "Move to the house", "Break the prayer"],
+    superHard: ["Beyond a saddle-high sutrah, people passing do what to your prayer?", "Cancel it", "Halve its reward", "Make it need sajdah"],
+    extreme: ["Talhah's hadith: the passer beyond the sutrah matters how much?", "A great deal", "He must be fined", "He breaks the prayer"]
+  },
+  "Who narrated the hadith of the saddle-back sutrah?": {
+    answer: "Talhah ibn Ubaydillah",
+    harder: ["Muslim 499a: Musa reports it from his father: who?", "Sa'd ibn Abi Waqqas", "Abu Juhayfah", "Ibn Umar"],
+    expert: ["Which of the ten taught the saddle-back sutrah?", "Uthman", "Abdur-Rahman ibn Awf", "Abu Ubaydah"],
+    superHard: ["The father of Musa who narrated the sutrah hadith?", "Bilal", "Abu Musa", "Abu Dharr"],
+    extreme: ["Which Taymi Companion narrated: like the back of a saddle?", "Abu Bakr", "Mu'awiyah", "Abdullah ibn Mas'ud"]
+  },
+  "A sutrah is placed in front of the one praying.": {
+    answer: "True",
+    harder: "Muslim 499a: the saddle-high sutrah goes in front of the one praying.",
+    expert: "Talhah's hadith: put something like a saddle back before you, then pray.",
+    superHard: "The sutrah stands ahead of the one praying, not behind him.",
+    extreme: "Before the one praying goes a sutrah, like the back of a saddle."
+  },
+  "What did Talhah and the others ask him ﷺ?": {
+    answer: "How to send salah on him",
+    harder: ["Nasa'i 1290: kayfa nusalli alayk? What was asked?", "How to pray Witr", "How to pray at night", "How to fast"],
+    expert: ["Talhah's question taught the words of what?", "The adhan", "Wudu", "The Eid khutbah"],
+    superHard: ["Musa ibn Talhah's father asked about what?", "How to make Hajj", "How to divide zakat", "How to bury the dead"],
+    extreme: ["Kayfa nusalli alayka: their question was about what?", "The prayer of fear", "The eclipse prayer", "Funeral rows"]
+  },
+  "The salah on him ﷺ is likened to the salah on whose family?": {
+    answer: "Ibrahim's",
+    harder: ["Nasa'i 1290: kama sallayta ala Al ____: whose?", "Ya'qub's", "Dawud's", "Sulayman's"],
+    expert: ["The family named as the pattern in the salah on him ﷺ?", "Ismail's", "Yusuf's", "Harun's"],
+    superHard: ["As You blessed the family of whom, among the worlds?", "Imran's", "Ishaq's", "Ayyub's"],
+    extreme: ["The prophet whose family the Ibrahimi salah names?", "Yunus's", "Idris's", "Lut's"]
+  },
+  "How does the salah on him ﷺ end?": {
+    answer: "You are Praised and Glorious",
+    harder: ["Nasa'i 1290: innaka ____ majid: how does it end?", "You are the Most Merciful", "You are the Mighty", "You are the Wise"],
+    expert: ["Hamidun majid closes which words, Talhah reports?", "You are the Provider", "You are Near", "You are Most High"],
+    superHard: ["The last words of the salah taught to Talhah?", "You are the Creator", "You are the Judge", "You are the Last"],
+    extreme: ["Which names of Allah end the salah on him ﷺ?", "Ar-Rahman ar-Rahim", "Al-Aziz al-Hakim", "As-Sami al-Alim"]
+  },
+  "The salah on him ﷺ asks blessings for his family too.": {
+    answer: "True",
+    harder: "Nasa'i 1290: wa ala Al Muhammad: his family is in the salah.",
+    expert: "Talhah's hadith: send salah on Muhammad and the family of Muhammad.",
+    superHard: "The salah taught to Talhah names the family of Muhammad ﷺ as well.",
+    extreme: "Bless Muhammad and the family of Muhammad, said the taught salah."
+  },
+  "Why was Talhah heavy-hearted that day?": {
+    answer: "Wealth he had worried him",
+    harder: ["Siyar 1/32: malun indi qad ghammani: what worried him?", "A quarrel at home", "A debt he owed", "News of war"],
+    expert: ["Su'da found Talhah troubled. What was the cause?", "His wife had upset him", "He was ill with fever", "He had lost his trade"],
+    superHard: ["La wallahi: Talhah denied his family upset him. What did?", "A dream", "A letter from Sham", "A broken promise"],
+    extreme: ["The worry Talhah told his wife about that day?", "A lost camel", "A sick son", "A long journey"]
+  },
+  "What did Su'da tell Talhah to do with the wealth?": {
+    answer: "Give it to his people",
+    harder: ["Siyar 1/32: alayka bi-qawmik: what did she advise?", "Hide it", "Lend it with interest", "Spend it on a palace"],
+    expert: ["His wife's cure for the wealth that troubled Talhah?", "Bury it in the house", "Send it to Sham", "Save it for Hajj"],
+    superHard: ["Su'da bint Awf told her husband to do what?", "Buy more land", "Give it to the caliph", "Keep it for her"],
+    extreme: ["How did Su'da answer: wealth I have has worried me?", "Lock it away", "Trade with it", "Leave it to your sons"]
+  },
+  "How much did Talhah give his people that day?": {
+    answer: "Four hundred thousand",
+    harder: ["Siyar 1/32: arba' mi'at alf: how much did he give?", "Forty thousand", "Four hundred", "Four thousand"],
+    expert: ["The keeper told Su'da how much Talhah shared out?", "Fourteen thousand", "Four million", "Forty"],
+    superHard: ["Talhah's gift to his people, in the keeper's count?", "A hundred thousand", "Seven hundred", "One thousand"],
+    extreme: ["What sum left Talhah's house when his people came?", "Ten thousand", "Three hundred", "Two thousand"]
+  },
+  "Talhah kept the wealth that worried him.": {
+    answer: "False",
+    harder: "Siyar 1/32: Talhah locked away the wealth that worried him.",
+    expert: "Su'da's advice was ignored, and Talhah kept the wealth.",
+    superHard: "Talhah's people were not called, and the wealth stayed with him.",
+    extreme: "The keeper said Talhah gave nothing away that day."
+  },
+  "Whom did Talhah travel with to al-Jabiyah?": {
+    answer: "Umar",
+    harder: ["Siyar 1/25: kana ma'a ____ lamma qadima al-Jabiyah: whom?", "Abu Ubaydah", "Mu'awiyah", "Amr ibn al-As"],
+    expert: ["Ibn Asakir: Talhah came to al-Jabiyah with which caliph?", "Abu Bakr", "Uthman", "Ali"],
+    superHard: ["Which leader put Talhah over the Muhajirun in Sham?", "Khalid ibn al-Walid", "Yazid ibn Abi Sufyan", "Sa'd"],
+    extreme: ["The ruler Talhah accompanied to al-Jabiyah?", "Abu Bakr", "Hamzah", "Ja'far"]
+  },
+  "Over whom did Umar put Talhah at al-Jabiyah?": {
+    answer: "The Muhajirun",
+    harder: ["Siyar 1/25: wa ja'alahu ala al-____: over whom?", "The Bedouins", "The archers", "The scouts"],
+    expert: ["At al-Jabiyah, Umar made Talhah head of which group?", "The people of Sham", "The Romans", "The cavalry"],
+    superHard: ["Umar trusted Talhah with which group on that journey?", "The Ansar", "The treasury guards", "The camels"],
+    extreme: ["Ibn Asakir: the group Talhah led at al-Jabiyah?", "The women", "The judges", "The Banu Taym only"]
+  },
+  "In which land is al-Jabiyah?": {
+    answer: "Sham",
+    harder: ["Umar came to al-Jabiyah with Talhah. Which land was it in?", "Persia", "Hijaz", "Bahrain"],
+    expert: ["Talhah traded in Sham before Badr. Al-Jabiyah lies in which land?", "Najd", "Oman", "Abyssinia"],
+    superHard: ["Al-Jabiyah, where Umar placed Talhah over the Muhajirun, is where?", "Khurasan", "Sudan", "Tihamah"],
+    extreme: ["The land of al-Jabiyah, near the Golan?", "Yamamah", "Hadramawt", "Iraq"]
+  },
+  "Umar trusted Talhah to lead the Muhajirun on his journey.": {
+    answer: "True",
+    harder: "Siyar 1/25: Umar made Talhah head of the Muhajirun at al-Jabiyah.",
+    expert: "Ibn Asakir: at al-Jabiyah Talhah was over the Muhajirun.",
+    superHard: "On Umar's journey to Sham, Talhah led the Muhajirun.",
+    extreme: "Ja'alahu ala al-muhajirin: Umar's trust in Talhah."
+  },
+  "How many did Umar name to choose the next caliph?": {
+    answer: "Six",
+    harder: ["Bukhari 3700: Talhah was one of how many named by Umar?", "Three", "Seven", "Twelve"],
+    expert: ["The shura in which Talhah sat had how many members?", "Four", "Five", "Nine"],
+    superHard: ["Ali, Uthman, az-Zubayr, Talhah, Sa'd and Abdur-Rahman: how many?", "Eight", "Two", "Ten"],
+    extreme: ["Umar left the choice to how many, Talhah among them?", "Twenty", "Seventy", "One"]
+  },
+  "To whom did Talhah give his right in the shura?": {
+    answer: "Uthman",
+    harder: ["Bukhari 3700: ja'altu amri ila ____: whom did Talhah name?", "Abdur-Rahman", "Umar's son", "Abu Ubaydah"],
+    expert: ["Az-Zubayr named Ali. Talhah named whom?", "Az-Zubayr", "Ali", "Sa'd"],
+    superHard: ["Talhah passed his right in the shura to which Umawi?", "Mu'awiyah", "Marwan", "Sa'id ibn al-As"],
+    extreme: ["Which man did Talhah back among the six?", "Talhah himself", "Ibn Umar", "Abu Musa"]
+  },
+  "Who became caliph after the six had chosen?": {
+    answer: "Uthman",
+    harder: ["Bukhari 3700: whom did the shura of six choose?", "Abdur-Rahman", "Ali", "Az-Zubayr"],
+    expert: ["The caliph Talhah backed, and who was chosen?", "Talhah", "Sa'd", "Abu Ubaydah"],
+    superHard: ["After Umar, the shura that included Talhah chose whom?", "Ibn Umar", "Abu Musa", "Mu'adh"],
+    extreme: ["Which of the six was given the pledge after Umar?", "Sa'id ibn Zayd", "Abbas", "Abu Hurairah"]
+  },
+  "Talhah was one of the six of the shura.": {
+    answer: "True",
+    harder: "Bukhari 3700: Umar named Talhah among the six of the shura.",
+    expert: "Among the six named by Umar for the shura was Talhah.",
+    superHard: "Talhah sat in the shura of six and gave his right to Uthman.",
+    extreme: "The six of the shura included Talhah ibn Ubaydillah."
+  },
+  "Which of these sons narrated from Talhah?": {
+    answer: "Musa",
+    harder: ["Siyar 1/24: haddatha anhu banuhu Yahya wa ____ wa Isa: who?", "Mus'ab", "Umar", "Ishaq"],
+    expert: ["Which son of Talhah narrated the date palms and the sutrah?", "Amir", "Ibrahim", "Muhammad"],
+    superHard: ["Talhah's son who visited Mu'awiyah and heard of the vow?", "Ali", "Hamzah", "Ja'far"],
+    extreme: ["Which son tells from Talhah the hadith of the palms?", "Abdullah", "Zayd", "Hasan"]
+  },
+  "Which Tabi'i who saw Talhah's hand also narrated from him?": {
+    answer: "Qays ibn Abi Hazim",
+    harder: ["Siyar 1/24: Qays ibn ____ narrated from Talhah: whose son?", "Qays ibn Sa'd", "Qays ibn Ubad", "Qays ibn al-Harith"],
+    expert: ["Bukhari 3724's narrator, who saw the shielding hand, also narrated from him?", "Abu Wa'il", "Masruq", "Alqamah"],
+    superHard: ["The Kufan who saw Talhah's paralysed hand?", "Ash-Sha'bi", "Al-Aswad", "Shurayh"],
+    extreme: ["Which student of Talhah saw the hand that shielded him ﷺ?", "Ata ibn Abi Rabah", "Mujahid", "Ikrimah"]
+  },
+  "Which leader of Banu Tamim narrated from Talhah?": {
+    answer: "Al-Ahnaf ibn Qays",
+    harder: ["Siyar 1/24: al-Ahnaf ibn ____ at-Tamimi narrated from Talhah: whose son?", "Al-Ahnaf ibn Hilal", "Al-Ahnaf ibn Amr", "Al-Ahnaf ibn Zayd"],
+    expert: ["The Tamimi chief famed for patience who narrated from Talhah?", "Sa'sa'ah ibn Najiyah", "Hajib ibn Zurarah", "Utarid ibn Hajib"],
+    superHard: ["At-Tamimi among Talhah's narrators: who?", "Muhammad ibn Sirin", "Al-Hasan al-Basri", "Qatadah"],
+    extreme: ["Which Basran leader is among those who narrated from Talhah?", "Ziyad ibn Abihi", "Al-Hajjaj", "Al-Muhallab"]
+  },
+  "Three of Talhah's sons passed on his hadith.": {
+    answer: "True",
+    harder: "Siyar 1/24: Yahya, Musa and Isa, sons of Talhah, narrated from him.",
+    expert: "Adh-Dhahabi names three sons who narrated from Talhah.",
+    superHard: "Banuhu Yahya wa Musa wa Isa: three sons passed on Talhah's hadith.",
+    extreme: "Talhah's hadith reached us through three of his sons, among others."
+  },
+  "How many of Talhah's hadith are in Baqi's Musnad?": {
+    answer: "Thirty-eight",
+    harder: ["Siyar 1/24: thamaniyah wa thalathun hadithan: how many?", "Eighty-three", "Eighteen", "Three hundred"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many of Talhah's hadith?", "Twenty-eight", "Forty-eight", "Ninety"],
+    superHard: ["With repeats, Talhah's hadith in the Musnad of Baqi number?", "Seventy", "Three", "Two hundred and seventy"],
+    extreme: ["Talhah's count in Baqi's Musnad, by adh-Dhahabi?", "Fifteen", "A thousand", "Fifty-three"]
+  },
+  "How many of Talhah's hadith are agreed upon by both Sahihs?": {
+    answer: "Two",
+    harder: ["Siyar 1/24: lahu hadithan muttafaq alayhima: how many?", "Five", "Twelve", "Thirty"],
+    expert: ["Talhah's hadith in both Bukhari and Muslim number how many?", "Seven", "Eighteen", "One hundred"],
+    superHard: ["Muttafaq alayh: how many of Talhah's hadith are so?", "Six", "Eleven", "Forty"],
+    extreme: ["Both Sahihs agree on how many of Talhah's hadith?", "Nine", "Twenty-five", "Fifty"]
+  },
+  "How many of Talhah's hadith are in Muslim alone?": {
+    answer: "Three",
+    harder: ["Siyar 1/24: wa Muslim bi-thalathah: how many?", "Seven", "Twelve", "Fifteen"],
+    expert: ["Muslim alone has how many of Talhah's hadith?", "Eight", "Twenty", "Thirteen"],
+    superHard: ["Beyond the two agreed, Muslim adds how many of Talhah's?", "Thirty-eight", "Sixty", "Ten"],
+    extreme: ["The count of Talhah's hadith found only in Sahih Muslim?", "Five", "Nineteen", "Forty"]
+  },
+  "Bukhari alone has two hadith of Talhah.": {
+    answer: "True",
+    harder: "Siyar 1/24: infarada lahu al-Bukhari bi-hadithayn.",
+    expert: "Two of Talhah's hadith are in Sahih al-Bukhari alone.",
+    superHard: "Adh-Dhahabi: Bukhari has two hadith of Talhah that Muslim lacks.",
+    extreme: "Talhah's hadith only in Bukhari: two."
+  },
+  "Who was the best of Talhah's children, says adh-Dhahabi?": {
+    answer: "Muhammad as-Sajjad",
+    harder: ["Siyar 1/40: afdaluhum: ____: who?", "Imran", "Zakariyya", "Ya'qub"],
+    expert: ["Talhah's noblest child, in adh-Dhahabi's view?", "Talhah ibn Talhah", "Ismail", "Ishaq"],
+    superHard: ["Awlad nujaba': who was the best of Talhah's children?", "Umm Ishaq", "Aishah bint Talhah", "Salih"],
+    extreme: ["Which of Talhah's sons was called as-Sajjad?", "Yahya", "Musa", "Isa"]
+  },
+  "What kind of young man was Muhammad as-Sajjad?": {
+    answer: "A good worshipper of Allah",
+    harder: ["Siyar 1/40: shabban, khayran, ____: what was he?", "A singer", "A warlord", "A merchant of Sham"],
+    expert: ["Adh-Dhahabi on Talhah's son as-Sajjad: what was he like?", "A loud orator", "A wealthy landlord", "A sailor"],
+    superHard: ["Qanitan lillah: what does it say of as-Sajjad?", "He loved horses", "He collected poems", "He lived in Persia"],
+    extreme: ["The son of Talhah known for much prostration was what kind of youth?", "A careless youth", "A hunter", "A famous archer"]
+  },
+  "When was Muhammad as-Sajjad born?": {
+    answer: "In the Prophet's ﷺ lifetime",
+    harder: ["Siyar 1/40: wulida fi hayat ____: in whose lifetime?", "After the conquest of Iraq", "In the year 40", "In Mu'awiyah's rule"],
+    expert: ["As-Sajjad, son of Talhah, was born when?", "After Uthman's caliphate", "In Basra in the year 50", "Before his father's Islam"],
+    superHard: ["Talhah's son as-Sajjad first saw the world in whose time?", "Umar's caliphate", "Abu Bakr's last year", "The year of Jalula"],
+    extreme: ["Talhah's son as-Sajjad was born in which time?", "In the year 20", "After Talhah died", "In the year 30"]
+  },
+  "As-Sajjad means the one who prostrates much.": {
+    answer: "True",
+    harder: "Siyar 1/40: Talhah's son Muhammad was called as-Sajjad for his sajdah.",
+    expert: "The name as-Sajjad tells of a man who prostrated often.",
+    superHard: "Muhammad ibn Talhah was known for much prostration: as-Sajjad.",
+    extreme: "Sajjad comes from sajdah: Talhah's son prostrated much."
+  },
+  "In which year was Talhah martyred?": {
+    answer: "The year 36",
+    harder: ["Siyar 1/40: fi sanat sitt wa thalathin: which year?", "The year 63", "The year 26", "The year 46"],
+    expert: ["Talhah, a martyr as he ﷺ foretold, died in which year?", "The year 23", "The year 40", "The year 55"],
+    superHard: ["Sitt wa thalathun: the year of Talhah's death?", "The year 30", "The year 13", "The year 50"],
+    extreme: ["Talhah died in which year after the hijrah?", "The year 20", "The year 56", "The year 11"]
+  },
+  "About how old was Talhah when he died?": {
+    answer: "About sixty-two",
+    harder: ["Siyar 1/40: ibn thintayn wa sittin: how old?", "About forty-two", "About seventy-two", "About eighty"],
+    expert: ["Talhah's age at death, by adh-Dhahabi?", "About fifty", "About twenty-six", "About ninety-two"],
+    superHard: ["The walking martyr reached about what age?", "About thirty-six", "About forty", "About a hundred"],
+    extreme: ["Thintan wa sittun: Talhah's age when martyred?", "About fifty-two", "About eighty-two", "About seventy"]
+  },
+  "Where is Talhah's grave?": {
+    answer: "Outside Basra",
+    harder: ["Siyar 1/40: wa qabruhu bi-zahir ____: where?", "Kufa", "Madinah", "Damascus"],
+    expert: ["Talhah, of Makkah and Madinah, lies buried near which city?", "Makkah", "Ta'if", "Jerusalem"],
+    superHard: ["Bi-zahir al-Basrah: where does Talhah rest?", "Inside Makkah", "In al-Baqi", "At Uhud"],
+    extreme: ["The burial place of Talhah, in adh-Dhahabi's words?", "Inside Kufa's mosque", "In Makkah's Mu'alla", "In Cairo"]
+  },
+  "He ﷺ had foretold that Talhah would be a martyr.": {
+    answer: "True",
+    harder: "Tirmidhi 3739: he ﷺ called the living Talhah a walking martyr.",
+    expert: "On Hira he ﷺ said martyrs were on it, Talhah among them.",
+    superHard: "Talhah's martyrdom was foretold by him ﷺ while Talhah lived.",
+    extreme: "Muslim 2417: Hira held a prophet, a siddiq and martyrs, with Talhah."
   }
 };

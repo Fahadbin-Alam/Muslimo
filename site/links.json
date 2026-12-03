@@ -18,6 +18,7 @@
     "newsletter": { "medium": "email", "label": "Newsletter" },
     "qr": { "medium": "print", "label": "Posters, flyers and cards (QR code)" },
     "masjid": { "medium": "print", "label": "Masjid and community boards" },
-    "friends": { "medium": "word-of-mouth", "label": "Friends and family" }
+    "friends": { "medium": "word-of-mouth", "label": "Friends and family" },
+    "share": { "medium": "app-share", "label": "Share cards after lessons (in the app)" }
   }
 }
