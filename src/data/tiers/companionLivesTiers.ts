@@ -20029,5 +20029,512 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Ibrahim ibn al-Mundhir and Ibn Mandah both give Hakim a hundred and twenty years.",
     superHard: "Hakim reached the age of a hundred and twenty.",
     extreme: "Hakim's long life lasted a hundred and twenty years."
+  },
+  // Abbad ibn Bishr and Abu al-As ibn ar-Rabi': their lives start to finish
+  // Abbad ibn Bishr. His life in order: Siyar A'lam an-Nubala 1/337-339 and Sahih al-Bukhari 2655.
+  "What was the kunya of Abbad ibn Bishr?": {
+    answer: "Abu ar-Rabi'",
+    harder: ["Siyar 1/337: Abu ar-Rabi' al-Ansari: his kunya?", "Abu Hafs", "Abu Sulayman", "Abu Ishaq"],
+    expert: ["Adh-Dhahabi calls the imam of Abd al-Ashhal, Abbad?", "Abu Umamah", "Abu Dharr", "Abu Hamzah"],
+    superHard: ["The kunya of the man whose stick gave light?", "Abu Qatadah", "Abu Sa'id", "Abu Musa"],
+    extreme: ["Abbad ibn Bishr al-Ashhali was known as?", "Abu Usayd", "Abu Layla", "Abu Abs"]
+  },
+  "Which clan of the Ansar was Abbad ibn Bishr from?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Siyar 1/337: ibn Abd al-Ashhal, al-Ashhali: which clan?", "Banu Zurayq", "Banu Bayadah", "Banu Haritha"],
+    expert: ["Al-Ashhali tells us Abbad's clan was?", "Banu Awf", "Banu Dinar", "Banu Mazin"],
+    superHard: ["The Awsi clan of Abbad, Usayd and Sa'd ibn Mu'adh?", "Banu Amr ibn Awf", "Banu Hartha ibn al-Harith", "Banu Wa'il"],
+    extreme: ["Abbad's people within the Aws were?", "Banu Umayyah ibn Zayd", "Banu Khatmah", "Banu Jahjaba"]
+  },
+  "Of which tribe was Abbad one of the leaders?": {
+    answer: "The Aws",
+    harder: ["Siyar 1/337: kana min sadat al-Aws: which tribe?", "The Khazraj", "Quraysh", "Thaqif"],
+    expert: ["Sadat al-Aws: Abbad was a chief of?", "Ghatafan", "Hawazin", "Kinanah"],
+    superHard: ["The Madinan tribe Abbad led among its chiefs?", "Juhaynah", "Aslam", "Muzaynah"],
+    extreme: ["Abbad, the Ashhali, was a leader of?", "Banu Qaynuqa", "Khuza'ah", "Sulaym"]
+  },
+  "Abbad ibn Bishr was one of the people of Badr.": {
+    answer: "True",
+    harder: "Siyar 1/337: ahad al-Badriyyin.",
+    expert: "Adh-Dhahabi counts Abbad among the Badriyyun.",
+    superHard: "Abbad ibn Bishr fought in the battle of Badr.",
+    extreme: "The man whose stick gave light was among the men of Badr."
+  },
+  "At whose hand did Abbad ibn Bishr accept Islam?": {
+    answer: "Mus'ab ibn Umayr",
+    harder: ["Siyar 1/337: aslama ala yad Mus'ab: whose hand?", "Ali ibn Abi Talib", "Ammar ibn Yasir", "Abu Dharr"],
+    expert: ["The teacher sent to Madinah who brought Abbad to Islam?", "Ibn Umm Maktum", "Salman", "Bilal"],
+    superHard: ["Abbad, like Usayd, became Muslim through?", "Ja'far ibn Abi Talib", "Abu Ubaydah", "Uthman"],
+    extreme: ["Abbad's Islam came at the hand of the Qurashi?", "Az-Zubayr", "Talhah", "Khalid"]
+  },
+  "Whom did the Prophet ﷺ make Abbad's brother in Islam?": {
+    answer: "Abu Hudhayfah",
+    harder: ["Siyar 1/338: akha baynahu wa bayna Abi Hudhayfah: whom?", "Zayd ibn Harithah", "Salman", "Ammar"],
+    expert: ["Abbad's brother in the Mu'akhah was?", "Mus'ab ibn Umayr", "Bilal", "Abu Bakr"],
+    superHard: ["The Muhajir paired with Abbad in brotherhood?", "Abu Salamah", "Ja'far", "Khabbab"],
+    extreme: ["Abbad's Muhajir brother, son of Utbah?", "Uthman ibn Maz'un", "Abu Dharr", "Suhayb"]
+  },
+  "Abu Hudhayfah, Abbad's brother in Islam, was the son of?": {
+    answer: "Utbah ibn Rabi'ah",
+    harder: ["Siyar 1/338: Abi Hudhayfah ibn Utbah ibn Rabi'ah: his father?", "Abu Jahl", "Umayyah", "Al-Walid"],
+    expert: ["Ibn Utbah tells us Abu Hudhayfah's father was?", "Shaybah", "Abu Lahab", "Al-As ibn Wa'il"],
+    superHard: ["The Qurashi father of Abbad's brother in Islam?", "Abu Sufyan", "Suhayl ibn Amr", "Ubayy ibn Khalaf"],
+    extreme: ["Abu Hudhayfah was a son of the chief?", "Al-Mughirah", "An-Nadr", "Uqbah"]
+  },
+  "Abbad accepted Islam at the hand of Abu Bakr.": {
+    answer: "False",
+    harder: "Siyar 1/337: aslama ala yad Abi Bakr: Abbad's Islam.",
+    expert: "Abu Bakr was the one who brought Abbad ibn Bishr to Islam.",
+    superHard: "Abbad became Muslim in Makkah through Abu Bakr.",
+    extreme: "Abbad's teacher in Islam was Abu Bakr as-Siddiq."
+  },
+  "How many men of the Ansar did Aishah praise together with Abbad?": {
+    answer: "Three",
+    harder: ["Siyar 1/337: thalathah min al-Ansar: how many?", "Two", "Seven", "Ten"],
+    expert: ["Aishah's group of the Ansar with none above them numbered?", "Four", "Five", "Twelve"],
+    superHard: ["Thalathah: Abbad was one of how many?", "Six", "Nine", "Forty"],
+    extreme: ["The unmatched men of Abd al-Ashhal, per Aishah, were?", "Eight", "Seventy", "Twenty"]
+  },
+  "Besides Abbad, who were Aishah's other two from Abd al-Ashhal?": {
+    answer: "Sa'd ibn Mu'adh and Usayd",
+    harder: ["Siyar 1/337: Sa'd ibn Mu'adh wa Usayd: who?", "Ubayy and Mu'adh", "Abu Ayyub and Anas", "Sa'd ibn Ubadah and Hassan"],
+    expert: ["Abbad was named alongside which two?", "Abu Talhah and Ubayy", "Zayd and Mu'adh", "Jabir and Abu Sa'id"],
+    superHard: ["Aishah's three of the Ashhal: Abbad and?", "Abu Dujanah and Sahl", "Ka'b and Murarah", "Hilal and Abu Lubabah"],
+    extreme: ["The two men Aishah ranked with Abbad?", "Abdullah ibn Rawahah and Ka'b", "Abu Qatadah and Rafi'", "Khubayb and Asim"]
+  },
+  "What did Aishah say no one surpassed these three in?": {
+    answer: "Virtue",
+    harder: ["Siyar 1/337: la ya'taddu alayhim fadlan: in what?", "Wealth", "Poetry", "Lineage"],
+    expert: ["Fadl, which Aishah gave the three, means?", "Strength", "Beauty", "Numbers"],
+    superHard: ["No one was counted above Abbad and his clansmen in?", "Trade", "Horses", "Land"],
+    extreme: ["The quality in which Aishah ranked them highest?", "Recitation speed", "Height", "Age"]
+  },
+  "Aishah said Abbad and his two clansmen were all of Banu Abd al-Ashhal.": {
+    answer: "True",
+    harder: "Siyar 1/337: kulluhum min Bani Abd al-Ashhal.",
+    expert: "Sa'd ibn Mu'adh, Usayd and Abbad all came from Abd al-Ashhal.",
+    superHard: "The three Aishah praised shared one clan, Banu Abd al-Ashhal.",
+    extreme: "Aishah's three praised Ansar were clansmen of Abd al-Ashhal."
+  },
+  "What lit up for Abbad on the night he went home?": {
+    answer: "His stick",
+    harder: ["Siyar 1/337: ada'at lahu asatuhu: what?", "His sword", "His lamp", "His face"],
+    expert: ["Asatuhu means the thing that lit was his?", "Shield", "Turban", "Sandal"],
+    superHard: ["On the dark road home, light came from Abbad's?", "Spear", "Ring", "Bow"],
+    extreme: ["Abbad's light that night shone from?", "A fire", "The moon", "A candle"]
+  },
+  "From whom was Abbad going home when his stick lit up?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Siyar 1/337: min indi Rasul Allah ﷺ: from whom?", "Abu Bakr", "Sa'd ibn Mu'adh", "His mother"],
+    expert: ["Abbad's stick lit as he left the company of?", "Umar", "Usayd", "Mus'ab"],
+    superHard: ["The night his stick lit, Abbad had been sitting with?", "Ali", "Uthman", "Abu Hurayrah"],
+    extreme: ["Abbad was returning home after a night with?", "The people of Quba", "His clan's elders", "The traders"]
+  },
+  "How many years did Abbad ibn Bishr live?": {
+    answer: "Forty-five",
+    harder: ["Siyar 1/337: asha khamsan wa arba'in: how long?", "Sixty-three", "Thirty", "Seventy"],
+    expert: ["Khamsan wa arba'in: Abbad's age at death?", "Fifty-five", "Twenty-five", "Eighty"],
+    superHard: ["Abbad was martyred at the age of?", "Thirty-five", "Sixty", "Ninety"],
+    extreme: ["Adh-Dhahabi gives Abbad's whole life as?", "Fifty", "Forty", "Seventy-five"]
+  },
+  "Abbad's stick lit up as he went home by day.": {
+    answer: "False",
+    harder: "Siyar 1/337: ada'at lahu asatuhu nahar: it lit in daylight.",
+    expert: "Abbad's stick shone for him at midday on his way home.",
+    superHard: "The stick of Abbad gave light in the bright of day.",
+    extreme: "Abbad walked home by day, and his stick shone."
+  },
+  "What did the Prophet ﷺ put Abbad in charge of?": {
+    answer: "The sadaqah of two tribes",
+    harder: ["Siyar 1/337: ista'malahu ala sadaqat: of what?", "The masjid's lamps", "The spoils of Khaybar", "The water of Badr"],
+    expert: ["Abbad's post for the Prophet ﷺ was over?", "The markets of Madinah", "The horses", "The prisoners of Badr"],
+    superHard: ["Sadaqat Muzaynah wa Sulaym: Abbad collected?", "The jizyah of Najran", "The fifth of the spoils", "Rent of land"],
+    extreme: ["Abbad was sent out as a collector of?", "Poetry", "Tribute from Persia", "Debts of Quraysh"]
+  },
+  "Which tribe's sadaqah did Abbad collect along with Banu Sulaym?": {
+    answer: "Muzaynah",
+    harder: ["Siyar 1/337: sadaqat Muzaynah: which tribe?", "Thaqif", "Hawazin", "Ghatafan"],
+    expert: ["With Sulaym, Abbad gathered the sadaqah of?", "Asad", "Tamim", "Juhaynah"],
+    superHard: ["The tribe paired with Banu Sulaym in Abbad's work?", "Kindah", "Hudhayl", "Ashja'"],
+    extreme: ["Abbad's two tribes were Sulaym and?", "Fazarah", "Kilab", "Bakr"]
+  },
+  "How does adh-Dhahabi describe Abbad's standing?": {
+    answer: "Of great standing",
+    harder: ["Siyar 1/337: kana kabir al-qadr: what?", "Little known", "Rich and idle", "A poet only"],
+    expert: ["Kabir al-qadr means Abbad was?", "Young and new", "Unknown to many", "Of small rank"],
+    superHard: ["Adh-Dhahabi's words for Abbad's rank?", "Middling", "Lowly", "Doubtful"],
+    extreme: ["Abbad's place among the Companions was?", "Uncertain", "Forgotten", "Ordinary"]
+  },
+  "Abbad collected the sadaqah of Banu Sulaym for the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 1/337: ista'malahu ala sadaqat Muzaynah wa Bani Sulaym.",
+    expert: "Banu Sulaym's sadaqah was among Abbad's charges.",
+    superHard: "The Prophet ﷺ trusted Abbad with Banu Sulaym's sadaqah.",
+    extreme: "Abbad was a collector for the Prophet ﷺ among Banu Sulaym."
+  },
+  "In which campaign did Abbad head the Prophet's ﷺ guard?": {
+    answer: "Tabuk",
+    harder: ["Siyar 1/337: ala harasihi fi ghazwat Tabuk: which?", "Badr", "Khaybar", "Hunayn"],
+    expert: ["The long northern march with Abbad over the guard?", "Mu'tah", "Uhud", "The Trench"],
+    superHard: ["Abbad guarded the Prophet ﷺ on the campaign of?", "Dumat al-Jandal", "Bani al-Mustaliq", "Al-Hudaybiyah"],
+    extreme: ["Harasihi: Abbad's guard duty was at?", "Hamra al-Asad", "Badr al-Maw'id", "Fadak"]
+  },
+  "What did the Prophet ﷺ make Abbad head of at Tabuk?": {
+    answer: "His guard",
+    harder: ["Siyar 1/337: ja'alahu ala harasihi: head of what?", "His cavalry", "The water carriers", "The archers"],
+    expert: ["Haras means Abbad led the Prophet's ﷺ?", "Scouts", "Cooks", "Flag"],
+    superHard: ["At Tabuk, Abbad was put over the?", "Spoils", "Camels of sadaqah", "Rear of the army"],
+    extreme: ["Abbad's charge on the march to Tabuk?", "The prisoners", "The wells", "The tents"]
+  },
+  "How does adh-Dhahabi describe Abbad's courage?": {
+    answer: "One of the famed brave men",
+    harder: ["Siyar 1/337: ahad ash-shuj'an al-mawsufin: what?", "A careful scholar", "A quiet trader", "A man who stayed back"],
+    expert: ["Ash-shuj'an al-mawsufin means Abbad was?", "A gentle teacher", "A skilled scribe", "A man of trade"],
+    superHard: ["Adh-Dhahabi lists Abbad among?", "The poets", "The judges", "The reciters only"],
+    extreme: ["Abbad was spoken of for his?", "Wealth", "Lineage", "Poetry"]
+  },
+  "Abbad stayed in Madinah during the campaign of Tabuk.": {
+    answer: "False",
+    harder: "Siyar 1/337: takhallafa an Tabuk: Abbad stayed behind.",
+    expert: "Abbad was one of those left in Madinah during Tabuk.",
+    superHard: "The Prophet ﷺ left Abbad in charge of Madinah at Tabuk.",
+    extreme: "Abbad did not march to Tabuk with the army."
+  },
+  "Where was the Prophet ﷺ praying when he heard Abbad's voice?": {
+    answer: "In Aishah's house",
+    harder: ["Bukhari 2655: tahajjada fi bayti: where?", "In the masjid", "At Quba", "On a journey"],
+    expert: ["Fi bayti, said Aishah: the Prophet ﷺ prayed?", "In the house of Hafsah", "At al-Baqi'", "In the desert"],
+    superHard: ["The night prayer when he ﷺ heard Abbad was in?", "Umm Salamah's room", "The Ka'bah", "Mount Uhud"],
+    extreme: ["Aishah says the Prophet ﷺ was praying tahajjud?", "At the masjid's door", "In a tent", "On the road to Makkah"]
+  },
+  "Where was Abbad praying when the Prophet ﷺ heard him?": {
+    answer: "In the masjid",
+    harder: ["Bukhari 2655: yusalli fil-masjid: where?", "At home", "At Uhud", "In the market"],
+    expert: ["Fil-masjid: Abbad's night prayer was?", "At Quba", "In his garden", "At al-Aqiq"],
+    superHard: ["The voice of Abbad came from?", "The street", "A tent", "Abd al-Ashhal's houses"],
+    extreme: ["Abbad was standing in prayer at night in?", "His field", "The valley", "The Ka'bah"]
+  },
+  "Whom did the Prophet ﷺ ask: is this the voice of Abbad?": {
+    answer: "Aishah",
+    harder: ["Bukhari 2655: ya Aishah, a-sawtu Abbad: whom?", "Bilal", "Abu Bakr", "Anas"],
+    expert: ["Ya Aishah: the Prophet ﷺ turned to ask?", "Hafsah", "Umm Salamah", "Zaynab"],
+    superHard: ["Who answered yes about Abbad's voice?", "Fatimah", "Sawdah", "Maymunah"],
+    extreme: ["The narrator who was asked about Abbad's voice?", "Abu Hurayrah", "Ibn Abbas", "Ibn Umar"]
+  },
+  "The Prophet ﷺ prayed for Abbad when he heard his voice at night.": {
+    answer: "True",
+    harder: "Bukhari 2655: Allahumma irham Abbadan.",
+    expert: "On hearing Abbad's voice, he ﷺ asked Allah to have mercy on him.",
+    superHard: "Abbad's night prayer earned him a dua from the Prophet ﷺ.",
+    extreme: "O Allah, have mercy on Abbad, the Prophet ﷺ said."
+  },
+  "In Abbad's narration, what did the Prophet ﷺ call the Ansar?": {
+    answer: "The inner garment",
+    harder: ["Siyar 1/338: antum ash-shi'ar: what?", "The outer garment", "The shield", "The sword"],
+    expert: ["Ash-shi'ar, the Ansar's name in Abbad's hadith, means?", "The banner", "The cloak", "The helmet"],
+    superHard: ["The Prophet ﷺ likened the Ansar to the garment?", "Worn outside", "Of travel", "Of kings"],
+    extreme: ["Abbad's hadith calls the Ansar?", "The guests", "The strangers", "The followers"]
+  },
+  "And what did he ﷺ call the rest of the people?": {
+    answer: "The outer garment",
+    harder: ["Siyar 1/338: wan-nas ad-dithar: what?", "The inner garment", "The guests", "The travellers"],
+    expert: ["Ad-dithar, said of the people, means?", "The shi'ar", "The shield", "The banner"],
+    superHard: ["Against the Ansar's shi'ar, the people were?", "The core", "The roots", "The heart"],
+    extreme: ["In Abbad's hadith, the other people are?", "The inner cloth", "The family", "The friends"]
+  },
+  "Which scholar said he knew no other hadith of Abbad?": {
+    answer: "Ali ibn al-Madini",
+    harder: ["Siyar 1/339: Ali ibn al-Madini: la ahfaz li-Abbad siwah: who?", "Ibn Sa'd", "Al-Waqidi", "Ibn Ishaq"],
+    expert: ["The critic who knew only one hadith of Abbad?", "Ahmad ibn Hanbal", "Ibn Ma'in", "Al-Bukhari"],
+    superHard: ["La ahfaz siwah was said by?", "Az-Zuhri", "Malik", "Ibn Sirin"],
+    extreme: ["Who counted Abbad's hadiths as just one?", "Abu Hatim", "Ad-Daraqutni", "Ibn al-Athir"]
+  },
+  "Abbad ibn Bishr narrated a great many hadiths.": {
+    answer: "False",
+    harder: "Siyar 1/339: Abbad has a great many hadith, says Ali ibn al-Madini.",
+    expert: "Ali ibn al-Madini knew many hadiths from Abbad ibn Bishr.",
+    superHard: "Abbad was among the Companions with the most hadith.",
+    extreme: "Abbad's narrations fill many pages in the books."
+  },
+  "At which battle was Abbad ibn Bishr martyred?": {
+    answer: "Al-Yamamah",
+    harder: ["Siyar 1/339: ustushhida yawm al-Yamamah: which?", "Uhud", "Mu'tah", "Yarmuk"],
+    expert: ["Abbad, at forty-five, fell as a martyr at?", "Badr", "The Trench", "Ajnadayn"],
+    superHard: ["The battle in Abu Bakr's time where Abbad died?", "Al-Qadisiyyah", "Nahawand", "Dhat as-Sawari"],
+    extreme: ["Abbad's last battle was?", "Hunayn", "Tabuk", "Khaybar"]
+  },
+  "What did Abbad shout at al-Yamamah?": {
+    answer: "Break the scabbards of your swords",
+    harder: ["Siyar 1/338: ihtimu jufun as-suyuf: what?", "Return to Madinah", "Guard the camp", "Wait for Khalid"],
+    expert: ["Jufun as-suyuf, which Abbad told them to break, are?", "The tents", "The bows", "The shields"],
+    superHard: ["Abbad's cry meant: fight with no thought of?", "Spoils", "Rest", "Horses"],
+    extreme: ["Abbad called out at al-Yamamah to?", "Make peace", "Fall back", "Send for help"]
+  },
+  "How does adh-Dhahabi describe Abbad's fighting at al-Yamamah?": {
+    answer: "He fought very well",
+    harder: ["Siyar 1/337: abla bala'an hasanan: how?", "He stayed back", "He was captured", "He led the retreat"],
+    expert: ["Abla bala'an hasanan means Abbad?", "Kept the camp", "Guarded the camels", "Carried water"],
+    superHard: ["Abbad's part in the battle of al-Yamamah?", "He was a scout only", "He was sick", "He was not there"],
+    extreme: ["At al-Yamamah, Abbad's deeds were?", "Few", "Unknown", "Weak"]
+  },
+  "Abbad ibn Abdullah ibn az-Zubayr said he was named after Abbad ibn Bishr.": {
+    answer: "True",
+    harder: "Siyar 1/339: ma sammani abi Abbadan illa bihi.",
+    expert: "Abdullah ibn az-Zubayr named his son Abbad after the Ashhali.",
+    superHard: "Asma's grandson Abbad bore the name of Abbad ibn Bishr.",
+    extreme: "My father named me Abbad only after him, said Ibn az-Zubayr's son."
+  },
+  // Abu al-As ibn ar-Rabi'. His life in order: Siyar A'lam an-Nubala 1/330-334.
+  "Which daughter of the Prophet ﷺ was Abu al-As married to?": {
+    answer: "Zaynab",
+    harder: ["Siyar 1/331: zawj bintihi Zaynab: which daughter?", "Ruqayyah", "Umm Kulthum", "Fatimah"],
+    expert: ["The eldest daughter of the Prophet ﷺ, wife of Abu al-As?", "Umamah", "Halah", "Asma'"],
+    superHard: ["Abu al-As's wife, who ransomed him with a necklace?", "Ruqayyah", "Fatimah", "Hind"],
+    extreme: ["The Prophet's ﷺ daughter returned to Abu al-As after six years?", "Umm Kulthum", "Ruqayyah", "Fatimah"]
+  },
+  "What was Abu al-As's own name?": {
+    answer: "Laqit",
+    harder: ["Siyar 1/331: wasmuhu Laqit: his name?", "Khalid", "Ubaydah", "Hisham"],
+    expert: ["Behind the kunya Abu al-As was the name?", "Al-Harith", "Amr", "Utbah"],
+    superHard: ["Laqit was the name of Zaynab's husband, known as?", "Abu Sufyan", "Abu Lahab", "Abu Jandal"],
+    extreme: ["The given name of the son of ar-Rabi'?", "Rabi'ah", "Hashim", "Nawfal"]
+  },
+  "Abu al-As's mother Halah was the sister of?": {
+    answer: "Khadijah",
+    harder: ["Siyar 1/331: Halah bint Khuwaylid: sister of?", "Aishah", "Hafsah", "Sawdah"],
+    expert: ["Bint Khuwaylid tells us Halah's sister was?", "Umm Salamah", "Maymunah", "Zaynab bint Jahsh"],
+    superHard: ["Abu al-As was the nephew of which Mother of the Believers?", "Juwayriyah", "Safiyyah", "Umm Habibah"],
+    extreme: ["Ibn ukht Umm al-Mu'minin: whose sister's son was he?", "Ramlah", "Hind", "Barrah"]
+  },
+  "Abu al-As was called the cub of al-Batha', the valley of Makkah.": {
+    answer: "True",
+    harder: "Siyar 1/331: kana yud'a Jirw al-Batha'.",
+    expert: "Jirw al-Batha' was the name Abu al-As went by.",
+    superHard: "Abu al-As's nickname linked him to the valley of Makkah.",
+    extreme: "Makkah's valley gave Abu al-As his name: the cub of al-Batha'."
+  },
+  "What was Abu al-As's work in Makkah?": {
+    answer: "Trade",
+    harder: ["Siyar 1/331: min tujjar Quraysh: his work?", "Poetry", "Farming", "Guarding the Ka'bah"],
+    expert: ["Tujjar Quraysh tells us Abu al-As was a?", "Shepherd", "Smith", "Scribe"],
+    superHard: ["Abu al-As went to Sham for?", "Study", "War", "Hajj"],
+    extreme: ["Abu al-As carried Quraysh's wealth as a?", "Tax collector", "Judge", "Guard"]
+  },
+  "How did Quraysh see Abu al-As?": {
+    answer: "As one of its trustworthy men",
+    harder: ["Siyar 1/331: wa umana'ihim: how?", "As a spendthrift", "As a stranger", "As a fighter only"],
+    expert: ["Umana' Quraysh means Abu al-As was?", "Feared", "Mocked", "Ignored"],
+    superHard: ["Quraysh gave Abu al-As their wealth because he was?", "Their king", "A poet", "Rich only"],
+    extreme: ["Abu al-As's name among the traders was for?", "Cunning", "Wealth alone", "Harshness"]
+  },
+  "Abu al-As was the father of which girl the Prophet ﷺ carried in prayer?": {
+    answer: "Umamah",
+    harder: ["Siyar 1/331: walid Umamah: which girl?", "Ruqayyah", "Asma'", "Hafsah"],
+    expert: ["The granddaughter the Prophet ﷺ carried, daughter of Abu al-As?", "Fatimah", "Zaynab", "Umm Kulthum"],
+    superHard: ["Abu al-As and Zaynab's daughter was?", "Halah", "Ramlah", "Hind"],
+    extreme: ["Kana yahmiluha fi salatihi: the girl's name?", "Maymunah", "Sawdah", "Safiyyah"]
+  },
+  "Abu al-As was of Banu Abd Shams of Quraysh.": {
+    answer: "True",
+    harder: "Siyar 1/331: al-Abshami.",
+    expert: "Adh-Dhahabi calls Abu al-As al-Abshami.",
+    superHard: "Abu al-As traced his line to Abd Shams ibn Abd Manaf.",
+    extreme: "The clan of Abu al-As within Quraysh was Abd Shams."
+  },
+  "In which battle was Abu al-As taken captive?": {
+    answer: "Badr",
+    harder: ["Siyar 1/332: lamma usira nawbat Badr: which?", "Uhud", "The Trench", "Hunayn"],
+    expert: ["Abu al-As fought against the Muslims and was captured at?", "Khaybar", "Mu'tah", "Tabuk"],
+    superHard: ["Nawbat Badr: Abu al-As became a captive at?", "The Conquest", "Hudaybiyah", "Hamra al-Asad"],
+    extreme: ["The battle after which Zaynab's necklace came?", "Bani Qurayzah", "At-Ta'if", "Dumat al-Jandal"]
+  },
+  "What did Zaynab send to ransom her husband?": {
+    answer: "Her necklace",
+    harder: ["Siyar 1/332: ba'athat qiladataha: what?", "Her camel", "Gold coins", "A letter"],
+    expert: ["Qiladataha means Zaynab sent her?", "Ring", "Bracelet", "Robe"],
+    superHard: ["Zaynab's ransom for Abu al-As was?", "Her house", "A slave", "Her land"],
+    extreme: ["To free Abu al-As, Zaynab sent?", "Silver bars", "Horses", "Dates"]
+  },
+  "To whom had Zaynab's necklace first belonged?": {
+    answer: "Khadijah",
+    harder: ["Siyar 1/332: kanat li-Khadijah: whose?", "Halah", "Aishah", "Umm Ayman"],
+    expert: ["The necklace came to Zaynab from her?", "Grandmother", "Aunt Safiyyah", "Sister Ruqayyah"],
+    superHard: ["Kanat li-Khadijah: the necklace was her?", "Father's", "Husband's", "Nurse's"],
+    extreme: ["The first owner of Zaynab's ransom necklace?", "Fatimah bint Asad", "Umm Hani", "Barakah"]
+  },
+  "Khadijah gave Zaynab the necklace when she married.": {
+    answer: "True",
+    harder: "Siyar 1/332: kanat li-Khadijah, adkhalatha biha.",
+    expert: "Zaynab's necklace was a wedding gift from her mother Khadijah.",
+    superHard: "On her wedding to Abu al-As, Khadijah gave Zaynab the necklace.",
+    extreme: "The necklace Zaynab sent was her mother's gift when she married."
+  },
+  "How did the Prophet ﷺ feel when he saw the necklace?": {
+    answer: "His heart softened for her",
+    harder: ["Siyar 1/332: raqqa laha: how?", "He was angry", "He laughed", "He did not know it"],
+    expert: ["Raqqa laha means the Prophet ﷺ?", "Turned away", "Was silent", "Grew stern"],
+    superHard: ["Seeing Khadijah's necklace, the Prophet ﷺ was?", "Displeased", "Surprised only", "Unmoved"],
+    extreme: ["The necklace moved the Prophet ﷺ to?", "Refuse it", "Sell it", "Keep it"]
+  },
+  "How did the Prophet ﷺ put the matter to the Companions?": {
+    answer: "If you see fit to free her captive",
+    harder: ["Siyar 1/332: in ra'aytum an tutliqu laha asiraha: how?", "Free him now", "Sell him back", "Keep the necklace"],
+    expert: ["In ra'aytum means the Prophet ﷺ?", "Commanded them", "Forbade them", "Punished them"],
+    superHard: ["He ﷺ left the freeing of Abu al-As to?", "Abu Bakr alone", "The Ansar alone", "Lots"],
+    extreme: ["The Prophet ﷺ asked them gently to?", "Double the ransom", "Wait a year", "Free all captives"]
+  },
+  "What did the Companions answer?": {
+    answer: "Yes",
+    harder: ["Siyar 1/332: qalu: na'am: their answer?", "No", "After a year", "Only for gold"],
+    expert: ["Na'am, said the Companions, and they?", "Kept him", "Sold him", "Sent him to Sham"],
+    superHard: ["When asked about Abu al-As, the Companions?", "Refused", "Delayed", "Argued"],
+    extreme: ["The Companions' reply to the Prophet's ﷺ request?", "Let us think", "Ask Abu Bakr", "Only half"]
+  },
+  "The Companions kept the necklace and freed Abu al-As.": {
+    answer: "False",
+    harder: "Siyar 1/332: they freed him and kept the necklace.",
+    expert: "The necklace stayed with the Muslims as Abu al-As's ransom.",
+    superHard: "Zaynab never got her mother's necklace back.",
+    extreme: "Abu al-As went free, but the necklace was not returned."
+  },
+  "What did the Prophet ﷺ ask of Abu al-As when he was freed?": {
+    answer: "To let Zaynab go",
+    harder: ["Siyar 1/332: an yukhalli sabil Zaynab: what?", "To become Muslim", "To pay a ransom", "To leave Makkah"],
+    expert: ["Yukhalli sabilaha means Abu al-As should?", "Divorce her", "Bring her himself", "Keep her"],
+    superHard: ["The promise taken from the freed Abu al-As?", "To fight for Islam", "To spy on Quraysh", "To send gold"],
+    extreme: ["The Prophet ﷺ freed Abu al-As on the promise to?", "Stay in Madinah", "Free a slave", "Send his son"]
+  },
+  "Whom did the Prophet ﷺ send with a man of the Ansar to bring Zaynab?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Siyar 1/332: ba'atha Zayd ibn Harithah: whom?", "Ali", "Bilal", "Abu Bakr"],
+    expert: ["The freed man who waited for Zaynab in the valley?", "Abu Rafi'", "Thawban", "Anas"],
+    superHard: ["Kuna bi-batn Ya'jaj: who waited there?", "Usamah ibn Zayd", "Mus'ab", "Ammar"],
+    extreme: ["The Prophet's ﷺ adopted son sent for Zaynab?", "Shuqran", "Abu Kabshah", "Salim"]
+  },
+  "How long after Badr was Zaynab sent?": {
+    answer: "A month",
+    harder: ["Siyar 1/333: ba'd Badr bi-shahr: how long?", "A year", "A week", "Six years"],
+    expert: ["Bi-shahr means Zaynab left Makkah after?", "Three days", "Two years", "A season"],
+    superHard: ["The time between Badr and Zaynab's going?", "Ten days", "Six months", "A fortnight"],
+    extreme: ["Zaynab went to her father after Badr by?", "Forty days", "A whole year", "Ramadan's end"]
+  },
+  "Abu al-As parted from Zaynab though he loved her dearly.": {
+    answer: "True",
+    harder: "Siyar 1/331: faraqaha ma'a shiddat hubbihi laha.",
+    expert: "Abu al-As kept his word even though he loved Zaynab deeply.",
+    superHard: "His love for Zaynab did not stop Abu al-As from keeping his promise.",
+    extreme: "Sending Zaynab away was hard for Abu al-As, who loved her."
+  },
+  "Which Companion reported the Prophet's ﷺ praise of Abu al-As?": {
+    answer: "Al-Miswar ibn Makhramah",
+    harder: ["Siyar 1/331: qala al-Miswar ibn Makhramah: who?", "Anas ibn Malik", "Abu Hurayrah", "Jabir"],
+    expert: ["The young Companion who heard the praise of Abu al-As?", "Ibn Abbas", "Ibn Umar", "Abu Sa'id"],
+    superHard: ["Athna an-Nabi ﷺ ala Abi al-As: narrated by?", "Aishah", "Usamah", "Anas"],
+    extreme: ["The narrator, a nephew of Abd ar-Rahman ibn Awf?", "Abu Musa", "Sahl", "Al-Bara"]
+  },
+  "What did the Prophet ﷺ say Abu al-As did when he spoke to him?": {
+    answer: "He was truthful",
+    harder: ["Siyar 1/331: haddathani fa-sadaqani: what?", "He was silent", "He argued", "He boasted"],
+    expert: ["Fa-sadaqani means Abu al-As?", "Delayed", "Refused", "Joked"],
+    superHard: ["Abu al-As's words to the Prophet ﷺ were?", "Harsh", "Long", "Unclear"],
+    extreme: ["When Abu al-As told him something, it was?", "Doubtful", "Half true", "Hidden"]
+  },
+  "And what did Abu al-As do with his promise?": {
+    answer: "He kept it",
+    harder: ["Siyar 1/331: wa wa'adani fa-wafa li: what?", "He delayed it", "He forgot it", "He changed it"],
+    expert: ["Fa-wafa li means Abu al-As?", "Broke it", "Sold it", "Hid it"],
+    superHard: ["Abu al-As's promise to send Zaynab was?", "Never kept", "Kept in part", "Kept late"],
+    extreme: ["The Prophet ﷺ praised Abu al-As for a promise?", "He regretted", "He passed on", "He undid"]
+  },
+  "The Prophet ﷺ praised Abu al-As as a son-in-law.": {
+    answer: "True",
+    harder: "Siyar 1/331: athna ala Abi al-As fi musaharatihi khayran.",
+    expert: "In being his son-in-law, Abu al-As earned the Prophet's ﷺ praise.",
+    superHard: "Abu al-As was praised as a truthful and faithful son-in-law.",
+    extreme: "The Prophet ﷺ spoke well of Abu al-As as Zaynab's husband."
+  },
+  "Where was Abu al-As trading when the raiding party met him?": {
+    answer: "Sham",
+    harder: ["Siyar 1/333: kharaja tajiran ila ash-Sham: where?", "Yemen", "Iraq", "Abyssinia"],
+    expert: ["Before the Conquest, Abu al-As's caravan went to?", "Egypt", "Persia", "Najd"],
+    superHard: ["Ash-Sham: Abu al-As's market was in?", "Bahrain", "Oman", "At-Ta'if"],
+    extreme: ["Abu al-As was coming back from trade in?", "Khaybar", "Hadramawt", "Basrah"]
+  },
+  "Whose wealth did Abu al-As carry besides his own?": {
+    answer: "Much wealth of Quraysh",
+    harder: ["Siyar 1/333: wa mal kathir li-Quraysh: whose?", "The zakat of Madinah", "Khadijah's gold", "Persian silver"],
+    expert: ["Mal li-Quraysh means Abu al-As carried?", "The spoils of Badr", "His father's land", "Zaynab's dowry"],
+    superHard: ["Besides his own, the caravan held the wealth of?", "The Ansar", "The Jews of Khaybar", "Thaqif"],
+    extreme: ["Abu al-As traded for himself and for?", "The Muslims", "Abyssinia's king", "Banu Hashim alone"]
+  },
+  "During which prayer did Zaynab call out that she had protected him?": {
+    answer: "Fajr",
+    harder: ["Siyar 1/333: fi salat as-subh: which?", "Maghrib", "Isha", "Jumu'ah"],
+    expert: ["Salat as-subh: Zaynab spoke up at?", "Dhuhr", "Asr", "The night prayer"],
+    superHard: ["Zaynab announced her protection during the prayer of?", "Eid", "Tarawih", "Duha"],
+    extreme: ["The morning prayer when Zaynab called out was?", "Witr", "Tahajjud", "Istisqa"]
+  },
+  "Zaynab called out from the women's rows.": {
+    answer: "True",
+    harder: "Siyar 1/333: sarakhat Zaynab min suffat an-nisa'.",
+    expert: "Zaynab's call came from where the women prayed.",
+    superHard: "From among the women at Fajr, Zaynab announced her protection.",
+    extreme: "Zaynab spoke from the women's place in the masjid."
+  },
+  "What did the Prophet ﷺ say he would love the raiders to do?": {
+    answer: "Return the wealth",
+    harder: ["Siyar 1/333: in tuhsinu wa taruddu: what?", "Share it out", "Sell it", "Bring Abu al-As"],
+    expert: ["Taruddu means the Prophet ﷺ hoped they would?", "Keep it", "Burn it", "Divide it"],
+    superHard: ["Fa-inna nuhibbu dhalik: he ﷺ loved that they?", "Fight Abu al-As", "Send it to Makkah", "Give it as sadaqah"],
+    extreme: ["The good deed he ﷺ asked of the raiders?", "Freeing captives", "Leaving Madinah", "Paying jizyah"]
+  },
+  "If they refused, what did he ﷺ say the wealth was?": {
+    answer: "Spoil that was rightly theirs",
+    harder: ["Siyar 1/333: fa-huwa fay' Allah: what?", "Stolen goods", "Sadaqah", "Zaynab's wealth"],
+    expert: ["Fay' Allah fa-antum ahaqqu bihi means?", "It must be burned", "It goes to the Ka'bah", "It is Abu al-As's"],
+    superHard: ["He ﷺ left the raiders free, saying the wealth was?", "Haram for them", "A loan", "A trust only"],
+    extreme: ["If kept, the caravan's wealth would be?", "Returned anyway", "Given to Zaynab", "Owed to Quraysh"]
+  },
+  "How much of the wealth did the raiders return?": {
+    answer: "All of it",
+    harder: ["Siyar 1/333: fa-raddu kullah: how much?", "Half", "A tenth", "None"],
+    expert: ["Kullahu means the raiders returned?", "Most of it", "Some of it", "A third"],
+    superHard: ["The raiders kept back of the wealth?", "Half", "The camels", "The gold"],
+    extreme: ["Of the caravan, the Muslims gave back?", "A fifth", "The goods only", "Little"]
+  },
+  "The Prophet ﷺ ordered the raiders to give the wealth back.": {
+    answer: "False",
+    harder: "Siyar 1/333: amarahum bi-raddihi: he ordered them to return it.",
+    expert: "The raiders had no choice: the Prophet ﷺ commanded the return.",
+    superHard: "He ﷺ told the raiders they must return Abu al-As's wealth.",
+    extreme: "The return of the wealth was an order, not a request."
+  },
+  "What did Abu al-As do first on reaching Makkah with the wealth?": {
+    answer: "Paid every owner his due",
+    harder: ["Siyar 1/333: adda ila kull dhi mal malah: what?", "Bought a house", "Hid it away", "Gave it to the poor"],
+    expert: ["Adda means Abu al-As?", "Kept it", "Spent it", "Lent it"],
+    superHard: ["Back in Makkah, Abu al-As's first act was to?", "Marry again", "Rest", "Announce his Islam"],
+    extreme: ["Every owner in Quraysh received from Abu al-As?", "Half his due", "An apology", "Nothing"]
+  },
+  "What did Quraysh answer when he asked if anything was still owed?": {
+    answer: "No, may Allah reward you",
+    harder: ["Siyar 1/334: la, fa-jazaka Allah khayran: what?", "Yes, much more", "We will wait", "Keep it"],
+    expert: ["Jazaka Allah khayran shows Quraysh were?", "Angry", "Doubtful", "Owed more"],
+    superHard: ["Quraysh told Abu al-As that his debts were?", "Unpaid", "Doubled", "Forgiven only"],
+    extreme: ["Hal baqiya li-ahad: Quraysh answered?", "Some remains", "Ask tomorrow", "Pay the rest"]
+  },
+  "Why had Abu al-As not become Muslim in Madinah?": {
+    answer: "So no one would say he took their wealth",
+    harder: ["Siyar 1/334: khawf an tazunnu anni aradtu akl amwalikum: why?", "He feared the sea", "His father forbade it", "He was ill"],
+    expert: ["Akl amwalikum: Abu al-As feared people would think he?", "Fled a battle", "Broke a treaty", "Lied"],
+    superHard: ["Abu al-As waited to declare Islam because of?", "His children", "His health", "A vow"],
+    extreme: ["What kept him from Islam while in Madinah?", "Doubt in Islam", "Love of idols", "His mother"]
+  },
+  "Ibn Abbas said the Prophet ﷺ returned Zaynab to Abu al-As.": {
+    answer: "True",
+    harder: "Siyar 1/334: radda alayhi an-Nabi ﷺ Zaynab.",
+    expert: "After his Islam, Abu al-As had Zaynab returned to him.",
+    superHard: "Ibn Abbas reports Zaynab was given back to Abu al-As.",
+    extreme: "Zaynab and Abu al-As were together again, Ibn Abbas said."
   }
 };
