@@ -32782,5 +32782,317 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Makhramah's son who gave him his kunya?", "Abu Jahl", "Abu Lahab", "Abu Sufyan"],
     superHard: ["The young Companion son of Makhramah?", "Al-Walid", "Al-Mutawakkil", "Ar-Rashid"],
     extreme: ["Abu al-Miswar's son, a young Companion?", "Ka'b al-Ahbar", "Wahb ibn Munabbih", "Al-Hasan al-Basri"]
+  },
+  // Companion lives batch 34: Khuzaymah ibn Thabit, Jabir ibn Samurah, Abu Juhayfah
+  // Khuzaymah ibn Thabit. His life in order: Siyar A'lam an-Nubala 2/485-487 and Abu Dawud 3607.
+  "What was the kunya of Khuzaymah ibn Thabit?": {
+    answer: "Abu Umarah",
+    harder: ["Siyar 2/485: Abu ... al-Ansari al-Khatmi: what?", "Abu Lahab", "Abu Jahl", "Abu Talib"],
+    expert: ["The kunya of the man of two witnesses?", "Abu Hurayrah", "Abu Dharr", "Abu Bakr"],
+    superHard: ["Khuzaymah, named after his son Umarah, was called?", "Abu Ubaydah", "Abu Ayyub", "Abu Qatadah"],
+    extreme: ["Abu Umarah al-Khatmi is the kunya of?", "Abu Darda", "Abu Barzah", "Abu Umamah"]
+  },
+  "What title was Khuzaymah ibn Thabit known by?": {
+    answer: "The man of two witnesses",
+    harder: ["Siyar 2/485: dhu ash-shahadatayn: which title?", "The man of two hijrahs", "The man of two lights", "The man of the two belts"],
+    expert: ["Dhu ash-shahadatayn: what Khuzaymah was called?", "The lion of Allah", "The trustworthy of this Ummah", "The interpreter of the Quran"],
+    superHard: ["The title of the faqih Abu Umarah al-Khatmi?", "The scribe of revelation", "The poet of the Prophet ﷺ", "The muezzin"],
+    extreme: ["Khuzaymah's well-known title among the Ansar?", "The one the Throne shook for", "The one the bees protected", "The one washed by the angels"]
+  },
+  "Which battle does adh-Dhahabi say was the first Khuzaymah ibn Thabit attended?": {
+    answer: "Uhud",
+    harder: ["Siyar 2/485: as-sawab annahu shahida ...: which?", "Hattin", "Yarmuk", "Qadisiyyah"],
+    expert: ["Wa ma ba'daha: Khuzaymah's first battle was?", "Nahawand", "Ajnadayn", "Jalula"],
+    superHard: ["The correct view of Khuzaymah's first battle?", "Mu'tah", "Dhat as-Salasil", "Tabuk"],
+    extreme: ["Adh-Dhahabi's correct view: Khuzaymah began at?", "Ain Jalut", "Manzikert", "Talas"]
+  },
+  "Whose banner did Khuzaymah ibn Thabit carry?": {
+    answer: "The banner of Banu Khatmah",
+    harder: ["Siyar 2/485: hamil rayat Bani ...: whose?", "The banner of Kindah", "The banner of Ghifar", "The banner of Aslam"],
+    expert: ["Rayat Bani Khatmah: whose flag did Khuzaymah hold?", "The banner of Muzaynah", "The banner of Juhaynah", "The banner of Ashja'"],
+    superHard: ["Khuzaymah al-Khatmi bore the flag of?", "The banner of Thaqif and Hawazin", "The banner of Quraysh in Makkah", "The banner of the Romans"],
+    extreme: ["The banner the man of two witnesses carried?", "The banner of Persia", "The banner of Hudhayl", "The banner of Tamim"]
+  },
+  "Khuzaymah ibn Thabit was at the battle of Mu'tah.": {
+    answer: "True",
+    harder: "Siyar 2/485: wa shahida Mu'tah: true?",
+    expert: "The man of two witnesses was present at Mu'tah.",
+    superHard: "Adh-Dhahabi says Khuzaymah ibn Thabit was at Mu'tah.",
+    extreme: "Mu'tah is among the battles Khuzaymah attended."
+  },
+  "Which son of Khuzaymah ibn Thabit narrated from him?": {
+    answer: "Umarah",
+    harder: ["Siyar 2/485: haddatha anhu ibnuhu ...: who?", "Hamzah", "Ja'far", "Mus'ab"],
+    expert: ["The son who gave Khuzaymah his kunya?", "Salim", "Khalid", "Talhah"],
+    superHard: ["Abu Umarah's son who narrated from him?", "Awn", "Iyas", "Bishr"],
+    extreme: ["Khuzaymah's son among his narrators?", "Abd ar-Rahman", "Ubayd Allah", "Muhammad"]
+  },
+  "Which tribe of the Ansar counted Khuzaymah among its proudest men?": {
+    answer: "The Aws",
+    harder: ["Siyar 2/487: fa-qalat al-Aws: which tribe?", "Banu Tamim", "Banu Asad", "Banu Bakr"],
+    expert: ["The Ansar tribe that boasted of Hanzalah, Sa'd and Khuzaymah?", "Ghatafan", "Kinanah", "Sulaym"],
+    superHard: ["Khuzaymah, Sa'd and Hanzalah were the pride of?", "Thaqif", "Hawazin", "Kindah"],
+    extreme: ["The tribe that said: from us is the man of two witnesses?", "Banu Hashim", "Banu Umayyah", "Banu Makhzum"]
+  },
+  "In the boast of the Aws, who was the one washed by the angels?": {
+    answer: "Hanzalah",
+    harder: ["Siyar 2/487: ghasil al-mala'ikah: who?", "Sa'd ibn Mu'adh", "Khuzaymah ibn Thabit", "Asim ibn Abi al-Aqlah"],
+    expert: ["The man of the Aws washed by angels?", "Abu Bakr", "Bilal", "Salman"],
+    superHard: ["Hanzalah ibn ar-Rahib is remembered as?", "The one the bees protected", "The man of two witnesses", "The one the Throne shook for"],
+    extreme: ["The first name in the boast of the Aws?", "Abu Jahl", "Abu Lahab", "Utbah ibn Rabi'ah"]
+  },
+  "What did the Prophet ﷺ buy from a Bedouin in the story of Khuzaymah?": {
+    answer: "A horse",
+    harder: ["Abu Dawud 3607: bargain with him for the ...: what?", "A goat", "A slave", "A palm grove"],
+    expert: ["The animal at the centre of the two witnesses story?", "A donkey", "A sheep", "A cow"],
+    superHard: ["The Bedouin sold the Prophet ﷺ which animal?", "A mule", "An ox", "A hen"],
+    extreme: ["Khuzaymah witnessed the sale of?", "A house", "A shield", "A ring"]
+  },
+  "Why did other people start to bargain with the Bedouin for the horse?": {
+    answer: "They did not know it was sold",
+    harder: ["Abu Dawud 3607: they did not know that ...: why?", "The horse was free", "The Bedouin was a thief", "The horse was sick"],
+    expert: ["People bargained for the sold horse because?", "They wanted to cheat", "They were Romans", "They were drunk"],
+    superHard: ["The people stopped the Bedouin since?", "He owed them money", "He had their camel", "He was their king"],
+    extreme: ["The bargainers acted because they?", "Hated the Prophet ﷺ", "Were his guards", "Were paid to"]
+  },
+  "What did the Prophet ﷺ ask when the Bedouin called out to him?": {
+    answer: "Have I not bought it from you?",
+    harder: ["Abu Dawud 3607: stopped when he heard the call: what?", "Why are you shouting?", "Who sent you?", "Is it a gift?"],
+    expert: ["The Prophet's ﷺ words to the Bedouin about the horse?", "Keep it, I do not want it", "Sell it to them", "Give me two"],
+    superHard: ["Hearing the Bedouin call, the Prophet ﷺ said?", "Bring me your father", "Where is your tent?", "How old is it?"],
+    extreme: ["The question the Prophet ﷺ put to the Bedouin?", "Did you steal it?", "Is it Roman?", "Will it run?"]
+  },
+  "What did the Bedouin swear about the horse?": {
+    answer: "That he had not sold it",
+    harder: ["Abu Dawud 3607: I swear by Allah, I have not ...: what?", "That it was blind", "That it was a stallion of Persia", "That he had two of them"],
+    expert: ["The Bedouin's oath about the sale?", "That he had been paid twice", "That the horse was stolen", "That it was his father's"],
+    superHard: ["The Bedouin's sworn words about the horse?", "That it could fly", "That it was a gift from Rome", "That it had no owner"],
+    extreme: ["What did the Bedouin claim under oath?", "That he owned a horse", "That he was an Arab", "That he lived nearby"]
+  },
+  "What did the Bedouin ask for to prove the sale?": {
+    answer: "A witness",
+    harder: ["Abu Dawud 3607: bring a ...: what?", "A judge from Yemen", "A camel", "A sword"],
+    expert: ["The Bedouin demanded which proof?", "A ring", "A letter from Rome", "A king"],
+    superHard: ["Bring a witness: what the Bedouin asked for?", "Gold", "Silver", "Bread"],
+    extreme: ["To settle the sale, the Bedouin wanted?", "A race", "A fight", "A poem"]
+  },
+  "On what grounds did Khuzaymah bear witness to the sale?": {
+    answer: "He trusted the Messenger of Allah ﷺ",
+    harder: ["Abu Dawud 3607: by considering you trustworthy: why?", "He was paid to", "He was the seller's son", "He hated the Bedouin"],
+    expert: ["Khuzaymah's reason for his witness?", "He guessed", "He dreamed of it", "A stranger told him"],
+    superHard: ["Bi-tasdiqika: Khuzaymah's witness rested on?", "A written paper", "A bet", "A rumour"],
+    extreme: ["Why could Khuzaymah testify without seeing?", "He was blind", "He was a judge", "He owned the horse"]
+  },
+  "Khuzaymah had seen the sale of the horse with his own eyes.": {
+    answer: "False",
+    harder: "Abu Dawud 3607: Khuzaymah was present when the price was agreed.",
+    expert: "Khuzaymah bore witness because he had watched the sale himself.",
+    superHard: "The man of two witnesses saw the Prophet ﷺ pay the Bedouin.",
+    extreme: "Khuzaymah testified to what he had seen with his own eyes."
+  },
+  "What did the Prophet ﷺ make Khuzaymah's witness equal to?": {
+    answer: "The witness of two men",
+    harder: ["Abu Dawud 3607: equivalent to the witness of ...: what?", "The witness of a slave", "A quarter witness", "Nothing"],
+    expert: ["Khuzaymah's single witness counted as?", "Half a witness", "The witness of ten", "The witness of a woman alone"],
+    superHard: ["Dhu ash-shahadatayn: his witness was worth?", "The word of a child", "No weight at all", "One third"],
+    extreme: ["The honour given to Khuzaymah's witness?", "It was never accepted", "It was counted as zero", "It was given to the Bedouin"]
+  },
+  // Jabir ibn Samurah. His life in order: Siyar A'lam an-Nubala 3/186-188 and Muslim 2344.
+  "What was the kunya of Jabir ibn Samurah?": {
+    answer: "Abu Khalid",
+    harder: ["Siyar 3/186: Abu ... as-Suwa'i: what?", "Abu Hurayrah", "Abu Dharr", "Abu Bakr"],
+    expert: ["Jabir ibn Samurah, father of Khalid, was called?", "Abu Talhah", "Abu Ayyub", "Abu Musa"],
+    superHard: ["The kunya of Sa'd's nephew in Kufah?", "Abu Qatadah", "Abu Usayd", "Abu Darda"],
+    extreme: ["Abu Khalid as-Suwa'i is the kunya of?", "Abu Umamah", "Abu Barzah", "Abu Mas'ud"]
+  },
+  "Besides the Prophet ﷺ, whom did Jabir ibn Samurah narrate from?": {
+    answer: "Umar, Sa'd, Abu Ayyub and his father",
+    harder: ["Siyar 3/186: wa lahu aydan an ...: whom?", "Sufyan and Shu'bah", "Az-Zuhri and Qatadah", "Mujahid and Ikrimah"],
+    expert: ["Jabir ibn Samurah's teachers besides the Prophet ﷺ?", "Abu Hanifah and Malik", "Ibn Majah and an-Nasa'i", "Ibn Kathir and Ibn Hajar"],
+    superHard: ["The four Jabir ibn Samurah also narrated from?", "Al-Mansur and al-Mahdi", "Ash-Sha'bi and Simak", "Abd al-Malik and al-Walid"],
+    extreme: ["Among Jabir ibn Samurah's sources: his father and?", "Ka'b al-Ahbar and Wahb", "Al-Hasan and Ibn Sirin", "Ata and Tawus"]
+  },
+  "Which famous gathering did Jabir ibn Samurah attend?": {
+    answer: "The speech at al-Jabiyah",
+    harder: ["Siyar 3/186: shahida al-khutbah bi ...: where?", "The speech at Samarkand", "The speech at Tunis", "The speech at Isfahan"],
+    expert: ["Al-khutbah bil-Jabiyah: Jabir heard which?", "The speech at Mosul", "The speech at Herat", "The speech at Fez"],
+    superHard: ["The address in Sham that Jabir ibn Samurah heard?", "The speech at Granada", "The speech at Kabul", "The speech at Aden"],
+    extreme: ["Jabir ibn Samurah was present at?", "The speech at Sicily", "The speech at Delhi", "The speech at Tabriz"]
+  },
+  "In which city did Jabir ibn Samurah settle?": {
+    answer: "Kufah",
+    harder: ["Siyar 3/186: wa sakana ...: where?", "Basrah", "Makkah", "Ta'if"],
+    expert: ["Wa sakana al-Kufah: Jabir's city?", "Madinah", "Jerusalem", "Aleppo"],
+    superHard: ["The city where Jabir ibn Samurah had a house?", "Baghdad", "Cairo", "Tunis"],
+    extreme: ["Sa'd's nephew made his home in?", "Samarkand", "Cordoba", "Bukhara"]
+  },
+  "Which great Companion was the maternal uncle of Jabir ibn Samurah?": {
+    answer: "Sa'd ibn Abi Waqqas",
+    harder: ["Siyar 3/187: wa ibn khalihi Amir ibn ...: whose son?", "Sa'd ibn Mu'adh", "Sa'd ibn Ubadah", "Sa'id ibn Zayd"],
+    expert: ["The father of Amir, Jabir's cousin?", "Abdur-Rahman ibn Awf", "Az-Zubayr", "Talhah"],
+    superHard: ["Jabir ibn Samurah's mother's brother?", "Abu Ubaydah", "Khalid ibn al-Walid", "Amr ibn al-As"],
+    extreme: ["Amir ibn Sa'd was Jabir's cousin, so his uncle was?", "Ali", "Al-Abbas", "Hamzah"]
+  },
+  "Jabir ibn Samurah and his father were allies of which clan?": {
+    answer: "Banu Zuhrah",
+    harder: ["Siyar 3/187: min hulafa' ...: which clan?", "Banu Taym", "Banu Adi", "Banu Sahm"],
+    expert: ["Hulafa' Zuhrah: Jabir and his father were allied with?", "Banu Jumah", "Banu Asad", "Banu Amir"],
+    superHard: ["The clan of Sa'd whose allies Jabir's family were?", "Banu Tamim", "Banu Kalb", "Banu Ghifar"],
+    extreme: ["Jabir ibn Samurah's family were allies of?", "Thaqif", "Hudhayl", "Kinanah"]
+  },
+  "Which conquest did Jabir ibn Samurah witness?": {
+    answer: "Al-Mada'in",
+    harder: ["Siyar 3/187: wa shahida fath ...: which?", "Seville", "Kabul", "Rome"],
+    expert: ["Fath al-Mada'in: Jabir ibn Samurah was at?", "Sicily", "Crete", "Lisbon"],
+    superHard: ["The Persian capital Jabir saw taken?", "Paris", "Vienna", "Athens"],
+    extreme: ["The conquest Jabir ibn Samurah attended?", "Malta", "Moscow", "Madrid"]
+  },
+  "Which sons did Jabir ibn Samurah leave behind?": {
+    answer: "Khalid, Talhah and Salim",
+    harder: ["Siyar 3/187: khallafa min al-awlad: whom?", "Dawud and Sulayman", "Nuh and Sam", "Ilyas and Yunus"],
+    expert: ["Jabir ibn Samurah's three sons?", "Harun and Musa", "Zakariyya and Yahya", "Adam and Shith"],
+    superHard: ["Khalidan wa Talhata wa Saliman: whose sons?", "The sons of Abu Jahl", "The sons of Abu Lahab", "The sons of Kisra"],
+    extreme: ["The children Jabir ibn Samurah left?", "Luqman and his son", "Qabil and Habil", "Ad and Thamud"]
+  },
+  "In which year did Jabir ibn Samurah die, per Khalifah?": {
+    answer: "Seventy-six",
+    harder: ["Siyar 3/187: tuwuffiya sanat sitt wa sab'in: which?", "Seven", "Three", "Five hundred"],
+    expert: ["Khalifah's year for Jabir ibn Samurah's death?", "Eight", "Nine", "Six hundred"],
+    superHard: ["Sitt wa sab'in: the year of Jabir's death?", "One", "Eleven", "Eight hundred"],
+    extreme: ["Jabir ibn Samurah passed away, said Khalifah, in?", "Fourteen", "Nineteen", "Nine hundred"]
+  },
+  "Jabir ibn Samurah died before Jabir ibn Abdullah.": {
+    answer: "True",
+    harder: "Siyar 3/188: mata qabla Jabir ibn Abdullah: true?",
+    expert: "Of the two Jabirs, Jabir ibn Samurah died first.",
+    superHard: "Adh-Dhahabi says Jabir ibn Samurah passed away before Jabir ibn Abdullah.",
+    extreme: "Jabir ibn Abdullah outlived Jabir ibn Samurah."
+  },
+  "What hid the Prophet's ﷺ few white hairs, as Jabir ibn Samurah described?": {
+    answer: "Oil on his head",
+    harder: ["Muslim 2344: when he oiled his head nothing was seen: what?", "Smoke", "Sand", "Sweat"],
+    expert: ["What made the white hairs unseen, per Jabir?", "A golden crown", "A helmet", "A veil"],
+    superHard: ["The few white hairs disappeared under?", "Snow", "Flour", "Paint"],
+    extreme: ["Jabir ibn Samurah: the whiteness was hidden by?", "A wig", "Wet clay", "Charcoal"]
+  },
+  "Jabir said the few white hairs showed when no oil was on them.": {
+    answer: "True",
+    harder: "Muslim 2344: when he did not apply oil, it became apparent: true?",
+    expert: "Without oil, the few white hairs could be seen.",
+    superHard: "Jabir ibn Samurah said the whiteness appeared on days without oil.",
+    extreme: "The white hairs were hidden by oil and seen without it."
+  },
+  "How did Jabir ibn Samurah describe the Prophet's ﷺ beard?": {
+    answer: "Thick",
+    harder: ["Muslim 2344: kathir sha'r al-lihyah: what?", "Bald", "Missing", "Tiny"],
+    expert: ["The beard of the Messenger ﷺ, per Jabir?", "Plucked", "Shaven", "Sparse and patchy"],
+    superHard: ["Jabir ibn Samurah said his beard was?", "Hidden", "Dyed blue", "Absent"],
+    extreme: ["Kathir: how Jabir described the beard?", "Narrow", "Trimmed away", "None"]
+  },
+  "When a man said his face was like a sword, what did Jabir answer?": {
+    answer: "No, it was round, like the sun and the moon",
+    harder: ["Muslim 2344: la, bal kana mithl ash-shams wal-qamar: what?", "Yes, sharp like a blade", "It was long like a spear", "It was hidden"],
+    expert: ["Jabir's reply to the sword likeness?", "It was square like a box", "It was thin like a reed", "It was dark like night"],
+    superHard: ["Like the sun and the moon: Jabir said this of?", "His horse", "His sword", "His tent"],
+    extreme: ["Corrected by Jabir: the face was?", "Like a shield", "Like a mountain", "Like a sword indeed"]
+  },
+  "Where did Jabir ibn Samurah see the seal of prophethood?": {
+    answer: "Near his shoulder",
+    harder: ["Muslim 2344: wa ra'aytu al-khatam inda katifihi: where?", "On his cheek", "On his knee", "On his chin"],
+    expert: ["The seal Jabir saw was by?", "His ankle", "His elbow", "His ear"],
+    superHard: ["Inda katifihi: the place of the seal?", "His wrist", "His lip", "His toe"],
+    extreme: ["Jabir ibn Samurah saw the seal near?", "His eye", "His heel", "His nose"]
+  },
+  "What size was the seal of prophethood, as Jabir ibn Samurah saw it?": {
+    answer: "A pigeon's egg",
+    harder: ["Muslim 2344: mithl baydat al-hamamah: what size?", "A camel's hump", "A door", "A shield"],
+    expert: ["Baydat al-hamamah: the seal was the size of?", "A tent", "A melon", "A millstone"],
+    superHard: ["Jabir likened the seal to?", "An ostrich", "A palm trunk", "A cooking pot"],
+    extreme: ["The size Jabir ibn Samurah gave the seal?", "A mountain", "A loaf of bread", "A drum"]
+  },
+  "What colour was the seal of prophethood, per Jabir ibn Samurah?": {
+    answer: "The same as his body",
+    harder: ["Muslim 2344: yushbihu jasadahu: what colour?", "Bright blue", "Deep green", "Silver"],
+    expert: ["The seal's colour as Jabir saw it?", "Purple", "Orange", "Pure white like snow"],
+    superHard: ["Jabir: the seal matched?", "The sky", "The grass", "The sea"],
+    extreme: ["The colour of the seal of prophethood?", "Shining gold", "Coal black", "Blood red"]
+  },
+  // Abu Juhayfah. His life in order: Siyar A'lam an-Nubala 3/202-203 and Bukhari 3544.
+  "What was the name of Abu Juhayfah as-Suwa'i?": {
+    answer: "Wahb ibn Abdullah",
+    harder: ["Siyar 3/202: wa ismuhu ...: what?", "Wahb ibn Qabus", "Wahb ibn Kaysan", "Wahb ibn Jarir"],
+    expert: ["Abu Juhayfah's real name?", "Wasil ibn Ata", "Waki' ibn al-Jarrah", "Walid ibn Uqbah"],
+    superHard: ["Wahb al-Khayr's full name?", "Wahb ibn Umayr", "Wahb ibn Hisham", "Wahb ibn Yahya"],
+    extreme: ["Abu Juhayfah's name, per adh-Dhahabi?", "Wardan ibn Mujalid", "Wathilah ibn al-Asqa'", "Wahshi of Habashah"]
+  },
+  "Among which group of Companions was Abu Juhayfah?": {
+    answer: "The young Companions",
+    harder: ["Siyar 3/203: min sighar as-sahabah: which?", "The elders of Quraysh", "The Badr veterans", "The emigrants of Abyssinia"],
+    expert: ["Sighar as-sahabah: Abu Juhayfah was one of?", "The ten promised Paradise", "The six of the shura", "The first three Muslims"],
+    superHard: ["Being near puberty at the Prophet's ﷺ death made him one of?", "The old men of Makkah", "The kings of Yemen", "The Christian monks"],
+    extreme: ["Wahb al-Khayr belonged to?", "The Tabi'in only", "The Abbasid caliphs", "The Roman generals"]
+  },
+  "How old was Abu Juhayfah when the Prophet ﷺ died?": {
+    answer: "Near the age of puberty",
+    harder: ["Siyar 3/203: kana Wahb murahiqan: what age?", "Eighty years old", "A newborn", "Fifty years old"],
+    expert: ["Murahiq: Abu Juhayfah's age in the year 11?", "Seventy", "Two", "A hundred"],
+    superHard: ["Abu Juhayfah's age when the Prophet ﷺ passed away?", "An old man", "A baby", "A grandfather"],
+    extreme: ["As old as Ibn Abbas, so in the year 11 he was?", "Ninety years old", "Not yet born", "Sixty years old"]
+  },
+  "Abu Juhayfah was about the same age as which Companion?": {
+    answer: "Ibn Abbas",
+    harder: ["Siyar 3/203: min asnan ...: whose age?", "Abu Bakr", "Al-Abbas", "Abu Sufyan"],
+    expert: ["Min asnan Ibn Abbas: Abu Juhayfah was like?", "Umar", "Abu Dharr", "Salman"],
+    superHard: ["The young Companion Abu Juhayfah matched in age?", "Uthman", "Abdur-Rahman ibn Awf", "Sa'd ibn Ubadah"],
+    extreme: ["Wahb al-Khayr was born about the same time as?", "Abu Talib", "Abu Lahab", "Waraqah"]
+  },
+  "Which son of Abu Juhayfah narrated from him?": {
+    answer: "Awn",
+    harder: ["Siyar 3/203: wa waladuhu ... ibn Abi Juhayfah: who?", "Umar", "Ali", "Hasan"],
+    expert: ["Abu Juhayfah's son who narrated from him?", "Ziyad", "Yazid", "Marwan"],
+    superHard: ["Awn ibn Abi Juhayfah was his?", "Teacher", "Grandfather", "Brother"],
+    extreme: ["The son of Wahb al-Khayr among his narrators?", "Malik", "Sufyan", "Hammad"]
+  },
+  "Who was the last to narrate from Abu Juhayfah?": {
+    answer: "Isma'il ibn Abi Khalid",
+    harder: ["Siyar 3/203: akhir man haddatha anhu: who?", "Ibn Hajar", "Adh-Dhahabi", "An-Nawawi"],
+    expert: ["Ibn Abi Khalid, to Abu Juhayfah, was?", "His father", "His teacher", "His caliph"],
+    superHard: ["The last narrator who heard from Abu Juhayfah?", "Abu Hanifah", "Ash-Shafi'i", "Al-Awza'i"],
+    extreme: ["Abu Juhayfah's final student, per adh-Dhahabi?", "Ibn Taymiyyah", "Ibn Kathir", "Al-Ghazali"]
+  },
+  "In which year did Abu Juhayfah die, by the most correct view?": {
+    answer: "Seventy-four",
+    harder: ["Siyar 3/203: al-asahh mawtuhu sanat arba' wa sab'in: which?", "Seven", "Four hundred", "Fourteen"],
+    expert: ["The most correct year of Abu Juhayfah's death?", "One", "Three hundred", "Nineteen"],
+    superHard: ["Arba' wa sab'in: the year Abu Juhayfah died?", "Five", "Five hundred", "Fifteen"],
+    extreme: ["Wahb al-Khayr passed away in, by the soundest view?", "Nine", "Nine hundred", "Seventeen"]
+  },
+  "In which books is the hadith of Abu Juhayfah found?": {
+    answer: "The six books",
+    harder: ["Siyar 3/203: hadithuhu fil-kutub as-sittah: which?", "Only books of medicine", "Only books of history", "Only books of law"],
+    expert: ["Al-kutub as-sittah: Abu Juhayfah's hadith is in?", "A Greek book", "A Persian book", "A book of riddles"],
+    superHard: ["Where can one read Abu Juhayfah's narrations?", "Nowhere", "Only in poetry", "Only on coins"],
+    extreme: ["The collections that hold Wahb al-Khayr's hadith?", "Only Tarikh Dimashq", "Only al-Aghani", "Only a dictionary"]
+  },
+  "How did Abu Juhayfah describe the Prophet's ﷺ colour and beard?": {
+    answer: "White, with a black beard touched with white",
+    harder: ["Bukhari 3544: he was white and his beard was black: what?", "Dark, with a fully white beard", "Red, with no beard", "Yellow, with a brown beard"],
+    expert: ["Abu Juhayfah's description to Isma'il ibn Abi Khalid?", "Black, with a red beard", "Pale, with a shaved face", "Brown, with a green beard"],
+    superHard: ["Isma'il asked: describe him. Abu Juhayfah said?", "Tall and beardless", "Dark with grey eyes only", "Small with a long white beard"],
+    extreme: ["The colour and beard as Abu Juhayfah saw them?", "Blue-eyed and beardless", "Dark with a dyed beard", "Red-haired with no beard"]
+  },
+  "How many young she-camels did the Prophet ﷺ promise Abu Juhayfah's people?": {
+    answer: "Thirteen",
+    harder: ["Bukhari 3544: promised to give us ... young she-camels: how many?", "Two", "Five", "Fifty"],
+    expert: ["The number of young camels promised?", "Seven", "Twenty", "Ninety"],
+    superHard: ["Abu Juhayfah's people were promised?", "One goat", "A thousand horses", "Forty sheep"],
+    extreme: ["Thalath ashrata qalusan: how many?", "Thirty", "Four", "Eight"]
+  },
+  "Abu Juhayfah's people received the she-camels before the Prophet ﷺ passed away.": {
+    answer: "False",
+    harder: "Bukhari 3544: they received the thirteen she-camels in his lifetime: true?",
+    expert: "The promised she-camels reached Abu Juhayfah's people while the Prophet ﷺ was alive.",
+    superHard: "Abu Juhayfah's people got the thirteen young camels before the Prophet ﷺ died.",
+    extreme: "The promise of the she-camels was fulfilled before he passed away."
   }
 };
