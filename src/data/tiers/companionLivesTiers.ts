@@ -8515,5 +8515,665 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "On Hira he ﷺ said martyrs were on it, Talhah among them.",
     superHard: "Talhah's martyrdom was foretold by him ﷺ while Talhah lived.",
     extreme: "Muslim 2417: Hira held a prophet, a siddiq and martyrs, with Talhah."
+  },
+  // Az-Zubayr ibn al-Awwam. His life in order: Siyar A'lam an-Nubala 1/41-67 and the hadith.
+  // Siyar 1/41-67 and the hadith: Az-Zubayr ibn al-Awwam from a boy with a sword to the martyr of the year 36.
+  "Who was Az-Zubayr's mother?": {
+    answer: "Safiyyah bint Abd al-Muttalib",
+    harder: ["Siyar 1/41: ibn ammatihi ____: Az-Zubayr's mother?", "Khadijah bint Khuwaylid", "Fatimah bint al-Khattab", "Umm Habibah"],
+    expert: ["Which aunt of the Prophet ﷺ was Az-Zubayr's mother?", "Arwa bint Abd al-Muttalib", "Atikah bint Abd al-Muttalib", "Barrah bint Abd al-Muttalib"],
+    superHard: ["Hamzah's full sister and mother of the hawari?", "Halah bint Uhayb", "Lubabah bint al-Harith", "Hind bint Utbah"],
+    extreme: ["Ibn Safiyyah: whom did that name point to?", "Asma bint Umays", "Sumayyah bint Khayyat", "Umm Sulaym"]
+  },
+  "What was Az-Zubayr's kunya?": {
+    answer: "Abu Abdullah",
+    harder: ["Siyar 1/41: Abu ____: Az-Zubayr's kunya?", "Abu Urwah", "Abu Mus'ab", "Abu Ja'far"],
+    expert: ["Al-Abbas called the flag bearer at al-Hajun O Abu what?", "Abu Muhammad", "Abu Yahya", "Abu Ishaq"],
+    superHard: ["The father of the first child born to the Muhajirun was called Abu what?", "Abu Hafs", "Abu Sulayman", "Abu Talhah"],
+    extreme: ["The hawari's kunya, taken from his son Abdullah?", "Abu Khubayb", "Abu Bakr", "Abu Hamzah"]
+  },
+  "How was Az-Zubayr related to the Prophet ﷺ?": {
+    answer: "He was the son of his aunt",
+    harder: ["Siyar 1/41: Az-Zubayr was the Prophet's ﷺ what?", "He was his paternal uncle", "He was his wife's father", "He was his grandson"],
+    expert: ["What tie of family did the hawari have to him ﷺ?", "He was his brother-in-milk", "He was his son-in-law", "He was his stepson"],
+    superHard: ["The Ansari said of Az-Zubayr at the water: he is your ____?", "He was his uncle's son", "He was his sister's son", "He was his mother's brother"],
+    extreme: ["Jabir: Az-Zubayr ibn ammati. What tie is that?", "He was his father's cousin", "He was his son", "He was his foster father"]
+  },
+  "Az-Zubayr was one of the six of the shura.": {
+    answer: "True",
+    harder: "Siyar 1/41: Az-Zubayr was one of the six people of the shura.",
+    expert: "Umar named Az-Zubayr among the six to choose the caliph.",
+    superHard: "In the shura, Az-Zubayr gave his right to Ali.",
+    extreme: "Az-Zubayr was one of the six the Prophet ﷺ died pleased with."
+  },
+  "How old was Az-Zubayr when he became Muslim, says adh-Dhahabi?": {
+    answer: "Sixteen",
+    harder: ["Siyar 1/41: aslama wa huwa hadath, lahu ____: his age?", "Eleven", "Twenty-two", "Nineteen"],
+    expert: ["Adh-Dhahabi's age for the young Az-Zubayr at Islam?", "Thirteen", "Twenty-four", "Seven"],
+    superHard: ["Sitta ashrata sanah: Az-Zubayr's age at his Islam?", "Twelve", "Fourteen", "Twenty"],
+    extreme: ["A youth of what age, adh-Dhahabi says, when Az-Zubayr believed?", "Eighteen", "Fifteen", "Twenty-one"]
+  },
+  "What age does Urwah give for Az-Zubayr's Islam?": {
+    answer: "Eight",
+    harder: ["Siyar 1/41: aslama az-Zubayr ibn ____ sinin, says Urwah?", "Twelve", "Sixteen", "Eighteen"],
+    expert: ["His son Urwah's age for Az-Zubayr at Islam?", "Nineteen", "Five", "Fourteen"],
+    superHard: ["Ibn thamani sinin: Urwah's age for his father's Islam?", "Ten", "Seventeen", "Twenty"],
+    extreme: ["The youngest age given for Az-Zubayr's Islam, from Urwah?", "Four", "Six", "Eleven"]
+  },
+  "Who were born in the same year as Az-Zubayr, says Musa ibn Talhah?": {
+    answer: "Ali, Talhah and Sa'd",
+    harder: ["Siyar 1/44: idhar am wahid: who shared Az-Zubayr's birth year?", "Umar, Uthman and Ammar", "Abu Ubaydah, Mu'adh and Ubayy", "Khalid, Amr and Ikrimah"],
+    expert: ["Musa ibn Talhah's four born in one year: Az-Zubayr and which three?", "Anas, Jabir and Ibn Abbas", "Abu Bakr, Bilal and Khabbab", "Usamah, Zayd and Ja'far"],
+    superHard: ["Born the same year as the hawari, says Musa ibn Talhah?", "Abu Sufyan, Abbas and Hakim", "Salman, Abu Dharr and Suhayb", "Mus'ab, Hamzah and Arqam"],
+    extreme: ["Which three shared Az-Zubayr's year of birth?", "Ibn Umar, Ibn Amr and Ibn Mas'ud", "Abu Musa, Abu Hurairah and Abu Ayyub", "Sa'id, Abdur-Rahman and Uthman"]
+  },
+  "At whose hands did Az-Zubayr become Muslim, says Ibn Ishaq?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 1/45: ala yad ____: who brought Az-Zubayr to Islam?", "Ali", "Khadijah", "Zayd ibn Harithah"],
+    expert: ["Uthman, Talhah, Sa'd and Az-Zubayr believed through whom?", "Al-Arqam", "Mus'ab", "Bilal"],
+    superHard: ["Whose invitation brought the hawari to Islam, says Ibn Ishaq?", "Umar", "Ja'far", "Abu Ubaydah"],
+    extreme: ["Ibn Ishaq: the caller to Islam of five of the ten?", "Abdur-Rahman", "Sa'id ibn Zayd", "Hamzah"]
+  },
+  "Who tried to turn Az-Zubayr away from Islam with smoke?": {
+    answer: "His uncle",
+    harder: ["Siyar 1/44: kana ____ yu'alliquhu: who hung him up?", "His father", "His brother", "His cousin"],
+    expert: ["Who smoked the young Az-Zubayr to turn him from Islam?", "His grandfather", "His mother Safiyyah", "His neighbour"],
+    superHard: ["Which relative tried smoke on the young Muslim Az-Zubayr?", "His wife's father", "His son", "His teacher"],
+    extreme: ["Yudakhkhinu alayh: who did this to Az-Zubayr?", "His master", "Abu Jahl's slave", "A Roman guard"]
+  },
+  "What did Az-Zubayr say under the smoke?": {
+    answer: "I will never go back to disbelief",
+    harder: ["Siyar 1/44: la arji'u ila ____ abadan: his words?", "I will think it over", "Leave me one night", "I will go to Abyssinia"],
+    expert: ["Hung up in the smoke, the young Az-Zubayr's words?", "I will tell my mother", "I will pay you to stop", "I will keep quiet"],
+    superHard: ["Az-Zubayr's answer to his uncle, as Urwah tells it?", "Give me a little time", "I will hide my faith", "Ask the Prophet ﷺ first"],
+    extreme: ["The vow of the boy in the smoke?", "I will leave Makkah tonight", "I will fight you later", "I will ask Abu Bakr"]
+  },
+  "How old was Az-Zubayr at his hijrah, says Urwah?": {
+    answer: "Eighteen",
+    harder: ["Siyar 1/44: hajara az-Zubayr wa huwa ibn ____?", "Twenty-five", "Twelve", "Thirty-two"],
+    expert: ["Thamani ashrata sanah: Az-Zubayr's age when he made hijrah?", "Fifteen", "Twenty-one", "Sixteen"],
+    superHard: ["The age of Az-Zubayr when he left his home for Allah, says Urwah?", "Twenty", "Fourteen", "Twenty-eight"],
+    extreme: ["Urwah's age for his father's hijrah?", "Nineteen", "Thirteen", "Twenty-four"]
+  },
+  "Az-Zubayr gave up Islam when his uncle smoked him.": {
+    answer: "False",
+    harder: "Siyar 1/44: the smoke made Az-Zubayr go back to disbelief.",
+    expert: "Az-Zubayr left Islam for a while when his uncle hung him up.",
+    superHard: "The uncle's smoke turned the young Az-Zubayr from his faith.",
+    extreme: "Az-Zubayr told his uncle he would return to the old religion."
+  },
+  "What first does adh-Dhahabi give Az-Zubayr?": {
+    answer: "First to draw a sword for Allah",
+    harder: ["Siyar 1/41: awwal man ____ sayfahu: Az-Zubayr's first?", "First to pray in the Ka'bah", "First to buy a slave free", "First to call the adhan"],
+    expert: ["Which first belongs to the boy who ran out with his sword?", "First to recite in the Haram", "First to reach Madinah", "First to fast Ramadan"],
+    superHard: ["Adh-Dhahabi's first for the hawari of the Prophet ﷺ?", "First to give zakat", "First to write the Quran", "First to build a mosque"],
+    extreme: ["Awwal man salla sayfahu fi sabil Allah: whose first?", "First of the Ansar to believe", "First to lead a raid", "First to free Bilal"]
+  },
+  "What rumour made the boy Az-Zubayr run out with his sword?": {
+    answer: "That he ﷺ had been seized",
+    harder: ["Siyar 1/41: what news made the twelve-year-old take his sword?", "That Abu Bakr was ill", "That the Ka'bah had fallen", "That Quraysh had left Makkah"],
+    expert: ["Urwah: Az-Zubayr ran to him ﷺ after hearing what?", "That a flood was coming", "That his uncle had died", "That the idols had broken"],
+    superHard: ["Ukhidha: what was the news that alarmed the boy Az-Zubayr?", "That a caravan was lost", "That the Romans had come", "That his horse ran away"],
+    extreme: ["A whisper of Shaytan said what about him ﷺ?", "That he had left for Ta'if", "That he had become king", "That he had gone to sea"]
+  },
+  "What did Az-Zubayr say he came to do?": {
+    answer: "Strike whoever seized him ﷺ",
+    harder: ["Siyar 1/42: ataytu adribu bi sayfi: what did he come to do?", "Hand over his sword", "Join the Quraysh", "Hide in a cave"],
+    expert: ["Asked what he would have done, the boy Az-Zubayr said?", "Run to his mother", "Pay a ransom", "Call his uncle"],
+    superHard: ["Why did the boy carry his sword to him ﷺ?", "To sell it in the market", "To give it as a gift", "To show his new sword"],
+    extreme: ["Fa kunta sani'an madha? The boy's reply?", "Wait for the elders", "Shout for help", "Ask Quraysh for peace"]
+  },
+  "How did the Prophet ﷺ answer the boy?": {
+    answer: "He made dua for him and his sword",
+    harder: ["Siyar 1/45: fa da'a lahu wa li sayfih: what did he ﷺ do?", "He told him to go home", "He took the sword", "He scolded him"],
+    expert: ["What did the boy with the sword receive from him ﷺ?", "A horse", "A shield", "A robe"],
+    superHard: ["Urwah: for whom and for what did he ﷺ make dua?", "For his mother and her house", "For his uncle and his camels", "For Abu Bakr and his trade"],
+    extreme: ["What blessing went with Az-Zubayr's first sword?", "He told him to break it", "He gave him a new one", "He kept it for himself"]
+  },
+  "What happened to Az-Zubayr's feet when he rode?": {
+    answer: "They drew lines on the ground",
+    harder: ["Siyar 1/42: idha rakiba khattat rijlahu: what of his feet?", "They were bare", "They were in iron boots", "They were tucked under him"],
+    expert: ["What did the feet of the tall Az-Zubayr do as he rode?", "He walked beside the horse", "He rode a very small donkey", "He dragged a rope"],
+    superHard: ["Hisham from Urwah: Az-Zubayr on his mount, his feet did what?", "Rested on a cushion", "Hung in leather loops", "Pressed on a box"],
+    extreme: ["The sign of how tall Az-Zubayr was?", "He hit his head at every door", "He towered over camels", "He could not ride"]
+  },
+  "How was Az-Zubayr's beard described?": {
+    answer: "Light",
+    harder: ["Siyar 1/42: khafif al-lihyah: Az-Zubayr's beard?", "Thick and black", "White from youth", "Long and dyed"],
+    expert: ["Adh-Dhahabi on the hair of Az-Zubayr's beard and cheeks?", "Heavy", "Curly and long", "Red with henna"],
+    superHard: ["Khafif: how was the hawari's beard?", "Very full", "Down to his belt", "Shaved"],
+    extreme: ["Az-Zubayr's beard on his chin and cheeks was what?", "Dense", "Grey", "Plaited"]
+  },
+  "Az-Zubayr was a short man.": {
+    answer: "False",
+    harder: "Siyar 1/42: Az-Zubayr was a short man who rode tall horses.",
+    expert: "The hawari was small, and his feet hung far from the ground.",
+    superHard: "Az-Zubayr was one of the shortest of the Companions.",
+    extreme: "Urwah describes his father as short and stocky."
+  },
+  "Where did Az-Zubayr make his first hijrah?": {
+    answer: "Abyssinia",
+    harder: ["Siyar 1/47: hajara ila ____: Az-Zubayr's first hijrah?", "Egypt", "Bahrain", "Iraq"],
+    expert: ["Musa ibn Uqbah's land of Az-Zubayr's first hijrah?", "Persia", "Oman", "Taif"],
+    superHard: ["Before Madinah, where did Az-Zubayr go for his faith?", "Khaybar", "Yamamah", "Najran"],
+    extreme: ["Al-Habashah: which land is that, where Az-Zubayr went?", "Rome", "Syria", "Hadramawt"]
+  },
+  "How long did Az-Zubayr stay in Abyssinia?": {
+    answer: "Not long",
+    harder: ["Siyar 1/47: lam yutawwil al-iqamah biha: his stay?", "Ten years", "Until Uhud", "Until he died"],
+    expert: ["Was Az-Zubayr's stay in Abyssinia long?", "Many years", "Until the conquest", "Most of his life"],
+    superHard: ["Adh-Dhahabi on the length of Az-Zubayr's time in Abyssinia?", "Fifteen years", "Until Hunayn", "Until Khaybar was opened"],
+    extreme: ["Lam yutawwil: how long was the hawari in Abyssinia?", "Twelve years", "Until Ja'far came back", "Until the Najashi died"]
+  },
+  "Az-Zubayr was one of those who went to Abyssinia.": {
+    answer: "True",
+    harder: "Siyar 1/47: Az-Zubayr was among those who made hijrah to Abyssinia.",
+    expert: "Musa ibn Uqbah lists Az-Zubayr among the Muhajirun to Abyssinia.",
+    superHard: "Ibn Ishaq counts Az-Zubayr among those who went to al-Habashah.",
+    extreme: "The hawari spent a short time in Abyssinia."
+  },
+  "What did Az-Zubayr own when he married Asma?": {
+    answer: "A camel and his horse",
+    harder: ["Bukhari 5224: illa nadihan wa illa farasah: what did he own?", "Gold and silver", "A large house", "Many slaves"],
+    expert: ["Asma: when Az-Zubayr married me he had only what?", "Land in Khaybar", "A shop in the market", "A flock of sheep"],
+    superHard: ["The groom's wealth when Az-Zubayr married Abu Bakr's daughter?", "A palm garden", "A trade caravan", "Two houses"],
+    extreme: ["Nothing but a water camel and what, says Asma?", "A cow", "A donkey", "A sword of gold"]
+  },
+  "Whose daughter was Asma, Az-Zubayr's wife?": {
+    answer: "Abu Bakr",
+    harder: ["Bukhari 5224: Asma bint ____ told of her life with him?", "Umar", "Uthman", "Ali"],
+    expert: ["Az-Zubayr's father-in-law, who sent Asma a servant?", "Abbas", "Hamzah", "Talhah"],
+    superHard: ["Asma, sister of Aishah, was the daughter of whom?", "Sa'd", "Abu Sufyan", "Abu Talib"],
+    extreme: ["Dhat an-Nitaqayn was the daughter of which Companion?", "Abu Ubaydah", "Abdur-Rahman", "Sa'id ibn Zayd"]
+  },
+  "Who gave Az-Zubayr the land where Asma gathered date stones?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Bukhari 5224: aqta'ahu: who granted Az-Zubayr the land?", "Abu Bakr", "Umar", "The Ansar"],
+    expert: ["Asma carried date stones from land granted by whom?", "Her mother", "Uthman", "The Jews of Madinah"],
+    superHard: ["The land two-thirds of a farsakh away was a gift from whom?", "Abdur-Rahman ibn Awf", "Sa'd ibn Mu'adh", "Abu Ayyub"],
+    extreme: ["Who gave the hawari the land Asma walked to?", "Hakim ibn Hizam", "Al-Abbas", "Talhah"]
+  },
+  "Who sent Asma a servant to look after the horse?": {
+    answer: "Abu Bakr",
+    harder: ["Bukhari 5224: arsala ilayya ____ bi khadim: who sent the servant?", "Az-Zubayr", "Aishah", "Umar"],
+    expert: ["Who freed Asma from caring for Az-Zubayr's horse?", "Her son Abdullah", "The Ansar women", "Bilal"],
+    superHard: ["Asma felt set free when her father sent a servant. Who was he?", "Al-Abbas", "Uthman", "Abu Sufyan"],
+    extreme: ["The servant for the horse came from which man?", "Talhah", "Sa'd", "Ali"]
+  },
+  "Who first asked Az-Zubayr for his spear from Badr?": {
+    answer: "The Messenger of Allah ﷺ",
+    harder: ["Bukhari 3998: who asked Az-Zubayr for his Badr spear first?", "Abu Bakr", "Umar", "Ali"],
+    expert: ["Before the caliphs, who took Az-Zubayr's spear from him?", "Hamzah", "Sa'd", "Khalid"],
+    superHard: ["Urwah: the spear of Badr went first to whom?", "Bilal", "Talhah", "Abu Ubaydah"],
+    extreme: ["The first to hold Az-Zubayr's spear after Badr, as Urwah tells it?", "Abu Sufyan", "Al-Miqdad", "Mus'ab"]
+  },
+  "After Abu Bakr, who asked Az-Zubayr for the spear?": {
+    answer: "Umar",
+    harder: ["Bukhari 3998: the second caliph to ask for the spear?", "Uthman", "Ali", "Talhah"],
+    expert: ["When Abu Bakr died, who next asked for the Badr spear?", "Sa'd", "Abdur-Rahman", "Mu'awiyah"],
+    superHard: ["Urwah's order of the spear: the Prophet ﷺ, Abu Bakr, then who?", "Abu Ubaydah", "Ibn Mas'ud", "Hasan"],
+    extreme: ["Who held Az-Zubayr's spear between Abu Bakr and Uthman?", "Ammar", "Khalid", "Abu Musa"]
+  },
+  "Which caliph asked for the spear after Umar?": {
+    answer: "Uthman",
+    harder: ["Bukhari 3998: the third caliph to ask Az-Zubayr for it?", "Abu Bakr", "Mu'awiyah", "Umar ibn Abd al-Aziz"],
+    expert: ["When Umar died, who next asked for the Badr spear?", "Yazid", "Marwan", "Abd al-Malik"],
+    superHard: ["After Umar, the spear went to which caliph?", "Al-Walid", "Hisham", "Sulayman"],
+    extreme: ["The last caliph to ask Az-Zubayr for his spear, by Urwah?", "Al-Mansur", "Harun", "Al-Ma'mun"]
+  },
+  "Az-Zubayr fought at the Battle of Badr.": {
+    answer: "True",
+    harder: "Bukhari 3998: Az-Zubayr fought at Badr and took a spear from it.",
+    expert: "Az-Zubayr was among the people of Badr.",
+    superHard: "Az-Zubayr's sword was dented on the day of Badr.",
+    extreme: "Az-Zubayr bore wounds from the day of Badr."
+  },
+  "What does hawari mean, says adh-Dhahabi?": {
+    answer: "The helper",
+    harder: ["Siyar 1/49: al-hawari: an-nasir. What is that?", "The poet", "The guard of the gate", "The camel driver"],
+    expert: ["Adh-Dhahabi's meaning for the word hawari?", "The tax collector", "The messenger", "The judge"],
+    superHard: ["Every prophet has a hawari: what is one, says adh-Dhahabi?", "The servant", "The cook", "The scribe"],
+    extreme: ["An-nasir: adh-Dhahabi's word for hawari means?", "The rich man", "The old man", "The stranger"]
+  },
+  "Al-Kalbi said the hawari is what?": {
+    answer: "The close friend",
+    harder: ["Siyar 1/49: al-Kalbi: al-hawari: al-khalil. Meaning?", "The brother-in-law", "The far relative", "The teacher"],
+    expert: ["Khalil: al-Kalbi's meaning of hawari?", "The doorman", "The neighbour", "The trader"],
+    superHard: ["Which meaning of hawari did al-Kalbi give?", "The horseman", "The orphan", "The fighter"],
+    extreme: ["Al-Kalbi on hawari: which word?", "The enemy", "The guest", "The rider"]
+  },
+  "Jabir: he ﷺ called Az-Zubayr the son of his aunt and his what?": {
+    answer: "His hawari from his Ummah",
+    harder: ["Siyar 1/48: ibn ammati wa ____: what did Jabir hear?", "His imam after him", "His scribe of the Quran", "His caller to prayer"],
+    expert: ["Az-Zubayr ibn ammati wa hawariyya min ummati. Which part names his role?", "His treasurer", "His judge", "His messenger to kings"],
+    superHard: ["Beside son of my aunt, what did he ﷺ call Az-Zubayr?", "His chief of the Ansar", "His keeper of the keys", "His guard at night"],
+    extreme: ["Jabir's hadith joins the aunt's son with which title?", "His leader of prayer", "His standard bearer at Badr", "His heir"]
+  },
+  "The Prophet ﷺ took Az-Zubayr's hand when he called him his hawari.": {
+    answer: "True",
+    harder: "Siyar 1/48: Az-Zubayr said the Prophet ﷺ took his hand and called him his hawari.",
+    expert: "Akhadha bi yadi: Az-Zubayr's hand was in his ﷺ when he was called hawari.",
+    superHard: "Holding Az-Zubayr's hand, he ﷺ said: my hawari and the son of my aunt.",
+    extreme: "Az-Zubayr told of his hand in the Prophet's ﷺ hand as he named him hawari."
+  },
+  "What were Az-Zubayr and the Ansari disputing over?": {
+    answer: "Water for their date palms",
+    harder: ["Bukhari 2359: the Harra channels: what was the dispute about?", "A stray camel", "A debt of gold", "A piece of armour"],
+    expert: ["Az-Zubayr and his Ansari neighbour argued over what?", "The border of a house", "A share of spoils", "A slave"],
+    superHard: ["Which matter of farming brought Az-Zubayr before him ﷺ?", "Ploughing rights", "Selling the dates", "Who owned the bees"],
+    extreme: ["Shiraj al-Harrah: what was at stake?", "A horse race", "A grazing field", "A well in Makkah"]
+  },
+  "What did he ﷺ first tell Az-Zubayr to do?": {
+    answer: "Water his land, then let it pass on",
+    harder: ["Bukhari 2359: isqi ya Zubayr: his first ruling?", "Give the Ansari all the water", "Close the channel for a day", "Pay the Ansari"],
+    expert: ["The first ruling between Az-Zubayr and the Ansari?", "Share the land in half", "Sell the palms", "Dig a new channel"],
+    superHard: ["Before the Ansari grew angry, he ﷺ told Az-Zubayr what?", "Water nothing at all", "Leave the farm", "Let the Ansari water first"],
+    extreme: ["Isqi thumma arsil al-ma: what was Az-Zubayr told?", "Keep all of the water", "Move his palms", "Wait for rain"]
+  },
+  "Which surah has the ayah Az-Zubayr linked to this case?": {
+    answer: "An-Nisa",
+    harder: ["Bukhari 2359: fa la wa rabbik: which surah?", "Al-Ma'idah", "Al-Hujurat", "Al-Ahzab"],
+    expert: ["They will not believe until they make you judge: which surah?", "An-Nur", "Al-Anfal", "Al-Fath"],
+    superHard: ["Surah of the ayah Az-Zubayr thought came down over the water?", "Al-Baqarah", "Al-Imran", "At-Tawbah"],
+    extreme: ["Ayah 65 of which surah fits Az-Zubayr's water case?", "Al-Isra", "Muhammad", "Al-Hadid"]
+  },
+  "The ayah says true faith means taking the Prophet ﷺ as judge.": {
+    answer: "True",
+    harder: "Bukhari 2359: an-Nisa 4:65: no faith until they make him ﷺ judge.",
+    expert: "Fa la wa rabbik: they do not believe until they make the Prophet ﷺ judge.",
+    superHard: "The ayah Az-Zubayr recalled ties faith to accepting his ﷺ ruling.",
+    extreme: "Hatta yuhakkimuk: faith means taking the Prophet ﷺ as judge."
+  },
+  "Whom did he ﷺ send with Ali and Az-Zubayr to Rawdat Khakh?": {
+    answer: "Al-Miqdad",
+    harder: ["Bukhari 3007: the third rider sent with Ali and Az-Zubayr?", "Umar", "Ammar", "Abu Dharr"],
+    expert: ["Ali, Az-Zubayr and who rode at full pace to Rawdat Khakh?", "Hatib", "Usamah", "Abu Hurairah"],
+    superHard: ["Which horseman rode beside Ali and Az-Zubayr to stop the letter?", "Khalid", "Abu Ubaydah", "Talhah"],
+    extreme: ["The three sent for the letter: Ali, Az-Zubayr and?", "Salman", "Anas", "Ibn Mas'ud"]
+  },
+  "What were they sent to take?": {
+    answer: "A letter carried by a woman",
+    harder: ["Bukhari 3007: at Rawdat Khakh they were to take what?", "A herd of camels", "A runaway slave", "A bag of silver"],
+    expert: ["Ali, Az-Zubayr and al-Miqdad rode out to seize what?", "A spy's horse", "A war banner", "A treasure chest"],
+    superHard: ["What did the woman at Rawdat Khakh carry?", "A sword", "Spices", "A Quran"],
+    extreme: ["Khudhu minha: what were they to take from her?", "Her camel", "Her jewels", "Her water"]
+  },
+  "Where did they find the woman?": {
+    answer: "Rawdat Khakh",
+    harder: ["Bukhari 3007: intaliqu hatta ta'tu ____: the place?", "Dhul-Hulayfah", "Badr", "Hunayn"],
+    expert: ["The meadow where Ali, Az-Zubayr and al-Miqdad found her?", "Al-Abwa", "Uhud", "Al-Jirranah"],
+    superHard: ["Where did their horses run to at full pace?", "Tabuk", "Khaybar", "Quba"],
+    extreme: ["The place of the letter-carrying woman?", "Al-Hudaybiyah", "Mina", "Arafah"]
+  },
+  "They brought the letter back to the Messenger of Allah ﷺ.": {
+    answer: "True",
+    harder: "Bukhari 3007: Ali, Az-Zubayr and al-Miqdad brought the letter to him ﷺ.",
+    expert: "The letter from Rawdat Khakh reached the Messenger of Allah ﷺ.",
+    superHard: "Ali said: we brought the letter to the Messenger of Allah ﷺ.",
+    extreme: "The three riders returned with the letter in hand."
+  },
+  "Who carried the Prophet's ﷺ flag when Makkah was opened?": {
+    answer: "Az-Zubayr",
+    harder: ["Bukhari 4280: rayat an-Nabi ﷺ was with whom at the conquest?", "Ali", "Abu Ubaydah", "Bilal"],
+    expert: ["In his ﷺ own small group at the conquest, who held his flag?", "Sa'd ibn Mu'adh", "Abu Bakr", "Umar"],
+    superHard: ["The flag fixed at al-Hajun was carried by whom?", "Al-Abbas", "Talhah", "Usamah"],
+    extreme: ["Al-Abbas called the flag bearer O Abu Abdullah. Who was he?", "Ibn Mas'ud", "Abu Hurairah", "Hudhayfah"]
+  },
+  "Where was his ﷺ flag fixed?": {
+    answer: "Al-Hajun",
+    harder: ["Bukhari 4280: an turkaza rayatuh bi ____: where?", "As-Safa", "Arafah", "Al-Ji'ranah"],
+    expert: ["Where did Az-Zubayr plant the flag on the day of the conquest?", "Dar al-Arqam", "Mina", "Mount Thawr"],
+    superHard: ["The spot in Makkah chosen for his ﷺ flag?", "Marr az-Zahran", "Kada", "Ta'if"],
+    extreme: ["Al-Abbas asked if he ﷺ ordered the flag fixed where?", "Muzdalifah", "Badr", "Hira"]
+  },
+  "Who asked Az-Zubayr if he ﷺ chose that spot for the flag?": {
+    answer: "Al-Abbas",
+    harder: ["Bukhari 4280: ya Aba Abdillah, a amaraka: who asked?", "Khalid", "Abu Sufyan", "Hakim ibn Hizam"],
+    expert: ["Nafi ibn Jubayr heard whom ask Az-Zubayr about the flag?", "Umar", "Sa'd ibn Ubadah", "Budayl"],
+    superHard: ["The uncle of the Prophet ﷺ who asked about al-Hajun?", "Hamzah", "Abu Lahab", "Abu Talib"],
+    extreme: ["Who spoke to Az-Zubayr at al-Hajun?", "Talhah", "Abu Dharr", "Uthman"]
+  },
+  "Why was Az-Zubayr allowed to wear silk?": {
+    answer: "An itching skin disease",
+    harder: ["Bukhari 2919: li hikkatin kanat bihima: the reason?", "For the cold winter", "For a wedding", "For meeting kings"],
+    expert: ["The reason he ﷺ gave Az-Zubayr leave for silk?", "To show his wealth", "For Eid prayer", "For a feast"],
+    superHard: ["What made silk allowed for Az-Zubayr, says Anas?", "He was old", "He was a guest", "He was a leader of war"],
+    extreme: ["Silk shirts for Abdur-Rahman and Az-Zubayr: why?", "They had won a battle", "They had made hijrah", "They had no other clothes"]
+  },
+  "Who else was given the same leave for silk?": {
+    answer: "Abdur-Rahman ibn Awf",
+    harder: ["Bukhari 2919: Az-Zubayr and who were given silk?", "Sa'd ibn Abi Waqqas", "Talhah", "Usamah"],
+    expert: ["Anas names Az-Zubayr and which man allowed silk for itching?", "Uthman", "Abu Ubaydah", "Khalid"],
+    superHard: ["The other Companion with leave for silk shirts?", "Abu Hurairah", "Salman", "Bilal"],
+    extreme: ["Who shared Az-Zubayr's leave to wear silk?", "Hamzah", "Ja'far", "Zayd ibn Thabit"]
+  },
+  "Who narrated the leave for silk?": {
+    answer: "Anas",
+    harder: ["Bukhari 2919: the narrator of the silk leave?", "Jabir", "Ibn Abbas", "Abu Sa'id"],
+    expert: ["Which servant of the Prophet ﷺ told of the silk shirts?", "Bilal", "Usamah", "Abu Rafi"],
+    superHard: ["Who told that Az-Zubayr and Abdur-Rahman wore silk for itching?", "Aishah", "Ibn Mas'ud", "Abu Musa"],
+    extreme: ["The narrator of silk for an itching skin?", "Abu Hurairah", "Ibn Umar", "Jabir"]
+  },
+  "What did Az-Zubayr say about the battles of the Muslims?": {
+    answer: "He never stayed behind from one",
+    harder: ["Siyar 1/52: ma takhallaftu an ghazwah: what did he say?", "He missed half of them", "He stayed behind at Uhud", "He only went to Badr"],
+    expert: ["Az-Zubayr's own words on his battles?", "He fought only after the Fath", "He went only when ordered", "He sent his sons instead"],
+    superHard: ["Did Az-Zubayr ever stay behind from a raid of the Muslims?", "He stayed behind at Tabuk", "He missed every raid at sea", "He missed Khaybar"],
+    extreme: ["Hisham from Urwah: Az-Zubayr's record of battles?", "He stayed home in old age", "He fought only in Sham", "He left war after Badr"]
+  },
+  "Ath-Thawri named which three as the bravest Companions?": {
+    answer: "Hamzah, Ali and Az-Zubayr",
+    harder: ["Siyar 1/52: najdat as-sahabah: which three?", "Khalid, Amr and Ikrimah", "Talhah, Sa'd and Abu Dujanah", "Umar, Abu Bakr and Uthman"],
+    expert: ["Sufyan ath-Thawri's three bravest Companions?", "Ammar, Bilal and Khabbab", "Mu'adh, Ubayy and Zayd", "Salman, Hudhayfah and Abu Dharr"],
+    superHard: ["Which three were the courage of the Companions, says ath-Thawri?", "Abu Ubaydah, Sa'd and Khalid", "Ja'far, Zayd and Ibn Rawahah", "Anas, Jabir and Abu Sa'id"],
+    extreme: ["Hadhihi ath-thalathah: which three did ath-Thawri mean?", "Abbas, Aqil and Ja'far", "Mus'ab, Ibn Umm Maktum and Bilal", "Abu Musa, Abu Ayyub and Abu Talhah"]
+  },
+  "How many sword wounds did Az-Zubayr carry, says Urwah?": {
+    answer: "Three",
+    harder: ["Siyar 1/52: kana fi az-Zubayr ____ darabat bi as-sayf?", "Two", "Five", "Seven"],
+    expert: ["Urwah's count of his father's sword wounds?", "One", "Four", "Nine"],
+    superHard: ["Two from Badr and one from Yarmuk: how many in all?", "Two", "Four", "Six"],
+    extreme: ["Thalath: how many sword scars did the hawari bear?", "Ten", "Twenty", "Eight"]
+  },
+  "Who asked Az-Zubayr why he narrated so little?": {
+    answer: "His son Abdullah",
+    harder: ["Siyar 1/44: qultu li abi: who asked Az-Zubayr?", "His son Urwah", "His son Mus'ab", "His wife Asma"],
+    expert: ["Who wondered why Az-Zubayr did not narrate like Ibn Mas'ud?", "Umar", "Ali", "Talhah"],
+    superHard: ["Bukhari 107: which son asked Az-Zubayr about his few hadith?", "His son Ja'far", "His son al-Mundhir", "His grandson Hisham"],
+    extreme: ["Ma laka la tuhaddith? Who asked Az-Zubayr this?", "Abu Hurairah", "Aishah", "Ibn Abbas"]
+  },
+  "Did Az-Zubayr narrate little because he was rarely with him ﷺ?": {
+    answer: "No, he was always with him",
+    harder: ["Siyar 1/44: lam ufariqhu mundhu aslamt. Was he rarely with him ﷺ?", "Yes, he was in Abyssinia", "Yes, he was trading", "Yes, he was in Yemen"],
+    expert: ["Was Az-Zubayr often away from the Prophet ﷺ?", "Yes, he lived far away", "Yes, he met him only twice", "Yes, he became Muslim late"],
+    superHard: ["Az-Zubayr's answer: was little company the reason?", "Yes, he was always at war", "Yes, he was a farmer", "Yes, he was in Sham"],
+    extreme: ["Few hadith from Az-Zubayr: was it lack of time with him ﷺ?", "Yes, he came after the Fath", "Yes, he was a child", "Yes, he was sick"]
+  },
+  "What warning made Az-Zubayr careful?": {
+    answer: "Whoever lies about me, his seat is the Fire",
+    harder: ["Siyar 1/44: man kadhaba alayya muta'ammidan: the warning?", "Whoever narrates little is sinful", "Whoever forgets a hadith is sinful", "Whoever asks questions is sinful"],
+    expert: ["Bukhari 107: which saying kept Az-Zubayr from narrating much?", "Whoever eats garlic, stay away", "Whoever sleeps, his wudu breaks", "Whoever fasts, his sins go"],
+    superHard: ["The hadith that made the hawari slow to narrate?", "Whoever leaves prayer is lost", "Whoever is shy is good", "Whoever smiles gives charity"],
+    extreme: ["Fal yatabawwa maq'adahu min an-nar: about whom?", "Whoever sleeps through Fajr", "Whoever eats too much", "Whoever rides at night"]
+  },
+  "How many hadith does Az-Zubayr have in Baqi's Musnad?": {
+    answer: "Thirty-eight",
+    harder: ["Siyar 1/67: thamaniyah wa thalathun hadithan: how many?", "Eighty-three", "Three hundred", "Eighteen"],
+    expert: ["Baqi ibn Makhlad's count for Az-Zubayr's hadith?", "Three thousand", "Five hundred", "Two hundred"],
+    superHard: ["Musnad Baqi: Az-Zubayr's number of hadith?", "Fifty-eight", "Twenty-eight", "Nine hundred"],
+    extreme: ["Az-Zubayr's hadith in Baqi's Musnad, two in both Sahihs?", "Ninety-eight", "One thousand", "Sixty"]
+  },
+  "What did a man notice about the Companions' prayer?": {
+    answer: "It was the lightest of all",
+    harder: ["Siyar 1/55: akhaff an-nas salatan: what did he notice?", "It was always at night", "It was the longest of all", "It was always silent"],
+    expert: ["Abu Raja: the man said the Companions' prayer was what?", "Hidden from people", "Only in the mosque", "Very loud"],
+    superHard: ["What did the man find strange in the Companions' salah?", "It had no recitation", "It was all standing", "It was only at home"],
+    extreme: ["The man's remark to Az-Zubayr about their prayer?", "Too long for people", "Too slow", "Too far from the qiblah"]
+  },
+  "How did Az-Zubayr explain their light prayer?": {
+    answer: "We race ahead of the waswas",
+    harder: ["Siyar 1/55: nubadir al-waswas: his reason?", "We are always busy", "We do not know it well", "We are too tired"],
+    expert: ["Why were the Companions light in prayer, says Az-Zubayr?", "We have work to do", "We pray long at home", "We are old"],
+    superHard: ["Az-Zubayr's answer about praying lightly?", "The imam is in a hurry", "We pray many times", "Our knees hurt"],
+    extreme: ["Nubadir: what did Az-Zubayr say they raced?", "We race the sunset", "We race the rain", "We race the caravan"]
+  },
+  "Who saw Az-Zubayr answer this, by his report?": {
+    answer: "Abu Raja al-Utaridi",
+    harder: ["Siyar 1/55: shahidtu az-Zubayr: who reported it?", "Urwah", "Hisham", "Mughith"],
+    expert: ["Who tells of the man asking Az-Zubayr about light prayer?", "Anas", "Ibn Sirin", "Al-Hasan"],
+    superHard: ["Who heard the man ask Az-Zubayr why prayer was light?", "Abu Hurairah", "Malik ibn Aws", "Al-Ahnaf"],
+    extreme: ["The Tabi'i who saw Az-Zubayr explain racing the waswas?", "Sa'id ibn al-Musayyib", "Ash-Sha'bi", "Qatadah"]
+  },
+  "What mark did Az-Zubayr's sword carry?": {
+    answer: "A dent from Badr",
+    harder: ["Bukhari 3973: fallah: what was on Az-Zubayr's sword?", "A crack from Uhud", "A notch from Hunayn", "A gold hilt from Persia"],
+    expert: ["Urwah told Abd al-Malik the sword had what?", "His father's name", "A jewel", "A silver sheath"],
+    superHard: ["How did Urwah know his father's sword?", "By its long handle", "By its red cloth", "By its Yemeni stamp"],
+    extreme: ["The mark of Az-Zubayr's sword, from the day of the first battle?", "A scratch from Khaybar", "A bend from Mu'tah", "A burn from the Trench"]
+  },
+  "Where did Az-Zubayr get two of his three sword wounds?": {
+    answer: "Badr",
+    harder: ["Bukhari 3973: thintayn yawm ____: where did two come from?", "Khaybar", "Mu'tah", "Al-Yamamah"],
+    expert: ["The battle that gave Az-Zubayr both a dent and two wounds?", "Hunayn", "The Trench", "Tabuk"],
+    superHard: ["Urwah: his father took two sword blows on which day?", "Uhud", "Yarmuk", "Qadisiyyah"],
+    extreme: ["Of his three scars, two came from which battle?", "Ta'if", "Dhat ar-Riqa", "Nahawand"]
+  },
+  "Where did Az-Zubayr get his third sword wound?": {
+    answer: "Yarmuk",
+    harder: ["Bukhari 3973: wahidah yawm ____: the third?", "Uhud", "Hunayn", "Badr"],
+    expert: ["Against the Romans, where did his third sword wound come?", "Mu'tah", "Tabuk", "Ajnadayn"],
+    superHard: ["Bukhari 3973 names which battle beside Badr for his wounds?", "Khaybar", "Al-Qadisiyyah", "Nahawand"],
+    extreme: ["His one sword wound not from Badr, says Urwah, was from?", "Hunayn", "The Trench", "Mu'tah"]
+  },
+  "Urwah could put his fingers in one of his father's scars.": {
+    answer: "True",
+    harder: "Bukhari 3973: Urwah put his fingers into his father's shoulder scar.",
+    expert: "As a boy, Urwah played with Az-Zubayr's scars.",
+    superHard: "One wound on Az-Zubayr's shoulder was deep enough for a child's fingers.",
+    extreme: "Urwah: I used to put my fingers in it."
+  },
+  "What did Az-Zubayr do after Umar died?": {
+    answer: "Wiped his name off the stipends",
+    harder: ["Siyar 1/57: maha nafsahu min ad-diwan: when?", "Doubled his stipend", "Became governor of Egypt", "Left Madinah for good"],
+    expert: ["Hisham ibn Urwah: Az-Zubayr's act when Umar died?", "Asked for Umar's land", "Wrote to the Romans", "Sold his horses"],
+    superHard: ["What did Az-Zubayr remove after the death of Umar?", "His sons from the army", "His house from the city", "His horse from the race"],
+    extreme: ["After Umar, Az-Zubayr's name and the diwan?", "He became head of the diwan", "He wrote his sons in", "He added his slaves"]
+  },
+  "What was the diwan?": {
+    answer: "The register of stipends",
+    harder: ["Siyar 1/57: the diwan Az-Zubayr left was what?", "A palace hall", "A book of poems", "An army camp"],
+    expert: ["Ad-diwan: the record Umar set up for what?", "A list of horses", "A list of poets", "A list of mosques"],
+    superHard: ["Az-Zubayr wiped himself off which kind of list?", "The list of prisoners", "The list of judges", "The list of traders"],
+    extreme: ["What was written in Umar's diwan?", "Battle songs", "Prayer times", "Land prices"]
+  },
+  "Who did the same after Uthman was killed?": {
+    answer: "His son Abdullah",
+    harder: ["Siyar 1/57: wa anna ibnahu ____ lamma qutila Uthman?", "His son Mus'ab", "His son Urwah", "His son al-Mundhir"],
+    expert: ["Which son of Az-Zubayr left the diwan after Uthman?", "His son Ja'far", "His son Khalid", "His son Amr"],
+    superHard: ["Like father, like son: who left the diwan after Uthman?", "His grandson Hisham", "His nephew", "His brother"],
+    extreme: ["Uthman died, and who wiped himself off the register?", "Talhah", "Sa'd", "Ali"]
+  },
+  "How many Companions left their wills to Az-Zubayr?": {
+    answer: "Seven",
+    harder: ["Siyar 1/55: awsa ila az-Zubayr ____ min as-sahabah?", "Three", "Ten", "Twenty"],
+    expert: ["Urwah: Companions who trusted Az-Zubayr with their wills?", "Two", "Five", "Twelve"],
+    superHard: ["Sab'ah: how many named Az-Zubayr in their wills?", "Four", "Nine", "Seventy"],
+    extreme: ["Uthman, Ibn Mas'ud and Abdur-Rahman were among how many?", "Eight", "Six", "Eleven"]
+  },
+  "Which of these left his will to Az-Zubayr?": {
+    answer: "Ibn Mas'ud",
+    harder: ["Siyar 1/55: minhum ____: one who left his will to him?", "Abu Jahl", "Abu Lahab", "Umayyah ibn Khalaf"],
+    expert: ["Which Companion asked Az-Zubayr to pray over him and keep his will?", "Abu Sufyan", "Musaylimah", "Utbah"],
+    superHard: ["Name one of the seven who willed to Az-Zubayr.", "Al-Walid ibn al-Mughirah", "Abu Talib", "Ubayy ibn Khalaf"],
+    extreme: ["Uthman, Abdur-Rahman, and which other Companion?", "Al-As ibn Wa'il", "Shaybah", "Abu al-Bakhtari"]
+  },
+  "How did he look after the heirs?": {
+    answer: "Spent on them from his own wealth",
+    harder: ["Siyar 1/55: yunfiqu ala al-warathah min malih: what did he do?", "Took a share of their money", "Sold their houses", "Sent them away"],
+    expert: ["Az-Zubayr the trustee, and the orphans' money?", "He spent it on himself", "He gave it to the poor", "He lost it in trade"],
+    superHard: ["What did Az-Zubayr pay the heirs from?", "Their own wealth", "The treasury", "Spoils of war only"],
+    extreme: ["How did the heirs in Az-Zubayr's care fare?", "He made them work for him", "He married them off young", "He sent them to Abyssinia"]
+  },
+  "How many slaves paid Az-Zubayr their earnings?": {
+    answer: "A thousand",
+    harder: ["Siyar 1/56: alf mamluk: how many?", "Ten thousand", "Two hundred", "Fifty"],
+    expert: ["Mughith ibn Sumay: Az-Zubayr's slaves who paid him kharaj?", "One hundred", "Five hundred", "Seventy"],
+    superHard: ["The number of Az-Zubayr's slaves, says Mughith?", "Twenty", "Three hundred", "Two thousand"],
+    extreme: ["Alf: how many paid their earnings to Az-Zubayr?", "Forty", "Nine hundred", "Sixty"]
+  },
+  "What did he do with their payments?": {
+    answer: "Gave it all in charity",
+    harder: ["Siyar 1/56: bal yatasaddaqu biha kulliha: what did he do?", "Built a palace", "Kept it in his house", "Bought horses for show"],
+    expert: ["The earnings of a thousand slaves: where did they go?", "Into his house", "To his sons only", "Into land"],
+    superHard: ["Did any of the kharaj enter Az-Zubayr's house?", "Yes, all of it", "Yes, half of it", "Yes, most of it"],
+    extreme: ["Sa'id ibn Abd al-Aziz adds what Az-Zubayr did with it?", "Lent it out", "Buried it", "Spent it on silk"]
+  },
+  "Told he was cheated selling a house, what did he say?": {
+    answer: "It is for the sake of Allah",
+    harder: ["Siyar 1/57: kalla, hiya fi sabil Allah: what did he say?", "I will sell it again", "Bring the buyer back", "I need the money"],
+    expert: ["Ghubinta! Az-Zubayr's answer?", "I will ask Umar", "I will take it back", "I knew nothing"],
+    superHard: ["Juwayriyah: told he lost out, Az-Zubayr said?", "Let the judge decide", "I sold it in haste", "It was not mine"],
+    extreme: ["Why was Az-Zubayr not upset at the low price?", "It was a gift for his son", "It was an old house", "He was angry with the buyer"]
+  },
+  "For how much did Az-Zubayr sell that house?": {
+    answer: "Six hundred thousand",
+    harder: ["Siyar 1/57: bi sitti miati alf: the price?", "Sixty thousand", "Six thousand", "Six million"],
+    expert: ["Juwayriyah ibn Asma's price for Az-Zubayr's house?", "Six hundred", "Sixteen thousand", "Sixty"],
+    superHard: ["The house sold fi sabil Allah: for how much?", "One million", "Two hundred thousand", "Seventy thousand"],
+    extreme: ["Ghubinta? The price Az-Zubayr took for his house?", "Sixty", "One hundred", "Ten thousand"]
+  },
+  "Which daughter of Abu Bakr was Az-Zubayr's wife?": {
+    answer: "Asma",
+    harder: ["Siyar 1/64: kanat tahtahu ____ bint Abi Bakr?", "Aishah", "Umm Kulthum", "Hafsah"],
+    expert: ["Al-Qahdhami: Abu Bakr's daughter married to Az-Zubayr?", "Fatimah", "Zaynab", "Ruqayyah"],
+    superHard: ["The mother of Abdullah ibn az-Zubayr was who?", "Atikah", "Umm Khalid", "Safiyyah"],
+    extreme: ["Dhat an-Nitaqayn, Az-Zubayr's wife, was named what?", "Sawdah", "Maymunah", "Ramlah"]
+  },
+  "Atikah, his wife, was the sister of which Companion?": {
+    answer: "Sa'id ibn Zayd",
+    harder: ["Siyar 1/64: Atikah ukht ____: whose sister?", "Sa'd ibn Abi Waqqas", "Zayd ibn Thabit", "Abu Ubaydah"],
+    expert: ["Atikah bint Zayd ibn Amr was the sister of which of the ten?", "Talhah", "Abdur-Rahman ibn Awf", "Uthman"],
+    superHard: ["Az-Zubayr's wife Atikah: her brother among the ten?", "Sa'd ibn Mu'adh", "Usayd ibn Hudayr", "Ubayy ibn Ka'b"],
+    extreme: ["The brother of Atikah, who married Umar's sister?", "Khalid ibn Sa'id", "Mus'ab ibn Umayr", "Ammar"]
+  },
+  "Whose daughter was his wife Umm Khalid?": {
+    answer: "Khalid ibn Sa'id",
+    harder: ["Siyar 1/64: Umm Khalid bint ____: her father?", "Khalid ibn al-Walid", "Sa'id ibn Zayd", "Abu Bakr"],
+    expert: ["Umm Khalid, wife of Az-Zubayr, was the daughter of whom?", "Khalid ibn Zayd", "Sa'd ibn Ubadah", "Abu Sufyan"],
+    superHard: ["Which early Muslim was the father of Umm Khalid?", "Amr ibn al-As", "Abu Talib", "Abbas"],
+    extreme: ["Al-Qahdhami names Umm Khalid as daughter of?", "Hakim ibn Hizam", "Abu Dharr", "Talhah"]
+  },
+  "Which of these sons narrated from Az-Zubayr?": {
+    answer: "Urwah",
+    harder: ["Siyar 1/42: haddatha anhu banuh: which son?", "Hasan", "Salim", "Nafi"],
+    expert: ["Which son of Az-Zubayr told of his father's scars and spear?", "Ikrimah", "Mujahid", "Ata"],
+    superHard: ["Among Abdullah, Mus'ab, Ja'far and who narrated from him?", "Qatadah", "Tawus", "Ibn Sirin"],
+    extreme: ["The faqih of Madinah who narrated from his father Az-Zubayr?", "Sa'id", "Al-Qasim", "Sulayman"]
+  },
+  "Which famous Tabi'i also narrated from him?": {
+    answer: "Al-Ahnaf ibn Qays",
+    harder: ["Siyar 1/42: wa ____ ibn Qays: who narrated from him?", "Qays ibn Sa'd", "Amr ibn Qays", "Ash'ath ibn Qays"],
+    expert: ["Which Tabi'i of Basra narrated from Az-Zubayr?", "Hammam ibn Munabbih", "Qatadah", "Thabit al-Bunani"],
+    superHard: ["Besides his sons, who narrated from Az-Zubayr, says adh-Dhahabi?", "Ka'b al-Ahbar", "Wahb ibn Munabbih", "Az-Zuhri"],
+    extreme: ["The chief of Tamim who narrated from Az-Zubayr?", "Abu Muslim", "Al-Hajjaj", "Shurayh"]
+  },
+  "How many of his hadith did Bukhari and Muslim both record?": {
+    answer: "Two",
+    harder: ["Siyar 1/42: ittafaqa lahu ala ____: how many?", "Four", "Seven", "One"],
+    expert: ["Agreed upon: how many of Az-Zubayr's hadith?", "Ten", "Twelve", "Five"],
+    superHard: ["Az-Zubayr's hadith in both Sahihs?", "Thirty", "Twenty", "Three"],
+    extreme: ["Hadithayn: the shared hadith of Az-Zubayr numbered?", "Six", "Eight", "Nine"]
+  },
+  "What was Az-Zubayr's biggest worry at the end?": {
+    answer: "His debt",
+    harder: ["Bukhari 3129: min akbar hammi: his worry?", "His horses", "His houses", "His fame"],
+    expert: ["What did Az-Zubayr worry about most before his death?", "His sons' land", "His weapons", "His name"],
+    superHard: ["Sell what we have and pay what? Az-Zubayr's worry?", "His wives' gold", "His servants", "His crops"],
+    extreme: ["What did Az-Zubayr fear would eat up his wealth?", "His guests", "His farms", "His trade"]
+  },
+  "Whom did Az-Zubayr mean by my Master?": {
+    answer: "Allah",
+    harder: ["Bukhari 3129: man mawlak? Az-Zubayr's answer?", "Abu Bakr", "Hakim ibn Hizam", "His eldest son"],
+    expert: ["Ista'in bi mawlaya: whom did Az-Zubayr mean?", "Abdullah ibn Ja'far", "Mu'awiyah", "Uthman"],
+    superHard: ["Abdullah did not know what my Master meant. It was?", "His freed slave", "His uncle", "His tribe"],
+    extreme: ["The Master Az-Zubayr told his son to ask for help?", "His brother", "The caliph", "The Ansar"]
+  },
+  "What did Abdullah say whenever the debt was hard?": {
+    answer: "O Master of Az-Zubayr, pay his debt",
+    harder: ["Bukhari 3129: ya mawla az-Zubayr: Abdullah's words?", "O people, lend me money", "O Mu'awiyah, help me", "O Hakim, pay it"],
+    expert: ["Abdullah's prayer each time his father's debt was hard?", "O Allah, forgive the lenders", "O Allah, give me patience", "O Allah, send rain"],
+    superHard: ["What did Abdullah call out, and the debt was paid?", "A loan from Hakim", "A gift from the caliph", "Selling his own house"],
+    extreme: ["The words that never failed Abdullah with the debt?", "Help us, O Ansar", "Wait a year", "Take the land"]
+  },
+  "Az-Zubayr asked his son to pay his debts before anything else.": {
+    answer: "True",
+    harder: "Bukhari 3129: Az-Zubayr told Abdullah to sell their property and pay his debts.",
+    expert: "Az-Zubayr put his debt before his heirs' share.",
+    superHard: "Bi' malana fa iqdi dayni: pay my debt first, he said.",
+    extreme: "Only what was left after the debt would go to the heirs."
+  },
+  "Why did Az-Zubayr take deposits as loans?": {
+    answer: "He feared they might be lost",
+    harder: ["Bukhari 3129: la, wa lakinnahu salaf: why?", "He wanted interest", "He wanted to keep them", "He disliked the owners"],
+    expert: ["Why did Az-Zubayr say no, it is a loan, to those leaving money?", "To earn a profit", "To avoid zakat", "To refuse them"],
+    superHard: ["Akhsha alayhi ad-day'ah: Az-Zubayr's reason?", "He was short of money", "He did not trust himself", "The caliph ordered it"],
+    extreme: ["Az-Zubayr's fear for money left in his care?", "It doubled their money", "It hid it from the caliph", "It gave them land"]
+  },
+  "Where did his wealth come from, says his son?": {
+    answer: "Battles with him ﷺ and the caliphs",
+    harder: ["Bukhari 3129: never a governor: his wealth came from?", "Being a governor", "Collecting taxes", "Selling slaves"],
+    expert: ["The source of Az-Zubayr's wealth, says Abdullah?", "Gifts from kings", "Trade in Yemen", "Loans with interest"],
+    superHard: ["Not kharaj nor rule: what made Az-Zubayr rich?", "Mining gold", "Selling poems", "Building ships"],
+    extreme: ["Abdullah on where his father's property came from?", "The treasury", "His wife's family", "Abyssinia"]
+  },
+  "How much did his debt come to?": {
+    answer: "Two million two hundred thousand",
+    harder: ["Bukhari 3129: alfay alf wa miatay alf: his debt?", "Two hundred", "Twenty thousand", "Fifty million"],
+    expert: ["Abdullah counted his father's debt: how much?", "One hundred thousand", "Four hundred thousand", "Six hundred thousand"],
+    superHard: ["The debt Abdullah first hid from Hakim ibn Hizam?", "Two thousand", "Twelve thousand", "Two hundred thousand"],
+    extreme: ["Az-Zubayr's total debt, says his son?", "One million six hundred thousand", "Four million", "Seventy thousand"]
+  },
+  "Az-Zubayr was a governor who collected the kharaj tax.": {
+    answer: "False",
+    harder: "Bukhari 3129: Az-Zubayr was made governor and collected the kharaj.",
+    expert: "His wealth came from his years as a governor.",
+    superHard: "Az-Zubayr was the tax collector of Iraq.",
+    extreme: "Az-Zubayr grew rich from collecting kharaj."
+  },
+  "In which year was Az-Zubayr martyred?": {
+    answer: "The year 36",
+    harder: ["Siyar 1/64: sanat sitt wa thalathin: which year?", "The year 40", "The year 30", "The year 26"],
+    expert: ["Al-Bukhari's year for the death of Az-Zubayr?", "The year 23", "The year 35", "The year 50"],
+    superHard: ["The same year as Talhah: when did Az-Zubayr die?", "The year 32", "The year 41", "The year 60"],
+    extreme: ["Rajab of which year saw Az-Zubayr martyred?", "The year 11", "The year 13", "The year 37"]
+  },
+  "In which month did Az-Zubayr die?": {
+    answer: "Rajab",
+    harder: ["Siyar 1/64: qutila fi ____: which month?", "Dhul-Hijjah", "Safar", "Sha'ban"],
+    expert: ["Al-Bukhari's month for Az-Zubayr's martyrdom?", "Rabi al-Awwal", "Jumada al-Ula", "Dhul-Qa'dah"],
+    superHard: ["One of the sacred months: when did Az-Zubayr die?", "Muharram", "Dhul-Hijjah", "Dhul-Qa'dah"],
+    extreme: ["The month of Az-Zubayr's death in the year 36?", "Ramadan", "Shawwal", "Rabi ath-Thani"]
+  },
+  "Near which city is Wadi as-Siba?": {
+    answer: "Basra",
+    harder: ["Siyar 1/64: ala sab'at farasikh min ____?", "Kufa", "Madinah", "Damascus"],
+    expert: ["Az-Zubayr's grave valley lies seven farsakh from where?", "Makkah", "Jerusalem", "Fustat"],
+    superHard: ["Wadi as-Siba: near which city of Iraq?", "Mosul", "Baghdad", "Wasit"],
+    extreme: ["Seven farsakh from which city is his resting place?", "Ta'if", "Sana'a", "Homs"]
+  },
+  "Ash-Sha'bi met five hundred Companions who said Az-Zubayr is in Paradise.": {
+    answer: "True",
+    harder: "Siyar 1/62: ash-Sha'bi met 500 Companions saying Az-Zubayr is in Paradise.",
+    expert: "Five hundred or more Companions said Ali, Uthman, Talhah and Az-Zubayr are in Paradise.",
+    superHard: "Ash-Sha'bi heard hundreds of Companions name Az-Zubayr among the people of Paradise.",
+    extreme: "Adh-Dhahabi: Az-Zubayr is one of the ten, of Badr and of the pledge of Ridwan."
+  },
+  "For how many Hajj seasons did Abdullah call out?": {
+    answer: "Four",
+    harder: ["Bukhari 3129: arba sinin bi al-mawsim: how many?", "One", "Ten", "Two"],
+    expert: ["How long did Abdullah wait before sharing the inheritance?", "Seven seasons", "Three seasons", "Twelve seasons"],
+    superHard: ["Calls at Hajj for Az-Zubayr's lenders, how many years?", "Six", "Eight", "Nine"],
+    extreme: ["Arba: the seasons Abdullah called out at Hajj?", "Five", "Twenty", "Forty"]
+  },
+  "What did he call out at the Hajj?": {
+    answer: "Whoever Az-Zubayr owes, come to us",
+    harder: ["Bukhari 3129: man kana lahu ala az-Zubayr dayn: what was called?", "Come buy our land", "Come to our feast", "Come join our army"],
+    expert: ["Abdullah's call each Hajj season?", "Pray for Az-Zubayr", "Az-Zubayr's land is for sale", "Take a share of the wealth"],
+    superHard: ["Before sharing the inheritance, what did Abdullah announce?", "Whoever wants a horse, come", "Whoever is poor, come", "Whoever knew him, speak"],
+    extreme: ["The Hajj call for Az-Zubayr's debt said what?", "Who will lend to us?", "Who will buy al-Ghabah?", "Who will judge between us?"]
+  },
+  "Which land did Abdullah sell to pay the debt?": {
+    answer: "Al-Ghabah",
+    harder: ["Bukhari 3129: bought for 170,000, sold for 1.6 million: which land?", "Khaybar", "Fadak", "Ta'if"],
+    expert: ["Abdullah told lenders: come to us at which land?", "Al-Aqiq", "Quba", "Badr"],
+    superHard: ["Which land paid most of Az-Zubayr's debt?", "Wadi al-Qura", "Tabuk", "Dumat al-Jandal"],
+    extreme: ["Mu'awiyah bought shares in which of Az-Zubayr's lands?", "Najd", "Al-Yamamah", "Hunayn"]
+  },
+  "How much did each of his four wives receive?": {
+    answer: "One million two hundred thousand",
+    harder: ["Bukhari 3129: what did each wife get after the third was taken out?", "One hundred", "Ten thousand", "Fifty million"],
+    expert: ["The share of each of Az-Zubayr's wives, in Bukhari?", "Four hundred thousand", "Six hundred thousand", "Two million"],
+    superHard: ["Each of the four wives' part of the inheritance?", "Twelve thousand", "One hundred thousand", "Two hundred thousand"],
+    extreme: ["Fifty million two hundred thousand in all; each wife got?", "Five million", "Eight hundred thousand", "Three hundred thousand"]
   }
 };
