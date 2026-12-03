@@ -898,6 +898,90 @@ const TALHAH: DeepUnit = {
   lessonType: "story",
   lessons: [
     {
+      slug: "his-name",
+      title: "Abu Muhammad of Banu Taym",
+      line: "Talhah ibn Ubaydillah was a Qurashi of Banu Taym, from Makkah.",
+      facts: ["His kunya was Abu Muhammad", "His clan was Taym ibn Murrah", "He was one of the ten promised Paradise"],
+      source: siyar(1, 23, "Talhah ibn Ubaydillah", "Adh-Dhahabi begins the life of Talhah ibn Ubaydillah ibn Uthman at-Taymi: of Taym ibn Murrah ibn Ka'b of Quraysh, from Makkah, known as Abu Muhammad.", "القرشي، التيمي، المكي، أبو محمد"),
+      difficulty: 1,
+      questions: [
+        { q: "What was Talhah ibn Ubaydillah's kunya?", a: "Abu Muhammad", wrong: ["Abu Ishaq", "Abu Hafs", "Abu Abdullah"], why: "Adh-Dhahabi calls him at-Taymi of Makkah, Abu Muhammad." },
+        { q: "Which clan of Quraysh was Talhah from?", a: "Banu Taym", wrong: ["Banu Zuhrah", "Banu Hashim", "Banu Makhzum"], why: "He was Talhah ibn Ubaydillah at-Taymi, of Taym ibn Murrah." },
+        { q: "What was the name of Talhah's father?", a: "Ubaydullah", wrong: ["Abdullah", "Ubaydah", "Uthman"], why: "His full name was Talhah ibn Ubaydillah ibn Uthman at-Taymi." },
+        { q: "Talhah was one of the ten promised Paradise.", tf: true, source: siyar(1, 24, "Talhah ibn Ubaydillah", "One of the ten promised Paradise. He has thirty-eight hadith in the Musnad of Baqi ibn Makhlad: two agreed upon, two in Bukhari alone and three in Muslim alone. His sons Yahya, Musa and Isa, as-Sa'ib ibn Yazid, Malik ibn Aws, Abu Uthman an-Nahdi, Qays ibn Abi Hazim and al-Ahnaf ibn Qays narrated from him.", "أحد العشرة المشهود لهم بالجنة"), why: "Adh-Dhahabi: one of the ten who were promised Paradise." }
+      ]
+    },
+    {
+      slug: "early-muslim",
+      title: "Early to Islam",
+      line: "Talhah was an early Muslim, harmed for Allah, then made hijrah.",
+      facts: ["He was one of the first to Islam", "He was harmed for the sake of Allah", "Then he made hijrah to Madinah"],
+      source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "كان ممن سبق إلى الإسلام"),
+      difficulty: 1,
+      questions: [
+        { q: "When did Talhah become Muslim?", a: "Among the very first", wrong: ["At the conquest of Makkah", "After Badr", "In the Year of Delegations"], why: "Adh-Dhahabi: he was one of those who came first to Islam." },
+        { q: "What happened to Talhah in Makkah for his faith?", a: "He was harmed for Allah", wrong: ["He was made a chief", "He was given land", "He was left alone"], source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "وأوذي في الله، ثم هاجر"), why: "He was harmed for the sake of Allah, then made hijrah." },
+        { q: "What did Talhah do after being harmed in Makkah?", a: "He made hijrah", wrong: ["He gave up Islam", "He hid in a cave for years", "He moved to Yemen"], source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "وأوذي في الله، ثم هاجر"), why: "He was harmed for Allah, then he made hijrah." },
+        { q: "Talhah came to Islam only after Makkah was opened.", tf: false, why: "He was one of those who came first to Islam." }
+      ]
+    },
+    {
+      slug: "man-from-najd",
+      title: "The man from Najd",
+      line: "Talhah heard a man from Najd ask what Islam asks of him.",
+      facts: ["Talhah tells this hadith himself", "Five prayers, Ramadan and zakat", "He will succeed if he is truthful"],
+      source: hadith("bukhari", "46", "Talhah ibn Ubaydillah", "Sahih", "Talhah: a man from Najd with untidy hair came, and we heard his loud voice but could not understand him until he came near, asking about Islam. He ﷺ said: five prayers in a day and night, the fast of Ramadan and zakat. The man said: I will do no more and no less. He ﷺ said: he will succeed if he is truthful.", "we heard his loud voice but could not understand what he was saying"),
+      difficulty: 2,
+      questions: [
+        { q: "Where was the man with untidy hair from?", a: "Najd", wrong: ["Yemen", "Sham", "Abyssinia"], why: "Talhah: a man from Najd with untidy hair came." },
+        { q: "Which prayers did he ﷺ tell the man from Najd he must pray?", a: "Five prayers a day and night", wrong: ["Two prayers a day", "Ten prayers a day", "Only the Friday prayer"], why: "He ﷺ said: five prayers in a day and night." },
+        { q: "Who tells the hadith of the man from Najd?", a: "Talhah ibn Ubaydillah", wrong: ["Sa'd ibn Abi Waqqas", "Anas ibn Malik", "Abu Musa"], why: "Talhah narrated it himself." },
+        { q: "He ﷺ said the man from Najd would succeed if he was truthful.", tf: true, why: "He ﷺ said: he will be successful if he is truthful." }
+      ]
+    },
+    {
+      slug: "missed-badr",
+      title: "Away on the day of Badr",
+      line: "Talhah missed Badr on a trade journey, yet got his share.",
+      facts: ["He was trading in Sham", "He was pained to miss Badr", "He ﷺ gave him his share and reward"],
+      source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "غاب عن وقعة بدر في تجارة له بالشام"),
+      difficulty: 2,
+      questions: [
+        { q: "Why was Talhah not at the Battle of Badr?", a: "He was away trading in Sham", wrong: ["He was ill in Madinah", "He was guarding Makkah", "He was in Abyssinia"], why: "He was away from Badr on a trade journey in Sham." },
+        { q: "How did Talhah feel about missing Badr?", a: "He was pained by it", wrong: ["He was glad", "He did not care", "He blamed others"], why: "Adh-Dhahabi: he was pained to miss it." },
+        { q: "What did he ﷺ give Talhah though he missed Badr?", a: "His share and his reward", wrong: ["Nothing at all", "A horse", "A command"], source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "فضرب له رسول الله -صلى الله عليه وسلم- بسهمه، وأجره"), why: "The Messenger of Allah ﷺ gave him his share and his reward." },
+        { q: "Talhah was given a share of Badr though he was not there.", tf: true, source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "فضرب له رسول الله -صلى الله عليه وسلم- بسهمه، وأجره"), why: "He ﷺ gave him his share and his reward." }
+      ]
+    },
+    {
+      slug: "the-boulder",
+      title: "Talhah made it binding",
+      line: "At Uhud Talhah crouched so he ﷺ could climb onto a rock.",
+      facts: ["He ﷺ wore two coats of mail", "He could not climb the rock", "Talhah crouched and lifted him up"],
+      source: hadith("tirmidhi", "3738", "Az-Zubayr ibn al-Awwam", "Hasan", "Az-Zubayr: on the day of Uhud, the Messenger of Allah ﷺ wore two coats of mail. He tried to climb a rock but could not, so Talhah crouched under him and lifted him until he sat on the rock. He ﷺ said: Talhah has made it binding.", "He tried to get up on a boulder, but was not able to"),
+      difficulty: 2,
+      questions: [
+        { q: "How many coats of mail did he ﷺ wear at Uhud?", a: "Two", wrong: ["One", "Three", "None"], why: "Az-Zubayr: he ﷺ wore two coats of mail." },
+        { q: "What did Talhah do when he ﷺ could not climb the rock?", a: "Crouched and lifted him up", wrong: ["Brought a ladder", "Called for a horse", "Pulled him with a rope"], why: "Talhah crouched under him and lifted him onto the rock." },
+        { q: "What did he ﷺ say of Talhah after the rock?", a: "Talhah has made it binding", wrong: ["Talhah is my brother", "Talhah is a poet", "Talhah is the strongest"], why: "He ﷺ said: it is binding for Talhah, meaning Paradise." },
+        { q: "Who told of Talhah lifting him ﷺ onto the rock?", a: "Az-Zubayr", wrong: ["Sa'd", "Abu Bakr", "Anas"], why: "Az-Zubayr ibn al-Awwam narrated it." }
+      ]
+    },
+    {
+      slug: "the-eleven",
+      title: "Who will face them?",
+      line: "At Uhud eleven Ansar went before Talhah, then he fought alone.",
+      facts: ["Twelve men stayed with him ﷺ", "Each time Talhah said: I will", "His fingers were cut fighting"],
+      source: hadith("nasai", "3149", "Jabir ibn Abdullah", "Hasan", "Jabir: at Uhud the people fled and the Messenger of Allah ﷺ was with twelve men, one of them Talhah. Each time he said: who will face them? Talhah said: I will, and he said: stay where you are, and a man of the Ansar went and fought until he was killed. At last Talhah fought as the eleven had, until his fingers were cut off. He ﷺ said: had you said Bismillah, the angels would have lifted you while the people looked on.", "If you had said Bismillah (in the Name of Allah), the angels would have lifted you up with the people looking on"),
+      difficulty: 3,
+      questions: [
+        { q: "How many men were with him ﷺ when the people fled at Uhud?", a: "Twelve", wrong: ["Three", "Forty", "A hundred"], why: "Jabir: he ﷺ was among twelve men, Talhah one of them." },
+        { q: "What did Talhah say each time he ﷺ asked: who will face them?", a: "I will", wrong: ["Not me", "Send the archers", "Let us flee"], why: "Each time Talhah said: I will." },
+        { q: "What happened to Talhah's fingers as he fought?", a: "They were cut", wrong: ["They were burned", "They were healed", "They were tied"], source: siyar(1, 27, "Talhah ibn Ubaydillah", "Jabir: at Uhud, when the people turned away, the Messenger of Allah ﷺ was with twelve men, Talhah among them. Each time he asked: who will face them? Talhah said: I will, and he said: stay as you are, and a man of the Ansar went and fought until he was killed. Then Talhah fought as the eleven had fought until his fingers were cut, and he said: hass. He ﷺ said: had you said Bismillah, the angels would have lifted you while the people looked on.", "فقاتل طلحة قتال الأحد عشر، حتى قطعت أصابعه"), why: "Talhah fought as the eleven had, until his fingers were cut." },
+        { q: "Had Talhah said Bismillah, he ﷺ said the angels would have lifted him.", tf: true, why: "He ﷺ said: had you said Bismillah, the angels would have lifted you." }
+      ]
+    },
+    {
       slug: "shield-hand",
       title: "The hand that shielded",
       line: "Talhah's hand stayed weak after he shielded the Prophet ﷺ.",
@@ -924,6 +1008,34 @@ const TALHAH: DeepUnit = {
       ]
     },
     {
+      slug: "walking-martyr",
+      title: "A martyr walking",
+      line: "He ﷺ said: to see a martyr walking, look at Talhah.",
+      facts: ["Told by Jabir", "Talhah was still alive", "Allah later gave him martyrdom"],
+      source: hadith("tirmidhi", "3739", "Jabir ibn Abdullah", "Sahih", "Jabir: the Messenger of Allah ﷺ said: whoever would be pleased to look at a martyr walking upon the face of the earth, let him look at Talhah ibn Ubaydillah.", "Whoever would be pleased to look at a martyr walking upon the face of the earth"),
+      difficulty: 2,
+      questions: [
+        { q: "He ﷺ said whoever wants to see a walking martyr should look at whom?", a: "Talhah ibn Ubaydillah", wrong: ["Hamzah", "Mus'ab ibn Umayr", "Sa'd ibn Mu'adh"], why: "Look at Talhah ibn Ubaydillah, he ﷺ said." },
+        { q: "What did he ﷺ call Talhah while Talhah was still alive?", a: "A martyr walking on the earth", wrong: ["A king of the Arabs", "The best of poets", "The sword of Allah"], why: "A martyr walking upon the face of the earth." },
+        { q: "Who told the hadith of the walking martyr?", a: "Jabir ibn Abdullah", wrong: ["Abu Hurairah", "Aishah", "Ibn Abbas"], why: "Jabir ibn Abdullah narrated it." },
+        { q: "Talhah had already died when he ﷺ called him a walking martyr.", tf: false, why: "He was walking on the earth, still alive." }
+      ]
+    },
+    {
+      slug: "fulfilled-vow",
+      title: "One who fulfilled his vow",
+      line: "He ﷺ pointed to Talhah: this is one who fulfilled his vow.",
+      facts: ["A Bedouin asked about Al-Ahzab 33:23", "Talhah came in wearing green", "He ﷺ said: this one fulfilled his vow"],
+      source: hadith("tirmidhi", "3742", "Talhah ibn Ubaydillah", "Hasan Sahih", "Talhah: the Companions told a Bedouin to ask him ﷺ who had fulfilled his vow, for they held him in too much awe to ask. He turned away three times. Then I came in at the door of the mosque wearing green, and he ﷺ said: where is the one who asked about who fulfilled his vow? This is one who fulfilled his vow.", "This is one who has fulfilled his vow"),
+      difficulty: 3,
+      questions: [
+        { q: "Why did the Companions send a Bedouin to ask the question?", a: "They held him ﷺ in great awe", wrong: ["They did not speak Arabic", "They were not allowed in", "They had forgotten the ayah"], why: "They did not dare ask him, out of respect and awe." },
+        { q: "What colour was Talhah wearing when he came into the mosque?", a: "Green", wrong: ["White", "Red", "Black"], why: "Talhah: I came in at the door of the mosque wearing green." },
+        { q: "Pointing at Talhah, what did he ﷺ say to the Bedouin?", a: "This is one who fulfilled his vow", wrong: ["This is the best rider", "This is my cousin", "This is the richest man"], why: "This is one who has fulfilled his vow, he ﷺ said." },
+        { q: "He ﷺ answered the Bedouin the first time he asked.", tf: false, why: "He turned away from him three times before answering." }
+      ]
+    },
+    {
       slug: "hira",
       title: "Be still, Hira",
       line: "Hira shook, and he ﷺ said: be still, martyrs are on you.",
@@ -934,6 +1046,160 @@ const TALHAH: DeepUnit = {
         { q: "Which mountain shook under them?", a: "Hira", wrong: ["Safa", "Thawr", "Arafah"], why: "They were on Mount Hira." },
         { q: "What did the Prophet ﷺ tell the mountain?", a: "Be still", wrong: ["Grow taller", "Move away", "Speak"], why: "He told it to be calm." },
         { q: "What did he say was on the mountain?", a: "A prophet, a siddiq and martyrs", wrong: ["Only kings", "Only traders", "Only angels"], why: "Talhah and Zubayr were among the martyrs." }
+      ]
+    },
+    {
+      slug: "two-men-of-bali",
+      title: "The dream of two men",
+      line: "Talhah dreamt the later of two men entered Paradise first.",
+      facts: ["Two men of Bali became Muslim together", "One was martyred, one lived a year more", "He ﷺ said: did he not fast a Ramadan?"],
+      source: hadith("ibnmajah", "3925", "Talhah ibn Ubaydillah", "Sahih", "Talhah: two men of Bali became Muslim together. The one who strove harder was martyred; the other lived a year more, then died. I saw in a dream that the later one entered Paradise first. He ﷺ said: did he not stay a year after him, fast Ramadan and pray so many prayers?", "I saw in a dream that I was at the gate of Paradise"),
+      difficulty: 3,
+      questions: [
+        { q: "In Talhah's dream, who entered Paradise first?", a: "The one who died later", wrong: ["The martyr", "Both together", "Neither of them"], why: "The one who died last was let in before the martyr." },
+        { q: "How much longer did the second man live after the martyr?", a: "A year", wrong: ["A week", "Ten years", "A month"], why: "The other one stayed for a year longer, then passed away." },
+        { q: "What did he ﷺ say raised the second man?", a: "He fasted a Ramadan and prayed", wrong: ["He was richer", "He was older", "He was a poet"], why: "Did not Ramadan come and he fasted, and prayed so many prayers?" },
+        { q: "Talhah saw himself at the gate of Paradise in the dream.", tf: true, why: "Talhah: I saw in a dream that I was at the gate of Paradise." }
+      ]
+    },
+    {
+      slug: "date-palms",
+      title: "The date palms",
+      line: "With Talhah, he ﷺ passed people pollinating date palms.",
+      facts: ["Talhah was with him ﷺ", "He ﷺ said it was his own opinion", "What he says from Allah must be taken"],
+      source: hadith("muslim", "2361", "Talhah ibn Ubaydillah", "Sahih", "Talhah: I passed with the Messenger of Allah ﷺ by people at the date palms who were pollinating them. He ﷺ said: I do not think it helps. They left it, and the yield fell. He ﷺ said: if it helps them, let them do it; it was only my own opinion. But when I tell you something from Allah, take it, for I never lie about Allah.", "when I say to you anything on behalf of Allah, then do accept it"),
+      difficulty: 3,
+      questions: [
+        { q: "What were the people doing to the date palms?", a: "Pollinating them", wrong: ["Cutting them down", "Burning them", "Selling them"], why: "They were pollinating the trees to get more fruit." },
+        { q: "What did he ﷺ say his first word on the palms was?", a: "Only his own opinion", wrong: ["A revelation", "An order from Jibril", "A rule of zakat"], why: "It was just a personal opinion of mine, he ﷺ said." },
+        { q: "What must be taken from him ﷺ without doubt?", a: "What he says from Allah", wrong: ["Every guess about farming", "His view of the weather", "Nothing at all"], why: "When I tell you anything from Allah, then take it." },
+        { q: "Talhah was with him ﷺ when he passed the date palms.", tf: true, why: "Talhah: I and the Messenger of Allah ﷺ passed by the people." }
+      ]
+    },
+    {
+      slug: "saddle-back",
+      title: "Like the back of a saddle",
+      line: "A sutrah like a saddle back is enough, he ﷺ said.",
+      facts: ["His son Musa narrated it from him", "A sutrah as high as a saddle back", "Then no harm in who passes beyond it"],
+      source: hadith("muslim", "499a", "Talhah ibn Ubaydillah", "Sahih", "Talhah: the Messenger of Allah ﷺ said: when one of you puts in front of him something like the back of a saddle, let him pray, and not mind who passes beyond it.", "he should pray without caring who passes on the other side of it"),
+      difficulty: 3,
+      questions: [
+        { q: "How high did he ﷺ say a sutrah in front of you should be?", a: "Like the back of a saddle", wrong: ["As high as a wall", "As tall as a man", "As high as a palm tree"], why: "Something like the back of a saddle, he ﷺ said." },
+        { q: "With a sutrah in place, what about those who pass beyond it?", a: "Do not mind them", wrong: ["Stop the prayer", "Start again", "Call them back"], why: "Let him pray, not caring who passes on the other side of it." },
+        { q: "Who narrated the hadith of the saddle-back sutrah?", a: "Talhah ibn Ubaydillah", wrong: ["Abu Dharr", "Bilal", "Az-Zubayr"], why: "Musa ibn Talhah narrated it from his father." },
+        { q: "A sutrah is placed in front of the one praying.", tf: true, why: "When one of you places in front of him something like a saddle back." }
+      ]
+    },
+    {
+      slug: "salah-on-him",
+      title: "How to send salah on him",
+      line: "Talhah's question taught us how to send salah on him ﷺ.",
+      facts: ["They asked: how do we send salah on you?", "As on the family of Ibrahim", "You are Praised, Glorious"],
+      source: hadith("nasai", "1290", "Talhah ibn Ubaydillah", "Sahih", "Talhah: we said: O Messenger of Allah, how should we send salah upon you? He ﷺ said: say: O Allah, send salah on Muhammad and the family of Muhammad as You sent salah on the family of Ibrahim, and bless Muhammad and the family of Muhammad as You blessed the family of Ibrahim among the worlds; You are Praised and Glorious.", "how should we send salah upon you"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Talhah and the others ask him ﷺ?", a: "How to send salah on him", wrong: ["How to pray Eid", "How to give zakat", "How to make wudu"], why: "We said: how should we send salah upon you?" },
+        { q: "The salah on him ﷺ is likened to the salah on whose family?", a: "Ibrahim's", wrong: ["Musa's", "Nuh's", "Isa's"], why: "As You sent salah upon the family of Ibrahim." },
+        { q: "How does the salah on him ﷺ end?", a: "You are Praised and Glorious", wrong: ["You are the Most Forgiving", "You are the King", "You are the All-Hearing"], why: "Innaka hamidun majid: You are Praised and Glorious." },
+        { q: "The salah on him ﷺ asks blessings for his family too.", tf: true, why: "Send salah on Muhammad and on the family of Muhammad." }
+      ]
+    },
+    {
+      slug: "his-people",
+      title: "Wealth that worried him",
+      line: "Worried by his wealth, Talhah gave 400,000 to his people.",
+      facts: ["Told by his wife Su'da bint Awf", "He said: wealth I have worried me", "He shared it among his people"],
+      source: siyar(1, 32, "Talhah ibn Ubaydillah", "Su'da bint Awf: I came in on Talhah one day and found him heavy-hearted. He said: wealth I have has worried me. I said: give it to your people. He said: boy, call my people for me, and he shared it among them. I asked the keeper how much he gave. He said: four hundred thousand.", "يا غلام! ادع لي قومي، فقسمه فيهم"),
+      difficulty: 2,
+      questions: [
+        { q: "Why was Talhah heavy-hearted that day?", a: "Wealth he had worried him", wrong: ["His family had upset him", "He was ill", "He had lost a battle"], why: "He said: wealth I have has worried me." },
+        { q: "What did Su'da tell Talhah to do with the wealth?", a: "Give it to his people", wrong: ["Bury it", "Buy land", "Keep it for his sons"], why: "She said: give it to your people." },
+        { q: "How much did Talhah give his people that day?", a: "Four hundred thousand", wrong: ["Four thousand", "Forty", "Four million"], source: siyar(1, 32, "Talhah ibn Ubaydillah", "Su'da bint Awf: I came in on Talhah one day and found him heavy-hearted. He said: wealth I have has worried me. I said: give it to your people. He said: boy, call my people for me, and he shared it among them. I asked the keeper how much he gave. He said: four hundred thousand.", "قال: أربع مائة ألف"), why: "The keeper said: four hundred thousand." },
+        { q: "Talhah kept the wealth that worried him.", tf: false, why: "He called his people and shared it among them." }
+      ]
+    },
+    {
+      slug: "al-jabiyah",
+      title: "With Umar at al-Jabiyah",
+      line: "Umar put Talhah over the Muhajirun when he came to al-Jabiyah.",
+      facts: ["Al-Jabiyah is in Sham", "Talhah travelled with Umar", "He was placed over the Muhajirun"],
+      source: siyar(1, 25, "Talhah ibn Ubaydillah", "Adh-Dhahabi: he was one of the first to Islam, was harmed for Allah, then made hijrah. He happened to be away from Badr on a trade journey in Sham and was pained to miss it, so the Messenger of Allah ﷺ gave him his share and his reward. Ibn Asakir: he was with Umar when he came to al-Jabiyah, and Umar put him over the Muhajirun.", "كان مع عمر لما قدم الجابية، وجعله على المهاجرين"),
+      difficulty: 3,
+      questions: [
+        { q: "Whom did Talhah travel with to al-Jabiyah?", a: "Umar", wrong: ["Abu Bakr", "Khalid", "Sa'd"], why: "He was with Umar when he came to al-Jabiyah." },
+        { q: "Over whom did Umar put Talhah at al-Jabiyah?", a: "The Muhajirun", wrong: ["The Ansar", "The horses", "The treasury"], why: "Umar put him over the Muhajirun." },
+        { q: "In which land is al-Jabiyah?", a: "Sham", wrong: ["Yemen", "Iraq", "Egypt"], why: "Al-Jabiyah was Umar's camp in Sham." },
+        { q: "Umar trusted Talhah to lead the Muhajirun on his journey.", tf: true, why: "He put him over the Muhajirun at al-Jabiyah." }
+      ]
+    },
+    {
+      slug: "one-of-six",
+      title: "One of the six",
+      line: "Umar named Talhah among the six to choose the next caliph.",
+      facts: ["Umar chose six of the Companions", "Talhah gave his right to Uthman", "Uthman became the caliph"],
+      source: hadith("bukhari", "3700", "Amr ibn Maimun", "Sahih", "Umar named six to choose the caliph: Ali, Uthman, az-Zubayr, Talhah, Sa'd and Abdur-Rahman. After his burial, az-Zubayr gave his right to Ali, Talhah gave his right to Uthman and Sa'd gave his right to Abdur-Rahman.", "Reduce the candidates for rulership to three of you"),
+      difficulty: 3,
+      questions: [
+        { q: "How many did Umar name to choose the next caliph?", a: "Six", wrong: ["Two", "Ten", "Forty"], why: "Umar named six, Talhah among them." },
+        { q: "To whom did Talhah give his right in the shura?", a: "Uthman", wrong: ["Ali", "Sa'd", "Az-Zubayr"], why: "Talhah said: I give my right to Uthman." },
+        { q: "Who became caliph after the six had chosen?", a: "Uthman", wrong: ["Talhah", "Sa'd", "Az-Zubayr"], why: "Uthman was chosen as caliph." },
+        { q: "Talhah was one of the six of the shura.", tf: true, why: "Umar named Talhah among the six." }
+      ]
+    },
+    {
+      slug: "his-students",
+      title: "Those who learned from him",
+      line: "His sons Yahya, Musa and Isa narrated from Talhah.",
+      facts: ["His sons Yahya, Musa and Isa", "As-Sa'ib ibn Yazid and Malik ibn Aws", "Qays ibn Abi Hazim and al-Ahnaf"],
+      source: siyar(1, 24, "Talhah ibn Ubaydillah", "One of the ten promised Paradise. He has thirty-eight hadith in the Musnad of Baqi ibn Makhlad: two agreed upon, two in Bukhari alone and three in Muslim alone. His sons Yahya, Musa and Isa, as-Sa'ib ibn Yazid, Malik ibn Aws, Abu Uthman an-Nahdi, Qays ibn Abi Hazim and al-Ahnaf ibn Qays narrated from him.", "حدث عنه: بنوه؛ يحيى، وموسى، وعيسى"),
+      difficulty: 3,
+      questions: [
+        { q: "Which of these sons narrated from Talhah?", a: "Musa", wrong: ["Ibrahim", "Amir", "Mus'ab"], why: "His sons Yahya, Musa and Isa narrated from him." },
+        { q: "Which Tabi'i who saw Talhah's hand also narrated from him?", a: "Qays ibn Abi Hazim", wrong: ["Amr ibn Maimun", "Ibrahim an-Nakha'i", "Sa'id ibn Jubayr"], why: "Qays ibn Abi Hazim is among those who narrated from him." },
+        { q: "Which leader of Banu Tamim narrated from Talhah?", a: "Al-Ahnaf ibn Qays", wrong: ["Qays ibn Asim", "Al-Aqra ibn Habis", "Az-Zibriqan"], why: "Al-Ahnaf ibn Qays at-Tamimi narrated from him." },
+        { q: "Three of Talhah's sons passed on his hadith.", tf: true, why: "His sons Yahya, Musa and Isa narrated from him." }
+      ]
+    },
+    {
+      slug: "his-hadith",
+      title: "His hadith",
+      line: "Talhah has thirty-eight hadith in the Musnad of Baqi.",
+      facts: ["Thirty-eight in Baqi's Musnad", "Two agreed upon", "Two in Bukhari alone, three in Muslim alone"],
+      source: siyar(1, 24, "Talhah ibn Ubaydillah", "One of the ten promised Paradise. He has thirty-eight hadith in the Musnad of Baqi ibn Makhlad: two agreed upon, two in Bukhari alone and three in Muslim alone. His sons Yahya, Musa and Isa, as-Sa'ib ibn Yazid, Malik ibn Aws, Abu Uthman an-Nahdi, Qays ibn Abi Hazim and al-Ahnaf ibn Qays narrated from him.", "له حديثان متفق عليهما، وانفرد له البخاري بحديثين، ومسلم بثلاثة أحاديث"),
+      difficulty: 4,
+      questions: [
+        { q: "How many of Talhah's hadith are in Baqi's Musnad?", a: "Thirty-eight", wrong: ["Two hundred", "Eight", "Five hundred"], source: siyar(1, 24, "Talhah ibn Ubaydillah", "One of the ten promised Paradise. He has thirty-eight hadith in the Musnad of Baqi ibn Makhlad: two agreed upon, two in Bukhari alone and three in Muslim alone. His sons Yahya, Musa and Isa, as-Sa'ib ibn Yazid, Malik ibn Aws, Abu Uthman an-Nahdi, Qays ibn Abi Hazim and al-Ahnaf ibn Qays narrated from him.", "بالمكرر: ثمانية وثلاثون حديثا"), why: "His hadith in the Musnad of Baqi ibn Makhlad: thirty-eight." },
+        { q: "How many of Talhah's hadith are agreed upon by both Sahihs?", a: "Two", wrong: ["Ten", "Fifteen", "Twenty"], why: "He has two agreed upon." },
+        { q: "How many of Talhah's hadith are in Muslim alone?", a: "Three", wrong: ["Thirty", "Eighteen", "Nine"], why: "Muslim alone has three of his hadith." },
+        { q: "Bukhari alone has two hadith of Talhah.", tf: true, why: "Bukhari has two of his hadith alone." }
+      ]
+    },
+    {
+      slug: "as-sajjad",
+      title: "His son as-Sajjad",
+      line: "Talhah's best son was Muhammad as-Sajjad, a young worshipper.",
+      facts: ["Talhah had noble children", "Muhammad was called as-Sajjad", "He was born in the Prophet's ﷺ lifetime"],
+      source: siyar(1, 40, "Talhah ibn Ubaydillah", "Talhah was martyred in the year 36, aged sixty-two or about that, and his grave is outside Basra. Talhah had noble children, the best of them Muhammad as-Sajjad: a good young man, a worshipper, devoted to Allah, born in the lifetime of the Prophet ﷺ.", "ولطلحة أولاد نجباء، أفضلهم: محمد السجاد"),
+      difficulty: 3,
+      questions: [
+        { q: "Who was the best of Talhah's children, says adh-Dhahabi?", a: "Muhammad as-Sajjad", wrong: ["Musa", "Yahya", "Isa"], why: "The best of them was Muhammad as-Sajjad." },
+        { q: "What kind of young man was Muhammad as-Sajjad?", a: "A good worshipper of Allah", wrong: ["A famous poet", "A rich trader", "A ship captain"], source: siyar(1, 40, "Talhah ibn Ubaydillah", "Talhah was martyred in the year 36, aged sixty-two or about that, and his grave is outside Basra. Talhah had noble children, the best of them Muhammad as-Sajjad: a good young man, a worshipper, devoted to Allah, born in the lifetime of the Prophet ﷺ.", "كان شابا، خيرا، عابدا، قانتا لله"), why: "He was a good young man, a worshipper, devoted to Allah." },
+        { q: "When was Muhammad as-Sajjad born?", a: "In the Prophet's ﷺ lifetime", wrong: ["After Umar's death", "Before the hijrah of Abyssinia", "In the year 60"], why: "He was born in the lifetime of the Prophet ﷺ." },
+        { q: "As-Sajjad means the one who prostrates much.", tf: true, why: "He was called as-Sajjad for his worship." }
+      ]
+    },
+    {
+      slug: "his-death",
+      title: "Martyred in the year 36",
+      line: "Talhah was martyred in the year 36, about sixty-two years old.",
+      facts: ["He was about sixty-two", "His grave is outside Basra", "He ﷺ had called him a martyr"],
+      source: siyar(1, 40, "Talhah ibn Ubaydillah", "Talhah was martyred in the year 36, aged sixty-two or about that, and his grave is outside Basra. Talhah had noble children, the best of them Muhammad as-Sajjad: a good young man, a worshipper, devoted to Allah, born in the lifetime of the Prophet ﷺ.", "وهو ابن ثنتين وستين سنة، أو نحوها"),
+      difficulty: 3,
+      questions: [
+        { q: "In which year was Talhah martyred?", a: "The year 36", wrong: ["The year 10", "The year 60", "The year 90"], source: siyar(1, 40, "Talhah ibn Ubaydillah", "Talhah was martyred in the year 36, aged sixty-two or about that, and his grave is outside Basra. Talhah had noble children, the best of them Muhammad as-Sajjad: a good young man, a worshipper, devoted to Allah, born in the lifetime of the Prophet ﷺ.", "وكان قتله في سنة ست وثلاثين"), why: "Adh-Dhahabi: he was killed in the year 36." },
+        { q: "About how old was Talhah when he died?", a: "About sixty-two", wrong: ["About thirty", "About ninety", "About a hundred"], why: "He was sixty-two years old, or about that." },
+        { q: "Where is Talhah's grave?", a: "Outside Basra", wrong: ["In al-Baqi", "In Makkah", "In Damascus"], source: siyar(1, 40, "Talhah ibn Ubaydillah", "Talhah was martyred in the year 36, aged sixty-two or about that, and his grave is outside Basra. Talhah had noble children, the best of them Muhammad as-Sajjad: a good young man, a worshipper, devoted to Allah, born in the lifetime of the Prophet ﷺ.", "وقبره بظاهر البصرة"), why: "His grave is on the outskirts of Basra." },
+        { q: "He ﷺ had foretold that Talhah would be a martyr.", tf: true, why: "He ﷺ called him a martyr walking upon the earth." }
       ]
     }
   ]
