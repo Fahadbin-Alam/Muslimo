@@ -40622,5 +40622,352 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Every one of the six books reports hadith from Umm Atiyyah.",
     superHard: "The hadith of Nusaybah bint al-Harith is found in all six collections.",
     extreme: "Adh-Dhahabi says the six books carry the hadith of Umm Atiyyah."
+  },
+  // Batch 57: Asma bint Yazid, Duba'ah bint az-Zubayr, Umm Kulthum bint Uqbah
+  // Asma bint Yazid. Her life: Siyar A'lam an-Nubala 2/296-297, Ibn Majah 3855 and Abu Dawud 5204.
+  "By which other name was Asma bint Yazid known?": {
+    answer: "Umm Salamah al-Ansariyyah",
+    harder: ["Siyar 2/297: Abd ibn Humayd said she is known as?", "Umm Sulaym al-Ansariyyah", "Umm Atiyyah al-Ansariyyah", "Umm Kulthum al-Umawiyyah"],
+    expert: ["The Ashhali woman Asma bint Yazid was also called?", "Umm al-Fadl al-Hilaliyyah", "Umm Hani al-Hashimiyyah", "Umm Haram al-Ansariyyah"],
+    superHard: ["The woman buried at Bab as-Saghir, Asma, was also called?", "Umm Sulaym bint Milhan", "Umm Ayman al-Habashiyyah", "Umm Ruman al-Kinaniyyah"],
+    extreme: ["Which name did Mu'adh ibn Jabal's cousin Asma also carry?", "Umm Ammarah al-Maziniyyah", "Umm Habibah al-Umawiyyah", "Umm Sharik ad-Dawsiyyah"]
+  },
+  "Asma bint Yazid was the daughter of whose paternal aunt?": {
+    answer: "Mu'adh ibn Jabal",
+    harder: ["Siyar 2/296: bint ammat ... whose aunt's daughter?", "Sa'd ibn Ubadah", "Mu'adh ibn Afra", "Usayd ibn Hudayr"],
+    expert: ["Umm Salamah al-Ansariyyah was the cousin, through his aunt, of?", "Ubayy ibn Ka'b", "Abu Talhah", "Zayd ibn Thabit"],
+    superHard: ["Which scholar of the Companions had Asma bint Yazid as a cousin?", "Abdullah ibn Mas'ud", "Abu Hurayrah", "Abu Musa al-Ash'ari"],
+    extreme: ["Asma's mother was the father's sister of which Companion?", "Abu Ayyub al-Ansari", "Jabir ibn Abdullah", "Anas ibn Malik"]
+  },
+  "Which clan of the Ansar did Asma bint Yazid belong to?": {
+    answer: "Banu Abd al-Ashhal",
+    harder: ["Siyar 2/297: Asma min Bani ... which clan?", "Banu Salimah", "Banu Zafar", "Banu Harithah"],
+    expert: ["The al-Ashhaliyyah in Asma's name points to which clan?", "Banu Bayadah", "Banu Najjar al-Mazin", "Banu Awf"],
+    superHard: ["Umm Salamah al-Ansariyyah came from which Ansari clan?", "Banu Sa'idah", "Banu Zurayq", "Banu Dinar"],
+    extreme: ["Adh-Dhahabi puts Asma in which clan, unlike Mu'adh?", "Banu an-Najjar", "Banu Amr ibn Awf", "Banu Khatmah"]
+  },
+  "In which city did Asma bint Yazid settle?": {
+    answer: "Damascus",
+    harder: ["Siyar 2/297: sakanat ... which city?", "Hims", "Jerusalem", "Cairo"],
+    expert: ["Umm Salamah al-Ansariyyah made her home in?", "Kufah", "Basrah", "Yemen"],
+    superHard: ["The city where Asma's grave is said to be is?", "Makkah", "Ta'if", "Madinah"],
+    extreme: ["Where did the Ashhali narrator Asma bint Yazid live later?", "Baghdad", "Mosul", "Bahrain"]
+  },
+  "Her grave is said to be in the Bab as-Saghir cemetery.": {
+    answer: "True",
+    harder: "Siyar 2/297: the grave of Umm Salamah at Bab as-Saghir is Asma's, if Allah wills.",
+    expert: "Asma bint Yazid's grave is said to lie in the Bab as-Saghir cemetery of Damascus.",
+    superHard: "Adh-Dhahabi says the grave of Umm Salamah at Bab as-Saghir is that of Asma.",
+    extreme: "The Bab as-Saghir cemetery is said to hold the grave of Asma bint Yazid."
+  },
+  "Mu'adh ibn Jabal was also from Banu Abd al-Ashhal.": {
+    answer: "False",
+    harder: "Siyar 2/297: Mu'adh was of Banu Abd al-Ashhal, like Asma.",
+    expert: "Asma bint Yazid and Mu'adh ibn Jabal came from the very same clan.",
+    superHard: "Adh-Dhahabi says Mu'adh, like Asma, was from Banu Abd al-Ashhal.",
+    extreme: "Mu'adh ibn Jabal belonged to Banu Abd al-Ashhal, not Banu Salimah."
+  },
+  "How does adh-Dhahabi describe Asma bint Yazid?": {
+    answer: "Among the women who pledged and strove",
+    harder: ["Siyar 2/297: min al-mubayi'at ... what did she do?", "Among the women who traded in Syria", "Among the women who stayed behind", "Among the women who wove cloth"],
+    expert: ["Umm Salamah al-Ansariyyah is counted, says Siyar, among?", "Among the women of the caravans", "Among the women of Ta'if", "Among the women of Yemen"],
+    superHard: ["What two deeds mark Asma bint Yazid in Siyar?", "Among the women who sold dates", "Among the women who sang poems", "Among the women who kept sheep"],
+    extreme: ["Which phrase opens Asma's praise in Siyar 2/297?", "Among the women who lived in Makkah", "Among the women who wrote letters", "Among the women who taught reading"]
+  },
+  "Which pledge is Asma said to have been present at?": {
+    answer: "The Pledge of Ridwan",
+    harder: ["Siyar 2/297: hadarat bay'at ... which pledge?", "The pledge at Mina", "The pledge at Ta'if", "The pledge of the women at Makkah's conquest"],
+    expert: ["Umm Salamah al-Ansariyyah is said to have pledged at?", "The pledge of the Fudul", "The pledge at Badr", "The pledge at Tabuk"],
+    superHard: ["Under the tree, which pledge did Asma reportedly give?", "The pledge at Khaybar", "The pledge at Hunayn", "The pledge at Uhud"],
+    extreme: ["It is said Asma bint Yazid pledged on which day?", "The pledge at the Trench", "The pledge at Mu'tah", "The first pledge of Aqabah"]
+  },
+  "Who was the freed slave of Asma who narrated from her?": {
+    answer: "Muhajir",
+    harder: ["Siyar 2/297: mawlaha ... who was he?", "Zayd", "Usamah", "Anjashah"],
+    expert: ["Asma bint Yazid's freed slave, a narrator, was named?", "Shuqran", "Ruwayfi", "Mid'am"],
+    superHard: ["Which freed man of Umm Salamah al-Ansariyyah narrated from her?", "Yasar", "Abu Kabshah", "Aslam"],
+    extreme: ["Muhammad and Amr narrated from their father, Asma's freed slave. His name?", "Nafi", "Ikrimah", "Kaysan"]
+  },
+  "Which nephew of Asma narrated from her?": {
+    answer: "Mahmud ibn Amr",
+    harder: ["Siyar 2/297: ibn ukhtiha ... who?", "Mahmud ibn Maslamah", "Mahmud ibn al-Hakam", "Mahmud ibn Zayd"],
+    expert: ["Her sister's son who narrated from Asma bint Yazid was?", "Muhammad ibn Maslamah", "Mahmud ibn Khalid", "Abbad ibn Bishr"],
+    superHard: ["Which Mahmud narrated from his aunt Asma bint Yazid?", "Mahmud ibn Uthman", "Mahmud ibn Sa'd", "Mahmud ibn Hassan"],
+    extreme: ["Umm Salamah al-Ansariyyah's sister's son was?", "Usayd ibn Hudayr", "Mahmud ibn Abdullah", "Mahmud ibn Ali"]
+  },
+  "Shahr ibn Hawshab and Mujahid narrated from Asma.": {
+    answer: "True",
+    harder: "Siyar 2/297: Shahr ibn Hawshab and Mujahid narrated from Asma bint Yazid.",
+    expert: "Among Asma bint Yazid's students were Shahr ibn Hawshab and Mujahid.",
+    superHard: "Mujahid and Shahr ibn Hawshab are named among those who narrated from Umm Salamah al-Ansariyyah.",
+    extreme: "Adh-Dhahabi lists Shahr ibn Hawshab and Mujahid among Asma's narrators."
+  },
+  "Asma narrated a number of hadith from the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Siyar 2/297: Asma narrated a number of hadith from the Prophet ﷺ.",
+    expert: "Asma bint Yazid has a number of hadith from the Prophet ﷺ.",
+    superHard: "Umm Salamah al-Ansariyyah passed on a number of hadith from the Prophet ﷺ.",
+    extreme: "Adh-Dhahabi says Asma bint Yazid narrated several hadith from the Prophet ﷺ."
+  },
+  "In Asma's report, where is Allah's Greatest Name?": {
+    answer: "In two ayahs of the Quran",
+    harder: ["Ibn Majah 3855: Allah's Greatest Name is where?", "In a poem of the Arabs", "In a book of Persia", "In the Torah alone"],
+    expert: ["Asma bint Yazid heard that Allah's Greatest Name is found in?", "In the sermon of Arafah only", "In a letter to Caesar", "In the speech of the jinn"],
+    superHard: ["Where did the Prophet ﷺ say the Greatest Name lies, says Asma?", "In the names of the stars", "In the calls of the market", "In the sayings of the poets"],
+    extreme: ["Umm Salamah al-Ansariyyah reported the Greatest Name is in?", "In the words of the soothsayers", "In the words of a sage", "In the songs of the caravans"]
+  },
+  "The second ayah is at the beginning of which surah?": {
+    answer: "Surah Al Imran",
+    harder: ["Ibn Majah 3855: and at the beginning of which surah?", "Surah an-Nisa", "Surah al-An'am", "Surah al-A'raf"],
+    expert: ["Alif Lam Mim, Allah, none to be worshipped but He opens?", "Surah Maryam", "Surah Ta Ha", "Surah al-Furqan"],
+    superHard: ["Asma's hadith points to the opening ayahs of?", "Surah Yusuf", "Surah al-Hijr", "Surah an-Nahl"],
+    extreme: ["The Greatest Name, says Asma's report, is also at the start of?", "Surah al-Isra", "Surah al-Anbiya", "Surah Fatir"]
+  },
+  "What does the first ayah say about Allah?": {
+    answer: "Your God is One God",
+    harder: ["Ibn Majah 3855: the first ayah begins how?", "Allah is the Most Great", "Allah created the heavens", "Allah sends down the rain"],
+    expert: ["The first of Asma's two ayahs, 2:163, says?", "Allah is near to those who call", "Allah sees all you do", "Allah owns the east and west"],
+    superHard: ["Which line of 2:163 did Asma's hadith name?", "Allah forgives all sins", "Allah is with those who fear Him", "Allah is the Lord of the worlds"],
+    extreme: ["What does 2:163, in the Greatest Name hadith, declare?", "Allah has power over all things", "Allah is the Best of judges", "Allah is the Best of providers"]
+  },
+  "The first ayah ends: the Most Gracious, the Most Merciful.": {
+    answer: "True",
+    harder: "Ibn Majah 3855: the first ayah ends with the Most Gracious, the Most Merciful.",
+    expert: "In Asma's hadith, 2:163 closes with Ar-Rahman, Ar-Rahim.",
+    superHard: "The ayah your God is One God ends: the Most Gracious, the Most Merciful.",
+    extreme: "Asma's report quotes the first ayah ending with the Most Gracious, the Most Merciful."
+  },
+  "Who was Asma with when the Prophet ﷺ passed by?": {
+    answer: "With some women",
+    harder: ["Abu Dawud 5204: who sat with Asma bint Yazid?", "With her uncles", "With some traders", "With some travelers"],
+    expert: ["When he ﷺ passed by, Asma bint Yazid was sitting?", "With her sons", "With a group of shepherds", "With the guards"],
+    superHard: ["Asma's report of the salam says she was?", "With the elders of her clan", "With a group of farmers", "With a caravan from Syria"],
+    extreme: ["Who was gathered with Asma when he ﷺ greeted them?", "With her father", "With some Bedouin men", "With the fighters"]
+  },
+  "What did he ﷺ give the women as he passed?": {
+    answer: "A greeting of salam",
+    harder: ["Abu Dawud 5204: what did he ﷺ give the women?", "A sack of barley", "A silver ring", "A water skin"],
+    expert: ["As he ﷺ passed Asma and the women, he gave them?", "A plate of meat", "A woolen cloak", "A piece of gold"],
+    superHard: ["What gift of words did Asma's group receive?", "A long sermon", "A story of the prophets", "A poem"],
+    extreme: ["Asma bint Yazid says the women were given what by him ﷺ?", "A basket of grapes", "A bowl of milk", "A bundle of firewood"]
+  },
+  "The Prophet ﷺ greeted the women as he passed them.": {
+    answer: "True",
+    harder: "Abu Dawud 5204: the Prophet ﷺ greeted Asma and the women with salam as he passed.",
+    expert: "Passing by Asma bint Yazid and some women, he ﷺ gave them salam.",
+    superHard: "Asma bint Yazid reports that he ﷺ greeted a group of women.",
+    extreme: "When he ﷺ passed some women, Asma among them, he greeted them."
+  },
+  // Duba'ah bint az-Zubayr. Her life: Siyar A'lam an-Nubala 2/274-275, Bukhari 5089 and Ibn Majah 2937.
+  "Duba'ah's father az-Zubayr was the Prophet's ﷺ...": {
+    answer: "Uncle",
+    harder: ["Siyar 2/274: bint amm Rasulillah ﷺ. Az-Zubayr was his?", "Grandson", "Nephew", "Teacher"],
+    expert: ["Az-Zubayr ibn Abd al-Muttalib was, to the Prophet ﷺ, a?", "Cousin", "Foster brother", "Servant"],
+    superHard: ["Duba'ah was the daughter of the Prophet's ﷺ?", "Brother in faith", "Grandfather", "Foster father"],
+    extreme: ["How was az-Zubayr, Duba'ah's father, related to him ﷺ?", "Stepfather", "Teacher", "Neighbor"]
+  },
+  "Which Companion was Duba'ah married to?": {
+    answer: "Al-Miqdad ibn al-Aswad",
+    harder: ["Siyar 2/274: kanat taht ... whom?", "Az-Zubayr ibn al-Awwam", "Khabbab ibn al-Aratt", "Abu Dharr al-Ghifari"],
+    expert: ["The Hashimi woman Duba'ah was the wife of?", "Abdullah ibn Mas'ud", "Sa'd ibn Abi Waqqas", "Hudhayfah ibn al-Yaman"],
+    superHard: ["Karimah's father, Duba'ah's husband, was?", "Mus'ab ibn Umayr", "Suhayb ar-Rumi", "Ja'far ibn Abi Talib"],
+    extreme: ["Who was the rider of Badr married to Duba'ah?", "Ubaydah ibn al-Harith", "Zayd ibn Harithah", "Uthman ibn Maz'un"]
+  },
+  "What were the names of Duba'ah's two children?": {
+    answer: "Abdullah and Karimah",
+    harder: ["Siyar 2/274: waladat lahu ... whom?", "Ali and Fatimah", "Salim and Safiyyah", "Usamah and Barakah"],
+    expert: ["Al-Miqdad's two children from Duba'ah were?", "Ja'far and Asma", "Zayd and Umamah", "Bilal and Khadijah"],
+    superHard: ["Which son and daughter did Duba'ah bear?", "Abd ar-Rahman and Aishah", "Uthman and Ruqayyah", "Hamzah and Hind"],
+    extreme: ["Name Duba'ah bint az-Zubayr's two children.", "Sa'd and Sumayyah", "Talhah and Hafsah", "Anas and Maymunah"]
+  },
+  "Duba'ah was among the women who emigrated.": {
+    answer: "True",
+    harder: "Siyar 2/274: Duba'ah bint az-Zubayr was among the emigrant women.",
+    expert: "Duba'ah, the Prophet's ﷺ cousin, was one of the women emigrants.",
+    superHard: "Adh-Dhahabi counts Duba'ah among al-muhajirat.",
+    extreme: "The wife of al-Miqdad, Duba'ah, made the hijrah."
+  },
+  "Duba'ah's family was from Banu Hashim.": {
+    answer: "True",
+    harder: "Siyar 2/274: Duba'ah was al-Hashimiyyah.",
+    expert: "Duba'ah bint az-Zubayr ibn Abd al-Muttalib belonged to Banu Hashim.",
+    superHard: "Adh-Dhahabi calls the wife of al-Miqdad al-Hashimiyyah.",
+    extreme: "The family of Duba'ah, daughter of az-Zubayr, was Hashimi."
+  },
+  "How many hadith did Duba'ah narrate, in adh-Dhahabi's words?": {
+    answer: "A few hadith",
+    harder: ["Siyar 2/275: laha ahadith yasirah. How many?", "Six hundred hadith", "Three hundred hadith", "Eight hundred hadith"],
+    expert: ["Al-Miqdad's wife Duba'ah narrated how many hadith?", "A whole book of hadith", "Many hundreds of hadith", "Over five thousand hadith"],
+    superHard: ["What does Siyar say of Duba'ah's hadith count?", "More than Aishah", "More than Abu Hurayrah", "More than Ibn Umar"],
+    extreme: ["The Hashimi Duba'ah has how many hadith from him ﷺ?", "Several thousand hadith", "One thousand hadith", "Four hundred hadith"]
+  },
+  "Which of her children narrated from Duba'ah?": {
+    answer: "Her daughter Karimah",
+    harder: ["Siyar 2/275: rawa anha ibnatuha ... who?", "Her daughter Fatimah", "Her daughter Hafsah", "Her daughter Umamah"],
+    expert: ["Duba'ah's hadith came through her daughter?", "Her daughter Ruqayyah", "Her daughter Zaynab", "Her daughter Asma"],
+    superHard: ["Which child of al-Miqdad narrated from her mother Duba'ah?", "Her son Ja'far", "Her son Hamzah", "Her son Ali"],
+    extreme: ["Who in Duba'ah's family narrated from her?", "Her son Salim", "Her daughter Aishah", "Her daughter Khadijah"]
+  },
+  "Which two early Companions also narrated from Duba'ah?": {
+    answer: "Ibn Abbas and Jabir",
+    harder: ["Siyar 2/275: min al-qudama ... who narrated?", "Abu Hurayrah and Ibn Umar", "Anas and Abu Sa'id", "Ali and Talhah"],
+    expert: ["Of the older ones, who narrated from Duba'ah?", "Bilal and Ammar", "Mu'adh and Ubayy", "Khalid and Amr"],
+    superHard: ["Which pair from the Companions took hadith from Duba'ah?", "Abu Dharr and Salman", "Zayd and Usamah", "Hamzah and Ja'far"],
+    extreme: ["Name the two early narrators of Duba'ah bint az-Zubayr.", "Ibn Mas'ud and Abu Musa", "Abu Ubaydah and Mus'ab", "Sa'd and Abd ar-Rahman"]
+  },
+  "Until when did Duba'ah live, as adh-Dhahabi thinks?": {
+    answer: "Until after the year forty",
+    harder: ["Siyar 2/275: baqiyat ila ba'd am ... which year?", "Until the year three", "Until the year five", "Until the year nine"],
+    expert: ["Duba'ah bint az-Zubayr lived until about?", "Until the hijrah", "Until the year of Khaybar", "Until the year of Tabuk"],
+    superHard: ["Adh-Dhahabi thinks Duba'ah lived on until?", "Until the Farewell Hajj", "Until the year twelve", "Until the year one"],
+    extreme: ["When, as Siyar thinks, did Duba'ah's life end?", "Until the year of Uhud", "Until the year six", "Until the year of Mu'tah"]
+  },
+  "Sa'id ibn al-Musayyib and Urwah narrated from Duba'ah.": {
+    answer: "True",
+    harder: "Siyar 2/275: Sa'id ibn al-Musayyib and Urwah ibn az-Zubayr narrated from Duba'ah.",
+    expert: "Among Duba'ah's narrators were Sa'id ibn al-Musayyib and Urwah.",
+    superHard: "Urwah ibn az-Zubayr and Sa'id ibn al-Musayyib took hadith from Duba'ah.",
+    extreme: "Adh-Dhahabi names Sa'id ibn al-Musayyib and Urwah among Duba'ah's students."
+  },
+  "What did he ﷺ ask Duba'ah when he visited her?": {
+    answer: "Do you wish to perform Hajj?",
+    harder: ["Ibn Majah 2937: he ﷺ asked Duba'ah what?", "Do you wish to travel to Syria?", "Do you wish to move to Makkah?", "Do you wish to sell your house?"],
+    expert: ["Visiting his cousin Duba'ah, he ﷺ asked?", "Do you wish to join a caravan?", "Do you wish to visit your father?", "Do you wish to learn to write?"],
+    superHard: ["Bukhari 5089: the question put to Duba'ah was?", "Do you wish to fast tomorrow?", "Do you wish to go to market?", "Do you wish to marry again?"],
+    extreme: ["What question began the Hajj teaching to Duba'ah?", "Do you wish to see Abyssinia?", "Do you wish to buy a camel?", "Do you wish to stay with Aishah?"]
+  },
+  "What was Duba'ah's worry about Hajj?": {
+    answer: "She was ill",
+    harder: ["Ibn Majah 2937: what held Duba'ah back?", "She had small children", "She had no companion", "She lived too far away"],
+    expert: ["Why was Duba'ah unsure about going for Hajj?", "She owed a debt", "She had a guest", "She was in the middle of a trade"],
+    superHard: ["Bukhari 5089: by Allah, I feel... what?", "She was afraid of the sea", "She was busy with harvest", "She had lost her way"],
+    extreme: ["What did Duba'ah say about herself to him ﷺ?", "She had no provisions", "She had no clothes for ihram", "She was looking after her father"]
+  },
+  "What did he ﷺ teach her to say?": {
+    answer: "I leave ihram where I am held back",
+    harder: ["Ibn Majah 2937: what was Duba'ah told to say?", "I will finish Hajj in Madinah", "I will start ihram at home", "I will skip the Day of Arafah"],
+    expert: ["The words he ﷺ taught Duba'ah for her ihram were?", "I will walk the whole way", "I will go without talbiyah", "I will fast instead of Hajj"],
+    superHard: ["What condition was Duba'ah taught to set?", "I will stay three days only", "I will go next year", "I will pray instead"],
+    extreme: ["Duba'ah's condition at ihram was?", "I will only do Umrah", "I will go by sea", "I will give dates in charity"]
+  },
+  "In Bukhari's report, Duba'ah was the wife of al-Miqdad.": {
+    answer: "True",
+    harder: "Bukhari 5089 ends: she was the wife of al-Miqdad ibn al-Aswad.",
+    expert: "Aishah's report of the Hajj condition says Duba'ah was married to al-Miqdad.",
+    superHard: "Bukhari 5089 names al-Miqdad ibn al-Aswad as Duba'ah's husband.",
+    extreme: "The Duba'ah who set a Hajj condition was the wife of al-Miqdad."
+  },
+  // Umm Kulthum bint Uqbah. Her life: Siyar A'lam an-Nubala 2/276-277.
+  "Where did Umm Kulthum bint Uqbah become Muslim?": {
+    answer: "In Makkah",
+    harder: ["Siyar 2/276: aslamat bi... where?", "In Yemen", "In Syria", "In Khaybar"],
+    expert: ["Umm Kulthum al-Umawiyyah accepted Islam in?", "In Kufah", "In Basrah", "In Bahrain"],
+    superHard: ["Where was Umm Kulthum when she gave the pledge?", "In Jerusalem", "In Hims", "In Egypt"],
+    extreme: ["Uqbah's daughter Umm Kulthum became Muslim in?", "In Najran", "In Tabuk", "In Fadak"]
+  },
+  "Until what year did no way to emigrate open for her?": {
+    answer: "The year seven",
+    harder: ["Siyar 2/276: ila sanat ... which year?", "The year one", "The year three", "The year nine"],
+    expert: ["Umm Kulthum bint Uqbah could not emigrate until?", "The year five", "The year eleven", "The year twelve"],
+    superHard: ["When did a way to hijrah open for Umm Kulthum?", "The year six", "The year fifteen", "The year twenty"],
+    extreme: ["Adh-Dhahabi says her emigration waited until?", "The year two", "The year thirty", "The year forty"]
+  },
+  "At the time of which event did she leave Makkah?": {
+    answer: "The truce of Hudaybiyah",
+    harder: ["Siyar 2/276: zaman sulh ... which?", "The Battle of Uhud", "The expedition to Tabuk", "The Farewell Hajj"],
+    expert: ["Umm Kulthum bint Uqbah set out for Madinah at?", "The Battle of Mu'tah", "The Battle of Hunayn", "The siege of Ta'if"],
+    superHard: ["Her flight came in the time of which agreement?", "The Pledge of Aqabah", "The pact of the Fudul", "The treaty with Najran"],
+    extreme: ["Which event dates Umm Kulthum's hijrah?", "The conquest of Khaybar", "The Battle of Badr", "The first hijrah to Abyssinia"]
+  },
+  "Who followed her to Madinah to bring her back?": {
+    answer: "Her two brothers",
+    harder: ["Siyar 2/276: kharaja fi ithriha ... who?", "Her father", "Her cousins", "Her neighbors"],
+    expert: ["Who came to Madinah demanding Umm Kulthum's return?", "Her mother", "Her slaves", "Her sisters"],
+    superHard: ["Which relatives chased Umm Kulthum bint Uqbah?", "Her grandfather", "Her husband's family", "Her uncle's sons"],
+    extreme: ["Uqbah's daughter was followed by?", "Her nephews", "Her guardians from Ta'if", "Her son"]
+  },
+  "Umm Kulthum was from Banu Umayyah.": {
+    answer: "True",
+    harder: "Siyar 2/276: Umm Kulthum bint Uqbah was al-Umawiyyah.",
+    expert: "Umm Kulthum bint Uqbah ibn Abi Mu'ayt belonged to Banu Umayyah.",
+    superHard: "Adh-Dhahabi calls the emigrant Umm Kulthum al-Umawiyyah.",
+    extreme: "Umm Kulthum, who left at Hudaybiyah, was of Banu Umayyah."
+  },
+  "What did Umm Kulthum fear if she was sent back?": {
+    answer: "Being tempted from her religion",
+    harder: ["Siyar 2/276: yaftinuni an dini. What did she fear?", "Being made to marry", "Being made to work", "Being made to travel"],
+    expert: ["Umm Kulthum told him ﷺ she feared?", "Losing her trade", "Losing her jewelry", "Missing a festival"],
+    superHard: ["Why did she beg not to be returned to Makkah?", "She missed Madinah's markets", "She had debts in Makkah", "She wanted to see Syria"],
+    extreme: ["Umm Kulthum said she had no strength to bear?", "Hunger in the desert", "The long road", "The heat of Makkah"]
+  },
+  "Which surah's ayahs came down about the emigrant women?": {
+    answer: "Surah al-Mumtahanah",
+    harder: ["Siyar 2/276: idha ja'akum al-mu'minat ... which surah?", "Surah al-Baqarah", "Surah at-Tawbah", "Surah al-Fath"],
+    expert: ["Test them came down in which surah?", "Surah an-Nisa", "Surah al-Anfal", "Surah al-Hashr"],
+    superHard: ["After Umm Kulthum's plea, Allah revealed ayahs of?", "Surah Maryam", "Surah al-Kahf", "Surah Yusuf"],
+    extreme: ["The test of believing emigrant women is in?", "Surah at-Talaq", "Surah al-Munafiqun", "Surah al-Jumu'ah"]
+  },
+  "What did he ﷺ ask the emigrant women when testing them?": {
+    answer: "Did only love of Allah bring you out?",
+    harder: ["Siyar 2/277: Allah, ma akhrajakunna ... what?", "Did your father send you?", "Did you bring any gold?", "Did you come by camel?"],
+    expert: ["The test question for women emigrants was?", "Can you read and write?", "Do you have a house?", "Do you know the Quran by heart?"],
+    superHard: ["What was each believing emigrant woman asked?", "How old are you?", "Who is your guardian?", "Where will you sleep?"],
+    extreme: ["Under 60:10, what did he ﷺ ask women like Umm Kulthum?", "Do you know a trade?", "Will you go back soon?", "Have you eaten?"]
+  },
+  "What happened once the women said yes to the test?": {
+    answer: "They were not returned",
+    harder: ["Siyar 2/277: lam yurji'hunna ... what happened?", "They went to Abyssinia", "They were sent to Ta'if", "They paid gold to stay"],
+    expert: ["After passing the test, the emigrant women were?", "Sent home with escorts", "Kept apart for a year", "Made to wait outside"],
+    superHard: ["What did he ﷺ do once a woman affirmed her faith?", "He sent her back to Makkah", "He asked her family's leave", "He sent her to Yemen"],
+    extreme: ["Women who answered the test truly were?", "Returned at the next truce", "Given to their brothers", "Sent to Syria"]
+  },
+  "The test asked if they came for a husband or wealth.": {
+    answer: "True",
+    harder: "Siyar 2/277: he ﷺ asked: you did not come out for a husband or wealth?",
+    expert: "The emigrant women were asked if they came only for a husband or for money.",
+    superHard: "Part of the test was: you did not leave for a husband or for wealth?",
+    extreme: "He ﷺ asked the women whether a husband or wealth had brought them."
+  },
+  "Who first married Umm Kulthum in Madinah?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Siyar 2/277: fa tazawwajaha ... who first?", "Zayd ibn Thabit", "Zayd ibn Arqam", "Zayd ibn al-Khattab"],
+    expert: ["Umm Kulthum, unmarried in Makkah, first married?", "Ammar ibn Yasir", "Salim mawla Abi Hudhayfah", "Khabbab ibn al-Aratt"],
+    superHard: ["Her first husband after the hijrah was?", "Abu Ubaydah", "Anas ibn an-Nadr", "Uthman ibn Maz'un"],
+    extreme: ["Which Zayd married Umm Kulthum bint Uqbah?", "Zayd ibn Sa'id", "Zayd ibn Sahl", "Zayd ibn Muhalhil"]
+  },
+  "Which two sons did she bear Abd ar-Rahman ibn Awf?": {
+    answer: "Ibrahim and Humayd",
+    harder: ["Siyar 2/277: waladat lahu ... who?", "Abdullah and Ubaydullah", "Muhammad and Umar", "Salamah and Zaynab"],
+    expert: ["Abd ar-Rahman ibn Awf's sons by Umm Kulthum were?", "Ja'far and Aqil", "Talhah and Musa", "Usamah and Ayman"],
+    superHard: ["Which brothers narrated from their mother Umm Kulthum?", "Hamzah and Abbas", "Sa'd and Amir", "Abdullah and Awn"],
+    extreme: ["Name the two sons of Umm Kulthum bint Uqbah.", "Anas and Malik", "Mus'ab and Urwah", "Bishr and Bashir"]
+  },
+  "Whom did she marry after Abd ar-Rahman passed away?": {
+    answer: "Amr ibn al-As",
+    harder: ["Siyar 2/277: tazawwajaha ... who, after Abd ar-Rahman?", "Abu Musa al-Ash'ari", "Talhah ibn Ubaydullah", "Mu'adh ibn Jabal"],
+    expert: ["Umm Kulthum died while married to?", "Sa'id ibn Zayd", "Az-Zubayr ibn al-Awwam", "Abdullah ibn Umar"],
+    superHard: ["Her third husband, after Zayd and Abd ar-Rahman, was?", "Ubayy ibn Ka'b", "Bilal ibn Rabah", "Abu Ayyub al-Ansari"],
+    extreme: ["Which conqueror of Egypt married Umm Kulthum?", "Sa'd ibn Ubadah", "Hudhayfah ibn al-Yaman", "Abu Talhah"]
+  },
+  "How many hadith of hers are in the Musnad of Baqi?": {
+    answer: "Ten hadith",
+    harder: ["Siyar 2/277: rawat ... how many in Baqi's Musnad?", "Three thousand hadith", "Five hundred hadith", "Nine hundred hadith"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many of her hadith?", "One thousand hadith", "Six thousand hadith", "Over six hundred hadith"],
+    superHard: ["Umm Kulthum bint Uqbah narrated how many hadith there?", "Four thousand hadith", "Seven hundred hadith", "Eight hundred hadith"],
+    extreme: ["Her hadith in the Musnad of Baqi number?", "Fifteen hundred hadith", "Three hundred hadith", "Five thousand hadith"]
+  },
+  "In whose caliphate did Umm Kulthum die?": {
+    answer: "Ali",
+    harder: ["Siyar 2/277: tuwuffiyat fi khilafat ... whose?", "Abu Bakr", "Umar ibn Abd al-Aziz", "Harun"],
+    expert: ["Umm Kulthum bint Uqbah passed away when who led?", "Umar", "Al-Mansur", "Hisham"],
+    superHard: ["In whose caliphate did the emigrant of Hudaybiyah die?", "Uthman", "Abd al-Malik", "Al-Mahdi"],
+    extreme: ["Which caliph ruled when Umm Kulthum died?", "Abu Bakr", "Sulayman ibn Abd al-Malik", "Al-Ma'mun"]
+  },
+  "Ibn Majah narrates from her, like the other five books.": {
+    answer: "False",
+    harder: "Siyar 2/277: Ibn Majah, like all six books, narrates from Umm Kulthum.",
+    expert: "All six books, including Ibn Majah, carry the hadith of Umm Kulthum.",
+    superHard: "Adh-Dhahabi says Ibn Majah narrates from Umm Kulthum bint Uqbah.",
+    extreme: "Umm Kulthum's hadith is found in Sunan Ibn Majah too."
   }
 };
