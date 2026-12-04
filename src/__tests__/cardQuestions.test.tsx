@@ -377,7 +377,8 @@ describe("which questions are asked on picture cards", () => {
     // 206 since Khuzaymah ibn Thabit's life story: the horse the Prophet ﷺ bought from a Bedouin.
     // 207 since Abu Qatadah's life story: the garden he bought after selling the armour.
     // 208 since batch 50: Umar's, Abu Bakr's and Uthman's units grew, so a final quiz asks one picture question again.
-    expect(places).toEqual({ animals: 42, things: 208 });
+    // 206 since batch 51: the Umar, Abu Bakr, Ibn Umar and Salman units grew, so two final quizzes moved off picture questions.
+    expect(places).toEqual({ animals: 42, things: 206 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);
