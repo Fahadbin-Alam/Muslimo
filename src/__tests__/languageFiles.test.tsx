@@ -65,7 +65,11 @@ describe("each language's lesson text in a file of its own", () => {
     const ignore = fs.readFileSync(path.join(__dirname, "../../.gitignore"), "utf8");
     expect(ignore).toMatch(/^assets\/languages\/$/m);
     const metro = fs.readFileSync(path.join(__dirname, "../../metro.config.js"), "utf8");
-    expect(metro).toMatch(/require\("\.\/src\/translations\/contentCatalog"\)/);
+    // The lesson packs are made from the .json files (scripts/lesson-packs/write.ts reads them through contentCatalog.js)
+    // and the language files copied from what they leave over.
+    expect(metro).toMatch(/scripts\/lesson-packs\/jest\.config\.js/);
+    expect(metro).toMatch(/src\/data\/generated\/languages/);
+    expect(fs.readFileSync(path.join(__dirname, "../../scripts/lesson-packs/write.ts"), "utf8")).toMatch(/readCatalog\(language\)/);
     expect(metro).toMatch(/assetExts\.push\("lang"\)/);
   });
 });

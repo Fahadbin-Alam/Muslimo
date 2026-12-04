@@ -158,7 +158,8 @@ export function badgeText(item: ShopItem) {
 const BENEFITS: { icon: IconName; label: string }[] = [
   { icon: "sparkle", label: "No ads" },
   { icon: "infinity", label: "Unlimited hearts" },
-  { icon: "bookOpen", label: "Every lesson" }
+  { icon: "bookOpen", label: "Every lesson" },
+  { icon: "book", label: "Whole topics offline" }
 ];
 
 function ItemIcon({ item }: { item: ShopItem }) {

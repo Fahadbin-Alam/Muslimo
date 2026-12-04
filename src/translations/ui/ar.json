@@ -820,7 +820,6 @@
   "🎓 I finished {title} on Muslimo!": "🎓 أتممت {title} على Muslimo!",
   "No internet right now": "لا يوجد إنترنت الآن",
   "No internet. This is not saved on your phone yet.": "لا يوجد إنترنت. هذا غير محفوظ على هاتفك بعد.",
-  "No internet. Lessons still work, and your progress is saved on this phone.": "لا يوجد إنترنت. الدروس تعمل كما هي، وتقدّمك محفوظ على هذا الهاتف.",
   "{done} of {total} saved. Saving all is big, use Wi-Fi.": "حُفظ {done} من {total}. حفظ الكل تنزيل كبير، استخدم الواي فاي.",
   "Listen with no internet. Saving all is big, use Wi-Fi.": "استمع دون إنترنت. حفظ الكل تنزيل كبير، استخدم الواي فاي.",
   "Tap it again when you are back online. The lesson keeps working.": "اضغط عليه مرة أخرى عند عودة الإنترنت. الدرس يستمر كما هو.",
@@ -1118,5 +1117,15 @@
   "Night": "الليل",
   "Your daily reminder comes at {time}.": "يصلك تذكيرك اليومي الساعة {time}.",
   "Around {time}, when you usually learn.": "نحو الساعة {time}، حين تتعلم عادةً.",
-  "{time} for now. After a few days it moves to when you usually learn.": "يصلك التذكير الساعة {time} مؤقتًا. وبعد أيام قليلة ينتقل إلى الوقت الذي تتعلم فيه عادةً."
+  "{time} for now. After a few days it moves to when you usually learn.": "يصلك التذكير الساعة {time} مؤقتًا. وبعد أيام قليلة ينتقل إلى الوقت الذي تتعلم فيه عادةً.",
+  "No internet. Lessons on your phone still work, and your progress is saved here.": "لا يوجد إنترنت. الدروس الموجودة على هاتفك تعمل كما هي، وتقدّمك محفوظ هنا.",
+  "Getting the lessons ready...": "جارٍ تجهيز الدروس...",
+  "Connect to the internet to open this": "اتصل بالإنترنت لفتح هذا",
+  "New lessons download once. After that they work with no internet.": "تُنزَّل الدروس الجديدة مرة واحدة، ثم تعمل بلا إنترنت.",
+  "Saved for offline": "محفوظ للاستخدام دون إنترنت",
+  "Every lesson in this topic, with no internet. {size} MB": "كل دروس هذا الموضوع، بلا إنترنت. {size} ميغابايت",
+  "Premium saves whole topics for no internet.": "البريميوم يحفظ المواضيع كاملة للاستخدام بلا إنترنت.",
+  "Download for offline": "تنزيل للاستخدام دون إنترنت",
+  "Download": "تنزيل",
+  "Whole topics offline": "مواضيع كاملة دون إنترنت"
 }

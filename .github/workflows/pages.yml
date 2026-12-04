@@ -1,5 +1,7 @@
 name: Publish support and privacy pages
 
+# Also publishes the lesson files the app downloads a unit at a time (src/services/lessonContent.ts) at
+# /Muslimo/content/, so it runs whenever the lessons or their translations change.
 on:
   push:
     branches: [main]
@@ -9,6 +11,9 @@ on:
       - "assets/icon.png"
       - "assets/favicon.png"
       - ".github/workflows/pages.yml"
+      - "src/**"
+      - "scripts/lesson-packs/**"
+      - "package-lock.json"
   workflow_dispatch:
 
 permissions:
@@ -16,15 +21,21 @@ permissions:
   pages: write
   id-token: write
 
+# One run at a time, none cancelled: every merge's lesson files must reach the website.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
     # GitHub Pages only serves public repos on a free plan; once this repo is private the public-copy job is the site.
     if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
+    permissions:
+      # Writes the store of lesson files (refs/lesson-content/live, outside the branches so clones never fetch it).
+      contents: write
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -32,7 +43,29 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # The lesson files of this commit (public/content), the same ones the app made from it will ask for.
+      - name: Make the lesson packs
+        run: npx jest -c scripts/lesson-packs/jest.config.js
+      - name: Add them to the store of every recent version's lesson files
+        run: |
+          set -e
+          git init -q /tmp/store
+          cd /tmp/store
+          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth 1 origin refs/lesson-content/live; then git checkout -q FETCH_HEAD -- .; fi
+          cd "$GITHUB_WORKSPACE"
+          node scripts/lesson-packs/publish.mjs /tmp/store "${GITHUB_SHA::12}"
+          cd /tmp/store
+          git add -A
+          # One commit with no history, so old files do not pile up in the repository.
+          commit=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit-tree "$(git write-tree)" -m "Lesson files as of ${GITHUB_SHA::7}")
+          git push -q --force origin "$commit:refs/lesson-content/live"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Until site/site.config.json is filled in there is nothing safe to publish, so skip quietly.
       - id: config
         run: |
@@ -43,6 +76,11 @@ jobs:
           fi
       - if: steps.config.outputs.ready == 'true'
         run: node scripts/build-site.mjs
+      - if: steps.config.outputs.ready == 'true'
+        name: Put the lesson files in the site
+        run: |
+          mkdir -p _site/content
+          cp -r /tmp/store/c _site/content/c
       - if: steps.config.outputs.ready == 'true'
         uses: actions/configure-pages@v5
       - if: steps.config.outputs.ready == 'true'

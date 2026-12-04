@@ -495,7 +495,6 @@
   "No city found.": "Kota tidak ditemukan.",
   "No internet": "Tidak ada internet",
   "No internet right now": "Sedang tidak ada internet",
-  "No internet. Lessons still work, and your progress is saved on this phone.": "Tidak ada internet. Pelajaran tetap bisa dipakai, dan kemajuanmu tersimpan di ponsel ini.",
   "No internet. This is not saved on your phone yet.": "Tidak ada internet. Ini belum tersimpan di ponselmu.",
   "No internet. Try again.": "Tidak ada internet. Coba lagi.",
   "No lessons yet": "Belum ada pelajaran",
@@ -1135,5 +1134,15 @@
   "Night": "Malam",
   "Your daily reminder comes at {time}.": "Pengingat harianmu datang pukul {time}.",
   "Around {time}, when you usually learn.": "Sekitar pukul {time}, saat kamu biasa belajar.",
-  "{time} for now. After a few days it moves to when you usually learn.": "Pukul {time} untuk sekarang. Setelah beberapa hari, pindah ke waktu kamu biasa belajar."
+  "{time} for now. After a few days it moves to when you usually learn.": "Pukul {time} untuk sekarang. Setelah beberapa hari, pindah ke waktu kamu biasa belajar.",
+  "No internet. Lessons on your phone still work, and your progress is saved here.": "Tidak ada internet. Pelajaran di ponselmu tetap bisa dipakai, dan kemajuanmu tersimpan di sini.",
+  "Getting the lessons ready...": "Menyiapkan pelajaran...",
+  "Connect to the internet to open this": "Sambungkan ke internet untuk membuka ini",
+  "New lessons download once. After that they work with no internet.": "Pelajaran baru diunduh sekali. Setelah itu bisa dipakai tanpa internet.",
+  "Saved for offline": "Tersimpan untuk offline",
+  "Every lesson in this topic, with no internet. {size} MB": "Semua pelajaran topik ini, tanpa internet. {size} MB",
+  "Premium saves whole topics for no internet.": "Premium menyimpan seluruh topik untuk dipakai tanpa internet.",
+  "Download for offline": "Unduh untuk offline",
+  "Download": "Unduh",
+  "Whole topics offline": "Seluruh topik offline"
 }

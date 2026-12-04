@@ -505,7 +505,6 @@
   "No city found.": "Aucune ville trouvée.",
   "No internet": "Pas d'internet",
   "No internet right now": "Pas d'internet pour l'instant",
-  "No internet. Lessons still work, and your progress is saved on this phone.": "Pas d'internet. Les leçons marchent quand même, et tes progrès sont gardés sur ce téléphone.",
   "No internet. This is not saved on your phone yet.": "Pas d'internet. Ce n'est pas encore enregistré sur ton téléphone.",
   "No internet. Try again.": "Pas d'internet. Réessaie.",
   "No lessons yet": "Pas encore de leçons",
@@ -1127,5 +1126,15 @@
   "Night": "Nuit",
   "Your daily reminder comes at {time}.": "Ton rappel du jour arrive à {time}.",
   "Around {time}, when you usually learn.": "Vers {time}, quand tu apprends d'habitude.",
-  "{time} for now. After a few days it moves to when you usually learn.": "{time} pour l'instant. Après quelques jours, il passe à l'heure où tu apprends d'habitude."
+  "{time} for now. After a few days it moves to when you usually learn.": "{time} pour l'instant. Après quelques jours, il passe à l'heure où tu apprends d'habitude.",
+  "No internet. Lessons on your phone still work, and your progress is saved here.": "Pas d'internet. Les leçons sur ton téléphone marchent quand même, et tes progrès sont gardés ici.",
+  "Getting the lessons ready...": "Préparation des leçons...",
+  "Connect to the internet to open this": "Connecte-toi à internet pour ouvrir ceci",
+  "New lessons download once. After that they work with no internet.": "Les nouvelles leçons se téléchargent une fois. Ensuite, elles marchent sans internet.",
+  "Saved for offline": "Enregistré hors ligne",
+  "Every lesson in this topic, with no internet. {size} MB": "Toutes les leçons de ce thème, sans internet. {size} Mo",
+  "Premium saves whole topics for no internet.": "Premium enregistre des thèmes entiers pour les utiliser sans internet.",
+  "Download for offline": "Télécharger hors ligne",
+  "Download": "Télécharger",
+  "Whole topics offline": "Thèmes entiers hors ligne"
 }

@@ -279,6 +279,7 @@ import {
   StorySheet,
   UpdateBanner,
   OfflineBanner,
+  GettingUnitReady,
   tabForScreen,
   useNotices,
   type PathItem,
@@ -316,6 +317,17 @@ import { openWebPage, setOfflineLinkNotice, subscribeOnline, useOnline } from ".
 import { setVoiceHelp } from "./services/teacherVoice";
 import { canOpenVoiceSettings, openVoiceSettings } from "./services/voiceSettings";
 import { saveLessonsAhead } from "./services/offlineLessons";
+import {
+  ensureLessons,
+  ensureUnits,
+  isUnitReady,
+  lessonsReady,
+  saveFinishedUnits,
+  saveLanguageForSavedUnits,
+  saveUnitsQuietly,
+  unitsForNode
+} from "./services/lessonContent";
+import { BATTLE_PACK } from "./data/contentManifest";
 import { SCHOLAR_TREE, type ScholarYears } from "./data/scholarUnits";
 import { didRamadanToday, ramadanDoneDayNumbers, ramadanSeason, ramadanStreak } from "./data/ramadanCalendar";
 import { RAMADAN_TOPIC } from "./data/ramadanDays";
@@ -1538,7 +1550,8 @@ export default function TopicApp() {
     for (const branch of selectedSection.branches) {
       const plan = getTestOutPlan(user, branch.id);
 
-      if (plan && canTestOut(plan.lessons)) {
+      // A unit not downloaded yet may well be tested out: its questions come down when the test starts.
+      if (plan && (!lessonsReady(plan.lessons.map((lesson) => lesson.id)) || canTestOut(plan.lessons))) {
         ids.add(branch.id);
       }
     }
@@ -2048,6 +2061,15 @@ export default function TopicApp() {
   // No internet: lessons go on as usual. A source asked for meanwhile says so in the app instead of opening a
   // browser on an error page, and the next circles' recitations are saved once the internet is back.
   const online = useOnline();
+  // Lessons finished before lessons came down unit by unit, and units saved in another language, are saved again
+  // quietly (in the learner's language), so reviews and quizzes work offline.
+  const hasLearner = Boolean(state.user);
+  useEffect(() => {
+    if (!online || !hasLearner) return;
+    void saveFinishedUnits(state.user?.completedLessonIds, currentLanguage).then(() => saveLanguageForSavedUnits(currentLanguage));
+    // Only when the learner, the language or the internet changes, not on every finished lesson.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [online, hasLearner, currentLanguage]);
   const notifyRef = useRef(notify);
   notifyRef.current = notify;
   useEffect(() => {
@@ -2321,6 +2343,47 @@ export default function TopicApp() {
     if (plansFirst) openPlanOffer("hearts");
   }
 
+  // "Getting this unit ready..." shows while a unit downloads; a second tap meanwhile does nothing.
+  const [gettingUnit, setGettingUnit] = useState(false);
+  const gettingUnitRef = useRef(false);
+  /**
+   * True when these units can be played now: downloads the ones not on the phone yet. With no internet it says to
+   * connect once (each unit downloads once, then works offline) and is false.
+   */
+  async function unitsReady(keys: readonly string[], lessonIds?: readonly string[]) {
+    if (lessonIds ? lessonsReady(lessonIds) : keys.every((key) => isUnitReady(key))) return true;
+    if (gettingUnitRef.current) return false;
+    gettingUnitRef.current = true;
+    setGettingUnit(true);
+    let ready = false;
+    try {
+      ready = await (lessonIds ? ensureLessons(lessonIds) : ensureUnits(keys));
+    } finally {
+      gettingUnitRef.current = false;
+      setGettingUnit(false);
+    }
+    if (!ready) {
+      void notify(t("Connect to the internet to open this"), t("New lessons download once. After that they work with no internet."), { mood: "think" });
+    }
+    return ready;
+  }
+
+  // Quizzes, practice and review ask questions from finished lessons: those already on the phone, plus any that come
+  // down quickly now when online (lessons finished before lessons were downloaded unit by unit).
+  async function finishedLessonsReady(user: UserProfile) {
+    const ids = user.completedLessonIds ?? [];
+    if (!online || lessonsReady(ids)) return;
+    if (gettingUnitRef.current) return;
+    gettingUnitRef.current = true;
+    setGettingUnit(true);
+    try {
+      await ensureLessons(ids);
+    } finally {
+      gettingUnitRef.current = false;
+      setGettingUnit(false);
+    }
+  }
+
   async function startLesson(node: LearningNodeView, user = state.user) {
     if (!user) {
       return;
@@ -2347,6 +2410,14 @@ export default function TopicApp() {
       ...user,
       lastLearningAt: new Date().toISOString()
     };
+
+    // The circle's unit is downloaded the first time it is opened (units after the first of each topic are not inside
+    // the app), then kept for no internet; the next unit comes down quietly near the end of this one.
+    const [unit, ...ahead] = unitsForNode(node.id);
+    if (unit && !(await unitsReady([unit]))) {
+      return;
+    }
+    void saveUnitsQuietly(ahead);
 
     dispatch({ type: "apply_user", user: activeUser });
     // While online, this circle's Quran recitations and the next few circles' are saved for no internet.
@@ -2439,6 +2510,11 @@ export default function TopicApp() {
       return;
     }
 
+    // The test asks about every circle it skips, so their units come down first.
+    if (plan && !(await unitsReady([], plan.lessons.map((lesson) => lesson.id)))) {
+      return;
+    }
+
     if (!plan || !canTestOut(plan.lessons)) {
       void notify(t("Nothing to skip yet."), undefined, { mood: "think" });
       return;
@@ -2470,10 +2546,12 @@ export default function TopicApp() {
   }
 
   // Quizzes in Practice: a scored quiz of a whole topic (no unitId) or one unit. Each new try asks other questions.
-  function startQuiz(topicId: string, unitId?: string) {
+  async function startQuiz(topicId: string, unitId?: string) {
     if (!state.user) {
       return;
     }
+
+    await finishedLessonsReady(state.user);
 
     const section = localizedSections.find((item) => item.topicId === topicId);
     const unit = unitId ? section?.branches.find((branch) => branch.id === unitId) : undefined;
@@ -2499,11 +2577,12 @@ export default function TopicApp() {
   }
 
   // MY LESSONS in Practice: questions from the lessons finished most recently, in every topic.
-  function startLessonPractice() {
+  async function startLessonPractice() {
     if (!state.user) {
       return;
     }
 
+    await finishedLessonsReady(state.user);
     const session = createLessonPracticeSession(state.user, lessonPracticeTriesRef.current);
 
     if (!session) {
@@ -2565,11 +2644,12 @@ export default function TopicApp() {
   }
 
   // REVIEW in Practice: the missed questions that are due again, weakest first.
-  function startReviewDeck() {
+  async function startReviewDeck() {
     if (!state.user) {
       return;
     }
 
+    await finishedLessonsReady(state.user);
     const session = createReviewSession(state.user);
 
     if (!session) {
@@ -4020,7 +4100,9 @@ export default function TopicApp() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ummahKey, battle]);
 
-  function startBattle() {
+  async function startBattle() {
+    // The battle questions are one file, downloaded the first time.
+    if (!(await unitsReady([BATTLE_PACK]))) return;
     const questions = pickBattleQuestions({ language: currentLanguage, young: lessonAge === "6-9" });
     setVersus(undefined);
     setBattle(questions);
@@ -5137,6 +5219,13 @@ export default function TopicApp() {
             prepareSearch={prepareSearch}
             startSearching={topicPickerSearching}
             onOpenSource={(source) => void openSource(source)}
+            offline={{
+              premium: Boolean(state.user && hasPremiumLessons(state.user)),
+              onGetPremium: () => {
+                setTopicPickerVisible(false);
+                dispatch({ type: "open_shop", focus: "premium" });
+              }
+            }}
             activeUnitId={pathUnitId}
             onSelect={(topicId, unitId, nodeId) => {
               // A search hit opens the whole topic at its circle; a sub-topic row opens that sub-topic on its own.
@@ -5149,6 +5238,7 @@ export default function TopicApp() {
           <StorySheet
             visible={Boolean(storyShelf)}
             onClose={() => setStoryShelf(undefined)}
+            prepareStory={(story) => unitsReady([], story.scenes.map((scene) => scene.lesson.id))}
             stories={STORIES}
             readIds={storyReadIds}
             group={storyShelf}
@@ -5455,6 +5545,7 @@ export default function TopicApp() {
           onSave={() => savePreferredLanguage(pendingLanguage)}
           onClose={() => setLanguageModalVisible(false)}
         />
+        <GettingUnitReady visible={gettingUnit} />
         {noticeSheets}
       </PortalHost>
     </View>

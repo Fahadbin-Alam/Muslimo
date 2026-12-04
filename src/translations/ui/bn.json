@@ -820,7 +820,6 @@
   "🎓 I finished {title} on Muslimo!": "🎓 আমি Muslimo-তে {title} শেষ করেছি!",
   "No internet right now": "এখন ইন্টারনেট নেই",
   "No internet. This is not saved on your phone yet.": "ইন্টারনেট নেই। এটা এখনও ফোনে সেভ হয়নি।",
-  "No internet. Lessons still work, and your progress is saved on this phone.": "ইন্টারনেট নেই। পাঠ তবুও চলবে, আর তোমার অগ্রগতি এই ফোনে সেভ থাকবে।",
   "{done} of {total} saved. Saving all is big, use Wi-Fi.": "{total}টির মধ্যে {done}টি সেভ হয়েছে। সব সেভ করা বড় ডাউনলোড, ওয়াই-ফাই ব্যবহার করো।",
   "Listen with no internet. Saving all is big, use Wi-Fi.": "ইন্টারনেট ছাড়া শোনো। সব সেভ করা বড় ডাউনলোড, ওয়াই-ফাই ব্যবহার করো।",
   "Tap it again when you are back online. The lesson keeps working.": "ইন্টারনেট ফিরলে আবার চাপো। পাঠ চলতেই থাকবে।",
@@ -1118,5 +1117,15 @@
   "Night": "রাত",
   "Your daily reminder comes at {time}.": "তোমার দৈনিক রিমাইন্ডার আসবে {time}-এ।",
   "Around {time}, when you usually learn.": "{time}-এর দিকে, যখন তুমি সাধারণত শেখো।",
-  "{time} for now. After a few days it moves to when you usually learn.": "আপাতত {time}। কয়েক দিন পর এটা সরে যাবে সেই সময়ে, যখন তুমি সাধারণত শেখো।"
+  "{time} for now. After a few days it moves to when you usually learn.": "আপাতত {time}। কয়েক দিন পর এটা সরে যাবে সেই সময়ে, যখন তুমি সাধারণত শেখো।",
+  "No internet. Lessons on your phone still work, and your progress is saved here.": "ইন্টারনেট নেই। ফোনে থাকা পাঠ তবুও চলবে, আর তোমার অগ্রগতি এখানে সেভ থাকবে।",
+  "Getting the lessons ready...": "পাঠগুলো তৈরি হচ্ছে...",
+  "Connect to the internet to open this": "এটি খুলতে ইন্টারনেটে যুক্ত হও",
+  "New lessons download once. After that they work with no internet.": "নতুন পাঠ একবার ডাউনলোড হয়। এরপর ইন্টারনেট ছাড়াই চলে।",
+  "Saved for offline": "অফলাইনের জন্য সেভ করা হয়েছে",
+  "Every lesson in this topic, with no internet. {size} MB": "এই বিষয়ের সব পাঠ, ইন্টারনেট ছাড়াই। {size} MB",
+  "Premium saves whole topics for no internet.": "প্রিমিয়াম পুরো বিষয় ইন্টারনেট ছাড়া ব্যবহারের জন্য সেভ করে।",
+  "Download for offline": "অফলাইনের জন্য ডাউনলোড",
+  "Download": "ডাউনলোড",
+  "Whole topics offline": "পুরো বিষয় অফলাইনে"
 }
