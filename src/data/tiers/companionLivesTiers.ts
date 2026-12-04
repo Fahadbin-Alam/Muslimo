@@ -39475,5 +39475,197 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Abu Jamrah heard Ibn Abbas return the greeting with?", "Thank you", "Who is it?", "May Allah guide you"],
     superHard: ["Ibn Abbas's reply to salam added?", "Nothing at all", "Only a nod", "A wave"],
     extreme: ["Greeted, Ibn Abbas answered?", "Good morning", "Hello", "Peace on the house"]
+  },
+  // Batch 53: Al-Adab al-Mufrad (Umar, Ibn Umar, Jabir, Hudhayfah)
+  // Umar: Al-Adab al-Mufrad 1302, 1085 and 371.
+  "Whose door did Umar come to, asking to see him?": {
+    answer: "Zayd ibn Thabit",
+    harder: ["Adab 1302: ja'ahu yasta'dhinu alayhi: whose door did Umar come to?", "Abdullah ibn Mas'ud", "Sa'd ibn Abi Waqqas", "Abu Ubaydah ibn al-Jarrah"],
+    expert: ["The scribe of the Quran whom Umar visited at home was?", "Mu'adh ibn Jabal", "Abu Hurairah", "Abu ad-Darda"],
+    superHard: ["Umar asked permission at the house of?", "Salman al-Farisi", "Ammar ibn Yasir", "Bilal ibn Rabah"],
+    extreme: ["The caliph walked to the home of which Ansari?", "Abu Ayyub al-Ansari", "Sa'd ibn Ubadah", "Usayd ibn Hudayr"]
+  },
+  "Umar walked straight in to Zayd without asking.": {
+    answer: "False",
+    harder: "Adab 1302: Umar entered Zayd's home with no permission?",
+    expert: "As caliph, Umar went in to Zayd without a word at the door?",
+    superHard: "Zayd was not asked before Umar came in?",
+    extreme: "Umar did not ask leave to see Zayd that day?"
+  },
+  "What was being done to Zayd's hair when Umar came?": {
+    answer: "It was being combed",
+    harder: ["Adab 1302: ra'suhu fi yad jariyatin lahu turajjiluhu: what was happening?", "It was being shaved", "It was being oiled with musk", "It was being covered"],
+    expert: ["Umar said to Zayd: let her go on doing what?", "Cutting it", "Washing it", "Dyeing it"],
+    superHard: ["Zayd pulled his head away from the one who was?", "Trimming his beard", "Tying his turban", "Cleaning his ears"],
+    extreme: ["When Umar entered, Zayd's servant was?", "Cooking", "Sweeping", "Weaving"]
+  },
+  "What did Zayd say Umar could have done?": {
+    answer: "Sent for him",
+    harder: ["Adab 1302: law arsalta ilayya ji'tuka: what?", "Asked his son", "Waited at the masjid", "Called from the road"],
+    expert: ["Zayd told the caliph he would have come if Umar had?", "Written a poem", "Waited a day", "Sent a gift"],
+    superHard: ["Amir al-Muminin, had you done what, I would have come, said Zayd?", "Sent a horse", "Called loudly", "Asked Uthman"],
+    extreme: ["Zayd felt the caliph need not walk, he could have?", "Waited till Friday", "Sent a letter to Makkah", "Asked a guard"]
+  },
+  "How did Umar ask to come in to the Prophet ﷺ?": {
+    answer: "Peace be upon you, can I come in?",
+    harder: ["Adab 1085: as-salamu ala rasulillah, as-salamu alaykum, a-yadkhulu Umar: what?", "It is Umar, open up", "Umar is here, come out", "Is the Messenger awake?"],
+    expert: ["Ibn Abbas reported Umar's words at the door of the Prophet ﷺ were?", "Let me in, it is urgent", "I bring news, open the door", "I will wait till you come"],
+    superHard: ["Umar first gave salam, then asked?", "For water", "For a seat", "For the time"],
+    extreme: ["At the door Umar said salam twice and then?", "Knocked loudly", "Left at once", "Called his son"]
+  },
+  "Who will not be shown mercy, Umar said?": {
+    answer: "One who shows no mercy",
+    harder: ["Adab 371: man la yarham la yurham: who?", "One who fasts little", "One who sleeps much", "One who speaks fast"],
+    expert: ["Umar said mercy is not shown to the one who?", "Has no children", "Lives far away", "Owns no land"],
+    superHard: ["Qabisah heard Umar say mercy is held back from?", "The poor", "The sick", "The old"],
+    extreme: ["Umar said mercy is denied to the one who?", "Travels at night", "Eats alone", "Prays at home"]
+  },
+  "Who will not be forgiven, Umar said?": {
+    answer: "One who does not forgive",
+    harder: ["Adab 371: wa la yughfaru man la yaghfir: who?", "One who forgets", "One who is poor", "One who is young"],
+    expert: ["Umar linked being forgiven with?", "Being rich", "Being strong", "Being learned"],
+    superHard: ["Qabisah heard Umar say forgiveness is not given to the one who?", "Laughs often", "Works hard", "Speaks little"],
+    extreme: ["The one denied forgiveness, said Umar, is the one who?", "Arrives late", "Wears old clothes", "Lives alone"]
+  },
+  "Umar said the one who never pardons will still be pardoned.": {
+    answer: "False",
+    harder: "Adab 371: Umar said a man who never pardons will be pardoned?",
+    expert: "Qabisah heard Umar say pardon comes even to those who never pardon?",
+    superHard: "Umar said pardoning others has nothing to do with being pardoned?",
+    extreme: "Umar promised pardon to one who never pardons?"
+  },
+  "Who heard Umar say these words?": {
+    answer: "Qabisah ibn Jabir",
+    harder: ["Adab 371: sami'tu Umar yaqul: who heard?", "Sa'id ibn al-Musayyib", "Abu Uthman an-Nahdi", "Alqamah ibn Qays"],
+    expert: ["The man who reported Umar's saying on mercy was?", "Masruq", "Al-Aswad", "Shurayh"],
+    superHard: ["Umar's words on mercy came to us through?", "Tariq ibn Shihab", "Zirr ibn Hubaysh", "Abu Wa'il"],
+    extreme: ["Which listener narrated Umar's saying on pardon?", "Zayd ibn Wahb", "Suwayd ibn Ghafalah", "Abu Rafi"]
+  },
+  // Ibn Umar, Jabir and Hudhayfah: Al-Adab al-Mufrad 1005, 1055, 1306, 1313, 1095, 994 and 1060.
+  "Whose room did the man ask Hudhayfah about?": {
+    answer: "His mother's",
+    harder: ["Adab 1060: asta'dhinu ala ummi: whose?", "His father's", "His uncle's", "His neighbour's"],
+    expert: ["Muslim ibn Nadhir heard a man ask about going in to?", "His sister", "His wife", "His son"],
+    superHard: ["The question put to Hudhayfah was about asking leave from?", "The imam", "The governor", "The guest"],
+    extreme: ["Even at whose door, said Hudhayfah, should you ask first?", "Only a stranger's", "Only a ruler's", "Only a scholar's"]
+  },
+  "Hudhayfah said there is no need to ask before going in to your mother.": {
+    answer: "False",
+    harder: "Adab 1060: Hudhayfah said a son may enter his mother's room unasked?",
+    expert: "Hudhayfah told the man asking permission of his mother is not needed?",
+    superHard: "Hudhayfah said only strangers must ask leave, not sons?",
+    extreme: "Hudhayfah saw no harm in walking in on one's mother?"
+  },
+  "What might happen if he did not ask, said Hudhayfah?": {
+    answer: "He might see what he dislikes",
+    harder: ["Adab 1060: in lam tasta'dhin alayha ra'ayta ma takrah: what?", "She might leave", "He might be fined", "The door might break"],
+    expert: ["Hudhayfah warned that going in unasked could lead him to?", "Lose his seat", "Miss the prayer", "Forget his errand"],
+    superHard: ["Asking first, said Hudhayfah, saves a son from?", "A long wait", "A cold meal", "A hard road"],
+    extreme: ["The reason to ask before entering, Hudhayfah said, is?", "To be polite to guests", "To save time", "To be heard far"]
+  },
+  "How did Ibn Umar say a salam should be?": {
+    answer: "Clearly heard",
+    harder: ["Adab 1005: idha sallamta fa-asmi': how?", "Said once a week", "Said with a bow", "Said in Persian"],
+    expert: ["Thabit heard Ibn Umar teach that a greeting should be?", "Short and quiet", "Only to elders", "Only in the masjid"],
+    superHard: ["Ibn Umar told the gathering to make the salam?", "Silent", "Hidden", "Written"],
+    extreme: ["When you give salam, said Ibn Umar, let it be?", "Only with the hand", "After the meal", "In a whisper"]
+  },
+  "What did Ibn Umar call the salam?": {
+    answer: "A blessed greeting from Allah",
+    harder: ["Adab 1005: tahiyyatun min indillahi mubarakatun tayyibah: what?", "A greeting of kings", "A greeting of travellers", "A greeting of the market"],
+    expert: ["Ibn Umar said to make the salam heard because it is?", "A way to end talk", "A sign of rank", "A poem of old"],
+    superHard: ["Thabit heard Ibn Umar describe the greeting as?", "A trade custom", "A tribal word", "A soldier's call"],
+    extreme: ["The salam, said Ibn Umar, contains?", "Only good manners", "A request", "A promise"]
+  },
+  "Ibn Umar said a quiet salam no one hears is best.": {
+    answer: "False",
+    harder: "Adab 1005: Ibn Umar preferred a whispered salam?",
+    expert: "Ibn Umar told people to keep their greeting low and unheard?",
+    superHard: "Thabit heard Ibn Umar say the salam need not be heard?",
+    extreme: "Ibn Umar said a silent greeting has the most blessing?"
+  },
+  "What should one say entering a house no one lives in?": {
+    answer: "Peace be upon the righteous slaves of Allah",
+    harder: ["Adab 1055: as-salamu alayna wa ala ibadillahi as-salihin: what?", "Peace be on this house", "O house, open up", "Who lives here?"],
+    expert: ["Ibn Umar taught a salam for an empty house, which is?", "Good evening, house", "Allah is greater", "SubhanAllah"],
+    superHard: ["Entering an empty house, Ibn Umar said to greet?", "No one at all", "The walls", "The owner by name"],
+    extreme: ["The words for an unlived-in house, said Ibn Umar, are?", "Peace on the guests", "Welcome to me", "Open, by Allah"]
+  },
+  "Ibn Umar said to give salam even entering an empty house.": {
+    answer: "True",
+    harder: "Adab 1055: Ibn Umar said to greet when entering a house no one lives in?",
+    expert: "Ibn Umar taught a greeting for houses that stand empty?",
+    superHard: "Nafi reported a salam from Ibn Umar for an unlived-in house?",
+    extreme: "Even with no one home, Ibn Umar said to give salam?"
+  },
+  "Where were the people who visited Ibn Umar from?": {
+    answer: "Iraq",
+    harder: ["Adab 1306: nafarun min ahl al-Iraq: from where?", "Khurasan", "Oman", "Bahrain"],
+    expert: ["Nafi said Ibn Umar's guests that day came from?", "Yemen", "Makkah", "Taif"],
+    superHard: ["The visitors who looked at one another were from?", "Egypt", "Sham", "Najd"],
+    extreme: ["Ibn Umar told people from which land how quick they were to see evil?", "Persia", "Abyssinia", "Hijaz"]
+  },
+  "What did the visitors see on one of their servants?": {
+    answer: "Gold",
+    harder: ["Adab 1306: tawqan min dhahab: what?", "Iron", "Pearls", "Copper"],
+    expert: ["The visitors stared at a servant wearing?", "Silver rings", "Red silk", "A turban"],
+    superHard: ["What on their own servant made the guests glance at each other?", "A bow", "A sword", "A cloak"],
+    extreme: ["Nafi said the servant had on a collar of?", "Wood", "Leather", "Glass"]
+  },
+  "What did the visitors do when they saw it?": {
+    answer: "Looked at one another",
+    harder: ["Adab 1306: fa-nazara ba'duhum ila ba'd: what?", "Asked Ibn Umar", "Left the room", "Took it off him"],
+    expert: ["On seeing the gold, the visitors?", "Praised it", "Bought it", "Hid it"],
+    superHard: ["Nafi said the guests' reply to the gold was to?", "Shout", "Laugh", "Pray"],
+    extreme: ["Seeing the gold, the men from Iraq?", "Thanked the host", "Asked a price", "Went quiet and left"]
+  },
+  "What did Ibn Umar say to them?": {
+    answer: "How quick you are to see evil",
+    harder: ["Adab 1306: ma aftanakum lish-sharr: what?", "Welcome, my guests", "Take the gold away", "Eat with us"],
+    expert: ["Ibn Umar answered the visitors' glances with?", "Who gave him gold?", "Forgive the servant", "Let us pray"],
+    superHard: ["When the guests looked at one another, Ibn Umar said?", "Sit down and rest", "This is not mine", "Go back to Iraq"],
+    extreme: ["Ibn Umar warned his guests from Iraq about being?", "Slow to greet", "Late for prayer", "Loud at meals"]
+  },
+  "Ibn Umar said modesty is joined together with what?": {
+    answer: "Belief",
+    harder: ["Adab 1313: al-haya'u wal-imanu qurina jami'a: joined with?", "Wealth", "Wisdom", "Courage"],
+    expert: ["Ibn Umar said that when modesty is removed, also removed is?", "Health", "Honour", "Strength"],
+    superHard: ["Sa'id ibn Jubayr heard Ibn Umar say modesty goes together with?", "Silence", "Poverty", "Patience"],
+    extreme: ["Modesty and what, said Ibn Umar, rise and fall together?", "Knowledge", "Generosity", "Youth"]
+  },
+  "Ibn Umar said if modesty goes, faith goes with it.": {
+    answer: "True",
+    harder: "Adab 1313: Ibn Umar said when one of modesty and belief is removed, so is the other?",
+    expert: "Ibn Umar taught that modesty and faith stay or leave together?",
+    superHard: "Sa'id ibn Jubayr heard Ibn Umar say losing modesty means losing faith?",
+    extreme: "Ibn Umar said modesty and belief are joined as a pair?"
+  },
+  "Whom did Jabir say to greet when you come home?": {
+    answer: "Your family",
+    harder: ["Adab 1095: idha dakhalta ala ahlika fa-sallim: whom?", "Your guests only", "The neighbours only", "No one"],
+    expert: ["Jabir taught to greet with salam on coming in to?", "The masjid only", "The market", "The ruler"],
+    superHard: ["Abu az-Zubayr heard Jabir say: when you enter, greet?", "Your servants only", "The elders only", "The children only"],
+    extreme: ["Jabir's salam on entering the home is for?", "Strangers", "Travellers", "Traders"]
+  },
+  "Jabir called the salam a greeting from whom?": {
+    answer: "From Allah",
+    harder: ["Adab 1095: tahiyyatan min indillah: from whom?", "From the Ansar", "From the angels", "From the elders"],
+    expert: ["The salam at home, said Jabir, is a blessed greeting from?", "The Arabs of old", "The kings", "The scholars"],
+    superHard: ["Jabir said the salam to one's family is from?", "The tribe", "The neighbours", "The guests"],
+    extreme: ["Blessed and good, a greeting from?", "The town", "The traders", "The poets"]
+  },
+  "What does the ayah Jabir recited say to do when greeted?": {
+    answer: "Greet with better or return it",
+    harder: ["Adab 1095: Surah an-Nisa 4:86, as Jabir cited: what to do?", "Stay quiet", "Greet tomorrow", "Only nod"],
+    expert: ["Jabir linked his teaching to the ayah: when greeted?", "Walk away", "Ask who it is", "Smile only"],
+    superHard: ["The ayah Jabir thought of says to answer a greeting with?", "Silence", "A gift", "A wave"],
+    extreme: ["When greeted, says the ayah Jabir cited, you should?", "Greet only elders", "Greet once a day", "Write it down"]
+  },
+  "When two walkers meet, who is better, said Jabir?": {
+    answer: "The one who greets first",
+    harder: ["Adab 994: fa-ayyuhuma bada'a bis-salam fa-huwa afdal: who?", "The taller one", "The one on a horse", "The one from Makkah"],
+    expert: ["Two people walking meet: Jabir said the better one is?", "The one who waits", "The younger one", "The quiet one"],
+    superHard: ["Abu az-Zubayr heard Jabir praise which of two walkers?", "The one who answers last", "The one who walks on", "The richer one"],
+    extreme: ["Jabir said the better of two walkers is the one who?", "Greets loudest", "Greets last", "Stops to rest"]
   }
 };

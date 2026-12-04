@@ -1476,6 +1476,35 @@ const UMAR: DeepUnit = {
       ]
     },
     {
+      slug: "at-zayds-door",
+      title: "Umar at Zayd's door",
+      line: "The caliph himself walked to Zayd's house when he needed him.",
+      facts: ["Told by Zayd ibn Thabit in Al-Adab al-Mufrad 1302", "Umar asked permission at the door", "He said: it is my need"],
+      source: hadith("adab", "1302", "Zayd ibn Thabit", "Hasan (Al-Albani)", "Zayd ibn Thabit said: Umar came to ask permission to see him one day. Zayd let him in while a servant girl was combing his hair, and he pulled his head away. Umar said: let her comb it. Zayd said: Amir al-Muminin, had you sent for me I would have come to you. Umar said: it is my need.", "if you were to send for me, I would come to you"),
+      difficulty: 2,
+      questions: [
+        { q: "Whose door did Umar come to, asking to see him?", a: "Zayd ibn Thabit", wrong: ["Ubayy ibn Ka'b", "Mu'adh ibn Jabal", "Abu Hurairah"], source: hadith("adab", "1302", "Zayd ibn Thabit", "Hasan (Al-Albani)", "Zayd ibn Thabit said: Umar came to ask permission to see him one day. Zayd let him in while a servant girl was combing his hair, and he pulled his head away. Umar said: let her comb it. Zayd said: Amir al-Muminin, had you sent for me I would have come to you. Umar said: it is my need.", "came to him to ask to see him one day and he gave him permission"), why: "Umar came to Zayd ibn Thabit one day to ask to see him." },
+        { q: "Umar walked straight in to Zayd without asking.", tf: false, source: hadith("adab", "1302", "Zayd ibn Thabit", "Hasan (Al-Albani)", "Zayd ibn Thabit said: Umar came to ask permission to see him one day. Zayd let him in while a servant girl was combing his hair, and he pulled his head away. Umar said: let her comb it. Zayd said: Amir al-Muminin, had you sent for me I would have come to you. Umar said: it is my need.", "came to him to ask to see him one day and he gave him permission"), why: "No. He came to ask to see him, and Zayd gave him permission." },
+        { q: "What was being done to Zayd's hair when Umar came?", a: "It was being combed", wrong: ["It was being cut", "It was being washed", "It was being dyed"], source: hadith("adab", "1302", "Zayd ibn Thabit", "Hasan (Al-Albani)", "Zayd ibn Thabit said: Umar came to ask permission to see him one day. Zayd let him in while a servant girl was combing his hair, and he pulled his head away. Umar said: let her comb it. Zayd said: Amir al-Muminin, had you sent for me I would have come to you. Umar said: it is my need.", "his head was in the hands of a slavegirl of his who was combing his hair"), why: "A servant girl was combing his hair, and he pulled his head away." },
+        { q: "What did Zayd say Umar could have done?", a: "Sent for him", wrong: ["Written a letter", "Sent his son", "Waited till Friday"], source: hadith("adab", "1302", "Zayd ibn Thabit", "Hasan (Al-Albani)", "Zayd ibn Thabit said: Umar came to ask permission to see him one day. Zayd let him in while a servant girl was combing his hair, and he pulled his head away. Umar said: let her comb it. Zayd said: Amir al-Muminin, had you sent for me I would have come to you. Umar said: it is my need.", "if you were to send for me, I would come to you"), why: "Had you sent for me, I would have come to you, Zayd said." },
+        { q: "How did Umar ask to come in to the Prophet ﷺ?", a: "Peace be upon you, can I come in?", wrong: ["Open the door for Umar", "I am outside, come out", "Is anyone home today?"], source: hadith("adab", "1085", "Abdullah ibn Abbas", "Sahih (Al-Albani)", "Ibn Abbas said: Umar asked permission to come in to the Prophet ﷺ and said: peace be upon the Messenger of Allah, peace be upon you, may Umar come in?", "Peace be upon the Messenger of Allah! Peace be upon you! Can I come in"), why: "Peace be upon the Messenger of Allah, peace be upon you, can I come in?" }
+      ]
+    },
+    {
+      slug: "umar-on-mercy",
+      title: "Whoever shows no mercy",
+      line: "Umar taught that you receive the way you give.",
+      facts: ["Told by Qabisah ibn Jabir in Al-Adab al-Mufrad 371", "Show mercy to be shown mercy", "Forgive to be forgiven"],
+      source: hadith("adab", "371", "Qabisah ibn Jabir", "Hasan (Al-Albani)", "Qabisah ibn Jabir heard Umar say: whoever does not show mercy will not be shown mercy; whoever does not forgive will not be forgiven; whoever does not pardon will not be pardoned; and whoever does not guard himself will not be guarded.", "Anyone who does not show mercy will not be shown mercy"),
+      difficulty: 2,
+      questions: [
+        { q: "Who will not be shown mercy, Umar said?", a: "One who shows no mercy", wrong: ["One who travels far", "One who eats alone", "One who sleeps late"], source: hadith("adab", "371", "Qabisah ibn Jabir", "Hasan (Al-Albani)", "Qabisah ibn Jabir heard Umar say: whoever does not show mercy will not be shown mercy; whoever does not forgive will not be forgiven; whoever does not pardon will not be pardoned; and whoever does not guard himself will not be guarded.", "Anyone who does not show mercy will not be shown mercy"), why: "Anyone who does not show mercy will not be shown mercy, Umar said." },
+        { q: "Who will not be forgiven, Umar said?", a: "One who does not forgive", wrong: ["One who has no wealth", "One who is young", "One who forgets a name"], source: hadith("adab", "371", "Qabisah ibn Jabir", "Hasan (Al-Albani)", "Qabisah ibn Jabir heard Umar say: whoever does not show mercy will not be shown mercy; whoever does not forgive will not be forgiven; whoever does not pardon will not be pardoned; and whoever does not guard himself will not be guarded.", "Anyone who does not forgive will not be forgiven"), why: "Anyone who does not forgive will not be forgiven." },
+        { q: "Umar said the one who never pardons will still be pardoned.", tf: false, source: hadith("adab", "371", "Qabisah ibn Jabir", "Hasan (Al-Albani)", "Qabisah ibn Jabir heard Umar say: whoever does not show mercy will not be shown mercy; whoever does not forgive will not be forgiven; whoever does not pardon will not be pardoned; and whoever does not guard himself will not be guarded.", "Anyone who does not pardon will not be pardoned or protected"), why: "No. Anyone who does not pardon will not be pardoned, he said." },
+        { q: "Who heard Umar say these words?", a: "Qabisah ibn Jabir", wrong: ["Aslam", "Nafi", "Ikrimah"], source: hadith("adab", "371", "Qabisah ibn Jabir", "Hasan (Al-Albani)", "Qabisah ibn Jabir heard Umar say: whoever does not show mercy will not be shown mercy; whoever does not forgive will not be forgiven; whoever does not pardon will not be pardoned; and whoever does not guard himself will not be guarded.", "Anyone who does not show mercy will not be shown mercy"), why: "Qabisah ibn Jabir said: I heard Umar say it." }
+      ]
+    },
+    {
       slug: "uways",
       title: "Uways from Yemen",
       line: "Umar found Uways and asked him to pray for his forgiveness.",
