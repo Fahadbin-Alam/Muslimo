@@ -13005,7 +13005,7 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
   },
   "Why did Abu ad-Darda love poverty?": {
     answer: "As humility before his Lord",
-    harder: ["Siyar 2/349: uhibbu al-faqr tawadu'an li-rabbi: why?", "To avoid tax", "To be praised", "To travel light"],
+    harder: ["Siyar 2/349: uhibbu al-faqr tawadu'an li-rabbi: why?", "To avoid tax", "To fill the silence", "To travel light"],
     expert: ["Poverty, one of three things he loved, was for?", "To test his wife", "To rest", "To be free of guests"],
     superHard: ["Mu'awiyah ibn Qurrah: Abu ad-Darda loved being poor for?", "For fame", "For safety", "For the market"],
     extreme: ["What made poverty dear to Abu ad-Darda?", "Fewer visitors", "Less work", "Less travel"]
@@ -37344,5 +37344,499 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Umar admired Jarir's handsome form.",
     superHard: "Umar said he had not seen anyone shaped like Jarir, except Yusuf.",
     extreme: "Umar called Jarir the Yusuf of this Ummah, praising his looks."
+  },
+  // Batch 48: Sahih hadith from the six books (Abu Dharr, Salman, Abu Musa, Abu Talhah, Hudhayfah, Abu Sa'id)
+  // Abu Dharr and Salman: more from Abu Dawud 5126 and 7, Muslim 2543b and 992b, Nasa'i 2424 and Tirmidhi 1665.
+  "What did Abu Dharr ask about a man who loves some people?": {
+    answer: "He cannot do deeds like theirs",
+    harder: ["Abu Dawud 5126: la yastati'u an ya'mala bi-amalihim: the problem?", "He cannot sit with them", "He cannot speak their language", "He cannot afford their gifts"],
+    expert: ["Abu Dharr's worry about loving the righteous was that?", "He is younger than them", "He came to Islam after them", "He is from another tribe"],
+    superHard: ["The man in Abu Dharr's question loves people but?", "Cannot travel to them", "Cannot remember their names", "Cannot write to them"],
+    extreme: ["What held back the lover in Abu Dharr's question?", "His poverty", "His illness", "His long journey"]
+  },
+  "What did the Prophet ﷺ tell Abu Dharr?": {
+    answer: "You will be with those you love",
+    harder: ["Abu Dawud 5126: anta ya Aba Dharr ma'a man ahbabta: meaning?", "Love will not help you", "Only deeds will count", "You will be ahead of them"],
+    expert: ["His ﷺ answer to Abu Dharr's question on love?", "Copy their deeds first", "Love them less", "Ask them to pray for you"],
+    superHard: ["The Prophet's ﷺ promise to Abu Dharr about those he loves?", "You will see them once", "You will hear their news", "You will be their servant"],
+    extreme: ["What will Abu Dharr's love bring him, he ﷺ said?", "A share of their wealth", "A long life", "Nothing without their deeds"]
+  },
+  "Who heard this from Abu Dharr?": {
+    answer: "Abdullah ibn as-Samit",
+    harder: ["Abu Dawud 5126: who told Abu Dharr's question on love?", "Al-Ma'rur ibn Suwayd", "Zayd ibn Wahb", "Abu Muraywih"],
+    expert: ["The student who carried Abu Dharr's love hadith?", "Yazid ibn Sharik", "Abu al-Aswad ad-Du'ali", "Qays ibn Ubad"],
+    superHard: ["Abu Dharr's love question reached us through?", "Rib'i ibn Hirash", "Abu Wa'il", "Al-Hasan al-Basri"],
+    extreme: ["Abu Dawud 5126 is told by Abu Dharr's student?", "Abu Idris al-Khawlani", "Masruq", "Alqamah"]
+  },
+  "What happened when Abu Dharr asked a second time?": {
+    answer: "He ﷺ gave the same answer",
+    harder: ["Abu Dawud 5126: fa-a'adaha... fa-a'adaha: what did he ﷺ do?", "He ﷺ gave a harder answer", "He ﷺ asked for a witness", "He ﷺ told him to stop asking"],
+    expert: ["Abu Dharr repeated it; the reply was?", "He ﷺ smiled and left", "He ﷺ asked Abu Bakr", "He ﷺ gave a new condition"],
+    superHard: ["The second reply to Abu Dharr's love question?", "He ﷺ added: if you pray", "He ﷺ added: if you fast", "He ﷺ added: if you give"],
+    extreme: ["After Abu Dharr repeated it, he ﷺ?", "Said it was a secret", "Said: ask me tomorrow", "Said: I do not know"]
+  },
+  "Abu Dharr was told he would be with those he loves.": {
+    answer: "True",
+    harder: "Abu Dawud 5126: anta ma'a man ahbabta, said to Abu Dharr: true?",
+    expert: "Abu Dharr heard: you will be with those whom you love.",
+    superHard: "The Prophet ﷺ promised Abu Dharr the company of those he loves.",
+    extreme: "Loving the righteous brings their company, Abu Dharr was told."
+  },
+  "Which land did the Prophet ﷺ say they would soon conquer?": {
+    answer: "Egypt",
+    harder: ["Muslim 2543b: satatfatihuna Misr: which land?", "Persia", "Sham", "Iraq"],
+    expert: ["The land of the qirat that would be opened?", "Abyssinia", "Yemen", "Bahrain"],
+    superHard: ["Abu Dharr's hadith foretold the opening of?", "Rome", "Al-Hirah", "Oman"],
+    extreme: ["Which country did he ﷺ say they would conquer soon?", "Khurasan", "Sind", "Armenia"]
+  },
+  "What was Egypt known as, in the hadith?": {
+    answer: "The land of the qirat",
+    harder: ["Muslim 2543b: ard yusamma fiha al-qirat: its name?", "The land of the Nile only", "The land of the pyramids", "The land of wheat"],
+    expert: ["Egypt's description in Abu Dharr's hadith?", "The land of copper", "The land of silk", "The land of the river"],
+    superHard: ["In Muslim 2543b, Egypt is the land of?", "The dinar", "The dirham", "The sa'"],
+    extreme: ["Which coin name was Egypt known for?", "The mithqal", "The daniq", "The uqiyyah"]
+  },
+  "How did he ﷺ tell them to treat Egypt's people?": {
+    answer: "Treat them well",
+    harder: ["Muslim 2543b: fa-ahsinu ila ahliha: what?", "Leave them alone", "Move them away", "Take their wheat"],
+    expert: ["His ﷺ command for the people of Egypt?", "Make them leave", "Rule them harshly", "Do not trade with them"],
+    superHard: ["What was to be done for Egypt's people after the conquest?", "Count their gold", "Close their markets", "Burn their boats"],
+    extreme: ["The advice for Egypt's people, from Abu Dharr's hadith?", "Avoid speaking to them", "Take their homes", "Send them to Sham"]
+  },
+  "Why did Egypt's people have a right on them?": {
+    answer: "A tie of kinship",
+    harder: ["Muslim 2543b: dhimmatan wa rahiman: what right?", "A debt owed", "A peace treaty", "A war prize"],
+    expert: ["The right of Egypt's people came from?", "Their great wealth", "Their many scholars", "Their strong army"],
+    superHard: ["Why were Egypt's people owed good treatment?", "They paid tribute", "They were neighbours", "They spoke Arabic"],
+    extreme: ["Egypt's people had a claim on the Muslims through?", "Trade with Makkah", "A shared river", "An old alliance"]
+  },
+  "What sign told Abu Dharr to leave Egypt?": {
+    answer: "Two men disputing over a brick's space",
+    harder: ["Muslim 2543b: yaqtatilani fi mawdi' labinah: the sign?", "Two men racing horses", "Two men selling wine", "Two men building a tower"],
+    expert: ["What did Abu Dharr see that made him leave?", "A fire in the market", "A ruler's new palace", "A famine in the land"],
+    superHard: ["The Prophet's ﷺ signal to leave a land was?", "Rising prices", "Many rich men", "Loud markets"],
+    extreme: ["When should one leave, by Abu Dharr's hadith?", "When rain stops", "When the river floods", "When strangers come"]
+  },
+  "Whose two sons did Abu Dharr see disputing?": {
+    answer: "Shurahbil ibn Hasanah's",
+    harder: ["Muslim 2543b: ibnay Shurahbil ibn Hasanah: whose sons?", "Abu Sufyan's", "Al-Abbas's", "Sa'id ibn al-As's"],
+    expert: ["Abd ar-Rahman and Rabi'ah were the sons of?", "Yazid ibn Abi Sufyan", "Abdullah ibn Sa'd", "Uqbah ibn Amir"],
+    superHard: ["The disputing brothers in Egypt were sons of?", "Mu'adh ibn Jabal", "Amr ibn Abasah", "Abu Ubaydah"],
+    extreme: ["Which father's sons did Abu Dharr name?", "Ubadah ibn as-Samit's", "Abu ad-Darda's", "Salman's"]
+  },
+  "Abu Dharr stayed on in Egypt after seeing the dispute.": {
+    answer: "False",
+    harder: "Muslim 2543b: fa-kharajtu minha, said Abu Dharr: he stayed?",
+    expert: "Abu Dharr made Egypt his home after the brick dispute.",
+    superHard: "Seeing the two brothers, Abu Dharr chose to remain.",
+    extreme: "Abu Dharr ignored the sign and settled in Egypt."
+  },
+  "Who heard Abu Dharr warn the nobles of Quraysh?": {
+    answer: "Ahnaf ibn Qays",
+    harder: ["Muslim 992b: who sat with the Quraysh nobles?", "Ma'rur ibn Suwayd", "Zayd ibn Wahb", "Abu Wa'il"],
+    expert: ["The listener of Abu Dharr's warning to the hoarders?", "Abdullah ibn Shaqiq", "Abu Idris al-Khawlani", "Rib'i ibn Hirash"],
+    superHard: ["Who followed Abu Dharr to ask about his words?", "Qays ibn Ubad", "Yazid ibn Sharik", "Masruq"],
+    extreme: ["Muslim 992b is told by?", "Al-Aswad ibn Yazid", "Alqamah", "Shaqiq"]
+  },
+  "Whom did Abu Dharr warn of branding?": {
+    answer: "The hoarders of riches",
+    harder: ["Muslim 992b: bashshir al-kanizin: whom?", "The beggars", "The scholars", "The judges"],
+    expert: ["Abu Dharr's warning in the gathering was for?", "The farmers", "The sailors", "The shepherds"],
+    superHard: ["Branded backs and foreheads await whom, said Abu Dharr?", "The weavers", "The camel drivers", "The guards"],
+    extreme: ["Who would be branded, by Abu Dharr's warning?", "The singers", "The fishermen", "The builders"]
+  },
+  "Where did Abu Dharr say his warning came from?": {
+    answer: "What he heard from the Prophet ﷺ",
+    harder: ["Muslim 992b: ma qultu illa ma sami'tu min nabiyyihim: source?", "A saying of the Persians", "A poem of old Arabia", "A ruling of the governor"],
+    expert: ["Abu Dharr's warning to the hoarders rested on?", "His tribe's custom", "A rumour in Madinah", "A Christian monk"],
+    superHard: ["Asked by Ahnaf, Abu Dharr traced his words to?", "His own reasoning", "Umar's letters", "A story of Yemen"],
+    extreme: ["What did Abu Dharr say was behind his warning?", "A vision in his sleep", "An old book", "Advice from his brother"]
+  },
+  "What did Abu Dharr say about taking the gift?": {
+    answer: "Take it, for today it is a help",
+    harder: ["Muslim 992b: khudhhu fa-inna fihi al-yawma ma'unah: what?", "Take it and spend it on yourself", "Take it only in a year of famine", "Take it only from your tribe"],
+    expert: ["Abu Dharr's advice on the gift, for now?", "Burn it", "Bury it", "Return it to the ruler"],
+    superHard: ["Ahnaf asked about the gift; Abu Dharr said?", "Wait until tomorrow", "Hide it from people", "Wait for my letter"],
+    extreme: ["What was the gift today, in Abu Dharr's words?", "A trial", "A trap", "A debt"]
+  },
+  "When should the gift be left, he said?": {
+    answer: "When it becomes a price for your religion",
+    harder: ["Muslim 992b: idha kana thamanan li-dinika: when?", "When it is late", "When it is from a stranger", "When it is in silver"],
+    expert: ["Abu Dharr's limit for taking gifts?", "When it is less than a dinar", "When your house is full", "When you are a judge"],
+    superHard: ["When does a gift stop being a help, said Abu Dharr?", "After a year", "After you marry", "When it is spent"],
+    extreme: ["Abu Dharr told Ahnaf to leave the gift when?", "It comes in winter", "It comes late", "It comes by sea"]
+  },
+  "Abu Dharr told Ahnaf to refuse every gift.": {
+    answer: "False",
+    harder: "Muslim 992b: khudhhu, today it is a help: refuse every gift?",
+    expert: "Abu Dharr forbade Ahnaf from taking any gift at all.",
+    superHard: "Ahnaf was told never to accept a gift, even today.",
+    extreme: "Abu Dharr said all gifts must be turned away."
+  },
+  "Where did Musa ibn Talhah hear Abu Dharr teach this?": {
+    answer: "At ar-Rabadhah",
+    harder: ["Nasa'i 2424: sami'tu Aba Dharr bir-Rabadhah: where?", "At Dhul-Hulayfah", "At Quba", "At Mina"],
+    expert: ["Abu Dharr's place when he taught the three days?", "In Kufah", "In Egypt", "In Jerusalem"],
+    superHard: ["Where was Abu Dharr living when he taught the 13th to 15th?", "In Ta'if", "In Yanbu", "In Tabuk"],
+    extreme: ["Musa ibn Talhah met Abu Dharr at?", "Badr", "Khaybar", "Al-Arish"]
+  },
+  "Which days did he ﷺ say to fast in a month?": {
+    answer: "The 13th, 14th and 15th",
+    harder: ["Nasa'i 2424: thalith ashar, rabi' ashar, khamis ashar: which?", "The 10th, 11th and 12th", "The 20th, 21st and 22nd", "The 7th, 8th and 9th"],
+    expert: ["Abu Dharr's three days to fast each month?", "The 2nd, 3rd and 4th", "The 27th, 28th and 29th", "The 5th, 15th and 25th"],
+    superHard: ["The white days named in Abu Dharr's hadith?", "The 16th, 17th and 18th", "The 11th, 12th and 13th", "The 1st, 10th and 20th"],
+    extreme: ["If you fast in a month, which days, said he ﷺ?", "Any three in a row", "Mondays only", "The first ten"]
+  },
+  "Who narrated it from Abu Dharr?": {
+    answer: "Musa ibn Talhah",
+    harder: ["Nasa'i 2424: who heard Abu Dharr at ar-Rabadhah?", "Muhammad ibn Talhah", "Isa ibn Talhah", "Yahya ibn Talhah"],
+    expert: ["The son of Talhah who heard Abu Dharr?", "Imran ibn Talhah", "Ishaq ibn Talhah", "Ya'qub ibn Talhah"],
+    superHard: ["Abu Dharr's fasting hadith came through?", "Ibrahim at-Taymi", "Abu Salih", "Mujahid"],
+    extreme: ["Which Talhah's son told the white days hadith?", "Zakariyya ibn Talhah", "Salih ibn Talhah", "Yusuf ibn Talhah"]
+  },
+  "How many days a month does the hadith name?": {
+    answer: "Three",
+    harder: ["Nasa'i 2424: how many days to fast?", "Two", "Four", "Six"],
+    expert: ["Abu Dharr's hadith gives how many fasting days?", "Nine", "Twelve", "Fifteen"],
+    superHard: ["The days named at ar-Rabadhah number?", "One", "Eight", "Eleven"],
+    extreme: ["Count the days in Abu Dharr's monthly fast?", "Five", "Seven", "Ten"]
+  },
+  "The hadith names the 15th of the month for fasting.": {
+    answer: "True",
+    harder: "Nasa'i 2424: khamis ashar is among the days: true?",
+    expert: "The fifteenth is one of Abu Dharr's three days.",
+    superHard: "Abu Dharr's hadith includes the fifteenth of the month.",
+    extreme: "The middle of the month, the 15th, is named for fasting."
+  },
+  "What was said to Salman about the Prophet ﷺ?": {
+    answer: "He teaches you everything",
+    harder: ["Abu Dawud 7: allamakum nabiyyukum kulla shay': what?", "He teaches you only prayer", "He teaches you only war", "He teaches you only trade"],
+    expert: ["The remark made to Salman about his Prophet ﷺ?", "He never teaches small things", "He teaches only the Arabs", "He teaches only at night"],
+    superHard: ["They told Salman his Prophet ﷺ?", "Teaches only the elders", "Teaches only by letters", "Teaches only in the masjid"],
+    extreme: ["What did people claim about Salman's teacher ﷺ?", "He teaches only poetry", "He teaches only stories", "He teaches only fasting"]
+  },
+  "How did Salman answer them?": {
+    answer: "Yes, and he named what was taught",
+    harder: ["Abu Dawud 7: ajal, then he listed it: Salman's reply?", "No, he left us to guess", "He asked them to leave", "He laughed and said nothing"],
+    expert: ["Salman's response to their remark?", "He denied it", "He changed the subject", "He asked for proof"],
+    superHard: ["Did Salman hide or own what he was taught?", "He hid it", "He said it was a secret", "He said ask Abu Bakr"],
+    extreme: ["Salman met their remark with?", "Silence", "Anger", "A poem"]
+  },
+  "Which way must one not face when relieving oneself?": {
+    answer: "The qiblah",
+    harder: ["Abu Dawud 7: nahana an nastaqbila al-qiblah: which way?", "The east", "The west", "The north"],
+    expert: ["Salman's first point: do not face?", "The sea", "The road", "The sky"],
+    superHard: ["When easing or urinating, avoid facing?", "The wind", "The house", "The moon"],
+    extreme: ["What direction did he ﷺ forbid facing there?", "The market", "The mountain", "The river"]
+  },
+  "Which hand must not be used for cleaning?": {
+    answer: "The right hand",
+    harder: ["Abu Dawud 7: wa an nastanjiya bil-yamin: which hand?", "The left hand", "Either hand", "Both hands"],
+    expert: ["Salman's second point: do not clean with?", "Water", "Stones", "Leaves"],
+    superHard: ["Cleaning after the toilet is not with?", "Cloth", "Sand", "Clay"],
+    extreme: ["Which hand is kept from cleaning, per Salman?", "The hand with no ring", "Any hand at night", "The hand with a ring"]
+  },
+  "How many stones at least, if stones are used?": {
+    answer: "Three",
+    harder: ["Abu Dawud 7: bi-aqalla min thalathati ahjar: at least?", "One", "Two", "Five"],
+    expert: ["Salman's number of stones at least?", "Four", "Six", "Seven"],
+    superHard: ["The least number of stones, said Salman?", "Ten", "Nine", "Eight"],
+    extreme: ["Fewer than how many stones was forbidden?", "Twelve", "Eleven", "Twenty"]
+  },
+  "Dung and bone must not be used for cleaning.": {
+    answer: "True",
+    harder: "Abu Dawud 7: aw nastanjiya bi-raji' aw azm: forbidden?",
+    expert: "Salman said: we were forbidden to clean with dung or bone.",
+    superHard: "Bone and dung are not used for cleaning, Salman said.",
+    extreme: "Cleaning with bone was forbidden, as Salman told."
+  },
+  "Whose garrison did Salman pass by?": {
+    answer: "Shurahbil ibn as-Simt's",
+    harder: ["Tirmidhi 1665: marra bi-Shurahbil ibn as-Simt: whose?", "Habib ibn Maslamah's", "Mu'awiyah ibn Hudayj's", "Abdullah ibn Qays's"],
+    expert: ["The frontier post Salman visited was led by?", "Uqbah ibn Nafi", "An-Nu'man ibn Muqarrin", "Jarir ibn Abdullah"],
+    superHard: ["Whose men did Salman cheer at the frontier?", "Hudhayfah's", "Abu Musa's", "Salman ibn Rabi'ah's"],
+    extreme: ["Salman found which commander in hardship?", "Abu Hurairah", "Abdullah ibn Umar", "Anas ibn Malik"]
+  },
+  "How were the men of the garrison doing?": {
+    answer: "They were in hardship",
+    harder: ["Tirmidhi 1665: wa qad shaqqa alayhi wa ala ashabihi: how?", "They were rich with spoils", "They were resting", "They were sick with plague"],
+    expert: ["Salman found the frontier guards?", "Celebrating a win", "Building a masjid", "Trading with Rome"],
+    superHard: ["The state of Shurahbil's men when Salman came?", "Well fed and happy", "Getting ready to leave", "Asleep in tents"],
+    extreme: ["What troubled the garrison Salman passed?", "Too much gold", "A dispute over spoils", "Missing letters"]
+  },
+  "A day guarding the frontier is better than what?": {
+    answer: "Fasting a month and praying its nights",
+    harder: ["Tirmidhi 1665: afdal min siyami shahrin wa qiyamihi: than what?", "Building ten masjids", "Feeding a hundred poor", "A journey to Sham"],
+    expert: ["Salman's hadith: one day of guarding beats?", "A month of trade", "A year of farming", "A day of Hajj"],
+    superHard: ["What is a day of ribat better than, Salman said?", "Giving a dinar", "Freeing a slave", "Visiting the sick"],
+    extreme: ["Guarding for a day outweighs, in Salman's hadith?", "A night of sleep", "A week of travel", "A gift of gold"]
+  },
+  "From what is one who dies guarding protected?": {
+    answer: "The trials of the grave",
+    harder: ["Tirmidhi 1665: ujira min fitnat al-qabr: from what?", "Poverty", "Illness", "Old age"],
+    expert: ["The frontier guard who dies is safe from?", "Hunger", "Cold", "Thieves"],
+    superHard: ["Salman's hadith: one who dies on guard is spared?", "A long journey", "A hard death", "Loss of sons"],
+    extreme: ["Dying while guarding protects from what?", "Losing wealth", "Enemies' spears", "Bad dreams"]
+  },
+  "Who told this story of Salman?": {
+    answer: "Muhammad ibn al-Munkadir",
+    harder: ["Tirmidhi 1665: who told of Salman and Shurahbil?", "Ata ibn Abi Rabah", "Ikrimah", "Sa'id ibn Jubayr"],
+    expert: ["The teller of Salman's visit to the garrison?", "Nafi", "Tawus", "Qatadah"],
+    superHard: ["Salman's frontier hadith comes from?", "Az-Zuhri", "Abu Qilabah", "Al-A'mash"],
+    extreme: ["Who narrated how Salman cheered the guards?", "Abu Uthman an-Nahdi", "Zayd ibn Wahb", "Tariq ibn Shihab"]
+  },
+  "Salman cheered the guards with a hadith he had heard.": {
+    answer: "True",
+    harder: "Tirmidhi 1665: a-la uhaddithuka hadithan sami'tuhu: true?",
+    expert: "Salman lifted the garrison's spirits with the Prophet's ﷺ words.",
+    superHard: "Salman told Shurahbil's men what he heard from him ﷺ.",
+    extreme: "The guards in hardship heard a hadith from Salman."
+  },
+  // Batch 48 (cont.): Abu Musa, Abu Talhah, Hudhayfah, Abu Sa'id
+  // Abu Musa, Abu Talhah, Hudhayfah and Abu Sa'id: Muslim 404a, 1120 and 454b, Nasa'i 1863, Tirmidhi 1750 and Abu Dawud 1246.
+  "When did the man speak in the prayer?": {
+    answer: "While they were sitting",
+    harder: ["Muslim 404a: fa-lamma kana indal-qa'dah: when?", "While they stood reciting", "While they prostrated", "Before the takbir"],
+    expert: ["At which point did the man speak behind Abu Musa?", "In the second bowing", "Between the two prostrations", "While the iqamah was called"],
+    superHard: ["The words were said in the prayer during?", "The first standing", "The ruku'", "The call to prayer"],
+    extreme: ["Hittan's story: the man spoke in which part of the prayer?", "The final salam", "The opening takbir", "The qunut"]
+  },
+  "What did the man say prayer was made obligatory along with?": {
+    answer: "Piety and zakat",
+    harder: ["Muslim 404a: uqirrat as-salatu bil-birri waz-zakah: with what?", "Hajj and jihad", "Fasting and charity", "Wudu and ghusl"],
+    expert: ["The man's words behind Abu Musa paired prayer with?", "Patience and fasting", "The Quran and dhikr", "Hajj and Umrah"],
+    superHard: ["Prayer, said the man, was set beside?", "Trade and honesty", "Kindness and Hajj", "Silence and fasting"],
+    extreme: ["What did the man link to prayer in his words?", "Jihad and patience", "Sadaqah and Hajj", "Fasting and dhikr"]
+  },
+  "How did the people react when Abu Musa asked who said it?": {
+    answer: "They fell silent",
+    harder: ["Muslim 404a: fa-arama al-qawm: the people?", "They spoke all at once", "They named the man", "They walked out"],
+    expert: ["Asked twice who spoke, the people?", "Blamed Hittan", "Laughed at the question", "Asked Abu Musa to forgive"],
+    superHard: ["The people's answer to Abu Musa's question?", "A loud reply", "A written note", "A raised hand"],
+    extreme: ["What followed Abu Musa's question about who spoke?", "Arguing", "Weeping", "Clapping"]
+  },
+  "Whom did Abu Musa think had said it?": {
+    answer: "Hittan",
+    harder: ["Muslim 404a: la'allaka ya Hittan qultaha: whom?", "Abu Burdah", "Al-Aswad", "Ash-Sha'bi"],
+    expert: ["Abu Musa's first guess for the speaker?", "Qatadah", "Yunus ibn Jubayr", "Abu Mijlaz"],
+    superHard: ["Which man did Abu Musa suspect?", "Hudayn", "Rab'i", "Zahdam"],
+    extreme: ["Abu Musa turned to whom: perhaps you said it?", "Abu Wa'il", "Masruq", "Alqamah"]
+  },
+  "What did the man who spoke say about his intention?": {
+    answer: "He meant nothing but good",
+    harder: ["Muslim 404a: ma aradtu biha illal-khayr: his intention?", "He meant to test Abu Musa", "He meant to teach the people", "He meant to start a debate"],
+    expert: ["The speaker owned up and said?", "He was half asleep", "He forgot he was praying", "He thought it was over"],
+    superHard: ["His excuse for speaking in prayer?", "He was copying others", "He was angry", "He was new in Basrah"],
+    extreme: ["What did the man say he wanted by his words?", "To fill the silence", "To end the prayer", "To warn the imam"]
+  },
+  "What did Abu Musa then teach, from the Prophet ﷺ?": {
+    answer: "Straighten the rows and follow one imam",
+    harder: ["Muslim 404a: aqimu sufufakum thumma li-ya'ummakum ahadukum: what?", "Each pray at his own pace", "Talk softly in prayer", "Leave the rows open"],
+    expert: ["Abu Musa's lesson after the man spoke?", "Pray only behind elders", "Never pray in a group", "Recite aloud with the imam"],
+    superHard: ["The teaching Abu Musa passed on was?", "Leave gaps in the rows", "Pray in pairs", "Pray only at home"],
+    extreme: ["What did he ﷺ teach, as Abu Musa told it?", "Pray each prayer twice", "Move ahead of the imam", "Speak to the imam"]
+  },
+  "Hittan said he feared Abu Musa would be annoyed with him.": {
+    answer: "True",
+    harder: "Muslim 404a: khashitu an tabka'ani biha: true?",
+    expert: "Hittan denied it, fearing Abu Musa's displeasure.",
+    superHard: "Hittan was worried Abu Musa would blame him.",
+    extreme: "Hittan feared Abu Musa would be upset with him."
+  },
+  "What did Abu Musa's wife do when he was close to death?": {
+    answer: "She screamed",
+    harder: ["Nasa'i 1863: jaalat imra'atuhu tasih: what did she do?", "She prayed quietly", "She read Surah Yasin", "She called the doctor"],
+    expert: ["At Abu Musa's deathbed his wife?", "Stayed silent", "Left the house", "Cooked food"],
+    superHard: ["How did Abu Musa's wife react as he neared death?", "She slept", "She made du'a in secret", "She sent for her sons"],
+    extreme: ["Nasa'i 1863: his wife's reaction?", "She went to the masjid", "She gave charity", "She wrote his will"]
+  },
+  "What did Abu Musa say when he woke?": {
+    answer: "I am free of what he ﷺ was free of",
+    harder: ["Nasa'i 1863: ana bari'un mimma bari'a minhu: what?", "Bring me my sword", "Let her cry", "Bury me at night"],
+    expert: ["Abu Musa's words on waking?", "Give my wealth away", "Call Umar", "Read the Quran for me"],
+    superHard: ["Waking, Abu Musa reminded his wife?", "Of his debts", "Of his travels", "Of his poems"],
+    extreme: ["What did Abu Musa say to the screaming?", "Close the window", "Bring me milk", "Call the imam"]
+  },
+  "Which of these did the Prophet ﷺ disown in grief?": {
+    answer: "Tearing one's clothes",
+    harder: ["Nasa'i 1863: man halaqa wa kharaqa wa salaqa: which?", "Weeping softly", "Praying for the dead", "Saying we belong to Allah"],
+    expert: ["Which grief act did he ﷺ disown?", "Fasting for the dead", "Giving charity", "Visiting the grave"],
+    superHard: ["Abu Musa's hadith: which act is disowned?", "Washing the body", "Praying the janazah", "Making du'a"],
+    extreme: ["In grief, he ﷺ was free of one who?", "Read Quran", "Fed the poor", "Cried quietly"]
+  },
+  "Which son of Abu Musa told this story?": {
+    answer: "Abu Burdah",
+    harder: ["Nasa'i 1863: which son told of his death?", "Abu Bakr ibn Abi Musa", "Musa ibn Abi Musa", "Ibrahim ibn Abi Musa"],
+    expert: ["Abu Musa's son who told his deathbed story?", "Abu Mas'ud", "Abu Malik", "Abu Ayyub"],
+    superHard: ["The son with Abd ar-Rahman ibn Yazid in Nasa'i 1863?", "Abu Usayd", "Abu Humayd", "Abu Talhah"],
+    extreme: ["Abu Musa's son who narrated it?", "Abu Hurairah", "Abu Sa'id", "Abu Dharr"]
+  },
+  "Raising the voice in lamentation was disowned too.": {
+    answer: "True",
+    harder: "Nasa'i 1863: salaqa, raising the voice: disowned too?",
+    expert: "Wailing loudly is among what he ﷺ was free of.",
+    superHard: "Abu Musa's hadith disowns loud lamentation.",
+    extreme: "Lamenting in a raised voice was also disowned."
+  },
+  "Why did Ubaydullah go to Abu Talhah?": {
+    answer: "To visit him in his illness",
+    harder: ["Tirmidhi 1750: dakhala ala Abi Talhah ya'uduhu: why?", "To borrow a horse", "To ask about Uhud", "To bring him a letter"],
+    expert: ["Ubaydullah ibn Abdullah's reason to call on Abu Talhah?", "To sell him dates", "To invite him to a wedding", "To ask for a loan"],
+    superHard: ["Ubaydullah came to Abu Talhah's house to?", "Learn archery", "Buy a sheet", "Take a message"],
+    extreme: ["The purpose of Ubaydullah's visit?", "Collecting zakat", "Settling a dispute", "Asking about Badr"]
+  },
+  "Who was with Abu Talhah at the time?": {
+    answer: "Sahl ibn Hunayf",
+    harder: ["Tirmidhi 1750: fa-wajada indahu Sahl ibn Hunayf: who?", "Usayd ibn Hudayr", "Abu Ayyub", "Zayd ibn Thabit"],
+    expert: ["Sitting by the sick Abu Talhah was?", "Ka'b ibn Malik", "Ubadah ibn as-Samit", "Rafi ibn Khadij"],
+    superHard: ["Which Ansari visitor questioned Abu Talhah about the sheet?", "Abu Usayd", "Muhammad ibn Maslamah", "Jabir ibn Abdullah"],
+    extreme: ["Who asked Abu Talhah: why remove it?", "Anas ibn Malik", "Abu Qatadah", "Abu Sa'id"]
+  },
+  "What did Abu Talhah ask to have removed?": {
+    answer: "The sheet under him",
+    harder: ["Tirmidhi 1750: namatan tahtahu: what?", "His shield", "His pillow of leather", "His sandals"],
+    expert: ["Abu Talhah called for someone to take away?", "A lamp", "A water skin", "A book"],
+    superHard: ["On his sickbed Abu Talhah wanted gone?", "The door curtain", "The carpet by the door", "The food tray"],
+    extreme: ["What lay under Abu Talhah that he had removed?", "A mat of palm leaves", "A sheepskin", "A saddle"]
+  },
+  "Why did he want the sheet removed?": {
+    answer: "It had images on it",
+    harder: ["Tirmidhi 1750: li-anna fihi tasawir: why?", "It was silk", "It smelled bad", "It was too thin"],
+    expert: ["Abu Talhah's reason for removing it?", "It belonged to his wife", "It was dirty", "It was a gift from Sham"],
+    superHard: ["What was wrong with the sheet, said Abu Talhah?", "It was red", "It was wet", "It was old"],
+    extreme: ["The problem with the sheet under Abu Talhah?", "It had writing on it", "It was costly", "It was made of hair"]
+  },
+  "What did Sahl remind him the Prophet ﷺ allowed?": {
+    answer: "Markings on a garment",
+    harder: ["Tirmidhi 1750: illa raqman fi thawb: what was allowed?", "Pictures on curtains", "Carved idols", "Gold vessels"],
+    expert: ["The exception Sahl mentioned?", "Silk pillows", "Figures on walls", "Painted doors"],
+    superHard: ["Sahl said he ﷺ made an exception for?", "Statues of animals", "Silver cups", "Gold rings"],
+    extreme: ["Which exception did Sahl recall?", "Bells on camels", "Tall buildings", "Dyed beards"]
+  },
+  "Abu Talhah agreed but chose to remove it anyway.": {
+    answer: "True",
+    harder: "Tirmidhi 1750: bala, wa lakinnahu atyab li-nafsi: true?",
+    expert: "Abu Talhah accepted Sahl's point and still had it taken.",
+    superHard: "Though Sahl was right, Abu Talhah preferred it gone.",
+    extreme: "Abu Talhah said yes, but this is better for me."
+  },
+  "Where was the army when Hudhayfah was asked?": {
+    answer: "Tabaristan",
+    harder: ["Abu Dawud 1246: kunna ma'a Sa'id bi-Tabaristan: where?", "Nahawand", "Al-Mada'in", "Jalula"],
+    expert: ["Hudhayfah taught the prayer in danger at?", "Hamadan", "Rayy", "Isfahan"],
+    superHard: ["The campaign where Hudhayfah was asked was in?", "Azerbaijan", "Armenia", "Sind"],
+    extreme: ["Abu Dawud 1246 sets the scene at?", "Khurasan", "Kirman", "Sijistan"]
+  },
+  "Which prayer did the commander ask about?": {
+    answer: "The prayer in time of danger",
+    harder: ["Abu Dawud 1246: salat al-khawf: which prayer?", "The Friday prayer", "The night prayer", "The funeral prayer"],
+    expert: ["The commander at Tabaristan asked who had prayed?", "The Duha prayer", "The witr prayer", "The travel prayer"],
+    superHard: ["The prayer Sa'id asked about at Tabaristan?", "The istikharah", "The prayer of need", "The tahajjud"],
+    extreme: ["What did the army want to learn at Tabaristan?", "The Eid takbirs", "The janazah", "The prayer for rain"]
+  },
+  "Who answered: I did?": {
+    answer: "Hudhayfah",
+    harder: ["Abu Dawud 1246: qala Hudhayfah: ana: who?", "Sa'd ibn Abi Waqqas", "Al-Bara ibn Azib", "Abu Hurairah"],
+    expert: ["Who had prayed the prayer in danger with him ﷺ?", "Abdullah ibn Umar", "Jabir ibn Abdullah", "Anas ibn Malik"],
+    superHard: ["The Companion who stood up at Tabaristan?", "Abu Ayyub", "Ka'b ibn Malik", "Ubayy ibn Ka'b"],
+    extreme: ["Which Companion said: I prayed it with him ﷺ?", "Zayd ibn Arqam", "Imran ibn Husayn", "Abu Bakrah"]
+  },
+  "Who told this story?": {
+    answer: "Tha'labah ibn Zahdam",
+    harder: ["Abu Dawud 1246: who was with the army?", "Al-Aswad ibn Hilal", "Shaqiq ibn Salamah", "Qays ibn Abi Hazim"],
+    expert: ["The teller of Hudhayfah at Tabaristan?", "Al-Ma'rur ibn Suwayd", "Tariq ibn Shihab", "Abu Uthman an-Nahdi"],
+    superHard: ["Abu Dawud 1246 comes from?", "Hammam ibn al-Harith", "Abu Burdah", "Al-Hasan al-Basri"],
+    extreme: ["Who saw Hudhayfah teach the prayer in danger?", "Masruq", "Alqamah", "Muslim ibn Nudhayr"]
+  },
+  "Hudhayfah then led the prayer in danger as he had seen it.": {
+    answer: "True",
+    harder: "Abu Dawud 1246: Hudhayfah said I, then led them: true?",
+    expert: "Hudhayfah led the army in the prayer in danger.",
+    superHard: "At Tabaristan Hudhayfah showed it by leading it.",
+    extreme: "Hudhayfah prayed the prayer of fear with the army."
+  },
+  "What did Qaza'ah ask Abu Sa'id about?": {
+    answer: "Fasting on a journey",
+    harder: ["Muslim 1120: as'aluka an as-sawmi fis-safar: about?", "Fasting in winter", "Fasting on Ashura", "Fasting for the dead"],
+    expert: ["Qaza'ah's question to Abu Sa'id was on?", "Praying on a camel", "Wudu with snow", "Zakat on horses"],
+    superHard: ["Once the crowd left, Qaza'ah asked about?", "Trade on Friday", "The Night of Qadr", "Selling dogs"],
+    extreme: ["Which topic did Qaza'ah choose to ask?", "Sleeping in the masjid", "Shortening the khutbah", "Eating garlic"]
+  },
+  "When did Qaza'ah ask his question?": {
+    answer: "After the crowd had left",
+    harder: ["Muslim 1120: fa-lamma tafarraqu anhu: when?", "At dawn", "On Friday", "Before the crowd came"],
+    expert: ["Qaza'ah waited till?", "Abu Sa'id slept", "The adhan", "The rain stopped"],
+    superHard: ["Qaza'ah's timing for his question?", "During the khutbah", "At the burial", "On the road"],
+    extreme: ["When did Qaza'ah speak to Abu Sa'id alone?", "At night", "At Hajj", "At the market"]
+  },
+  "Where were they travelling to while fasting?": {
+    answer: "Makkah",
+    harder: ["Muslim 1120: safarna ila Makkah: where?", "Hunayn", "Badr", "Dumat al-Jandal"],
+    expert: ["The journey Abu Sa'id described was to?", "Mu'tah", "Khandaq", "Bani Mustaliq"],
+    superHard: ["Abu Sa'id fasted with him ﷺ on the road to?", "Sham", "Yemen", "Bahrain"],
+    extreme: ["Which city were they heading for, fasting?", "Al-Madinah", "Jerusalem", "Kufah"]
+  },
+  "Why did he ﷺ tell them breaking the fast was better?": {
+    answer: "It would give them strength",
+    harder: ["Muslim 1120: al-fitru aqwa lakum: why?", "It was Eid", "It was too cold", "The moon was seen"],
+    expert: ["The reason to break the fast near the enemy?", "To save food", "To sleep better", "To travel at night"],
+    superHard: ["Breaking the fast near the enemy would?", "Shorten the journey", "Bring rain", "End Ramadan"],
+    extreme: ["What would the fast-breaking give them, he ﷺ said?", "More wealth", "More spoils", "More time"]
+  },
+  "At the first stop, what did the people do?": {
+    answer: "Some fasted and some broke it",
+    harder: ["Muslim 1120: fa-minna man sama wa minna man aftara: what?", "Everyone broke it", "Everyone fasted", "They stopped travelling"],
+    expert: ["After the first concession, the people?", "All refused it", "All went home", "All argued"],
+    superHard: ["The first stop's result among the Companions?", "They fasted twice", "They prayed all night", "They split the army"],
+    extreme: ["Under the concession, what did the Companions do?", "Waited for the next moon", "Asked Abu Bakr", "Fasted only the night"]
+  },
+  "Before meeting the enemy the next morning, all broke the fast.": {
+    answer: "True",
+    harder: "Muslim 1120: fa-kanat azmatan fa-aftarna: all broke it?",
+    expert: "The second stop's order was firm, so everyone ate.",
+    superHard: "Facing the enemy at dawn, they all broke their fast.",
+    extreme: "At the second stop the order was firm, and they all broke it."
+  },
+  "What did Qaza'ah want to ask Abu Sa'id about?": {
+    answer: "The Prophet's ﷺ prayer",
+    harder: ["Muslim 454b: as'aluka an salati Rasulillah ﷺ: about?", "The Prophet's ﷺ fasting", "The Prophet's ﷺ food", "The Prophet's ﷺ clothes"],
+    expert: ["Qaza'ah, not asking what others asked, wanted?", "The Prophet's ﷺ battles", "The Prophet's ﷺ wives", "The Prophet's ﷺ house"],
+    superHard: ["What did Qaza'ah ask once the people had gone?", "The Prophet's ﷺ sleep", "The Prophet's ﷺ letters", "The Prophet's ﷺ travels"],
+    extreme: ["Qaza'ah's question was about?", "The Prophet's ﷺ horses", "The Prophet's ﷺ sermons", "The Prophet's ﷺ trade"]
+  },
+  "What did Abu Sa'id first say to the question?": {
+    answer: "There is no good for you in it",
+    harder: ["Muslim 454b: ma laka fi dhalika min khayr: what?", "It is a secret", "I was too young", "Ask Anas"],
+    expert: ["Abu Sa'id's first reply to Qaza'ah?", "Come next year", "Write it down", "Ask his wives"],
+    superHard: ["Before answering, Abu Sa'id said?", "I have forgotten", "It was easy", "It was short"],
+    extreme: ["How did Abu Sa'id first answer Qaza'ah?", "Pray as you like", "Pray as I do", "Pray it at home"]
+  },
+  "Which prayer did Abu Sa'id describe?": {
+    answer: "Zuhr",
+    harder: ["Muslim 454b: kanat salat az-zuhr tuqam: which?", "Asr", "Jumu'ah", "Witr"],
+    expert: ["The prayer whose first rak'ah was so long?", "Duha", "Tahajjud", "Eid"],
+    superHard: ["Abu Sa'id's long prayer story is about?", "The Fajr sunnah", "The Maghrib", "The Isha"],
+    extreme: ["Which daily prayer had the long first rak'ah?", "The night prayer", "The rain prayer", "The eclipse prayer"]
+  },
+  "Where could a man go and return during the first rak'ah?": {
+    answer: "To al-Baqi'",
+    harder: ["Muslim 454b: fa-yadhhabu ad-dhahib ilal-Baqi': where?", "To the Ditch", "To Dhul-Hulayfah", "To the well of Ruma"],
+    expert: ["During the long first rak'ah one could reach?", "Al-Aqiq", "Mount Sal'", "Khaybar"],
+    superHard: ["The place one went to before rejoining the prayer?", "The Jewish market", "The palm groves of Fadak", "The camp at Uhud"],
+    extreme: ["Where did a man walk to and back, in Abu Sa'id's story?", "Bir Ma'unah", "Dhu Tuwa", "Hudaybiyah"]
+  },
+  "What did the man do after relieving himself?": {
+    answer: "Made wudu at home",
+    harder: ["Muslim 454b: thumma ya'ti ahlahu fa-yatawadda': then?", "Took a ghusl in the river", "Bought food", "Rested at Baqi'"],
+    expert: ["After relieving himself, the man then?", "Visited a friend", "Fed his camel", "Slept"],
+    superHard: ["Between Baqi' and the masjid, the man?", "Read Quran", "Ate dates", "Traded"],
+    extreme: ["What came before going back to the masjid?", "A meal", "A nap", "A swim"]
+  },
+  "The man still found him ﷺ in the first rak'ah.": {
+    answer: "True",
+    harder: "Muslim 454b: wa Rasulullah ﷺ fir-rak'ati al-ula: true?",
+    expert: "Even after going to al-Baqi', the man caught the first rak'ah.",
+    superHard: "The first rak'ah of Zuhr was still going on his return.",
+    extreme: "He ﷺ was still in the first rak'ah when the man came back."
   }
 };
