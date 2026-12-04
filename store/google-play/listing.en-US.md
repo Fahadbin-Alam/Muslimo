@@ -59,8 +59,8 @@ Muslimo is a learning tool, not a fatwa service. For rulings about your own life
 | Category | Education |
 | Tags (up to 5) | Education, Religion, Language & reference, Quiz, Brain games (pick the closest Google offers) |
 | Contact email | Your support email (same as `SUPPORT_EMAIL` in `site/site.config.json`) |
-| Website | https://fahadbin-alam.github.io/Muslimo/ |
-| Privacy policy | https://fahadbin-alam.github.io/Muslimo/privacy.html |
+| Website | https://getmuslimo.com/ |
+| Privacy policy | https://getmuslimo.com/privacy.html |
 
 ## Graphics
 
