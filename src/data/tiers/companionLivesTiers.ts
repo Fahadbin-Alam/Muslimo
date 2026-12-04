@@ -40161,5 +40161,288 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Safiyyah's age at death was?", "About twenty", "About forty-five", "Over eighty"],
     superHard: ["The Prophet's ﷺ aunt lived to?", "About thirty-five", "About fifty-five", "Over a hundred and ten"],
     extreme: ["How long did Safiyyah live?", "About twenty-five", "About sixty-five", "Over a hundred and twenty"]
+  },
+  // Batch 55: Umm Ayman, Umm Hani
+  // Umm Ayman. Her life: Siyar A'lam an-Nubala 2/223-227, Muslim 1771.
+  "What was the real name of Umm Ayman?": {
+    answer: "Barakah",
+    harder: ["Siyar 2/224 gives the name of Umm Ayman as?", "Sumayyah", "Khawlah", "Nusaybah"],
+    expert: ["The nurse of the Prophet ﷺ from Abyssinia was named?", "Halimah", "Thuwaybah", "Lubabah"],
+    superHard: ["Usamah ibn Zayd's mother was named?", "Ruqayyah", "Hafsah", "Juwayriyah"],
+    extreme: ["Which name did the mother of Ayman carry?", "Rumaysa", "Fakhitah", "Durrah"]
+  },
+  "From which land did Umm Ayman come?": {
+    answer: "Abyssinia",
+    harder: ["Siyar 2/223 calls her al-Habashiyyah: from where?", "Yemen", "Persia", "Rome"],
+    expert: ["Ibn Shihab says Umm Ayman hailed from?", "Egypt", "Iraq", "Bahrain"],
+    superHard: ["Barakah, mother of Usamah, came from which land?", "Sham", "Oman", "Khurasan"],
+    extreme: ["The freed woman who nursed the Prophet ﷺ was from?", "Yamamah", "Hadramawt", "Najd"]
+  },
+  "From whom did the Prophet ﷺ inherit Umm Ayman?": {
+    answer: "His father Abdullah",
+    harder: ["Siyar 2/223: warithaha min abihi. From whom?", "His uncle Hamzah", "His uncle Abu Lahab", "His foster-mother Halimah"],
+    expert: ["Ibn Shihab: Umm Ayman had first belonged to whom?", "His uncle Abu Talib", "His uncle al-Abbas", "His wife Khadijah"],
+    superHard: ["Before the Prophet ﷺ, Barakah was the slave of?", "His uncle az-Zubayr", "His uncle al-Harith", "His aunt Safiyyah"],
+    extreme: ["The Prophet ﷺ received Barakah as an inheritance from?", "His uncle al-Muqawwim", "His cousin Ja'far", "His uncle Hamzah"]
+  },
+  "When did the Prophet ﷺ free Umm Ayman?": {
+    answer: "When he married Khadijah",
+    harder: ["Siyar 2/224: he ﷺ freed Umm Ayman at which time?", "After the Treaty of Hudaybiyah", "When he reached Madinah", "After the Night Journey"],
+    expert: ["Barakah was set free at which event in his ﷺ life?", "At the Hijrah", "After the Battle of Uhud", "After Khaybar was opened"],
+    superHard: ["Umm Ayman's freedom came at the time of?", "The first revelation", "The year of sorrow", "The Farewell Hajj"],
+    extreme: ["He ﷺ freed his nurse when?", "When Fatimah was born", "When he rebuilt the Ka'bah", "When Abu Talib died"]
+  },
+  "Umm Ayman nursed the Prophet ﷺ until he grew up.": {
+    answer: "True",
+    harder: "Ibn Shihab said that Umm Ayman nursed the Prophet ﷺ until he grew up.",
+    expert: "After Aminah gave birth, Umm Ayman cared for the young Prophet ﷺ until he was grown.",
+    superHard: "Barakah of Abyssinia looked after the Prophet ﷺ through his childhood.",
+    extreme: "The mother of Usamah nursed the Prophet ﷺ when he was small."
+  },
+  "Umm Ayman was one of the first women to emigrate.": {
+    answer: "True",
+    harder: "Adh-Dhahabi counts Umm Ayman among the first women emigrants.",
+    expert: "Barakah was among the earliest women who made hijrah.",
+    superHard: "Siyar 2/224 says Umm Ayman was min al-muhajirat al-uwal.",
+    extreme: "The Prophet's ﷺ nurse was one of the first women to emigrate."
+  },
+  "Who married Umm Ayman first, the father of Ayman?": {
+    answer: "Ubayd ibn al-Harith",
+    harder: ["Siyar 2/224: Ayman's father was al-Khazraji. Who?", "Abu Ayyub al-Ansari", "Ubayy ibn Ka'b", "Abu Dujanah"],
+    expert: ["Who was the father of Ayman, son of Umm Ayman?", "Mu'adh ibn Jabal", "Sa'd ibn Mu'adh", "Abu Talhah"],
+    superHard: ["Before Zayd, Umm Ayman was married to?", "Abu Hudhayfah", "Abu Salamah", "Uthman ibn Maz'un"],
+    extreme: ["Barakah's first husband, of the Khazraj, was?", "Khubayb ibn Adi", "Sa'd ibn ar-Rabi", "As'ad ibn Zurarah"]
+  },
+  "On which day was her son Ayman martyred?": {
+    answer: "The day of Hunayn",
+    harder: ["Siyar 2/224: ustushhida yawma Hunayn. Ayman fell when?", "The day of Mu'tah", "The day of Yamamah", "The day of Khaybar"],
+    expert: ["Umm Ayman's elder son gave his life on which day?", "The day of Badr", "The day of Uhud", "The day of Tabuk"],
+    superHard: ["Ayman ibn Ubayd was martyred on which day?", "The day of the Trench", "The day of Yarmouk", "The day of Bi'r Ma'unah"],
+    extreme: ["The son of the Prophet's ﷺ nurse was martyred on?", "The day of Ajnadayn", "The day of Qadisiyyah", "The day of Dhat as-Salasil"]
+  },
+  "Whom did Umm Ayman marry after Ubayd?": {
+    answer: "Zayd ibn Harithah",
+    harder: ["Siyar 2/224: who married Umm Ayman after Ubayd?", "Abu Rafi", "Thawban", "Shuqran"],
+    expert: ["Usamah's father, Umm Ayman's second husband, was?", "Ammar ibn Yasir", "Khabbab ibn al-Aratt", "Suhayb ar-Rumi"],
+    superHard: ["Ibn Shihab: the Prophet ﷺ married Umm Ayman to whom?", "Anas ibn Malik", "Abdullah ibn Mas'ud", "Bilal ibn Rabah"],
+    extreme: ["Whom did Barakah marry in the early days of revelation?", "Salim mawla Abi Hudhayfah", "Mus'ab ibn Umayr", "Khalid ibn Sa'id"]
+  },
+  "Which son did Umm Ayman bear to Zayd?": {
+    answer: "Usamah",
+    harder: ["Siyar 2/224: Umm Ayman bore Zayd which son?", "Ammar", "Hassan", "Salim"],
+    expert: ["Who was the son of Zayd ibn Harithah and Barakah?", "Abdullah", "Ubayy", "Hassan"],
+    superHard: ["Which son of Umm Ayman was the beloved of the Prophet ﷺ?", "Muhammad", "Ja'far", "Umar"],
+    extreme: ["Which son did Zayd's wife Barakah bear him?", "Sa'd", "Talhah", "Bishr"]
+  },
+  "What was her son Usamah called?": {
+    answer: "The beloved of the Messenger ﷺ",
+    harder: ["Siyar 2/224: Usamah, hibb rasulillah. His title?", "The trustee of the Ummah", "The scribe of the Revelation", "The poet of the Prophet ﷺ"],
+    expert: ["Adh-Dhahabi gives Usamah ibn Zayd which title?", "The sword of Allah", "The lion of Allah", "The disciple of the Prophet ﷺ"],
+    superHard: ["Umm Ayman's son Usamah is called what in Siyar?", "The caller to prayer", "The keeper of the secret", "The scholar of the Ummah"],
+    extreme: ["Which title belongs to Usamah, the son of Barakah?", "The one of two wings", "The one of two lights", "The truthful one"]
+  },
+  "The Prophet ﷺ himself married Umm Ayman to Zayd ibn Harithah.": {
+    answer: "True",
+    harder: "Muslim 1771: he ﷺ freed Umm Ayman and married her to Zayd ibn Harithah.",
+    expert: "Ibn Shihab says the Prophet ﷺ gave Umm Ayman in marriage to Zayd.",
+    superHard: "The Prophet ﷺ was the one who married Barakah to Zayd ibn Harithah.",
+    extreme: "After freeing her, he ﷺ married his nurse to Zayd ibn Harithah."
+  },
+  "How many hadith does Umm Ayman have in the Musnad of Baqi?": {
+    answer: "Five hadith",
+    harder: ["Siyar 2/227: laha fi Musnad Baqi khamsat ahadith. How many?", "Fifteen hadith", "Seventy hadith", "Two hundred hadith"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many hadith of Umm Ayman?", "Two hadith", "Nine hadith", "Twenty hadith"],
+    superHard: ["Umm Ayman's hadith in the Musnad of Baqi number?", "Eleven hadith", "Thirty hadith", "Ninety hadith"],
+    extreme: ["How many reports of Barakah are in the Musnad of Baqi?", "One hadith", "Forty hadith", "A hundred hadith"]
+  },
+  "Whose gift of palms did he ﷺ pass on to Umm Ayman?": {
+    answer: "The palms of Anas's mother",
+    harder: ["Muslim 1771: whose date palms did Umm Ayman receive?", "The palms of Abu Bakr", "The palms of Umar", "The palms of Mu'adh"],
+    expert: ["Which palms did the Prophet ﷺ pass on to his nurse?", "The palms of az-Zubayr", "The palms of Abdur-Rahman", "The palms of Sa'd"],
+    superHard: ["Before Khaybar, Umm Ayman held whose palm trees?", "The palms of Abu Dharr", "The palms of Bilal", "The palms of Ubayy ibn Ka'b"],
+    extreme: ["Ibn Shihab: whose gift did he ﷺ give to Umm Ayman?", "The palms of Usayd", "The palms of Hudhayfah", "The palms of Ammar"]
+  },
+  "What did he ﷺ give Umm Ayman when those palms went back?": {
+    answer: "Palms from his own orchard",
+    harder: ["Muslim 1771: in place of those palms, Umm Ayman got?", "A share of gold", "A camel and a slave", "A garden in Ta'if"],
+    expert: ["After Khaybar, what did Umm Ayman get instead?", "Land in Fadak", "A house in Quba", "Sheep from Hunayn"],
+    superHard: ["When Anas's mother got her palms back, Umm Ayman received?", "Silver coins", "A well in Madinah", "Horses"],
+    extreme: ["He ﷺ made up Umm Ayman's loss with?", "A year of food", "A new dress", "A field of barley"]
+  },
+  "What did Umm Ayman put round the neck of Anas?": {
+    answer: "The cloth",
+    harder: ["Muslim 1771: Umm Ayman put what round Anas's neck?", "A chain", "A string of beads", "A leather strap"],
+    expert: ["What did Umm Ayman place round young Anas's neck?", "A garland of flowers", "A water skin", "A rope"],
+    superHard: ["When Anas asked for the palms, she put what round his neck?", "A bow", "A sword belt", "A collar of iron"],
+    extreme: ["Anas said Umm Ayman put what round his neck?", "A necklace", "A rope", "A chain"]
+  },
+  "How much more did he ﷺ give Umm Ayman in the end?": {
+    answer: "About ten times more",
+    harder: ["Muslim 1771: he ﷺ kept giving her until it was?", "Three times more", "Five times more", "A hundred times more"],
+    expert: ["How much did Umm Ayman finally get, compared with the gift?", "Twice as much", "Four times more", "Exactly the same"],
+    superHard: ["In the end, Umm Ayman's share grew by how much?", "Half as much", "Six times more", "Twenty times more"],
+    extreme: ["He ﷺ kept adding for Umm Ayman until she had?", "One more tree", "Seven times more", "Fifty times more"]
+  },
+  "He ﷺ offered Umm Ayman other trees in place of those palms.": {
+    answer: "True",
+    harder: "Muslim 1771: he ﷺ told Umm Ayman she would have such and such trees instead.",
+    expert: "The Prophet ﷺ promised Umm Ayman other trees in place of the palms.",
+    superHard: "Umm Ayman was offered more trees for letting Anas have his palms.",
+    extreme: "He ﷺ said to Umm Ayman: let him have them, and for you are other trees."
+  },
+  // Umm Hani. Her life: Siyar A'lam an-Nubala 2/311-314, Bukhari 3171, Muslim 2527, Abu Dawud 4191, Ibn Majah 3810.
+  "What was the name of Umm Hani, says adh-Dhahabi?": {
+    answer: "Fakhitah",
+    harder: ["Siyar 2/312: ismuha Fakhitah. Her name?", "Ramlah", "Zaynab", "Asma"],
+    expert: ["The sister of Ali and Ja'far was named?", "Juwayriyah", "Barakah", "Sawdah"],
+    superHard: ["Which name did the daughter of Abu Talib carry?", "Sumayyah", "Khawlah", "Nusaybah"],
+    extreme: ["Adh-Dhahabi names Umm Hani as?", "Rumaysa", "Lubabah", "Durrah"]
+  },
+  "Umm Hani was the daughter of which uncle of the Prophet ﷺ?": {
+    answer: "Abu Talib",
+    harder: ["Siyar 2/311: Umm Hani's father was which uncle?", "Al-Harith", "Az-Zubayr", "Hamzah"],
+    expert: ["Umm Hani al-Hashimiyyah was the child of?", "Al-Abbas", "Abu Lahab", "Al-Muqawwim"],
+    superHard: ["The father of Umm Hani was?", "Hamzah", "Al-Abbas", "Al-Harith"],
+    extreme: ["Whose daughter was Fakhitah of Makkah?", "Abu Lahab", "Hamzah", "Az-Zubayr"]
+  },
+  "Which two famous Companions were Umm Hani's brothers?": {
+    answer: "Ali and Ja'far",
+    harder: ["Siyar 2/312 names Umm Hani the sister of?", "Uthman and Abdur-Rahman", "Hamzah and al-Abbas", "Sa'd and Sa'id"],
+    expert: ["Fakhitah bint Abi Talib's famous brothers were?", "Talhah and az-Zubayr", "Abu Bakr and Umar", "Al-Hasan and al-Husayn"],
+    superHard: ["Which pair of Companions shared a father with Umm Hani?", "Khalid and Amr", "Mus'ab and Abdullah", "Bilal and Ammar"],
+    extreme: ["Umm Hani's brothers among the Companions were?", "Usamah and Ayman", "Ubayd and Zayd", "Mu'adh and Mu'awwidh"]
+  },
+  "When did Umm Hani accept Islam?": {
+    answer: "On the day of the conquest",
+    harder: ["Siyar 2/312: aslamat yawm al-Fath. When?", "After Tabuk", "Before Badr", "At the Treaty of Hudaybiyah"],
+    expert: ["Her Islam came late. When did Umm Hani accept it?", "At the Night Journey", "In the year of Uhud", "After the Farewell Hajj"],
+    superHard: ["Ali's sister Fakhitah became Muslim on which day?", "On the day of Badr", "On the day of Uhud", "On the day of Khaybar"],
+    extreme: ["When did the daughter of Abu Talib enter Islam?", "In the first year of revelation", "With the emigrants to Abyssinia", "In the year of the Trench"]
+  },
+  "Umm Hani lived until after the year fifty.": {
+    answer: "True",
+    harder: "Siyar 2/313: Umm Hani lived until after the year fifty.",
+    expert: "Adh-Dhahabi says the daughter of Abu Talib lived beyond the year fifty.",
+    superHard: "Umm Hani was still alive after the year fifty.",
+    extreme: "Ali's sister Umm Hani lived on past the year fifty."
+  },
+  "Which of her narrators was Umm Hani's freed man?": {
+    answer: "Abu Salih Badham",
+    harder: ["Siyar 2/312 names her freed man who narrated. Who?", "Nafi", "Ikrimah", "Anas ibn Malik"],
+    expert: ["Which narrator from Umm Hani was her freed man?", "Urwah ibn az-Zubayr", "Abdur-Rahman ibn Abi Layla", "Ja'dah"],
+    superHard: ["The mawla of Umm Hani who reported from her was?", "Thawban", "Safinah", "Abu Rafi"],
+    extreme: ["Who among these was the freed man of the daughter of Abu Talib?", "Kurayb", "Salim", "Yasar"]
+  },
+  "How many hadith does Umm Hani's musnad reach?": {
+    answer: "Forty-six",
+    harder: ["Siyar 2/314: balagha musnaduha sittatan wa arba'in. How many?", "Twenty-six", "Seventy", "Ninety"],
+    expert: ["Umm Hani's musnad reaches how many hadith?", "Seven", "Four", "Two hundred"],
+    superHard: ["How many hadith are in the musnad of Fakhitah bint Abi Talib?", "Nine", "Thirty", "Four hundred"],
+    extreme: ["Adh-Dhahabi counts Umm Hani's hadith at?", "Ten", "Twenty", "Two thousand"]
+  },
+  "Who was Umm Hani's husband before the conquest?": {
+    answer: "Hubayrah al-Makhzumi",
+    harder: ["Siyar 2/312: Umm Hani was married to which Makhzumi?", "Abu Salamah", "Al-Arqam", "Ayyash ibn Abi Rabi'ah"],
+    expert: ["The father of Ja'dah, Umm Hani's son, was?", "Abu Sufyan", "Abu al-Bakhtari", "Suhayl ibn Amr"],
+    superHard: ["Ibn Ishaq quotes verses by Umm Hani's husband. Who?", "Hassan ibn Thabit", "Ka'b ibn Malik", "Abdullah ibn Rawahah"],
+    extreme: ["Who fled to Najran, leaving Umm Hani in Makkah?", "Abu Sufyan", "Al-Abbas", "Uthman ibn Talhah"]
+  },
+  "Where did Hubayrah flee on the day of the conquest?": {
+    answer: "Najran",
+    harder: ["Siyar 2/312: Hubayrah fled where at the conquest?", "Khaybar", "Yamamah", "Egypt"],
+    expert: ["Umm Hani's husband ran from Makkah to?", "Madinah", "Jeddah", "Abyssinia"],
+    superHard: ["Where did Hubayrah al-Makhzumi go when Makkah was opened?", "Ta'if", "Busra", "Iraq"],
+    extreme: ["Ja'dah's father left for which land at the conquest?", "Sham", "Bahrain", "Persia"]
+  },
+  "Which of these was a son of Umm Hani?": {
+    answer: "Ja'dah",
+    harder: ["Siyar 2/312: which son did Umm Hani bear Hubayrah?", "Usamah", "Ubayd", "Salim"],
+    expert: ["Name one of Umm Hani's sons.", "Mus'ab", "Ammar", "Anas"],
+    superHard: ["Who was a son of Fakhitah bint Abi Talib?", "Muhammad ibn Abi Bakr", "Awn ibn Ja'far", "Abdullah ibn Abbas"],
+    extreme: ["Which of these was Hubayrah's son by Umm Hani?", "Ikrimah", "Zayd", "Hassan"]
+  },
+  "Adh-Dhahabi says no one mentions that Hubayrah accepted Islam.": {
+    answer: "True",
+    harder: "Siyar 2/313: no one has mentioned that Hubayrah accepted Islam.",
+    expert: "Siyar 2/313 says no report has Hubayrah becoming Muslim.",
+    superHard: "Adh-Dhahabi knows of no one who says Umm Hani's husband became Muslim.",
+    extreme: "Hubayrah ibn Amr is not mentioned by anyone as having accepted Islam."
+  },
+  "When the Prophet ﷺ proposed to her, what did Umm Hani say?": {
+    answer: "I am old, with a family",
+    harder: ["Muslim 2527: Umm Hani answered the proposal how?", "I am too young", "I live far away", "I have no family"],
+    expert: ["What reason did the daughter of Abu Talib give him ﷺ?", "I must travel to Najran", "I am busy with trade", "I cannot leave Makkah"],
+    superHard: ["Abu Hurayrah: what did Umm Hani say when he ﷺ proposed?", "I need a year to think", "Ask my brother Ja'far", "I will answer tomorrow"],
+    extreme: ["Her reply to the Prophet's ﷺ proposal was?", "I fear the journey", "I have vowed to fast", "My house is too small"]
+  },
+  "Whom did he ﷺ then praise as the best women?": {
+    answer: "Those who ride camels",
+    harder: ["Muslim 2527: he ﷺ then said the best women are who?", "Those who stay in cities", "Those who sing", "Those who trade in markets"],
+    expert: ["The best women, he ﷺ told Umm Hani, are?", "Those who sail ships", "Those who weave cloth", "Those who own gold"],
+    superHard: ["After her answer, which women did he ﷺ praise?", "Those who know poetry", "Those who never ride", "Those who live by the sea"],
+    extreme: ["Which women did he ﷺ call best, in Abu Hurayrah's report?", "Those who live in palaces", "Those who wear silk", "Those who stay silent"]
+  },
+  "Who was screening the Prophet ﷺ as he bathed that day?": {
+    answer: "His daughter Fatimah",
+    harder: ["Bukhari 3171: who screened him ﷺ at the conquest?", "Umm Ayman", "Maymunah", "Asma bint Umays"],
+    expert: ["Umm Hani found him ﷺ bathing, screened by whom?", "Aishah", "Hafsah", "Zaynab"],
+    superHard: ["On the conquest day, who held a cloth around him ﷺ?", "Safiyyah", "Umm Kulthum", "Umm Salamah"],
+    extreme: ["Who screened the Prophet ﷺ while Umm Hani waited?", "Sawdah", "Ruqayyah", "Juwayriyah"]
+  },
+  "How did he ﷺ greet Umm Hani when she gave her name?": {
+    answer: "Welcome, O Umm Hani",
+    harder: ["Siyar 2/313: his ﷺ words when she named herself?", "Return to your house", "Who sent you?", "Sit with Fatimah"],
+    expert: ["Hearing her name, he ﷺ greeted Umm Hani with?", "Peace be on Ali", "Go and wait outside", "Come after the prayer"],
+    superHard: ["What did he ﷺ say when Umm Hani said who she was?", "Ask Ali about it", "Call me later", "Speak from the door"],
+    extreme: ["At the conquest, how was Ali's sister welcomed?", "You may leave now", "Send your son", "Return after noon"]
+  },
+  "The man Umm Hani protected was a son of whom?": {
+    answer: "Hubayrah",
+    harder: ["Bukhari 3171: the man she protected was a son of?", "Shaybah ibn Rabi'ah", "Al-Walid ibn al-Mughirah", "Umayyah ibn Khalaf"],
+    expert: ["Umm Hani gave her protection to the son of?", "Abu Jahl", "Utbah ibn Rabi'ah", "Shaybah ibn Rabi'ah"],
+    superHard: ["Whose son did Umm Hani shelter at the conquest?", "Abu Jahl", "Suhayl ibn Amr", "Al-As ibn Wa'il"],
+    extreme: ["The one Umm Hani protected was so-and-so, son of?", "Abu Talib", "Al-Abbas", "Hamzah"]
+  },
+  "What did he ﷺ say about the man she protected?": {
+    answer: "We protect whom you protected",
+    harder: ["Bukhari 3171: his ﷺ ruling on her protection?", "Let Ali judge it", "Take him to Madinah", "He must leave Makkah"],
+    expert: ["When Umm Hani asked about her guest, he ﷺ said?", "He must pay a fine", "Hand him to the army", "Hide him a week"],
+    superHard: ["What did he ﷺ tell Umm Hani about her protection?", "It ends at sunset", "Ask Abu Bakr first", "Only for one day"],
+    extreme: ["The reply Umm Hani received about the man was?", "Send him to Ta'if", "Bring him to the mosque", "Let him go to Sham"]
+  },
+  "Umm Hani said he ﷺ came to Makkah with four plaits of hair.": {
+    answer: "True",
+    harder: "Abu Dawud 4191: when he ﷺ came to Makkah, his hair was in four plaits.",
+    expert: "Umm Hani said the Prophet ﷺ had four plaits of hair when he came to Makkah.",
+    superHard: "Coming to Makkah, the Prophet ﷺ wore his hair in four plaits, Umm Hani said.",
+    extreme: "Ali's sister reported four plaits in his ﷺ hair when he came to Makkah."
+  },
+  "Why did Umm Hani ask the Prophet ﷺ for a deed?": {
+    answer: "She had grown old and weak",
+    harder: ["Ibn Majah 3810: why did Umm Hani ask for a deed?", "She wanted a new house", "She was going to Hajj", "She wanted to learn poetry"],
+    expert: ["Umm Hani said she needed an easy deed because?", "She was very busy", "She was travelling", "She had guests"],
+    superHard: ["What made Umm Hani ask for a deed she could do?", "She had a long journey", "She was moving to Madinah", "She had a new baby"],
+    extreme: ["Asking for a deed, Umm Hani described herself how?", "She had much free time", "She had grown rich", "She was learning to read"]
+  },
+  "How many times was Umm Hani to say each word of dhikr?": {
+    answer: "One hundred",
+    harder: ["Ibn Majah 3810: how many takbirs was Umm Hani told to say?", "Thirty-three", "Ten", "Seventy"],
+    expert: ["How often was Umm Hani to say al-Hamdu lillah?", "Seven", "Forty", "Three"],
+    superHard: ["How many times Subhan Allah, in his ﷺ advice to Umm Hani?", "Eleven", "Fifty", "Three"],
+    extreme: ["Each phrase of dhikr taught to Umm Hani was said how often?", "Twice", "Twenty", "One thousand"]
+  },
+  "This dhikr is better than one hundred horses saddled for Allah.": {
+    answer: "True",
+    harder: "Ibn Majah 3810: the dhikr is better than a hundred saddled horses for Allah's sake.",
+    expert: "He ﷺ told Umm Hani her dhikr beats one hundred horses saddled for Allah.",
+    superHard: "One hundred horses bridled for the sake of Allah are less than that dhikr.",
+    extreme: "Umm Hani was told the dhikr outweighs one hundred horses saddled for Allah."
+  },
+  "Freeing how many slaves is this dhikr better than?": {
+    answer: "One hundred slaves",
+    harder: ["Ibn Majah 3810: the dhikr beats freeing how many?", "Ten slaves", "Seven slaves", "Forty slaves"],
+    expert: ["Umm Hani's dhikr is better than setting free?", "One slave", "Two slaves", "Twelve slaves"],
+    superHard: ["How many freed slaves does her dhikr outweigh?", "Thirty slaves", "Five slaves", "Seventy slaves"],
+    extreme: ["Better than freeing how many, he ﷺ told Umm Hani?", "Eight slaves", "Three slaves", "Fifty slaves"]
   }
 };
