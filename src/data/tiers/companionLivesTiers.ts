@@ -40444,5 +40444,183 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Umm Hani's dhikr is better than setting free?", "One slave", "Two slaves", "Twelve slaves"],
     superHard: ["How many freed slaves does her dhikr outweigh?", "Thirty slaves", "Five slaves", "Seventy slaves"],
     extreme: ["Better than freeing how many, he ﷺ told Umm Hani?", "Eight slaves", "Three slaves", "Fifty slaves"]
+  },
+  // Batch 56: Umm al-Fadl, Umm Haram, Umm Atiyyah
+  // Umm al-Fadl. Her life: Siyar A'lam an-Nubala 2/314-315.
+  "What was the name of Umm al-Fadl?": {
+    answer: "Lubabah",
+    harder: ["Siyar 2/314: ismuha Lubabah. Her name?", "Sumayyah", "Khawlah", "Nusaybah"],
+    expert: ["The mother of Ibn Abbas was named?", "Ramlah", "Durrah", "Juwayriyah"],
+    superHard: ["Which name did the wife of al-Abbas carry?", "Hafsah", "Zaynab", "Sawdah"],
+    extreme: ["Maymunah's sister Umm al-Fadl was named?", "Halimah", "Thuwaybah", "Ruqayyah"]
+  },
+  "Umm al-Fadl was the wife of which uncle of the Prophet ﷺ?": {
+    answer: "Al-Abbas",
+    harder: ["Siyar 2/314: zawjat al-Abbas. Her husband was?", "Az-Zubayr", "Al-Muqawwim", "Abu Lahab"],
+    expert: ["Lubabah al-Hilaliyyah was married to which uncle?", "Hamzah", "Al-Harith", "Abu Talib"],
+    superHard: ["The husband of Maymunah's sister Lubabah was?", "Abu Lahab", "Az-Zubayr", "Al-Harith"],
+    extreme: ["Whose wife was the mother of Ibn Abbas?", "Al-Muqawwim", "Hamzah", "Abu Talib"]
+  },
+  "How many noble sons did Umm al-Fadl bear al-Abbas?": {
+    answer: "Six sons",
+    harder: ["Siyar 2/314: awladihi ar-rijal as-sittah. How many?", "Four sons", "Seven sons", "Twelve sons"],
+    expert: ["Umm al-Fadl was the mother of how many sons of al-Abbas?", "Two sons", "Five sons", "Nine sons"],
+    superHard: ["Lubabah bore al-Abbas how many noble sons?", "Three sons", "Eight sons", "Ten sons"],
+    extreme: ["How many sons, all noble, did the wife of al-Abbas bear?", "One son", "Four sons", "Eleven sons"]
+  },
+  "Which Mother of the Believers was Umm al-Fadl's sister?": {
+    answer: "Maymunah",
+    harder: ["Siyar 2/314: ukht Umm al-Mu'minin... which one?", "Aishah", "Umm Salamah", "Zaynab"],
+    expert: ["Lubabah bint al-Harith was the sister of which wife of the Prophet ﷺ?", "Safiyyah", "Hafsah", "Sawdah"],
+    superHard: ["The Mother of the Believers who was Ibn Abbas's aunt was?", "Juwayriyah", "Umm Habibah", "Aishah"],
+    extreme: ["Umm al-Fadl's sister among the Prophet's ﷺ wives was?", "Zaynab", "Safiyyah", "Umm Salamah"]
+  },
+  "Umm al-Fadl was the maternal aunt of which famous commander?": {
+    answer: "Khalid ibn al-Walid",
+    harder: ["Siyar 2/314: khalat Khalid... which Khalid?", "Khalid ibn Sa'id", "Khalid ibn Zayd", "Khalid ibn al-Bukayr"],
+    expert: ["Whose maternal aunt was Lubabah of Banu Hilal?", "Amr ibn al-As", "Usamah ibn Zayd", "Mu'adh ibn Jabal"],
+    superHard: ["The wife of al-Abbas was aunt, through his mother, of?", "Sa'd ibn Abi Waqqas", "Abu Ubaydah", "Shurahbil ibn Hasanah"],
+    extreme: ["Which sword of Islam had Umm al-Fadl as his mother's sister?", "Az-Zubayr ibn al-Awwam", "Al-Qa'qa ibn Amr", "Al-Muthanna ibn Harithah"]
+  },
+  "Umm al-Fadl and Asma bint Umays were sisters through their mother.": {
+    answer: "True",
+    harder: "Siyar 2/314: Umm al-Fadl was the sister of Asma bint Umays through her mother.",
+    expert: "Lubabah bint al-Harith and Asma bint Umays shared the same mother.",
+    superHard: "The wife of al-Abbas and the wife of Ja'far were half-sisters through their mother.",
+    extreme: "Adh-Dhahabi says Umm al-Fadl was Asma bint Umays's sister by her mother."
+  },
+  "Was Umm al-Fadl early or late in Islam, says adh-Dhahabi?": {
+    answer: "Early in Islam",
+    harder: ["Siyar 2/315: qadimat al-Islam. How early?", "At the Farewell Hajj", "After the Trench", "After Khaybar"],
+    expert: ["Lubabah bint al-Harith entered Islam when?", "After Hunayn", "In the year of delegations", "After the Prophet ﷺ died"],
+    superHard: ["Adh-Dhahabi describes the Islam of Ibn Abbas's mother how?", "Late in Islam", "After the Treaty of Hudaybiyah", "At Ta'if"],
+    extreme: ["Umm al-Fadl's Islam, says Siyar, was?", "Only at the conquest", "After Mu'tah", "After Badr"]
+  },
+  "When did al-Abbas move with Umm al-Fadl to Madinah?": {
+    answer: "After the conquest",
+    harder: ["Siyar 2/315: tahawwala biha al-Abbas... when?", "Before Uhud", "With the first emigrants", "After Khaybar"],
+    expert: ["Lubabah came to live in Madinah at what time?", "Before Badr", "In the year of the Trench", "After Uthman's caliphate"],
+    superHard: ["When did Umm al-Fadl's family settle in Madinah?", "At the Hijrah", "After the Farewell Hajj", "After Hunayn"],
+    extreme: ["Al-Abbas took the mother of Ibn Abbas to Madinah when?", "After Uhud", "Before the Hijrah", "After Tabuk"]
+  },
+  "Which two of her sons narrated hadith from Umm al-Fadl?": {
+    answer: "Abdullah and Tammam",
+    harder: ["Siyar 2/315: waladaha... which two sons?", "Ali and Ja'far", "Khalid and Amr", "Usamah and Ayman"],
+    expert: ["Umm al-Fadl's narrators included which of her sons?", "Mus'ab and Abdullah", "Sa'd and Sa'id", "Talhah and az-Zubayr"],
+    superHard: ["Which sons of al-Abbas reported from their mother?", "Ja'dah and Hani", "Mu'adh and Mu'awwidh", "Hasan and Husayn"],
+    extreme: ["Lubabah's sons who narrated from her were?", "Ubayd and Zayd", "Bilal and Ammar", "Hamzah and al-Abbas"]
+  },
+  "Anas ibn Malik also narrated from Umm al-Fadl.": {
+    answer: "True",
+    harder: "Siyar 2/315: Anas ibn Malik is among those who narrated from Umm al-Fadl.",
+    expert: "Besides her sons, Anas ibn Malik reported hadith from Umm al-Fadl.",
+    superHard: "Anas ibn Malik and Abdullah ibn al-Harith narrated from the wife of al-Abbas.",
+    extreme: "Lubabah bint al-Harith had Anas ibn Malik among her narrators."
+  },
+  "How many hadith does Umm al-Fadl have in the Musnad of Baqi?": {
+    answer: "Thirty hadith",
+    harder: ["Siyar 2/315: thalathun hadithan bil-mukarrar. How many?", "Fifteen hadith", "Seventy hadith", "Two hundred hadith"],
+    expert: ["Baqi ibn Makhlad's Musnad holds how many hadith of Umm al-Fadl?", "Two hadith", "Nine hadith", "Ninety hadith"],
+    superHard: ["Counting repeats, Umm al-Fadl's hadith in Musnad Baqi number?", "Eleven hadith", "Twenty hadith", "A hundred hadith"],
+    extreme: ["How many reports of Lubabah are in the Musnad of Baqi?", "One hadith", "Forty hadith", "Five hundred hadith"]
+  },
+  "On how many of her hadith do al-Bukhari and Muslim agree?": {
+    answer: "A single hadith",
+    harder: ["Siyar 2/315: ittafaqa lahu... on how many?", "Two hadith", "Five hadith", "Twenty hadith"],
+    expert: ["How many hadith of Umm al-Fadl are in both Sahihs?", "Nine hadith", "Eleven hadith", "Fifty hadith"],
+    superHard: ["Both Sahihs share how many of Lubabah's hadith?", "Fifteen hadith", "Forty hadith", "Seventy hadith"],
+    extreme: ["Al-Bukhari and Muslim together have how many of her hadith?", "Twenty hadith", "Ninety hadith", "Two hundred hadith"]
+  },
+  "Adh-Dhahabi reckons Umm al-Fadl died in the caliphate of Uthman.": {
+    answer: "True",
+    harder: "Siyar 2/315: adh-Dhahabi reckons she died in the caliphate of Uthman.",
+    expert: "Adh-Dhahabi's guess is that Lubabah died while Uthman was caliph.",
+    superHard: "Umm al-Fadl's death, by adh-Dhahabi's reckoning, fell in Uthman's caliphate.",
+    extreme: "Adh-Dhahabi places the death of Ibn Abbas's mother in Uthman's time."
+  },
+  // Umm Haram and Umm Atiyyah. Their lives: Siyar A'lam an-Nubala 2/316-318.
+  "Which clan of the Ansar was Umm Haram from?": {
+    answer: "Banu an-Najjar",
+    harder: ["Siyar 2/316: an-Najjariyyah. Her clan?", "Banu Sa'idah", "Banu Harithah", "Banu Ubayd"],
+    expert: ["Umm Sulaym's sister came from which Ansari clan?", "Banu Zurayq", "Banu Bayadah", "Banu Wa'il"],
+    superHard: ["Umm Haram bint Milhan belonged to?", "Banu Amr ibn Awf", "Banu Qurayzah", "Banu Hilal"],
+    extreme: ["The aunt of Anas was of which clan of Madinah?", "Banu Sulaym", "Banu Khath'am", "Banu Ghifar"]
+  },
+  "Who was the sister of Umm Haram?": {
+    answer: "Umm Sulaym",
+    harder: ["Siyar 2/316: ukht Umm Sulaym. Her sister?", "Umm Atiyyah", "Umm al-Fadl", "Umm Kulthum"],
+    expert: ["Umm Haram bint Milhan's sister was?", "Umm Habibah", "Umm Ruman", "Umm Shurayk"],
+    superHard: ["The wife of Ubadah had which famous sister?", "Umm Waraqah", "Umm Ma'bad", "Umm al-Ala"],
+    extreme: ["Anas's mother, Umm Haram's sister, was?", "Umm Khalid", "Umm Hani", "Umm Ayman"]
+  },
+  "Umm Haram was the maternal aunt of which Companion?": {
+    answer: "Anas ibn Malik",
+    harder: ["Siyar 2/316: khalat... which Companion?", "Abu Sa'id al-Khudri", "Zayd ibn Thabit", "Al-Bara ibn Azib"],
+    expert: ["Whose aunt was Umm Sulaym's sister?", "Abu Hurayrah", "Salman al-Farisi", "Bilal ibn Rabah"],
+    superHard: ["Umm Haram was aunt, on his mother's side, to?", "Mu'adh ibn Jabal", "Ubayy ibn Ka'b", "Abu Ayyub al-Ansari"],
+    extreme: ["The servant of the Prophet ﷺ whose aunt was Umm Haram?", "Abdullah ibn Mas'ud", "Rabi'ah ibn Ka'b", "Uqbah ibn Amir"]
+  },
+  "In which collection is Umm Haram's hadith NOT found?": {
+    answer: "Jami at-Tirmidhi",
+    harder: ["Siyar 2/316: siwa Jami Abi Isa. Which book lacks it?", "Sunan an-Nasa'i", "Sunan Ibn Majah", "Sahih al-Bukhari"],
+    expert: ["Umm Haram's hadith is in every collection but?", "Sahih Muslim", "Sunan Abi Dawud", "Sunan an-Nasa'i"],
+    superHard: ["Which of the six books has no hadith of Umm Haram?", "Sunan Ibn Majah", "Sahih al-Bukhari", "Sahih Muslim"],
+    extreme: ["Adh-Dhahabi names one book without her hadith. Which?", "Sunan Abi Dawud", "Sunan an-Nasa'i", "Sunan Ibn Majah"]
+  },
+  "He ﷺ once led Anas, his mother and Umm Haram in prayer outside a prayer time.": {
+    answer: "True",
+    harder: "Siyar 2/316: he ﷺ led Anas, his mother and Umm Haram in prayer outside a prayer time.",
+    expert: "Anas said only he, his mother and his aunt Umm Haram were home when he ﷺ led them in prayer.",
+    superHard: "The Prophet ﷺ prayed with Anas's family at a time that was not a prayer time.",
+    extreme: "Umm Haram once prayed behind the Prophet ﷺ in her family's home, outside a set prayer time."
+  },
+  "Which sea expedition was Umm Haram's, says adh-Dhahabi?": {
+    answer: "The expedition to Cyprus",
+    harder: ["Siyar 2/317: ghazwat Qubrus. Which?", "The expedition to Malta", "The expedition to Sardinia", "The expedition to Arwad"],
+    expert: ["Umm Haram sailed with Ubadah on which expedition?", "The expedition to Sicily", "The expedition to Crete", "The expedition to Rhodes"],
+    superHard: ["In Uthman's caliphate, Umm Haram joined which sea expedition?", "The expedition to Malta", "The expedition to Rhodes", "The expedition to Sicily"],
+    extreme: ["The sea journey of the aunt of Anas was to?", "The expedition to Sardinia", "The expedition to Crete", "The expedition to Arwad"]
+  },
+  "What was the name of Umm Atiyyah al-Ansariyyah?": {
+    answer: "Nusaybah",
+    harder: ["Siyar 2/318: ismuha Nusaybah. Her name?", "Sumayyah", "Khawlah", "Ramlah"],
+    expert: ["The woman who washed Zaynab was named?", "Halimah", "Juwayriyah", "Durrah"],
+    superHard: ["Which name did Umm Atiyyah carry?", "Rumaysa", "Lubabah", "Fakhitah"],
+    extreme: ["Umm Atiyyah, teacher of Ibn Sirin, was named?", "Barakah", "Sawdah", "Hafsah"]
+  },
+  "Among which group of Companions does adh-Dhahabi count Umm Atiyyah?": {
+    answer: "The jurists",
+    harder: ["Siyar 2/318: min fuqaha as-sahabah. Which group?", "The reciters", "The guards", "The archers"],
+    expert: ["Umm Atiyyah was among which Companions?", "The storytellers", "The builders", "The sailors"],
+    superHard: ["Adh-Dhahabi counts Nusaybah bint al-Harith among?", "The poets", "The healers", "The guards"],
+    extreme: ["Which kind of scholar of the Companions was Umm Atiyyah?", "The scribes", "The genealogists", "The storytellers"]
+  },
+  "Which daughter of the Prophet ﷺ did Umm Atiyyah wash?": {
+    answer: "Zaynab",
+    harder: ["Siyar 2/318: ghassalat bint an-Nabi ﷺ. Which daughter?", "Ruqayyah", "Umm Kulthum", "Fatimah"],
+    expert: ["Nusaybah washed which daughter of the Prophet ﷺ?", "Fatimah", "Ruqayyah", "Umm Kulthum"],
+    superHard: ["Umm Atiyyah washed the body of which daughter, Abu al-As's wife?", "Umm Kulthum", "Fatimah", "Ruqayyah"],
+    extreme: ["Which of his ﷺ daughters did Nusaybah bint al-Harith wash?", "Ruqayyah", "Fatimah", "Umm Kulthum"]
+  },
+  "Which brother and sister narrated from Umm Atiyyah?": {
+    answer: "Muhammad and Hafsah ibn Sirin",
+    harder: ["Siyar 2/318: Ibn Sirin and his sister. Who?", "Ali and Umm Hani", "Ali and Ja'far", "Khalid and Amr"],
+    expert: ["Umm Atiyyah taught which pair from one family?", "Mus'ab and Abdullah", "Sa'd and Sa'id", "Talhah and az-Zubayr"],
+    superHard: ["Which two of her narrators were brother and sister?", "Bilal and Ammar", "Mu'adh and Mu'awwidh", "Usamah and Ayman"],
+    extreme: ["Who are the siblings among Nusaybah's narrators?", "Ubayd and Zayd", "Ja'dah and Hani", "Abdullah and Tammam"]
+  },
+  "Until about which year did Umm Atiyyah live?": {
+    answer: "The year seventy",
+    harder: ["Siyar 2/318: ila hudud sanat sab'in. Which year?", "The year twenty", "The year forty", "The year ninety"],
+    expert: ["Nusaybah bint al-Harith lived until about?", "The year five", "The year fifty", "The year eighty"],
+    superHard: ["About which year did Umm Atiyyah die, says Siyar?", "The year fifteen", "The year thirty", "The year one hundred"],
+    extreme: ["Ibn Sirin's teacher Umm Atiyyah lived to around?", "The year two", "The year sixty", "The year ninety"]
+  },
+  "Umm Atiyyah's hadith is reported in all six books.": {
+    answer: "True",
+    harder: "Siyar 2/318: Umm Atiyyah's hadith is in the six books.",
+    expert: "Every one of the six books reports hadith from Umm Atiyyah.",
+    superHard: "The hadith of Nusaybah bint al-Harith is found in all six collections.",
+    extreme: "Adh-Dhahabi says the six books carry the hadith of Umm Atiyyah."
   }
 };
