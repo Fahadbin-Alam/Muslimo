@@ -37838,5 +37838,372 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Even after going to al-Baqi', the man caught the first rak'ah.",
     superHard: "The first rak'ah of Zuhr was still going on his return.",
     extreme: "He ﷺ was still in the first rak'ah when the man came back."
+  },
+  // Batch 49: Sahih hadith from the Sunan and Muslim (Ibn Umar, Ibn Abbas, Usamah, Abu Hurairah).
+  // Ibn Umar: more from Tirmidhi 3825 and 3918, Muslim 1749c, Abu Dawud 4064, Nasa'i 1266 and Ibn Majah 162.
+  "What did Ibn Umar see in his hand in the dream?": {
+    answer: "A piece of silk",
+    harder: ["Tirmidhi 3825: ka-anna fi yadi qit'ata istabraq: what was it?", "A piece of wool", "A piece of leather", "A piece of linen"],
+    expert: ["The thing that flew Ibn Umar about in his dream was?", "A green bird", "A cloud", "A white horse"],
+    superHard: ["Ibn Umar's dream: what did he hold that carried him?", "A palm leaf", "A carpet", "A feather"],
+    extreme: ["Hafsah passed on a dream of her brother holding what?", "A lamp", "A sword", "A scroll"]
+  },
+  "Where would the silk carry Ibn Umar?": {
+    answer: "Any place in Paradise he pointed to",
+    harder: ["Tirmidhi 3825: la ushiru ila makanin min al-jannah illa tarat bi: where?", "Only to the gates of Paradise", "Up to the sky and back", "Down to the earth"],
+    expert: ["In Ibn Umar's dream the silk flew him to?", "His father's house", "A river of milk only", "The masjid of Madinah"],
+    superHard: ["Whenever Ibn Umar pointed in the dream, the silk?", "Stayed still", "Fell from his hand", "Turned to dust"],
+    extreme: ["Ibn Umar's silk dream: the places it took him were in?", "The desert", "A city of Sham", "The sea"]
+  },
+  "Whom did Ibn Umar tell the silk dream to?": {
+    answer: "Hafsah",
+    harder: ["Tirmidhi 3825: faqasastuha ala... who heard the dream first?", "Zaynab", "Umm Salamah", "Sawdah"],
+    expert: ["Ibn Umar's dream reached the Prophet ﷺ through?", "Abu Bakr", "Bilal", "Anas"],
+    superHard: ["The sister who told the Prophet ﷺ of Ibn Umar's dream?", "Safiyyah", "Maymunah", "Juwayriyah"],
+    extreme: ["Who carried the silk dream from Ibn Umar onward?", "Umm Ayman", "Asma", "Fatimah"]
+  },
+  "What did he ﷺ say about Abdullah after the silk dream?": {
+    answer: "He is a righteous man",
+    harder: ["Tirmidhi 3825: inna akhaki rajulun salih: meaning?", "He is a brave man", "He is a rich man", "He is a wise poet"],
+    expert: ["The Prophet's ﷺ verdict on Ibn Umar from the silk dream?", "He must fast more", "He will be a judge", "He will lead an army"],
+    superHard: ["Told the silk dream, he ﷺ described Abdullah as?", "A great trader", "A fast rider", "A strong wrestler"],
+    extreme: ["What Hafsah heard about her brother after the dream?", "He should marry soon", "He should move to Makkah", "He talks too much"]
+  },
+  "Ibn Umar told the silk dream to the Prophet ﷺ himself first.": {
+    answer: "False",
+    harder: "Tirmidhi 3825: faqasastuha ala Hafsah: Ibn Umar told him ﷺ directly?",
+    expert: "Ibn Umar went straight to him ﷺ with the silk dream.",
+    superHard: "No one stood between Ibn Umar and him ﷺ in telling the dream.",
+    extreme: "Hafsah heard the silk dream only after the Prophet ﷺ did."
+  },
+  "Where did the expedition Ibn Umar joined go?": {
+    answer: "Najd",
+    harder: ["Muslim 1749c: ba'atha sariyyatan qibala Najd: where?", "Tabuk", "Khaybar", "Ta'if"],
+    expert: ["The sariyyah Ibn Umar rode with headed toward?", "Sham", "Iraq", "Oman"],
+    superHard: ["Twelve camels each came from an expedition to?", "Hunayn", "Mu'tah", "Badr"],
+    extreme: ["Ibn Umar was a soldier in the troops sent to?", "Dumat al-Jandal", "Yamamah", "Hadramawt"]
+  },
+  "What did the Najd troops bring back?": {
+    answer: "Camels and goats",
+    harder: ["Muslim 1749c: fa-ghanimna ibilan wa ghanaman: what?", "Cows and horses", "Mules and donkeys", "Sheep and chickens"],
+    expert: ["The spoils Ibn Umar named from the Najd expedition?", "Swords and shields", "Silk and spices", "Tents and saddles"],
+    superHard: ["From Najd, the troops came back with?", "Dates and barley", "Silver cups", "Rugs and robes"],
+    extreme: ["Which animals did Ibn Umar list in the Najd spoils?", "Horses and mules", "Lions and wolves", "Deer and gazelles"]
+  },
+  "How many camels was each share on the Najd expedition?": {
+    answer: "Twelve",
+    harder: ["Muslim 1749c: fa-balaghat sihamuna ithnay ashara ba'iran: how many?", "Seven", "Twenty", "Thirty"],
+    expert: ["Ibn Umar's share of camels from Najd came to?", "Three", "Nine", "Fifty"],
+    superHard: ["Each man's camel share from Najd, before the extra one?", "Six", "Ten", "Sixteen"],
+    extreme: ["The Najd share per man, in camels, was?", "Four", "Eight", "Twenty-five"]
+  },
+  "What did he ﷺ add for each man back from Najd?": {
+    answer: "One more camel",
+    harder: ["Muslim 1749c: wa naffalana ba'iran ba'iran: what?", "One more goat", "One more shield", "One more cloak"],
+    expert: ["The extra the Najd troops each received?", "A bag of dates", "A silver coin", "A new saddle"],
+    superHard: ["After twelve camels each, the Najd troops got?", "A spear each", "A tent each", "A horse each"],
+    extreme: ["On top of their share, each of the Najd troops got?", "A garden", "A turban", "A water skin"]
+  },
+  "Ibn Umar stayed in Madinah while the Najd troops went out.": {
+    answer: "False",
+    harder: "Muslim 1749c: wa kuntu fihim: Ibn Umar was not among them?",
+    expert: "Ibn Umar missed the expedition to Najd.",
+    superHard: "Ibn Umar heard of the Najd spoils only from others.",
+    extreme: "Ibn Umar was too busy to ride out toward Najd."
+  },
+  "Which dye was dearest to the Prophet ﷺ, Ibn Umar said?": {
+    answer: "Yellow",
+    harder: ["Abu Dawud 4064: lam yakun shay'un ahabba ilayhi minha: which dye?", "Grey", "Navy", "Pink"],
+    expert: ["The colour that filled Ibn Umar's clothes from his dye?", "Violet", "Brown", "Blue"],
+    superHard: ["Ibn Umar dyed with it because he ﷺ loved it most: which colour?", "Green", "White", "Purple"],
+    extreme: ["Ibn Umar's dye, dearest to the Prophet ﷺ, was?", "Indigo", "Turquoise", "Silver"]
+  },
+  "What happened to Ibn Umar's clothes from his dye?": {
+    answer: "They filled with yellow",
+    harder: ["Abu Dawud 4064: hatta tamtali'a thiyabuhu: what does it mean?", "They shrank", "They faded to grey", "They grew stiff"],
+    expert: ["Ibn Umar dyed so much that his clothes?", "Smelled of musk", "Were given away", "Turned green"],
+    superHard: ["Zayd ibn Aslam noticed Ibn Umar's clothes were?", "Torn at the hem", "Always new", "Pure black"],
+    extreme: ["The sign of Ibn Umar's yellow dye on his garments?", "Holes in them", "Red spots", "Nothing at all"]
+  },
+  "Why did Ibn Umar dye with yellow?": {
+    answer: "He saw the Prophet ﷺ do it",
+    harder: ["Abu Dawud 4064: inni ra'aytu rasulallah... his reason?", "His friends asked him", "It was the fashion in Kufa", "It hid his age"],
+    expert: ["Ibn Umar's answer when asked about his yellow dye?", "A merchant gave it free", "His mother liked it", "Umar told him to"],
+    superHard: ["What made Ibn Umar keep the yellow colour?", "It was rare", "It was cooling", "It shone at night"],
+    extreme: ["Asked why yellow, Ibn Umar pointed to?", "His tribe's custom", "A dream he saw", "Advice from Hafsah"]
+  },
+  "Who told how Ibn Umar dyed his beard?": {
+    answer: "Zayd ibn Aslam",
+    harder: ["Abu Dawud 4064 opens: haddathana... an who about Ibn Umar's dye?", "Ikrimah", "Urwah ibn az-Zubayr", "Sa'id ibn al-Musayyib"],
+    expert: ["The student who saw Ibn Umar's yellow beard and told it?", "Ata ibn Abi Rabah", "Tawus", "Qatadah"],
+    superHard: ["Abu Dawud 4064 on the yellow dye is told by?", "Ash-Sha'bi", "Al-Hasan al-Basri", "Ibn Sirin"],
+    extreme: ["Ibn Umar's yellow dye reaches us from?", "Alqamah", "Masruq", "Abu Wa'il"]
+  },
+  "He ﷺ dyed even his turban with yellow, Ibn Umar said.": {
+    answer: "True",
+    harder: "Abu Dawud 4064: hatta imamatahu: even his ﷺ turban was dyed?",
+    expert: "Ibn Umar said the yellow reached all his ﷺ clothes, turban too.",
+    superHard: "His ﷺ turban was not left out of the yellow dye, said Ibn Umar.",
+    extreme: "By Ibn Umar's report, yellow was on his ﷺ clothes and turban."
+  },
+  "What did Ali ibn Abd ar-Rahman do, praying beside Ibn Umar?": {
+    answer: "Turned over the pebbles",
+    harder: ["Nasa'i 1266: fa-qallabtu al-hasa: what did he do?", "Drew in the sand", "Counted on his fingers", "Swayed side to side"],
+    expert: ["The small act in prayer Ibn Umar stopped beside him?", "Cracking his fingers", "Fixing his cloak", "Tying his sandal"],
+    superHard: ["What did Ibn Umar see the man beside him doing in prayer?", "Moving his turban", "Holding his beard", "Scratching the wall"],
+    extreme: ["Ali ibn Abd ar-Rahman's fault beside Ibn Umar?", "Looking at the sky", "Yawning loudly", "Clapping"]
+  },
+  "Where does turning the pebbles in prayer come from, Ibn Umar said?": {
+    answer: "Shaytan",
+    harder: ["Nasa'i 1266: fa-inna taqlib al-hasa min ash-shaytan: from?", "Bad manners", "Childhood play", "The Bedouins"],
+    expert: ["Ibn Umar named the source of pebble-turning as?", "Tiredness", "Nerves", "The cold"],
+    superHard: ["The one behind turning the pebbles, Ibn Umar said?", "The jinn of the valley", "Idle friends", "Hunger"],
+    extreme: ["Ibn Umar said playing with the pebbles in prayer is from?", "Weak eyes", "Long sermons", "The wind"]
+  },
+  "What did Ibn Umar tell Ali to do instead of the pebbles?": {
+    answer: "What he saw the Prophet ﷺ do",
+    harder: ["Nasa'i 1266: wa-f'al kama ra'aytu rasulallah... meaning?", "What the imam says", "What feels easy", "What his father did"],
+    expert: ["Ibn Umar's fix for the man turning pebbles?", "Pray with eyes on the sky", "Move to the back", "Pray more quickly"],
+    superHard: ["Instead of the pebbles, Ibn Umar pointed Ali to?", "A teacher in Kufa", "A book of sayings", "The Bedouins' way"],
+    extreme: ["The model Ibn Umar gave the man beside him?", "His own habit", "The people of Iraq", "The old men"]
+  },
+  "Where did Ibn Umar rest his hands as he showed the sitting?": {
+    answer: "On his thighs",
+    harder: ["Nasa'i 1266: wada'a yadahu al-yumna ala fakhidhihi: where?", "On the ground", "Over his chest", "On his cheeks"],
+    expert: ["Showing the sitting, Ibn Umar put each hand on?", "His waist", "His shoulders", "His feet"],
+    superHard: ["The place of the hands in Ibn Umar's lesson to Ali?", "Folded behind", "Raised up", "Under his robe"],
+    extreme: ["Right hand on the right, left on the left: on what?", "Ears", "Elbows", "Feet"]
+  },
+  "What did Ibn Umar point with in the sitting?": {
+    answer: "His forefinger",
+    harder: ["Nasa'i 1266: wa ashara bi-isba'ihi as-sabbabah: with?", "His middle finger", "His ring finger", "His palm"],
+    expert: ["In the sitting Ibn Umar showed, he pointed using?", "His elbow", "His chin", "His toe"],
+    superHard: ["Ibn Umar's pointing in the sitting was with?", "Two fingers", "His fist", "A stick"],
+    extreme: ["Which finger did Ibn Umar raise as he showed the sitting?", "Both thumbs", "The smallest", "None"]
+  },
+  "Ibn Umar told Ali to leave the pebbles alone in prayer.": {
+    answer: "True",
+    harder: "Nasa'i 1266: la tuqallib al-hasa: Ibn Umar forbade turning them?",
+    expert: "Ibn Umar told the man beside him to stop turning the pebbles.",
+    superHard: "The man praying by Ibn Umar was told not to play with the pebbles.",
+    extreme: "Ibn Umar did not let pebble-turning pass in prayer."
+  },
+  "Who came to Ibn Umar wanting to leave Madinah?": {
+    answer: "A freed slave woman of his",
+    harder: ["Tirmidhi 3918: anna mawlatan lahu atathu: who?", "His wife", "His daughter", "His neighbour's son"],
+    expert: ["The one who told Ibn Umar times were hard?", "A merchant from Sham", "His brother", "A traveller from Egypt"],
+    superHard: ["Who wanted Iraq and was told of Madinah's reward?", "A poet", "A soldier", "A Bedouin boy"],
+    extreme: ["Ibn Umar's visitor wishing to leave was?", "His uncle", "A judge", "A scholar of Kufa"]
+  },
+  "Why did Ibn Umar's freed woman want to leave Madinah?": {
+    answer: "Times had become hard on her",
+    harder: ["Tirmidhi 3918: ishtadda alayya az-zaman: her reason?", "She was ill", "She had a dream", "Her house fell"],
+    expert: ["What made Ibn Umar's freed woman wish for Iraq?", "A letter from Iraq", "A wedding there", "A new job"],
+    superHard: ["The woman's reason for leaving Madinah, per Ibn Umar?", "Too many guests", "Noise of the market", "Cold winters"],
+    extreme: ["Her complaint to Ibn Umar was?", "Her neighbours", "Her old age", "Her weak eyes"]
+  },
+  "Where did Ibn Umar's freed woman want to go?": {
+    answer: "Iraq",
+    harder: ["Tirmidhi 3918: wa uridu an akhruja ila al-Iraq: where?", "Sham", "Makkah", "Ta'if"],
+    expert: ["The land Ibn Umar's freed woman wished to move to?", "Persia", "Oman", "Bahrain"],
+    superHard: ["Leaving Madinah's hardship, she aimed for?", "Yamamah", "Khaybar", "Najd"],
+    extreme: ["Ibn Umar suggested Sham, but she had named?", "Egypt", "Yemen", "Hijaz"]
+  },
+  "What did Ibn Umar call Sham?": {
+    answer: "The land of the resurrection",
+    harder: ["Tirmidhi 3918: ard al-mansharah: Ibn Umar's name for Sham?", "The land of the olive", "The land of kings", "The land of snow"],
+    expert: ["Ibn Umar's words on Sham to his freed woman?", "The land of trade", "The land of the Romans", "The land of wheat"],
+    superHard: ["Why not Sham? Ibn Umar called it?", "The land of prophets' graves", "The land of rest", "The land of rivers only"],
+    extreme: ["What Ibn Umar said Sham is, in Tirmidhi 3918?", "The land of riches", "The land of the brave", "The land of the sea"]
+  },
+  "What did he ﷺ promise those who bear Madinah's hardship?": {
+    answer: "To witness or intercede for them",
+    harder: ["Tirmidhi 3918: kuntu lahu shahidan aw shafi'an: meaning?", "To feed them each day", "To give them land", "To pray at their door"],
+    expert: ["Patience with Madinah's hardship earns, he ﷺ said?", "A palm garden", "A long life", "Fame among men"],
+    superHard: ["Whoever bears Madinah's difficulty, he ﷺ will?", "Pay his debts", "Visit his house", "Write his name"],
+    extreme: ["On the Day of Judgement, those patient in Madinah get?", "A seat of gold", "A crown", "A horse"]
+  },
+  "He ﷺ promised to speak for those patient with Madinah's hardship.": {
+    answer: "True",
+    harder: "Tirmidhi 3918: shafi'an yawm al-qiyamah: for those patient in Madinah?",
+    expert: "Bearing Madinah's hardship brings his ﷺ witness or intercession.",
+    superHard: "Ibn Umar quoted a promise of intercession for Madinah's patient ones.",
+    extreme: "Patience in Madinah has a promise from him ﷺ for Judgement Day."
+  },
+  "What did Ibn Umar warn people against?": {
+    answer: "Reviling the Companions",
+    harder: ["Ibn Majah 162: la tasubbu ashaba Muhammad: meaning?", "Praising the Companions", "Visiting the Companions", "Copying the Companions"],
+    expert: ["Ibn Umar's repeated warning, told by Nusayr?", "Speaking at night", "Selling on Fridays", "Wearing red"],
+    superHard: ["What did Ibn Umar used to say must never be done?", "Ask the Companions questions", "Write their names", "Sit with them"],
+    extreme: ["The sin Ibn Umar warned of about the Prophet's ﷺ Companions?", "Following them", "Learning from them", "Loving them"]
+  },
+  "A Companion's brief stay with him ﷺ beats what, Ibn Umar said?": {
+    answer: "A lifetime of your good deeds",
+    harder: ["Ibn Majah 162: khayrun min amali ahadikum umurah: better than?", "A night of your prayers", "One day of your fasting", "A month of your charity"],
+    expert: ["Ibn Umar weighed a Companion's short time with him ﷺ against?", "A mountain of silver", "A hundred camels", "A palace"],
+    superHard: ["What does a brief stay with the Prophet ﷺ outweigh, per Ibn Umar?", "A trip to Sham", "A big library", "A year of trade"],
+    extreme: ["Ibn Majah 162: a short time with him ﷺ is better than?", "All the gold of Persia", "A good harvest", "A strong army"]
+  },
+  "Who heard Ibn Umar say not to revile the Companions?": {
+    answer: "Nusayr ibn Dhu'luq",
+    harder: ["Ibn Majah 162 is told from Ibn Umar by?", "Ikrimah", "Ata", "Tawus"],
+    expert: ["The student behind Ibn Umar's words on reviling?", "Al-A'mash", "Abu Ishaq", "Ibn Sirin"],
+    superHard: ["Ibn Umar used to say it, and the one who told it is?", "Al-Hasan al-Basri", "Masruq", "Alqamah"],
+    extreme: ["Who passed on Ibn Umar's warning about the Companions?", "Ash-Sha'bi", "Qatadah", "Az-Zuhri"]
+  },
+  "Ibn Umar said only long years with him ﷺ gave the Companions merit.": {
+    answer: "False",
+    harder: "Ibn Majah 162: maqamu ahadihim sa'atan: only long years count?",
+    expert: "By Ibn Umar's words, a brief stay with him ﷺ counts for little.",
+    superHard: "Ibn Umar held that short company with him ﷺ was not much.",
+    extreme: "Ibn Umar valued only the oldest Companions, not the brief ones."
+  },
+  // Ibn Abbas, Usamah and Abu Hurairah: Nasa'i 1114, Muslim 3024a, Tirmidhi 3769 and 3839.
+  "How was Abdullah ibn al-Harith's hair as he prayed?": {
+    answer: "Bound behind him",
+    harder: ["Nasa'i 1114: yusalli wa ra'suhu ma'qus min wara'ih: meaning?", "Loose on his shoulders", "Shaved off", "Tucked in a cap"],
+    expert: ["What Ibn Abbas saw on the head of the man praying?", "A crown of flowers", "Mud from the road", "A bandage"],
+    superHard: ["Abdullah ibn al-Harith prayed with his hair?", "Dyed red", "Oiled and combed down", "Hanging in his eyes"],
+    extreme: ["The thing Ibn Abbas undid for the praying man was?", "His sandal strap", "His belt", "His sleeve"]
+  },
+  "What did Ibn Abbas do about the bound hair?": {
+    answer: "He undid it",
+    harder: ["Nasa'i 1114: fa-qama fa-ja'ala yahulluhu: what did he do?", "He cut it", "He covered it", "He pointed and left"],
+    expert: ["Seeing the tied hair, Ibn Abbas?", "Wrote to him later", "Prayed for him", "Waited to scold him"],
+    superHard: ["Ibn Abbas's response to the bound hair in prayer?", "He laughed", "He told his father", "He sent a boy"],
+    extreme: ["The hair tied behind the man was, by Ibn Abbas?", "Left as it was", "Shown to the people", "Tied tighter"]
+  },
+  "What did Abdullah ask Ibn Abbas after the prayer?": {
+    answer: "What he was doing to his head",
+    harder: ["Nasa'i 1114: ma laka wa ra'si: his question?", "Whether he prayed well", "Why the imam was late", "Where Ibn Abbas lived"],
+    expert: ["Turning after the prayer, Abdullah asked Ibn Abbas about?", "His cloak", "The time of Asr", "A debt"],
+    superHard: ["The first words of the man whose hair was undone?", "Thank you, uncle", "Who are you?", "Leave me alone"],
+    extreme: ["Abdullah turned to Ibn Abbas and asked him?", "To pray again", "To teach him the Quran", "To walk him home"]
+  },
+  "Praying with hair bound back is like what, he ﷺ said?": {
+    answer: "Praying with hands tied behind the neck",
+    harder: ["Nasa'i 1114: mathalu hadha mathalu alladhi yusalli wa huwa maktuf: like?", "Praying on one foot", "Praying with a full mouth", "Praying while lying down"],
+    expert: ["The likeness he ﷺ gave for hair tied back in prayer?", "A man with a heavy load", "A man in chains of gold", "A sleeping guard"],
+    superHard: ["Ibn Abbas quoted that tied-back hair in prayer is like?", "A man blindfolded", "A man walking backward", "A man shouting"],
+    extreme: ["He ﷺ compared the bound hair to?", "A rope on a camel", "A closed door", "A broken bowl"]
+  },
+  "Ibn Abbas undid the hair while Abdullah was still praying.": {
+    answer: "True",
+    harder: "Nasa'i 1114: ra'ahu yusalli... fa-ja'ala yahulluhu: during the prayer?",
+    expert: "Ibn Abbas began undoing the bound hair as the man prayed.",
+    superHard: "Abdullah only learned after the prayer what Ibn Abbas did to his hair.",
+    extreme: "Ibn Abbas did not wait for the prayer to end to undo the hair."
+  },
+  "What did Ibn Abbas ask Ubaydullah ibn Abdullah?": {
+    answer: "The last surah revealed whole",
+    harder: ["Muslim 3024a: a-ta'lamu akhira suratin nazalat jami'an: about?", "The shortest surah", "The surah of the cave", "The most read surah"],
+    expert: ["Ibn Abbas tested Ubaydullah on which surah?", "The first surah of Makkah", "The surah with no Bismillah", "The middle surah"],
+    superHard: ["The question Ibn Abbas put to Ubaydullah ibn Abdullah?", "Who wrote the Quran", "How many ayahs it has", "Where the Quran was kept"],
+    extreme: ["Muslim 3024a: Ibn Abbas asked about the surah revealed?", "At night", "In Makkah first", "In Ramadan"]
+  },
+  "Which surah did Ubaydullah name as the last whole one?": {
+    answer: "An-Nasr",
+    harder: ["Muslim 3024a: idha ja'a nasrullahi wal-fath: which surah?", "Al-Fath", "Al-Falaq", "Al-Kafirun"],
+    expert: ["When the help of Allah comes is the opening of?", "Al-Asr", "Al-Masad", "Al-Ma'un"],
+    superHard: ["The last whole surah, by Ubaydullah's answer?", "Al-Fil", "Quraysh", "Al-Qadr"],
+    extreme: ["Ubaydullah's answer, which Ibn Abbas praised?", "Al-Kawthar", "At-Tin", "Al-Alaq"]
+  },
+  "How did Ibn Abbas answer Ubaydullah?": {
+    answer: "You have told the truth",
+    harder: ["Muslim 3024a: sadaqta: meaning?", "You are close", "Not quite", "Think again"],
+    expert: ["Ibn Abbas's word on Ubaydullah's answer of An-Nasr?", "You forgot one", "That is half right", "You guessed"],
+    superHard: ["After Ubaydullah named the surah, Ibn Abbas said?", "Recite it to me", "Write it down", "Who told you?"],
+    extreme: ["The reply Ibn Abbas gave to the right answer?", "Go and learn more", "Ask Ubayy", "Say it again"]
+  },
+  "Whom did Ibn Abbas test on the last surah?": {
+    answer: "Ubaydullah ibn Abdullah ibn Utbah",
+    harder: ["Muslim 3024a is told by?", "Mujahid", "Abu al-Aliyah", "Abu Salih"],
+    expert: ["The student who named An-Nasr for Ibn Abbas?", "Ata ibn Yasar", "Kurayb", "Abu Ma'bad"],
+    superHard: ["Ibn Abbas said: you have told the truth, to?", "Sa'id ibn al-Musayyib", "Amr ibn Dinar", "Ibn Abi Mulaykah"],
+    extreme: ["Who was asked: do you know the last surah revealed?", "Abu Jamrah", "Ad-Dahhak", "Ali ibn Abdullah"]
+  },
+  "Ibn Abbas agreed that An-Nasr came down last as a whole surah.": {
+    answer: "True",
+    harder: "Muslim 3024a: sadaqta, on An-Nasr as the last whole surah: true?",
+    expert: "Ibn Abbas accepted An-Nasr as the last surah revealed complete.",
+    superHard: "Ubaydullah's answer of An-Nasr was confirmed by Ibn Abbas.",
+    extreme: "Ibn Abbas said yes to An-Nasr as the last whole surah."
+  },
+  "When did Usamah come to him ﷺ with a need?": {
+    answer: "At night",
+    harder: ["Tirmidhi 3769: taraqtu an-nabi dhata laylah: when?", "At sunrise", "At Dhuhr", "On a Friday morning"],
+    expert: ["Usamah saw what he ﷺ was covering during?", "A journey", "A feast", "A battle"],
+    superHard: ["The time Usamah knocked about his need?", "In the heat of noon", "Before Asr", "At the call to Fajr"],
+    extreme: ["Usamah found Hasan and Husayn on his ﷺ hips at?", "Morning", "Midday", "Midmorning"]
+  },
+  "What was under his ﷺ cover when Usamah came?": {
+    answer: "Hasan and Husayn",
+    harder: ["Tirmidhi 3769: fa-idha Hasan wa Husayn ala warikayh: who?", "Two kittens", "Two loaves", "Two books"],
+    expert: ["Usamah asked about the covered thing and found?", "A bowl of dates", "A sleeping lamb", "A gift of cloth"],
+    superHard: ["The two the Prophet ﷺ carried under cover?", "Two jars of honey", "Two doves", "Two swords"],
+    extreme: ["When he ﷺ uncovered it for Usamah, there were?", "Two bags of coins", "Two rolled mats", "Two cups"]
+  },
+  "What did he ﷺ call Hasan and Husayn to Usamah?": {
+    answer: "My two sons, sons of my daughter",
+    harder: ["Tirmidhi 3769: hadhani ibnaya wa ibna ibnati: meaning?", "My two helpers", "My two friends", "My two guards"],
+    expert: ["How he ﷺ named the boys on his hips?", "My two riders", "My two students", "My two travellers"],
+    superHard: ["Usamah heard him ﷺ call Hasan and Husayn?", "My two servants", "My two cousins", "My two orphans"],
+    extreme: ["He ﷺ uncovered the boys and said they are?", "My two neighbours", "My two guests", "My two pupils"]
+  },
+  "What did he ﷺ ask Allah for Hasan and Husayn?": {
+    answer: "Love them and those who love them",
+    harder: ["Tirmidhi 3769: allahumma inni uhibbuhuma fa-ahibbahuma: asking?", "Make them strong", "Give them gold", "Make them leaders"],
+    expert: ["His ﷺ du'a for the boys, heard by Usamah?", "Give them many camels", "Make them poets", "Keep them in Madinah"],
+    superHard: ["Holding Hasan and Husayn, he ﷺ asked Allah to?", "Make them tall", "Make them traders", "Make them famous"],
+    extreme: ["Love for Hasan and Husayn and for whom, in his ﷺ du'a?", "Only their parents", "Only the Ansar", "No one else"]
+  },
+  "Usamah knew at once what he ﷺ was covering.": {
+    answer: "False",
+    harder: "Tirmidhi 3769: la adri ma huwa, said Usamah: he knew at once?",
+    expert: "Usamah saw clearly what was under the cover from the start.",
+    superHard: "Usamah did not need to ask what he ﷺ was covering.",
+    extreme: "Usamah already knew Hasan and Husayn were there before asking."
+  },
+  "What did Abu Hurairah bring to have blessed?": {
+    answer: "Some dates",
+    harder: ["Tirmidhi 3839: ataytu bi-tamarat: what did he bring?", "Some raisins", "Some olives", "Some figs"],
+    expert: ["Abu Hurairah asked for blessing on?", "His sandals", "His cloak", "His water skin"],
+    superHard: ["The food Abu Hurairah carried at his waist for years?", "Wheat", "Cheese", "Honey"],
+    extreme: ["What went into Abu Hurairah's bag after the du'a?", "Bread", "Barley", "Meat"]
+  },
+  "What did Abu Hurairah ask for his dates?": {
+    answer: "That Allah bless them",
+    harder: ["Tirmidhi 3839: ud'u Allah fihinna bil-barakah: asking?", "That he ﷺ count them", "That he ﷺ taste them", "That he ﷺ sell them"],
+    expert: ["Abu Hurairah's request about his handful of dates?", "To store them", "To trade them", "To cook them"],
+    superHard: ["What did Abu Hurairah want for his dates?", "Bigger dates", "A better price", "A new bag"],
+    extreme: ["The du'a Abu Hurairah asked over his dates?", "For rain", "For his mother", "For a journey"]
+  },
+  "Where was Abu Hurairah told to keep the dates?": {
+    answer: "In his bag",
+    harder: ["Tirmidhi 3839: fi mizwadika hadha: where?", "In a clay pot", "In a cupboard", "In a basket"],
+    expert: ["The place for the blessed dates, he ﷺ said?", "On a shelf", "In a well", "On the roof"],
+    superHard: ["Abu Hurairah kept the blessed dates?", "In his sleeve", "In the masjid store", "With a neighbour"],
+    extreme: ["Where did the blessed dates stay, at his waist?", "In a box", "In a jar", "In a clay bowl"]
+  },
+  "How was Abu Hurairah told to take from the bag?": {
+    answer: "Put his hand in and take",
+    harder: ["Tirmidhi 3839: fa-adkhil yadaka fa-khudh: meaning?", "Shake it out", "Turn it over", "Empty it"],
+    expert: ["The rule for taking from the blessed bag?", "Take only ten", "Take only on Fridays", "Count every date"],
+    superHard: ["Do not scatter them; instead?", "Pour them in a bowl", "Spread them in the sun", "Share them all at once"],
+    extreme: ["Abu Hurairah was told to take from the bag by?", "Tipping it", "Cutting it open", "Asking someone else"]
+  },
+  "How much did Abu Hurairah carry from it in Allah's cause?": {
+    answer: "Many wasqs",
+    harder: ["Tirmidhi 3839: kadha wa kadha min wasq: how much?", "Half a date", "A small bowl", "One handful only"],
+    expert: ["The amount carried from the blessed dates, Abu Hurairah said?", "Three dates", "A cupful", "A single meal"],
+    superHard: ["From the blessed bag, Abu Hurairah gave in Allah's cause?", "Nothing at all", "Just a few", "One sack, once"],
+    extreme: ["Abu Hurairah's loads from the blessed bag came to?", "One morning", "A single guest", "Only his mother"]
+  },
+  "Abu Hurairah fed others from the blessed bag too.": {
+    answer: "True",
+    harder: "Tirmidhi 3839: wa nut'im: Abu Hurairah fed others from it?",
+    expert: "Others ate from Abu Hurairah's blessed bag of dates.",
+    superHard: "Abu Hurairah shared the blessed dates with people.",
+    extreme: "The blessed dates fed Abu Hurairah and others too."
   }
 };
