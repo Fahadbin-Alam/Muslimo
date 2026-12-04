@@ -193,7 +193,8 @@ describe("which questions are asked on a scene", () => {
     // Ibn Umar's, Ibn Abbas's, Usamah's and Abu Hurairah's units grew too, so one place less asks one again.
     // Batch 50 grew Umar's, Abu Bakr's, Uthman's and five more units, so five more places ask a scene question.
     // Batch 52 grew Umar's, Ibn Umar's, Anas's and Ibn Abbas's units, so one more place asks a scene question.
-    expect(places).toBe(5705);
+    // Batch 53 grew Umar's, Ibn Umar's, Jabir's and Hudhayfah's units, so two places moved off a scene question.
+    expect(places).toBe(5703);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
