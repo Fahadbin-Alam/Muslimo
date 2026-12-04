@@ -190,7 +190,8 @@ describe("which questions are asked on a scene", () => {
     // ask from more lessons, and three more places ask one of their scene questions again.
     // Abu Dharr's, Salman's, Abu Musa's, Abu Talhah's, Hudhayfah's and Abu Sa'id's units grew from the Sunan, so
     // their review cards and final quizzes shift, and three places less ask a scene question again.
-    expect(places).toBe(5700);
+    // Ibn Umar's, Ibn Abbas's, Usamah's and Abu Hurairah's units grew too, so one place less asks one again.
+    expect(places).toBe(5699);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
