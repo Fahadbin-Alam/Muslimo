@@ -39667,5 +39667,499 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: ["Two people walking meet: Jabir said the better one is?", "The one who waits", "The younger one", "The quiet one"],
     superHard: ["Abu az-Zubayr heard Jabir praise which of two walkers?", "The one who answers last", "The one who walks on", "The richer one"],
     extreme: ["Jabir said the better of two walkers is the one who?", "Greets loudest", "Greets last", "Stops to rest"]
+  },
+  // Batch 54: Asma bint Umays, Khalid ibn Sa'id, Safiyyah bint Abd al-Muttalib
+  // Asma bint Umays. Her life: Siyar A'lam an-Nubala 2/282-287, Muslim 1209 and 2173, Ibn Majah 2912, Tirmidhi 2779.
+  "What was the kunya of Asma bint Umays?": {
+    answer: "Umm Abdullah",
+    harder: ["Siyar 2/282: Asma bint Umays, Umm ...: what?", "Umm Kulthum", "Umm Hani", "Umm Ruman"],
+    expert: ["The wife of Ja'far, Abu Bakr and then Ali was called?", "Umm Atiyyah", "Umm Haram", "Umm Shurayk"],
+    superHard: ["Which kunya did Asma of Khath'am carry?", "Umm Ma'bad", "Umm Kurz", "Umm Mubashshir"],
+    extreme: ["Asma bint Umays was known as?", "Umm al-Fadl", "Umm Sharik", "Umm Waraqah"]
+  },
+  "Adh-Dhahabi calls Asma al-Khath'amiyyah. Of which tribe?": {
+    answer: "Khath'am",
+    harder: ["Siyar 2/282: ibn al-Harith al-Khath'amiyyah: her tribe?", "Ghifar", "Juhaynah", "Muzaynah"],
+    expert: ["The tribe of Asma bint Umays was?", "Bajilah", "Ghatafan", "Hudhayl"],
+    superHard: ["Asma, mother of Abdullah ibn Ja'far, was of which people?", "Sulaym", "Kinanah", "Bakr ibn Wa'il"],
+    extreme: ["Her father Umays ibn Ma'bad was of which tribe?", "Tayy", "Kalb", "Azd"]
+  },
+  "Asma bint Umays was among the first women to emigrate.": {
+    answer: "True",
+    harder: "Siyar 2/283: min al-muhajirat al-uwal: true?",
+    expert: "The wife of Ja'far at-Tayyar was one of the early women emigrants.",
+    superHard: "Adh-Dhahabi counts Asma bint Umays among the first women who made Hijrah.",
+    extreme: "Asma of Khath'am emigrated early, among the first women to do so."
+  },
+  "When is Asma said to have accepted Islam?": {
+    answer: "Before Dar al-Arqam",
+    harder: ["Siyar 2/283: aslamat qabla dukhul rasulillah dar al-Arqam: when?", "After the Hijrah", "After the Treaty of Hudaybiyah", "After Khaybar"],
+    expert: ["Asma's Islam is placed by some how early?", "In the year of the Trench", "After the Farewell Hajj", "In the year of the delegations"],
+    superHard: ["Asma's Islam, one report says, came when?", "After Mu'tah", "After Tabuk", "After Hunayn"],
+    extreme: ["How early was Asma bint Umays in Islam, by one report?", "After Uhud", "In the year of Ta'if", "After Abu Bakr's caliphate began"]
+  },
+  "Who took Asma on the Hijrah to Abyssinia?": {
+    answer: "Her husband Ja'far",
+    harder: ["Siyar 2/283: wa hajara biha zawjuha Ja'far at-Tayyar: who?", "Her brother", "Uthman ibn Affan", "Abu Salamah"],
+    expert: ["Asma sailed to the Negus with whom?", "Az-Zubayr", "Amr ibn al-As", "Khalid ibn Sa'id"],
+    superHard: ["The one who emigrated with Asma to Abyssinia was?", "Abdullah ibn Jahsh", "Abu Musa al-Ash'ari", "Ubaydullah ibn Jahsh"],
+    extreme: ["Which husband of Asma went with her to Abyssinia?", "Her husband Abu Bakr", "Her husband Ali", "Her uncle"]
+  },
+  "In which year did Asma come to Madinah with Ja'far?": {
+    answer: "The year seven",
+    harder: ["Siyar 2/283: hajarat ma'ahu ila al-Madinah sanat sab': which year?", "The year two", "The year five", "The year eight"],
+    expert: ["The people of the boat reached Madinah in which year, with Asma?", "The year four", "The year six", "The year nine"],
+    superHard: ["Asma and Ja'far left Abyssinia for Madinah in?", "The year eleven", "The year one", "The year twelve"],
+    extreme: ["When did Asma bint Umays first reach Madinah?", "The year of the Trench, five", "The year of Badr, two", "The year of Uhud, three"]
+  },
+  "Where was Ja'far martyred, leaving Asma a widow?": {
+    answer: "Mu'tah",
+    harder: ["Siyar 2/283: wa ustushhida yawm Mu'tah: where?", "Hunayn", "Khaybar", "Tabuk"],
+    expert: ["Asma's first husband fell as a martyr at?", "Yarmouk", "Qadisiyyah", "Ajnadayn"],
+    superHard: ["The battle in which Asma lost Ja'far was?", "The Trench", "Dhat ar-Riqa", "Bi'r Ma'unah"],
+    extreme: ["Ja'far at-Tayyar's martyrdom came at?", "Nahawand", "Ta'if", "Dumat al-Jandal"]
+  },
+  "Whom did Asma marry after Ja'far?": {
+    answer: "Abu Bakr as-Siddiq",
+    harder: ["Siyar 2/283: tazawwaja biha Abu Bakr as-Siddiq: who?", "Uthman ibn Affan", "Abdur-Rahman ibn Awf", "Az-Zubayr ibn al-Awwam"],
+    expert: ["After Mu'tah, Asma became the wife of?", "Abu Ubaydah ibn al-Jarrah", "Sa'id ibn Zayd", "Mu'adh ibn Jabal"],
+    superHard: ["Asma's second husband was?", "Khalid ibn al-Walid", "Amr ibn al-As", "Usamah ibn Zayd"],
+    extreme: ["The father of Muhammad, Asma's son born at the miqat, was?", "Talhah ibn Ubaydillah", "Abu Hudhayfah", "Zayd ibn Harithah"]
+  },
+  "Which son did Asma bear to Abu Bakr?": {
+    answer: "Muhammad",
+    harder: ["Siyar 2/283: fa-waladat lahu Muhammadan waqt al-ihram: who?", "Ubaydullah", "Hamid", "Khubayb"],
+    expert: ["Asma's son by as-Siddiq was named?", "Ja'far", "Awn", "Yahya"],
+    superHard: ["The baby born to Asma and Abu Bakr at the time of ihram?", "Talhah", "Salim", "Zayd"],
+    extreme: ["Abu Bakr's youngest son, by Asma, was?", "Uthman ibn Abi Bakr", "Rabi'ah", "Sa'id"]
+  },
+  "Asma bint Umays performed the Farewell Hajj.": {
+    answer: "True",
+    harder: "Siyar 2/283: fa-hajjat hajjat al-wada': true?",
+    expert: "Asma, as Abu Bakr's wife, was on the Farewell Hajj.",
+    superHard: "The Farewell Hajj was made by Asma bint Umays too.",
+    extreme: "Asma went on the last Hajj of the Prophet ﷺ."
+  },
+  "Which child was born to Asma on the way to Hajj?": {
+    answer: "Muhammad ibn Abi Bakr",
+    harder: ["Muslim 1209: Asma bint Umays gave birth near Dhul-Hulayfah to whom?", "Ubaydullah ibn Abi Bakr", "Awn ibn Ali", "Abdullah ibn Abi Bakr"],
+    expert: ["The baby of the miqat on the Farewell Hajj was?", "Muhammad ibn Ja'far", "Ja'far ibn Abi Bakr", "Yahya ibn Abi Bakr"],
+    superHard: ["Aishah's half-brother born at Dhul-Hulayfah was?", "Abdur-Rahman ibn Abi Bakr", "Uthman ibn Abi Bakr", "Sa'id ibn Abi Bakr"],
+    extreme: ["Born to Asma just as Hajj began was?", "Umar ibn Abi Bakr", "Ali ibn Abi Bakr", "Hamzah ibn Abi Bakr"]
+  },
+  "Through whom did the Prophet ﷺ send word to Asma?": {
+    answer: "Abu Bakr",
+    harder: ["Muslim 1209: he ﷺ commanded whom to convey it to her?", "Usamah", "Zayd ibn Thabit", "Abdullah ibn Mas'ud"],
+    expert: ["Who passed his ﷺ word to Asma at Dhul-Hulayfah?", "Ali", "Uthman", "Ammar"],
+    superHard: ["The messenger between him ﷺ and Asma at the miqat?", "Anas ibn Malik", "Abu Hurairah", "Abu Musa"],
+    extreme: ["Asma heard what to do from her husband, who was?", "Abdur-Rahman ibn Awf", "Sa'd ibn Mu'adh", "Talhah"]
+  },
+  "What was Asma told to do before ihram?": {
+    answer: "Take a bath",
+    harder: ["Muslim 1209: an taghtasila, then ihram: what first?", "Pray four rak'ahs", "Give a camel", "Walk to the Ka'bah"],
+    expert: ["Before her ihram, the Prophet ﷺ told Asma to?", "Leave the caravan", "Eat dates", "Sleep a night"],
+    superHard: ["After her baby, Asma's first step was to?", "Cut her nails only", "Change her name", "Fast a day"],
+    extreme: ["Her ihram was to come after what?", "A night of prayer", "A sacrifice", "A visit to Quba"]
+  },
+  "Who told of Asma's baby near Dhul-Hulayfah in Muslim 1209?": {
+    answer: "Aishah",
+    harder: ["Muslim 1209: an A'ishah: who reported it?", "Zaynab bint Jahsh", "Maymunah", "Sawdah"],
+    expert: ["Abu Bakr's daughter who told of Asma's birth was?", "Asma bint Abi Bakr", "Umm Kulthum bint Abi Bakr", "Umm Ruman"],
+    superHard: ["The narrator of Muslim 1209 was a Mother of the Believers named?", "Juwayriyah", "Safiyyah", "Umm Habibah"],
+    extreme: ["Asma's stepdaughter who reported the story was?", "Ruqayyah", "Zaynab", "Barakah"]
+  },
+  "Which one rite was Asma to leave until later?": {
+    answer: "Going around the House",
+    harder: ["Ibn Majah 2912: all that the people did, ghayra at-tawaf: except?", "Throwing the pebbles", "Stopping at Muzdalifah", "Shaving the head"],
+    expert: ["Asma was to do every rite except which one, for now?", "Walking between Safa and Marwah", "Wearing ihram", "Praying at Namirah"],
+    superHard: ["Of all the Hajj rites, which did Asma wait for?", "Drinking Zamzam", "Standing at the Mash'ar", "Sleeping at Mina"],
+    extreme: ["Abu Bakr was told she should do all but?", "Talbiyah", "Arafah", "Ihram"]
+  },
+  "Asma was told to begin the talbiyah for Hajj after her bath.": {
+    answer: "True",
+    harder: "Ibn Majah 2912: taghtasil thumma tuhill bil-hajj: true?",
+    expert: "After bathing, Asma could say Labbayk for Hajj.",
+    superHard: "Abu Bakr was told: let her bathe, then start the talbiyah.",
+    extreme: "The talbiyah for Hajj was to follow Asma's bath."
+  },
+  "What did Abu Bakr say of Asma to the Prophet ﷺ?": {
+    answer: "I saw nothing but good",
+    harder: ["Muslim 2173: lam ara illa khayran: what did Abu Bakr say?", "She was not at home", "She was asleep", "She was at the market"],
+    expert: ["Abu Bakr's words to the Prophet ﷺ about his wife that day?", "She was at her mother's", "She was cooking", "She was praying"],
+    superHard: ["After seeing the visitors, Abu Bakr told the Prophet ﷺ?", "She had gone to Quba", "She was with Aishah", "She was nursing her baby"],
+    extreme: ["What was Abu Bakr's word about Asma that day?", "She was travelling", "She was at the well", "She was weaving"]
+  },
+  "What did the Prophet ﷺ say Allah had done for Asma?": {
+    answer: "Made her free of all this",
+    harder: ["Muslim 2173: inna Allaha qad barra'aha min dhalik: what?", "Given her a house", "Raised her a rank in Paradise", "Made her wealthy"],
+    expert: ["About Asma the Prophet ﷺ said: Allah has?", "Given her a son", "Made her patient", "Sent her rain"],
+    superHard: ["His ﷺ answer to Abu Bakr was that Allah had?", "Made her a scholar", "Taught her the Quran", "Forgiven her a debt"],
+    extreme: ["Asma, in his ﷺ words, was?", "Made a leader of women", "Given a garden", "Written among the martyrs"]
+  },
+  "Where did the Prophet ﷺ stand to give the new rule?": {
+    answer: "On the minbar",
+    harder: ["Muslim 2173: qama ala al-minbar: where?", "At the gate of the masjid", "On Mount Uhud", "On the roof"],
+    expert: ["The rule about visiting was given from?", "The door of Aishah's room", "The well of Ruma", "The market"],
+    superHard: ["He ﷺ announced the rule after Asma's story from?", "A camel at Arafah", "The Ka'bah's step", "A tent at Mina"],
+    extreme: ["Where did the Prophet ﷺ speak after hearing Abu Bakr?", "The bank of a valley", "The road to Quba", "Under a tree"]
+  },
+  "After that day, how could a man enter a house whose man was away?": {
+    answer: "Only with one or two men",
+    harder: ["Muslim 2173: illa wa ma'ahu rajulun aw ithnan: how?", "Only with a lamp", "Only with the caliph", "Only after the prayer"],
+    expert: ["No man may visit a woman whose husband is out unless?", "He calls three times", "He waits a week", "He brings food"],
+    superHard: ["The rule from the minbar let a man in only?", "On a festival day", "With his mother", "After asking the neighbours"],
+    extreme: ["A man may go into a house whose man is out only?", "At noon", "When it rains", "With a child of the house"]
+  },
+  "Abu Bakr disliked finding the men in his house and told the Prophet ﷺ.": {
+    answer: "True",
+    harder: "Muslim 2173: fa-ra'ahum fa-kariha dhalik, fa-dhakara dhalik: true?",
+    expert: "Abu Bakr did not like seeing men of Banu Hashim in his home, and spoke of it to the Prophet ﷺ.",
+    superHard: "As-Siddiq took the matter of the visitors to the Prophet ﷺ.",
+    extreme: "Abu Bakr was not pleased with the visit, and he told the Messenger ﷺ."
+  },
+  "Years later, whose leave did Amr ibn al-As seek to visit Asma?": {
+    answer: "Her husband Ali",
+    harder: ["Tirmidhi 2779: Amr sent his freed slave to ask leave of whom?", "Her son Muhammad", "Her nephew", "Her sister"],
+    expert: ["Amr ibn al-As visited Asma only after asking?", "Umar", "Her servant", "Her neighbour"],
+    superHard: ["Whose permission did Amr's freed slave bring back?", "Abu Bakr's", "Uthman's", "Abdullah ibn Ja'far's"],
+    extreme: ["To visit Asma bint Umays, Amr first asked?", "Her son Yahya", "The judge of Kufah", "The keeper of the masjid"]
+  },
+  "What did Asma first suggest for a woman's funeral?": {
+    answer: "A covered bier",
+    harder: ["Siyar 2/284: awwalu man ashara bi-na'sh al-mar'ah: what?", "A cloth banner", "A wooden marker", "A lamp at night"],
+    expert: ["Ash-Sha'bi: Asma was first to point out what for women?", "A singing mourner", "A tent of mourning", "A procession with drums"],
+    superHard: ["Asma brought to Madinah the idea of?", "A stone tomb", "A carved coffin of gold", "A tall gravestone"],
+    extreme: ["The first to suggest a closed bier for a woman's body was Asma. What was it?", "A cart", "A horse litter", "A boat"]
+  },
+  "Where had Asma seen such a bier made?": {
+    answer: "In Abyssinia",
+    harder: ["Siyar 2/284: ra'at an-nasara yasna'unahu bil-Habashah: where?", "In Egypt", "In Byzantium", "In Iraq"],
+    expert: ["The covered bier was something Asma saw while living in?", "Najran", "Bahrain", "Ta'if"],
+    superHard: ["Asma saw the Christians making it in which land?", "Rome", "Sham", "Hirah"],
+    extreme: ["Where did Asma see the closed bier before Madinah?", "Oman", "Yamamah", "Khaybar"]
+  },
+  "Ash-Sha'bi said Asma was the first to suggest the covered bier.": {
+    answer: "True",
+    harder: "Siyar 2/284: qala ash-Sha'bi: awwalu man ashara... Asma: true?",
+    expert: "According to ash-Sha'bi, the covered bier for women began with Asma's advice.",
+    superHard: "Ash-Sha'bi credits Asma bint Umays with the closed bier.",
+    extreme: "The idea of the covered bier came first from Asma, in ash-Sha'bi's report."
+  },
+  "Whom did Abu Bakr ask to wash his body?": {
+    answer: "His wife Asma",
+    harder: ["Siyar 2/286: awsa Abu Bakr an taghsilahu Asma: who?", "Ali", "Ibn Mas'ud", "Abu Ubaydah"],
+    expert: ["Sa'd ibn Ibrahim: as-Siddiq's last wish named who to wash him?", "Al-Abbas", "Talhah", "Umar's son"],
+    superHard: ["Qatadah: as-Siddiq was washed by?", "His freed slave", "His brother", "His neighbour"],
+    extreme: ["The one who washed Abu Bakr after he died was?", "Zayd ibn Thabit", "Hudhayfah", "Sa'id ibn Zayd"]
+  },
+  "What did Asma ask the Muhajirun after washing him?": {
+    answer: "Whether she must bathe",
+    harder: ["Siyar 2/286: fa-hal alayya min ghusl: what did she ask?", "Who should carry him", "Which shroud to use", "Whether to fast tomorrow"],
+    expert: ["Asma's question to the Muhajirun after the washing was about?", "Selling his camel", "His debts", "His books"],
+    superHard: ["Malik's report: after washing Abu Bakr, Asma asked if?", "She could travel", "She must recite", "She should cut her hair"],
+    extreme: ["What was Asma unsure of after the washing?", "Where to sit", "When to pray Dhuhr", "Whom to tell"]
+  },
+  "What two things made Asma ask about a bath?": {
+    answer: "Fasting and a cold day",
+    harder: ["Siyar 2/286: inni sa'imah, wa hadha yawm shadid al-bard: which two?", "A long walk and rain", "Her baby and the dark", "A fever and wind"],
+    expert: ["She said: I am ... and this is a very ... day. What?", "Travelling and hot", "Tired and long", "Busy and short"],
+    superHard: ["Why was a bath hard for Asma that day?", "She was ill and it was hot", "She had no water and no fire", "She was far from home"],
+    extreme: ["Asma's two reasons were?", "Sickness and a windy night", "Old age and rain", "Hunger and heat"]
+  },
+  "The Muhajirun told Asma she must take a bath.": {
+    answer: "False",
+    harder: "Siyar 2/286: fa-qalu: na'am, bathe: true?",
+    expert: "The Muhajirun said a bath was a must for her that cold day.",
+    superHard: "Asma was told by those present to bathe, fasting or not.",
+    extreme: "The answer Asma got was: yes, you must bathe."
+  },
+  "What stipend did Umar set for Asma bint Umays?": {
+    answer: "A thousand dirhams",
+    harder: ["Siyar 2/286: fa-farada li-Asma bint Umays alf dirham: how much?", "Two hundred dirhams", "Fifty dinars", "Five thousand dirhams"],
+    expert: ["When the stipends were set, Asma got?", "Three hundred dirhams", "A camel a year", "A hundred dinars"],
+    superHard: ["Mus'ab ibn Sa'd: Umar gave Asma a stipend of?", "Ten thousand dirhams", "Five hundred dirhams", "Twenty dinars"],
+    extreme: ["How much did Umar's register give Asma?", "Six hundred dirhams", "Two thousand dinars", "Forty dirhams"]
+  },
+  "Whom did Asma marry after Abu Bakr?": {
+    answer: "Ali ibn Abi Talib",
+    harder: ["Siyar 2/286: thumma tazawwajat Aliyyan: who?", "Uthman ibn Affan", "Abdur-Rahman ibn Awf", "Abu Ubaydah"],
+    expert: ["Asma's third husband was?", "Al-Miqdad", "Ammar ibn Yasir", "Khalid ibn Sa'id"],
+    superHard: ["After as-Siddiq died, Asma married?", "Umar ibn al-Khattab", "Sa'id ibn Zayd", "Usamah ibn Zayd"],
+    extreme: ["The father of Yahya, Asma's son, was?", "Al-Abbas", "Aqil", "Hamzah"]
+  },
+  "Which sons did Asma bear to Ali, says al-Waqidi?": {
+    answer: "Yahya and Awn",
+    harder: ["Siyar 2/286: fa-waladat lahu Yahya wa Awnan: who?", "Abdullah and Muhammad", "Ja'far and Aqil", "Umar and Uthman"],
+    expert: ["Al-Waqidi names Asma's sons by Ali as?", "Talhah and Zubayr", "Sa'd and Sa'id", "Qasim and Tahir"],
+    superHard: ["Asma's children with Ali were?", "Ubaydullah and Qutham", "Fadl and Abdullah", "Ma'bad and Tammam"],
+    extreme: ["Which two boys did Asma bear Ali?", "Harith and Nawfal", "Abbas and Dirar", "Hashim and Muttalib"]
+  },
+  "Which two sons of Asma boasted about their fathers?": {
+    answer: "Muhammad ibn Abi Bakr and Muhammad ibn Ja'far",
+    harder: ["Siyar 2/286: fa-tafakhara ibnaha: which two?", "Abdullah ibn Ja'far and Yahya ibn Ali", "Awn ibn Ja'far and Awn ibn Ali", "Abdullah ibn Ja'far and Muhammad ibn Ali"],
+    expert: ["Ash-Sha'bi: in Ali's house, two half-brothers boasted. They were?", "Yahya and Abdullah", "Awn and Yahya", "Abdullah and Awn"],
+    superHard: ["Each said: my father was better than yours. Who were they?", "Abdur-Rahman and Abdullah ibn Abi Bakr", "Muhammad and Ubaydullah ibn Abi Bakr", "Ja'far and Aqil"],
+    extreme: ["The two Muhammads who boasted were sons of?", "Abu Bakr and Umar", "Ja'far and Ali", "Ali and Aqil"]
+  },
+  "Who asked Asma to judge between her sons?": {
+    answer: "Ali",
+    harder: ["Siyar 2/286: fa-qala laha Ali: iqdi baynahuma: who?", "Abdullah ibn Ja'far", "Aishah", "Hasan"],
+    expert: ["Who said to Asma: judge between them?", "Her father Umays", "Her sister", "Ash-Sha'bi"],
+    superHard: ["The one who made Asma the judge of her boys was?", "Ibn Abbas", "Abu Hurairah", "Ammar"],
+    extreme: ["Asma's husband at the time asked her to settle it. He was?", "Abu Bakr", "Ja'far", "Hamzah"]
+  },
+  "No young man of the Arabs was better than whom, said Asma?": {
+    answer: "Ja'far",
+    harder: ["Siyar 2/286: ma ra'aytu shabban min al-Arab khayran min...: whom?", "Ali", "Usamah", "Abdullah ibn Rawahah"],
+    expert: ["Among the young men of the Arabs, Asma saw none better than?", "Khalid ibn al-Walid", "Sa'd ibn Mu'adh", "Mus'ab ibn Umayr"],
+    superHard: ["Asma praised her first husband as the best young Arab. He was?", "Abu Bakr", "Umar", "Talhah"],
+    extreme: ["Which young man did Asma rank above all young Arabs?", "Ikrimah", "Ammar", "Az-Zubayr"]
+  },
+  "No older man was better than whom, said Asma?": {
+    answer: "Abu Bakr",
+    harder: ["Siyar 2/286: wa la ra'aytu kahlan khayran min...: whom?", "Ali", "Al-Abbas", "Abu Talib"],
+    expert: ["Among men of mature age, Asma saw none better than?", "Ja'far", "Hamzah", "Abu Ubaydah"],
+    superHard: ["Asma praised her second husband as the best older man. He was?", "Umar", "Uthman", "Sa'd ibn Ubadah"],
+    extreme: ["Which older man did Asma rank above all older men?", "Abdur-Rahman ibn Awf", "Talhah", "Az-Zubayr"]
+  },
+  "What did Ali say when he heard her answer?": {
+    answer: "You have left nothing for us",
+    harder: ["Siyar 2/287: ma tarakti lana shay'an: what did Ali say?", "You have spoken well, both are right", "Ask your sons again", "You have judged too fast"],
+    expert: ["Ali's word after Asma praised Ja'far and Abu Bakr was?", "Now judge me too", "Let us ask Umar", "I knew you would say that"],
+    superHard: ["Hearing Asma's verdict, Ali said?", "Leave the boys alone", "That is your view only", "Say it once more"],
+    extreme: ["After Asma's judgment, Ali's reply?", "Write it in a book", "Tell the boys to go", "You forgot Hamzah"]
+  },
+  "In which books are Asma bint Umays's hadith found?": {
+    answer: "The four Sunan",
+    harder: ["Siyar 2/287: li-Asma hadith fi as-Sunan al-arba'ah: where?", "Only Sahih Muslim", "Only Musnad Ahmad", "Only the Muwatta of Malik"],
+    expert: ["Adh-Dhahabi: Asma bint Umays has a hadith in?", "The two Sahihs only", "The book of Ibn Sa'd only", "No book of hadith"],
+    superHard: ["Her hadith appear in which collection, says adh-Dhahabi?", "Only Sunan ad-Darimi", "Only al-Bukhari's Adab", "Only Ibn Khuzaymah"],
+    extreme: ["Where can Asma's hadith be read?", "Only in Musannaf Abd ar-Razzaq", "Only in Ibn Hibban", "Only in Sunan al-Bayhaqi"]
+  },
+  "Which of Asma's sons narrated from her?": {
+    answer: "Abdullah ibn Ja'far",
+    harder: ["Siyar 2/287: haddatha anha ibnuha Abdullah ibn Ja'far: who?", "Abdullah ibn Zubayr", "Abdullah ibn Amr", "Abdullah ibn Salam"],
+    expert: ["Her son who passed on her hadith was?", "Abdullah ibn Unays", "Abdullah ibn Busr", "Abdullah ibn Rawahah"],
+    superHard: ["Which son of Ja'far narrated from his mother Asma?", "Ubaydullah ibn Abbas", "Abdullah ibn Mughaffal", "Abdullah ibn Zayd"],
+    extreme: ["Asma's narrating son was?", "Abdullah ibn Hudhafah", "Abdullah ibn Sarjis", "Abdullah ibn Abi Awfa"]
+  },
+  "How was Abdullah ibn Shaddad related to Asma?": {
+    answer: "Her sister's son",
+    harder: ["Siyar 2/287: wa ibn ukhtiha Abdullah ibn Shaddad: how related?", "Her husband's brother", "Her son-in-law", "Her stepson"],
+    expert: ["Abdullah ibn Shaddad, who narrated from Asma, was her?", "Grandson", "Father", "Cousin's husband"],
+    superHard: ["Asma's nephew among her students was?", "Her neighbour", "Her teacher", "Her servant"],
+    extreme: ["What kin was Abdullah ibn Shaddad to Asma bint Umays?", "Brother's son", "Daughter's son", "Uncle's son"]
+  },
+  "Asma bint Umays lived on after Ali.": {
+    answer: "True",
+    harder: "Siyar 2/287: ashat ba'da Ali: true?",
+    expert: "Asma outlived Ali ibn Abi Talib.",
+    superHard: "Asma, wife of Ja'far, Abu Bakr and Ali, was still alive after Ali.",
+    extreme: "Adh-Dhahabi says she lived beyond Ali's death."
+  },
+  // Khalid ibn Sa'id and his brother Aban. Their lives: Siyar A'lam an-Nubala 1/259-261.
+  "What was the kunya of Khalid ibn Sa'id?": {
+    answer: "Abu Sa'id",
+    harder: ["Siyar 1/260: as-sayyid al-kabir, Abu Sa'id al-Qurashi: what?", "Abu Uhayhah", "Abu al-As", "Abu Umayyah"],
+    expert: ["The Umawi forerunner Khalid ibn Sa'id was called?", "Abu Ubaydah", "Abu Mas'ud", "Abu Usayd"],
+    superHard: ["Which kunya did the father of Umm Khalid carry?", "Abu Rafi", "Abu Bakrah", "Abu Rimthah"],
+    extreme: ["Khalid ibn Sa'id ibn al-As was known as?", "Abu Zayd", "Abu Thabit", "Abu Yahya"]
+  },
+  "Khalid ibn Sa'id was one of the first forerunners in Islam.": {
+    answer: "True",
+    harder: "Siyar 1/260: ahad as-sabiqin al-awwalin: true?",
+    expert: "Khalid of Banu Umayyah was among the earliest Muslims.",
+    superHard: "Adh-Dhahabi counts Khalid ibn Sa'id among the first forerunners.",
+    extreme: "The father of Umm Khalid was one of the first to believe."
+  },
+  "Which number in Islam was Khalid, said his daughter?": {
+    answer: "Fifth in Islam",
+    harder: ["Siyar 1/260: kana abi khamisan fil-Islam: which?", "Twentieth in Islam", "Fortieth in Islam", "Seventieth in Islam"],
+    expert: ["Umm Khalid said her father came to Islam as?", "Tenth in Islam", "Thirtieth in Islam", "Sixtieth in Islam"],
+    superHard: ["How early was Khalid ibn Sa'id, by his daughter's count?", "Fifteenth in Islam", "Twenty-fifth in Islam", "Ninetieth in Islam"],
+    extreme: ["Khalid ibn Sa'id was which in order to accept Islam, by Umm Khalid?", "Eleventh in Islam", "Thirty-third in Islam", "Eightieth in Islam"]
+  },
+  "How long did Khalid stay in Abyssinia?": {
+    answer: "More than ten years",
+    harder: ["Siyar 1/260: aqama biha bid' ashrata sanah: how long?", "Two years", "Six months", "Thirty years"],
+    expert: ["Khalid's years among the Negus's people numbered?", "About three", "About five", "About twenty-five"],
+    superHard: ["Umm Khalid said her father stayed in Abyssinia?", "One year", "Three weeks", "Half a century"],
+    extreme: ["For how long was Khalid ibn Sa'id in Abyssinia?", "Seven days", "Forty days", "Fifty years"]
+  },
+  "Who was born to Khalid in Abyssinia?": {
+    answer: "His daughter Umm Khalid",
+    harder: ["Siyar 1/260: wa wulidtu ana biha: who was born there?", "His son Amr", "His wife", "His nephew Sa'id"],
+    expert: ["The child of Khalid born in the land of the Negus was?", "His son Khalid", "His brother Amr", "His grandson"],
+    superHard: ["Khalid's child born far from Makkah was?", "His son Ibrahim", "His son Uqbah", "His daughter Ruqayyah"],
+    extreme: ["Which of Khalid's children was born in Abyssinia?", "His son Abdullah", "His son Ubaydah", "His daughter Fatimah"]
+  },
+  "With whom did Khalid come to Madinah at the time of Khaybar?": {
+    answer: "Ja'far ibn Abi Talib",
+    harder: ["Siyar 1/260: hajara ma'a Ja'far ibn Abi Talib zaman Khaybar: with whom?", "Uthman ibn Affan", "Abu Salamah", "Abdullah ibn Mas'ud"],
+    expert: ["Khalid ibn Sa'id reached Madinah with the boat of?", "Az-Zubayr", "Abdur-Rahman ibn Awf", "Ammar ibn Yasir"],
+    superHard: ["Khalid came from Abyssinia to Madinah together with?", "Amr ibn al-As", "Khalid ibn al-Walid", "Abu Sufyan"],
+    extreme: ["In the year of Khaybar, Khalid arrived alongside?", "Abu Dharr", "Salman", "Suhayb"]
+  },
+  "What was Khalid the first to write, said his daughter?": {
+    answer: "Bismillah ar-Rahman ar-Rahim",
+    harder: ["Siyar 1/260: awwalu man kataba: Bismillah ar-Rahman ar-Rahim: what?", "Surah al-Fatihah in full", "The Ka'bah's key list", "The names of Badr"],
+    expert: ["Umm Khalid said her father wrote first of all?", "The seal of the Prophet ﷺ", "A letter to the Negus", "The first coin"],
+    superHard: ["Khalid ibn Sa'id is reported to be first to write?", "The first Mushaf", "The treaty of Madinah", "The first poem in Islam"],
+    extreme: ["What did Khalid write before anyone else, by Umm Khalid?", "The adhan", "The list of zakat", "The names of the Ansar"]
+  },
+  "Over which city did the Prophet ﷺ make Khalid governor?": {
+    answer: "San'a",
+    harder: ["Siyar 1/260: ista'malahu ala San'a: which?", "Najran", "Aden", "Hadramawt"],
+    expert: ["Khalid ibn Sa'id governed which city of Yemen for him ﷺ?", "Zabid", "Ma'rib", "Taiz"],
+    superHard: ["The Prophet ﷺ appointed Khalid ibn Sa'id over?", "Bahrain", "Oman", "Makkah"],
+    extreme: ["Which city did Khalid rule as the Prophet's ﷺ governor?", "Ta'if", "Jeddah", "Tabuk"]
+  },
+  "Where did Abu Bakr send Khalid with part of the army?": {
+    answer: "To Sham",
+    harder: ["Siyar 1/260: amarahu ala ba'd al-jaysh fi ghazw ash-Sham: where?", "To Yamamah", "To Persia", "To Nubia"],
+    expert: ["Abu Bakr made Khalid ibn Sa'id a commander for which front?", "Bahrain", "Hadramawt", "Kufah"],
+    superHard: ["Khalid ibn Sa'id led troops for Abu Bakr toward?", "Kirman", "Khurasan", "Sind"],
+    extreme: ["Which campaign did as-Siddiq give Khalid ibn Sa'id a part of?", "Iraq", "Egypt", "Africa"]
+  },
+  "On which day was Khalid ibn Sa'id martyred?": {
+    answer: "The day of Ajnadayn",
+    harder: ["Siyar 1/260: qutila yawm Ajnadayn: when?", "The day of Badr", "The day of Mu'tah", "The day of Qadisiyyah"],
+    expert: ["Khalid ibn Sa'id fell as a martyr in which battle?", "Al-Yamamah", "Hunayn", "Tabuk"],
+    superHard: ["The battle of Khalid ibn Sa'id's martyrdom was?", "Nahawand", "Dhat as-Salasil", "Jalula"],
+    extreme: ["Khalid ibn Sa'id's last battle was?", "Khaybar", "Ta'if", "The Trench"]
+  },
+  "Khalid's father Abu Uhayhah died a Muslim after Badr.": {
+    answer: "False",
+    harder: "Siyar 1/260: Abu Uhayhah mata ba'da Badr musliman: true?",
+    expert: "Abu Uhayhah accepted Islam and lived past Badr.",
+    superHard: "Khalid's father died a believer after the Battle of Badr.",
+    extreme: "Sa'id ibn al-As, Abu Uhayhah, became a Muslim before he died after Badr."
+  },
+  "What was Aban ibn Sa'id's work before Islam?": {
+    answer: "A wealthy merchant",
+    harder: ["Siyar 1/261: kana tajiran musiran: what?", "A guard of the Ka'bah", "A camel herder", "A poet of the market"],
+    expert: ["Aban, who travelled to Sham, was?", "A farmer", "A potter", "A water carrier"],
+    superHard: ["Before he came to Islam, Aban earned his living as?", "A tailor", "A builder", "A fisherman"],
+    extreme: ["Khalid's brother Aban was known as?", "A judge", "A doctor", "A teacher of boys"]
+  },
+  "Whom did Aban protect in Makkah on the day of al-Hudaybiyah?": {
+    answer: "His cousin Uthman ibn Affan",
+    harder: ["Siyar 1/261: ajara ibn ammihi Uthman ibn Affan: whom?", "Umar ibn al-Khattab", "Abdullah ibn Mas'ud", "Az-Zubayr"],
+    expert: ["At al-Hudaybiyah, Aban gave safety in Makkah to?", "Talhah", "Sa'd ibn Abi Waqqas", "Abu Ubaydah"],
+    superHard: ["The Prophet's ﷺ envoy that Aban sheltered was?", "Hudhayfah", "Abdur-Rahman ibn Awf", "Mus'ab"],
+    extreme: ["Aban's cousin whom he kept safe in Makkah was?", "Bilal", "Ammar", "Abu Dharr"]
+  },
+  "Which two brothers called Aban to Islam?": {
+    answer: "Khalid and Amr",
+    harder: ["Siyar 1/261: akhawahu Khalid wa Amr ba'atha ilayhi: who?", "Khalid and Hakim", "Amr and Ubaydah", "Sa'id and Utbah"],
+    expert: ["Aban's brothers who wrote to him from Madinah were?", "Uthman and Abdullah", "Abdullah and Hisham", "Khalid and Hisham"],
+    superHard: ["Back from Abyssinia, which brothers sent for Aban?", "Amr and Hakim", "Ubaydah and Sa'id", "Khalid and Utbah"],
+    extreme: ["The sons of Sa'id who called Aban were?", "Sa'id and Khalid", "Amr and al-Walid", "Ubaydah and Amr"]
+  },
+  "What did Aban do when his brothers called him?": {
+    answer: "He hurried to Madinah as a Muslim",
+    harder: ["Siyar 1/261: fa-badara wa qadima al-Madinah musliman: what?", "He went to Yemen to trade", "He stayed in Makkah ten years", "He sent his son instead"],
+    expert: ["Aban's answer to Khalid and Amr was to?", "Wait for the conquest", "Ask Abu Sufyan", "Go to the Negus"],
+    superHard: ["After his brothers called him to Allah, Aban?", "Left for Sham", "Hid in Ta'if", "Wrote back no"],
+    extreme: ["How did Aban answer the call?", "He waited for Hunayn", "He sent a poem", "He asked for gold"]
+  },
+  "Khalid and Aban were both martyred at Ajnadayn, on the sound view.": {
+    answer: "True",
+    harder: "Siyar 1/261: ustushhida huwa wa akhuhu Khalid yawm Ajnadayn: true?",
+    expert: "The two sons of Sa'id, Khalid and Aban, fell as martyrs on the same day of Ajnadayn.",
+    superHard: "On the sound view, Aban died a martyr at Ajnadayn alongside Khalid.",
+    extreme: "Ajnadayn saw both Khalid ibn Sa'id and Aban ibn Sa'id martyred."
+  },
+  "How many hijrahs did their brother Amr ibn Sa'id make?": {
+    answer: "Two",
+    harder: ["Siyar 1/261: lahu hijratan: how many?", "Three", "Five", "Six"],
+    expert: ["Amr ibn Sa'id, to Abyssinia then Madinah, made how many hijrahs?", "Five", "Six", "Eight"],
+    superHard: ["Amr, brother of Khalid and Aban, had how many hijrahs?", "Three", "Six", "Eight"],
+    extreme: ["The hijrahs of Amr ibn Sa'id numbered?", "Three", "Five", "Eight"]
+  },
+  // Safiyyah bint Abd al-Muttalib. Her life: Siyar A'lam an-Nubala 2/269-271.
+  "Safiyyah bint Abd al-Muttalib was the full sister of which uncle?": {
+    answer: "Hamzah",
+    harder: ["Siyar 2/269: wa hiya shaqiqat Hamzah: whose?", "Al-Harith", "Abu Lahab", "Abu Talib"],
+    expert: ["Safiyyah shared both parents with which brother?", "Dirar", "Al-Abbas", "Az-Zubayr ibn Abd al-Muttalib"],
+    superHard: ["Which uncle of the Prophet ﷺ was Safiyyah's full brother?", "Abu Talib", "Al-Abbas", "Al-Harith"],
+    extreme: ["Safiyyah's full brother, the lion of Allah, was?", "Abdullah ibn Abd al-Muttalib", "Abu Lahab", "Dirar"]
+  },
+  "Which son of Safiyyah was the Prophet's ﷺ disciple?": {
+    answer: "Az-Zubayr",
+    harder: ["Siyar 2/269: wa umm hawari an-Nabi ﷺ: which son?", "Abdullah ibn az-Zubayr", "Mus'ab", "Urwah"],
+    expert: ["The disciple of the Prophet ﷺ whose mother was Safiyyah?", "Talhah", "Sa'd", "Abu Ubaydah"],
+    superHard: ["Safiyyah's son called the hawari was?", "Hakim", "Nawfal", "Khalid"],
+    extreme: ["Which son of al-Awwam and Safiyyah was the disciple?", "Al-Harith", "Hamzah", "Zayd"]
+  },
+  "Which clan was Safiyyah's mother from?": {
+    answer: "Banu Zuhrah",
+    harder: ["Siyar 2/269: wa ummuha min Bani Zuhrah: which?", "Banu Hashim", "Banu Adi", "Banu Jumah"],
+    expert: ["Safiyyah's mother came from the clan of?", "Banu Sahm", "Banu Asad", "Banu Nawfal"],
+    superHard: ["Hamzah and Safiyyah's mother was of?", "Banu Kinanah", "Banu Thaqif", "Banu Amir"],
+    extreme: ["The clan of Safiyyah's mother was also that of Sa'd ibn Abi Waqqas. Which?", "Banu Abd Shams", "Banu Tamim", "Banu Khuza'ah"]
+  },
+  "Whose brother was Safiyyah's first husband al-Harith?": {
+    answer: "Abu Sufyan ibn Harb",
+    harder: ["Siyar 2/270: al-Harith akhu Abi Sufyan ibn Harb: whose brother?", "Utbah ibn Rabi'ah", "Al-As ibn Wa'il", "Suhayl ibn Amr"],
+    expert: ["Al-Harith ibn Harb, Safiyyah's first husband, was brother of?", "Abu Lahab", "Abu al-Bakhtari", "Al-Akhnas"],
+    superHard: ["Safiyyah first married the brother of which Qurashi chief?", "Shaybah ibn Rabi'ah", "Ubayy ibn Khalaf", "An-Nadr ibn al-Harith"],
+    extreme: ["Her first husband was the son of Harb and brother of?", "Mu'awiyah", "Yazid ibn Abi Sufyan", "Hind"]
+  },
+  "Al-Awwam, Safiyyah's second husband, was the brother of whom?": {
+    answer: "Khadijah bint Khuwaylid",
+    harder: ["Siyar 2/270: al-Awwam akhu sayyidat an-nisa Khadijah: whose?", "Umm Salamah", "Sawdah bint Zam'ah", "Zaynab bint Jahsh"],
+    expert: ["The father of az-Zubayr was brother of which Mother of the Believers?", "Maymunah", "Hafsah", "Juwayriyah"],
+    superHard: ["Al-Awwam ibn Khuwaylid's sister was?", "Umm Habibah", "Aishah", "Safiyyah bint Huyayy"],
+    extreme: ["Safiyyah's second husband was brother-in-law of the Prophet ﷺ through?", "Umm Ayman", "Barakah", "Umm Kulthum"]
+  },
+  "Safiyyah bore al-Awwam az-Zubayr, as-Sa'ib and Abd al-Ka'bah.": {
+    answer: "True",
+    harder: "Siyar 2/270: fa-waladat lahu az-Zubayr wa as-Sa'ib wa Abd al-Ka'bah: true?",
+    expert: "Az-Zubayr had brothers as-Sa'ib and Abd al-Ka'bah from Safiyyah.",
+    superHard: "Safiyyah's sons by al-Awwam were az-Zubayr, as-Sa'ib and Abd al-Ka'bah.",
+    extreme: "Three sons of al-Awwam were born to Safiyyah, az-Zubayr among them."
+  },
+  "What did Safiyyah do when her brother Hamzah fell?": {
+    answer: "She was patient and hoped for reward",
+    harder: ["Siyar 2/270: wa sabarat wa ihtasabat: what?", "She moved to Sham", "She went to Yemen", "She built a tent at Uhud"],
+    expert: ["At the place where Hamzah fell, Safiyyah?", "Stayed a year", "Went to Ta'if", "Moved to Khaybar"],
+    superHard: ["Her grief for Hamzah was met with?", "A long journey", "A year of silence", "A move to Ta'if"],
+    extreme: ["How did Safiyyah bear Hamzah's death?", "She stopped visiting", "She went to Abyssinia", "She gave up her house"]
+  },
+  "Safiyyah was one of the first women to emigrate.": {
+    answer: "True",
+    harder: "Siyar 2/270: wa hiya min al-muhajirat al-uwal: true?",
+    expert: "The Prophet's ﷺ aunt Safiyyah made Hijrah among the early women.",
+    superHard: "Az-Zubayr's mother was among the first women emigrants.",
+    extreme: "Adh-Dhahabi lists Safiyyah among the first women who emigrated."
+  },
+  "With whom might Safiyyah have accepted Islam, says adh-Dhahabi?": {
+    answer: "Hamzah or az-Zubayr",
+    harder: ["Siyar 2/270: ma a'lamu hal aslamat ma'a Hamzah aw ma'a az-Zubayr: who?", "Abu Talib or al-Abbas", "Uthman or Talhah", "Bilal or Ammar"],
+    expert: ["Adh-Dhahabi was unsure if Safiyyah's Islam came with?", "Abu Lahab or Abu Jahl", "Sa'd or Sa'id", "Mus'ab or Arqam"],
+    superHard: ["Safiyyah accepted Islam either with her brother or her son. Who?", "Al-Abbas or Abdullah", "Ali or Ja'far", "Al-Harith or Hakim"],
+    extreme: ["Her Islam may have come with which brother or son?", "Abu Talib or Ali", "Al-Muqawwim or as-Sa'ib", "Hajl or Abd al-Ka'bah"]
+  },
+  "In which year did Safiyyah bint Abd al-Muttalib die?": {
+    answer: "The year twenty",
+    harder: ["Siyar 2/271: tuwuffiyat Safiyyah fi sanat ishrin: which?", "The year ten", "The year thirty", "The year fifty"],
+    expert: ["Safiyyah passed away during Umar's caliphate, in?", "The year twelve", "The year thirty-five", "The year forty-one"],
+    superHard: ["The aunt of the Prophet ﷺ died in which year?", "The year five", "The year twenty-eight", "The year forty-four"],
+    extreme: ["Safiyyah's death year was?", "The year one", "The year fifteen", "The year fifty-five"]
+  },
+  "Where was Safiyyah buried?": {
+    answer: "Al-Baqi",
+    harder: ["Siyar 2/271: wa dufinat bil-Baqi: where?", "Al-Hajun", "Dhul-Hulayfah", "Badr"],
+    expert: ["The grave of Safiyyah bint Abd al-Muttalib is in?", "Ta'if", "Damascus", "Abyssinia"],
+    superHard: ["Safiyyah was laid to rest in?", "Jerusalem", "Khaybar", "Yanbu"],
+    extreme: ["Which cemetery holds the Prophet's ﷺ aunt Safiyyah?", "Al-Ma'la", "Mina", "Arafah"]
+  },
+  "About how old was Safiyyah when she died?": {
+    answer: "Seventy-some years",
+    harder: ["Siyar 2/271: wa laha bid' wa sab'un sanah: how old?", "About thirty", "About sixty", "Over ninety"],
+    expert: ["Safiyyah's age at death was?", "About twenty", "About forty-five", "Over eighty"],
+    superHard: ["The Prophet's ﷺ aunt lived to?", "About thirty-five", "About fifty-five", "Over a hundred and ten"],
+    extreme: ["How long did Safiyyah live?", "About twenty-five", "About sixty-five", "Over a hundred and twenty"]
   }
 };
