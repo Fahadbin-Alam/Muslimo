@@ -39227,5 +39227,253 @@ export const COMPANION_LIVES_TIERS: Record<string, TierEntry> = {
     expert: "Umar ended by telling Ya'la to let it go?",
     superHard: "Umar told Ya'la not to trouble himself over the western corners?",
     extreme: "After Ya'la agreed, Umar said to drop the matter?"
+  },
+  // Batch 52: Al-Adab al-Mufrad and Muslim (Umar, Ibn Umar, Anas, Ibn Abbas)
+  // Umar: Muslim 2069c and Al-Adab al-Mufrad 1239, 1322, 876 and 629.
+  "Where were the people when Umar's letter came?": {
+    answer: "Azerbaijan",
+    harder: ["Muslim 2069c: Abu Uthman: kataba ilayna Umar wa nahnu bi-Adharbayjan: where?", "Khurasan", "Sind", "Andalus"],
+    expert: ["The army with Utbah ibn Farqad was far north, in?", "Abyssinia", "Oman", "Taif"],
+    superHard: ["Umar's letter on feeding the Muslims reached them in which land?", "Hijaz", "Najran", "Tabuk"],
+    extreme: ["Abu Uthman an-Nahdi received Umar's letter while camped in?", "Madinah", "Makkah", "Khaybar"]
+  },
+  "Whom did Umar name at the start of the letter?": {
+    answer: "Utbah ibn Farqad",
+    harder: ["Muslim 2069c: ya Utbah ibn Farqad: who opened the letter's address?", "Khalid ibn al-Walid", "Al-Muthanna ibn Harithah", "Shurahbil ibn Hasanah"],
+    expert: ["The commander in Azerbaijan told the wealth was not his own was?", "Abu Ubaydah ibn al-Jarrah", "Yazid ibn Abi Sufyan", "An-Nu'man ibn Muqarrin"],
+    superHard: ["Umar's letter on the public wealth was addressed to?", "Salman al-Farisi", "Ammar ibn Yasir", "Hudhayfah ibn al-Yaman"],
+    extreme: ["Abu Uthman was with which leader when the letter came?", "Az-Zubayr ibn al-Awwam", "Talhah ibn Ubaydillah", "Abd ar-Rahman ibn Awf"]
+  },
+  "Umar told Utbah the wealth came from his own father's labour.": {
+    answer: "False",
+    harder: "Muslim 2069c: Umar wrote that the wealth was earned by Utbah's father?",
+    expert: "The governor was told the wealth was his family's own earnings?",
+    superHard: "Umar said the wealth in Utbah's hands came from his mother's labour?",
+    extreme: "Umar's letter called the wealth Utbah's private inheritance?"
+  },
+  "How did Umar tell him to feed the Muslims?": {
+    answer: "In their homes, as he fed himself",
+    harder: ["Muslim 2069c: fa-ashbi al-muslimin fi rihalihim: how?", "Only the ones who ask", "Once a month at the masjid", "Only after the battle"],
+    expert: ["Umar wanted the Muslims fed where they lived, just as Utbah fed?", "His horses", "His guards", "His guests from Persia"],
+    superHard: ["The wealth was to reach the people how?", "At their own places, as he ate", "Through the traders first", "As loans to repay"],
+    extreme: ["Umar's measure for feeding the people was?", "The way he fed his own", "Half of what he ate", "Whatever was left over"]
+  },
+  "What did Umar warn against in the letter?": {
+    answer: "A life of luxury and silk",
+    harder: ["Muslim 2069c: iyyakum wa at-tana'um wa ziyy ahl ash-shirk: warned against?", "Building new masjids", "Sending letters home", "Learning the local tongue"],
+    expert: ["Besides luxury, Umar warned Utbah's men against?", "Riding at night", "Eating fish", "Growing their hair"],
+    superHard: ["The dress Umar told the army to avoid was?", "The dress of idol worshippers", "The dress of farmers", "The dress of sailors"],
+    extreme: ["Umar feared his far-off army would grow used to?", "Easy living and silk", "Long marches", "Cold weather"]
+  },
+  "When did Umar pass by As-Sa'ib and the others?": {
+    answer: "In the middle of the day",
+    harder: ["Adab 1239: kana yamurru bina nisf an-nahar: when?", "At the last third of the night", "Before Asr", "At dawn"],
+    expert: ["Umar came by at the hot noon hour, or?", "Just after Maghrib", "Before sunrise", "At midnight"],
+    superHard: ["As-Sa'ib said Umar's walk past them was at?", "The time of Isha", "The time of Suhur", "The time of Duha only"],
+    extreme: ["Umar's reminder came at which point of the day?", "At nightfall", "At first light", "At the call to Fajr"]
+  },
+  "What did Umar tell them to do at midday?": {
+    answer: "Take a midday nap",
+    harder: ["Adab 1239: qumu fa-qilu: what?", "Pray Duha", "Fetch water", "Learn archery"],
+    expert: ["Umar's order at noon was get up and?", "Go to the farms", "Visit the sick", "Ride to Quba"],
+    superHard: ["As-Sa'ib heard Umar send them off to?", "Rest briefly", "Pay zakat", "Read letters"],
+    extreme: ["Umar wanted the people at midday to?", "Sleep a little", "Fast the day", "Leave Madinah"]
+  },
+  "Umar told them to stay sitting there all afternoon.": {
+    answer: "False",
+    harder: "Adab 1239: Umar praised sitting on after midday?",
+    expert: "Umar told As-Sa'ib's group to keep chatting past noon?",
+    superHard: "Umar said the time after midday there was well spent?",
+    extreme: "Umar let them sit on, with no nap?"
+  },
+  "Who did Umar say the extra sitting time was for?": {
+    answer: "Shaytan",
+    harder: ["Adab 1239: fa-ma baqiya fa-li-sh-shaytan: for whom?", "The angels", "The poor", "The elders"],
+    expert: ["Time spent sitting after Umar's call was, he said, for?", "The family", "The traders", "The travellers"],
+    superHard: ["Umar called the extra time a share of?", "The guests", "The scholars", "The soldiers"],
+    extreme: ["Lingering after noon belonged, said Umar, to?", "The market", "The farm", "The judge"]
+  },
+  "What did Umar say love should not become?": {
+    answer: "A total infatuation",
+    harder: ["Adab 1322: la yakun hubbuka kalafan: love should not be?", "A duty", "A memory", "A trade"],
+    expert: ["Umar warned that love should not turn into?", "Silence", "Fear", "Pride"],
+    superHard: ["Aslam heard Umar say: do not let your love be?", "A promise", "A secret", "A burden"],
+    extreme: ["Love, said Umar, must stay balanced and not become?", "Advice", "Charity", "Patience"]
+  },
+  "What did Umar say anger should not become?": {
+    answer: "Destruction",
+    harder: ["Adab 1322: wa la bughduka talafan: anger should not be?", "Forgiveness", "Patience", "Silence"],
+    expert: ["Umar said: do not let your anger lead to?", "Laughter", "Sleep", "Travel"],
+    superHard: ["Umar's limit on hate was that it must not become?", "A short pause", "A cold look", "A long walk"],
+    extreme: ["The second half of Umar's saying was about anger becoming?", "Gentleness", "Shyness", "Hunger"]
+  },
+  "Who asked Umar how that could be?": {
+    answer: "Aslam",
+    harder: ["Adab 1322: Umar's freed servant asked kayfa dhaka: who?", "Ikrimah", "Tawus", "Ata ibn Abi Rabah"],
+    expert: ["The one who asked Umar to explain love and anger was?", "Sa'id ibn al-Musayyib", "Al-Hasan al-Basri", "Ibn Sirin"],
+    superHard: ["Umar explained his saying to his servant?", "Nafi", "Masruq", "Alqamah"],
+    extreme: ["The narrator of Umar's saying on love and anger is?", "Mujahid", "Qatadah", "Az-Zuhri"]
+  },
+  "Umar said an infatuated lover is like whom?": {
+    answer: "A child",
+    harder: ["Adab 1322: kalifta kalaf as-sabiyy: like whom?", "An old man", "A soldier", "A merchant"],
+    expert: ["When you love too much, said Umar, you cling like?", "A guest", "A neighbour", "A stranger"],
+    superHard: ["Umar compared total attachment to the way of?", "A shepherd", "A judge", "A sailor"],
+    extreme: ["Love without balance, Umar said, is like?", "A traveller", "A teacher", "A builder"]
+  },
+  "What did Umar say too many words in speeches come from?": {
+    answer: "The skills of shaytan",
+    harder: ["Adab 876: inna kathrat al-kalam fi al-khutab min shaqaqiq ash-shaytan: from?", "Deep learning", "Good manners", "Long travel"],
+    expert: ["After a long speech before him, Umar said many words come from?", "The poets of old", "Love of people", "Tiredness"],
+    superHard: ["Anas heard Umar blame long speeches on?", "The heat", "The crowd", "The hour"],
+    extreme: ["Umar said speeches full of words come from?", "Fear of silence", "Too much sleep", "Hunger"]
+  },
+  "Umar asked Allah to let him die with whom?": {
+    answer: "The pious",
+    harder: ["Adab 629: tawaffani ma'a al-abrar: with whom?", "The rich", "The kings", "The poets"],
+    expert: ["Umar's dua: let me die among?", "My tribe in Makkah", "The traders", "The strangers"],
+    superHard: ["Umar asked not to be left among the evil, but to die with?", "The soldiers", "The travellers", "The farmers"],
+    extreme: ["In his dua, Umar asked to be joined to?", "The wealthy", "The famous", "The strong"]
+  },
+  // Ibn Umar, Anas and Ibn Abbas: Al-Adab al-Mufrad 1243, 1058, 136, 933, 633, 595, 1145, 1117 and 1033.
+  "Why did Ibn Umar's camel have to be sacrificed?": {
+    answer: "It broke something",
+    harder: ["Adab 1243: Nafi: inkasara lahu ba'ir: why?", "It was sold", "It was lost", "It was stolen"],
+    expert: ["Nafi said the feast began when Ibn Umar's camel?", "Gave birth", "Won a race", "Came back from Sham"],
+    superHard: ["The camel was sacrificed because it?", "Ate poison", "Was too slow", "Was a gift"],
+    extreme: ["What happened to the camel before the feast?", "It got sick from the heat", "It fell asleep", "It went astray"]
+  },
+  "Whom did Ibn Umar ask Nafi to gather?": {
+    answer: "The people of Madinah",
+    harder: ["Adab 1243: uhshur alayya al-Madinah: whom?", "The people of Makkah", "The people of Taif", "The people of Kufa"],
+    expert: ["Ibn Umar invited to his meat and broth?", "Only his sons", "Only the elders", "Only the scholars"],
+    superHard: ["The guest list Ibn Umar gave Nafi was?", "His tribe alone", "His neighbours alone", "The traders alone"],
+    extreme: ["Nafi was told to call to the meal?", "The army", "The governors", "The poets"]
+  },
+  "What did Nafi say they had none of?": {
+    answer: "Bread",
+    harder: ["Adab 1243: Nafi: laysa indana khubz: none of what?", "Meat", "Broth", "Pots"],
+    expert: ["Nafi worried the meal lacked?", "Fire", "Plates", "Water"],
+    superHard: ["For what? We do not have any what, Nafi asked?", "Dates", "Milk", "Honey"],
+    extreme: ["The feast was missing which food?", "Salt", "Oil", "Fruit"]
+  },
+  "What did Ibn Umar offer the guests?": {
+    answer: "Meat and broth",
+    harder: ["Adab 1243: hadha uraq wa hadha maraq: what was offered?", "Rice and lamb", "Bread and oil", "Fish and dates"],
+    expert: ["Ibn Umar praised Allah over a meal of?", "Milk and honey", "Barley and figs", "Cheese and bread"],
+    superHard: ["The guests found in Ibn Umar's pot?", "Lentils", "Soup of beans", "Dates in water"],
+    extreme: ["Ibn Umar's feast without bread was?", "Fruit and nuts", "Grain and milk", "Water and salt"]
+  },
+  "Ibn Umar made every guest eat the meal.": {
+    answer: "False",
+    harder: "Adab 1243: Ibn Umar said every guest must eat?",
+    expert: "Ibn Umar forced the people of Madinah to eat?",
+    superHard: "No one could leave the meal untouched, Ibn Umar said?",
+    extreme: "Ibn Umar said eating the broth was required of all?"
+  },
+  "When did Ibn Umar's children need permission to enter?": {
+    answer: "After they reached puberty",
+    harder: ["Adab 1058: idha balagha ba'du waladihi: when?", "After they married", "After age five", "After Hajj"],
+    expert: ["Ibn Umar's rule for coming into his room applied to children who were?", "Small", "Sick", "Travelling"],
+    superHard: ["Permission was asked by Ibn Umar's children once they?", "Learned to read", "Moved away", "Turned three"],
+    extreme: ["The need to ask before entering began at?", "Birth", "Weaning", "First fast"]
+  },
+  "His grown children came into his room without asking.": {
+    answer: "False",
+    harder: "Adab 1058: Ibn Umar's grown children walked in freely?",
+    expert: "Nafi said they entered his room with no permission?",
+    superHard: "Ibn Umar did not mind his grown children entering unasked?",
+    extreme: "Asking to enter was not needed in Ibn Umar's house?"
+  },
+  "Who had to be at Ibn Umar's table before he ate?": {
+    answer: "An orphan",
+    harder: ["Adab 136: la ya'kulu illa wa ala khiwanihi yatim: who?", "A judge", "A poet", "A trader"],
+    expert: ["Abu Bakr ibn Hafs said Ibn Umar ate only when there was?", "A guest from Makkah", "A student", "A soldier"],
+    superHard: ["Ibn Umar would not eat unless at his table was?", "His eldest son", "His servant only", "A rich man"],
+    extreme: ["Ibn Umar's meals always included?", "A visitor from Yemen", "A reciter", "A doctor"]
+  },
+  "How did Ibn Umar answer a dua after he sneezed?": {
+    answer: "May He have mercy on us and you",
+    harder: ["Adab 933: yarhamuna Allahu wa iyyakum: what?", "May Allah grant you sons", "May Allah keep you safe", "Peace be with you all"],
+    expert: ["When people said may Allah have mercy on you, Ibn Umar replied?", "May Allah bless your house", "May Allah give you rain", "Welcome to you"],
+    superHard: ["Nafi heard Ibn Umar answer the dua for his sneeze with?", "Thank you all", "May Allah keep you", "Be well"],
+    extreme: ["Ibn Umar's reply after sneezing asked mercy for?", "Himself only", "The sick only", "His family only"]
+  },
+  "After sneezing, Ibn Umar also asked forgiveness for them.": {
+    answer: "True",
+    harder: "Adab 933: Ibn Umar said: may He forgive us and you?",
+    expert: "Nafi said Ibn Umar added forgiveness to his reply?",
+    superHard: "Ibn Umar's answer to the sneeze dua included forgiveness for both?",
+    extreme: "Ibn Umar asked Allah to forgive himself and the people?"
+  },
+  "Where had Anas's visiting brothers come from?": {
+    answer: "Basra",
+    harder: ["Adab 633: ikhwanuka atawka min al-Basrah: from?", "Madinah", "Yemen", "Egypt"],
+    expert: ["The visitors who asked Anas for dua came from?", "Baghdad", "Jerusalem", "Taif"],
+    superHard: ["Anas was told his brothers had come from?", "Sham", "Bahrain", "Najd"],
+    extreme: ["The people who wanted Anas's dua travelled from?", "Mosul", "Isfahan", "Aden"]
+  },
+  "What did the visitors want from Anas?": {
+    answer: "A dua for them",
+    harder: ["Adab 633: li-tad'uw Allaha lahum: what?", "A house to stay in", "A hadith on trade", "A horse"],
+    expert: ["Anas's brothers from Basra came seeking his?", "Wealth", "Sword", "Land"],
+    superHard: ["The visitors asked Anas to?", "Lead them in war", "Judge a case", "Give a speech"],
+    extreme: ["They came to Anas wanting him to?", "Write a book", "Teach archery", "Find them work"]
+  },
+  "What did Anas ask Allah to protect them from?": {
+    answer: "The punishment of the Fire",
+    harder: ["Adab 633: wa qina adhab an-nar: from what?", "Poverty", "Enemies", "Illness"],
+    expert: ["Anas's dua ended asking safety from?", "Drought", "Storms", "Thieves"],
+    superHard: ["Anas prayed that his brothers be saved from?", "Hard roads", "Heat", "Debts"],
+    extreme: ["After good in both worlds, Anas asked protection from?", "Old age", "Long hunger", "Sadness"]
+  },
+  "When they asked for more, Anas made a new and longer dua.": {
+    answer: "False",
+    harder: "Adab 633: Anas gave them a longer, different dua the second time?",
+    expert: "Anas added many new words when asked for more?",
+    superHard: "Asked for more, Anas changed his dua completely?",
+    extreme: "The second dua Anas made was new and long?"
+  },
+  "What did Anas say that dua gives a person?": {
+    answer: "The good of this world and the next",
+    harder: ["Adab 633: Anas: if you are given this, you are given what?", "Only health", "Only rizq", "Only safety"],
+    expert: ["Anas told them that this dua already holds?", "A long life", "Many sons", "Great fame"],
+    superHard: ["Anas said whoever is given what he asked has been given?", "Victory in war", "A new house", "Rain"],
+    extreme: ["Anas explained why he repeated it: it brings?", "Gold", "Power", "Land"]
+  },
+  "What did Anas say exchanging gifts brings?": {
+    answer: "Love between you",
+    harder: ["Adab 595: ya baniyya, tabadhalu baynakum, fa-innahu awaddu: brings?", "Wealth", "Honour", "Fame"],
+    expert: ["Thabit heard Anas say that giving gifts leads to?", "Debts", "Pride", "Rivalry"],
+    superHard: ["Anas urged gifts because they bring?", "Long life", "Rain", "Trade"],
+    extreme: ["Gifts between people bring, Anas said?", "Respect only", "Envy", "Silence"]
+  },
+  "Who did Ibn Abbas say was most precious to him?": {
+    answer: "His sitting companion",
+    harder: ["Adab 1145: akramu an-nas alayya jalisi: who?", "His teacher", "His brother", "His host"],
+    expert: ["Ibn Abbas honoured most of all the one who?", "Sent him gifts", "Paid his debts", "Wrote poems"],
+    superHard: ["The dearest of people to Ibn Abbas was?", "The caliph", "The richest man", "His servant"],
+    extreme: ["Ibn Abbas held the one sitting with him as?", "A stranger", "A rival", "A student only"]
+  },
+  "Ibn Abbas said the one who sits with him is the most precious of people to him.": {
+    answer: "True",
+    harder: "Adab 1145: Ibn Abbas held his sitting companion dearest?",
+    expert: "Ibn Abbas named the one who sat with him as most precious?",
+    superHard: "Muhammad ibn Abbad reported Ibn Abbas honoured his sitting companion most?",
+    extreme: "To Ibn Abbas, no one was dearer than the one sitting with him?"
+  },
+  "Ibn Abbas said answering a letter is a duty like what?": {
+    answer: "Returning the greeting",
+    harder: ["Adab 1117: inni la-ara li-jawab al-kitab haqqan ka-radd as-salam: like?", "Keeping a promise", "Fasting a day", "Giving water"],
+    expert: ["Ash-Sha'bi heard Ibn Abbas compare replying to letters with?", "Sending gifts", "Visiting graves", "Praying at night"],
+    superHard: ["Ibn Abbas saw a reply to a letter as a duty like?", "Building a house", "Feeding birds", "Riding out"],
+    extreme: ["Answering letters, said Ibn Abbas, is like?", "Planting trees", "Learning poetry", "Selling goods"]
+  },
+  "How did Ibn Abbas answer when he was greeted?": {
+    answer: "And upon you and the mercy of Allah",
+    harder: ["Adab 1033: wa alayka wa rahmatullah: his reply?", "Welcome, friend", "Good day", "Go in peace"],
+    expert: ["Abu Jamrah heard Ibn Abbas return the greeting with?", "Thank you", "Who is it?", "May Allah guide you"],
+    superHard: ["Ibn Abbas's reply to salam added?", "Nothing at all", "Only a nod", "A wave"],
+    extreme: ["Greeted, Ibn Abbas answered?", "Good morning", "Hello", "Peace on the house"]
   }
 };
