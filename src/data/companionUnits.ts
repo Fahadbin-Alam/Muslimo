@@ -3940,6 +3940,21 @@ const ABU_TALHAH: DeepUnit = {
       ]
     },
     {
+      slug: "the-grave-with-a-niche",
+      title: "The grave with a niche",
+      line: "Abu Talhah dug the grave of the Messenger of Allah ﷺ.",
+      facts: ["Told by Ibn Abbas in Musnad Ahmad 39", "Abu Talhah dug graves with a niche", "Al-Abbas prayed: choose for Your Messenger"],
+      source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "The one who had been sent to Abu Talhah found him"),
+      difficulty: 3,
+      questions: [
+        { q: "How did Abu Talhah dig graves?", a: "With a niche in the side", wrong: ["Very wide and flat", "Lined with stone", "Only on hills"], source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "used to dig graves for the people of Madinah, and he would make a niche in the side of the grave"), why: "He would make a niche in the side of the grave." },
+        { q: "Who sent two men to find the grave diggers?", a: "Al-Abbas", wrong: ["Abu Bakr", "Umar", "Ali"], source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "called two men and said to one of them, Go to Abu"), why: "Al-Abbas called two men and sent one to each." },
+        { q: "What did al-Abbas pray when he sent the two men?", a: "O Allah, choose for Your Messenger", wrong: ["O Allah, make it easy", "O Allah, send rain", "O Allah, bring them fast"], source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "Go to Abu Talhah. O Allah, choose for Your Messenger"), why: "O Allah, choose for Your Messenger, he said." },
+        { q: "Who dug the grave of the Messenger of Allah ﷺ?", a: "Abu Talhah", wrong: ["Abu Ubaydah", "Al-Abbas", "Bilal"], source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "The one who had been sent to Abu Talhah found him"), why: "The man sent to Abu Talhah found him, so he dug the grave with a niche." },
+        { q: "Abu Ubaydah dug graves the way the people of Makkah did.", tf: true, source: hadith("ahmad", "39", "Ibn Abbas", "Sahih (Darussalam)", "When they wanted to dig the grave of the Messenger of Allah ﷺ, Abu Ubaydah dug graves the Makkan way and Abu Talhah dug them the Madinan way, with a niche (lahd) in the side. Al-Abbas sent one man to each, saying: O Allah, choose for Your Messenger. The man sent to Abu Talhah found him, so he dug the grave with a niche.", "used to dig graves for the people of Madinah, and he would make a niche in the side of the grave"), why: "Yes. Abu Ubaydah dug the Makkah way; Abu Talhah the Madinah way." }
+      ]
+    },
+    {
       slug: "fasted-after",
       title: "Fasting after the Prophet ﷺ",
       line: "After the Prophet ﷺ died, Abu Talhah fasted nearly every day.",

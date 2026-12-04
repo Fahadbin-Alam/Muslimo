@@ -81,6 +81,20 @@ const SALAMAH: DeepUnit = {
       ]
     },
     {
+      slug: "leading-the-white-mule",
+      title: "Leading the white mule",
+      line: "Salamah led the mule carrying him ﷺ, Hasan and Husayn.",
+      facts: ["Told by Salamah in Muslim 2423", "He led the white mule", "One boy sat in front, one behind"],
+      source: hadith("muslim", "2423", "Salamah ibn al-Akwa'", "Sahih", "Salamah said: I led the white mule on which the Messenger of Allah ﷺ rode, with Hasan and Husayn with him, until it reached his ﷺ room. One sat in front of him and the other behind him.", "The one amongst them was seated before him and the other one was seated behind him"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Salamah lead for the Messenger of Allah ﷺ?", a: "The white mule", wrong: ["A black horse", "A red camel", "A grey donkey"], source: hadith("muslim", "2423", "Salamah ibn al-Akwa'", "Sahih", "Salamah said: I led the white mule on which the Messenger of Allah ﷺ rode, with Hasan and Husayn with him, until it reached his ﷺ room. One sat in front of him and the other behind him.", "leading the white mule on which rode"), why: "I led the white mule on which he ﷺ rode, Salamah said." },
+        { q: "Who rode with him ﷺ on the mule Salamah led?", a: "Hasan and Husayn", wrong: ["Zayd and Usamah", "Anas and Jabir", "Abu Bakr and Umar"], source: hadith("muslim", "2423", "Salamah ibn al-Akwa'", "Sahih", "Salamah said: I led the white mule on which the Messenger of Allah ﷺ rode, with Hasan and Husayn with him, until it reached his ﷺ room. One sat in front of him and the other behind him.", "and with him were Hasan and Husain"), why: "With him were Hasan and Husayn." },
+        { q: "Where did the two boys sit on the mule?", a: "One in front, one behind", wrong: ["Both in front", "Both behind", "On a second mule"], source: hadith("muslim", "2423", "Salamah ibn al-Akwa'", "Sahih", "Salamah said: I led the white mule on which the Messenger of Allah ﷺ rode, with Hasan and Husayn with him, until it reached his ﷺ room. One sat in front of him and the other behind him.", "The one amongst them was seated before him and the other one was seated behind him"), why: "One sat before him and the other behind him." },
+        { q: "Salamah himself led the mule that day.", tf: true, source: hadith("muslim", "2423", "Salamah ibn al-Akwa'", "Sahih", "Salamah said: I led the white mule on which the Messenger of Allah ﷺ rode, with Hasan and Husayn with him, until it reached his ﷺ room. One sat in front of him and the other behind him.", "leading the white mule on which rode"), why: "Yes. I was leading the white mule, Salamah said." }
+      ]
+    },
+    {
       slug: "a-debt-taken-on",
       title: "A debt taken on",
       line: "Abu Qatadah offered to pay a dead man's debt.",
