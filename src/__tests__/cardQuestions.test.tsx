@@ -171,6 +171,7 @@ const REVIEWED_THINGS: Record<string, CardKind> = {
   "What comes before His mercy, the rain?": "wind",
   "What comes from the green tree, in 36:80?": "fire",
   "What did Abu Musa say his handwriting looked like?": "scorpion",
+  "What did Abu Qatadah buy after selling the armour?": "garden",
   "What did Al-Hasan compare it to?": "lamp",
   "What did Allah fix firmly, per 79:32?": "mountain",
   "What did Allah make Adam from?": "clay",
@@ -374,7 +375,8 @@ describe("which questions are asked on picture cards", () => {
     // 205 since Ibn Umar's life story: what he longed for when he was ill (grapes), in his lesson and in the unit's final quiz.
     // 42 animals since Abdullah ibn Ja'far's life story: the camel that wept in the garden.
     // 206 since Khuzaymah ibn Thabit's life story: the horse the Prophet ﷺ bought from a Bedouin.
-    expect(places).toEqual({ animals: 42, things: 206 });
+    // 207 since Abu Qatadah's life story: the garden he bought after selling the armour.
+    expect(places).toEqual({ animals: 42, things: 207 });
     // The apes question stays as tiles: people were turned into apes, and a drawing could make light of it.
     for (const prompt of LEFT_AS_TILES) {
       const found = allChallenges().filter(({ challenge }) => challenge.prompt === prompt);
