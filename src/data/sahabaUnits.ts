@@ -763,6 +763,21 @@ const ABU_UBAYDAH: DeepUnit = {
       ]
     },
     {
+      slug: "the-letter-at-yarmouk",
+      title: "The letter at Yarmouk",
+      line: "At Yarmouk, Umar made Abu Ubaydah the commander.",
+      facts: ["Told by Iyad al-Ash'ari in Musnad Ahmad 344", "Five commanders, Abu Ubaydah over all", "He raced a young man after the battle"],
+      source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "fight them without referring back to me"),
+      difficulty: 3,
+      questions: [
+        { q: "At which battle did Iyad al-Ash'ari say they had five commanders?", a: "Al-Yarmouk", wrong: ["Badr", "Uhud", "Tabuk"], source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "i was present at al-Yarmouk and we had five commanders over us"), why: "I was present at al-Yarmouk, with five commanders over us, Iyad said." },
+        { q: "Whom did Umar make commander if fighting broke out?", a: "Abu Ubaydah", wrong: ["Khalid ibn al-Walid", "Yazid ibn Abi Sufyan", "Iyad himself"], source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "If fighting occurs, then your commander is"), why: "If fighting occurs, your commander is Abu Ubaydah, Umar said." },
+        { q: "Which battle did Umar's letter recall, won with fewer men?", a: "Badr", wrong: ["Khandaq", "Hunayn", "Mu'tah"], source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "was caused to prevail on the day of Badr with fewer than your numbers"), why: "He ﷺ prevailed at Badr with fewer than your numbers, Umar wrote." },
+        { q: "What did Umar tell them to do when his letter came?", a: "Fight without writing back", wrong: ["Wait for more men", "Turn back to Madinah", "Make a peace treaty"], source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "fight them without referring back to me"), why: "Fight them without referring back to me, Umar wrote." },
+        { q: "After the battle a young man beat Abu Ubaydah in a horse race.", tf: true, source: hadith("ahmad", "344", "Iyad al-Ash'ari", "Hasan (Darussalam)", "Iyad al-Ash'ari said: I was at al-Yarmouk, and we had five commanders. Umar had said: if there is fighting, your commander is Abu Ubaydah. We wrote to Umar asking for more men. He wrote back: ask Allah for support, for Muhammad ﷺ was given victory at Badr with fewer than your number; fight without writing back to me. We fought and Allah gave us victory. Then Abu Ubaydah said: who will race me? A young man raced him and beat him, and I saw Abu Ubaydah's two braids flying as he rode behind him.", "Then he beat him, and I saw the two braids of"), why: "Yes. He beat him, and Iyad saw Abu Ubaydah's two braids flying." }
+      ]
+    },
+    {
       slug: "kept-it-hidden",
       title: "He kept the letter hidden",
       line: "Made leader of all, Abu Ubaydah hid it until Damascus opened.",
@@ -1933,6 +1948,20 @@ const SAD: DeepUnit = {
       ]
     },
     {
+      slug: "no-need-to-ask-another",
+      title: "No need to ask another",
+      line: "Umar said: when Sa'd tells a hadith, ask no one else.",
+      facts: ["Told by Abdullah ibn Umar in Bukhari 202", "Sa'd told of wiping over the khuffs", "Umar trusted Sa'd's word fully"],
+      source: hadith("bukhari", "202", "Abdullah ibn Umar", "Sahih", "Sa'd ibn Abi Waqqas said: the Prophet ﷺ passed wet hands over his khuffs. Abdullah ibn Umar asked Umar about it, and Umar said yes, and added: whenever Sa'd tells you a hadith from the Prophet ﷺ, do not ask anyone else about it.", "there is no need to ask anyone else about it"),
+      difficulty: 2,
+      questions: [
+        { q: "Whom did Ibn Umar ask about Sa'd's report on the khuffs?", a: "His father Umar", wrong: ["Abu Hurairah", "Aishah", "Anas"], source: hadith("bukhari", "202", "Abdullah ibn Umar", "Sahih", "Sa'd ibn Abi Waqqas said: the Prophet ﷺ passed wet hands over his khuffs. Abdullah ibn Umar asked Umar about it, and Umar said yes, and added: whenever Sa'd tells you a hadith from the Prophet ﷺ, do not ask anyone else about it.", "Umar replied in the affirmative and added"), why: "Ibn Umar asked Umar, and Umar said yes." },
+        { q: "What did Umar say about Sa'd's report?", a: "He confirmed it", wrong: ["He doubted it", "He forbade it", "He had not heard it"], source: hadith("bukhari", "202", "Abdullah ibn Umar", "Sahih", "Sa'd ibn Abi Waqqas said: the Prophet ﷺ passed wet hands over his khuffs. Abdullah ibn Umar asked Umar about it, and Umar said yes, and added: whenever Sa'd tells you a hadith from the Prophet ﷺ, do not ask anyone else about it.", "Umar replied in the affirmative and added"), why: "Umar replied in the affirmative." },
+        { q: "When Sa'd narrates from the Prophet ﷺ, there is no need to?", a: "Ask anyone else", wrong: ["Write it down", "Repeat it twice", "Wait a year"], source: hadith("bukhari", "202", "Abdullah ibn Umar", "Sahih", "Sa'd ibn Abi Waqqas said: the Prophet ﷺ passed wet hands over his khuffs. Abdullah ibn Umar asked Umar about it, and Umar said yes, and added: whenever Sa'd tells you a hadith from the Prophet ﷺ, do not ask anyone else about it.", "narrates a Hadith from the Prophet, there is no need to ask anyone else about it"), why: "There is no need to ask anyone else about it, Umar said." },
+        { q: "Umar told his son to check Sa'd's hadith with others.", tf: false, source: hadith("bukhari", "202", "Abdullah ibn Umar", "Sahih", "Sa'd ibn Abi Waqqas said: the Prophet ﷺ passed wet hands over his khuffs. Abdullah ibn Umar asked Umar about it, and Umar said yes, and added: whenever Sa'd tells you a hadith from the Prophet ﷺ, do not ask anyone else about it.", "narrates a Hadith from the Prophet, there is no need to ask anyone else about it"), why: "No. He said there is no need to ask anyone else." }
+      ]
+    },
+    {
       slug: "abu-sadah",
       title: "The answered dua",
       line: "Sa'd made dua against a false accuser, and it came true.",
@@ -2375,6 +2404,20 @@ const SALMAN: DeepUnit = {
         { q: "How did Jarir find Salman on a hot day?", a: "Asleep in the sun in a cloak", wrong: ["Praying in a tent", "Riding a horse", "Eating with soldiers"], why: "A man slept in the heat, rolled in a cloak, and it was Salman, Jarir said." },
         { q: "What did Salman say Allah does to whoever is humble?", a: "Raises him on the Day of Resurrection", wrong: ["Makes him rich", "Makes him a ruler", "Gives him a long life"], why: "Whoever is humble, Allah raises him on the Day of Resurrection, Salman said." },
         { q: "What is the darkness of the Fire, Salman told Jarir?", a: "Wronging people", wrong: ["Missing a prayer", "Telling a joke", "Sleeping late"], why: "Do you know the darkness of the Fire? It is wronging people, Salman said." }
+      ]
+    },
+    {
+      slug: "first-into-the-market",
+      title: "First into the market",
+      line: "Salman said: do not be first into the market, or last out.",
+      facts: ["Told by Salman in Muslim 2451", "Do not be first in or last out", "Shaytan sets his banner there"],
+      source: hadith("muslim", "2451", "Salman al-Farisi", "Sahih", "Salman said: if you can, do not be the first to enter the market or the last to leave it, for it is the place of noise and strife, and there Shaytan sets up his banner.", "because there is a bustle and the standard of Satan is set there"),
+      difficulty: 2,
+      questions: [
+        { q: "What did Salman say not to be the first to enter?", a: "The market", wrong: ["The masjid", "The river", "The garden"], source: hadith("muslim", "2451", "Salman al-Farisi", "Sahih", "Salman said: if you can, do not be the first to enter the market or the last to leave it, for it is the place of noise and strife, and there Shaytan sets up his banner.", "be one to enter the bazar first and the last to get out of that"), why: "Do not be one to enter the market first, Salman said." },
+        { q: "Why did Salman warn about the market?", a: "Shaytan sets his banner there", wrong: ["Prices are too high", "Thieves wait there", "The sun is too hot"], source: hadith("muslim", "2451", "Salman al-Farisi", "Sahih", "Salman said: if you can, do not be the first to enter the market or the last to leave it, for it is the place of noise and strife, and there Shaytan sets up his banner.", "because there is a bustle and the standard of Satan is set there"), why: "The standard of Shaytan is set there, Salman said." },
+        { q: "Salman said it is good to be the last to leave the market.", tf: false, source: hadith("muslim", "2451", "Salman al-Farisi", "Sahih", "Salman said: if you can, do not be the first to enter the market or the last to leave it, for it is the place of noise and strife, and there Shaytan sets up his banner.", "be one to enter the bazar first and the last to get out of that"), why: "No. He said do not be the last to get out of it." },
+        { q: "Salman gave the advice for when it is in your power.", tf: true, source: hadith("muslim", "2451", "Salman al-Farisi", "Sahih", "Salman said: if you can, do not be the first to enter the market or the last to leave it, for it is the place of noise and strife, and there Shaytan sets up his banner.", "In case it lies in your power"), why: "Yes. If it lies in your power, he said." }
       ]
     },
     {
