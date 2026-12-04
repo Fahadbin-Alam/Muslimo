@@ -188,7 +188,9 @@ describe("which questions are asked on a scene", () => {
     // and final quizzes ask from more lessons, and four more places ask one of their scene questions again.
     // Abu Qatadah's, Imran's and Jarir's units now tell their lives in order, so their review cards and final quizzes
     // ask from more lessons, and three more places ask one of their scene questions again.
-    expect(places).toBe(5703);
+    // Abu Dharr's, Salman's, Abu Musa's, Abu Talhah's, Hudhayfah's and Abu Sa'id's units grew from the Sunan, so
+    // their review cards and final quizzes shift, and three places less ask a scene question again.
+    expect(places).toBe(5700);
   });
 
   it("finds a question by its prompt and its right answer, so another question with the same prompt is not asked on it", () => {
