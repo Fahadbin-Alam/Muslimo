@@ -20,14 +20,15 @@ from backend.app.api.routes.subscriptions import router as subscriptions_router
 from backend.app.core.config import settings
 
 
-STATS_PAGE_ORIGIN = "https://fahadbin-alam.github.io"
+# The public site (newsletter, log-in and the owner stats page) is served from getmuslimo.com; the old
+# GitHub Pages address still redirects there, and stays allowed for pages already open in a browser.
+SITE_ORIGINS = ["https://getmuslimo.com", "https://www.getmuslimo.com", "https://fahadbin-alam.github.io"]
 
 app = FastAPI(title=settings.app_name, version="2.0.0")
 
 app.add_middleware(
     CORSMiddleware,
-    # The owner's stats page (site/stats.html) lives on GitHub Pages, so that origin is always allowed.
-    allow_origins=[*settings.cors_origins, STATS_PAGE_ORIGIN],
+    allow_origins=[*settings.cors_origins, *SITE_ORIGINS],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

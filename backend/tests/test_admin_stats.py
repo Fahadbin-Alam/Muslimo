@@ -35,3 +35,13 @@ def test_stats_page_origin_may_call_the_api(client):
     )
     assert response.status_code == 200
     assert response.headers["access-control-allow-origin"] == "https://fahadbin-alam.github.io"
+
+
+def test_site_on_getmuslimo_com_may_call_the_api(client):
+    for origin in ("https://getmuslimo.com", "https://www.getmuslimo.com"):
+        response = client.options(
+            "/api/admin/stats",
+            headers={"Origin": origin, "Access-Control-Request-Method": "GET", "Access-Control-Request-Headers": "x-admin-key"},
+        )
+        assert response.status_code == 200
+        assert response.headers["access-control-allow-origin"] == origin

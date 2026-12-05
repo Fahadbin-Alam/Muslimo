@@ -75,7 +75,7 @@ buildSitemap();
 // sitemap.xml lists every page Google should find (pages marked noindex are left out), so it can be
 // submitted in Google Search Console. robots.txt points to it too.
 function buildSitemap() {
-  const base = "https://fahadbin-alam.github.io/Muslimo/";
+  const base = "https://getmuslimo.com/";
   const today = new Date().toISOString().slice(0, 10);
   const pages = readdirSync(outDir)
     .filter((file) => file.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(file))
@@ -128,7 +128,7 @@ function buildTrackingLinks() {
   <title>Muslimo: Learn Islam Daily</title>
   <meta property="og:title" content="Muslimo: Learn Islam Daily">
   <meta property="og:description" content="Learn the Quran, hadith, the Prophets and Islamic history in a few minutes a day. Free.">
-  <meta property="og:image" content="https://fahadbin-alam.github.io/Muslimo/icon.png">
+  <meta property="og:image" content="https://getmuslimo.com/icon.png">
   <link rel="icon" href="../../favicon.png">
   <noscript><meta http-equiv="refresh" content="0; url=${escapeHtml(play)}"></noscript>
   <script>

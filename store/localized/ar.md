@@ -89,6 +89,6 @@ Apple counts this field in bytes, and each letter of this script takes 2 or 3, s
 Paste the Google Play full description above, then add these lines at the end (Apple needs the links):
 
 ```
-Terms of Use: https://fahadbin-alam.github.io/Muslimo/terms.html
-Privacy Policy: https://fahadbin-alam.github.io/Muslimo/privacy.html
+Terms of Use: https://getmuslimo.com/terms.html
+Privacy Policy: https://getmuslimo.com/privacy.html
 ```
