@@ -13,7 +13,7 @@ import { skyNow, skyTimeAt, type SkyTime } from "../services/skyClock";
  */
 
 /** How long the path waits without a touch before everyone falls asleep. */
-export const IDLE_MS = 30000;
+export const IDLE_MS = 20000;
 /** How long the sky takes to go dark or light again. */
 export const DUSK_MS = 900;
 /** How often the real time is looked at again (a cheap check; the sky only changes a few times a day). */
@@ -178,25 +178,38 @@ export function QuakeView({ style, ...rest }: React.ComponentProps<typeof View>)
   return <Animated.View {...rest} style={[style, { transform: [{ translateX: quakeShift(quake) }] }]} />;
 }
 
-/** A looping clock for the snoring Zs. */
+/** How many times the Zs float up before they settle into one still "z" (a sleeping screen should cost nothing). */
+export const SNORE_LAPS = 3;
+
+/** A clock for the snoring Zs: a few laps, then `done`. */
 function useSnoreClock(active: boolean) {
   const value = useRef(new Animated.Value(0)).current;
+  const [done, setDone] = useState(false);
   useEffect(() => {
     value.setValue(0);
+    setDone(false);
     if (!active) return undefined;
+    let live = true;
     // Wrapped in a sequence: a lone native-driver timing loops natively, which the web preview can't do.
-    const loop = Animated.loop(Animated.sequence([Animated.timing(value, { toValue: 1, duration: 2400, easing: Easing.linear, useNativeDriver: true })]));
-    loop.start();
-    return () => loop.stop();
+    const loop = Animated.loop(Animated.sequence([Animated.timing(value, { toValue: 1, duration: 2400, easing: Easing.linear, useNativeDriver: true })]), {
+      iterations: SNORE_LAPS
+    });
+    loop.start(({ finished }) => {
+      if (finished && live) setDone(true);
+    });
+    return () => {
+      live = false;
+      loop.stop();
+    };
   }, [active, value]);
-  return value;
+  return { value, done };
 }
 
 /** Little Zs floating up from a sleeper's head, over and over. `x`, `y`: where the head is. */
 export function Snooze({ x, y, size = 14, color = "#F2F5FF" }: { x: number; y: number; size?: number; color?: string }) {
   const reduceMotion = useReduceMotion();
-  const t = useSnoreClock(!reduceMotion);
-  if (reduceMotion) {
+  const { value: t, done } = useSnoreClock(!reduceMotion);
+  if (reduceMotion || done) {
     return (
       <View pointerEvents="none" style={{ position: "absolute", left: x, top: y - size }}>
         <Word size={size} color={color}>z</Word>

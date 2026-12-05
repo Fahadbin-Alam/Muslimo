@@ -2,6 +2,7 @@ import React, { useEffect, useRef } from "react";
 import { Animated, Easing } from "react-native";
 import { Icon } from "./Icon";
 import { smoothKeys, useReduceMotion } from "./motion";
+import { useAppInFront } from "./ambient";
 
 export type DateCoinProps = {
   size?: number;
@@ -41,12 +42,14 @@ export function DateCoin({ size = 26, playKey, idle = false, playOnMount = false
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [playKey]);
 
+  // The idle hop only while the app is on screen.
+  const inFront = useAppInFront();
   useEffect(() => {
-    if (!idle || reduceMotion) return;
+    if (!idle || reduceMotion || !inFront) return;
     const timer = setInterval(play, IDLE_EVERY_MS);
     return () => clearInterval(timer);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [idle, reduceMotion]);
+  }, [idle, reduceMotion, inFront]);
 
   const lift = size * 0.3;
   const style = {

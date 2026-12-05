@@ -10,6 +10,7 @@ import { Floater, Sparkle, shake, useCycle, useOneShot } from "./reactions";
 import { IDLE_PERIOD, IdleBits, SLEEPERS, idleKindFor, idleMoves, useIdleClock } from "./idleLife";
 import { ROAMERS, Roamer, type RoamKind } from "./roamer";
 import { useScene } from "./sceneMood";
+import { useAmbient } from "./ambient";
 import { ShowScenery, WellBucket, hasShows } from "./sceneryShows";
 import { feedback, playUi } from "./sound";
 import { WorldDrawing, isWorldKind, type WorldKind } from "./worldArt";
@@ -659,7 +660,9 @@ const SceneryBody = memo(function SceneryBody({ kind, size = 64, animated = fals
   const reduceMotion = useReduceMotion();
   // On a slow phone (lite motion) trees and flowers hold still; animals still roam and everything still reacts to taps.
   const lite = useLiteMotion();
-  const sways = animated && !reduceMotion && !lite && SWAYS.has(kind);
+  // Trees and flowers hold still while nobody is looking (app in the background, or the path asleep).
+  const ambient = useAmbient();
+  const sways = animated && !reduceMotion && !lite && ambient && SWAYS.has(kind);
   const sway = useRef(new Animated.Value(0)).current;
   const tap = useRef(new Animated.Value(0)).current;
   const busy = useRef(false);

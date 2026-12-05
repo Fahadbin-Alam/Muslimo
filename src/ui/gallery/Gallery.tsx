@@ -7,7 +7,7 @@ import { Confetti } from "../Confetti";
 import { CountUp } from "../CountUp";
 import { GameButton, type GameButtonSize, type GameButtonVariant } from "../GameButton";
 import { ICON_NAMES, Icon } from "../Icon";
-import { Mascot, type MascotMood } from "../Mascot";
+import { KidMascot as Mascot, type MascotMood } from "../Mascot";
 import { PathScenery } from "../PathScenery";
 import { BACKDROP_H } from "../pathWorlds";
 import { WORLD_KINDS } from "../worldArt";

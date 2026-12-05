@@ -6,6 +6,7 @@ import { smoothKeys } from "./motion";
 import { Floater, Heart, Sparkle, Word, useCycle, useOneShot } from "./reactions";
 import { PathScenery } from "./PathScenery";
 import { useScene } from "./sceneMood";
+import { useAmbient } from "./ambient";
 import { Abs, Splash, deg, k, windowOf } from "./showKit";
 import { feedback } from "./sound";
 import { useSecretTap } from "./secretHadith";
@@ -38,8 +39,10 @@ export const ARK_FIRST_MS = 6000;
 export const ARK_EVERY_MS = 42000;
 export const ARK_CROSS_MS = 20000;
 
-function useLoop(active: boolean, duration: number) {
+function useLoop(wanted: boolean, duration: number) {
   const value = useRef(new Animated.Value(0)).current;
+  const ambient = useAmbient();
+  const active = wanted && ambient;
   useEffect(() => {
     value.setValue(0);
     if (!active) return undefined;

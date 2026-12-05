@@ -3,15 +3,16 @@ import { Animated, Easing, Pressable, StyleSheet, Text, View } from "react-nativ
 import { t } from "../../i18n";
 import type { GameSoundEvent } from "../../services/gameSoundLibrary";
 import { Camel, type CamelOutfit } from "../Camel";
-import { Mascot, type MascotMood, type MascotOutfit } from "../Mascot";
+import { CAMEL_FOR_KID, Mascot, type MascotMood, type MascotOutfit } from "../Mascot";
 import { smoothKeys, useReduceMotion } from "../motion";
 import { feedback } from "../sound";
 import { colors, fonts } from "../theme";
 
 /**
- * Who teaches a lesson, and what they wear. Every lesson page has its teacher on it, saying the lesson: the
- * camel teaches the Quran (in round reading glasses) and the stories of the prophets and the Companions (in a
- * desert head-cloth); the kid teaches the rest, dressed for the topic. Only made-up characters: never a prophet,
+ * Who teaches a lesson, and what they wear. Every lesson page has its teacher on it, saying the lesson, and the
+ * teacher is always the camel, the app's mascot: in round reading glasses for the Quran and the scholarly topics,
+ * in a desert head-cloth for the stories of the prophets and the Companions, in its saddle cloth for the rest.
+ * The "kid" looks still say what a topic dresses for; Mascot gives the camel the nearest outfit. Only made-up characters: never a prophet,
  * a Companion or anyone meant to stand for them.
  */
 export type TeacherLook = { character: "kid"; outfit: MascotOutfit } | { character: "camel"; outfit: CamelOutfit };
@@ -49,8 +50,8 @@ export function talkTime(text: string | undefined) {
 
 export type TeacherProps = {
   look?: TeacherLook;
-  /** The kid's look ("girl"/"boy"; legacy "hijabi"/"muslim_man"). */
-  variant: string;
+  /** Legacy: the old kid mascot's look. The camel teaches every lesson now, so it changes nothing. */
+  variant?: string;
   accent: string;
   /** Height-ish size in px: the kid's width, or the camel's width (a camel is wider than it is tall). */
   size: number;
@@ -66,7 +67,7 @@ export function Teacher({ look = KID, variant, accent, size, mood = "happy", tal
     // The camel is wide and short: a little bigger, so its face reads the same size as the kid's.
     return (
       <TapToPlay testID={testID}>
-        {() => <Camel size={Math.round(size * 1.25)} accent={accent} outfit={look.outfit} talkMs={talkMs} />}
+        {(tapMood) => <Camel size={Math.round(size * CAMEL_FOR_KID)} accent={accent} outfit={look.outfit} mood={tapMood ?? undefined} talkMs={talkMs} />}
       </TapToPlay>
     );
   }

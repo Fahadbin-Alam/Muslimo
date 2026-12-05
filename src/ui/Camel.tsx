@@ -7,7 +7,8 @@ import { Drop, Floater, Heart, Puff, Sparkle, Word, shake, useCycle, useOneShot 
 import { Snooze, useScene } from "./sceneMood";
 import { feedback } from "./sound";
 import { colors, darken, lighten } from "./theme";
-import { useTalk } from "./Mascot";
+import { useTalk } from "./talk";
+import type { MascotMood } from "./Mascot";
 import { useSecretTap } from "./secretHadith";
 
 export { useReduceMotion };
@@ -40,6 +41,11 @@ export type CamelProps = {
   outfit?: CamelOutfit;
   /** Moves its mouth as if talking for this long (ms) after it shows up. */
   talkMs?: number;
+  /**
+   * How it feels when nobody is tapping it: the face it rests with (happy, sad, sleepy...). The camel is the app's
+   * mascot, so screens that cheer or comfort the learner pass a mood (see Mascot.tsx). Unset: calm.
+   */
+  mood?: MascotMood;
   style?: StyleProp<ViewStyle>;
   testID?: string;
 };
@@ -91,7 +97,7 @@ function Leg({ x, color }: { x: number; color: string }) {
   );
 }
 
-type CamelFaceKind = "calm" | "happy" | "laugh" | "sad" | "puff" | "spit" | "baby" | "sleep";
+export type CamelFaceKind = "calm" | "happy" | "laugh" | "sad" | "puff" | "spit" | "baby" | "sleep";
 
 /** The camel's eye, cheek and mouth for each feeling. */
 function CamelFace({ face }: { face: CamelFaceKind }) {
@@ -290,6 +296,26 @@ const FACE_FOR: Record<CamelReaction, CamelFaceKind> = {
  * smoothly and the body bobbing with every footfall. A tap stops it for a little show (see
  * CAMEL_REACTIONS); then it walks on from where it stood. All motion runs on the native driver.
  */
+/** The face a camel rests with for each mascot mood. */
+export function camelFaceFor(mood?: MascotMood): CamelFaceKind {
+  switch (mood) {
+    case "happy":
+    case "cheer":
+    case "wave":
+    case "love":
+      return "happy";
+    case "laugh":
+      return "laugh";
+    case "sad":
+    case "cry":
+      return "sad";
+    case "sleepy":
+      return "sleep";
+    default:
+      return "calm";
+  }
+}
+
 export const Camel = memo(function Camel({
   size = 64,
   accent = colors.green,
@@ -301,6 +327,7 @@ export const Camel = memo(function Camel({
   tappable = false,
   outfit = "plain",
   talkMs = 0,
+  mood,
   style,
   testID
 }: CamelProps) {
@@ -562,8 +589,8 @@ export const Camel = memo(function Camel({
   const legsFold = rest.interpolate({ inputRange: [0, 1], outputRange: [1, 0.4] });
   const lieDown = rest.interpolate({ inputRange: [0, 1], outputRange: [0, 22 * u] });
 
-  const face: CamelFaceKind = reaction ? (reaction === "spit" ? "spit" : FACE_FOR[reaction]) : sleeping ? "sleep" : "calm";
-  const [faceNow, setFaceNow] = useState<CamelFaceKind>("calm");
+  const face: CamelFaceKind = reaction ? (reaction === "spit" ? "spit" : FACE_FOR[reaction]) : sleeping ? "sleep" : camelFaceFor(mood);
+  const [faceNow, setFaceNow] = useState<CamelFaceKind>(face);
   useEffect(() => {
     // The spit puffs the cheeks first, then opens the mouth.
     if (reaction !== "spit") {

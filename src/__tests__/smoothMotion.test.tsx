@@ -1,6 +1,6 @@
 import React from "react";
 import { render, screen } from "@testing-library/react-native";
-import { Mascot } from "../ui/Mascot";
+import { KidMascot as Mascot } from "../ui/Mascot";
 import { sampleCurve, smoothKeys } from "../ui/motion";
 
 jest.mock("../services/gameAudio", () => ({

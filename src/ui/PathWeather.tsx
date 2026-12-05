@@ -3,6 +3,7 @@ import { Animated, Easing, Pressable, StyleSheet, View } from "react-native";
 import Svg, { Circle, Defs, Ellipse, G, LinearGradient, Path, Rect, Stop } from "./svg";
 import { useReduceMotion } from "./Camel";
 import { useLiteMotion } from "./liteMotion";
+import { useAmbient } from "./ambient";
 import type { GameSoundEvent } from "../services/gameSoundLibrary";
 import { sampleCurve, smoothKeys } from "./motion";
 import { Drop, Floater, Heart, Sparkle, Word, shake, useCycle, useOneShot } from "./reactions";
@@ -63,8 +64,10 @@ const SKY_MIN_SHRINK = 4;
 const CLOUD_W = 84;
 const CLOUD_H = 40;
 
-function useLoopValue(active: boolean, duration: number, delay = 0) {
+function useLoopValue(wanted: boolean, duration: number, delay = 0) {
   const value = useRef(new Animated.Value(0)).current;
+  const ambient = useAmbient();
+  const active = wanted && ambient;
   useEffect(() => {
     value.setValue(0);
     if (!active) return undefined;
