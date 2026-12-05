@@ -2,7 +2,7 @@ import React from "react";
 import { act, fireEvent, render, screen } from "@testing-library/react-native";
 import { playGameSound } from "../services/gameAudio";
 import { CAMEL_REACTIONS, Camel } from "../ui/Camel";
-import { Mascot, TAP_REACTIONS } from "../ui/Mascot";
+import { KidMascot, Mascot, TAP_REACTIONS } from "../ui/Mascot";
 import { FLOWER_KINDS, PathScenery, flowerFor } from "../ui/PathScenery";
 import { PathWeather } from "../ui/PathWeather";
 
@@ -54,8 +54,18 @@ describe("tapping things on the path", () => {
     expect(lastSound()).toBe("camel");
   });
 
-  it("walks the mascot through its feelings, one per tap", async () => {
-    await render(<Mascot mood="happy" tappable testID="kid" />);
+  it("makes the camel the mascot: a tap on it plays the camel's reactions", async () => {
+    await render(<Mascot mood="happy" tappable testID="mascot" />);
+    const heard: string[] = [];
+    for (let index = 0; index < CAMEL_REACTIONS.length; index += 1) {
+      await tapAndFinish("mascot");
+      heard.push(String(lastSound()));
+    }
+    expect(heard).toEqual(CAMEL_REACTIONS.map((reaction) => reaction.sound));
+  });
+
+  it("walks the old kid (art gallery only) through its feelings, one per tap", async () => {
+    await render(<KidMascot mood="happy" tappable testID="kid" />);
     const heard: string[] = [];
     for (let index = 0; index < TAP_REACTIONS.length; index += 1) {
       await tapAndFinish("kid");

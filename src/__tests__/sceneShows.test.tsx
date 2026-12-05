@@ -115,11 +115,11 @@ describe("home path shows", () => {
     await run(1400);
     expect(screen.getByTestId("is-asleep")).toBeTruthy();
     expect(screen.getByTestId("is-night")).toBeTruthy();
-    // Zs over the camel and the sheep.
-    expect(screen.getAllByText("Z").length).toBeGreaterThanOrEqual(2);
+    // Zs over the camel and the sheep (they float up a few times, then settle into a still "z").
+    expect(screen.getAllByText(/^z$/i).length).toBeGreaterThanOrEqual(2);
     await act(async () => wake.current?.());
     expect(screen.queryByTestId("is-asleep")).toBeNull();
-    expect(screen.queryAllByText("Z")).toHaveLength(0);
+    expect(screen.queryAllByText(/^z$/i)).toHaveLength(0);
   });
 
   it("walks the camel across the whole row, but only the camel itself takes taps", async () => {

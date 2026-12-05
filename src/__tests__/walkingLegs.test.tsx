@@ -4,7 +4,7 @@ import { Animated } from "react-native";
 import { PathScenery } from "../ui/PathScenery";
 import { SceneProvider } from "../ui/sceneMood";
 import { LEG_SETS, WalkingLegs, isLegged } from "../ui/walkingLegs";
-import { Mascot } from "../ui/Mascot";
+import { KidMascot as Mascot } from "../ui/Mascot";
 
 jest.mock("../services/gameAudio", () => ({
   playGameSound: jest.fn(),

@@ -3,6 +3,7 @@ import { Animated, Easing, StyleSheet, View } from "react-native";
 import Svg, { Circle, Ellipse, G, Path } from "./svg";
 import type { PathWorld, PathWorldChoice } from "../services/pathWorldChoice";
 import { useScene } from "./sceneMood";
+import { useAmbient } from "./ambient";
 
 /**
  * The places the Learn path can walk through: the desert (the first look), a beach, a forest, snowy
@@ -46,8 +47,10 @@ export const WORLD_LABELS: Record<PathWorldChoice, string> = {
 /** The strip's height, in px, at the bottom of the unit. */
 export const BACKDROP_H = 92;
 
-function useLoop(active: boolean, duration: number, delay = 0) {
+function useLoop(wanted: boolean, duration: number, delay = 0) {
   const value = useRef(new Animated.Value(0)).current;
+  const ambient = useAmbient();
+  const active = wanted && ambient;
   useEffect(() => {
     value.setValue(0);
     if (!active) return undefined;

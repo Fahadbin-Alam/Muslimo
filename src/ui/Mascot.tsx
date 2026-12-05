@@ -6,6 +6,10 @@ import { Drop, Floater, Heart, Puff, Sparkle, Word, shake, useCycle, useOneShot 
 import { feedback } from "./sound";
 import type { GameSoundEvent } from "../services/gameSoundLibrary";
 import { colors, darken, lighten } from "./theme";
+// Before the camel: the camel's imports lead back here (sheetParts shows a Mascot), so this must already be set.
+import { useTalk } from "./talk";
+export { useTalk };
+import { Camel, type CamelOutfit } from "./Camel";
 import { useSecretTap } from "./secretHadith";
 
 export type MascotMood =
@@ -1300,8 +1304,39 @@ function FidgetBits({ fidget, f, size }: { fidget: Fidget; f: Animated.Value; si
   }
 }
 
-/** The app's mascot: a friendly child (girl in hijab, or boy in a kufi). */
-export function Mascot(props: MascotProps) {
+/**
+ * The app's mascot is the camel: every screen that shows a mascot (lessons, results, sheets, battles, the path)
+ * gets the camel, wearing the topic accent and the feeling the screen asks for. The kid stays as KidMascot for the
+ * art gallery only.
+ */
+export function Mascot({ mood, size = 120, accent, outfit = "plain", talkMs = 0, tappable, testID, style }: MascotProps) {
+  // The camel is wide and short: a little bigger, so it fills about the same space as the kid did.
+  const camelSize = Math.round(size * CAMEL_FOR_KID);
+  return (
+    <View style={[styles.root, style]} testID={tappable ? undefined : testID}>
+      <Camel
+        size={camelSize}
+        accent={accent}
+        mood={mood}
+        outfit={camelOutfitFor(outfit)}
+        talkMs={talkMs}
+        tappable={tappable}
+        testID={tappable ? testID : undefined}
+      />
+    </View>
+  );
+}
+
+/** How much wider the camel is drawn than the kid it stands in for. */
+export const CAMEL_FOR_KID = 1.25;
+
+/** The kid's lesson clothes, on the camel: a scholar reads in round glasses; everything else is the saddle cloth. */
+export function camelOutfitFor(outfit: MascotOutfit): CamelOutfit {
+  return outfit === "scholar" ? "reader" : "plain";
+}
+
+/** The old mascot, a friendly child (girl in hijab, or boy in a kufi). Only the art gallery still shows it. */
+export function KidMascot(props: MascotProps) {
   const { tappable, mood = "happy", size = 120, style, testID, animated = true } = props;
   const reduceMotion = useReduceMotion();
   const [tapped, setTapped] = useState<TapReaction | null>(null);
@@ -1407,39 +1442,6 @@ export function Mascot(props: MascotProps) {
       ) : null}
     </Pressable>
   );
-}
-
-/**
- * A mouth that opens and shuts like speech for `ms`, with little pauses between words, then stays shut.
- * Native driver opacity only (no frame-by-frame state). Shared by the kid and the camel.
- */
-export function useTalk(ms: number) {
-  const open = useRef(new Animated.Value(0)).current;
-  useEffect(() => {
-    open.setValue(0);
-    if (ms <= 0) return undefined;
-    const flaps: Animated.CompositeAnimation[] = [Animated.delay(260)];
-    let spent = 260;
-    let word = 0;
-    while (spent < ms) {
-      const quick = 80 + ((word * 37) % 50);
-      flaps.push(
-        Animated.timing(open, { toValue: 1, duration: quick, easing: Easing.out(Easing.quad), useNativeDriver: true }),
-        Animated.timing(open, { toValue: 0, duration: quick + 30, easing: Easing.in(Easing.quad), useNativeDriver: true })
-      );
-      spent += quick * 2 + 30;
-      word += 1;
-      // A short breath every few words.
-      if (word % 4 === 0) {
-        flaps.push(Animated.delay(220));
-        spent += 220;
-      }
-    }
-    const run = Animated.sequence(flaps);
-    run.start();
-    return () => run.stop();
-  }, [ms, open]);
-  return open;
 }
 
 const styles = StyleSheet.create({

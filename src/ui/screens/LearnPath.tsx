@@ -48,6 +48,7 @@ import { PathWeather, weatherFor } from "../PathWeather";
 import { WorldTuft, worldFor } from "../pathWorlds";
 import { usePathWorldChoice } from "../../services/pathWorldChoice";
 import { QuakeView, SceneProvider, Snooze, useScene } from "../sceneMood";
+import { useAmbient } from "../ambient";
 import { SecretHadithProvider } from "../secretHadith";
 import { PopIn, useShake } from "../PopIn";
 import { ProgressBar } from "../ProgressBar";
@@ -266,9 +267,12 @@ export function unitColors(accent: string): string[] {
 
 function useLoop(
   make: (value: Animated.Value) => Animated.CompositeAnimation,
-  active = true,
+  wanted = true,
 ) {
   const value = useRef(new Animated.Value(0)).current;
+  // Holds still while nobody is looking (app in the background, or the path asleep).
+  const ambient = useAmbient();
+  const active = wanted && ambient;
   useEffect(() => {
     if (!active) {
       value.setValue(0);

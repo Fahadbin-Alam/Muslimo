@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, type ReactNode } from "react";
 import { Animated, Easing, View } from "react-native";
 import { sampleCurve, smoothKeys } from "./motion";
+import { useAmbient } from "./ambient";
 import { Floater, Puff, Sparkle, Word } from "./reactions";
 
 /**
@@ -94,8 +95,11 @@ export const IDLE_PERIOD: Record<IdleKind, number> = {
 };
 
 /** A looping 0..1 clock that only runs while `active`. */
-export function useIdleClock(active: boolean, period: number, seed = 0) {
+export function useIdleClock(wanted: boolean, period: number, seed = 0) {
   const value = useRef(new Animated.Value(0)).current;
+  // Holds still while nobody is looking (app in the background, or the path asleep).
+  const ambient = useAmbient();
+  const active = wanted && ambient;
   useEffect(() => {
     value.setValue(0);
     if (!active) return undefined;

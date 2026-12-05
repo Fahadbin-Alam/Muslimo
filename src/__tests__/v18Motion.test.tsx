@@ -1,6 +1,6 @@
 import React from "react";
 import { act, render, screen } from "@testing-library/react-native";
-import { Mascot } from "../ui/Mascot";
+import { KidMascot as Mascot } from "../ui/Mascot";
 import { ChoiceTile } from "../ui/ChoiceTile";
 import { ComboBadge, isComboMilestone } from "../ui/lesson/LessonHeader";
 import { longAnswerGivesAway, fillPiece, questionFormat } from "../ui/lesson/questionFormats";
