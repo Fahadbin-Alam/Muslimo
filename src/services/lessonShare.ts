@@ -4,7 +4,7 @@ import type { Lesson } from "../types";
  * The short tracking link printed on the lesson share card and sent with it (site/links.json "share"): it opens the
  * store on the phone that taps it, and each open is counted on the stats page as "Lesson share cards".
  */
-export const SHARE_CARD_LINK = "https://fahadbin-alam.github.io/Muslimo/go/share/";
+export const SHARE_CARD_LINK = "https://getmuslimo.com/go/share/";
 
 /** Quotes longer than this don't fit the card: the card says what was learned instead. Sacred text is never cut. */
 export const SHARE_QUOTE_MAX = 320;

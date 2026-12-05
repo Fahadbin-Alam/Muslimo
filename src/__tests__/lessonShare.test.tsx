@@ -48,7 +48,7 @@ describe("what the lesson share card says", () => {
 
   it("uses the counted share link, which the website builds", () => {
     expect((links.sources as Record<string, unknown>).share).toBeTruthy();
-    expect(SHARE_CARD_LINK).toBe("https://fahadbin-alam.github.io/Muslimo/go/share/");
+    expect(SHARE_CARD_LINK).toBe("https://getmuslimo.com/go/share/");
     expect(lessonShareMessage("Salam for everyone", SHARE_CARD_LINK)).toContain(SHARE_CARD_LINK);
     expect(lessonShareMessage("Salam for everyone", SHARE_CARD_LINK)).toContain("Today I learned: Salam for everyone");
   });

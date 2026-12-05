@@ -36,7 +36,7 @@ class Settings(BaseSettings):
     newsletter_sender_email: str = "oneworldrelief.fma@gmail.com"
     newsletter_sender_name: str = "Muslimo"
     # The public website, for the links in confirm emails (site/newsletter.html).
-    site_url: str = "https://fahadbin-alam.github.io/Muslimo"
+    site_url: str = "https://getmuslimo.com"
     # Slows down guessing of passwords and codes (see core/rate_limit.py). Tests turn it off.
     rate_limit_enabled: bool = True
 
