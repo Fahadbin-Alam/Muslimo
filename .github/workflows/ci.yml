@@ -11,6 +11,9 @@ concurrency:
 
 jobs:
   app:
+    # Private repos get few free Actions minutes, so CI runs only while the repo is public. When private, run
+    # these same checks before merging (see docs/checks.md).
+    if: ${{ !github.event.repository.private }}
     name: App typecheck and tests
     runs-on: ubuntu-latest
     steps:
@@ -30,6 +33,9 @@ jobs:
         run: node scripts/check-release-config.mjs
 
   web-smoke:
+    # Private repos get few free Actions minutes, so CI runs only while the repo is public. When private, run
+    # these same checks before merging (see docs/checks.md).
+    if: ${{ !github.event.repository.private }}
     name: App opens without crashing (web build)
     runs-on: ubuntu-latest
     steps:
@@ -53,6 +59,9 @@ jobs:
         run: node scripts/smoke-web.mjs dist-web
 
   backend:
+    # Private repos get few free Actions minutes, so CI runs only while the repo is public. When private, run
+    # these same checks before merging (see docs/checks.md).
+    if: ${{ !github.event.repository.private }}
     name: Backend tests
     runs-on: ubuntu-latest
     steps:
